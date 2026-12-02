@@ -39,7 +39,54 @@
   const cam = { yaw: 0.6, pitch: 0.18, dist: 2600, tx: 0, ty: 0, tz: 0 }, goal = { dist: 2600, tx: 0, ty: 0, tz: 0, pitch: 0.18 };
   let grow = reduce ? 1 : 0, t0 = 0, last = 0, idle = 0, focus = -1, hover = null, selected = -1, dragging = false, moved = false, visible = true;
   const pick = []; // [x,y,z,paperIdx,problemIdx]
-  let offK = 1;
+  let offK = window.innerWidth >= 860 ? 0.4 : 0, oyK = window.innerWidth >= 860 ? 0 : (document.getElementById('tour') ? 0.36 : -0.3);
+  // ---------- scroll tour: the page scroll flies the camera through the map ----------
+  const tour = document.getElementById('tour'), beatEls = [].slice.call(document.querySelectorAll('.beat')), tourBar = document.getElementById('tour-bar'), cue = document.getElementById('cue'), copyEl = document.querySelector('.hero-copy');
+  let tourOn = false, tp = 0, tpSeen = -1, tourHold = false, keys = null, tourArea = -1, tourSel = null, cur = null;
+  const sm = function (x) { x = Math.max(0, Math.min(1, x)); return x * x * (3 - 2 * x); };
+  function tourInit() {
+    if (!tour || reduce) return;
+    // inside a frame that grows with its content nothing scrolls, so the tour would never play
+    tourOn = true; tour.classList.add('is-on');
+    if (document.documentElement.scrollHeight <= window.innerHeight + 4) { tourOn = false; tour.classList.remove('is-on'); resize(); return; }
+    resize();
+    let A = 0; cat.areas.forEach(function (a, i) { if (a.c > cat.areas[A].c) A = i; });
+    let x = 0, y = 0, z = 0, n = 0, r = 0; const a = cat.areas[A];
+    cat.subs.forEach(function (s) { if (s.a === A) { x += s.x; y += s.y; z += s.z; n++; } });
+    x = (x / n + a.x) / 2; y = (y / n + a.y) / 2; z = (z / n + a.z) / 2;
+    cat.subs.forEach(function (s) { if (s.a === A) r = Math.max(r, Math.hypot(s.x - x, s.y - y, s.z - z) + s.r); });
+    let S = null; cat.papers.forEach(function (p, i) { p.p.forEach(function (q, j) { if (q[1] && (!S || p.k === '2606.16642')) S = { i: i, j: j, q: q }; }); });
+    tourArea = A; tourSel = S;
+    const wide = W >= 860, ov = wide ? overview() : maxR * 2.5;
+    keys = [
+      { t: [0, 0, 0], d: ov, yaw: 0.6, pitch: 0.18, off: wide ? 0.4 : 0, oy: wide ? 0 : 0.36 },
+      { t: [0, 0, 0], d: maxR * (wide ? 0.72 : 1.1), yaw: 2.3, pitch: 0.46, off: wide ? 0.3 : 0, oy: wide ? 0 : 0.34 },
+      { t: [x, y, z], d: Math.max(380, r * (wide ? 2.7 : 3.4)), yaw: Math.atan2(a.x, a.z), pitch: 0.12, off: wide ? 0.24 : 0, oy: wide ? 0 : 0.34 },
+      S ? { t: [S.q[4], S.q[5], S.q[6]], d: wide ? 150 : 210, yaw: Math.atan2(S.q[4], S.q[6]) + 0.7, pitch: 0.2, off: wide ? 0.3 : 0, oy: wide ? 0 : 0.34 } : null,
+      { t: [0, 0, 0], d: ov * (wide ? 1.3 : 1.15), yaw: 0, pitch: 0.62, off: 0, oy: wide ? -0.42 : -0.16 },
+    ];
+    if (!keys[3]) keys[3] = keys[2];
+    for (let i = 1; i < keys.length; i++) { while (keys[i].yaw < keys[i - 1].yaw + 0.5) keys[i].yaw += 6.2832; }
+  }
+  function tourStep(now) {
+    const r = tour.getBoundingClientRect(), top = parseFloat(getComputedStyle(hero).top) || 0, span = Math.max(1, r.height - hero.offsetHeight);
+    tp = Math.max(0, Math.min(1, (top - r.top) / span));
+    if (Math.abs(tp - tpSeen) > 0.0015) { tourHold = false; tpSeen = tp; }
+    const n = keys.length - 1, f = Math.min(n - 1e-6, tp * n), i = Math.floor(f), e = sm((f - i - 0.22) / 0.6), a = keys[i], b = keys[i + 1], mix = function (u, v) { return u + (v - u) * e; };
+    // the distance dips mid-flight so the camera pulls back a little between two close stops
+    cur = { off: mix(a.off, b.off), oy: mix(a.oy, b.oy) };
+    if (focus < 0 && !tourHold) {
+      goal.tx = mix(a.t[0], b.t[0]); goal.ty = mix(a.t[1], b.t[1]); goal.tz = mix(a.t[2], b.t[2]);
+      goal.dist = Math.exp(mix(Math.log(a.d), Math.log(b.d))) * (1 + 0.25 * Math.sin(e * Math.PI) * (i === 1 || i === 2 ? 1 : 0));
+      goal.pitch = mix(a.pitch, b.pitch); cam.goalYaw = mix(a.yaw, b.yaw) + Math.sin(now / 5200) * 0.07;
+    }
+    for (let k = 0; k <= n; k++) {
+      const o = 1 - sm((Math.abs(tp * n - k) - 0.2) / 0.22), el = k ? beatEls[k - 1] : copyEl; if (!el) continue;
+      el.style.opacity = focus < 0 ? o.toFixed(3) : 0; el.style.transform = 'translateY(' + ((1 - o) * (tp * n > k ? -28 : 28)).toFixed(1) + 'px)'; el.classList.toggle('is-live', o > 0.5 && focus < 0);
+    }
+    if (tourBar) tourBar.style.transform = 'scaleX(' + tp.toFixed(4) + ')';
+    if (cue) cue.classList.toggle('is-off', tp > 0.012 || focus >= 0);
+  }
   let areaEls = [], subEls = [], coreEl, subOrder = [];
 
   function resize() {
@@ -108,7 +155,7 @@
     idle = -6; moved = true; if (hint) hint.classList.add('is-off'); hero.classList.add('is-focus'); crumb.textContent = a.n + ', ' + a.c.toLocaleString('en-US') + ' problems';
   }
   function focusSub(i) { const s = cat.subs[i]; hero.classList.add('is-focus'); crumb.textContent = cat.areas[s.a].n + ' / ' + s.n + ', ' + s.c + ' problems'; focus = s.a; goal.tx = s.x; goal.ty = s.y; goal.tz = s.z; goal.dist = Math.max(260, s.r * 4.2); cam.goalYaw = Math.atan2(s.x, s.z); idle = -8; }
-  function fit() { hero.classList.remove('is-focus'); focus = -1; goal.tx = goal.ty = goal.tz = 0; goal.dist = overview(); goal.pitch = 0.18; cam.goalYaw = null; idle = 0; }
+  function fit() { tourHold = false; hero.classList.remove('is-focus'); focus = -1; goal.tx = goal.ty = goal.tz = 0; goal.dist = overview(); goal.pitch = 0.18; cam.goalYaw = null; idle = 0; }
 
   // ---------- camera ----------
   function matrix() {
@@ -120,7 +167,7 @@
     const a = f / asp, c = (fr + n) / (fr - n), d = -2 * fr * n / (fr - n);
     const tx = -(sx * ex + sy * ey + sz * ez), ty = -(ux * ex + uy * ey + uz * ez), tz = -(fx * ex + fy * ey + fz * ez);
     // clip.w is the distance along the view direction; on wide screens the tree sits right of centre
-    offK += ((focus < 0 ? 1 : 0) - offK) * 0.06; const off = (W >= 860 ? 0.4 : 0) * offK, oy = (W >= 860 ? 0 : -0.3) * offK;
+    const og = focus >= 0 ? 0 : cur ? cur.off : (W >= 860 ? 0.4 : 0), yg = focus >= 0 ? 0 : cur ? cur.oy : (W >= 860 ? 0 : -0.3); offK += (og - offK) * 0.07; oyK += (yg - oyK) * 0.07; const off = offK, oy = oyK;
     M[0] = a * sx + off * fx; M[4] = a * sy + off * fy; M[8] = a * sz + off * fz; M[12] = a * tx + off * tz;
     M[1] = f * ux + oy * fx; M[5] = f * uy + oy * fy; M[9] = f * uz + oy * fz; M[13] = f * ty + oy * tz;
     M[2] = c * fx; M[6] = c * fy; M[10] = c * fz; M[14] = c * tz + d;
@@ -139,14 +186,16 @@
     if (!t0) t0 = now;
     const intro = reduce ? 1 : Math.min(1, (now - t0) / 3600), ease = 1 - Math.pow(1 - intro, 3);
     grow = reduce ? 1 : Math.min(1, (now - t0) / 3000);
-    if (intro < 1 && focus < 0 && !moved) { cam.dist = goal.dist * (0.22 + 0.78 * ease); cam.yaw = 0.6 - (1 - ease) * 1.5; }
+    if (tourOn) tourStep(now);
+    if (dragging && moved) tourHold = true;
+    if (intro < 1 && focus < 0 && !moved && tp < 0.01) { cam.dist = goal.dist * (0.22 + 0.78 * ease); cam.yaw = 0.6 - (1 - ease) * 1.5; }
     else {
       const k = 1 - Math.pow(0.002, dt);
       cam.dist += (goal.dist - cam.dist) * k; cam.tx += (goal.tx - cam.tx) * k; cam.ty += (goal.ty - cam.ty) * k; cam.tz += (goal.tz - cam.tz) * k;
       if (!dragging) cam.pitch += (goal.pitch - cam.pitch) * k * 0.6;
       if (cam.goalYaw != null && !dragging) { let d = cam.goalYaw - cam.yaw; d = Math.atan2(Math.sin(d), Math.cos(d)); cam.yaw += d * k; if (Math.abs(d) < 0.002) cam.goalYaw = null; }
       idle += dt;
-      if (!dragging && !reduce && idle > 0 && !hover && selected < 0) cam.yaw += dt * (focus < 0 ? 0.045 : 0.02);
+      if (!dragging && !reduce && idle > 0 && !hover && selected < 0 && (!tourOn || tourHold || focus >= 0)) cam.yaw += dt * (focus < 0 ? 0.045 : 0.02);
     }
     matrix();
     gl.clearColor(0, 0, 0, 0); gl.clear(gl.COLOR_BUFFER_BIT); gl.disable(gl.DEPTH_TEST); gl.enable(gl.BLEND); gl.blendFunc(gl.ONE, gl.ONE_MINUS_SRC_ALPHA);
@@ -168,8 +217,8 @@
     place(near, far);
   }
   function place(near, far) {
-    const boxes = [], h1 = document.querySelector('.hero-copy h1');
-    if (h1 && focus < 0 && W >= 860) { const r = h1.getBoundingClientRect(), o = cv.getBoundingClientRect(); boxes.push([(r.left + r.right) / 2 - o.left, (r.top + r.bottom) / 2 - o.top, r.width / 2 + 10, r.height / 2 + 12]); }
+    const boxes = [], live = tourOn ? document.querySelector('.beat.is-live, .hero-copy.is-live') : document.querySelector('.hero-copy');
+    if (live && focus < 0) { const r = live.getBoundingClientRect(), o = cv.getBoundingClientRect(); boxes.push([(r.left + r.right) / 2 - o.left, (r.top + r.bottom) / 2 - o.top, Math.min(r.width, 620) / 2 + 10 - (r.width > 620 ? (r.width - 620) / 2 : 0), r.height / 2 + 12]); }
     const put = function (e, x, y, z, show, dy, avoid) {
       const p = show ? project(x, y, z) : null, hw = e._w || (e._w = e.offsetWidth / 2 + 4);
       if (!p || p[0] < -40 || p[0] > W + 40 || p[1] < 10 || p[1] > H - 10) { e.style.opacity = 0; e.style.pointerEvents = 'none'; return; }
@@ -179,10 +228,10 @@
       e.style.transform = 'translate(' + X.toFixed(1) + 'px,' + Y.toFixed(1) + 'px) translate(-50%,-50%)';
       e.style.opacity = (depth * Math.min(1, Math.max(0, grow * 3 - 1.6))).toFixed(2); e.style.pointerEvents = 'auto';
     };
-    put(coreEl, 0, 0, 0, focus < 0, -30);
+    put(coreEl, 0, 0, 0, focus < 0, -30, true);
     cat.areas.forEach(function (a, i) { const c = a.c3; put(areaEls[i], c[0], c[1], c[2], focus < 0, 0, true); });
-    subOrder.forEach(function (i) { const s = cat.subs[i], d = Math.hypot(s.x, s.y, s.z), k = (d + s.r + 14) / d; put(subEls[i], s.x * k, s.y * k, s.z * k, focus === s.a, 0, true); });
-    const sel = hover ? hover : selected >= 0 ? { i: selected, j: 0 } : null;
+    subOrder.forEach(function (i) { const s = cat.subs[i], d = Math.hypot(s.x, s.y, s.z), k = (d + s.r + 14) / d; put(subEls[i], s.x * k, s.y * k, s.z * k, focus === s.a || (focus < 0 && tourOn && s.a === tourArea && Math.abs(tp - 0.5) < 0.09), 0, true); });
+    const sel = hover ? hover : selected >= 0 ? { i: selected, j: 0 } : (tourOn && tourSel && focus < 0 && Math.abs(tp - 0.75) < 0.07) ? tourSel : null;
     if (sel) { const q = cat.papers[sel.i].p[Math.max(0, sel.j)], p = project(q[4], q[5], q[6]); if (p) { ring.hidden = false; ring.style.transform = 'translate(' + p[0] + 'px,' + p[1] + 'px) translate(-50%,-50%)'; } else ring.hidden = true; } else ring.hidden = true;
   }
 
@@ -223,18 +272,18 @@
   };
   cv.addEventListener('pointerup', up); cv.addEventListener('pointercancel', up);
   cv.addEventListener('pointerleave', function () { hover = null; showTip(null); cv.classList.remove('is-hit'); });
-  cv.addEventListener('wheel', function (e) { if (!e.ctrlKey && !e.metaKey) return; e.preventDefault(); goal.dist = Math.max(160, Math.min(overview() * 1.4, goal.dist * Math.exp(e.deltaY * 0.01))); moved = true; if (hint) hint.classList.add('is-off'); }, { passive: false });
+  cv.addEventListener('wheel', function (e) { if (!e.ctrlKey && !e.metaKey) return; e.preventDefault(); goal.dist = Math.max(160, Math.min(overview() * 1.4, goal.dist * Math.exp(e.deltaY * 0.01))); moved = true; tourHold = true; if (hint) hint.classList.add('is-off'); }, { passive: false });
   const btn = function (id, fn) { const b = document.getElementById(id); if (b) b.addEventListener('click', fn); };
-  btn('zoom-in', function () { moved = true; goal.dist = Math.max(160, goal.dist / 1.5); });
-  btn('zoom-out', function () { moved = true; goal.dist = Math.min(overview() * 1.4, goal.dist * 1.5); });
+  btn('zoom-in', function () { moved = true; tourHold = true; goal.dist = Math.max(160, goal.dist / 1.5); });
+  btn('zoom-out', function () { moved = true; tourHold = true; goal.dist = Math.min(overview() * 1.4, goal.dist * 1.5); });
   btn('zoom-fit', fit); btn('back', fit);
 
   OL.graph = {
     select: function (idx, zoom) { selected = idx; if (zoom && idx >= 0 && cat) { const p = cat.papers[idx]; focusSub(p.s); goal.tx = p.x; goal.ty = p.y; goal.tz = p.z; goal.dist = 300; cam.goalYaw = Math.atan2(p.x, p.z); moved = true; } },
     focusArea: function (i) { if (cat) focusArea(i); },
   };
-  window.addEventListener('resize', function () { resize(); if (focus < 0) goal.dist = overview(); });
+  window.addEventListener('resize', function () { resize(); if (cat) tourInit(); if (focus < 0 && !tourOn) goal.dist = overview(); });
   if ('IntersectionObserver' in window) new IntersectionObserver(function (es) { visible = es[0].isIntersecting; }).observe(cv);
   resize();
-  OL.data.then(function (c) { cat = c; build(); goal.dist = overview(); cam.dist = goal.dist; hero.classList.add('is-ready'); requestAnimationFrame(frame); });
+  OL.data.then(function (c) { cat = c; build(); tourInit(); goal.dist = overview(); cam.dist = goal.dist; hero.classList.add('is-ready'); requestAnimationFrame(frame); });
 })();

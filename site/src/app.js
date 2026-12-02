@@ -65,3 +65,11 @@
   window.addEventListener('hashchange', fromHash);
   fromHash();
 })();
+
+// sections rise once as they enter; without scripting they are simply visible
+(function () {
+  const els = [].slice.call(document.querySelectorAll('[data-reveal]'));
+  if (!els.length || !('IntersectionObserver' in window) || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  const io = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('is-in'); io.unobserve(e.target); } }); }, { rootMargin: '0px 0px -12% 0px' });
+  els.forEach(function (e) { if (e.getBoundingClientRect().top > window.innerHeight * 0.9) { e.classList.add('will-in'); io.observe(e); } });
+})();

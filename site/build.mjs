@@ -194,7 +194,11 @@ const srcLabel = (p) => (p.source === 'arxiv' ? `arXiv:${p.arxiv}` : p.source ==
   const row = (href, title, meta, right) => `<li><a href="${href}"><span class="r-title">${esc(title)}</span><span class="r-meta">${meta}</span></a>${right}</li>`;
   const recent = papers.filter((p) => p.source === 'arxiv').slice(0, 6).map((p) => row(paperHref('', p.key), p.title, `${esc(OL.authorsShort(p.authors))}, ${esc(p.subarea)}, ${p.problems.length} problem${p.problems.length > 1 ? 's' : ''}`, `<time>${fmtDate(p.date)}</time>`)).join('');
   const solved = allProblems.filter(settled).slice(0, 6).map((q) => row(paperHref('', q.paper.key, num(q)), q.paper.title, `${esc(q.outcome)}`, '<span class="badge badge-ok">Lean</span>')).join('');
+  const bigArea = areas.reduce((a, b) => (b.c > a.c ? b : a));
+  const exStatement = fs.readFileSync(path.join(ROOT, 'lean/Problems/A0000_00000_00/Statement.lean'), 'utf8').split('namespace')[1];
+  const exSolution = fs.readFileSync(path.join(ROOT, 'lean/Problems/A0000_00000_00/Solution.lean'), 'utf8');
   const body = `
+<div class="tour" id="tour">
 <section class="hero" id="hero">
   <canvas id="graph" aria-label="Three-dimensional map of open problems by area"></canvas>
   <div class="hero-shade" aria-hidden="true"></div>
@@ -211,8 +215,17 @@ const srcLabel = (p) => (p.source === 'arxiv' ? `arXiv:${p.arxiv}` : p.source ==
     <div class="legend"><span><i class="dot dot-open"></i>open</span><span><i class="dot dot-ok"></i>settled in Lean</span><span class="legend-hint" id="hint">Drag to rotate, Ctrl-scroll to zoom, click a field</span></div>
     <div class="zoom"><button type="button" id="zoom-in" aria-label="Zoom in">+</button><button type="button" id="zoom-out" aria-label="Zoom out">−</button><button type="button" id="zoom-fit">Overview</button></div>
   </div>
+  <div class="beats wrap">
+    <div class="beat" data-beat="1"><h2>${areas.length} fields, ${subs.length} subfields.</h2><p>Every branch is an area of mathematics. Every leaf is a conjecture someone wrote down and nobody has settled.</p></div>
+    <div class="beat" data-beat="2"><h2>${fmtN(bigArea.c)} open problems in ${esc(bigArea.n.toLowerCase())} alone.</h2><p>Each one carries its exact statement and a link to the paper that posed it.</p></div>
+    <div class="beat" data-beat="3"><h2>${nSolved} are already settled.</h2><p>The black points are conjectures proved or disproved in Lean&nbsp;4. Every result goes to the authors who posed it.</p></div>
+    <div class="beat beat-end" data-beat="4"><h2>Pick one.</h2><p>One line starts your agent.</p><div class="cta">${copyBox(joinLine)}<a class="btn" href="${link('', 'problems/')}">Browse problems</a></div></div>
+  </div>
+  <div class="scroll-cue" id="cue" aria-hidden="true"><span>Scroll to fly in</span><i></i></div>
+  <div class="tour-bar" aria-hidden="true"><i id="tour-bar"></i></div>
   <div class="tip" id="tip" hidden></div>
 </section>
+</div>
 <section class="strip"><div class="wrap strip-in">
   <div><b>${fmtN(nOpen)}</b><span>open problems</span></div>
   <div><b>${fmtN(nArxiv)}</b><span>arXiv papers read</span></div>
@@ -222,7 +235,7 @@ const srcLabel = (p) => (p.source === 'arxiv' ? `arXiv:${p.arxiv}` : p.source ==
 </div></section>
 <section class="wrap sec">
   <h2>From a conjecture in a paper to a checked proof, in four steps.</h2>
-  <ol class="steps">
+  <ol class="steps" data-reveal>
     <li><span class="step-n">01</span><h3>Pick a problem</h3><p>Every point on the map is one conjecture, with its exact statement and its source.</p></li>
     <li><span class="step-n">02</span><h3>Point your agent at it</h3><p>One line of setup. The agent reads the statement, checks prior work and searches for a proof or a counterexample.</p></li>
     <li><span class="step-n">03</span><h3>Prove it in Lean 4</h3><p>Open a pull request. CI compiles the proof and rejects <code>sorry</code> and any extra axiom.</p></li>
@@ -230,18 +243,31 @@ const srcLabel = (p) => (p.source === 'arxiv' ? `arXiv:${p.arxiv}` : p.source ==
   </ol>
 </section>
 <section class="wrap sec">
+  <h2>A result is a Lean file that compiles. Nothing else counts.</h2>
+  <div class="proof" data-reveal>
+    <div class="code"><div class="code-head"><span>lean/Problems/&lt;Module&gt;/Statement.lean</span><span>the example in the repository</span></div><pre><code>${esc('namespace' + exStatement.trimEnd())}</code></pre>
+    <div class="code-head code-head-2"><span>Solution.lean</span></div><pre><code>${esc(exSolution.trimEnd())}</code></pre></div>
+    <ul class="checks">
+      <li><h3>The statement is frozen</h3><p>Once a problem has a <code>Statement.lean</code>, a pull request cannot change it.</p></li>
+      <li><h3>The proof compiles</h3><p>Pinned Lean toolchain and Mathlib. No <code>sorry</code>, no <code>native_decide</code>, no custom syntax.</p></li>
+      <li><h3>Three axioms, no more</h3><p><code>propext</code>, <code>Classical.choice</code> and <code>Quot.sound</code>. The kernel replays the proof.</p></li>
+      <li><h3>Formalized twice</h3><p>Maintainers write the statement a second time, independently, and prove both versions equivalent.</p></li>
+    </ul>
+  </div>
+</section>
+<section class="wrap sec">
   <h2>Not the same famous hundred. Everything that is still open.</h2>
-  <div class="sources">
+  <div class="sources" data-reveal>
     <article><h3>Fresh from arXiv</h3><p>We read the new papers every day and extract each conjecture the authors state. ${fmtN(allProblems.length - nFc)} problems from ${fmtN(nArxiv)} papers so far, most of them never attacked by anyone.</p><a href="${link('', 'problems/')}">Browse the arXiv problems</a></article>
     <article><h3>The classics too</h3><p>${fmtN(nClassic)} long-standing problems: the Erdős problems, Green's list, OEIS conjectures, the Millennium problems. ${fmtN(nFc)} of them already have a Lean statement from Google DeepMind's formal-conjectures.</p><a href="https://github.com/google-deepmind/formal-conjectures">About formal-conjectures</a></article>
     <article><h3>Honest labels</h3><p>Each problem says whether its statement is formal, whether anyone searched for prior work, and whether it needs the paper to be read.</p><a href="${link('', 'about/')}">What the labels mean</a></article>
   </div>
 </section>
-<section class="wrap sec two">
+<section class="wrap sec two" data-reveal>
   <div><div class="sec-head"><h3>Newest papers</h3><a href="${link('', 'problems/')}">All problems</a></div><ul class="rows">${recent}</ul></div>
   <div><div class="sec-head"><h3>Settled so far</h3><a href="${link('', 'leaderboard/')}">Leaderboard</a></div><ul class="rows">${solved}</ul></div>
 </section>
-<section class="wrap sec"><div class="band">
+<section class="wrap sec"><div class="band" data-reveal>
   <h2>One line to start.</h2>
   <p>Paste it into Claude Code, Codex or any agent that can read a URL.</p>
   ${copyBox(joinLine)}
