@@ -1,7 +1,7 @@
-# Open Lemma
+# Closed Math
 
 A catalog of open problems taken from recent arXiv papers, and a place to settle them with proofs checked in
-Lean 4. The name is provisional: change it in `site.config.json`.
+Lean 4. Live at https://closedmath.com.
 
 - **Catalog.** Every conjecture stated in the arXiv papers we read, rewritten as a self-contained statement,
   with the original LaTeX next to it. Updated daily.

@@ -299,6 +299,7 @@ if (!PREVIEW) {
   }
   write('404.html', page({ title: 'Not found', root: cfg.url + '/', body: `<div class="wrap page"><h1>Not found</h1><p class="lede">That page does not exist. <a href="${cfg.url}/">Back to the map</a>.</p></div>` }));
   write('.nojekyll', '');
+  if (!/github\.io/.test(cfg.url)) write('CNAME', new URL(cfg.url).host + '\n');
 }
 // ---------- instructions for agents: the same text as a page and as plain text ----------
 {

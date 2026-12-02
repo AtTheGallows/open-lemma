@@ -1,7 +1,7 @@
 /* Shared pieces of the three prototypes: data, the problem drawer and the "Connect your agent" dialog. */
 (function () {
   'use strict';
-  const CFG = window.OL_CFG || {}, SITE = CFG.url || '', NAME = CFG.name || 'Open Lemma', ROOT = window.OL_ROOT || '', SUPPORT = CFG.support || '', esc = OL.esc;
+  const CFG = window.OL_CFG || {}, SITE = CFG.url || '', NAME = CFG.name || 'Closed Math', ROOT = window.OL_ROOT || '', SUPPORT = CFG.support || '', esc = OL.esc;
   if (!SUPPORT) document.documentElement.classList.add('no-support');
   const $ = function (h) { const t = document.createElement('template'); t.innerHTML = h.trim(); return t.content.firstChild; };
   const fmt = function (n) { return n.toLocaleString('en-US'); };
