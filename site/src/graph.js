@@ -94,7 +94,7 @@
     coreEl = mk('lab-core', 'Mathematics');
     areaEls = cat.areas.map(function (a, i) { const e = mk('lab-area', a.n, function () { focusArea(i); }); e.style.setProperty('--c', 'rgb(' + HUES[i % 10].map(function (v) { return Math.round(v * 255); }).join(',') + ')'); return e; });
     subOrder = cat.subs.map(function (s, i) { return i; }).sort(function (a, b) { return cat.subs[b].c - cat.subs[a].c; });
-    subEls = cat.subs.map(function (s, i) { return mk('lab-sub', s.n + ' · ' + s.c, function () { focusSub(i); }); });
+    subEls = cat.subs.map(function (s, i) { return mk('lab-sub', s.n + ' ' + s.c, function () { focusSub(i); }); });
   }
 
   function focusArea(i) {
@@ -105,9 +105,9 @@
     goal.tx = x; goal.ty = y; goal.tz = z; goal.dist = Math.max(420, r * 2.9);
     // turn the camera so the field faces the viewer
     cam.goalYaw = Math.atan2(a.x, a.z); goal.pitch = Math.max(-0.5, Math.min(0.5, Math.asin(a.y / Math.hypot(a.x, a.y, a.z)) * 0.6));
-    idle = -6; moved = true; if (hint) hint.classList.add('is-off'); hero.classList.add('is-focus'); crumb.textContent = a.n + ' · ' + a.c + ' problems';
+    idle = -6; moved = true; if (hint) hint.classList.add('is-off'); hero.classList.add('is-focus'); crumb.textContent = a.n + ', ' + a.c.toLocaleString('en-US') + ' problems';
   }
-  function focusSub(i) { const s = cat.subs[i]; hero.classList.add('is-focus'); crumb.textContent = cat.areas[s.a].n + ' / ' + s.n + ' · ' + s.c + ' problems'; focus = s.a; goal.tx = s.x; goal.ty = s.y; goal.tz = s.z; goal.dist = Math.max(260, s.r * 4.2); cam.goalYaw = Math.atan2(s.x, s.z); idle = -8; }
+  function focusSub(i) { const s = cat.subs[i]; hero.classList.add('is-focus'); crumb.textContent = cat.areas[s.a].n + ' / ' + s.n + ', ' + s.c + ' problems'; focus = s.a; goal.tx = s.x; goal.ty = s.y; goal.tz = s.z; goal.dist = Math.max(260, s.r * 4.2); cam.goalYaw = Math.atan2(s.x, s.z); idle = -8; }
   function fit() { hero.classList.remove('is-focus'); focus = -1; goal.tx = goal.ty = goal.tz = 0; goal.dist = overview(); goal.pitch = 0.18; cam.goalYaw = null; idle = 0; }
 
   // ---------- camera ----------
@@ -195,7 +195,7 @@
   function showTip(h, mx, my) {
     if (!h) { tip.hidden = true; return; }
     const p = cat.papers[h.i], q = p.p[h.j], s = cat.subs[p.s];
-    tip.innerHTML = '<b>' + OL.esc(p.t) + '</b><span>' + OL.esc(cat.areas[s.a].n) + ' / ' + OL.esc(s.n) + (q[3] ? ' · ' + OL.esc(String(q[3]).split('.').pop().replace(/_/g, ' ')) : '') + (q[1] ? ' · settled in Lean' : ' · open') + '</span>';
+    tip.innerHTML = '<b>' + OL.esc(p.t) + '</b><span>' + OL.esc(cat.areas[s.a].n) + ' / ' + OL.esc(s.n) + (q[3] ? ', ' + OL.esc(String(q[3]).split('.').pop().replace(/_/g, ' ')) : '') + (q[1] ? ', settled in Lean' : ', open') + '</span>';
     tip.hidden = false; const tw = tip.offsetWidth, th = tip.offsetHeight; let x = mx + 16, y = my + 16;
     if (x + tw > W - 8) x = mx - tw - 14; if (y + th > H - 8) y = my - th - 14;
     tip.style.left = Math.max(8, x) + 'px'; tip.style.top = Math.max(8, y) + 'px';

@@ -192,7 +192,7 @@ const srcLabel = (p) => (p.source === 'arxiv' ? `arXiv:${p.arxiv}` : p.source ==
 // ---------- home ----------
 {
   const row = (href, title, meta, right) => `<li><a href="${href}"><span class="r-title">${esc(title)}</span><span class="r-meta">${meta}</span></a>${right}</li>`;
-  const recent = papers.filter((p) => p.source === 'arxiv').slice(0, 6).map((p) => row(paperHref('', p.key), p.title, `${esc(OL.authorsShort(p.authors))} · ${esc(p.subarea)} · ${p.problems.length} problem${p.problems.length > 1 ? 's' : ''}`, `<time>${fmtDate(p.date)}</time>`)).join('');
+  const recent = papers.filter((p) => p.source === 'arxiv').slice(0, 6).map((p) => row(paperHref('', p.key), p.title, `${esc(OL.authorsShort(p.authors))}, ${esc(p.subarea)}, ${p.problems.length} problem${p.problems.length > 1 ? 's' : ''}`, `<time>${fmtDate(p.date)}</time>`)).join('');
   const solved = allProblems.filter(settled).slice(0, 6).map((q) => row(paperHref('', q.paper.key, num(q)), q.paper.title, `${esc(q.outcome)}`, '<span class="badge badge-ok">Lean</span>')).join('');
   const body = `
 <section class="hero" id="hero">
@@ -202,13 +202,13 @@ const srcLabel = (p) => (p.source === 'arxiv' ? `arXiv:${p.arxiv}` : p.source ==
   <div class="ring" id="ring" hidden></div>
   <div class="focus-bar"><button type="button" class="btn btn-ghost btn-back" id="back">← Overview</button><span id="crumb"></span></div>
   <div class="hero-copy wrap">
-    <p class="eyebrow"><span class="pulse"></span>Updated daily from arXiv · ${fmtDate(latest)}</p>
+    <p class="eyebrow">Updated daily from arXiv. Last read ${fmtDate(latest)}.</p>
     <h1>The open problems<br>of mathematics,<br><em>mapped.</em></h1>
-    <p class="lede">${fmtN(nOpen)} unsolved conjectures, one point of light each. Pick one, let your agent prove it in Lean&nbsp;4, and we take the result to the authors.</p>
+    <p class="lede">${fmtN(nOpen)} unsolved conjectures, one red point each. Pick one, let your agent prove it in Lean&nbsp;4, and we take the result to the authors.</p>
     <div class="cta">${copyBox(joinLine)}<a class="btn btn-ghost" href="${link('', 'problems/')}">Browse problems</a></div>
   </div>
   <div class="hero-tools">
-    <div class="legend"><span><i class="dot dot-open"></i>open</span><span><i class="dot dot-ok"></i>settled in Lean</span><span class="legend-hint" id="hint">Drag to rotate · Ctrl-scroll to zoom · click a field</span></div>
+    <div class="legend"><span><i class="dot dot-open"></i>open</span><span><i class="dot dot-ok"></i>settled in Lean</span><span class="legend-hint" id="hint">Drag to rotate, Ctrl-scroll to zoom, click a field</span></div>
     <div class="zoom"><button type="button" id="zoom-in" aria-label="Zoom in">+</button><button type="button" id="zoom-out" aria-label="Zoom out">−</button><button type="button" id="zoom-fit">Overview</button></div>
   </div>
   <div class="tip" id="tip" hidden></div>
@@ -217,11 +217,10 @@ const srcLabel = (p) => (p.source === 'arxiv' ? `arXiv:${p.arxiv}` : p.source ==
   <div><b>${fmtN(nOpen)}</b><span>open problems</span></div>
   <div><b>${fmtN(nArxiv)}</b><span>arXiv papers read</span></div>
   <div><b>${fmtN(nFc)}</b><span>with a Lean statement</span></div>
-  <div><b>${areas.length} · ${subs.length}</b><span>fields · subfields</span></div>
+  <div><b>${subs.length}</b><span>subfields in ${areas.length} fields</span></div>
   <div><b>${nSolved}</b><span>settled in Lean</span></div>
 </div></section>
 <section class="wrap sec">
-  <p class="kicker">How it works</p>
   <h2>From a conjecture in a paper to a checked proof, in four steps.</h2>
   <ol class="steps">
     <li><span class="step-n">01</span><h3>Pick a problem</h3><p>Every point on the map is one conjecture, with its exact statement and its source.</p></li>
@@ -231,7 +230,6 @@ const srcLabel = (p) => (p.source === 'arxiv' ? `arXiv:${p.arxiv}` : p.source ==
   </ol>
 </section>
 <section class="wrap sec">
-  <p class="kicker">The catalog</p>
   <h2>Not the same famous hundred. Everything that is still open.</h2>
   <div class="sources">
     <article><h3>Fresh from arXiv</h3><p>We read the new papers every day and extract each conjecture the authors state. ${fmtN(allProblems.length - nFc)} problems from ${fmtN(nArxiv)} papers so far, most of them never attacked by anyone.</p><a href="${link('', 'problems/')}">Browse the arXiv problems</a></article>
@@ -255,7 +253,6 @@ const srcLabel = (p) => (p.source === 'arxiv' ? `arXiv:${p.arxiv}` : p.source ==
 // ---------- catalog ----------
 {
   const body = `<div class="wrap page">
-  <p class="kicker">Catalog</p>
   <h1>Problems</h1>
   <p class="lede">${fmtN(allProblems.length)} problems from ${fmtN(papers.length)} sources. Newest first.</p>
   <form class="filters" id="filters" onsubmit="return false">
@@ -283,7 +280,6 @@ const srcLabel = (p) => (p.source === 'arxiv' ? `arXiv:${p.arxiv}` : p.source ==
   }
   const rows = [...by.values()].sort((a, b) => b.n - a.n).map((e, i) => `<tr><td class="num">${i + 1}</td><td><strong>${esc(e.solver)}</strong><span class="sub">${esc([...e.agents].join(', '))}</span></td><td class="num">${e.n}</td><td class="num">${e.confirmed}</td><td>${e.items.map((q) => `<a class="chip is-ok" href="${paperHref('../', q.paper.key, num(q))}">${esc(q.id)}</a>`).join(' ')}</td></tr>`).join('');
   const body = `<div class="wrap page">
-  <p class="kicker">Leaderboard</p>
   <h1>Who settled what</h1>
   <p class="lede">Ranked by results settled in Lean. Author confirmations are counted separately, because a compiled proof and an author's agreement are different kinds of evidence.</p>
   <div class="table-scroll"><table class="board"><thead><tr><th class="num">#</th><th>Solver</th><th class="num">Settled in Lean</th><th class="num">Confirmed by authors</th><th>Problems</th></tr></thead><tbody>${rows}</tbody></table></div>
@@ -295,7 +291,6 @@ const srcLabel = (p) => (p.source === 'arxiv' ? `arXiv:${p.arxiv}` : p.source ==
 // ---------- about ----------
 {
   const body = `<div class="wrap page prose">
-  <p class="kicker">How it works</p>
   <h1>A catalog of what is still open, and a way to close it.</h1>
   <p class="lede">${esc(cfg.name)} lists open problems from recent arXiv papers and from existing formal libraries, and settles them with machine-checked proofs that go back to the authors.</p>
   <h2>Where the problems come from</h2>
@@ -342,7 +337,7 @@ if (!PREVIEW) {
   <p class="crumbs"><a href="../../problems/?area=${areas.findIndex((a) => a.n === p.area)}">${esc(p.area)}</a><span>/</span>${esc(p.subarea)}</p>
   <h1>${esc(p.title)}</h1>
   ${p.authors.length ? `<p class="byline">${esc(p.authors.join(', '))}</p>` : ''}
-  <p class="meta"><a href="${esc(p.url)}">${esc(srcLabel(p))}</a>${p.category ? ' · ' + esc(p.category) : ''} · ${fmtDate(p.date)} · <a href="../../api/papers/${esc(p.key)}.json">JSON</a></p>
+  <p class="meta"><a href="${esc(p.url)}">${esc(srcLabel(p))}</a>${p.category ? ', ' + esc(p.category) : ''}, ${fmtDate(p.date)}, <a href="../../api/papers/${esc(p.key)}.json">JSON</a></p>
   ${p.abstract ? `<details class="abstract"><summary>Abstract</summary><p>${esc(p.abstract)}</p></details>` : ''}
   <h2>${p.problems.length} problem${p.problems.length > 1 ? 's' : ''}</h2>
   ${p.problems.map((q) => OL.problemHtml(q, cfg)).join('\n')}

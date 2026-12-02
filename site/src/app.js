@@ -39,8 +39,8 @@
         const sub = cat.subs[lite.s], area = cat.areas[sub.a];
         let h = '<p class="crumbs">' + OL.esc(area.n) + ' / ' + OL.esc(sub.n) + '</p><h2>' + OL.esc(p.title) + '</h2>';
         if (p.authors.length) h += '<p class="byline">' + OL.esc(p.authors.join(', ')) + '</p>';
-        h += '<p class="meta"><a href="' + OL.esc(p.url) + '" target="_blank" rel="noopener">' + (p.source === 'arxiv' ? 'arXiv:' + OL.esc(p.arxiv) : p.source === 'erdosproblems' ? 'erdosproblems.com' : 'formal-conjectures') + '</a>' + (p.category ? ' · ' + OL.esc(p.category) : '') + ' · ' + OL.esc(p.date);
-        if (!cfg.preview) h += ' · <a href="' + root + 'p/' + OL.esc(p.key) + '/">Full page</a>';
+        h += '<p class="meta"><a href="' + OL.esc(p.url) + '" target="_blank" rel="noopener">' + (p.source === 'arxiv' ? 'arXiv:' + OL.esc(p.arxiv) : p.source === 'erdosproblems' ? 'erdosproblems.com' : 'formal-conjectures') + '</a>' + (p.category ? ', ' + OL.esc(p.category) : '') + ', ' + OL.esc(p.date);
+        if (!cfg.preview) h += ', <a href="' + root + 'p/' + OL.esc(p.key) + '/">Full page</a>';
         h += '</p>';
         p.problems.forEach(function (q) { h += OL.problemHtml(q, cfg, { focus: num && q.id.endsWith('-' + num) && p.problems.length > 1 }); });
         body.innerHTML = h;
