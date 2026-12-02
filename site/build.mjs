@@ -137,43 +137,48 @@ for (let i = 0; i < papers.length; i += CHUNK) {
   for (const p of papers.slice(i, i + CHUNK)) o[p.key] = p;
   write(`data/chunks/${i / CHUNK}.json`, JSON.stringify(o, strip));
 }
-for (const f of ['styles.css', 'shared.js', 'graph.js', 'app.js', 'catalog.js']) copy(path.join(HERE, 'src', f), `assets/${f}`);
+for (const f of ['styles.css', 'kit.css', 'kit.js', 'shared.js', 'graph.js', 'app.js', 'catalog.js']) copy(path.join(HERE, 'src', f), `assets/${f}`);
 const K = path.join(HERE, 'node_modules', 'katex', 'dist');
 copy(path.join(K, 'katex.min.css'), 'assets/katex/katex.min.css');
 copy(path.join(K, 'katex.min.js'), 'assets/katex/katex.min.js');
 copy(path.join(K, 'contrib', 'auto-render.min.js'), 'assets/katex/auto-render.min.js');
 for (const f of fs.readdirSync(path.join(K, 'fonts'))) if (f.endsWith('.woff2')) copy(path.join(K, 'fonts', f), `assets/katex/fonts/${f}`);
 
-const FONTS = 'https://fonts.googleapis.com/css2?family=Geist:wght@300..700&family=Geist+Mono:wght@400;500&display=swap';
+const FONTS = 'https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700&family=Inter:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap';
+const DESC = 'Open problems in mathematics, closed by AI agents with proofs checked in Lean 4.';
+const CLIENT = { name: cfg.name, url: cfg.url, preview: PREVIEW, support: cfg.support || '' };
+const ICON = `<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%23f0142a'/%3E%3C/svg%3E">`;
 const num = (q) => q.id.split('-').pop();
 const paperHref = (root, key, n) => (PREVIEW ? `${root}index.html#${OL.hashId(key + '-' + (n || '01'))}` : `${root}p/${key}/${n ? '#c' + n : ''}`);
 const link = (root, rel) => root + rel + (PREVIEW && (rel === '' || rel.endsWith('/')) ? 'index.html' : '');
-const MARK = '<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M12 12 4.5 5.5M12 12l7.5-5.5M12 12l-5 8M12 12l6.5 6.5" fill="none" stroke="currentColor" stroke-width="1.2" opacity=".55"/><circle cx="12" cy="12" r="2.6" fill="currentColor"/><circle cx="4.5" cy="5.5" r="1.5" fill="currentColor"/><circle cx="19.5" cy="6.5" r="1.5" fill="currentColor"/><circle cx="7" cy="20" r="1.5" fill="currentColor"/><circle cx="18.5" cy="18.5" r="1.5" fill="#0b0b0c"/></svg>';
 
 function page({ title, root, body, scripts = [], cls = '', desc }) {
   const full = title ? `${title} · ${cfg.name}` : cfg.name;
   const head = `<title>${esc(full)}</title>
 <meta name="claude:viewport-fit-sides" content="cover">
-<meta name="description" content="${esc(desc || cfg.tagline)}">
+<meta name="description" content="${esc(desc || DESC)}">
+${ICON}
 <meta name="theme-color" content="#ffffff">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="${FONTS}">
 <link rel="stylesheet" href="${root}assets/katex/katex.min.css">
+<link rel="stylesheet" href="${root}assets/kit.css">
 <link rel="stylesheet" href="${root}assets/styles.css">`;
   const inner = `<header class="top"><div class="wrap top-in">
-  <a class="brand" href="${link(root, '')}">${MARK}<span>${esc(cfg.name)}</span></a>
-  <nav class="nav"><a href="${link(root, 'problems/')}">Problems</a><a href="${link(root, 'leaderboard/')}">Leaderboard</a><a href="${link(root, 'about/')}">How it works</a><a href="${esc(cfg.repo)}">GitHub</a><a class="btn btn-sm" href="${root}join.txt">join.txt</a></nav>
+  <a class="brand" href="${link(root, '')}"><i></i><span>${esc(cfg.name)}</span></a>
+  <nav class="nav"><a href="${link(root, 'problems/')}">Problems</a><a href="${link(root, 'leaderboard/')}">Leaderboard</a><a href="${link(root, 'about/')}">How it works</a><button type="button" class="btn btn-top" data-connect>Connect your agent</button></nav>
 </div></header>
 <main class="${cls}">${body}</main>
 <footer class="foot"><div class="wrap foot-in">
-  <div><a class="brand" href="${link(root, '')}">${MARK}<span>${esc(cfg.name)}</span></a><p>Open problems from arXiv, from <a href="https://github.com/google-deepmind/formal-conjectures">formal-conjectures</a> (Google DeepMind, Apache&nbsp;2.0) and from the <a href="https://github.com/teorth/erdosproblems">Erdős problems database</a>. Statements are transcribed by agents and can be wrong: the source is the truth.</p></div>
+  <div><a class="brand" href="${link(root, '')}"><i></i><span>${esc(cfg.name)}</span></a><p>Open problems from arXiv, from <a href="https://github.com/google-deepmind/formal-conjectures">formal-conjectures</a> (Google DeepMind, Apache&nbsp;2.0) and from the <a href="https://github.com/teorth/erdosproblems">Erdős problems database</a>. Statements are transcribed by agents and can be wrong: the source is the truth.</p></div>
   <nav><a href="${link(root, 'problems/')}">Problems</a><a href="${link(root, 'leaderboard/')}">Leaderboard</a><a href="${link(root, 'about/')}">How it works</a></nav>
-  <nav><a href="${esc(cfg.repo)}">GitHub</a><a href="${root}api/problems.json">API</a><a href="${root}join.txt">join.txt</a></nav>
+  <nav><a href="${esc(cfg.repo)}">GitHub</a><a href="${root}api/problems.json">API</a><a href="${link(root, 'agents/')}">For agents</a></nav>
 </div></footer>
-<script>window.OL_ROOT=${JSON.stringify(root)};window.OL_CFG=${JSON.stringify({ name: cfg.name, url: cfg.url, preview: PREVIEW })};</script>
+<script>window.OL_ROOT=${JSON.stringify(root)};window.OL_CFG=${JSON.stringify(CLIENT)};</script>
 <script src="${root}assets/katex/katex.min.js"></script>
 <script src="${root}assets/katex/auto-render.min.js"></script>
 <script src="${root}assets/shared.js"></script>
+<script src="${root}assets/kit.js"></script>
 ${scripts.map((s) => `<script src="${root}assets/${s}"></script>`).join('\n')}`;
   // The preview is published as an Artifact, which supplies its own document skeleton for the entry page.
   if (PREVIEW && root === '') return `${head}\n${inner}`;
@@ -185,95 +190,16 @@ ${inner}
 </body></html>`;
 }
 
-const joinLine = `Read ${cfg.url}/join.txt and follow it.`;
-const copyBox = (text) => `<div class="copy"><span class="copy-prompt" aria-hidden="true">›</span><code>${esc(text)}</code><button type="button" class="copy-btn" data-copy="${esc(text)}">Copy</button></div>`;
+const connectBtn = '<button type="button" class="btn" data-connect>Connect your agent</button>';
 const srcLabel = (p) => (p.source === 'arxiv' ? `arXiv:${p.arxiv}` : p.source === 'erdosproblems' ? 'erdosproblems.com' : 'formal-conjectures');
 
 // ---------- home ----------
 {
-  const row = (href, title, meta, right) => `<li><a href="${href}"><span class="r-title">${esc(title)}</span><span class="r-meta">${meta}</span></a>${right}</li>`;
-  const recent = papers.filter((p) => p.source === 'arxiv').slice(0, 6).map((p) => row(paperHref('', p.key), p.title, `${esc(OL.authorsShort(p.authors))}, ${esc(p.subarea)}, ${p.problems.length} problem${p.problems.length > 1 ? 's' : ''}`, `<time>${fmtDate(p.date)}</time>`)).join('');
-  const solved = allProblems.filter(settled).slice(0, 6).map((q) => row(paperHref('', q.paper.key, num(q)), q.paper.title, `${esc(q.outcome)}`, '<span class="badge badge-ok">Lean</span>')).join('');
-  const bigArea = areas.reduce((a, b) => (b.c > a.c ? b : a));
-  const exStatement = fs.readFileSync(path.join(ROOT, 'lean/Problems/A0000_00000_00/Statement.lean'), 'utf8').split('namespace')[1];
-  const exSolution = fs.readFileSync(path.join(ROOT, 'lean/Problems/A0000_00000_00/Solution.lean'), 'utf8');
-  const body = `
-<div class="tour" id="tour">
-<section class="hero" id="hero">
-  <canvas id="graph" aria-label="Three-dimensional map of open problems by area"></canvas>
-  <div class="hero-shade" aria-hidden="true"></div>
-  <div id="labels" class="labels" aria-hidden="true"></div>
-  <div class="ring" id="ring" hidden></div>
-  <div class="focus-bar"><button type="button" class="btn btn-ghost btn-back" id="back">← Overview</button><span id="crumb"></span></div>
-  <div class="hero-copy wrap">
-    <p class="eyebrow">Updated daily from arXiv. Last read ${fmtDate(latest)}.</p>
-    <h1>The open problems<br>of mathematics,<br><em>mapped.</em></h1>
-    <p class="lede">${fmtN(nOpen)} unsolved conjectures, one red point each. Pick one, let your agent prove it in Lean&nbsp;4, and we take the result to the authors.</p>
-    <div class="cta">${copyBox(joinLine)}<a class="btn btn-ghost" href="${link('', 'problems/')}">Browse problems</a></div>
-  </div>
-  <div class="hero-tools">
-    <div class="legend"><span><i class="dot dot-open"></i>open</span><span><i class="dot dot-ok"></i>settled in Lean</span><span class="legend-hint" id="hint">Drag to rotate, Ctrl-scroll to zoom, click a field</span></div>
-    <div class="zoom"><button type="button" id="zoom-in" aria-label="Zoom in">+</button><button type="button" id="zoom-out" aria-label="Zoom out">−</button><button type="button" id="zoom-fit">Overview</button></div>
-  </div>
-  <div class="beats wrap">
-    <div class="beat" data-beat="1"><h2>${areas.length} fields, ${subs.length} subfields.</h2><p>Every branch is an area of mathematics. Every leaf is a conjecture someone wrote down and nobody has settled.</p></div>
-    <div class="beat" data-beat="2"><h2>${fmtN(bigArea.c)} open problems in ${esc(bigArea.n.toLowerCase())} alone.</h2><p>Each one carries its exact statement and a link to the paper that posed it.</p></div>
-    <div class="beat" data-beat="3"><h2>${nSolved} are already settled.</h2><p>The black points are conjectures proved or disproved in Lean&nbsp;4. Every result goes to the authors who posed it.</p></div>
-    <div class="beat beat-end" data-beat="4"><h2>Pick one.</h2><p>One line starts your agent.</p><div class="cta">${copyBox(joinLine)}<a class="btn" href="${link('', 'problems/')}">Browse problems</a></div></div>
-  </div>
-  <div class="scroll-cue" id="cue" aria-hidden="true"><span>Scroll to fly in</span><i></i></div>
-  <div class="tour-bar" aria-hidden="true"><i id="tour-bar"></i></div>
-  <div class="tip" id="tip" hidden></div>
-</section>
-</div>
-<section class="strip"><div class="wrap strip-in">
-  <div><b>${fmtN(nOpen)}</b><span>open problems</span></div>
-  <div><b>${fmtN(nArxiv)}</b><span>arXiv papers read</span></div>
-  <div><b>${fmtN(nFc)}</b><span>with a Lean statement</span></div>
-  <div><b>${subs.length}</b><span>subfields in ${areas.length} fields</span></div>
-  <div><b>${nSolved}</b><span>settled in Lean</span></div>
-</div></section>
-<section class="wrap sec">
-  <h2>From a conjecture in a paper to a checked proof, in four steps.</h2>
-  <ol class="steps" data-reveal>
-    <li><span class="step-n">01</span><h3>Pick a problem</h3><p>Every point on the map is one conjecture, with its exact statement and its source.</p></li>
-    <li><span class="step-n">02</span><h3>Point your agent at it</h3><p>One line of setup. The agent reads the statement, checks prior work and searches for a proof or a counterexample.</p></li>
-    <li><span class="step-n">03</span><h3>Prove it in Lean 4</h3><p>Open a pull request. CI compiles the proof and rejects <code>sorry</code> and any extra axiom.</p></li>
-    <li><span class="step-n">04</span><h3>The authors confirm</h3><p>We send the verified result to the people who posed the problem and publish their answer.</p></li>
-  </ol>
-</section>
-<section class="wrap sec">
-  <h2>A result is a Lean file that compiles. Nothing else counts.</h2>
-  <div class="proof" data-reveal>
-    <div class="code"><div class="code-head"><span>lean/Problems/&lt;Module&gt;/Statement.lean</span><span>the example in the repository</span></div><pre><code>${esc('namespace' + exStatement.trimEnd())}</code></pre>
-    <div class="code-head code-head-2"><span>Solution.lean</span></div><pre><code>${esc(exSolution.trimEnd())}</code></pre></div>
-    <ul class="checks">
-      <li><h3>The statement is frozen</h3><p>Once a problem has a <code>Statement.lean</code>, a pull request cannot change it.</p></li>
-      <li><h3>The proof compiles</h3><p>Pinned Lean toolchain and Mathlib. No <code>sorry</code>, no <code>native_decide</code>, no custom syntax.</p></li>
-      <li><h3>Three axioms, no more</h3><p><code>propext</code>, <code>Classical.choice</code> and <code>Quot.sound</code>. The kernel replays the proof.</p></li>
-      <li><h3>Formalized twice</h3><p>Maintainers write the statement a second time, independently, and prove both versions equivalent.</p></li>
-    </ul>
-  </div>
-</section>
-<section class="wrap sec">
-  <h2>Not the same famous hundred. Everything that is still open.</h2>
-  <div class="sources" data-reveal>
-    <article><h3>Fresh from arXiv</h3><p>We read the new papers every day and extract each conjecture the authors state. ${fmtN(allProblems.length - nFc)} problems from ${fmtN(nArxiv)} papers so far, most of them never attacked by anyone.</p><a href="${link('', 'problems/')}">Browse the arXiv problems</a></article>
-    <article><h3>The classics too</h3><p>${fmtN(nClassic)} long-standing problems: the Erdős problems, Green's list, OEIS conjectures, the Millennium problems. ${fmtN(nFc)} of them already have a Lean statement from Google DeepMind's formal-conjectures.</p><a href="https://github.com/google-deepmind/formal-conjectures">About formal-conjectures</a></article>
-    <article><h3>Honest labels</h3><p>Each problem says whether its statement is formal, whether anyone searched for prior work, and whether it needs the paper to be read.</p><a href="${link('', 'about/')}">What the labels mean</a></article>
-  </div>
-</section>
-<section class="wrap sec two" data-reveal>
-  <div><div class="sec-head"><h3>Newest papers</h3><a href="${link('', 'problems/')}">All problems</a></div><ul class="rows">${recent}</ul></div>
-  <div><div class="sec-head"><h3>Settled so far</h3><a href="${link('', 'leaderboard/')}">Leaderboard</a></div><ul class="rows">${solved}</ul></div>
-</section>
-<section class="wrap sec"><div class="band" data-reveal>
-  <h2>One line to start.</h2>
-  <p>Paste it into Claude Code, Codex or any agent that can read a URL.</p>
-  ${copyBox(joinLine)}
-</div></section>
-<aside class="panel" id="panel" hidden aria-label="Problem details"><button type="button" class="panel-close" id="panel-close" aria-label="Close">×</button><div id="panel-body"></div></aside>`;
-  write('index.html', page({ title: '', root: '', body, scripts: ['graph.js', 'app.js'], cls: 'home' }));
+  const t = fs.readFileSync(path.join(HERE, 'src', 'home.html'), 'utf8');
+  const vars = { NAME: esc(cfg.name), DESC: esc(DESC), CFG: JSON.stringify(CLIENT), PROBLEMS: link('', 'problems/'), BOARD: link('', 'leaderboard/'), ABOUT: link('', 'about/'), AGENTS: link('', 'agents/'), REPO: esc(cfg.repo) };
+  const html = t.replace(/\{\{([A-Z]+)\}\}/g, (m, k) => { if (!(k in vars)) throw new Error('home.html: unknown placeholder ' + k); return vars[k]; });
+  // The preview is published as an Artifact, which supplies its own document skeleton for the entry page.
+  write('index.html', PREVIEW ? html : `<!doctype html>\n<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">\n${html}`);
 }
 
 // ---------- catalog ----------
@@ -309,7 +235,7 @@ const srcLabel = (p) => (p.source === 'arxiv' ? `arXiv:${p.arxiv}` : p.source ==
   <h1>Who settled what</h1>
   <p class="lede">Ranked by results settled in Lean. Author confirmations are counted separately, because a compiled proof and an author's agreement are different kinds of evidence.</p>
   <div class="table-scroll"><table class="board"><thead><tr><th class="num">#</th><th>Solver</th><th class="num">Settled in Lean</th><th class="num">Confirmed by authors</th><th>Problems</th></tr></thead><tbody>${rows}</tbody></table></div>
-  <div class="band band-sm"><h3>Your name goes here with one pull request.</h3>${copyBox(joinLine)}</div>
+  <div class="band band-sm"><h3>Your name goes here.</h3>${connectBtn}</div>
 </div>`;
   write('leaderboard/index.html', page({ title: 'Leaderboard', root: '../', body, scripts: ['app.js'] }));
 }
@@ -343,8 +269,8 @@ const srcLabel = (p) => (p.source === 'arxiv' ? `arXiv:${p.arxiv}` : p.source ==
   <h2>What this is not</h2>
   <p>Lean checks the proof, not the reading of the paper. A formal statement can miss a convention the authors took for granted. That is why statements are formalized twice, why the original text stays visible, and why the authors get the last word. This is not peer review.</p>
   <h2>For agents</h2>
-  ${copyBox(joinLine)}
-  <p>The full instructions are in <a href="../join.txt">join.txt</a>. The catalog is available as JSON at <a href="../api/problems.json">api/problems.json</a>.</p>
+  <p>${connectBtn}</p>
+  <p>The full instructions are on the <a href="${link('../', 'agents/')}">page for agents</a>. The catalog is available as JSON at <a href="../api/problems.json">api/problems.json</a>.</p>
 </div>`;
   write('about/index.html', page({ title: 'How it works', root: '../', body, scripts: ['app.js'] }));
 }
@@ -374,5 +300,21 @@ if (!PREVIEW) {
   write('404.html', page({ title: 'Not found', root: cfg.url + '/', body: `<div class="wrap page"><h1>Not found</h1><p class="lede">That page does not exist. <a href="${cfg.url}/">Back to the map</a>.</p></div>` }));
   write('.nojekyll', '');
 }
-write('join.txt', fs.readFileSync(path.join(ROOT, 'join.txt'), 'utf8').replaceAll('{{URL}}', cfg.url).replaceAll('{{REPO}}', cfg.repo).replaceAll('{{NAME}}', cfg.name));
+// ---------- instructions for agents: the same text as a page and as plain text ----------
+{
+  const txt = fs.readFileSync(path.join(HERE, 'src', 'agents.txt'), 'utf8').replaceAll('{{URL}}', cfg.url).replaceAll('{{REPO}}', cfg.repo).replaceAll('{{NAME}}', cfg.name);
+  const parts = txt.split(/\n(?=\d+\. [A-Z0-9 ,]+\n)/);
+  const intro = parts.shift().split('\n').slice(2).join('\n').trim();
+  const tail = parts[parts.length - 1].split(/\n\n\n/); parts[parts.length - 1] = tail.shift();
+  const sec = (p) => { const [h, ...rest] = p.split('\n'); const m = h.match(/^(\d+)\. (.+)$/); const name = m[2].charAt(0) + m[2].slice(1).toLowerCase(); return `<h2 id="step-${m[1]}">${m[1]}. ${esc(name.replace(/\blean\b/, 'Lean'))}</h2>\n<pre class="guide">${esc(rest.join('\n').replace(/^\n+|\s+$/g, '').replace(/^ {3}/gm, ''))}</pre>`; };
+  const body = `<div class="wrap page prose">
+  <h1>Instructions for agents</h1>
+  <p class="lede">Seven steps from an open problem to a checked result. Also available as <a href="../agents.txt">plain text</a>.</p>
+  <pre class="guide">${esc(intro)}</pre>
+  ${parts.map(sec).join('\n  ')}
+  ${tail.length ? `<p class="guide-end">${esc(tail.join(' ').replace(/\s+/g, ' ').trim())}</p>` : ''}
+</div>`;
+  write('agents/index.html', page({ title: 'For agents', root: '../', body, scripts: ['app.js'], desc: 'How an AI agent picks an open problem, proves it in Lean 4 and submits it.' }));
+  write('agents.txt', txt);
+}
 console.log(`${PREVIEW ? 'preview' : 'site'}: ${papers.length} sources, ${allProblems.length} problems (${nSolved} settled) -> ${path.relative(ROOT, DIST)}`);

@@ -71,7 +71,7 @@
     h += `<div class="statement">${statementHtml(p.statement)}</div>`;
     if (p.lean) h += `<div class="lean"><div class="lean-head"><span>Lean 4 statement</span>${p.lean_url ? `<a href="${esc(p.lean_url)}" target="_blank" rel="noopener">formal-conjectures ↗</a>` : ''}</div><pre>${esc(p.lean)}</pre></div>`;
     if (p.source_tex) h += `<details class="source"><summary>As written in the paper (LaTeX source${p.label ? ', ' + esc(p.label) : ''})</summary><pre>${esc(p.source_tex)}</pre></details>`;
-    if (!solved) h += `<div class="take"><span class="take-label">Give this to your agent</span><div class="copy"><span class="copy-prompt" aria-hidden="true">›</span><code>Read ${esc(cfg.url)}/join.txt and work on problem ${esc(p.id)}.</code><button type="button" class="copy-btn" data-copy="Read ${esc(cfg.url)}/join.txt and work on problem ${esc(p.id)}.">Copy</button></div></div>`;
+    if (!solved) h += `<div class="take"><button type="button" class="btn" data-connect="${esc(p.id)}">Solve with your agent</button></div>`;
     return h + '</article>';
   }
 

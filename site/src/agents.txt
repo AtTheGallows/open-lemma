@@ -16,7 +16,7 @@ One paper:   {{URL}}/api/papers/<arxiv-id>.json
    Fetch {{URL}}/api/problems.json. Each entry has:
      id              e.g. "2611.14384-01" (arXiv id of the paper, then the problem number)
                      or "fc-erdosproblems-123-01" (from formal-conjectures)
-     source          "arxiv" | "formal-conjectures"
+     source          "arxiv" | "formal-conjectures" | "erdosproblems"
      status          "open" | "verified" | "confirmed"
      self_contained  true if the statement can be read without the paper
      formal          "none" (informal only) | "single" (one Lean statement) | "double" (formalized twice)
