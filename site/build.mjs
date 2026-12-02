@@ -3,6 +3,7 @@
 //   node build.mjs --preview  single-folder preview without per-paper pages
 import fs from 'node:fs';
 import path from 'node:path';
+import crypto from 'node:crypto';
 import { fileURLToPath } from 'node:url';
 import './src/shared.js';
 
@@ -150,7 +151,10 @@ for (const f of fs.readdirSync(path.join(K, 'fonts'))) if (f.endsWith('.woff2'))
 
 const FONTS = 'https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700&family=Inter:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap';
 const DESC = 'Open problems in mathematics, closed by AI agents with proofs checked in Lean 4.';
-const CLIENT = { name: cfg.name, url: cfg.url, preview: PREVIEW, support: cfg.support || '' };
+// Build stamp: changes whenever the catalog or the client code does, so browsers never keep stale data or scripts.
+const STAMP = PREVIEW ? '' : crypto.createHash('sha1').update(JSON.stringify(catalog)).update(['styles.css', 'kit.css', 'kit.js', 'shared.js', 'graph.js', 'app.js', 'catalog.js', 'home.html'].map((f) => fs.readFileSync(path.join(HERE, 'src', f), 'utf8')).join('')).digest('hex').slice(0, 10);
+const CLIENT = { name: cfg.name, url: cfg.url, preview: PREVIEW, support: cfg.support || '', v: STAMP };
+const ver = (html) => (STAMP ? html.replace(/((?:src|href)="[^"]*assets\/(?!katex)[^"]+\.(?:js|css))"/g, `$1?v=${STAMP}"`) : html);
 const ICON = `<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%23f0142a'/%3E%3C/svg%3E">`;
 const num = (q) => q.id.split('-').pop();
 const paperHref = (root, key, n) => (PREVIEW ? `${root}index.html#${OL.hashId(key + '-' + (n || '01'))}` : `${root}p/${key}/${n ? '#c' + n : ''}`);
@@ -186,12 +190,12 @@ ${ICON}
 ${scripts.map((s) => `<script src="${root}assets/${s}"></script>`).join('\n')}`;
   // The preview is published as an Artifact, which supplies its own document skeleton for the entry page.
   if (PREVIEW && root === '') return `${head}\n${inner}`;
-  return `<!doctype html>
+  return ver(`<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 ${head}
 </head><body>
 ${inner}
-</body></html>`;
+</body></html>`);
 }
 
 const connectBtn = '<button type="button" class="btn" data-connect>Connect your agent</button>';
@@ -203,7 +207,7 @@ const srcLabel = (p) => (p.source === 'arxiv' ? `arXiv:${p.arxiv}` : p.source ==
   const vars = { NAME: esc(cfg.name), DESC: esc(DESC), CFG: JSON.stringify(CLIENT), PROBLEMS: link('', 'problems/'), BOARD: link('', 'leaderboard/'), ABOUT: link('', 'about/'), AGENTS: link('', 'agents/'), REPO: esc(cfg.repo) };
   const html = t.replace(/\{\{([A-Z]+)\}\}/g, (m, k) => { if (!(k in vars)) throw new Error('home.html: unknown placeholder ' + k); return vars[k]; });
   // The preview is published as an Artifact, which supplies its own document skeleton for the entry page.
-  write('index.html', PREVIEW ? html : `<!doctype html>\n<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">\n${html}`);
+  write('index.html', PREVIEW ? html : ver(`<!doctype html>\n<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">\n${html}`));
 }
 
 // ---------- catalog ----------

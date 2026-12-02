@@ -33,12 +33,12 @@
     list.innerHTML = hits.slice(0, shown).map(function (p) {
       const sub = cat.subs[p.s];
       return '<li><a href="' + href(p, p.p[0][0]) + '"' + (p.f === 2 ? ' data-open="' + p._i + '"' : '') + '><span class="r-title">' + OL.esc(p.t) + '</span><span class="r-meta">' + (p.au ? OL.esc(p.au) + ', ' : '') + OL.esc(cat.areas[sub.a].n) + ' / ' + OL.esc(sub.n) + (p.f ? '' : ', ' + p.d) + '</span></a><span class="chips">' +
-        p.p.map(function (x) { return '<a class="chip' + (x[1] ? ' is-ok' : '') + '" href="' + href(p, x[0]) + '"' + (p.f === 2 ? ' data-open="' + p._i + '" data-j="' + (+x[0] - 1) + '"' : '') + ' title="' + OL.esc(x[3] || 'Conjecture ' + (+x[0])) + (x[1] ? ', settled in Lean' : '') + '">' + (p.f ? '#' + (+x[0]) : p.k + '-' + x[0]) + '</a>'; }).join('') + '</span></li>';
+        p.p.map(function (x, j) { return '<a class="chip' + (x[1] ? ' is-ok' : '') + '" href="' + href(p, x[0]) + '"' + (p.f === 2 ? ' data-open="' + p._i + '" data-j="' + j + '"' : '') + ' title="' + OL.esc(x[3] || 'Conjecture ' + (+x[0])) + (x[1] ? ', settled in Lean' : '') + '">' + (p.f ? '#' + (+x[0]) : p.k + '-' + x[0]) + '</a>'; }).join('') + '</span></li>';
     }).join('') || '<li>No problems match. Clear a filter or try a shorter search.</li>';
     more.hidden = shown >= hits.length;
     if (window.renderMathInElement) list.querySelectorAll('.r-title').forEach(function (el) { window.renderMathInElement(el, { delimiters: [{ left: '$', right: '$', display: false }], throwOnError: false }); });
   }
-  fetch(root + 'data/catalog.json').then(function (r) { return r.json(); }).then(function (c) {
+  fetch(root + 'data/catalog.json' + (cfg.v ? '?v=' + cfg.v : '')).then(function (r) { return r.json(); }).then(function (c) {
     cat = c; c.papers.forEach(function (p, i) { p._i = i; });
     list.addEventListener('click', function (e) { const a = e.target.closest('[data-open]'); if (a && window.PK) { e.preventDefault(); PK.open(+a.dataset.open, +(a.dataset.j || 0)); } });
     const m = /[?&]area=(\d+)/.exec(location.search); if (m) $('f-area').value = m[1];

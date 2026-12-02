@@ -77,8 +77,8 @@ def problem(pid, statement, attribution=None, label=None, source_tex=None, well_
 
 def main(path):
     have = set()
-    for d, _, fs in os.walk(os.path.join(ROOT, "catalog", "papers")):
-        have.update(f[:-5] for f in fs if f.endswith(".json"))
+    for d, _, fs in os.walk(os.path.join(ROOT, "catalog", "papers")):  # papers written by an earlier run of this script are rebuilt
+        have.update(f[:-5] for f in fs if f.endswith(".json") and not json.load(open(os.path.join(d, f), encoding="utf8")).get("bulk"))
     oeis, wiki, arxiv = collections.OrderedDict(), [], collections.OrderedDict()
     for line in open(path, encoding="utf8"):
         if not line.strip(): continue
@@ -97,7 +97,7 @@ def main(path):
             if not who:
                 m2 = re.search(r"_([A-Z][^_]{2,50})_", text); who = m2.group(1).strip() if m2 else None
             text = re.sub(r"_([A-Z][^_]{2,50})_", r"\1", text)
-            p["problems"].append(problem(f"oeis-{a}-{len(p['problems']) + 1:02d}", f"**{a}.** {name}\n\n{text}", attribution=who, source_tex=raw))
+            p["problems"].append(problem(f"oeis-{a}-{e['id'].rsplit('-', 1)[1]}", f"**{a}.** {name}\n\n{text}", attribution=who, source_tex=raw))
         elif src == "wikipedia":
             cat = s["categoria"]
             if cat in WP_SKIP: continue
@@ -114,11 +114,11 @@ def main(path):
             p = arxiv.get(a)
             if p is None:
                 cat = s["categoria"]; area, sub = ARXIV_CAT.get(cat, ("Number Theory", "Other Number Theory"))
-                p = arxiv[a] = {"arxiv": a, "version": s.get("version") or "", "title": s["titulo"], "authors": s["autores"], "date": s["fecha"], "category": cat,
+                p = arxiv[a] = {"arxiv": a, "bulk": True, "version": s.get("version") or "", "title": s["titulo"], "authors": s["autores"], "date": s["fecha"], "category": cat,
                                 "area": area, "abstract": "", "subarea": sub, "problems": []}
             label = s.get("etiqueta") or None
             text = re.sub(r"\\label\{[^}]*\}\s*", "", raw).strip()
-            p["problems"].append(problem(f"{a}-{len(p['problems']) + 1:02d}", text, label=label, source_tex=raw))
+            p["problems"].append(problem(f"{a}-{e['id'].rsplit('-', 1)[1]}", text, label=label, source_tex=raw))
 
     def dump(rel, rows, notice):
         d = os.path.join(ROOT, "catalog", rel); os.makedirs(d, exist_ok=True)

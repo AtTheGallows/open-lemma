@@ -2,7 +2,7 @@
    every open problem a point of light. Plain WebGL, no dependencies. */
 (function () {
   const OL = window.OL, root = window.OL_ROOT || '';
-  OL.data = fetch(root + 'data/catalog.json').then(function (r) { return r.json(); });
+  OL.data = fetch(root + 'data/catalog.json' + ((window.OL_CFG || {}).v ? '?v=' + window.OL_CFG.v : '')).then(function (r) { return r.json(); });
   const cv = document.getElementById('graph');
   if (!cv) return;
   const hero = cv.parentNode, tip = document.getElementById('tip'), hint = document.getElementById('hint');
