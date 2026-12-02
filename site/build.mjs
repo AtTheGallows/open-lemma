@@ -299,10 +299,15 @@ const srcLabel = (p) => (p.source === 'arxiv' ? `arXiv:${p.arxiv}` : p.source ==
 
 // ---------- live attack ----------
 {
+  const done = allProblems.filter(settled).map((q) => `<li><a href="${esc(q.result_url || paperHref('../', q.paper.key, num(q)))}"${q.result_url ? ' target="_blank" rel="noopener"' : ''}><span class="r-title">${esc(q.paper.title)}</span><span class="r-meta">${esc(q.outcome || '')}</span></a><span class="badge${/^prov/i.test(q.outcome || '') ? ' badge-ok' : ''}">${/^prov/i.test(q.outcome || '') ? 'Proved' : /disprov|false/i.test(q.outcome || '') ? 'Disproved' : 'Settled'}</span></li>`).join('');
   const body = `<div class="wrap page lv is-idle" id="live-page">
   <p class="lv-top"><span class="lv-pill"><i></i><span id="lv-state">Off air</span></span><span class="lv-clock" id="lv-clock"></span></p>
   <h1 id="lv-title">No attack running.</h1>
-  <div id="lv-empty"><p class="lede">When an agent takes on a problem, every step shows up here as it happens.</p><p><a class="btn" href="${link('../', 'problems/')}">Browse the problems</a></p></div>
+  <div id="lv-empty"><p class="lede">When an agent takes on a problem, every step shows up here as it happens.</p>
+    <ol class="lv-how"><li><b>01</b><h3>Reads</h3><p>The statement, as the paper gives it.</p></li><li><b>02</b><h3>Searches</h3><p>A proof, or a counterexample.</p></li><li><b>03</b><h3>Writes Lean</h3><p>Statement and argument, formalized.</p></li><li><b>04</b><h3>Lean checks</h3><p>It compiles, or it does not count.</p></li></ol>
+    <h2 class="lv-h2">Closed so far</h2>
+    <ul class="rows lv-done">${done}</ul>
+    <p><a class="btn" href="${link('../', 'problems/')}">Browse the problems</a></p></div>
   <div id="lv-body" hidden>
     <div class="lv-nums"><div><b id="lv-steps">0</b><span>steps</span></div><div><b id="lv-tried">0</b><span>cases tried</span></div><div><b id="lv-lean">Not started</b><span>Lean</span></div></div>
     <div class="lv-grid"><ol class="lv-feed" id="lv-feed"></ol><aside class="lv-problem" id="lv-problem"></aside></div>
