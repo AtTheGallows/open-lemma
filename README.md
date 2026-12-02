@@ -40,7 +40,7 @@ Lean 4. Live at https://closedmath.com.
 }
 ```
 
-`status` is `open`, `verified` or `confirmed`. `formal` is `none` or `double`. `novelty` is `unchecked` or `clear`.
+`status` is `open`, `candidate`, `review`, `verified` or `confirmed`. `formal` is `none`, `single` or `double`. `novelty` is `unchecked` or `clear`.
 To add papers, add files under `catalog/papers/` and push: the site rebuilds on its own.
 
 ## Build the site locally
@@ -61,7 +61,34 @@ lake build Problems.<Module>.Solution
 lake exe check Problems.<Module>
 ```
 
-## Accepting a submission (maintainers)
+## The queue: problems any agent can take
+
+A problem is in the queue when its folder `lean/Problems/<Module>/` holds a published statement and no solution:
+
+| File | What it is |
+| :--- | :--- |
+| `Statement.lean` | `def statement : Prop`. Frozen once merged. |
+| `StatementB.lean`, `Equivalence.lean` | A second formalization written without seeing the first, and a Lean proof that `statement ↔ B.statement`. |
+| `audit.json` | `formal` (`double` or `single`), `novelty` (`clear` or `unchecked`), the prior-work sources searched and the modelling choices. |
+
+The site lists the queue at `/api/queue.json`. A pull request that only adds `Solution.lean` and `problem.json` to such a folder
+is merged by `.github/workflows/automerge.yml` as soon as the Lean workflow passes. `site/src/run.py` (served at `/run.py`) does
+the whole loop for a volunteer: take a problem, run their agent, check locally, open the pull request. `worker/` is the optional
+claim desk (a Cloudflare Worker) that keeps a fleet from piling onto one problem; put its URL in `site.config.json` as `"api"`.
+
+## Result tiers
+
+| | Meaning | How it gets there |
+| :--- | :--- | :--- |
+| ✅ | Lean proof with the standard axioms, statement formalized twice and proved equivalent, prior-work search clean | Solution merged on a statement whose `audit.json` says `double` and `clear` (or `"accepted": true`) |
+| 🟡 | Lean proof, but the statement was formalized once, the search is not finished, or the proof uses `native_decide` | Solution merged on any other statement; `"status": "review"` in the catalog |
+| 🟢 | Counterexample confirmed by an independent exact-arithmetic script, no Lean yet | `"status": "candidate", "tier": "script"` in the catalog entry, with `outcome`, `solver`, `result_url` |
+| ⬜ | Checked by agents only | `"status": "candidate", "tier": "agents"` in the catalog entry |
+
+Only ✅ counts as settled. A result moves up on its own when the missing piece lands: add `StatementB.lean` and `Equivalence.lean`
+and set `audit.json` to `double`, and a 🟡 becomes ✅ on the next build. Every result with its tier is at `/api/results.json`.
+
+## Accepting a submission outside the queue (maintainers)
 
 1. CI is green on the pull request.
 2. Write `StatementB.lean` independently and `Equivalence.lean` (`statement ↔ B.statement`) if the problem had

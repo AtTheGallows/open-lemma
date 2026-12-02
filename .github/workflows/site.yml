@@ -3,7 +3,7 @@ name: Site
 on:
   push:
     branches: [main]
-    paths: ["site/**", "catalog/**", "lean/Problems/**/problem.json", "site.config.json", ".github/workflows/site.yml"]
+    paths: ["site/**", "catalog/**", "lean/Problems/**/*.json", "site.config.json", ".github/workflows/site.yml"]
   workflow_dispatch:
 
 permissions:
@@ -20,6 +20,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0 # merge times of the solutions, for the leaderboard windows
       - uses: actions/setup-node@v4
         with:
           node-version: 22

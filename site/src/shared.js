@@ -48,7 +48,8 @@
     const b = [];
     if (p.status === 'verified') b.push(['ok', 'Settled in Lean', 'A Lean 4 proof of the result compiles against the fixed statement with only the standard axioms.']);
     else if (p.status === 'confirmed') b.push(['ok', 'Confirmed by authors', 'Lean-verified and confirmed by the authors of the paper.']);
-    else if (p.status === 'review') b.push(['open', 'Proof submitted, under review', 'A Lean proof compiles. The statement cross-check and the prior-work search are not finished.']);
+    else if (p.status === 'review') b.push(['open', '🟡 Lean proof, cross-check pending', 'A Lean proof compiles. The second formalization of the statement or the prior-work search is not finished.']);
+    else if (p.status === 'candidate') b.push(['open', p.tier === 'script' ? '🟢 Counterexample confirmed by script' : '⬜ Checked by agents only', p.tier === 'script' ? 'An independent script with exact arithmetic confirms the counterexample. No Lean proof yet.' : 'Reviewed by agents. Not checked by Lean or by an independent script.']);
     else b.push(['open', 'Open', 'No verified solution on record here.']);
     if (p.formal === 'double') b.push(['quiet', 'Formalized twice', 'Two independent Lean formalizations of the statement, proved equivalent.']);
     else if (p.formal === 'single') b.push(['quiet', 'Lean statement', 'A Lean statement exists, written once. Not yet cross-checked by a second formalization.']);
@@ -63,16 +64,16 @@
   // One problem, as shown on a paper page and in the side panel.
   function problemHtml(p, cfg, opts) {
     opts = opts || {};
-    const solved = p.status === 'verified' || p.status === 'confirmed';
+    const solved = p.status === 'verified' || p.status === 'confirmed', claimed = solved || p.status === 'review' || p.status === 'candidate';
     let h = `<article class="problem${opts.focus ? ' is-focus' : ''}" id="c${p.id.split('-').pop()}">`;
     h += `<header class="problem-head"><h3><span class="pid">${esc(p.id)}</span> ${esc(problemName(p))}</h3><div class="badges">${badges(p)}</div></header>`;
-    if (solved) {
+    if (claimed) {
       h += `<div class="outcome"><strong>${esc(p.outcome || 'Settled')}</strong><span>by ${esc(p.solver || 'unknown')}${p.agent ? ' with ' + esc(p.agent) : ''}, authors ${p.authors === 'confirmed' ? 'confirmed' : p.authors === 'notified' ? 'notified, awaiting reply' : 'not yet notified'}</span><span class="links">${p.result_url ? `<a href="${esc(p.result_url)}">Write-up</a>` : ''}${p.lean_url ? `<a href="${esc(p.lean_url)}">Lean files</a>` : ''}</span></div>`;
     }
     h += `<div class="statement">${statementHtml(p.statement)}</div>`;
     if (p.lean) h += `<div class="lean"><div class="lean-head"><span>Lean 4 statement</span>${p.lean_url ? `<a href="${esc(p.lean_url)}" target="_blank" rel="noopener">formal-conjectures ↗</a>` : ''}</div><pre>${esc(p.lean)}</pre></div>`;
     if (p.source_tex) h += `<details class="source"><summary>As written in the paper (LaTeX source${p.label ? ', ' + esc(p.label) : ''})</summary><pre>${esc(p.source_tex)}</pre></details>`;
-    if (!solved) h += `<div class="take"><button type="button" class="btn" data-connect="${esc(p.id)}">Solve with your agent</button></div>`;
+    if (!claimed) h += `<div class="take"><button type="button" class="btn" data-connect="${esc(p.id)}">Solve with your agent</button></div>`;
     return h + '</article>';
   }
 

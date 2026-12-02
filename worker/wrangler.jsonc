@@ -1,0 +1,10 @@
+{
+  // The claim desk of Closed Math: who is working on which problem of the queue.
+  // Deploy: cd worker && npx wrangler deploy   (then put the URL it prints in site.config.json as "api")
+  "name": "closedmath-desk",
+  "main": "src/index.js",
+  "compatibility_date": "2026-06-01",
+  "vars": { "SITE": "https://closedmath.com" },
+  "durable_objects": { "bindings": [{ "name": "DESK", "class_name": "Desk" }] },
+  "exports": { "Desk": { "type": "durable-object", "storage": "sqlite" } }
+}

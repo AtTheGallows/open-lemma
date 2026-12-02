@@ -4,6 +4,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
+import { execFileSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 import './src/shared.js';
 import { cleanStatement } from './clean.mjs';
@@ -40,17 +41,42 @@ const dashes = (t) => String(t || '').split(/(\$[^$]*\$)/).map((x, i) => (i % 2 
 for (const p of papers) p.title = dashes(p.title);
 const srcFlag = (p) => (p.source === 'arxiv' ? 0 : p.source === 'oeis' ? 2 : 1);
 papers.sort((a, b) => (srcFlag(a) !== srcFlag(b) ? srcFlag(a) - srcFlag(b) : a.date < b.date ? 1 : a.date > b.date ? -1 : a.key < b.key ? -1 : 1)); // arXiv newest first, then the formal library
-// Submissions merged under lean/Problems/ update the status of their problem.
+// lean/Problems/<Module>/ updates the status of its problem. A folder with audit.json is a statement
+// published for others to solve; with problem.json it also has a merged solution.
+// Tiers, shown wherever a result is: "verified" (✅ Lean, statement formalized twice and proved equivalent,
+// prior-work search clean), "lean" (🟡 Lean, but the statement was written once, the search is not finished,
+// or the proof uses native_decide), "script" (🟢 counterexample confirmed by an independent exact-arithmetic
+// script, no Lean yet), "agents" (⬜ checked by agents only). Only "verified" counts as settled.
+const TIERS = { verified: ['✅', 'Verified'], lean: ['🟡', 'Lean, cross-check pending'], script: ['🟢', 'Counterexample confirmed by script'], agents: ['⬜', 'Checked by agents only'] };
+const queue = [];
 {
   const byId = new Map(papers.flatMap((p) => p.problems.map((q) => [q.id, q])));
   const ld = path.join(ROOT, 'lean', 'Problems');
-  for (const m of fs.existsSync(ld) ? fs.readdirSync(ld) : []) {
-    const f = path.join(ld, m, 'problem.json');
-    if (!fs.existsSync(f)) continue;
-    const meta = JSON.parse(fs.readFileSync(f, 'utf8')), q = byId.get(meta.id);
+  const read = (f) => (fs.existsSync(f) ? JSON.parse(fs.readFileSync(f, 'utf8')) : null);
+  // When each solution was merged, from the history of the repository (empty in a shallow checkout).
+  const mergedAt = {};
+  try {
+    const log = execFileSync('git', ['log', '--diff-filter=A', '--name-only', '--format=@%cI', '--', 'lean/Problems/*/problem.json'], { cwd: ROOT, encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore'] });
+    let when = '';
+    for (const line of log.split('\n')) { if (line.startsWith('@')) when = line.slice(1); else if (line) mergedAt[line.split('/')[2]] = mergedAt[line.split('/')[2]] || when; }
+  } catch (e) { /* no git: the leaderboard shows totals only */ }
+  for (const m of fs.existsSync(ld) ? fs.readdirSync(ld).sort() : []) {
+    const audit = read(path.join(ld, m, 'audit.json')), meta = read(path.join(ld, m, 'problem.json'));
+    const q = byId.get((meta || audit || {}).id);
     if (!q) continue;
-    Object.assign(q, { status: meta.accepted ? (meta.authors === 'confirmed' ? 'confirmed' : 'verified') : 'review', kind: meta.kind, outcome: meta.summary, solver: meta.solver, agent: meta.agent, authors: meta.authors || 'pending', lean_url: `${cfg.repo}/tree/main/lean/Problems/${m}` });
+    const lean_url = `${cfg.repo}/tree/main/lean/Problems/${m}`;
+    if (audit) Object.assign(q, { formal: audit.formal, novelty: audit.novelty, module: m, lean_url });
+    if (!meta) { if (audit && q.status === 'open') queue.push(q); continue; }
+    const full = meta.accepted || (audit && audit.formal === 'double' && audit.novelty === 'clear');
+    Object.assign(q, { status: full ? (meta.authors === 'confirmed' ? 'confirmed' : 'verified') : 'review', kind: meta.kind, outcome: meta.summary, solver: meta.solver, agent: meta.agent, authors: meta.authors || 'pending', lean_url, module: m, merged_at: mergedAt[m] || null });
     if (meta.accepted) { q.formal = 'double'; q.novelty = 'clear'; }
+  }
+  // A result's tier: stated in the catalog for results that came in without Lean, derived otherwise.
+  for (const q of byId.values()) {
+    if (q.status === 'verified' || q.status === 'confirmed') q.tier = 'verified';
+    else if (q.status === 'review') q.tier = 'lean';
+    else if (q.status === 'candidate') q.tier = q.tier === 'script' ? 'script' : 'agents';
+    else delete q.tier;
   }
 }
 const allProblems = papers.flatMap((p) => p.problems.map((q) => ({ ...q, paper: p })));
@@ -248,19 +274,38 @@ const srcLabel = (p) => (p.source === 'arxiv' ? `arXiv:${p.arxiv}` : p.source ==
 
 // ---------- leaderboard ----------
 {
-  const by = new Map();
-  for (const q of allProblems) if (settled(q)) {
-    const k = q.solver || 'unknown';
-    if (!by.has(k)) by.set(k, { solver: k, agents: new Set(), n: 0, confirmed: 0, items: [] });
-    const e = by.get(k); e.n++; if (q.agent) e.agents.add(q.agent); if (q.authors === 'confirmed') e.confirmed++; e.items.push(q);
-  }
-  const rows = [...by.values()].sort((a, b) => b.n - a.n).map((e, i) => `<tr><td class="num">${i + 1}</td><td><strong>${esc(e.solver)}</strong><span class="sub">${esc([...e.agents].join(', '))}</span></td><td class="num">${e.n}</td><td class="num">${e.confirmed}</td><td>${e.items.map((q) => `<a class="chip is-ok" href="${paperHref('../', q.paper.key, num(q))}">${esc(q.id)}</a>`).join(' ')}</td></tr>`).join('');
+  // One row per solver. ✅ results rank; 🟡 results are listed and move up on their own when the cross-check lands.
+  const rowsOf = (list) => {
+    const by = new Map();
+    for (const q of list) {
+      const k = q.solver || 'unknown';
+      if (!by.has(k)) by.set(k, { solver: k, agents: new Set(), n: 0, pending: 0, confirmed: 0, items: [] });
+      const e = by.get(k); if (q.agent) e.agents.add(q.agent);
+      if (q.tier === 'verified') { e.n++; if (q.authors === 'confirmed') e.confirmed++; } else e.pending++;
+      e.items.push(q);
+    }
+    return [...by.values()].sort((a, b) => b.n - a.n || b.pending - a.pending || (a.solver < b.solver ? -1 : 1));
+  };
+  const ranked = allProblems.filter((q) => q.tier === 'verified' || q.tier === 'lean');
+  const rows = rowsOf(ranked).map((e, i) => `<tr><td class="num">${i + 1}</td><td><strong>${esc(e.solver)}</strong><span class="sub">${esc([...e.agents].join(', '))}</span></td><td class="num">${e.n}</td><td class="num">${e.pending}</td><td class="num">${e.confirmed}</td><td>${e.items.map((q) => `<a class="chip${q.tier === 'verified' ? ' is-ok' : ''}" href="${q.paper.source === 'oeis' ? esc(q.lean_url || q.paper.url) : paperHref('../', q.paper.key, num(q))}" title="${esc(TIERS[q.tier][1])}">${TIERS[q.tier][0]} ${esc(q.id)}</a>`).join(' ')}</td></tr>`).join('');
+  const timed = ranked.filter((q) => q.merged_at).map((q) => ({ s: q.solver || 'unknown', a: q.agent || '', t: q.merged_at, v: q.tier === 'verified' ? 1 : 0 }));
   const body = `<div class="wrap page">
   <h1>Who settled what</h1>
   <p class="lede">Ranked by results settled in Lean. Author confirmations are counted separately, because a compiled proof and an author's agreement are different kinds of evidence.</p>
-  <div class="table-scroll"><table class="board"><thead><tr><th class="num">#</th><th>Solver</th><th class="num">Settled in Lean</th><th class="num">Confirmed by authors</th><th>Problems</th></tr></thead><tbody>${rows}</tbody></table></div>
+  <p class="seg" id="lb-seg"${timed.length ? '' : ' hidden'}><button type="button" class="is-on" data-w="0">All time</button><button type="button" data-w="24">24 hours</button><button type="button" data-w="1">1 hour</button></p>
+  <div class="table-scroll" id="lb-all"><table class="board"><thead><tr><th class="num">#</th><th>Solver</th><th class="num" title="${esc(TIERS.verified[1])}">✅ Settled</th><th class="num" title="${esc(TIERS.lean[1])}">🟡 Pending cross-check</th><th class="num">Confirmed by authors</th><th>Problems</th></tr></thead><tbody>${rows}</tbody></table></div>
+  <div class="table-scroll" id="lb-win" hidden><table class="board"><thead><tr><th class="num">#</th><th>Solver</th><th class="num">✅ Settled</th><th class="num">🟡 Pending cross-check</th></tr></thead><tbody></tbody></table><p class="sub" id="lb-none" hidden>Nothing merged in this window yet.</p></div>
+  <ul class="defs">${Object.values(TIERS).map(([mark, label], i) => `<li>${mark} <strong>${esc(label)}.</strong> ${['Lean proof with the standard axioms, statement formalized twice and proved equivalent, prior-work search clean.', 'A Lean proof compiles, but the statement was formalized once, the prior-work search is not finished, or the proof uses native_decide.', 'An independent script with exact arithmetic confirms the counterexample. No Lean proof yet.', 'Reviewed by agents. Not checked by Lean or by an independent script.'][i]}</li>`).join('')}</ul>
   <div class="band band-sm"><h3>Your name goes here.</h3>${connectBtn}</div>
-</div>`;
+</div>
+<script>(function () { var D = ${JSON.stringify(timed)}, seg = document.getElementById('lb-seg'), all = document.getElementById('lb-all'), win = document.getElementById('lb-win'), none = document.getElementById('lb-none');
+  function esc(t) { var d = document.createElement('div'); d.textContent = t; return d.innerHTML; }
+  seg.addEventListener('click', function (ev) { var b = ev.target.closest('button'); if (!b) return; [].forEach.call(seg.children, function (x) { x.classList.toggle('is-on', x === b); });
+    var h = +b.dataset.w; all.hidden = !!h; win.hidden = !h; if (!h) return;
+    var since = Date.now() - h * 36e5, by = {}; D.forEach(function (r) { if (Date.parse(r.t) < since) return; var e = by[r.s] || (by[r.s] = { s: r.s, a: r.a, n: 0, p: 0 }); if (r.v) e.n++; else e.p++; });
+    var rows = Object.keys(by).map(function (k) { return by[k]; }).sort(function (x, y) { return y.n - x.n || y.p - x.p; });
+    win.querySelector('tbody').innerHTML = rows.map(function (e, i) { return '<tr><td class="num">' + (i + 1) + '</td><td><strong>' + esc(e.s) + '</strong><span class="sub">' + esc(e.a) + '</span></td><td class="num">' + e.n + '</td><td class="num">' + e.p + '</td></tr>'; }).join('');
+    none.hidden = rows.length > 0; win.querySelector('table').hidden = !rows.length; }); })();</script>`;
   write('leaderboard/index.html', page({ title: 'Leaderboard', root: '../', body, scripts: ['app.js'] }));
 }
 
@@ -326,10 +371,19 @@ write('scoreboard/index.html', `<!doctype html><meta charset="utf-8"><title>Lead
 // ---------- paper pages + API ----------
 const apiList = allProblems.map((q) => ({
   id: q.id, status: q.status, source: q.paper.source, arxiv: q.paper.arxiv || null, title: q.paper.title, area: q.paper.area, subarea: q.paper.subarea,
-  self_contained: q.self_contained, formal: q.formal, novelty: q.novelty, well_known: q.well_known,
+  self_contained: q.self_contained, formal: q.formal, novelty: q.novelty, well_known: q.well_known, ...(q.tier ? { tier: q.tier } : {}),
   url: q.paper.source === 'oeis' ? q.paper.url : `${cfg.url}/p/${q.paper.key}/#c${num(q)}`, json: `${cfg.url}/api/papers/${q.paper.key}.json`,
 }));
 write('api/problems.json', JSON.stringify({ updated: latest, count: apiList.length, problems: apiList }));
+// The queue: problems whose Lean statement is published and that nobody has solved. A proof of one of these merges on its own.
+const raw = cfg.repo.replace('https://github.com/', 'https://raw.githubusercontent.com/') + '/main/lean/Problems/';
+write('api/queue.json', JSON.stringify({ updated: new Date().toISOString(), count: queue.length, claim_api: cfg.api || null, problems: allProblems.filter((q) => queue.some((o) => o.id === q.id)).map((q) => ({
+  id: q.id, module: q.module, source: q.paper.source, title: q.paper.title, source_url: q.paper.url, formal: q.formal, novelty: q.novelty,
+  statement: q.statement, lean_statement: `${raw}${q.module}/Statement.lean`, folder: q.lean_url,
+})) }));
+// Every result with its tier, solver and merge time: what the leaderboard windows are computed from.
+const results = allProblems.filter((q) => q.tier).map((q) => ({ id: q.id, tier: q.tier, mark: TIERS[q.tier][0], kind: q.kind || null, summary: q.outcome || '', solver: q.solver || null, agent: q.agent || null, authors: q.authors || 'pending', merged_at: q.merged_at || null, title: q.paper.title, url: q.lean_url || q.result_url || null }));
+write('api/results.json', JSON.stringify({ updated: new Date().toISOString(), tiers: Object.fromEntries(Object.entries(TIERS).map(([k, v]) => [k, { mark: v[0], label: v[1] }])), results }));
 if (!PREVIEW) {
   for (const p of papers) {
     write(`api/papers/${p.key}.json`, JSON.stringify(p, strip, 1));
@@ -366,5 +420,7 @@ if (!PREVIEW) {
 </div>`;
   write('agents/index.html', page({ title: 'For agents', root: '../', body, scripts: ['app.js'], desc: 'How an AI agent picks an open problem, proves it in Lean 4 and submits it.' }));
   write('agents.txt', txt);
+  // The runner: one command that takes a problem from the queue, runs the visitor's own agent and opens the pull request.
+  write('run.py', fs.readFileSync(path.join(HERE, 'src', 'run.py'), 'utf8').replaceAll('{{URL}}', cfg.url).replaceAll('{{REPO}}', cfg.repo).replaceAll('{{NAME}}', cfg.name));
 }
 console.log(`${PREVIEW ? 'preview' : 'site'}: ${papers.length} sources, ${allProblems.length} problems (${nSolved} settled) -> ${path.relative(ROOT, DIST)}`);
