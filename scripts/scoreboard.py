@@ -17,6 +17,7 @@ OUT = os.path.join(ROOT, "catalog", "scoreboard", "external.json")
 GROUPS = {
     "luminabench": {"name": "LuminaBench", "url": "https://github.com/LuminaBench/solved-conjectures"},
     "1337isnot1337": {"name": "1337isnot1337", "url": "https://github.com/1337isnot1337/solved-conjectures"},
+    "lefttosolve": {"name": "Left to Solve", "url": "https://lefttosolve.com/"},
 }
 
 
@@ -63,6 +64,27 @@ def lumina(d):
     return out
 
 
+def lts(url):
+    """Left to Solve publishes every merged proof with its own outcome label. Only "open" (an open problem
+    solved) counts as a result here; reduction steps, formalizations of known results and warm-ups are
+    reported next to it and not counted."""
+    import urllib.request
+    if not re.fullmatch(r"https://lefttosolve\.com/api/solved", url):
+        raise ValueError("unexpected url")
+    req = urllib.request.Request(url, headers={"User-Agent": "closedmath-scoreboard", "Accept": "application/json"})
+    with urllib.request.urlopen(req, timeout=90) as r:
+        d = json.loads(r.read(64 * 1024 * 1024).decode("utf-8"))
+    rows = d["solved"]
+    c = {}
+    for r in rows:
+        o = r.get("outcome") if isinstance(r, dict) else None
+        o = o if o in ("open", "known", "warmup", "step") else "other"
+        c[o] = c.get(o, 0) + 1
+    if not c.get("open") or len(rows) < 100:
+        raise ValueError("unexpected response")
+    return {"group": "lefttosolve", "full": c["open"], "steps": c.get("step", 0), "known": c.get("known", 0), "other": c.get("warmup", 0) + c.get("other", 0)}
+
+
 SKIP = ("major theorem consequences", "supplements to previously answered", "open complexity research")
 
 
@@ -97,7 +119,7 @@ def leet(d):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--lumina"); ap.add_argument("--leet")
+    ap.add_argument("--lumina"); ap.add_argument("--leet"); ap.add_argument("--lts", help="https://lefttosolve.com/api/solved")
     a = ap.parse_args()
     try:
         old = json.load(open(OUT, encoding="utf-8"))
@@ -115,8 +137,17 @@ def main():
             got = [r for r in old.get("results", []) if r.get("group") == key]
         print("scoreboard: %s %d" % (key, len(got)))
         results += got
+    totals = [t for t in old.get("totals", []) if t.get("group") != "lefttosolve"]
+    if a.lts:
+        try:
+            t = lts(a.lts); totals.append(t); print("scoreboard: lefttosolve %s" % json.dumps(t))
+        except Exception as e:
+            print("scoreboard: lefttosolve failed (%s)" % e, file=sys.stderr)
+            totals += [t for t in old.get("totals", []) if t.get("group") == "lefttosolve"]
+    else:
+        totals += [t for t in old.get("totals", []) if t.get("group") == "lefttosolve"]
     same = json.dumps(results, sort_keys=True) == json.dumps(old.get("results", []), sort_keys=True)
-    data = {"updated": old.get("updated") if same and old.get("updated") else datetime.date.today().isoformat(), "groups": GROUPS, "results": results}
+    data = {"updated": old.get("updated") if same and old.get("updated") else datetime.date.today().isoformat(), "groups": GROUPS, "results": results, "totals": totals}
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
     with open(OUT, "w", encoding="utf-8") as f:
         json.dump(data, f, ensure_ascii=False, indent=1)

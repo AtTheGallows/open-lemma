@@ -36,7 +36,7 @@ jobs:
           fetch() { git clone -q --depth 1 --filter=blob:none --sparse "https://github.com/$1" "$2" && git -C "$2" sparse-checkout set --no-cone "${@:3}"; }
           fetch LuminaBench/solved-conjectures "$RUNNER_TEMP/lumina" '/solves/*/meta.json' '/solves/*/Proof.lean'
           fetch 1337isnot1337/solved-conjectures "$RUNNER_TEMP/leet" '/CONTENTS.md'
-          python3 -I scripts/scoreboard.py --lumina "$RUNNER_TEMP/lumina" --leet "$RUNNER_TEMP/leet"
+          python3 -I scripts/scoreboard.py --lumina "$RUNNER_TEMP/lumina" --leet "$RUNNER_TEMP/leet" --lts https://lefttosolve.com/api/solved
           exit 0
       - name: Build
         working-directory: site
