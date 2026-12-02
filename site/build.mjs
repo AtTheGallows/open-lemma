@@ -273,23 +273,19 @@ const srcLabel = (p) => (p.source === 'arxiv' ? `arXiv:${p.arxiv}` : p.source ==
   const all = [...ours, ...ext.results.filter((r) => groups[r.group] && /^https:\/\//.test(r.url))];
   const LEAN = { checked: ['Lean, compiled here', 'badge-ok'], full: ['Lean published', 'badge'], partial: ['Partial Lean', 'badge badge-quiet'], none: ['No Lean', 'badge badge-quiet'] };
   const stat = Object.keys(groups).map((k) => { const r = all.filter((x) => x.group === k); return { k, g: groups[k], n: r.length, lean: r.filter((x) => x.lean === 'checked' || x.lean === 'full').length, part: r.filter((x) => x.lean === 'partial').length, checked: r.filter((x) => x.lean === 'checked').length }; }).filter((x) => x.n).sort((a, b) => b.lean - a.lean || b.n - a.n);
-  // Groups that publish too many results to list one by one come as totals, as reported by their own API.
-  for (const t of ext.totals || []) if (groups[t.group] && t.full > 0) stat.push({ k: t.group, g: groups[t.group], n: t.full, lean: t.full, part: 0, checked: 0, total: t });
-  stat.sort((a, b) => b.lean - a.lean || b.n - a.n);
-  const rank = stat.map((e, i) => `<tr${e.g.ours ? ' class="is-us"' : ''}><td class="num">${i + 1}</td><td><a href="${esc(e.g.url)}"><strong>${esc(e.g.name)}</strong></a>${e.total ? `<span class="sub">Open problems only. ${fmtN(e.total.steps)} reduction steps and ${fmtN(e.total.known)} known results are not counted. Not listed below.</span>` : ''}</td><td class="num">${fmtN(e.lean)}</td><td class="num">${e.part}</td><td class="num">${e.n - e.lean - e.part}</td><td class="num">${fmtN(e.n)}</td></tr>`).join('');
+  const rank = stat.map((e, i) => `<tr${e.g.ours ? ' class="is-us"' : ''}><td class="num">${i + 1}</td><td><a href="${esc(e.g.url)}"><strong>${esc(e.g.name)}</strong></a></td><td class="num">${e.lean}</td><td class="num">${e.part}</td><td class="num">${e.n - e.lean - e.part}</td><td class="num">${e.n}</td></tr>`).join('');
   const KIND = { proved: 'Proved', disproved: 'Disproved' };
   const order = { checked: 0, full: 1, partial: 2, none: 3 };
   const items = all.slice().sort((a, b) => (b.date || '').localeCompare(a.date || '') || order[a.lean] - order[b.lean] || a.title.localeCompare(b.title)).map((r) => `<li data-g="${esc(r.group)}" data-l="${r.lean === 'checked' ? 'full' : r.lean}" data-c="${r.lean === 'checked' ? 1 : 0}"><a href="${esc(r.url)}"${/^https?:/.test(r.url) ? ' target="_blank" rel="noopener"' : ''}><span class="r-title">${esc(r.title)}</span>${r.summary ? `<span class="sb-sum">${esc(r.summary)}</span>` : ''}<span class="r-meta">${esc([groups[r.group].name, r.agent, r.authors && 'problem by ' + r.authors, r.date].filter(Boolean).join(' · '))}</span></a><span class="sb-tags">${KIND[r.kind] ? `<span class="badge${r.kind === 'proved' ? ' badge-ok' : ''} sb-kind">${KIND[r.kind]}</span>` : ''}<span class="${LEAN[r.lean][1]}">${LEAN[r.lean][0]}</span></span></li>`).join('');
-  const extra = stat.filter((e) => e.total).reduce((n, e) => n + e.n, 0);
-  const withLean = all.filter((x) => x.lean === 'checked' || x.lean === 'full').length + extra;
+  const withLean = all.filter((x) => x.lean === 'checked' || x.lean === 'full').length;
   const body = `<div class="wrap page sb">
   <h1>Conjectures closed by AI.</h1>
   <p class="lede">Results published by the groups doing mathematics with AI, in one place, with the evidence each one reports.</p>
-  <div class="lv-nums"><div><b>${fmtN(all.length + extra)}</b><span>results</span></div><div><b>${fmtN(withLean)}</b><span>with a full Lean proof</span></div><div><b>${stat.length}</b><span>groups</span></div></div>
+  <div class="lv-nums"><div><b>${all.length}</b><span>results</span></div><div><b>${withLean}</b><span>with a full Lean proof</span></div><div><b>${stat.length}</b><span>groups</span></div></div>
   <div class="table-scroll"><table class="board sb-rank"><thead><tr><th class="num">#</th><th>Group</th><th class="num">Lean</th><th class="num">Partial Lean</th><th class="num">No Lean</th><th class="num">Total</th></tr></thead><tbody>${rank}</tbody></table></div>
   <p class="sb-note">Ranked by results with a full Lean proof. Each result is listed as its group reports it and links to their repository. ${esc(cfg.name)} has compiled only its own.${ext.updated ? ' Updated ' + esc(ext.updated) + '.' : ''}</p>
   <div class="filters"><input type="search" id="sb-q" placeholder="Search results" aria-label="Search results">
-    <select id="sb-g" aria-label="Group"><option value="">All groups</option>${stat.filter((e) => !e.total).map((e) => `<option value="${esc(e.k)}">${esc(e.g.name)}</option>`).join('')}</select>
+    <select id="sb-g" aria-label="Group"><option value="">All groups</option>${stat.map((e) => `<option value="${esc(e.k)}">${esc(e.g.name)}</option>`).join('')}</select>
     <select id="sb-l" aria-label="Evidence"><option value="">Any evidence</option><option value="full">Full Lean proof</option><option value="partial">Partial Lean</option><option value="none">No Lean</option></select></div>
   <p class="count" id="sb-count">${all.length} results</p>
   <ul class="rows rows-cat sb-list" id="sb-list">${items}</ul>
