@@ -1,0 +1,28 @@
+{
+ "arxiv": "2606.30232",
+ "version": "v1",
+ "title": "Structured Solutions of Prime-Base Binomial Congruences",
+ "authors": [
+  "Gabriel Araújo Guedes",
+  "Ricardo Nunes Machado Junior"
+ ],
+ "date": "2026-06-29",
+ "category": "math.NT",
+ "area": "Number Theory",
+ "abstract": "In this paper, we study the congruence $\\binom{qn}{n} \\equiv q^n \\pmod n$ for a prime base $q$. Motivated by the OEIS sequence \\seqnum{A080469} and the conjectural existence of infinitely many ternary solutions of the form $n=3^t p$, we analyze the more general family $n=q^t p$, where $p\\neq q$ is prime. Our main result shows that, in this family, the congruence is equivalent to two independent conditions: a congruence modulo $p$ and an inequality in the sum of the digits. This reduces the search for such solutions to factoring an explicit integer and applying a base-$q$ digit-sum filter. We use this criterion to produce new large solutions for $q\\in\\{2,3,5,7,11\\}$. We also prove that square solutions $n=p^2$ are exactly governed by Wieferich primes in base $q$.",
+ "problems": [
+  {
+   "id": "2606.30232-01",
+   "label": null,
+   "attribution": null,
+   "statement": "For a prime $q$ and a positive integer $n$, consider the congruence\n$$\\binom{qn}{n} \\equiv q^n \\pmod n. \\qquad (*)$$\nConjecture (ternary case, Hasler / OEIS A080469): there are infinitely many integers $n$ of the form $n = 3^k p$, with $k \\ge 1$ an integer and $p$ a prime, satisfying $(*)$ for $q=3$.\nGeneral version: for every prime $q$, there are infinitely many integers $n = q^k p$, with $k\\ge 1$ and $p \\ne q$ prime, satisfying $(*)$.\n\nEquivalent reformulation (proved in the paper): for $t\\ge1$ and prime $p\\neq q$, $n=q^t p$ satisfies $(*)$ iff (i) $p \\mid A_t^{(q)} := \\binom{q^{t+1}}{q^t} - q^{q^t}$ and (ii) $s_q((q-1)p) \\ge (q-1)t$, where $s_q(m)$ is the base-$q$ digit sum of $m$. Since each nonzero $A_t^{(q)}$ has finitely many prime divisors, the conjecture amounts to: for infinitely many $t$, some prime divisor $p\\ne q$ of $A_t^{(q)}$ satisfies $s_q((q-1)p)\\ge (q-1)t$.\n\nAmbiguity: the source says \"more generally ... where $p\\neq q$ are prime numbers\" without quantifying $q$. The most natural reading is \"for every prime $q$\", but it could also mean only that some prime $q$ works. (For $q=3$, the ternary case is a special case of the general one.)",
+   "source_tex": "The equation $\\binom{3n}{n} \\equiv 3^n \\pmod{n}$ has infinitely many solutions of the form\n$n=3^k\\cdot p$, where $k$ is a positive integer and $p$ is a prime number.\nMore generally, the equation $\\binom{qn}{n} \\equiv q^n \\pmod{n}$ has infinitely many solutions\nof the form $n=q^k\\cdot p$, where $p\\neq q$ are prime numbers and $k$ is a\npositive integer.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Partitions & q-Series"
+}

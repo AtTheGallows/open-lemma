@@ -1,0 +1,28 @@
+{
+ "arxiv": "2611.16062",
+ "version": "v1",
+ "title": "Prime values of linear forms and a quadratic form: one proof and two arithmetic applications",
+ "authors": [
+  "Niven Achenjang",
+  "Katharine Woo"
+ ],
+ "date": "2026-11-11",
+ "category": "math.NT",
+ "area": "Number Theory",
+ "abstract": "Let $L_1,\\dots,L_k\\in \\mathbb Z[x,y]$ be a system of linear polynomials whose homogeneous parts are pairwise linearly independent. Let $K=\\mathbb Q(α)$ be an imaginary quadratic field. Utilizing the higher order Fourier analysis machinery of Green and Sawhney in their breakthrough work on the Gaussian prime conjecture, we show that if there are no local obstructions, then there are infinitely many $(x,y)\\in \\mathbb Z$ such that $L_1(x,y),\\dots,L_k(x,y),$ and $N_{K/\\mathbb Q}(x+yα)$ are simultaneously prime. We further establish an asymptotic formula which matches the prediction by the multivariate Bateman-Horn conjecture. We present two arithmetic applications of this prime counting result. First, we show that the Brauer--Manin obstruction is the only obstruction to weak approximation on a new family of varieties, including diagonal conic bundles all of whose degenerate fibres are defined over $\\mathbb Q$ except one fibre that may be defined over an imaginary quadratic field. Second, we construct elliptic curves over $\\mathbb Q$ with infinitely many quadratic twists of rank exactly two.",
+ "problems": [
+  {
+   "id": "2611.16062-01",
+   "label": "conj: multi BH",
+   "attribution": "The multivariate Bateman-Horn conjecture",
+   "statement": "Let $\\mathcal P=\\{\\pm p: p \\text{ prime}\\}$ be the set of positive and negative primes. Let $F_1,\\dots,F_k\\in\\mathbb Z[X_1,\\dots,X_n]$ be distinct, nonconstant polynomials, each irreducible over $\\mathbb Z$. For an integer or real value $m$, set $\\log^+(m)=\\log|m|$ if $|m|>2$ and $\\log^+(m)=\\infty$ otherwise, so that $1/\\log^+(m)=0$ in the second case. Define the singular series\n$$\\mathfrak S_{F_1,\\dots,F_k}=\\prod_p \\frac{p^{-n}\\,\\#\\{\\mathbf x\\in\\mathbb F_p^n : F_1\\cdots F_k(\\mathbf x)\\in\\mathbb F_p^\\times\\}}{(1-p^{-1})^k},$$\nwhere the product runs over primes $p$ in increasing order. It is known to converge, though not necessarily absolutely (Destagnol–Sofos, Appendix A). Conjecture: as $X\\to\\infty$,\n$$\\#\\{\\mathbf x\\in\\mathbb Z^n:\\|\\mathbf x\\|_\\infty\\le X,\\ F_i(\\mathbf x)\\in\\mathcal P\\ \\forall i\\}\\ \\sim\\ \\mathfrak S_{F_1,\\dots,F_k}\\int_{\\|\\mathbf x\\|_\\infty\\le X}\\frac{d\\mathbf x}{\\prod_{i=1}^k\\log^+F_i(\\mathbf x)}.$$\nRemark on ambiguity: the source gives no explicit hypothesis ruling out local obstructions. If $\\mathfrak S=0$, the relation \"$\\sim$\" has to be read with some convention, for example as \"the count is $o$ of the integral\" or \"the count is finite\". The intended reading is presumably the nondegenerate case $\\mathfrak S>0$. For $n=1$ the statement contains the classical Bateman–Horn conjecture, and hence Bunyakovsky's conjecture.",
+   "source_tex": "\\label{conj: multi BH}\n    Let $\\scrP$ denote the set of positive and negative primes. Let $F_1,\\dots,F_k\\in \\Z[X_1,\\dots,X_n]$ be distinct nonconstant irreducible polynomials. As $X\\rightarrow\\infty$,\n    \\begin{equation}\n        \\#\\{\\bx\\in \\Z^n: \\|\\bx\\|_\\infty\\leq X, \\forall i\\in \\{1,\\dots,k\\}, F_i(\\bx)\\in \\scrP\\} \\sim \\fS_{F_1,\\dots,F_k} \\int_{\\|\\bx\\|_\\infty\\leq X} \\frac{d\\bx}{\\prod_{i=1}^k \\log^+ F_i(\\bx)},\n    \\end{equation}\n    where we define\n    \\begin{equation}\n        \\log^+(n) = \\begin{cases}\n            \\log(|n|), & |n|>2, \\\\\n            \\infty, & \\text{otherwise},\n        \\end{cases}\n    \\end{equation}\n    and the singular series $\\fS_{F_1,\\dots,F_k}$\\footnote{It is shown in \\cite[Appendix A]{DS:multi_BH} that the singular series converges; however, it is not guaranteed to converge absolutely.} as\n    \\begin{equation}\\label{def: singular series}\n        \\fS_{F_1,\\dots,F_k} = \\prod_{p} \\frac{p^{-n}\\#\\{\\bx\\in \\F_p^n: F_1\\dots F_k(\\bx)\\in \\F_p^\\times\\}}{(1-p^{-1})^k}.\n    \\end{equation}",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Analytic Number Theory"
+}

@@ -1,0 +1,28 @@
+{
+ "arxiv": "2608.24548",
+ "version": "v1",
+ "title": "A new antisymmetrizer-to-determinant formula and a conjecture of Colomo and Pronko",
+ "authors": [
+  "Ilse Fischer",
+  "Markus Reibnegger"
+ ],
+ "date": "2026-08-25",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "Identities asserting that an antisymmetrizer admits a determinantal expression are central to several proofs of counting formulas for alternating sign matrices. Antisymmetrizers appear also frequently in symmetric function theory as, for instance, the Hall-Littlewood polynomials can be realized via antisymmetrizers. In this paper, we establish a new identity of this type, thereby proving a conjecture of Lukas Riegler and one of the authors. We also elaborate on a related antisymmetrizer that may be pivotal in resolving a beautiful conjecture of Colomo and Pronko, and we formulate a version of their conjecture tailored to the suggested approach.",
+ "problems": [
+  {
+   "id": "2608.24548-02",
+   "label": null,
+   "attribution": null,
+   "statement": "An alternating sign matrix (ASM) of size $n$ is an $n\\times n$ matrix with entries in $\\{0,1,-1\\}$ such that in every row and every column the nonzero entries alternate in sign and sum to $1$. Let $F_{n,s}$ be the number of $n\\times n$ ASMs whose bottom-left $s\\times s$ corner (rows $n-s+1..n$, columns $1..s$) is entirely zero.\n\nMatrices (indices $1\\le i,j\\le n$):\n- $S_n$: the shift matrix. **This is not defined in the excerpt.** The most likely reading, inferred from the remark, is $S_n=(\\delta_{i-1,j})$, i.e. ones on the subdiagonal.\n- $B_n=\\big((-1)^{i+j}\\binom{i+j-2}{i-1}\\big)$, $LB_n=\\big((-1)^{i+j}\\binom{i-1}{j-1}\\big)$, $UB_n=LB_n^T$. Then $B_n=LB_n\\,UB_n$.\n- $M_n$: **also not defined in the excerpt.** From context it is most likely $M_n=S_n+B_n=\\big(\\delta_{i-1,j}+(-1)^{i+j}\\binom{i+j-2}{j-1}\\big)$. Its determinant is the number $A_n=\\prod_{i=0}^{n-1}\\frac{(3i+1)!}{(n+i)!}$ of $n\\times n$ ASMs.\n- $M_n=L_nU_n$ is the LU decomposition. The normalization is implicit; from $\\det U_n=\\det M_n$ we infer that $L_n$ is unit lower triangular.\n- $A_n=\\mathrm{diag}((-1)^i)$, $H_n=A_nU_nA_n(I_n-S_n^T)^{-1}$, and $G_n=\\mathrm{diag}\\big((H_n^{-1})_{i,i}\\big)\\,H_n$.\n- For a matrix $M$, $(M)_s$ denotes its bottom-right $s\\times s$ submatrix.\n\n**Conjecture.** For every $n\\ge1$ and every $0\\le s\\le\\lfloor n/2\\rfloor$,\n$$F_{n,s}=\\det(H_{n-s})\\cdot\\det\\Big[(G_n^T)_s(H_n)_s-\\big(I_n+(-1)^nA_nLB_nS_n\\big)_s\\big(I_n+(-1)^{n+1}S_n^TUB_nA_n\\big)_s\\Big].$$\n\nThe authors present this as equivalent to the Colomo–Pronko conjecture but do not prove the equivalence. The definitions of $S_n$ and $M_n$ must be checked against the earlier part of the paper.",
+   "source_tex": "Suppose $n$ is a positive integer and $s$ is a non-negative integer with\n$0 \\le s \\le \\lfloor \\frac{n}{2} \\rfloor$. Then the number $F_{n,s}$ of $n \\times n$ ASMs that have only zeros in the bottom left $s \\times s$ corner is\n$$\n\\det(H_{n-s}) \\cdot \\det \\left[ (G_n^T)_s \\cdot (H_n)_s - (I_n+(-1)^n A_n \\cdot LB_n  \\cdot S_n)_s \\cdot (I_n+(-1)^{n+1} S_n^T \\cdot UB_n \\cdot A_n)_s \\right].\n$$",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Enumerative Combinatorics"
+}

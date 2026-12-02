@@ -1,0 +1,64 @@
+{
+ "arxiv": "2605.04859",
+ "version": "v1",
+ "title": "Geometry of multilinear varieties over infinite fields and its applications",
+ "authors": [
+  "Qiyuan Chen",
+  "Ke Ye"
+ ],
+ "date": "2026-05-06",
+ "category": "math.AG",
+ "area": "Algebraic Geometry",
+ "abstract": "Multilinear varieties, defined as the sets of rational points of varieties cut out by multilinear functions, were first introduced and studied by Gowers and Milićević[Proc. Edinb. Math. Soc., 2021] for finite $\\mathbb{K}$. In this paper, we investigate multilinear varieties over infinite fields from a geometric perspective. We establish two fundamental results: a codimension formula for the Zariski closure of a multilinear variety, and the existence of a high-dimensional irreducible subvariety passing through any given $\\mathbb{K}$-rational point. These results serve as a geometric foundation for analyzing various ranks of tensors and homogeneous polynomials, including partition rank, analytic rank, geometric rank, (collective) strength and (collective) Birch rank. As applications, we resolve the Adiprasito-Kazhdan-Ziegler conjecture [arXiv:2102.03659, 2021] on the stability of partition rank for perfect infinite fields. We thereby settle the stability conjecture for collective strength [Selecta Math., 2024], as well as the conjecture on the linear equivalence between strength and Birch rank [arXiv:2410.00248, 2024] for such fields. Moreover, our results immediately yield a strengthening of the theorems of Bik-Draisma-Snowden [arXiv:2401.02067, 2024] and Lampert-Snowden [arXiv:2406.18498, 2024], for multilinear varieties over infinite fields.",
+ "problems": [
+  {
+   "id": "2605.04859-01",
+   "label": "conj:stabilitypr",
+   "attribution": "Stability of partition rank",
+   "statement": "Let $\\mathbb{K}$ be a field with algebraic closure $\\overline{\\mathbb{K}}$. For $d\\ge 2$, a $d$-multilinear form $f:\\mathbb{K}^{n_1}\\times\\cdots\\times\\mathbb{K}^{n_d}\\to\\mathbb{K}$ has **partition rank** $\\mathrm{PR}_{\\mathbb{K}}(f)$ equal to the least $r$ such that $f(x_1,\\dots,x_d)=\\sum_{i=1}^r g_i\\big((x_j)_{j\\in S_i}\\big)\\,h_i\\big((x_j)_{j\\in[d]\\setminus S_i}\\big)$, where each $S_i$ is a nonempty proper subset of $[d]$ and $g_i,h_i$ are multilinear forms over $\\mathbb{K}$ in the indicated groups of variables. For a field extension $\\mathbb{F}/\\mathbb{K}$, $\\mathrm{PR}_{\\mathbb{F}}(f)$ denotes the partition rank of the form $f^{\\mathbb{F}}$ obtained by extending scalars (same coefficients). Trivially $\\mathrm{PR}_{\\overline{\\mathbb{K}}}(f)\\le \\mathrm{PR}_{\\mathbb{K}}(f)$.\n\n**Conjecture (Adiprasito–Kazhdan–Ziegler, arXiv:2102.03659, Conj. 1.7).** For every field $\\mathbb{K}$ and every $d\\ge2$ there is a constant $C=C(d)$ (independent of $\\mathbb{K}$, $n_1,\\dots,n_d$ and $f$) such that for all $f\\in\\mathrm{Hom}(\\mathbb{K}^{n_1}\\times\\cdots\\times\\mathbb{K}^{n_d},\\mathbb{K})$:\n$$\\mathrm{PR}_{\\mathbb{K}}(f)\\le C(d)\\,\\mathrm{PR}_{\\overline{\\mathbb{K}}}(f)$$\n(i.e. $\\mathrm{PR}_{\\mathbb{K}}(f)\\asymp_d\\mathrm{PR}_{\\overline{\\mathbb{K}}}(f)$). Ambiguity: the source's Definition of \"$\\asymp_d$\" (linear equivalence) is not reproduced; it is presumably $A\\le C(d)B$ and $B\\le C(d)A$ (possibly with an additive constant $C(d)$ as well), with constants depending only on $d$.\n\nStatus in this paper: the authors prove the conjecture for perfect infinite fields. It remains open for finite fields (where it is equivalent to the partition-rank vs analytic-rank conjecture together with two others) and for imperfect infinite fields.",
+   "source_tex": "\\cite[Conjecture~1.7]{adiprasito2021schmidt}\\label{conj:stabilitypr}\nLet $\\mathbb{K}$ be a field.  For any integer $d \\ge 2$ and $f \\in \\Hom(\\mathbb{K}^{n_1} \\times \\cdots \\times \\mathbb{K}^{n_d}, \\mathbb{K})$, we have $\\PR_{\\mathbb{K}} (f) \\asymp_d \\PR_{\\overline{\\mathbb{K}}} (f)$.",
+   "self_contained": false,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2605.04859-02",
+   "label": "conj:stabilitystr",
+   "attribution": "Stability of collective strength",
+   "statement": "Let $d\\ge 2$ and let $\\mathbb{K}$ be a field with $\\operatorname{char}\\mathbb{K}=0$ or $\\operatorname{char}\\mathbb{K}>d$; let $\\overline{\\mathbb{K}}$ be an algebraic closure. For a homogeneous polynomial $P\\in \\mathbb{F}[x_1,\\dots,x_n]_d$ over a field $\\mathbb{F}\\supseteq\\mathbb{K}$, the strength $\\operatorname{str}_{\\mathbb{F}}(P)$ is the least $r\\ge 0$ such that $P=\\sum_{i=1}^r Q_iR_i$ with $Q_i,R_i\\in\\mathbb{F}[x_1,\\dots,x_n]$ homogeneous of positive degree, $\\deg Q_i+\\deg R_i=d$. (The source cites collective strength for tuples $P_1,\\dots,P_m$, i.e. the minimum strength of a nonzero $\\mathbb{K}$-linear combination; the displayed statement concerns a single $P$.) Clearly $\\operatorname{str}_{\\overline{\\mathbb{K}}}(P)\\le\\operatorname{str}_{\\mathbb{K}}(P)$.\nConjecture (Lampert–Ziegler, Conj. 1.6): $\\operatorname{str}_{\\mathbb{K}}(P)\\asymp_d\\operatorname{str}_{\\overline{\\mathbb{K}}}(P)$ for all $n$ and all $P\\in\\mathbb{K}[x_1,\\dots,x_n]_d$, i.e. there is a constant $C_d$ depending only on $d$ (not on $n$, $P$ or $\\mathbb{K}$) with $\\operatorname{str}_{\\mathbb{K}}(P)\\le C_d\\,\\operatorname{str}_{\\overline{\\mathbb{K}}}(P)$ (+ possibly an additive constant $C_d$; the exact definition of $\\asymp_d$ is in the paper's Definition def:equiv, not reproduced here, so whether an additive constant is allowed is ambiguous from the excerpt).\nStatus: the paper proves this for perfect infinite fields; it stays open for finite fields (where it is equivalent to the partition-rank vs. analytic-rank problem) and for imperfect infinite fields of characteristic $>d$.",
+   "source_tex": "\\cite[Conjecture~1.6]{LZ24}\\label{conj:stabilitystr}\nLet $\\mathbb{K}$ be a field with $\\ch(\\mathbb{K}) = 0$ or $\\ch(\\mathbb{K}) > d$.  Then $\\str_{\\mathbb{K}} (P) \\asymp_d \\str_{ \\overline{\\mathbb{K}}} (P)$ for any $P \\in \\mathbb{K}[x_1,\\dots,  x_n]_d$.",
+   "self_contained": false,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2605.04859-03",
+   "label": "conj:pvsa",
+   "attribution": "Partition rank vs. Analytic rank",
+   "statement": "Let $\\mathbb{K}=\\mathbb{F}_q$ be a finite field and $d\\ge 2$ an integer. Let $f:\\mathbb{K}^{n_1}\\times\\cdots\\times\\mathbb{K}^{n_d}\\to\\mathbb{K}$ be a $d$-linear form (linear in each argument).\n\n**Partition rank.** $\\mathrm{PR}_{\\mathbb{K}}(f)$ is the least $r$ such that $f=\\sum_{i=1}^r g_i h_i$, where for each $i$ there is a partition $[d]=S_i\\sqcup T_i$ into nonempty sets $S_i,T_i$, $g_i$ is a multilinear form over $\\mathbb{K}$ in the variables $(x_j)_{j\\in S_i}$, and $h_i$ is a multilinear form over $\\mathbb{K}$ in the variables $(x_j)_{j\\in T_i}$. (By convention $\\mathrm{PR}(0)=0$.)\n\n**Analytic rank** (Gowers–Wolf). Fix a nontrivial additive character $\\chi:\\mathbb{K}\\to\\mathbb{C}^\\times$ (e.g. $\\chi(a)=e^{2\\pi i\\,\\mathrm{Tr}(a)/p}$). Define\n$$\\mathrm{bias}(f)=\\mathbb{E}_{x_1\\in\\mathbb{K}^{n_1},\\dots,x_d\\in\\mathbb{K}^{n_d}}\\ \\chi\\big(f(x_1,\\dots,x_d)\\big),$$\nwhich equals $\\Pr_{x_1,\\dots,x_{d-1}}[f(x_1,\\dots,x_{d-1},\\cdot)\\equiv 0]$, so it lies in $(0,1]$ and does not depend on $\\chi$. Then $\\mathrm{AR}_{\\mathbb{K}}(f)=-\\log_{q}\\mathrm{bias}(f)$.\n\n**Conjecture** (Adiprasito–Kazhdan–Ziegler, arXiv:2102.03659, Conj. 1.10). $\\mathrm{PR}_{\\mathbb{K}}(f)\\asymp_d \\mathrm{AR}_{\\mathbb{K}}(f)$. Here $A\\asymp_d B$ means there are constants $0<c_d\\le C_d$ depending only on $d$, and in particular **not** on $q$, the $n_j$, or $f$, such that $c_d B\\le A\\le C_d B$. The inequality $\\mathrm{AR}\\le\\mathrm{PR}$ is known (Lovett; Kazhdan–Ziegler), so the content of the conjecture is $\\mathrm{PR}_{\\mathbb{K}}(f)\\le C_d\\,\\mathrm{AR}_{\\mathbb{K}}(f)$ uniformly over all finite fields and all dimensions. (We assume the constants are uniform in the field, as in the standard formulation. A version where $C$ may depend on $q$ would be weaker.)",
+   "source_tex": "\\cite[Conjecture~1.10]{adiprasito2021schmidt}\\label{conj:pvsa}\nLet $\\mathbb{K}$ be a finite field and let $d \\ge 2$ be an integer.  Then $\\PR_{\\mathbb{K}}(f) \\asymp_d \\AR_{\\mathbb{K}}(f)$,  for any $f\\in \\Hom(\\mathbb{K}^{n_1} \\times \\cdots \\times \\mathbb{K}^{n_d},\\mathbb{K})$.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2605.04859-04",
+   "label": "conj:svsb",
+   "attribution": "Strength vs. Birch rank",
+   "statement": "Let $\\mathbb{K}$ be a field and $d\\ge 2$ an integer, and assume $\\operatorname{char}(\\mathbb{K})=0$ or $\\operatorname{char}(\\mathbb{K})>d$. For a homogeneous polynomial $P\\in\\mathbb{K}[x_1,\\dots,x_n]_d$ define:\n- the strength $\\operatorname{str}_{\\mathbb{K}}(P)$ as the least $r\\ge 0$ such that $P=\\sum_{i=1}^r Q_iR_i$ with $Q_i,R_i\\in\\mathbb{K}[x_1,\\dots,x_n]$ homogeneous of positive degree (so $\\deg Q_i+\\deg R_i=d$);\n- the Birch rank $\\operatorname{Brk}(P)$ as the codimension in $\\overline{\\mathbb{K}}^n$ of the Birch singular locus $\\{x\\in\\overline{\\mathbb{K}}^n:\\ \\partial P/\\partial x_1(x)=\\dots=\\partial P/\\partial x_n(x)=0\\}$ (a geometric invariant, independent of the ground field).\nConjecture (Baily–?, arXiv:2410.00248, Conj. 1.3): there exist constants $c_d,C_d>0$ depending only on $d$ (not on $n$, $P$ or $\\mathbb{K}$) such that for every $n$ and every $P\\in\\mathbb{K}[x_1,\\dots,x_n]_d$,\n$$c_d\\,\\operatorname{Brk}(P)\\le \\operatorname{str}_{\\mathbb{K}}(P)\\le C_d\\,\\operatorname{Brk}(P).$$\n(The lower bound is elementary, e.g. $\\operatorname{Brk}(P)\\le 2\\operatorname{str}_{\\mathbb{K}}(P)$; the content is the linear upper bound on strength over the ground field $\\mathbb{K}$.) Status in the source paper: proved for perfect infinite fields; it remains open for finite fields (where it would follow from the Partition rank vs. Analytic rank conjecture) and for imperfect infinite fields of characteristic $>d$. Whether the constants are required to be uniform across all fields $\\mathbb{K}$ or only to depend on $d$ for each fixed field is not fully explicit in the excerpt; the standard reading is dependence only on $d$.",
+   "source_tex": "\\cite[Conjecture~1.3]{baily2024strength}\\label{conj:svsb}\nLet $\\mathbb{K}$ be a field and let $d \\ge 2$ be an integer.  Suppose that either $\\ch(\\mathbb{K}) = 0$ or $\\ch(\\mathbb{K}) > d$.  Then for any $P \\in \\mathbb{K}[x_1,\\dots, x_n]_d$,  we have\n$\\str_{\\mathbb{K}} (P) \\asymp_d \\Brk(P)$.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "General Algebraic Geometry"
+}

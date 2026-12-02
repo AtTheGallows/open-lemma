@@ -1,0 +1,40 @@
+{
+ "arxiv": "2611.41240",
+ "version": "v1",
+ "title": "Even cycle decompositions of small regular graphs",
+ "authors": [
+  "Alex Diko",
+  "Ján Mazák"
+ ],
+ "date": "2026-11-30",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "An even cycle decomposition (ecd) partitions the edges of a graph into even cycles. Its ecd index is the minimum $k$ for which the graph has an ecd whose cycles can be partitioned into $k$ families of pairwise vertex-disjoint cycles. We construct simple $4t$-regular graphs with ecd index $3t$ for every integer $t\\geq1$, showing that the gap above half the degree can be arbitrarily large. For every $k\\geq2$, we construct simple $2k$-regular, $2k$-vertex-connected graphs of even order with ecd index $k+1$. We determine the exact ecd index of the line graph of every connected simple class 1 regular graph and of large families of circulant graphs. We also establish theoretical degree-sequence, cycle-length, and treewidth upper bounds that speed up our SAT-based algorithms and make exhaustive computations on small regular graphs feasible. We explain in a unified fashion the obstructions in previously constructed 4-regular graphs without an ecd and in every such graph in our census. We propose several conjectures and open questions naturally arising from our investigation.",
+ "problems": [
+  {
+   "id": "2611.41240-01",
+   "label": null,
+   "attribution": null,
+   "statement": "An even cycle decomposition (ecd) of a graph $G$ is a partition of $E(G)$ into cycles of even length. The ecd index $\\operatorname{ecd}(G)$ is the minimum $k$ such that $G$ has an ecd whose cycles can be partitioned into $k$ families, each consisting of pairwise vertex-disjoint cycles (equivalently, an edge-colouring with $k$ colours in which every colour class is a disjoint union of even cycles). For $0<j_1<\\dots<j_k<n/2$, the circulant $C_n(j_1,\\dots,j_k)$ has vertex set $\\mathbb Z_n$, and $v$ is adjacent to $v\\pm j_i$ for all $i$. It is simple and $2k$-regular, and it is connected iff $\\gcd(n,j_1,\\dots,j_k)=1$.\n\nConjecture: Let $r\\ge 1$. Every connected simple $4r$-regular circulant $G=C_n(j_1,\\dots,j_{2r})$ with $n$ odd has an ecd and satisfies $\\operatorname{ecd}(G)=2r+1$, with the single exception of $K_5=C_5(1,2)$, which has no ecd.\n\n(The paper already proves the lower bound $\\operatorname{ecd}(G)\\ge 2r+1$ whenever $G$ has an ecd, because a colour class in a graph of odd order cannot be a 2-factor. The content of the conjecture is therefore that an ecd exists and that one with $2r+1$ colour classes exists.)",
+   "source_tex": "For every $r\\geq1$, every connected simple $4r$-regular circulant of odd\norder has ecd index $2r+1$, with the exception of $K_5$, which has no ecd.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2611.41240-02",
+   "label": null,
+   "attribution": null,
+   "statement": "All graphs are finite. An \\emph{even cycle decomposition} (ecd) of a graph $H$ is a partition of $E(H)$ into cycles of even length. A cycle here is a simple cycle: a connected 2-regular subgraph. For an integer $r\\ge 1$, an \\emph{$r$-graph} is an $r$-regular graph $G$ such that $|\\delta_G(S)|\\ge r$ for every vertex set $S\\subseteq V(G)$ of odd cardinality. Here $\\delta_G(S)$ is the set of edges with exactly one end in $S$. In particular $|V(G)|$ is even, because $S=V(G)$ has $\\delta(S)=\\emptyset$. The line graph $L(G)$ has vertex set $E(G)$, and two vertices of $L(G)$ are adjacent iff the corresponding edges of $G$ share an endpoint.\n\\textbf{Conjecture.} For every integer $r\\ge 3$ and every simple $r$-graph $G$, the line graph $L(G)$ has an even cycle decomposition.\nRemarks: the conjecture does not assume that $G$ is connected. If $G$ is disconnected, $L(G)$ is a disjoint union, so it suffices to treat connected $G$. For $r=3$, the connected $3$-graphs are exactly the bridgeless cubic graphs, so this case is Markström's conjecture. Every class 1 $r$-regular $G$ satisfies the conjecture (by a lemma of the source paper), so only class 2 $r$-graphs matter. $L(G)$ is $(2r-2)$-regular, so every vertex has even degree.",
+   "source_tex": "For every $r\\geq 3$, the line graph of every simple $r$-graph\n    has an ecd.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Structural Graph Theory"
+}

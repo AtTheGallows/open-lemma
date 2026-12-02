@@ -1,0 +1,27 @@
+{
+ "arxiv": "2610.13820",
+ "version": "v1",
+ "title": "Counting cographs in locally dense graphs",
+ "authors": [
+  "Hyunwoo Lee"
+ ],
+ "date": "2026-10-09",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "An $n$-vertex graph $G$ is $(ρ, d)$-dense if for all $U \\subseteq V(G)$ of size at least $ρn$, the induced subgraph $G[U]$ contains at least $\\frac{d}{2}|U|^2$ edges. In 2010, partly motivated by the theory of quasirandomness, Kohayakawa, Nagle, Rödl, and Schacht conjectured that, for any fixed graph $F$, the number of homomorphic copies of $F$ in a given $n$-vertex $(o(1),d)$-dense graph is at least $(1-o(1))d^{e(F)}n^{v(F)}$. Despite considerable effort, only a few graphs are known to satisfy the conjecture. We find a new broad class of graphs that satisfy the conjecture, including cographs.",
+ "problems": [
+  {
+   "id": "2610.13820-01",
+   "label": "conj:KNRS",
+   "attribution": "Kohayakawa, Nagle, Rödl, and Schacht",
+   "statement": "All graphs are finite and simple. For graphs $F,G$, let $\\mathrm{Hom}(F,G)$ be the set of graph homomorphisms $V(F)\\to V(G)$, i.e. maps sending edges to edges. Define the homomorphism density $q(F,G)=|\\mathrm{Hom}(F,G)|/|V(G)|^{|V(F)|}$. For $0<\\rho,d<1$, an $n$-vertex graph $G$ is $(\\rho,d)$-dense if every $X\\subseteq V(G)$ with $|X|\\ge \\rho n$ satisfies $e(G[X])\\ge \\frac d2 |X|^2$.\n\nConjecture (KNRS, 2010). For every graph $F$ and every $d\\in(0,1)$ and $\\varepsilon>0$, there is $\\rho>0$ such that every $(\\rho,d)$-dense graph $G$ satisfies $q(F,G)\\ge d^{e(F)}-\\varepsilon$.\n\nRemark on ambiguity: the paper's definition of \"$F$ is KNRS\" also requires $G$ to be sufficiently large, i.e. $|V(G)|\\ge n_0(F,d,\\varepsilon)$. The displayed conjecture states no such requirement. For a fixed $\\rho$, small graphs make the condition very restrictive or degenerate. For example, if $\\rho n\\le 1$ then single vertices must span at least $d/2$ edges, which is impossible, so no such graph exists. The two versions are standardly treated as equivalent in spirit, but they are not literally identical. The equivalent graphon form asks that $t(F,W)\\ge d^{e(F)}$ for every graphon $W$ with $\\int_{S\\times S}W\\ge d\\,\\mu(S)^2$ for all measurable $S$.",
+   "source_tex": "\\label{conj:KNRS}\n    For every graph $F$ and $d, \\ve > 0$, there exists a positive real number $\\rho$ such that the following inequality\n    \\begin{equation}\n        q(F, G) \\geq d^{e(F)} - \\ve\\label{eq:hom-ineuqality}\n    \\end{equation}\n    holds for all $(\\rho, d)$-dense graphs $G$.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Random & Probabilistic"
+}

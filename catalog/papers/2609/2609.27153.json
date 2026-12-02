@@ -1,0 +1,27 @@
+{
+ "arxiv": "2609.27153",
+ "version": "v1",
+ "title": "Ooms spectra of Frobenius maximal parabolics: strict unimodality and Euclidean log-concavity",
+ "authors": [
+  "Vincent E. Coll"
+ ],
+ "date": "2026-09-22",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "We study the Ooms multiplicities of Frobenius maximal parabolics $W(a,b)$ of type~$A$. For $a=mb+r$ with $1\\le r<b$, the Euclidean algorithm relates their potential histograms to those of the smaller algebra $W(r,b-r)$. We prove strict unimodality for every positive coprime pair: the multiplicities increase strictly to the equal central values at eigenvalues $0$ and $1$, then decrease strictly. This strengthens the recent maximal-parabolic unimodality theorem of Giaquinto, Irving, Lauve, and Mastnak. We also prove log-concavity for the unbounded families $W(mb\\pm t,b)$, where $t\\in\\{1,2,3\\}$, $b>t$, $\\gcd(b,t)=1$, and $m\\ge1$. These results cover every Frobenius case with smaller block at most $8$, and also smaller block $10$. For each fixed residue class, we then prove that log-concavity of the whole family is determined by finitely many initial spectra. The finite cutoff is obtained symbolically. Exact integer verification of the resulting finite lists proves strict internal log-concavity whenever the smaller block is at most $128$, with no bound on the larger block. The unrestricted log-concavity conjecture is not proved here.",
+ "problems": [
+  {
+   "id": "2609.27153-01",
+   "label": "conj:D",
+   "attribution": null,
+   "statement": "Setting. For positive coprime integers $a,b$, let $W(a,b)$ be the maximal parabolic subalgebra of $\\mathfrak{sl}(a+b)$ of type A with diagonal blocks of sizes $a$ and $b$. Coprimality is equivalent to $W(a,b)$ being Frobenius. Let $\\hat F$ be its principal element. The eigenvalues of $\\operatorname{ad}\\hat F$ are integers. The spectrum is symmetric about $1/2$ under $k\\mapsto 1-k$, and the eigenvalues $0$ and $1$ have equal multiplicity. Write $m_k$ for the multiplicity of eigenvalue $k$; these are the Ooms multiplicities. The paper (Coll, 2026) proves strict unimodality: listed from the lowest eigenvalue up to eigenvalue $0$, the multiplicities form a strictly increasing sequence $m_0<m_1<\\dots<m_n$ (re-indexed so that $m_n$ is the multiplicity of eigenvalue $0$), and the other half is the mirror image.\n\nThe pair $(a,b)$ is generated from a seed by Euclidean moves ($a=mb+r$ is related to $W(r,b-r)$). The paper encodes this by a 'Euclidean word' and defines from it a polynomial $D$ (its equation (eq:D), not reproduced in the excerpt) whose coefficients $d_0,\\dots,d_t$ are positive (Theorem thm:positive). The paper's argument $m_j=\\sum_{i\\le j} d_i$ indicates that the $d_i$ are the first differences of the increasing half of the spectrum: $d_0=m_0$ and $d_i=m_i-m_{i-1}$ for $1\\le i\\le n$.\n\nConjecture (Conj. D). For every Euclidean word, the coefficients of $D$ are log-concave: $d_i^2\\ge d_{i-1}d_{i+1}$ for all internal indices $i$. Under the reading above, this says: for every coprime pair $(a,b)$, the first differences of the increasing half of the Ooms spectrum of $W(a,b)$ form a log-concave sequence. If true, it implies the Mayers–Russoniello conjecture (log-concavity of the Ooms spectrum of every Frobenius type-A maximal parabolic) in strict internal form.\n\nAmbiguity. The excerpt does not give the exact definition of $D$ (eq. (eq:D)). The identification of the coefficients of $D$ with the first differences of the spectrum is inferred from the paper's implication argument, not confirmed. In particular, it is unclear whether $D$ covers exactly the increasing half up to eigenvalue $0$ or uses a different normalisation or shift.",
+   "source_tex": "\\label{conj:D}\nFor every Euclidean word, the coefficients of $D$ in~\\eqref{eq:D} are log-concave.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Coxeter & Lie Combinatorics"
+}

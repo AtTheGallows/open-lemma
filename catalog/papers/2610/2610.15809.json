@@ -1,0 +1,88 @@
+{
+ "arxiv": "2610.15809",
+ "version": "v1",
+ "title": "A note on the $p$-adic inhomogeneous Littlewood conjecture",
+ "authors": [
+  "Sam Chow",
+  "Owen Jones"
+ ],
+ "date": "2026-10-11",
+ "category": "math.NT",
+ "area": "Number Theory",
+ "abstract": "Bugeaud, Haynes and Velani (2011) resolved a metric version of the $p$-adic Littlewood conjecture. We establish a fully inhomogeneous generalisation of their result, as well as a partially inhomogeneous generalisation of a result of Harrap and Haynes (2013) in the more general mixed setting.",
+ "problems": [
+  {
+   "id": "2610.15809-01",
+   "label": null,
+   "attribution": "Littlewood circa 1930",
+   "statement": "For $x\\in\\mathbb{R}$ let $\\|x\\| = \\min_{m\\in\\mathbb{Z}}|x-m|$ denote the distance from $x$ to the nearest integer. Littlewood's conjecture (c. 1930): for all real numbers $\\alpha,\\beta$,\n\\[\n\\liminf_{n\\to\\infty,\\ n\\in\\mathbb{N}} n\\,\\|n\\alpha\\|\\,\\|n\\beta\\| = 0.\n\\]\nEquivalently, for every $\\varepsilon>0$ there are infinitely many positive integers $n$ with $n\\|n\\alpha\\|\\|n\\beta\\|<\\varepsilon$. (The statement is trivially true unless both $\\alpha$ and $\\beta$ are badly approximable and $1,\\alpha,\\beta$ are linearly independent over $\\mathbb{Q}$.)",
+   "source_tex": "For all $\\alpha,\\beta \\in \\mathbb{R}$,\n\\[\n\\liminf_{n\\to \\infty} n \\|n\\alpha\\| \\cdot \\|n\\beta\\|=0.\n\\]",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2610.15809-02",
+   "label": null,
+   "attribution": "Inhomogeneous Littlewood",
+   "statement": "For $x\\in\\mathbb{R}$ let $\\|x\\| = \\min_{m\\in\\mathbb{Z}} |x-m|$ be the distance to the nearest integer. Conjecture: let $\\alpha,\\beta\\in\\mathbb{R}$ be such that $1,\\alpha,\\beta$ are linearly independent over $\\mathbb{Q}$. Then for all $\\gamma,\\delta\\in\\mathbb{R}$,\n\\[ \\liminf_{n\\to\\infty,\\ n\\in\\mathbb{N}} n\\,\\|n\\alpha-\\gamma\\|\\cdot\\|n\\beta-\\delta\\| = 0. \\]\n(Taking $\\gamma=\\delta=0$ gives Littlewood's conjecture, which holds trivially when $1,\\alpha,\\beta$ are $\\mathbb{Q}$-linearly dependent, so this statement generalises Littlewood's conjecture. Bugeaud first stated it as a problem.)",
+   "source_tex": "Let $\\alpha,\\beta \\in \\mathbb{R}$ be such that $1,\\alpha$ and $\\beta$ are linearly independent over $\\mathbb{Q}$. Then, for all $\\gam, \\del \\in \\bR$,\n\\[\n\\liminf_{n \\to \\infty} n\\|n\\alpha-\\gam\\| \\cdot \\|n\\beta-\\del\\|=0.\n\\]",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2610.15809-03",
+   "label": null,
+   "attribution": null,
+   "statement": "Let $p$ be a prime. For an integer $n \\neq 0$, write $|n|_p = p^{-k}$, where $p^k \\,\\|\\, n$ (i.e. $k$ is the exact power of $p$ dividing $n$). For $x \\in \\mathbb{R}$, let $\\|x\\| = \\min_{m \\in \\mathbb{Z}} |x - m|$ be the distance from $x$ to the nearest integer. Conjecture (de Mathan–Teulié, 2004): for every irrational $\\alpha \\in \\mathbb{R}$ and every prime $p$,\n$$\\liminf_{n \\to \\infty,\\ n \\in \\mathbb{N}} \\; n\\,|n|_p\\,\\|n\\alpha\\| = 0.$$\nEquivalently, $\\inf_{n \\ge 1} n\\,|n|_p\\,\\|n\\alpha\\| = 0$, since each individual term is positive when $\\alpha$ is irrational. The statement is only nontrivial when $\\alpha$ is badly approximable; otherwise it already follows by taking $n$ coprime to $p$ in the convergents of $\\alpha$.",
+   "source_tex": "Let $\\alpha \\in \\mathbb{R}$ be irrational and $p$ prime. Then\n\\[\n\\liminf_{n \\to \\infty} n |n|_p \\|n\\alpha\\| = 0.\n\\]",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2610.15809-04",
+   "label": null,
+   "attribution": null,
+   "statement": "Notation: for $x\\in\\mathbb{R}$, $\\|x\\|$ denotes the distance from $x$ to the nearest integer. For a prime $p$ and an integer $m\\neq 0$, $|m|_p = p^{-k}$, where $p^k$ exactly divides $m$; also $|0|_p = 0$.\n\nConjecture ($p$-adic inhomogeneous Littlewood). Let $\\alpha\\in\\mathbb{R}$ be irrational and let $p$ be prime. Then for every $\\gamma\\in\\mathbb{R}$ and every $n_0\\in\\mathbb{Z}$,\n$$\\liminf_{n\\to\\infty,\\ n\\in\\mathbb{N}} \\; n\\,|n-n_0|_p\\,\\|n\\alpha-\\gamma\\| = 0.$$\n\nThe case $\\gamma=0$, $n_0=0$ is the $p$-adic Littlewood conjecture of de Mathan and Teulié (2004), which is still open, so this statement is at least as hard. Ambiguity: the source does not say what $|0|_p$ is at $n=n_0$. This does not matter, because the liminf depends only on large $n$.",
+   "source_tex": "Let $\\alpha \\in \\mathbb{R}$ be irrational and $p$ prime. Then, for all $\\gamma\\in\\mathbb{R}$ and $n_0 \\in \\mathbb{Z}$,\n\\[\n\\liminf_{n \\to \\infty}\nn|n-n_0|_p \\|n\\alpha-\\gamma\\|=0.\n    \\]",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2610.15809-05",
+   "label": null,
+   "attribution": "Mixed inhomogeneous Littlewood",
+   "statement": "Let $\\mathcal D=(d_\\ell)_{\\ell\\ge1}$ be a strictly increasing sequence of positive integers with $d_\\ell\\mid d_{\\ell+1}$ for all $\\ell$. Define the $\\mathcal D$-adic pseudo-absolute value on $\\mathbb Z$ by $|m|_{\\mathcal D}=\\min\\{d_\\ell^{-1}: d_\\ell\\mid m\\}$, with $|m|_{\\mathcal D}=1$ if no $d_\\ell$ divides $m$, and $|0|_{\\mathcal D}=0$. (The source writes the definition only for $m\\in\\mathbb N$; these extensions to non-divisible $m$, negative $m$ and $m=0$ are the natural reading. Note also that if $d_1>1$ the \"min over the empty set\" convention matters.) Let $\\|x\\|$ be the distance from $x\\in\\mathbb R$ to the nearest integer. Conjecture: for every irrational $\\alpha\\in\\mathbb R$, every $n_0\\in\\mathbb Z$ and every $\\gamma\\in\\mathbb R$,\n$$\\liminf_{n\\to\\infty} n\\,|n-n_0|_{\\mathcal D}\\,\\|n\\alpha-\\gamma\\| = 0.$$\nThe special case $\\mathcal D=(p^\\ell)$, $n_0=0$, $\\gamma=0$ is the $p$-adic Littlewood conjecture of de Mathan–Teulié, which is open; the case $n_0=0$, $\\gamma=0$ is the mixed Littlewood conjecture.",
+   "source_tex": "Let $\\alp \\in \\bR$ be irrational, and let $\\cD = (d_\\ell)_{\\ell = 1}^\\infty$ be an increasing sequence of positive integers such that $d_\\ell \\mid d_{\\ell + 1}$ for all $\\ell$. Then, for all $n_0 \\in \\bZ$ and all $\\gam \\in \\bR$,\n\\[\n\\liminf_{n \\to \\infty} n\n| n - n_0|_\\cD\n\\| n \\alp - \\gam \\| = 0.\n\\]",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2610.15809-06",
+   "label": "MIG",
+   "attribution": "Mixed inhomogeneous Gallagher",
+   "statement": "Let $\\mathcal D=(d_\\ell)_{\\ell\\ge1}$ be a strictly increasing sequence of positive integers with $d_\\ell\\mid d_{\\ell+1}$ for all $\\ell$. Define the $\\mathcal D$-adic pseudo-absolute value by $|n|_{\\mathcal D}=\\min\\{d_\\ell^{-1}: d_\\ell\\mid n\\}$ for $n\\in\\mathbb N$. Conventions not fixed by the source (ambiguities): (i) for negative arguments one presumably takes $|{-m}|_{\\mathcal D}=|m|_{\\mathcal D}$; (ii) $|0|_{\\mathcal D}=0$, taken as the infimum (this only affects the single term $n=n_0$, so it is harmless); (iii) if no $d_\\ell$ divides $n$ (possible when $d_1>1$), the source leaves the value undefined; the natural convention is $|n|_{\\mathcal D}=1$, i.e. $d_0=1$. For $x\\in\\mathbb R$, $\\|x\\|$ is the distance from $x$ to the nearest integer.\n\nConjecture. Let $n_0\\in\\mathbb Z$, $\\gamma\\in\\mathbb R$, and let $\\psi:\\mathbb N\\to[0,\\infty)$ be non-increasing with\n$$\\sum_{n=1}^\\infty \\psi(n)\\,\\max\\{k: d_k\\le n\\}=\\infty$$\n(with the maximum read as $0$ if no $d_k\\le n$). Then for Lebesgue-almost every $\\alpha\\in\\mathbb R$ there are infinitely many $n\\in\\mathbb N$ with\n$$|n-n_0|_{\\mathcal D}\\,\\|n\\alpha-\\gamma\\|<\\psi(n).$$",
+   "source_tex": "\\label{MIG}\nLet $\\cD =(d_\\ell)_{\\ell = 1}^\\infty$ be an increasing  sequence of positive integers such that $d_\\ell \\mid d_{\\ell+1}$ for all $\\ell$. Let $n_0 \\in \\bZ$ and $\\gam \\in \\bR$, and let $\\psi: \\bN \\to [0, \\infty)$ be a non-increasing function such that\n\\[\n\\sum_{n=1}^\\infty\n\\psi(n) \\max \\{ k: d_k \\le n \\}\n= \\infty.\n\\]\nThen, for almost all $\\alp \\in \\bR$, there exist infinitely many $n \\in \\bN$ such that\n\\[\n|n - n_0|_\\cD \\| n \\alp - \\gam \\| < \\psi(n).\n\\]",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Diophantine Problems"
+}

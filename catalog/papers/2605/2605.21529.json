@@ -1,0 +1,27 @@
+{
+ "arxiv": "2605.21529",
+ "version": "v6",
+ "title": "A Matrix-Theoretic Exact Formula for Counting Primes in Intervals Between Consecutive Odd Squares",
+ "authors": [
+  "Wujie Shi"
+ ],
+ "date": "2026-05-19",
+ "category": "math.NT",
+ "area": "Number Theory",
+ "abstract": "Matrix $B=(b_{ij})$ with $b_{ij}=(2j+1)(2j+2i-1)$ was introduced in \\cite{Shi2024} as an additive sieve for odd primes. In this paper we introduce the minimal-anchor function $\\pmin(d)$, the least odd prime $p$ such that $p+d$ is prime (sequence A020483 of the OEIS at index $d/2$), whose finiteness for all even $d$ is exactly the weak Polignac (Maillet) conjecture, i.e.\\ the statement that every row of $B$ contains a semiprime. We prove that for each fixed $z$ the set $\\{d\\ \\text{even}:\\pmin(d)\\le z\\}$ has density zero, with the asymptotic $(π(z)-1)X/\\log X$; consequently no fixed finite set of anchor primes can cover a positive proportion of the rows. Density-one coverage of the rows nevertheless holds, by a classical theorem of Lavrik which we restate in the matrix-$B$ framework: almost every row contains the number of semiprimes predicted by the Hardy--Littlewood conjecture. We formulate quantitative conjectures on $\\pmin$ and support them with numerical data. Every-row coverage (= weak Polignac) is explicitly left open. We prove unconditional lower bounds for $\\pmin$: for every $ψ\\to0$, $\\pmin(d)>ψ(d)\\log d\\log\\log d$ for almost all even $d$, which is the conjectured typical order; and $\\max_{d\\le X}\\pmin(d)\\ge(\\frac12+o(1))\\log X\\log\\log X$. The same counting gives the corresponding lower bounds for the least prime in a Goldbach partition.",
+ "problems": [
+  {
+   "id": "2605.21529-01",
+   "label": "conj",
+   "attribution": null,
+   "statement": "For an even integer $d\\ge 2$ define $p_{\\min}(d)$ as the least odd prime $p$ such that $p+d$ is also prime ($p_{\\min}(d)=\\infty$ if no such prime exists); this is OEIS A020483 at index $d/2$. (Equivalently, in terms of the matrix $B=(b_{ij})$, $b_{ij}=(2j+1)(2j+2i-1)$, row $d/2+1$ of $B$ contains a semiprime $p(p+d)$.)\n\nConjecture.\n(i) (Weak Polignac / Maillet) $p_{\\min}(d)<\\infty$ for every even $d\\ge 2$, i.e. every even number is a difference of two primes.\n(ii) For every $\\varepsilon>0$, $p_{\\min}(d)\\ll_\\varepsilon (\\log d)^{2+\\varepsilon}$ as $d\\to\\infty$ over even $d$. More precisely (heuristic Cramér-type form), $\\max_{d\\le X,\\ d\\text{ even}} p_{\\min}(d)\\asymp (\\log X)^2\\log\\log X$ as $X\\to\\infty$.\n\nRemarks: (ii) implies (i) for all sufficiently large $d$ only in combination with finiteness; the paper treats (ii) as a quantitative heuristic supported by data (recorded maximum $3307$ near $d\\approx5\\times10^{11}$). The two formulations in (ii) are not equivalent (the $\\asymp$ statement also claims a matching lower bound); the paper states both without specifying which is primary. The paper proves unconditionally only lower bounds: $p_{\\min}(d)>\\psi(d)\\log d\\log\\log d$ for almost all even $d$ (any $\\psi\\to0$) and $\\max_{d\\le X}p_{\\min}(d)\\ge(\\tfrac12+o(1))\\log X\\log\\log X$.",
+   "source_tex": "\\label{conj}\n(i) $\\pmin(d)<\\infty$ for every even $d$ (weak Polignac/Maillet; equivalently, every row of $B$ contains a semiprime). (ii) $\\pmin(d)\\ll_\\varepsilon(\\log d)^{2+\\varepsilon}$; more precisely, a Cram\\'er-type computation suggests $\\max_{d\\le X}\\pmin(d)\\asymp(\\log X)^2\\log\\log X$, consistent with the recorded maximum $3307$ near $d\\approx5\\times10^{11}$, where $(\\log d)^2\\log\\log d\\approx2.4\\times10^3$.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Analytic Number Theory"
+}

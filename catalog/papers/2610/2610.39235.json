@@ -1,0 +1,27 @@
+{
+ "arxiv": "2610.39235",
+ "version": "v1",
+ "title": "Error terms for sums of two linear transformations",
+ "authors": [
+  "Xiao-Hui Yan"
+ ],
+ "date": "2026-10-29",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "Let $d$ be a positive integer, and let $\\mathcal L_1,\\mathcal L_2$ be irreducible and coprime linear transformations from $\\mathbb{Z}^d$ to $\\mathbb{Z}^d$. In this paper, we prove that, for every finite nonempty set $A\\subseteq\\mathbb{Z}^d$, \\[ |\\mathcal L_1A+\\mathcal L_2A| \\ge \\left(|\\det\\mathcal L_1|^{1/d}+|\\det\\mathcal L_2|^{1/d}\\right)^d|A|-O\\left(|A|^{1-1/d}\\right). \\] This confirms the conjecture of Conlon and Lim on the error term for two linear transformations.",
+ "problems": [
+  {
+   "id": "2610.39235-01",
+   "label": "conj:CL-asymptotic",
+   "attribution": null,
+   "statement": "Let $d\\ge 1$ and $k\\ge 1$ be integers, and let $\\mathcal L_1,\\dots,\\mathcal L_k$ be linear maps $\\mathbb Z^d\\to\\mathbb Z^d$, i.e. $d\\times d$ integer matrices, each invertible over $\\mathbb Q$. For a finite $A\\subseteq\\mathbb Z^d$ write $\\mathcal L A=\\{\\mathcal L a: a\\in A\\}$ and $\\mathcal L_1A+\\dots+\\mathcal L_kA=\\{x_1+\\dots+x_k: x_i\\in\\mathcal L_iA\\}$.\n\nThe family is called *irreducible* if there are no subspaces $U,V\\subseteq\\mathbb Q^d$ with $0<\\dim U=\\dim V<d$ such that $\\mathcal L_iU\\subseteq V$ for every $i$. It is called *coprime* if there are no invertible rational matrices $P,Q$ with $0<|\\det P\\det Q|<1$ such that $P\\mathcal L_iQ$ has integer entries for every $i$.\n\n**Conjecture (Conlon–Lim, Conjecture 1.4).** If $\\mathcal L_1,\\dots,\\mathcal L_k$ are irreducible and coprime, then for every finite nonempty $A\\subseteq\\mathbb Z^d$\n$$|\\mathcal L_1A+\\cdots+\\mathcal L_kA|\\ \\ge\\ \\Big(\\sum_{i=1}^k|\\det\\mathcal L_i|^{1/d}\\Big)^d|A|-o(|A|),$$\nwhere the $o(|A|)$ term may depend on $d$ and on $\\mathcal L_1,\\dots,\\mathcal L_k$ but not on $A$, and is taken as $|A|\\to\\infty$.\n\nNote: for $k=2$ this is already a theorem (Conlon–Lim, Thm 1.5, with error $D|A|^{1-\\sigma}$; the present paper improves the error to $O(|A|^{1-1/d})$). For $d=1$ it is Bukh's theorem. So the case that remains open is $k\\ge3$ with $d\\ge2$.",
+   "source_tex": "\\cite[Conjecture 1.4]{CL}\n\\label{conj:CL-asymptotic}\nLet $\\mathcal L_1,\\ldots,\\mathcal L_k$ be irreducible and coprime\nlinear transformations from $\\Z^d$ to $\\Z^d$.\nThen, for every finite nonempty set $A\\subseteq\\Z^d$,\n\\[\n |\\mathcal L_1A+\\cdots+\\mathcal L_kA|\n \\ge\\left(\\sum_{i=1}^k|\\det\\mathcal L_i|^{1/d}\\right)^d|A|-o(|A|).\n\\]",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Additive Combinatorics"
+}

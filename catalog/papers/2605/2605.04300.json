@@ -1,0 +1,29 @@
+{
+ "arxiv": "2605.04300",
+ "version": "v1",
+ "title": "Thinned Quantile Shares are Universally Feasible",
+ "authors": [
+  "Vishesh Jain",
+  "Clayton Mizgerd",
+  "Shyam Ravichandran"
+ ],
+ "date": "2026-05-05",
+ "category": "math.ST",
+ "area": "Probability & Statistics",
+ "abstract": "Quantile shares, introduced by Babichenko, Feldman, Holzman, and Narayan [STOC 2024], offer an ordinal, self-maximizing, and interpretable benchmark for fair division of indivisible goods, but their universal feasibility is known only conditional on the rainbow Erdős matching conjecture (EMC). Specifically, Babichenko et al. showed that assuming the rainbow EMC in the near-perfect matching regime, the $(1/2e)$-quantile share is universally feasible. In contrast, a simple argument shows that the $q$-quantile share can be infeasible for any $q > 1/e$. We introduce a one-parameter refinement of quantile shares, the $c$-thinned quantile share, obtained by thinning the inclusion probability in the random benchmark bundle by a factor of $c$ for a fixed constant $c\\in(0,1]$. Our main result is that there exists a universal constant $c >0$ for which the $c$-thinned $e^{-c}$-quantile share is unconditionally universally feasible; this is best possible in the sense that for any $c \\in (0,1]$, the $c$-thinned $q$-quantile share can be infeasible for any $q > e^{-c}$. Prior to this work, the only nontrivial share known to be universally feasible was Feige's residual maximin share. The thinning viewpoint also lets us remove the factor-two loss in the conditional result for the original quantile share: assuming the rainbow EMC, the $(1/e)$-quantile share is universally feasible.",
+ "problems": [
+  {
+   "id": "2605.04300-01",
+   "label": "conj:rainbow",
+   "attribution": "Rainbow Erdős matching conjecture",
+   "statement": "Let $n,k,M\\in\\mathbb N$ with $M\\ge nk$, and write $\\binom{[M]}{k}$ for the family of all $k$-element subsets of $[M]=\\{1,\\dots,M\\}$. Families $\\mathcal F_1,\\dots,\\mathcal F_n\\subseteq\\binom{[M]}{k}$ are called \\emph{cross-dependent} if there is no choice of $F_1\\in\\mathcal F_1,\\dots,F_n\\in\\mathcal F_n$ with $F_1,\\dots,F_n$ pairwise disjoint (that is, there is no rainbow matching of size $n$). Conjecture (rainbow Erdős matching conjecture, Aharoni–Howard; Huang–Loh–Sudakov): if $\\mathcal F_1,\\dots,\\mathcal F_n$ are cross-dependent, then\n$$\\min_{j\\in[n]}|\\mathcal F_j|\\le\\max\\left\\{\\binom{M}{k}-\\binom{M-n+1}{k},\\ \\binom{kn-1}{k}\\right\\}.$$\nThe two terms of the bound come from the extremal constructions \"every set meets a fixed $(n-1)$-set\" and \"every set lies inside a fixed $(kn-1)$-set\". When $\\mathcal F_1=\\dots=\\mathcal F_n$, the statement reduces to the classical Erdős matching conjecture.",
+   "source_tex": "\\label{conj:rainbow}\nLet $n,k,M\\in\\N$ with $M\\ge nk$. If\n\\[\n\\mathcal F_1,\\dots,\\mathcal F_n\\subseteq \\binom{[M]}{k}\n\\]\nare cross-dependent, then\n\\[\n\\min_{j\\in[n]}|\\mathcal F_j|\n\\le\n\\max\\left\\{\n\\binom{M}{k}-\\binom{M-n+1}{k},\\,\n\\binom{kn-1}{k}\n\\right\\}.\n\\]",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Statistics"
+}

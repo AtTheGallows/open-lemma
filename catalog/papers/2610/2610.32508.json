@@ -1,0 +1,39 @@
+{
+ "arxiv": "2610.32508",
+ "version": "v1",
+ "title": "Deterministic Root-Finding over Finite Fields with Elliptic Curves",
+ "authors": [
+  "Pierre-Jean Spaenlehauer"
+ ],
+ "date": "2026-10-23",
+ "category": "cs.SC",
+ "area": "Computer Science",
+ "abstract": "Finding the roots of a polynomial over a finite field $\\mathbb F_q$ in deterministic polynomial time is a long-standing open problem. Classical deterministic methods work in the multiplicative group $\\mathbb F_q^\\times$ and are efficient only when $q-1$ is smooth, which is rarely the case. We propose a method that replaces $\\mathbb F_q^\\times$ by the groups of rational points of an elliptic curve $E$ and of its quadratic twist $\\widetilde E$. The computation splits into an offline phase, which depends only on $\\mathbb F_q$ and outputs a short \\emph{elliptic preprocessing datum} $\\mathcal D$, and an online phase, which processes the input polynomial. Writing $Ξ(\\mathcal D)$ for the largest prime factor of $\\lvert E(\\mathbb F_q)\\rvert\\cdot\\lvert\\widetilde E(\\mathbb F_q)\\rvert$, the online phase is deterministic and finds the roots of any $f\\in\\mathbb F_q[X]$ of degree $n$ within $\\widetilde O(Ξ(\\mathcal D)^2\\,n\\log^2 q+n^ω\\log q+n\\log^3 q)$ operations in $\\mathbb F_q$. A precursor of our method is an algorithm by Rónyai, which recovers the roots through Galois computations over number fields, relies on GRH, and comes with a polynomial bound of unspecified degree; in contrast, our online phase works entirely over $\\mathbb F_q$ and is unconditional. Moreover, $\\mathcal D$ can be certified deterministically and unconditionally in time polynomial in $\\log q$ and $Ξ(\\mathcal D)$. We conjecture that every $\\mathbb F_q$ of large enough characteristic admits a datum with $Ξ(\\mathcal D)\\leq(\\log q)^{O(1)}$, and support this with a heuristic and with experiments. Constructing such a datum in polynomial time remains open.",
+ "problems": [
+  {
+   "id": "2610.32508-01",
+   "label": "conj:main_conj",
+   "attribution": null,
+   "statement": "An integer $m\\ge 1$ is called $B$-smooth if every prime divisor of $m$ is at most $B$. Conjecture: there exist constants $c>0$ and $p_0$ such that for every prime $p\\ge p_0$ and every integer $e\\ge 1$, with $q=p^e$, there exists an integer $U$ with $0\\le U\\le 2\\sqrt q$ and $\\gcd(U,q)=1$ (equivalently $p\\nmid U$; note $U=0$ is excluded, since $\\gcd(0,q)=q$) such that both $q+1-U$ and $q+1+U$ are $(\\log q)^c$-smooth. (The base of the logarithm only changes $c$. Equivalently: the Hasse–Weil interval $[q+1-2\\sqrt q,\\,q+1+2\\sqrt q]$ contains two $(\\log q)^{c}$-smooth integers $N,\\widetilde N$ with $N+\\widetilde N=2(q+1)$ and $N\\not\\equiv 1 \\pmod p$. These are the orders of an ordinary elliptic curve over $\\mathbb F_q$ and of its quadratic twist.)",
+   "source_tex": "\\label{conj:main_conj}\n  There exist constants $c>0$ and $p_0$ such that, for every prime $p\\geq p_0$ and every integer $e\\geq 1$, letting $q=p^e$, there exists an integer $U\\in[0, 2\\sqrt q]$ coprime to $q$ such that both $q+1-U$ and $q+1+U$ are $(\\log q)^{c}$-smooth.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2610.32508-02",
+   "label": "conj:maurer",
+   "attribution": "Smoothness assumption",
+   "statement": "For a prime power $q$, let $I_q = [\\,q+1-2\\sqrt q,\\; q+1+2\\sqrt q\\,]\\cap\\mathbb Z$ (the Hasse–Weil interval). For an integer $N\\ge 2$, let $P^+(N)$ denote its largest prime factor (with $P^+(1)=1$). Define $\\Xi_0(q) = \\min_{N\\in I_q} P^+(N)$, the largest prime factor of the smoothest integer in $I_q$. Conjecture (Maurer 1994, 1999): there exist absolute constants $C, c>0$ such that $\\Xi_0(q) \\le C(\\log q)^{c}$ for all prime powers $q$ (equivalently, $\\Xi_0(q) = (\\log q)^{O(1)}$ as $q\\to\\infty$). Remarks: by Waterhouse's theorem, each $N\\in I_q$ with $\\gcd(q+1-N,q)=1$ is the order of $E(\\mathbb F_q)$ for some elliptic curve $E/\\mathbb F_q$; the source states the conjecture with the plain interval and no such coprimality restriction (for prime $q$ the restriction excludes only $N=q+1$). The source does not specify whether $q$ ranges over primes or all prime powers. Since it is an $O(\\cdot)$ statement, no finite computation can confirm or refute it.",
+   "source_tex": "\\cite[Def.~2 and Conjecture]{maurer1994towards}, \\cite[Sec.~4.1.1]{maurer1999relationship}\\label{conj:maurer}\nThe largest prime factor of the smoothest number in the Hasse--Weil interval $\\intrange{q+1-2\\sqrt q}{q+1+2\\sqrt q}$ is at most $(\\log q)^{O(1)}$.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Symbolic Computation"
+}

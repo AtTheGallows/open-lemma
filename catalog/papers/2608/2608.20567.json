@@ -1,0 +1,39 @@
+{
+ "arxiv": "2608.20567",
+ "version": "v1",
+ "title": "$N$-Koszul algebras of finite global dimension for $N\\geq 3$",
+ "authors": [
+  "So Nakamura"
+ ],
+ "date": "2026-08-20",
+ "category": "math.RA",
+ "area": "Algebra",
+ "abstract": "Let $N\\geq 3$. The class of $N$-Koszul AS regular algebras, or more generally, that of $N$-Koszul AS Gorenstein algebras, has attracted much attention from algebraists. Nevertheless, there have been no known examples of $N$-Koszul AS regular algebras of finite global dimension other than the ones of global dimension $3$. A recent work by Kabbaj showed that, such an $N$-Koszul algebra $A$ of finite global dimension has to have a large global dimension and that $N$ has to be prime, under the assumptions that $(1)$ $A$ has a Hilbert series of weighted polynomial rings and that $(2)$ the trivial $A$-module $\\mathbb{K}$ has a finite free resolution. All AS regular algebras satisfy the latter assumption and are expected to do the former as well. In this paper, we prove that such an $N$-Koszul algebra $A$ must be one of the known $3$-Koszul AS regular algebras of global dimension $3$ if the order of the pole of its Hilbert series $h_A(t)$ at $t=1$ is greater than $\\frac{21d+1}{22}$, where $d$ is the global dimension of $A$. As a corollary, we prove that any $N$-Koszul AS regular algebra $A$ must be one of the known $3$-Koszul AS regular algebras of global dimension $3$ if $A$ has a Hilbert series of weighted polynomial rings and if the GK dimension of $A$ coincides with the global dimension of $A$, both of which have been conjectured to hold for any AS regular algebras.",
+ "problems": [
+  {
+   "id": "2608.20567-01",
+   "label": "Kabbajconj",
+   "attribution": null,
+   "statement": "Let $\\mathbb{K}$ be a field and $N\\ge 3$. Let $A=T(V)/(R)$ be a connected graded $\\mathbb{K}$-algebra generated in degree 1 with $\\dim V<\\infty$ and relations $R\\subseteq V^{\\otimes N}$ (so $A$ is $N$-homogeneous). $A$ is *$N$-Koszul* if the trivial module $\\mathbb{K}=A/A_{\\ge1}$ has a graded projective resolution $P_\\bullet$ in which $P_i$ is generated in degree $\\delta(i)$, where $\\delta(2j)=jN$ and $\\delta(2j+1)=jN+1$. Assume that:\n(a) $A$ has finite global dimension $d$;\n(b) the trivial module $\\mathbb{K}$ has a finite free resolution by finitely generated graded free modules (so the Hilbert series satisfies $h_A(t)=1/p(t)$ for a polynomial $p(t)\\in\\mathbb{Z}[t]$, the characteristic polynomial of $\\mathbb{K}$);\n(c) (Hilbert series hypothesis) $h_A(t)=\\prod_{i=1}^{m}(1-t^{i})^{-n_i}$ for some nonnegative integers $n_i$, i.e. $h_A$ is the Hilbert series of a weighted polynomial ring.\nConjecture (Kabbaj, Conj. 1.3): then $N=3$, $d=3$, and $A$ is a 3-Koszul Artin–Schelter regular algebra of global dimension 3 (i.e. one of the cubic AS regular algebras of dimension 3 classified by Artin–Tate–Van den Bergh, with $h_A(t)=1/((1-t)^2(1-t^2))$).\nKnown: Kabbaj proved under these hypotheses that $d=2k+1$ with $k$ odd, $d\\ge (2^N-4)/N+1$, and $N$ is prime; Nakamura (this paper) proved the conclusion when the order of the pole of $h_A$ at $t=1$ exceeds $(21d+1)/22$. Numerical core: $p(t)=1-\\beta_1t+\\beta_2t^N-\\beta_3t^{N+1}+\\cdots-\\beta_2t^{(k-1)N+1}+\\beta_1t^{kN}-t^{kN+1}$ with $\\beta_i>0$ integers ($\\beta_i=\\dim$ of generating space of $P_i$, palindromic) must equal $\\prod_{i}(1-t^i)^{n_i}$. Ambiguity note: the conclusion includes AS regularity (Gorenstein condition), which is not purely numerical; the Hilbert-series obstruction alone would only show $N=3,d=3$.",
+   "source_tex": "\\cite[Conjecture 1.3]{Kabbaj}\\label{Kabbajconj}\n    Let $N\\geq3$ and $A$ be an $N$-Koszul graded algebra of finite global dimension $d$ whose Hilbert series is that of a weighted polynomial ring. If $\\bbK$ has a finite free resolution, then $A$ is a 3-Koszul AS regular algebra of global dimension 3.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2608.20567-02",
+   "label": null,
+   "attribution": null,
+   "statement": "Let $\\mathbb{K}$ be a field and let $A=\\mathbb{K}\\oplus A_1\\oplus A_2\\oplus\\cdots$ be a finitely generated, connected $\\mathbb{N}$-graded $\\mathbb{K}$-algebra. $A$ is called Artin–Schelter (AS) regular of dimension $d$ if (i) $A$ has finite (graded) global dimension $d$; (ii) $A$ has finite GK dimension, i.e. there are $c,e>0$ with $\\dim_{\\mathbb{K}}A_n\\le c n^e$ for all $n\\ge 1$; (iii) $A$ is Gorenstein: $\\operatorname{Ext}^q_A(\\mathbb{K},A)=0$ for $q\\ne d$ and $\\operatorname{Ext}^d_A(\\mathbb{K},A)\\cong\\mathbb{K}$ (up to a degree shift). Conjecture (Artin–Tate–Van den Bergh, Rogalski; part (4) after Polishchuk–Positselski): every AS regular algebra $A$ of global dimension $d$ satisfies\n(1) $A$ is (left and right) Noetherian;\n(2) $A$ is a domain;\n(3) $\\operatorname{GKdim}A=d$;\n(4) $A$ has the Hilbert series of a weighted polynomial ring, i.e. $h_A(t)=\\sum_n \\dim_{\\mathbb{K}}A_n\\,t^n=\\prod_{i=1}^{d}(1-t^{a_i})^{-1}$ for some positive integers $a_1,\\dots,a_d$.\nNote: the source lists these as expected properties (a collection of four conjectures), not a single statement; they are known for $d\\le 3$ (and partially for $d=4$) but open in general.",
+   "source_tex": "\\cite{ArtinTateVandenBergh}, \\cite{RogalskiAS}\nLet $A$ be an AS regular algebra of global dimension $d$. Then the following should hold:\n    \\begin{enumerate}\n        \\item $A$ is Noetherian.\n        \\item $A$ is a domain.\n        \\item The GK dimension of $A$ equals $d.$\n        \\item(\\cite{PositselskiPolishchuk}) $A$ has the Hilbert series of a weighted polynomial ring.\n    \\end{enumerate}",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Rings & Algebras"
+}

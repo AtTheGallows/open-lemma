@@ -1,0 +1,41 @@
+{
+ "arxiv": "2611.25381",
+ "version": "v1",
+ "title": "Strong chromatic index of graphs with Ore-degree at most nine",
+ "authors": [
+  "Xiaoxue Hu",
+  "Jiangxu Kong",
+  "Yu Xue"
+ ],
+ "date": "2026-11-19",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "The strong chromatic index $χ_s^{\\prime}(G)$ of a graph $G$ is the minimum number of colors in an edgecoloring in which distinct edges at distance at most two in the line graph receive different colors. Let $θ(G)=\\max _{x y \\in E(G)}\\left(d_G(x)+d_G(y)\\right)$ denote the maximum edge weight, also called the Ore-degree, of $G$. We prove that every finite loopless multigraph $G$ with $θ(G) \\leq 9$ satisfies $χ_s^{\\prime}(G) \\leq 28$. For simple graphs, this improves the direct greedy bound from 32 to 28. In particular, it verifies the Erdős-Nešetřil conjecture for simple graphs of maximum degree five whose vertices of degree five form an independent set, using one fewer color than the conjectured bound of 29. When $θ(G)=9$, our bound is four colors above the bound of 24 predicted by the Ore-degree conjecture of Chen, Huang, Yu, and Zhou.",
+ "problems": [
+  {
+   "id": "2611.25381-01",
+   "label": "conj:erdos-nesetril",
+   "attribution": null,
+   "statement": "Let $G$ be a finite simple graph (loopless, no parallel edges; connectedness irrelevant) with maximum degree $\\Delta=\\Delta(G)$. A strong edge-coloring of $G$ is a map $\\varphi:E(G)\\to\\{1,\\dots,k\\}$ such that distinct edges $e,f$ receive different colors whenever they share an endpoint or are joined by an edge of $G$ (i.e. distance at most 2 in the line graph $L(G)$; equivalently each color class is an induced matching). The strong chromatic index $\\chi'_s(G)$ is the least such $k$. Conjecture (Erdős–Nešetřil): for every such $G$,\n\\[\n\\chi'_s(G)\\le \\begin{cases}\\tfrac54\\Delta^2, & \\Delta \\text{ even},\\\\[1mm] \\tfrac14(5\\Delta^2-2\\Delta+1), & \\Delta\\text{ odd}.\\end{cases}\n\\]\nKnown: true for $\\Delta\\le 3$; open for $\\Delta\\ge 4$ (best known: $\\le 21$ for $\\Delta=4$ versus conjectured 20; $\\le 37$ for $\\Delta=5$ versus 29; asymptotically $\\le 1.73\\Delta^2$ for large $\\Delta$). Note: the paper states this as background, not as something it proves; it only proves $\\chi'_s\\le 28$ for multigraphs with Ore-degree $\\le 9$.",
+   "source_tex": "\\label{conj:erdos-nesetril}\nLet $G$ be a finite simple graph with maximum degree $\\Delta$. Then\n\\[\n  \\chi'_s(G)\\le\n  \\begin{cases}\n    \\dfrac54\\Delta^2,\n      & \\Delta\\text{ is even},\\\\[2mm]\n    \\dfrac14(5\\Delta^2-2\\Delta+1),\n      & \\Delta\\text{ is odd}.\n  \\end{cases}\n\\]",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2611.25381-02",
+   "label": "conj:ore-degree",
+   "attribution": null,
+   "statement": "Let $G$ be a finite simple graph (no loops, no parallel edges; connectedness not required). A strong edge-coloring of $G$ is an edge-coloring in which every color class is an induced matching (equivalently, any two distinct edges at distance at most 2 in the line graph, i.e. sharing an endpoint or joined by an edge, receive different colors). Let $\\chi'_s(G)$ be the minimum number of colors in such a coloring. Let $\\theta(G)=\\max_{xy\\in E(G)}(d_G(x)+d_G(y))$ be the maximum edge weight (Ore-degree). Conjecture (Chen, Huang, Yu, Zhou): if $\\theta=\\theta(G)\\ge 5$ and $q=\\lceil\\theta/4\\rceil$, then $\\chi'_s(G)\\le B(\\theta)$ where $B(\\theta)=5q^2-8q+3$ if $\\theta\\equiv1\\pmod 4$, $5q^2-6q+2$ if $\\theta\\equiv2\\pmod 4$, $5q^2-4q+1$ if $\\theta\\equiv3\\pmod 4$, and $5q^2$ if $\\theta\\equiv0\\pmod 4$. (E.g. B(5)=7? computed: q=2, 20-16+3=7; B(7)=13; B(8)=20; B(9): q=3, 45-24+3=24.) Note: for θ=5 the known exceptional graph (C5 plus a vertex adjacent to two nonadjacent cycle vertices) has χ'_s=7, matching B(5)=7.",
+   "source_tex": "\\label{conj:ore-degree}\nLet $G$ be a finite simple graph with maximum edge weight $\\theta=\\theta(G)\\ge5$, and set $q=\\lceil\\theta/4\\rceil$. Then $\\chi'_s(G)\\le B(\\theta)$, where\n\\[\n  B(\\theta)=\n  \\begin{cases}\n    5q^2-8q+3, & \\theta\\equiv1\\pmod4,\\\\\n    5q^2-6q+2, & \\theta\\equiv2\\pmod4,\\\\\n    5q^2-4q+1, & \\theta\\equiv3\\pmod4,\\\\\n    5q^2,      & \\theta\\equiv0\\pmod4.\n  \\end{cases}\n\\]",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Graph Colouring"
+}

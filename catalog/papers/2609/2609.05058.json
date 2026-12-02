@@ -1,0 +1,53 @@
+{
+ "arxiv": "2609.05058",
+ "version": "v1",
+ "title": "Rigidity of complements of bounded-degree graphs",
+ "authors": [
+  "John Haslegrave",
+  "Peleg Michaeli",
+  "Anthony Nixon"
+ ],
+ "date": "2026-09-04",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "Maxwell observed that the graph of any rigid generic framework in $\\mathbb{R}^d$ on $n$ vertices has at least $dn-\\binom{d+1}{2}$ edges. In this article we prove that graphs whose complement has maximum degree at most two and no component isomorphic to a triangle or a square are rigid in the maximum dimension allowed by this observation. In particular, this determines the precise maximum dimension in which the graph obtained from a complete graph $K_{2m}$ by deleting a perfect matching is rigid, resolving a recent conjecture of Lew. We also deduce bounds on the rigidity of complements of bounded-degree graphs more generally, which significantly improve existing degree-based bounds.",
+ "problems": [
+  {
+   "id": "2609.05058-02",
+   "label": "con:KLM",
+   "attribution": null,
+   "statement": "All graphs are finite and simple. A $d$-dimensional framework $(G,p)$ is a graph $G=(V,E)$ with a map $p:V\\to\\mathbb{R}^d$; it is generic if the $d|V|$ coordinates of the points $p(v)$ are algebraically independent over $\\mathbb{Q}$. $(G,p)$ is rigid if every continuous motion of the points preserving all edge lengths $\\|p(u)-p(v)\\|$, $uv\\in E$, preserves all pairwise distances. Generic rigidity depends only on $G$ and $d$ (Asimow–Roth); equivalently, for an $n$-vertex graph with $n\\ge d+1$, $G$ is generically $d$-rigid iff the rigidity matrix $R(G,p)$ (rows indexed by edges $uv$, with entry $p(u)-p(v)$ in the $d$ columns of $u$ and $p(v)-p(u)$ in those of $v$) has rank $dn-\\binom{d+1}{2}$ for generic $p$. $\\delta(G)$ denotes the minimum degree.\n\nConjecture (Krivelevich–Lew–Michaeli). Let $n>d\\ge 1$ be integers and let $G$ be an $n$-vertex graph with\n\\[\\delta(G)\\ge \\max\\Big\\{\\tfrac{n+d}{2}-1,\\; 2d-\\tfrac{d(d+1)}{n}\\Big\\}.\\]\nThen $G$ is generically $d$-rigid.\n\n(Known: true for $d\\le(\\sqrt{8n-15}-1)/4$ and for $d\\le n/29$ (Jordán–Liu–Villányi); the regular case $k=n-2$ (complement a perfect matching, Lew's conjecture) and more generally complements of graphs of max degree $\\le 2$ without $C_3$/$C_4$ components are settled in the source paper. The general statement remains open.)",
+   "source_tex": "\\label{con:KLM}\n  Let $n>d\\ge 1$, and let $G$ be an $n$-vertex graph.\n  If\n  \\[\n    \\delta(G)\\ge\n    \\max\\left\\{\\frac{n+d}{2}-1,\\,\n    2d-\\frac{d(d+1)}{n}\\right\\},\n  \\]\n  then $G$ is generically $d$-rigid.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2609.05058-03",
+   "label": "con:KLM-regular",
+   "attribution": null,
+   "statement": "All graphs are finite and simple. Let $G=(V,E)$ have $n$ vertices. A framework $(G,p)$ in $\\mathbb{R}^d$ with $p:V\\to\\mathbb{R}^d$ generic (coordinates algebraically independent over $\\mathbb{Q}$) is rigid if every continuous motion preserving edge lengths is induced by an isometry of $\\mathbb{R}^d$. Equivalently, for $n\\ge d+1$: the $|E|\\times dn$ rigidity matrix at a generic $p$ has rank $dn-\\binom{d+1}{2}$. $G$ is generically $d$-rigid if this holds; every graph counts as generically $0$-rigid. Define the rigidity dimension $\\mathrm{rig}(G)$ as the largest integer $0\\le d\\le n-1$ such that $G$ is generically $d$-rigid. Define the Maxwell dimension $\\mathsf{M}(G)$ as the largest integer $0\\le d\\le n-1$ with $dn-\\binom{d+1}{2}\\le |E(G)|$. Maxwell's count always gives $\\mathrm{rig}(G)\\le \\mathsf{M}(G)$. $G$ is Maxwell-sharp if $\\mathrm{rig}(G)=\\mathsf{M}(G)$.\n\nConjecture (regular dense case of Krivelevich–Lew–Michaeli): every $k$-regular graph $G$ on $n$ vertices with $k\\ge (3n-6)/4$ is Maxwell-sharp.\n\nKnown: the case $k=n-1$ is trivial. The case $k=n-2$ (complete graph minus a perfect matching, Lew's conjecture) and the case $k=n-3$ are proved in the source paper, except when the complement $\\overline G$ has a connected component isomorphic to $C_3$ or $C_4$. For a $k$-regular graph, the Maxwell condition in dimension $d$ is $k\\ge 2d-d(d+1)/n$. The source's Theorem covers only $\\delta(G)\\ge n-3$ without $C_3$ or $C_4$ components in $\\overline G$. So the open content is (a) $k=n-3$ when $\\overline G$ has $C_3$ or $C_4$ components, and (b) $(3n-6)/4\\le k\\le n-4$.",
+   "source_tex": "\\label{con:KLM-regular}\n  Every $k$-regular $n$-vertex graph with \\mbox{$k\\geq(3n-6)/4$} is Maxwell-sharp.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2609.05058-04",
+   "label": "con:bounded-complement-degree",
+   "attribution": null,
+   "statement": "All graphs are finite and simple. A graph $G=(V,E)$ is \\emph{generically rigid in $\\mathbb{R}^d$} if for a generic map $p:V\\to\\mathbb{R}^d$, every continuous motion of the framework $(G,p)$ that preserves all edge lengths $\\|p(u)-p(v)\\|$, $uv\\in E$, is induced by an isometry of $\\mathbb{R}^d$. Equivalently, the rigidity matrix has rank $d|V|-\\binom{d+1}{2}$ when $|V|\\ge d+1$; complete graphs count as rigid in every dimension. Let $\\operatorname{rig}(G)$ be the largest $d$ such that $G$ is generically rigid in $\\mathbb{R}^d$. The paper takes this as known notation, and the convention for $K_n$ in dimensions $\\ge n$ is irrelevant asymptotically. Note that $\\operatorname{rig}(G)\\le n$ up to $O(1)$ for non-complete $G$ on $n$ vertices. Write $\\overline F$ for the complement of $F$ and $\\Delta(F)$ for its maximum degree.\n\nConjecture (Haslegrave–Michaeli–Nixon). Let $D=D(n)$ satisfy $D(n)=o(n)$. Then, uniformly over all $n$-vertex graphs $F$ with $\\Delta(F)\\le D(n)$,\n$$\\operatorname{rig}(\\overline F)=(1-o(1))\\,n.$$\nThat is, for every $\\varepsilon>0$ there is an $n_0$ such that for all $n\\ge n_0$ and every $n$-vertex graph $F$ with $\\Delta(F)\\le D(n)$, $\\overline F$ is generically rigid in $\\mathbb{R}^d$ for all $d\\le(1-\\varepsilon)n$.\n\nContext: the paper proves this only in weaker forms. For $\\Delta=o(\\sqrt n)$ it shows $\\operatorname{rig}(\\overline F)\\ge n/2+n/(\\Delta+1)-O(\\sqrt n+\\Delta^2)$. For $\\Delta\\le 2$ it gives $\\operatorname{rig}\\ge \\mathsf M-\\lceil\\sigma/2\\rceil$, where $\\mathsf M$ is the Maxwell bound. The paper presents the conjecture as an asymptotic consequence of a conjecture of Krivelevich–Lew–Michaeli (con:KLM).",
+   "source_tex": "\\label{con:bounded-complement-degree}\n  Let $D=D(n)=o(n)$.\n  Then, uniformly over all $n$-vertex graphs $F$ with $\\Delta(F)\\leq D$,\n  \\[\n    \\rig(\\overline{F})=(1-o(1))n.\n  \\]",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Graph Theory"
+}

@@ -1,0 +1,29 @@
+{
+ "arxiv": "2611.31067",
+ "version": null,
+ "title": "$k$-ary Legendre pairs",
+ "authors": [
+  "Ilias S. Kotsireas",
+  "Huaning Liu",
+  "Arne Winterhof"
+ ],
+ "date": "2026-11-23",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "We study $k$-ary Legendre pairs and derive arithmetic restrictions on their existence and balance. For an odd prime $p$, we determine the component sums of a $p$-ary Legendre pair and show that, after normalization, each component has fixed symbol composition. As a consequence, every $p$-ary Legendre pair of length $\\ell$ yields a Butson Hadamard matrix $H(2p,2\\ell+2)$. For ternary Legendre pairs we combine fixed-content necklaces, integral-PAF symmetries, exact half-frequency restrictions, compression-decompression, and PSD tests. These reductions lead to ternary Legendre pairs for every admissible length $\\ell\\le32$. We conjecture that ternary Legendre pairs exist for every admissible length.",
+ "problems": [
+  {
+   "id": "2611.31067-01",
+   "label": null,
+   "attribution": null,
+   "statement": "Let $\\xi_3=e^{2\\pi i/3}$. For a sequence $A=(a_0,\\dots,a_{\\ell-1})$ with entries in $\\{1,\\xi_3,\\xi_3^2\\}$ (often written by exponent words $r_j\\in\\{0,1,2\\}$, $a_j=\\xi_3^{r_j}$), its periodic autocorrelation function is\n$$PAF(A,s)=\\sum_{j=0}^{\\ell-1} a_j\\,\\overline{a_{j+s}},\\qquad \\text{indices mod } \\ell.$$\nA pair $(A,B)$ of such sequences of length $\\ell$ is a ternary Legendre pair if\n$$PAF(A,s)+PAF(B,s)=-2\\quad\\text{for all } s=1,\\dots,\\ell-1.$$\nThe paper calls a length $\\ell$ admissible when $\\ell\\equiv -1\\pmod 3$ (this congruence is the necessary condition coming from the balance theorem / component sums for $p=3$).\n\nConjecture (Kotsireas–Liu–Winterhof): for every positive integer $\\ell\\equiv 2\\pmod 3$ there is a ternary Legendre pair of length $\\ell$.\n\nKnown status: the paper constructs examples for every admissible $\\ell\\le 32$. The next open cases are $\\ell=35$ and $\\ell=38$. Possible ambiguity: the excerpt calls the lengths \"admissible\" and states the condition $\\ell\\equiv-1\\pmod 3$. It does not say whether other necessary conditions (for example the half-frequency restrictions at even $\\ell$) could rule out some of these lengths. As written, the conjecture covers all $\\ell\\equiv 2\\pmod 3$.",
+   "source_tex": "Ternary Legendre pairs exist for every admissible length $\\ell\\equiv -1\\pmod 3$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Designs & Codes"
+}

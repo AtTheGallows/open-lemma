@@ -1,0 +1,64 @@
+{
+ "arxiv": "2611.11404",
+ "version": "v1",
+ "title": "Revisiting the conjectures of Shapiro and Schanuel",
+ "authors": [
+  "Paola D'Aquino",
+  "Sebastian Eterović"
+ ],
+ "date": "2026-11-08",
+ "category": "math.NT",
+ "area": "Number Theory",
+ "abstract": "We tackle Shapiro's conjecture for exponential polynomials where the coefficients are polynomials, and show that it follows from Schanuel's conjecture. More concretely, given exponential polynomials $f$ and $g$ with infinitely many common zeros, we show that Schanuel's conjecture implies that there is an exponential polynomial $h$ vanishing precisely at all the common zeros of $f$ and $g$.",
+ "problems": [
+  {
+   "id": "2611.11404-01",
+   "label": "conj:shapiro",
+   "attribution": "Shapiro",
+   "statement": "Let $\\mathcal{E}_s(\\mathbb{C}) = \\{\\sum_{i=1}^n \\lambda_i e^{\\mu_i z} : \\lambda_i,\\mu_i\\in\\mathbb{C}\\}$ (exponential sums) and $\\mathcal{E}_p(\\mathbb{C}) = \\{\\sum_{i=1}^n \\lambda_i(z) e^{\\mu_i z} : \\lambda_i\\in\\mathbb{C}[z],\\ \\mu_i\\in\\mathbb{C}\\}$ (exponential polynomials), viewed as rings of entire functions in $z\\in\\mathbb{C}$.\n\nShapiro's conjecture (1958): If $f,g\\in\\mathcal{E}_p(\\mathbb{C})$ have infinitely many common zeros, then there is a transcendental (i.e., not a polynomial) $h\\in\\mathcal{E}_p(\\mathbb{C})$ that divides both, meaning $f/h$ and $g/h$ are entire functions; in Shapiro's formulation $f$ and $g$ are both multiples of $h$.\n\nAmbiguity: the source does not pin down whether the conjecture is meant for $\\mathcal{E}_s(\\mathbb{C})$ (restricted version, the one usually called \"Shapiro's conjecture\") or for $\\mathcal{E}_p(\\mathbb{C})$ (unrestricted version). It is also not stated whether the quotients $f/h$, $g/h$ must lie in the same ring or only need to be entire. The paper proves that the unrestricted version follows from Schanuel's conjecture. Both versions remain open unconditionally.",
+   "source_tex": "{shapiro}}}]\n\\label{conj:shapiro}\n     If two exponential polynomials have infinitely many zeroes\nin common, they are both multiples of some third (entire transcendental)\nexponential polynomial.",
+   "self_contained": false,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2611.11404-02",
+   "label": "conj:schanuel",
+   "attribution": "Schanuel",
+   "statement": "Schanuel's conjecture. Let $n\\ge 1$. If $z_1,\\ldots,z_n\\in\\mathbb{C}$ are linearly independent over $\\mathbb{Q}$, then the field $\\mathbb{Q}(z_1,\\ldots,z_n,e^{z_1},\\ldots,e^{z_n})$ has transcendence degree at least $n$ over $\\mathbb{Q}$:\n$$\\operatorname{tr.deg}_{\\mathbb{Q}}\\,\\mathbb{Q}(z_1,\\ldots,z_n,e^{z_1},\\ldots,e^{z_n})\\ \\ge\\ n.$$\nHere $\\exp$ is the usual complex exponential. The paper does not attempt to prove this. It uses it as a hypothesis to show that for nonzero exponential polynomials $f,g\\in\\mathcal{E}_p(\\mathbb{C})$ (finite sums $\\sum_i P_i(z)e^{\\lambda_i z}$ with $P_i\\in\\mathbb{C}[z]$ and $\\lambda_i\\in\\mathbb{C}$) that have infinitely many common zeros, there is some $h\\in\\mathcal{E}_p(\\mathbb{C})$ whose zero set is exactly the set of common zeros of $f$ and $g$.",
+   "source_tex": "{lang:trans}}}]\n\\label{conj:schanuel}\nIf $z_{1},\\ldots,z_{n}\\in\\C$ are $\\Q$-linearly independent, then\n\\begin{equation*}\n    \\td_{\\Q}\\Q\\left(\\mathbf{z},\\exp(\\mathbf{z})\\right)\\geq n.\n\\end{equation*}",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2611.11404-03",
+   "label": "conj:zp",
+   "attribution": "Multiplicative Zilber–Pink",
+   "statement": "Let $F$ be an algebraically closed field of characteristic zero and, for $n\\ge 1$, let $\\mathbb{G}_m^n(F)=(F^\\times)^n$ be the algebraic torus. An irreducible subvariety $W\\subseteq \\mathbb{G}_m^n(F)$ is \\emph{weakly special} if it is a coset $\\mathbf{c}T$ of an algebraic subtorus $T$ (a connected algebraic subgroup), and \\emph{special} if it is a torsion coset, i.e. $\\mathbf{c}T$ with $\\mathbf{c}$ of finite order. Let $\\mathscr{S}_n$ be the set of special subvarieties of $\\mathbb{G}_m^n(F)$. For subvarieties $V,W$ of a smooth irreducible variety $Z$, an irreducible component $X$ of $V\\cap W$ is \\emph{atypical} if $\\dim X>\\dim V+\\dim W-\\dim Z$. An irreducible subvariety $X\\subseteq V$ is an \\emph{$\\mathscr{S}_n$-atypical component of $V$} if there is $S\\in\\mathscr{S}_n$ with $X$ an atypical component of $V\\cap S$ (in $Z=\\mathbb{G}_m^n(F)$); it is \\emph{$\\mathscr{S}_n$-maximal} if it is not properly contained in another $\\mathscr{S}_n$-atypical component of $V$.\n\n\\textbf{Conjecture (Multiplicative Zilber–Pink / Zilber's CIT).} For every $n\\ge1$ and every (Zariski closed) subvariety $V\\subseteq \\mathbb{G}_m^n(F)$, $V$ has only finitely many maximal $\\mathscr{S}_n$-atypical components.\n\n(Remark: the source does not specify whether $V$ is irreducible or defined over a smaller field; the standard formulation allows arbitrary closed subvarieties, equivalently irreducible ones by taking components. It is equivalent to the usual Zilber–Pink conjecture for $\\mathbb{G}_m^n$, known in special cases, e.g. curves (Maurin, Bombieri–Masser–Zannier) and the Manin–Mumford-type cases, but open in general.)",
+   "source_tex": "\\label{conj:zp}\nFor every positive integer $n$, every variety $V\\subseteq\\mathbb{G}_m^n(F)$ has only finitely many maximal $\\mathscr{S}_n$-atypical components.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2611.11404-04",
+   "label": "conj:unifschanuel",
+   "attribution": null,
+   "statement": "Notation: for $n\\ge1$ let $\\mathcal{G}^n = \\mathbb{G}_a^n\\times\\mathbb{G}_m^n$, so $\\mathcal{G}^n(\\overline{\\mathbb{C}})=\\mathbb{C}^n\\times(\\mathbb{C}^\\times)^n$. A torsion coset of $\\mathbb{G}_m^n$ is a coset $\\zeta T$ of an algebraic subtorus $T$ by a torsion point $\\zeta$; it is proper if $\\ne \\mathbb{G}_m^n$.\n\nConjecture (uniform Schanuel for $(\\mathbb{C},\\exp)$). For every positive integer $n$ and every algebraic subvariety $V\\subseteq \\mathbb{C}^n\\times(\\mathbb{C}^\\times)^n$ defined over $\\overline{\\mathbb{Q}}$ with $\\dim V<n$, there exist a finite set $\\mathscr{L}$ of proper linear subspaces of $\\mathbb{C}^n$ defined over $\\mathbb{Q}$ and a finite set $\\mathcal{H}$ of proper torsion cosets of $(\\mathbb{C}^\\times)^n$, each of codimension at least $2$, such that for every $\\mathbf{z}=(z_1,\\dots,z_n)\\in\\mathbb{C}^n$ with $(\\mathbf{z},\\exp(\\mathbf{z}))=(z_1,\\dots,z_n,e^{z_1},\\dots,e^{z_n})\\in V$, either $\\mathbf{z}\\in L$ for some $L\\in\\mathscr{L}$, or $\\exp(\\mathbf{z})\\in H$ for some $H\\in\\mathcal{H}$.\n\n(Remark: this implies Schanuel's conjecture for $\\mathbb{C}$; by Pila it follows from Schanuel's conjecture plus the multiplicative Zilber–Pink conjecture. The phrase \"dimension of $V$\" refers to its dimension as an algebraic variety; the codimension condition on $H$ is as stated in the source and is not further justified there.)",
+   "source_tex": "\\label{conj:unifschanuel}\n    $(\\C,\\exp)$ satisfies the uniform version of Schanuel's conjecture.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Diophantine Problems"
+}

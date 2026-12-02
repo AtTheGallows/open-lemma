@@ -1,0 +1,28 @@
+{
+ "arxiv": "2609.30893",
+ "version": "v1",
+ "title": "Two-coloring cubic graphs with small monochromatic components, but without singletons",
+ "authors": [
+  "János Barát",
+  "Zoltán L. Blázsik"
+ ],
+ "date": "2026-09-25",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "We combine two coloring aspects that work in opposite directions. One can 2-color the vertices of a cubic graph such that each monochromatic component is very small. One can also 2-color the vertices of a cubic graph such that each monochromatic component has degree at least 1. As an intended tool for solving a special case of Wegner's conjecture, Thomassen formulated a conjecture that combined the two previous properties. This led to the concept of a crumby coloring. However it turned out that there are cubic graphs without such coloring. Here we try to see what natural relaxations of the original concept might hold for each cubic graph. We show there exists a constant $c$ such that every cubic graph has a vertex 2-coloring such that every monochromatic component has at least 2 and at most $c$ vertices. We also prove an unbalanced version, which is the natural relaxation of the crumby coloring.",
+ "problems": [
+  {
+   "id": "2609.30893-01",
+   "label": "conj",
+   "attribution": null,
+   "statement": "Let $G$ be a finite simple cubic (3-regular) graph that is 2-edge-connected (connected and bridgeless). A red–blue colouring is a map $c:V(G)\\to\\{\\text{red},\\text{blue}\\}$. A monochromatic component is a connected component of the induced subgraph $G[c^{-1}(\\text{red})]$ or $G[c^{-1}(\\text{blue})]$. The radius of a connected graph $H$ is $\\min_{v\\in V(H)}\\max_{u\\in V(H)} d_H(u,v)$, where $d_H$ is the distance inside $H$ itself (presumably the intended reading; the source does not say explicitly whether distances are measured in $H$ or in $G$).\n\nConjecture: every such $G$ has a red–blue colouring in which every monochromatic component $H$ satisfies $1\\le \\operatorname{rad}(H)\\le 2$. Equivalently, no monochromatic component is a single vertex, and each monochromatic component has a vertex $v$ such that every vertex of the component is at distance at most 2 from $v$ within the component.\n\nThe authors state that the conjecture has been verified for all such graphs with at most 18 vertices. Context: the Petersen graph shows that radius 1 alone is not achievable, and the hypothesis of 2-edge-connectivity is assumed explicitly, presumably because graphs with bridges can fail.",
+   "source_tex": "\\label{conj}\nIf $G$ is a cubic $2$-edge-connected graph, then there is a red-blue coloring of the vertices of $G$ such that every monochromatic component\n has radius at least $1$ and at most $2$. This is true up to 18 vertices.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Graph Colouring"
+}

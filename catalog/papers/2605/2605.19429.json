@@ -1,0 +1,41 @@
+{
+ "arxiv": "2605.19429",
+ "version": "v1",
+ "title": "Equidistribution of mesh patterns of short length",
+ "authors": [
+  "Xinyu Su",
+  "Sergey Kitaev",
+  "Jiahao Zhang"
+ ],
+ "date": "2026-05-19",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "We study the equidistribution of mesh patterns of length 2. We show that the number of equidistribution equivalence classes lies between 105 and 108, and conjecture that it is exactly 105. As a consequence, we obtain an upper bound of 49 Wilf-classes, improving the previously known bound of 56 due to Hilmarsson et al., and reducing the problem to three remaining conjectural equivalences (with the actual number conjectured to be 46). Our approach combines bijective constructions, generating functions, recurrence relations, and structural symmetries. We establish several new equidistribution results, including four previously unknown distribution classes, connect numerous patterns to known distributions in the literature, and resolve seven open pattern-avoidance enumeration problems posed by Hilmarsson et al. This work provides a near-complete classification of mesh patterns of length 2 and unifies several previously isolated results within a coherent framework.",
+ "problems": [
+  {
+   "id": "2605.19429-01",
+   "label": null,
+   "attribution": null,
+   "statement": "A mesh pattern of length 2 is a pair $p=(\\tau,R)$ with $\\tau\\in\\{12,21\\}$ and $R\\subseteq\\{0,1,2\\}^2$ a set of shaded boxes, where box $(i,j)$ is the unit square $[i,i+1]\\times[j,j+1]$ in the plot of $\\tau$ (points $(1,\\tau(1)),(2,\\tau(2))$). There are $2\\cdot 2^9=1024$ such patterns. An occurrence of $p$ in a permutation $\\pi\\in S_n$ is a pair of positions $a<b$ such that $\\pi(a)\\pi(b)$ is order-isomorphic to $\\tau$ and, for every shaded box $(i,j)\\in R$, the corresponding region of the plot of $\\pi$ (horizontally between the $i$-th and $(i+1)$-th chosen positions, using $0$ and $n+1$ as sentinels; vertically between the $j$-th and $(j+1)$-th smallest chosen values, using $0$ and $n+1$ as sentinels) contains no point of $\\pi$. Let $s_{n,k}(p)=\\#\\{\\pi\\in S_n : \\pi \\text{ has exactly } k \\text{ occurrences of } p\\}$. Two patterns $p,q$ are distribution-equivalent (equidistributed) if $s_{n,k}(p)=s_{n,k}(q)$ for all $n\\ge 0$ and all $k\\ge 0$. Conjecture: this equivalence relation has exactly $105$ classes on the set of the $1024$ mesh patterns of length 2. (The paper proves the number lies in $[105,108]$; the conjecture is equivalent to three remaining conjectural equivalences between already-established classes, listed in a table of the paper, one of which merges the two sets of four patterns with underlying pattern $12$ and shadings $\\{(0,2),(2,2),(1,1),(2,1),(0,0)\\}$, $\\{(0,2),(2,2),(1,1),(0,0),(1,0)\\}$, $\\{(1,2),(2,2),(1,1),(0,0),(2,0)\\}$, $\\{(2,2),(0,1),(1,1),(0,0),(2,0)\\}$ and $\\{(0,2),(2,2),(0,1),(1,1),(2,0)\\}$, $\\{(0,2),(1,2),(1,1),(0,0),(2,0)\\}$, $\\{(0,2),(1,1),(2,1),(0,0),(2,0)\\}$, $\\{(0,2),(2,2),(1,1),(1,0),(2,0)\\}$.)",
+   "source_tex": "There are exactly $105$ equivalence classes with respect to distribution for mesh patterns of length~$2$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2605.19429-02",
+   "label": null,
+   "attribution": null,
+   "statement": "**Definitions.** A mesh pattern of length 2 with underlying permutation $12$ is a pair $(12,R)$, where $R\\subseteq\\{0,1,2\\}^2$ is a set of shaded boxes. Box $(i,j)$ is the open unit square $(i,i+1)\\times(j,j+1)$ in the diagram of the points $(1,1),(2,2)$; $i$ indexes the column and $j$ the row, so $(0,0)$ is the bottom-left box. (This is the standard Brändén–Claesson/Kitaev convention for the macro \\pattern{..}{2}{1/1,2/2}{list of i/j}. It is assumed here and should be checked against the paper's figures.)\n\nLet $\\sigma\\in S_n$. An occurrence of $(12,R)$ in $\\sigma$ is a pair of positions $a<b$ with $\\sigma(a)<\\sigma(b)$ such that, for every $(i,j)\\in R$, no point $(k,\\sigma(k))$ of $\\sigma$ lies in the corresponding region. Columns: $i=0$ means $k<a$, $i=1$ means $a<k<b$, $i=2$ means $k>b$. Rows: $j=0$ means $\\sigma(k)<\\sigma(a)$, $j=1$ means $\\sigma(a)<\\sigma(k)<\\sigma(b)$, $j=2$ means $\\sigma(k)>\\sigma(b)$.\n\nTwo mesh patterns $p,q$ are *equivalent with respect to distribution* (equidistributed) if, for every $n\\ge 1$ and every $k\\ge 0$, the number of $\\sigma\\in S_n$ with exactly $k$ occurrences of $p$ equals the number with exactly $k$ occurrences of $q$.\n\n**Conjecture (Su–Kitaev–Zhang).** Consider the following eight patterns, each with underlying permutation $12$ and given by its shading set $R$:\n- Set A: $R_1=\\{(0,2),(2,2),(1,1),(2,1),(0,0)\\}$, $R_2=\\{(0,2),(2,2),(1,1),(0,0),(1,0)\\}$, $R_3=\\{(1,2),(2,2),(1,1),(0,0),(2,0)\\}$, $R_4=\\{(2,2),(0,1),(1,1),(0,0),(2,0)\\}$.\n- Set B: $R_5=\\{(0,2),(2,2),(0,1),(1,1),(2,0)\\}$, $R_6=\\{(0,2),(1,2),(1,1),(0,0),(2,0)\\}$, $R_7=\\{(0,2),(1,1),(2,1),(0,0),(2,0)\\}$, $R_8=\\{(0,2),(2,2),(1,1),(1,0),(2,0)\\}$.\n\nThen any two of these eight patterns are equidistributed on $S_n$ for all $n$.\n\nThe paper presumably proves equidistribution within each set, so the open content is that a pattern of set A is equidistributed with a pattern of set B. In particular this would imply that the two sets are Wilf-equivalent.",
+   "source_tex": "Any two patterns belonging to the union of the following two sets are equivalent: $\\left\\{\n\\pattern{scale=0.6}{2}{1/1,2/2}{0/2,2/2,1/1,2/1,0/0},\n\\pattern{scale=0.6}{2}{1/1,2/2}{0/2,2/2,1/1,0/0,1/0},\n\\pattern{scale=0.6}{2}{1/1,2/2}{1/2,2/2,1/1,0/0,2/0},\n\\pattern{scale=0.6}{2}{1/1,2/2}{2/2,0/1,1/1,0/0,2/0}\n\\right\\}$\nand $\\left\\{\n\\pattern{scale=0.6}{2}{1/1,2/2}{0/2,2/2,0/1,1/1,2/0},\n\\pattern{scale=0.6}{2}{1/1,2/2}{0/2,1/2,1/1,0/0,2/0},\n\\pattern{scale=0.6}{2}{1/1,2/2}{0/2,1/1,2/1,0/0,2/0},\n\\pattern{scale=0.6}{2}{1/1,2/2}{0/2,2/2,1/1,1/0,2/0}\n\\right\\}$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Permutations & Patterns"
+}

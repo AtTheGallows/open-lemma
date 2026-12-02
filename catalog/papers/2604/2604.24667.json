@@ -1,0 +1,76 @@
+{
+ "arxiv": "2604.24667",
+ "version": "v1",
+ "title": "Principal Matroid Determinants",
+ "authors": [
+  "Saiei-Jaeyeong Matsubara-Heo",
+  "Simon Telen"
+ ],
+ "date": "2026-04-27",
+ "category": "math.AG",
+ "area": "Algebraic Geometry",
+ "abstract": "We develop a theory of principal determinants and hypergeometric systems for realizable matroids. Our framework parallels the toric theory of Gel'fand, Kapranov, and Zelevinsky (GKZ), but with the combinatorics of matroids and their flats replacing the usual role of polytopes and their faces. In this analogy, the toric variety is replaced by a reciprocal linear space. The {principal $A$-determinant} is replaced by the {principal matroid determinant}, defined as a specialization of a resultant. The GKZ hypergeometric system is replaced by the {matroid hypergeometric system}, a holonomic $D$-module of combinatorial nature whose singular locus is conjectured to be the principal matroid~determinant.",
+ "problems": [
+  {
+   "id": "2604.24667-01",
+   "label": "conj:multiplicities",
+   "attribution": null,
+   "statement": "Setting (reconstructed; the paper's precise definitions are not in the excerpt). Let $L\\subset\\mathbb{C}^n$ be a linear subspace and $M(L)$ its realizable matroid on ground set $[n]$, with lattice of flats $\\mathcal{F}(M(L))$. The reciprocal linear space is $L^{-1}=\\overline{\\{(x_1^{-1},\\dots,x_n^{-1}) : x\\in L\\cap(\\mathbb{C}^*)^n\\}}$. Presumably $L^{-2}$ is defined analogously from the coordinatewise map $x\\mapsto x^{-2}$, i.e. $L^{-2}=\\overline{\\{(x_1^{-2},\\dots,x_n^{-2}) : x\\in L\\cap(\\mathbb{C}^*)^n\\}}$; the exact definition is not given here. For a flat $F$, $\\Lambda_F$ is a coordinate subspace attached to $F$, $T_F$ is the corresponding torus orbit (coordinate stratum) of the ambient space, $L_F$ is the restriction/contraction of $L$ attached to $F$, and $\\nabla(X)$ is the projective dual variety of $X$; $\\Delta(X)$ is its defining polynomial when it is a hypersurface. The principal matroid determinant $E_L(z)$ is defined as a specialization of a resultant, and (Corollary \"factorization\" of the paper) it factors as\n$$E_L=\\prod_{F\\in\\mathcal{F}(M(L))\\,:\\,\\nabla(L^{-1}\\cap\\Lambda_F)\\text{ is a hypersurface}}\\Delta(L^{-1}\\cap\\Lambda_F)^{m_F},\\qquad m_F\\ge1 .$$\nConjecture. For every flat $F$ such that $\\nabla(L^{-1}\\cap\\Lambda_F)$ is a hypersurface, the exponent $m_F$ equals the local multiplicity (Hilbert–Samuel multiplicity) of the variety $L^{-2}$ at a generic point of the stratum $L^{-2}\\cap T_F$.\nThis is the analogue of GKZ (Chapter 10, Theorem 1.2): $E_A=\\prod_{Q}\\Delta(X_{A_Q})^{m_Q}$, where $m_Q$ is the multiplicity of $X_A$ along the torus orbit of the face $Q$.\nAmbiguity: the definitions of $L^{-2}$, $\\Lambda_F$, $T_F$, $E_L$, and the exact indexing of the factorization (flat $F$ versus its complement, restriction versus contraction) are not in the excerpt. They must be taken from the paper (Matsubara-Heo–Telen, \"Principal Matroid Determinants\", 2026).",
+   "source_tex": "\\label{conj:multiplicities}\n   Consider the factorization of $E_L$ from Corollary \\ref{cor:factorization}. For each flat $F \\in {\\cal F}(M(L))$ such that $\\nabla(L^{-1} \\cap \\Lambda_F)$ is a hypersurface, the exponent $m_F$ equals the local multiplicity of $L^{-2}$ along the stratum $L^{-2} \\cap T_F$.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2604.24667-02",
+   "label": "conj:dualdefectivity",
+   "attribution": null,
+   "statement": "Let $L\\subseteq\\mathbb{C}^n$ be a linear subspace (of dimension $d+1$ in the paper's apparent convention; please verify) not contained in any coordinate hyperplane, so the realizable matroid $M(L)$ on ground set $[n]$ is loopless. The reciprocal linear space is $L^{-1}=\\overline{\\{(x_1^{-1},\\dots,x_n^{-1}) : x\\in L\\cap(\\mathbb{C}^*)^n\\}}$, the Zariski closure, viewed as an affine cone in $\\mathbb{C}^n$ or as a projective variety in $\\mathbb{P}^{n-1}$. Its dual variety $\\nabla(L^{-1})$ is the closure of the set of hyperplanes (points $z$ of the dual space) that are tangent to $L^{-1}$ at some smooth point. $L^{-1}$ is called dual defective if $\\nabla(L^{-1})$ is not a hypersurface. The paper writes this as $\\dim\\nabla(L^{-1})<n-1$, which means codimension at least $2$ if $\\nabla$ is regarded as an affine cone in $\\mathbb{C}^n$. (Convention ambiguity: if one works in $\\mathbb{P}^{n-1}$, a hypersurface has dimension $n-2$; the intended meaning is clearly \"not a hypersurface\".)\n\nConjecture (Briand; Matsubara-Heo–Telen): $L^{-1}$ is dual defective if and only if the matroid $M(L)$ is not connected.\n\n(Coloops and trivial cases such as $n=1$, or $L$ equal to a point or to all of $\\mathbb{C}^n$, may need separate conventions; the source does not fix them explicitly.)",
+   "source_tex": "\\label{conj:dualdefectivity}\n    The reciprocal linear space $L^{-1}$ is dual defective, i.e., $\\dim \\nabla (L^{-1}) < n-1$, if and only if the matroid $M(L)$ is not connected.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2604.24667-03",
+   "label": "conj:degree",
+   "attribution": null,
+   "statement": "Setup (following Matsubara-Heo–Telen, \"Principal Matroid Determinants\"). Let $L \\subseteq \\mathbb{P}^n$ be a $d$-dimensional projective linear subspace over $\\mathbb{C}$, i.e. the image of $\\mathbb{P}^d \\to \\mathbb{P}^n$, $t \\mapsto (\\ell_0(t):\\dots:\\ell_n(t))$ for linear forms $\\ell_0,\\dots,\\ell_n$ in $d+1$ variables (rows/columns of a $(d+1)\\times(n+1)$ matrix of rank $d+1$), with $L$ not contained in any coordinate hyperplane (all $\\ell_i \\neq 0$). Let $M(L)$ be the rank-$(d+1)$ matroid on $\\{0,\\dots,n\\}$ realized by the vectors $\\ell_0,\\dots,\\ell_n$, and let $\\beta(L)$ be its beta invariant (Crapo): $\\beta(M) = (-1)^{r(M)} \\sum_{S \\subseteq E} (-1)^{|S|} r(S)$, equivalently the coefficient of $x$ (and of $y$) in the Tutte polynomial when $|E|\\ge 2$. Let $T=(\\mathbb{C}^*)^{n+1}/\\mathbb{C}^*$ be the torus of $\\mathbb{P}^n$ and let the reciprocal linear space $L^{-1} \\subseteq \\mathbb{P}^n$ be the Zariski closure of $\\{(x_0^{-1}:\\dots:x_n^{-1}) : x \\in L \\cap T\\}$; it has dimension $d$. Let $\\nabla(L^{-1}) \\subseteq (\\mathbb{P}^n)^\\vee$ be the projective dual variety of $L^{-1}$ (closure of the set of hyperplanes tangent to $L^{-1}$ at some smooth point). Equivalently, a hyperplane $z$ lies in $\\nabla(L^{-1})$ iff the hypersurface $V_z = \\{t \\in \\mathbb{P}^d \\setminus \\mathcal{A} : \\sum_i z_i/\\ell_i(t) = 0\\}$ is singular (in the closure sense), where $\\mathcal{A}$ is the arrangement $\\{\\ell_i=0\\}$.\n\nConjecture. If $M(L)$ is connected, then $\\nabla(L^{-1})$ is a hypersurface in $(\\mathbb{P}^n)^\\vee$ and $\\deg \\nabla(L^{-1}) = 2^d\\,\\beta(L)$.\n\nRemarks: the paper proves this for uniform matroids (Theorem \"uniform\"); e.g. $d=1$, $M=U_{2,n+1}$: $L^{-1}$ is a rational normal curve of degree $n$, its dual has degree $2(n-1)=2\\beta$. It is unspecified whether the degree is that of the reduced dual variety (presumably yes, set-theoretic hypersurface degree). The hypersurface part overlaps with the companion conjecture that $L^{-1}$ is dual defective iff $M(L)$ is disconnected. Implicitly the statement is for every realization $L$ of a connected matroid (not only generic realizations).",
+   "source_tex": "\\label{conj:degree}\n    If the matroid $M(L)$ is connected, then $\\nabla(L^{-1})$ is a hypersurface of degree $2^d \\, \\beta(L)$, where $\\beta (L)$ is the beta invariant of $M(L)$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2604.24667-04",
+   "label": "conj:Integral representation",
+   "attribution": null,
+   "statement": "Setting (partly reconstructed; the source definitions are not included in the excerpt). Let $L\\subset\\mathbb{C}^{n+1}$ be a linear subspace of dimension $d+1$, realized as the image of $t\\mapsto(\\ell_0(t),\\dots,\\ell_n(t))$ for linear forms $\\ell_i$ on $\\mathbb{C}^{d+1}$. These forms define a hyperplane arrangement $\\mathcal{A}$ in $\\mathbb{P}^d$ and a realizable matroid $M(L)$. Let $L^{-1}$ be the reciprocal linear space, $T$ the torus, and $Z$ the parameter space of the coefficients $z=(z_0,\\dots,z_n)$. For $u\\in\\mathbb{C}^{n+1}$, the paper defines:\n(i) the matroid hypergeometric system $M_L(u)$, a holonomic $D_Z$-module of combinatorial nature (Section 5 of the paper);\n(ii) a $D_Z$-module $M^{\\rm hyp}_L(u)$ associated with the Euler integrals $\\int_\\Gamma \\prod_i \\ell_i(t)^{u_i}\\cdots\\Big(\\sum_i z_i/\\ell_i(t)\\Big)^{\\cdots}\\,\\omega$ over twisted cycles $\\Gamma$ in $(\\mathbb{P}^d\\setminus\\mathcal{A})\\setminus V_z$, where $V_z=\\{\\sum_i z_i/\\ell_i(t)=0\\}$. This is presumably a Gauss–Manin-type direct image of a twisted de Rham complex; the exact form of the integrand and of the twist is not given in the excerpt;\n(iii) a morphism $\\psi: M_L(u)\\to M^{\\rm hyp}_L(u)$ (Proposition \"prop:psi\").\nConjecture: for generic $u\\in\\mathbb{C}^{n+1}$, $\\psi$ is an isomorphism of $D_Z$-modules. Equivalently, every solution of $M_L(u)$ is an Euler integral for a suitable twisted cycle. This is the analogue of GKZ's Theorem 2.10 for non-resonant parameters. Ambiguity: the precise definitions of $M_L(u)$, $M^{\\rm hyp}_L(u)$ and $\\psi$, and the meaning of \"generic\" (Zariski-generic, or outside a countable union of hyperplanes, i.e. a resonance condition), are not stated in the excerpt. The excerpt also does not say whether $M(L)$ must be connected.",
+   "source_tex": "\\label{conj:Integral representation}\n    For generic choices of $u\\in\\C^{n+1}$,  the morphism $\\psi:M_L(u)\\to M^{\\rm hyp}_L(u)$ defined in Proposition \\ref{prop:psi} is an isomorphism of $D_Z$-modules.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2604.24667-05",
+   "label": "conj:bigconjecture",
+   "attribution": null,
+   "statement": "Setting (following Matsubara-Heo–Telen, \"Principal Matroid Determinants\"). Let $L\\subset\\mathbb{P}^n$ be a linear subspace of dimension $d$, not contained in any coordinate hyperplane, given as the image of $t\\mapsto(\\ell_0(t):\\dots:\\ell_n(t))$ for linear forms $\\ell_0,\\dots,\\ell_n$ on $\\mathbb{P}^d$. Let $\\mathcal{A}=\\{\\ell_i=0\\}$ be the associated hyperplane arrangement in $\\mathbb{P}^d$, $M(L)$ the matroid of $L$ (on $n+1$ elements, rank $d+1$), $\\beta(L)$ its beta invariant, $T$ the torus $(\\mathbb{C}^*)^{n+1}/\\mathbb{C}^*$ and $L^{-1}$ the reciprocal linear space (closure of the coordinatewise inverse of $L\\cap T$). For $z\\in\\mathbb{C}^{n+1}$ put\n$$V_z=\\{t\\in\\mathbb{P}^d\\setminus\\mathcal{A}:\\ z_0/\\ell_0(t)+\\dots+z_n/\\ell_n(t)=0\\},$$\nequivalently $H_z\\cap(L^{-1}\\cap T)$ for the hyperplane $H_z=\\{\\sum z_iy_i=0\\}$. Let $\\chi^*$ be the topological Euler characteristic of $V_z$ for generic $z$. Let $E_L(z)$ be the principal matroid determinant (defined in the paper as a specialization of a resultant; Theorem: it is the Euler discriminant of the family $V_z$, i.e. $\\chi(V_z)$ is constant off $V(E_L)$). Let $M_L(u)$, $u\\in\\mathbb{C}^{n+1}$, be the matroid hypergeometric system: a $D_Z$-module on $Z=\\mathbb{C}^{n+1}$ (coordinates $z$) given by the explicit operators (op1)–(op3) of Section 5 of the paper, whose solutions are expected to be Euler integrals $\\int_\\Gamma \\prod_i \\ell_i(t)^{\\,\\cdot}\\,(\\sum_i z_i/\\ell_i(t))^{\\,\\cdot}\\,\\cdots$ (exact form in eq. \"Euler integral\" of the paper), and let $M_L^{\\rm hyp}(u)$ be the module of such Euler integrals, with the morphism $\\psi:M_L(u)\\to M^{\\rm hyp}_L(u)$ of Prop. \"psi\". Let $W\\subset T^*Z$ be the variety of eq. (W) in the paper (union of conormal varieties ${\\rm Con}(L^{-1}\\cap\\Lambda_F)$ indexed by flats $F$).\n\nConjecture. For generic $u\\in\\mathbb{C}^{n+1}$:\n(1) the holonomic rank of $M_L(u)$ equals $|\\chi((\\mathbb{P}^d\\setminus\\mathcal{A})\\setminus V_z)|=|\\chi((L^{-1}\\cap T)\\setminus H_z)|$ for generic $z$, i.e. equals $\\beta(L)+(-1)^{d-1}\\chi^*$;\n(2) the characteristic variety of $M_L(u)$ is $W$;\n(3) the singular locus of $M_L(u)$ is $V(E_L)\\subset\\mathbb{C}^{n+1}$;\n(4) $M_L(u)$ is regular holonomic.\n(The paper presents these as consequences of the conjecture that $\\psi$ is an isomorphism for generic $u$.) Note: the precise operators (op1)–(op3), the variety $W$ and $E_L$ are only defined in the body of the paper, not in the provided excerpt; \"generic $u$\" is not made precise (the notion of resonance is explicitly left open).",
+   "source_tex": "\\label{conj:bigconjecture}\n    For generic choices of $u \\in \\mathbb{C}^{n+1}$, we have\n    \\begin{enumerate}\n        \\item The holonomic rank of the matroid hypergeometric system $M_L(u)$ is the absolute value of the topological Euler characteristic of $(\\mathbb{P}^d \\setminus {\\cal A}) \\setminus V_z\\simeq (L^{-1}\\cap T)\\setminus H_z$. That is, it equals $\\beta(L) + (-1)^{d-1} \\chi^*$, where $\\chi^*$ is the generic Euler characteristic from Question \\ref{q:genericeuler}.\n        \\item The characteristic variety of the matroid hypergeometric system $M_L(u)$ is $W$ from  \\eqref{eq:W}.\n        \\item  The singular locus of $M_L(u)$ is the vanishing locus of the pricipal matroid determinant $V(E_L)$ in $\\C^{n+1}$.\n        \\item $M_L(u)$ is a regular holonomic $D_Z$-module.\n    \\end{enumerate}",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "General Algebraic Geometry"
+}

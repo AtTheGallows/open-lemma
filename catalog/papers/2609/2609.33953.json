@@ -1,0 +1,27 @@
+{
+ "arxiv": "2609.33953",
+ "version": "v1",
+ "title": "Sums of von Mangoldt convolutions via trace-sum averages over $U(N)$",
+ "authors": [
+  "Ayesha Irfan"
+ ],
+ "date": "2026-09-27",
+ "category": "math.NT",
+ "area": "Number Theory",
+ "abstract": "We study piecewise polynomial functions $δ_k(c)$ that appear in the conjectured asymptotics for the variance of short-interval sums of von Mangoldt convolutions $Λ^{*k}$. By a theorem of Kuperberg and Lalín, a unitary matrix integral involving a sum of trace products governs the large-$q$ limit of the function-field analogue of this variance. We identify $δ_k(c)$ as the leading-order coefficient of this integral when the total trace degree and matrix size grow with a fixed ratio $c$. Through an asymptotic analysis of two lattice-point representations for the matrix integral, we obtain explicit forms of $δ_k(c)$. A finite spline expansion and a contour-integral representation expressing $δ_k(c)$ as the inverse Laplace transform of a two-weight block Hankel determinant are also obtained.",
+ "problems": [
+  {
+   "id": "2609.33953-01",
+   "label": "conj-variance",
+   "attribution": null,
+   "statement": "Let $\\Lambda$ be the von Mangoldt function and $\\Lambda^{*k}$ its $k$-fold Dirichlet convolution, so that $\\sum_n \\Lambda^{*k}(n)n^{-s}=(-\\zeta'/\\zeta(s))^k$. For $x,H>0$ let $\\Psi_k(x;H)=\\sum_{x<n\\le x+H}\\Lambda^{*k}(n)$ (the short-interval sum; the boundary convention does not affect the asymptotics) and\n$$\\Delta_k(x;H)=\\Psi_k(x;H)-\\operatorname{Res}_{s=1}\\Big[\\big(-\\tfrac{\\zeta'}{\\zeta}(s)\\big)^k\\,\\tfrac{(x+H)^s-x^s}{s}\\Big],\\qquad \\mathcal V_k(X,H)=\\frac{1}{XH}\\int_X^{2X}|\\Delta_k(x;H)|^2\\,dx.$$\nFor $c>0$ define\n$$\\delta_k(c)=\\sum_{(\\pi,\\sigma)\\in\\mathfrak J_k}\\operatorname{sgn}(\\sigma)\\int_{\\mathbb R_{>0}^{k}\\times\\mathbb R_{>0}^{k}}\\delta\\Big(\\sum_{i=1}^k u_i-c\\Big)\\prod_{\\mathcal C\\in\\operatorname{Cyc}(\\sigma)}\\delta\\big(D_{\\mathcal C,|\\mathcal C|}\\big)\\Big(1-\\max_{0\\le r<|\\mathcal C|}D_{\\mathcal C,r}+\\min_{0\\le r<|\\mathcal C|}D_{\\mathcal C,r}\\Big)_+\\,d\\mathbf u\\,d\\mathbf v,$$\nwhere $\\mathbf u=(u_1,\\dots,u_k)$, $\\mathbf v=(v_1,\\dots,v_k)$, $\\delta(\\cdot)$ is the Dirac delta, $t_+=\\max(t,0)$; $\\mathfrak J_k$ is the set of pairs $(\\pi,\\sigma)$ with $\\pi$ a set partition of $\\{1^+,\\dots,k^+\\}\\cup\\{1^-,\\dots,k^-\\}$ (two labelled copies of each index) and $\\sigma$ a permutation of the blocks of $\\pi$; $\\operatorname{Cyc}(\\sigma)$ is the set of cycles of $\\sigma$; for a cycle $\\mathcal C=(B_1,\\dots,B_\\ell)$ (listed in cyclic order), $D_{\\mathcal C,0}=0$ and $D_{\\mathcal C,r}=\\sum_{s=1}^r\\big(\\sum_{i^+\\in B_s}u_i-\\sum_{j^-\\in B_s}v_j\\big)$ for $1\\le r\\le\\ell$. (The paper's Theorem identifies $\\delta_k(c)$ as the leading coefficient of a $U(N)$ trace-sum integral with trace degree/matrix size ratio $c$.)\n\nConjecture. Fix an integer $k\\ge1$ and $0<\\eta<1$, and set $H=X^\\eta$. Then as $X\\to\\infty$,\n$$\\mathcal V_k(X,H)\\sim \\mathfrak D_k(\\eta)(\\log X)^{2k-1},\\qquad \\mathfrak D_k(\\eta):=(1-\\eta)^{2k-1}\\,\\delta_k\\!\\Big(\\frac{1}{1-\\eta}\\Big).$$\n(For $k=1$ this is a dyadic form of the Goldston–Montgomery variance asymptotic, known only conditionally on RH plus a pair-correlation hypothesis.)",
+   "source_tex": "\\label{conj-variance}\nFix an integer $k\\geq1$ and $0<\\eta<1$, and set $H=X^\\eta$. Then, as\n$X\\to\\infty$,\n\\begin{equation*}\n\\mathcal V_k(X,H)\n\\sim\n\\mathfrak D_k(\\eta)(\\log X)^{2k-1},\n\\qquad\n\\mathfrak D_k(\\eta)\n:=\n(1-\\eta)^{2k-1}\n\\delta_k\\!\\left(\\frac{1}{1-\\eta}\\right),\n\\end{equation*}\nwhere, for $c>0$,\n\\begin{equation*}\n\\delta_k(c) =\\sum_{(\\pi,\\sigma)\\in\\mathfrak J_k}\n\\hspace{-0.1in} \\operatorname{sgn}(\\sigma)\n\\int_{\\mathbb R_{>0}^{2k}}\n\\hspace{-0.05in} \\delta \\Bigl(\\sum_{i=1}^k u_i-c\\Bigr)\n\\hspace{-0.05in} \\prod_{\\mathcal C\\in\\operatorname{Cyc}(\\sigma)}\n\\hspace{-0.1in}\\delta \\left(D_{\\mathcal C,|\\mathcal{C}|}\\right)\n\\Bigl(1 - \\max_{0\\le r< |\\mathcal{C}|}D_{\\mathcal C,r} + \\min_{0\\le r< |\\mathcal{C}|}D_{\\mathcal C,r}\\Bigr)_+\nd\\mathbf u\\,d\\mathbf v.\n\\end{equation*}\nHere, $\\mathfrak J_k$ is the set of pairs $(\\pi,\\sigma)$ such that\n$\\pi$ is a set partition of $\\{1^+,\\ldots,k^+\\}\\cup\\{1^-,\\ldots,k^-\\}$ and $\\sigma$ permutes the\nblocks of $\\pi$. Define\n\\begin{equation*}\nD_{\\mathcal C,0}:=0,\n\\qquad\nD_{\\mathcal C,r}\n:=\n\\sum_{s=1}^r\n\\biggl( \\,\n\\sum_{i^+\\in B_s}u_i\n-\n\\sum_{j^-\\in B_s}v_j\n\\biggr),\n\\qquad 1\\leq r\\leq |\\mathcal{C}|,\n\\end{equation*}\nfor a cycle $\\mathcal C=(B_1,\\ldots,B_\\ell) \\in \\operatorname{Cyc}(\\sigma)$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Analytic Number Theory"
+}

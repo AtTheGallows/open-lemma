@@ -1,0 +1,27 @@
+{
+ "arxiv": "2605.20831",
+ "version": "v2",
+ "title": "Pythagorean walks on $\\mathbb{Z}^2$",
+ "authors": [
+  "Jan Willemson"
+ ],
+ "date": "2026-05-20",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "We consider an infinite graph with the vertex set $\\mathbb{Z}^2$ and edges connecting the vertices iff the Euclidean distance between the respective points is an integer, and the points do not lie on the same horizontal or vertical. Equivalently, there must exist a Pythagorean triangle with the hypotenuse corresponding to the graph edge and the legs parallel to the axes. We prove that the diameter of this graph is $3$, but surprisingly it appears that the nodes at the maximal (graph) distance of $3$ apart seem to be only those that are geometrically very close to each other. It also appears that the paths of length $2$ connecting geometrically close nodes may need to go through geometrically very distant points. We prove a general relation that generates infinite series of length-$2$ paths, and present the results of our computer experiments. We conclude the paper with a general conjecture about the length-$2$ and length-$3$ paths. We have posed this conjecture to several of the current leading AI models. Remarkably, none of them managed to make any significant progress in proving it.",
+ "problems": [
+  {
+   "id": "2605.20831-01",
+   "label": null,
+   "attribution": null,
+   "statement": "Let $\\mathcal G$ be the infinite simple graph with vertex set $\\mathbb Z^2$, in which $(a,b)\\neq(c,d)$ are adjacent iff $a\\neq c$, $b\\neq d$ and $\\sqrt{(a-c)^2+(b-d)^2}\\in\\mathbb Z$. Equivalently, the edge vector $(a-c,b-d)$ is a \"Pythagorean vector\": both coordinates are nonzero and the sum of their squares is a perfect square. The paper proves that $\\mathcal G$ is connected with diameter $3$, and that $(\\pm1,0),(0,\\pm1),(\\pm2,0),(0,\\pm2),(\\pm2,\\pm1),(\\pm1,\\pm2)$ are at distance exactly $3$ from $O=(0,0)$.\n\nConjecture: these 12 points are the only vertices at graph distance $3$ from $O$. Equivalently, every $(g,h)\\in\\mathbb Z^2$ outside $\\{(0,0)\\}\\cup\\{(\\pm1,0),(0,\\pm1),(\\pm2,0),(0,\\pm2),(\\pm2,\\pm1),(\\pm1,\\pm2)\\}$ can be written as $(g,h)=v_1+v_2$ or $(g,h)=v_1$, where $v_1,v_2$ are Pythagorean vectors, i.e. $v_i=(a_i,b_i)$ with $a_ib_i\\neq0$ and $a_i^2+b_i^2$ a perfect square. By vertex transitivity (translations) and the symmetries $(x,y)\\mapsto(\\pm x,\\pm y),(y,x)$, this is equivalent to: the only pairs of vertices at distance $3$ are those whose difference is one of these 12 vectors. The author verified the claim computationally for $0\\le g,h<4000$, using triples with parameters $<600$.",
+   "source_tex": "In graph $\\G$, the only vertices at distance $3$ from $O(0,0)$ are $(1,0)$, $(2,0)$, $(2,1)$ and their symmetric counterparts.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Graph Theory"
+}

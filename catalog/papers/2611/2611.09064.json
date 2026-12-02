@@ -1,0 +1,28 @@
+{
+ "arxiv": "2611.09064",
+ "version": "v1",
+ "title": "Ore-degree conditions for matchings in uniform hypergraphs",
+ "authors": [
+  "Lihua Wei",
+  "Kexiang Xu"
+ ],
+ "date": "2026-11-06",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "Let $σ_r(\\mathcal{H})$ be the minimum sum of vertex degrees over all nonedges of an $r$-uniform hypergraph $\\mathcal{H}$ on $n$ vertices. Balogh, Palmer and Raeisi conjectured that $n>2rs$ and $σ_r(\\mathcal{H})>r[\\binom{n-1}{r-1}-\\binom{n-s}{r-1}]$ imply the existence of a matching of size $s$ in $\\mathcal{H}$. We prove that, for every fixed $r\\ge3$ and all sufficiently large $s$, $σ_r(\\mathcal{H})>r[\\binom{n-1}{r-1}-\\binom{n-s}{r-1}]$ forces an $s$-matching whenever $n\\ge rs+\\lfloor(r-1)^{r-1}/r^{r-2}\\rfloor$. A complete $r$-graph on $rs-1$ vertices together with $\\lfloor(r-1)^{r-1}/r^{r-2}\\rfloor$ isolated vertices shows that the vertex bound is sharp for all sufficiently large $s$. By adding new vertices to $\\mathcal{H}$, retaining all its edges, and adding every $r$-set containing at least one new vertex as an edge, we also deduce that $n\\ge rs+C$ suffices under the same degree condition for every $s\\ge1$, where $C$ is a finite constant depending only on $r$. For $r=3$, we provide the explicit sufficient order $n\\ge\\lceil(7s+11)/2\\rceil$ for $s\\ge6$, together with bounds for $2\\le s\\le5$, establishing the conjecture in this uniformity. For $s=2$, we improve the known sufficient order $2r+2$ to $2r+1$ for every $r\\ge3$ and show that this order is best possible.",
+ "problems": [
+  {
+   "id": "2611.09064-01",
+   "label": "conj-bpr",
+   "attribution": null,
+   "statement": "Let $r\\ge 3$ and $s\\ge 1$ be integers. An $r$-graph $\\mathcal H$ on vertex set $V$, $|V|=n$, is a family of $r$-element subsets (edges) of $V$ (no multiple edges). For $v\\in V$, $\\deg_{\\mathcal H}(v)$ is the number of edges containing $v$. A nonedge is an $r$-subset of $V$ not in $\\mathcal H$. Define the Ore-degree\n$$\\sigma_r(\\mathcal H)=\\min\\Big\\{\\sum_{v\\in S}\\deg_{\\mathcal H}(v)\\;:\\; S\\in\\tbinom{V}{r}\\setminus\\mathcal H\\Big\\}$$\n(if $\\mathcal H$ is complete there are no nonedges; the convention, presumably $\\sigma_r=+\\infty$, is not stated in the source, but the complete $r$-graph has a matching of size $s$ whenever $n\\ge rs$, so this case is irrelevant). Let $D_{s-1}(n)=\\binom{n-1}{r-1}-\\binom{n-s}{r-1}$, the degree of a vertex outside a fixed $(s-1)$-set $T$ in the $r$-graph of all $r$-sets meeting $T$. Let $\\nu(\\mathcal H)$ be the matching number (maximum number of pairwise disjoint edges).\n\nConjecture (Balogh, Palmer, Raeisi). If $n>2rs$ and $\\sigma_r(\\mathcal H)>r\\,D_{s-1}(n)$, then $\\nu(\\mathcal H)\\ge s$.\n\nStatus per the source paper (Wei–Xu, 2026): proved for $r=3$ (all $s$); proved for every $r\\ge3$ and $s\\ge s_0(r)$ (with the sharper bound $n\\ge rs+\\lfloor (r-1)^{r-1}/r^{r-2}\\rfloor$); proved for $s=2$ (with $n\\ge 2r+1$); $s=1$ is trivial. Also $n\\ge rs+C(r)$ suffices for all $s$, with $C(r)=\\lfloor (r-1)^{r-1}/r^{r-2}\\rfloor+(r-1)(s_0(r)-3)$ and $s_0(r)$ not explicit. Hence what remains open is the case $r\\ge4$, $3\\le s<s_0(r)$ with $2rs<n<rs+C(r)$.",
+   "source_tex": "\\label{conj-bpr}\n\t\tLet $r\\ge3$ and $s\\ge1$.  If $\\cH$ is an $r$-graph on $n>2rs$ vertices\n\t\tand $\\sigma_r(\\cH)>rD_{s-1}(n)$, then $\\nu(\\cH)\\ge s$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Hypergraphs & Set Systems"
+}

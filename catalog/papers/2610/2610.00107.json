@@ -1,0 +1,40 @@
+{
+ "arxiv": "2610.00107",
+ "version": "v4",
+ "title": "Structural Properties of DomiRank Centrality: Symmetry Axioms, an Entropy Bound, and Spectral Interpolation",
+ "authors": [
+  "Yingying Zhang",
+  "Chengye Zhao"
+ ],
+ "date": "2026-09-09",
+ "category": "cs.SI",
+ "area": "Computer Science",
+ "abstract": "DomiRank is a node-importance algorithm for unweighted networks, defined by a dynamical model governed by a competition-strength parameter, a dominance threshold, and a decay rate. We establish three structural results. First, on symmetry. Automorphism-related vertices share the same DomiRank value, and a graph whose values are pairwise distinct must be asymmetric. The orbit count bounds the number of distinct values, and regular and vertex-transitive graphs admit closed forms. Second, on entropy. The maximum of the DomiRank entropy over connected graphs, log_2 N, is attained if and only if the graph is regular. The initial entropy derivative is the degree-log-degree edge covariance, making the decrease rigorous near vanishing competition for structurally disassortative graphs, and an assortative counterexample shows it does not extend to all graphs; a sufficient-condition theorem and a refined conjecture cover the rest. Third, on spectrum. The normalized distribution is sigma-invariant if and only if the degree vector is an adjacency-matrix eigenvector. The parameter sigma interpolates continuously between degree and smallest-eigenvector centrality within the resolvent (Bonacich-type) family, its sensitivity being a second-order suppression operator on the degree vector. Graph transformations are also characterized, including the m-product. Experiments on four real networks and synthetic families up to 10^4 vertices confirm the interpolation and exhibit monotone entropy decrease, continuous ranking interpolation, decaying positive fraction and ranking reversals; where the positive fraction has decayed far from one, the limit describes the solution vector rather than the induced ranking. DomiRank is thus a tunable complement to principal-eigenvector centrality. A companion study quantifies how much of its task-level edge over a degree baseline survives degree correction.",
+ "problems": [
+  {
+   "id": "2610.00107-01",
+   "label": "conj:entropy",
+   "attribution": null,
+   "statement": "Let $G$ be a finite, simple, undirected, connected graph on $N\\ge 2$ vertices with adjacency matrix $A$, eigenvalues $\\lambda_1\\ge\\dots\\ge\\lambda_N$ ($\\lambda_N<0$), degree vector $d=A\\mathbf 1$, and $m=|E|$. (Reconstruction from the DomiRank literature, Engsig et al. 2024; not restated in the excerpt.) For $0<\\sigma<-1/\\lambda_N$ the matrix $I+\\sigma A$ is positive definite, and the steady-state DomiRank vector is, up to a positive scalar factor (involving the threshold $\\theta$ and $\\sigma$) that cancels after normalization,\n$$\\Gamma(\\sigma)\\;\\propto\\;(I+\\sigma A)^{-1}A\\mathbf 1=(I+\\sigma A)^{-1}d .$$\nWhen all entries of $\\Gamma(\\sigma)$ are positive, set $P_i(\\sigma)=\\Gamma_i(\\sigma)/\\sum_j\\Gamma_j(\\sigma)$ and define the normalized entropy $H(\\sigma)=-\\frac{1}{\\log_2 N}\\sum_i P_i\\log_2 P_i$.\nDegree–log-degree edge covariance: picking an oriented edge $(i,j)$ uniformly from the $2m$ orientations of the edges,\n$$C(G)=\\operatorname{Cov}(d_j,\\log d_i)=\\frac{1}{2m}\\sum_{i}(Ad)_i\\log d_i-\\frac{\\left(\\sum_i d_i^2\\right)\\left(\\sum_i d_i\\log d_i\\right)}{(2m)^2}.$$\nThis equals $\\ln 2\\cdot\\log_2 N\\cdot H'(0^+)$, i.e. the initial derivative of the entropy up to a positive factor. $G$ is called harmonic if $d$ is an eigenvector of $A$ ($Ad=kd$).\nConjecture: If $C(G)\\le 0$, then for all $0<\\sigma_1<\\sigma_2<-1/\\lambda_N$ such that $\\Gamma(\\sigma)$ has all entries positive for every $\\sigma\\in[\\sigma_1,\\sigma_2]$, we have $H(\\sigma_1)\\ge H(\\sigma_2)$. Moreover, on the domain where $H$ is defined, $H$ is constant if and only if $G$ is harmonic.\n(The paper adds that where $\\Gamma(\\sigma)$ has non-positive entries, monotonicity is meant for a \"truncated effective distribution\" defined in Section 6. That distribution is not specified in the excerpt, presumably obtained by discarding non-positive entries, so that part is ambiguous and is not part of the precise statement above. The exact form of the DomiRank steady state is also reconstructed from the original DomiRank paper, not quoted in the excerpt.)",
+   "source_tex": "\\label{conj:entropy}\nLet $G$ be a connected graph whose degree--log-degree edge covariance \\eqref{eq:initial_derivative} is non-positive (structurally disassortative graphs; the restriction is necessary by Remark~\\ref{rem:assortative_counter}). For all $0 < \\sigma_1 < \\sigma_2 < -1/\\lambda_N$ such that the theoretical entropy is defined throughout $[\\sigma_1, \\sigma_2]$ (i.e., all entries of $\\Gamma(\\sigma)$ are positive there), the normalized DomiRank entropy satisfies $H(\\sigma_1) \\ge H(\\sigma_2)$; moreover, on the domain where $H$ is defined, $H$ is constant if and only if $G$ is harmonic. For parameters at which $\\Gamma(\\sigma)$ has non-positive entries the theoretical entropy is undefined; there the monotonicity statement is understood for the effective (truncated) distribution of Section~6, for which the numerical evidence is reported in Figure~\\ref{figure12}.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2610.00107-02",
+   "label": "conj:star",
+   "attribution": null,
+   "statement": "Let $G$ be a finite, simple, undirected, connected graph on $N$ vertices with adjacency matrix $A$, and let $\\lambda_{\\min}(A)<0$ be its smallest eigenvalue. For a competition parameter $\\sigma$ in the admissible range $(0,\\sigma_G^*)$, where $\\sigma_G^*=1/|\\lambda_{\\min}(A)|$ (so that $\\sigma A+I$ is positive definite), the DomiRank vector is the steady state of the DomiRank dynamics, $\\Gamma(\\sigma)=\\sigma(\\sigma A+I_N)^{-1}A\\mathbf 1$. (The threshold $\\theta$ and the decay rate only rescale $\\Gamma$ and do not affect the normalized distribution.) Let $p_i=\\Gamma_i/\\sum_j\\Gamma_j$ and define the DomiRank entropy $H_G(\\sigma)=-\\sum_i p_i\\log_2 p_i$.\n\n**Conjecture.** For every fixed $N$ and every connected $G$ on $N$ vertices, $H(G)\\ge H(S_N)$, where $S_N=K_{1,N-1}$ is the star.\n\n**Operationalization used by the authors.** For every relative intensity $x\\in(0,1)$, $H_G(x\\,\\sigma_G^*)\\ge H_{S_N}(x\\,\\sigma_{S_N}^*)$, where $\\sigma_{S_N}^*=1/\\sqrt{N-1}$.\n\n**Ambiguities, stated explicitly.**\n(i) The source text does not fix the parameter at which the two graphs are compared. The authors' remark uses the same relative $x$; comparing at the same absolute $\\sigma$ would be a different statement.\n(ii) Near $\\sigma^*$ some entries $\\Gamma_i$ become negative. For the star, the leaves become negative as $\\sigma\\to 1/\\sqrt{N-1}$. The paper mentions a decaying \"positive fraction\". The excerpt does not say how $p_i\\log p_i$ is defined in that case: by clipping to the positive part, by taking absolute values, or by some other rule. This choice changes the statement for $x$ close to $1$.",
+   "source_tex": "\\label{conj:star}\nAmong connected graphs \\emph{on $N$ vertices} (with $N$ fixed), the star graph $S_N$ is the graph of minimum DomiRank entropy. Since the attainable range of $H$ is $[0, \\log_2 N]$, the comparison is meaningful only at fixed $N$; equivalently, $H(G) \\ge H(S_N)$ whenever $|V(G)| = |V(S_N)|$.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Networks"
+}

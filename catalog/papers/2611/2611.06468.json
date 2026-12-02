@@ -1,0 +1,66 @@
+{
+ "arxiv": "2611.06468",
+ "version": "v1",
+ "title": "Cycles in Regular Multipartite Tournaments",
+ "authors": [
+  "Yufei Chang",
+  "Zhilan Wang",
+  "Shuo Wei",
+  "Jin Yan"
+ ],
+ "date": "2026-11-04",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "We study balanced cycles in regular multipartite tournaments. A cycle in a $c$-partite tournament is $k$-balanced if it contains exactly $k$ vertices from each partite class. We prove that there exists an absolute integer $r_0$ such that every regular $c$-partite tournament with each partite class size of $r\\ge r_0$ contains a $k$-balanced cycle for every $1\\le k\\le r$ when $c=3$ or $c\\ge5$, and for every $2\\le k\\le r$ when $c=4$. In particular, our result confirms three conjectures of Volkmann and Winzen for large regular multipartite tournaments. We also confirm Yeo's conjecture on the existence of $(p,q)$-cycle factors for large regular $c$-partite tournaments $G$ with $c\\ge4$, where a $(p,q)$-cycle factor is a pair of vertex-disjoint cycles of lengths $p$ and $q$ spanning $G$.",
+ "problems": [
+  {
+   "id": "2611.06468-01",
+   "label": "vo",
+   "attribution": "Volkmann",
+   "statement": "A $c$-partite tournament is an orientation of a complete $c$-partite graph (simple: each pair of vertices from different classes is joined by exactly one arc, there are no arcs inside a class, no loops and no multiple arcs). It is regular if $d^+(v)=d^-(v)$ for every vertex $v$. For $c=3$ this forces all three classes to have the same size $r$, and then $d^+(v)=d^-(v)=r$. A cycle means a directed cycle with no repeated vertices.\n\nConjecture (Volkmann). For every $r\\ge 1$, every regular tripartite tournament with $r$ vertices in each class contains a directed cycle of length $3k$ for every integer $1\\le k\\le r$.\n\nRemarks: a cycle of length $3k$ need not contain exactly $k$ vertices from each class. Known results: $k=1$ (Bondy), $k=2$ (Volkmann), $k=3$ (Stella–Volkmann), $k=r$ (Yeo) and $k=r-1$ (Volkmann). The source paper (Chang–Wang–Wei–Yan, 2026) proves the stronger $k$-balanced version for all $r\\ge r_0$, where $r_0$ is an unspecified absolute constant. So the conjecture remains open only for finitely many $r$, but those $r$ are not explicit. The smallest open case is $r=6$, $k=4$.",
+   "source_tex": "\\label{vo}\nEvery regular tripartite tournament with $r$ vertices in each class contains a cycle of length $3k$ for every $1\\le k\\le r$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2611.06468-02",
+   "label": "vwc",
+   "attribution": "Volkmann and Winzen",
+   "statement": "A $c$-partite tournament is an orientation of a complete $c$-partite graph $K_{r_1,\\dots,r_c}$ (simple: between two vertices in different classes there is exactly one arc; there are no arcs inside a class). It is regular if $d^+(v)=d^-(v)$ for every vertex $v$. Then all classes have a common size $r$ and $d^\\pm(v)=(c-1)r/2$, so $(c-1)r$ is even. A directed cycle is $k$-balanced if it contains exactly $k$ vertices from each partite class, so its length is $kc$.\n\nConjecture (Volkmann–Winzen). For every $c\\ge 5$ and every $r\\ge1$, every regular $c$-partite tournament with common partite size $r$ contains a $k$-balanced directed cycle for every $1\\le k\\le r$.\n\nKnown results: $k=1$ (Volkmann–Winzen), $k=r$ (Yeo, Hamiltonicity), and $k=r-1$ are proved. The source paper proves the whole statement for $r\\ge r_0$, where $r_0$ is an unspecified absolute constant. It is still open for small $r$ and $2\\le k\\le r-2$.",
+   "source_tex": "\\label{vwc}\nEvery regular $c$-partite tournament with $c\\ge5$ and common partite size $r$ contains a $k$-balanced cycle for every $1\\le k\\le r$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2611.06468-03",
+   "label": "vw",
+   "attribution": "Volkmann and Winzen",
+   "statement": "A $c$-partite tournament is an orientation of a complete $c$-partite graph $K_{r_1,\\dots,r_c}$: there are partite classes $V_1,\\dots,V_c$, no arcs inside a class, and between any two vertices of different classes exactly one arc. It is regular if there is a $d$ with $d^+(v)=d^-(v)=d$ for every vertex $v$. Then all classes have a common size $r$, $d=(c-1)r/2$, and $(c-1)r$ must be even. A directed path is $k$-balanced if it contains exactly $k$ vertices from each partite class, so it has exactly $ck$ vertices.\n\nConjecture (Volkmann–Winzen): for every $c\\ge 2$ and every $r\\ge1$, every regular $c$-partite tournament with common partite size $r$ contains a $k$-balanced directed path for every $1\\le k\\le r$.\n\nKnown results: the case $c=2$ holds, and the cases $k\\in\\{1,2,r-1,r\\}$ hold for all $c\\ge2$. The source paper (Chang–Wang–Wei–Yan, 2026) proves an absolute constant $r_0$ exists such that for $r\\ge r_0$ there is a $k$-balanced cycle for all $1\\le k\\le r$ when $c=3$ or $c\\ge5$, and for all $2\\le k\\le r$ when $c=4$. Since $k=1$ is already known, this gives the path conjecture for all $r\\ge r_0$. What remains open is $c\\ge3$, $r<r_0$ (with $r_0$ unspecified and presumably huge), $3\\le k\\le r-2$.",
+   "source_tex": "\\label{vw}\nEvery regular $c$-partite tournament with\n$c\\ge2$ and common partite size $r$ contains\na $k$-balanced path for every\n$1\\le k\\le r$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2611.06468-05",
+   "label": "conj:bessy-factor",
+   "attribution": "Bessy and Thiebaut",
+   "statement": "A $c$-partite tournament is a digraph $G$ whose vertex set is partitioned into $c$ nonempty independent sets (partite classes) $V_1,\\dots,V_c$ such that for every two vertices $u,v$ in different classes exactly one of the arcs $uv$, $vu$ is present, and there are no arcs inside a class (no loops, no multiple arcs). For $i\\neq j$, let $G[V_i,V_j]$ be the bipartite tournament induced on $V_i\\cup V_j$. It is called $t$-regular if every vertex of $V_i\\cup V_j$ has exactly $t$ out-neighbours and exactly $t$ in-neighbours in $G[V_i,V_j]$ (this forces $|V_i|=|V_j|=2t$; so all classes have size $r=2t$ and $G$ is in particular a regular $c$-partite tournament with $|V(G)|=2tc$). A $(p,q)$-cycle-factor of $G$ is a pair of vertex-disjoint directed cycles of lengths $p$ and $q$ whose vertex sets together cover $V(G)$.\n\nConjecture (Bessy–Thiebaut, 2023). Let $c\\ge 5$ and $t\\ge 1$, and let $G$ be a $c$-partite tournament such that for every pair $i\\neq j$ the bipartite tournament $G[V_i,V_j]$ is $t$-regular. Then $G$ contains a $(p,|V(G)|-p)$-cycle-factor for every even integer $p$ with $4\\le p\\le |V(G)|-4$.\n\n(Interpretation note: \"$t$-regular\" is read as out- and in-degree $t$ for every vertex in each bipartite tournament between two classes, with the same $t$ for all pairs. This is a special case of Yeo's conjecture on regular $c$-partite tournaments. The same paper proves Yeo's conjecture for all $c\\ge4$ and class size $r\\ge r_0$ for an unspecified absolute constant $r_0$. So the statement is settled for $2t\\ge r_0$ and remains open only for small $t$.)",
+   "source_tex": "\\label{conj:bessy-factor}\nEvery $c$-partite tournament $G$ with $c\\ge5$,\nin which the bipartite tournament between\nany two partite classes is $t$-regular,\ncontains a $(p,|V(G)|-p)$-cycle-factor\nfor every even integer\n$4\\le p\\le |V(G)|-4$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Directed Graphs"
+}

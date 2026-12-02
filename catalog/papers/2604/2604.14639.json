@@ -1,0 +1,28 @@
+{
+ "arxiv": "2604.14639",
+ "version": "v1",
+ "title": "Unimodality and log-concavity of generalized Glasby-Paseman sequences",
+ "authors": [
+  "Seok Hyun Byun",
+  "Svetlana Poznanović"
+ ],
+ "date": "2026-04-16",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "In this paper, we consider a two-parameter ($l$ and $a$) generalization of a sequence that Glasby and Paseman considered. Based on computer experiments, we conjecture its unimodality, log-concavity, peak positions, and the asymptotic behavior of the maximum values. Then we prove this conjecture for the case where $l=2$ and $a=1$. We finish the paper by making some comments about the conjecture on the generalized sequence.",
+ "problems": [
+  {
+   "id": "2604.14639-01",
+   "label": "Conjecture",
+   "attribution": null,
+   "statement": "For positive integers $m,l$ and a real number $a>0$, define for $0\\le r\\le m$\n$$S_{m,l,a}(r)=\\frac{\\sum_{i=0}^{r}\\left(\\binom{m}{i}a^{i}\\right)^{l}}{\\sum_{i=0}^{r}\\left(\\binom{r}{i}a^{i}\\right)^{l}}.$$\nA sequence $(x_r)$ is unimodal if it is weakly increasing up to some index and then weakly decreasing. It is log-concave if $x_r^2\\ge x_{r-1}x_{r+1}$ for all interior $r$. Conjecture:\n(a) For all $m,l\\in\\mathbb{Z}^+$ and $a\\in\\mathbb{R}^+$, $(S_{m,l,a}(r))_{0\\le r\\le m}$ is unimodal.\n(b) For fixed $l\\in\\mathbb{Z}^+$ and $a\\in\\mathbb{R}^+$, the sequence is log-concave for all but finitely many $m$.\n(c) For $l,a\\in\\mathbb{Z}^+$ and integer $m\\ge 2$, the sequence has a unique maximum, and it is attained at an index $r\\in\\{R-1,R,R+1\\}$, where $R=\\lfloor (am+a+2)/(2a+1)\\rfloor$.\n(d) For fixed $l\\in\\mathbb{Z}^+$ and $a>0$, as $m\\to\\infty$,\n$$\\max_r S_{m,l,a}(r)\\sim \\frac{l^{1/2}}{\\sqrt{2\\pi m}}\\cdot\\frac{(1+2a)^{1/2}(1+a)a^{(l-2)/2}}{(1+a)^l-1}\\left(\\frac{1+2a}{1+a}\\right)^{(m+1/2)l}.$$\nKnown cases: $l=1,a=1$ (Glasby–Paseman), $l=1$ with $a\\in\\mathbb{Z}^+$ (Byun–Poznanović), and $l=2,a=1$ (this paper). Note: the source does not say whether \"unimodal\" allows plateaus; weak unimodality is assumed here.",
+   "source_tex": "\\label{Conjecture}\nThe sequence \\eqref{BP3} satisfies the following properties.\n\\begin{enumerate}\n    \\item[(a)] The sequence \\eqref{BP3} is unimodal for all $m,l\\in \\mathbb{Z}^{+}$ and $a\\in\\mathbb{R}^{+}$.\n    \\item[(b)] For $l\\in \\mathbb{Z}^{+}$ and $a\\in\\mathbb{R}^{+}$, the sequence \\eqref{BP3} is log-concave for all but finitely many $m\\in \\mathbb{Z}^{+}$.\n    \\item[(c)] For $l,a\\in \\mathbb{Z}^{+}$ and $m\\in \\Zgtwo$, the sequence \\eqref{BP3} attains its unique maximum value at an index $r$ that is equal to one of these three consecutive values: $\\big\\lfloor\\frac{am+a+2}{2a+1}\\big\\rfloor-1$, $\\big\\lfloor\\frac{am+a+2}{2a+1}\\big\\rfloor$, $\\big\\lfloor\\frac{am+a+2}{2a+1}\\big\\rfloor+1$.\n    \\item[(d)] For $l\\in \\mathbb{Z}^{+}$ and $a\\in\\mathbb{R}^{+}$, the maximum value of the sequence \\eqref{BP3} is asymptotically\\footnote{It means that the ratio between the maximum value of the sequence \\eqref{BP3} and the expression given in Conjecture \\ref{Conjecture} (d) approaches $1$ as $m$ approaches $\\infty$.}\n    \\begin{equation*}\n        \\frac{l^{\\frac{1}{2}}}{\\sqrt{2\\pi m}}\\cdot\\frac{(1+2a)^{\\frac{1}{2}}(1+a)a^{\\frac{l-2}{2}}}{(1+a)^l-1}\\cdot\\Big(\\frac{1+2a}{1+a}\\Big)^{(m+\\frac{1}{2})l}.\n    \\end{equation*}\n\\end{enumerate}",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Enumerative Combinatorics"
+}

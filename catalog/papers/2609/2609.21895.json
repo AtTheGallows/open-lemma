@@ -1,0 +1,40 @@
+{
+ "arxiv": "2609.21895",
+ "version": "v1",
+ "title": "Digraphs of Large Girth and Dichromatic Number in Tournaments with Large Dichromatic Number",
+ "authors": [
+  "Pierre Charbit",
+  "Samuel Coulomb"
+ ],
+ "date": "2026-09-18",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "In the 1960s, Erdős and Hajnal conjectured that every graph with sufficiently large chromatic number contains a subgraph of large girth (size of a smallest cycle) and large chromatic number. In this paper, we prove that every tournament with sufficiently large dichromatic number contains a subdigraph of large digirth (size of a smallest directed cycle) and large dichromatic number. We investigate the same statement when replacing digirth by girth (of the underlying graph). We show that it implies the conjecture of Erdős and Hajnal, and prove it for a particular family of tournaments.",
+ "problems": [
+  {
+   "id": "2609.21895-01",
+   "label": "conj:EH",
+   "attribution": null,
+   "statement": "All graphs are finite and simple (undirected, no loops, no multiple edges). $\\chi(G)$ denotes the chromatic number of $G$. The girth $\\mathrm{girth}(G)$ is the length of a shortest cycle in $G$ ($+\\infty$ if $G$ is a forest). A subgraph $H \\subseteq G$ is any subgraph, not necessarily induced. Conjecture (Erdős–Hajnal, 1960s): for all integers $k \\ge 0$ and $\\ell \\ge 3$ there exists an integer $f(k,\\ell)$ such that every graph $G$ with $\\chi(G) \\ge f(k,\\ell)$ contains a subgraph $H$ with $\\chi(H) > k$ and $\\mathrm{girth}(H) > \\ell$. (Known: the case $\\ell = 3$, i.e. triangle-free subgraphs, was proved by Rödl. Petrov–Tardos–Walczak-type lower bounds show that $f(k,4)$, if it exists, is at least a tower of height $k$.)",
+   "source_tex": "\\label{conj:EH}\n    For every integers $k \\ge 0$ and $\\ell \\ge 3$, there exists an integer $f(k,\\ell) \\ge 0$ such that every graph $G$ with $\\chr(G) \\ge f(k,\\ell)$ contains a subgraph $H \\subseteq G$ with $\\chr(H) > k$ and $\\girth(H) > \\ell $.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2609.21895-02",
+   "label": "conj:EHT",
+   "attribution": null,
+   "statement": "Definitions. A digraph has no loops and no parallel arcs. A tournament is a digraph with exactly one arc between every pair of distinct vertices. The dichromatic number $\\vec\\chi(D)$ of a digraph $D$ is the least integer $k\\ge 0$ such that $V(D)$ can be partitioned into $k$ sets, each inducing an acyclic subdigraph (no directed cycle). The girth $\\mathrm{girth}(D)$ of a digraph is the girth of its underlying undirected graph, i.e. the length of a shortest cycle ignoring orientations ($+\\infty$ if the underlying graph is a forest). A subdigraph $H\\subseteq T$ is any digraph with $V(H)\\subseteq V(T)$ and $A(H)\\subseteq A(T)$; it need not be induced.\n\nConjecture (Charbit–Coulomb). For all integers $k\\ge 0$ and $\\ell\\ge 3$ there exists an integer $f(k,\\ell)\\ge 0$ such that every tournament $T$ with $\\vec\\chi(T)\\ge f(k,\\ell)$ contains a subdigraph $H\\subseteq T$ with $\\vec\\chi(H)>k$ and $\\mathrm{girth}(H)>\\ell$.\n\nContext. The paper proves the weaker version in which $\\mathrm{girth}(H)$ is replaced by the digirth (length of a shortest directed cycle). It also proves that this conjecture implies the Erdős–Hajnal conjecture: every graph with sufficiently large chromatic number contains a subgraph of chromatic number $>k$ and girth $>\\ell$.",
+   "source_tex": "\\label{conj:EHT}\n    For every integer $k \\ge 0$ and $\\ell \\ge 3$, there exists an integer $f(k,\\ell) \\ge 0$ such that every tournament $T$ with $\\dic(T) \\ge f(k,\\ell)$ contains a subdigraph $H \\subseteq T$ with $\\dic(H) > k$ and $\\girth(H) > \\ell$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Graph Colouring"
+}

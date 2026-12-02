@@ -1,0 +1,28 @@
+{
+ "arxiv": "2611.08230",
+ "version": "v1",
+ "title": "The probabilistic bound for perfect hashing is sharp only for binary alphabets",
+ "authors": [
+  "Shitao Li",
+  "Minjia Shi"
+ ],
+ "date": "2026-11-05",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "We investigate the optimal asymptotic rate $R_q$ of perfect $q$-hash codes, a fundamental extremal problem in combinatorics, information theory, and computer science. Let $B_q=-\\log_2(1-q!/q^q)/(q-1)$ denote the classical probabilistic lower bound. We prove that $R_q=B_q$ if and only if $q=2$, establishing an explicit strict improvement for every $q\\ge3$ and settling the first assertion of a conjecture of Xing and Yuan (Combinatorica 43 (2023), 347--366). More significantly, we show that, for every $η>0$, $R_q\\ge B_q+\\exp(-(2+η)q)$ for all sufficiently large integers $q$. This improves the previously known increments of scale $\\exp(-3q+O(\\ln q))$ by an exponential factor. We also establish a structural limitation of the concatenation method. For pairwise uniform inner codes of subexponential length, the resulting rate bound exceeds $B_q$ by at most $\\exp(-3q+o(q))$. Thus, exponentially long inner codes are necessary to achieve the new improvement scale within this framework. Our proofs combine Fourier analysis, high-dimensional simplex codes, additive permutation counts, and entropy bounds for hypergraph matchings. We further strengthen lower bounds from short inner codes and improve several known numerical estimates.",
+ "problems": [
+  {
+   "id": "2611.08230-01",
+   "label": null,
+   "attribution": "Xing–Yuan",
+   "statement": "Let $q\\ge 2$ be an integer. A code $C\\subseteq[q]^N$ is a perfect $q$-hash code if for every $q$ distinct codewords $c_1,\\dots,c_q\\in C$ there is a coordinate $i$ such that $c_1(i),\\dots,c_q(i)$ are pairwise distinct. Let $M(N,q)$ be the maximum size of such a code, and let $R_q=\\limsup_{N\\to\\infty}\\frac{1}{N}\\log_2 M(N,q)$ be the optimal asymptotic rate. (The source does not say here whether this is a limsup or a liminf; the standard convention in this literature is limsup.) Put $p_q=q!/q^q$, and let $B_q=-\\frac{1}{q-1}\\log_2(1-p_q)$ be the classical probabilistic (deletion-method) lower bound, so that $R_q\\ge B_q$.\n\nConjecture (Xing–Yuan, Combinatorica 43 (2023), Conj. 1.2).\n(i) For every integer $q\\ge3$ there are families of perfect $q$-hash codes with asymptotic rate strictly larger than $B_q$, i.e. $R_q>B_q$.\n(ii) Moreover, this strict improvement can be obtained from the concatenation constructions of Theorems 4.7, 4.8 and 5.2 of [XY2023]: MDS-type inner codes over finite abelian groups, combined with an outer code adapted to the family of separated $q$-subsets of the inner code, in the range of $q$ that each theorem covers. The lower bounds these theorems give are expressed through counts of additive tuples of bijections. Asymptotically they read $R_q\\ge-\\frac{1}{4(q-1)}\\log_2\\big((1-p_q)^4-(3q/\\sqrt e+o(q))p_q^3\\big)$ for $q\\not\\equiv2\\pmod 4$ and $R_q\\ge-\\frac{1}{3(q-1)}\\log_2\\big((1-p_q)^3-(q/(2\\sqrt e)+o(q))p_q^3\\big)$ for $q\\equiv2\\pmod4$. Assertion (ii) says that, for every $q\\ge3$, the exact (non-asymptotic) bound from the applicable theorem is strictly greater than $B_q$.\n\nStatus: the paper (Li–Shi, 2026) proves (i) for every $q\\ge3$ via $R_q\\ge-\\frac{1}{(2q+1)(q-1)}\\log_2\\big((1-p_q)^{2q+1}-p_q^{2q+1}\\big)>B_q$. Assertion (ii) is not addressed and stays open. [XY2023] already proved it for $4\\le q\\le 15$, for odd $17\\le q\\le 25$, and for all sufficiently large $q$. Ambiguity: the precise form of Theorems 4.7, 4.8 and 5.2 of [XY2023], and their ranges of $q$, are not reproduced in this text. So (ii) cannot be pinned down without that paper.",
+   "source_tex": "{XY2023}}]\nFor every integer $q\\ge3$, there exist families of perfect $q$-hash codes whose asymptotic rate is strictly larger than $B_q$. Moreover, this strict improvement can be obtained from the concatenation constructions specified in Theorems~4.7, 4.8 and~5.2 of \\cite{XY2023}, in their respective ranges of alphabet sizes.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Designs & Codes"
+}

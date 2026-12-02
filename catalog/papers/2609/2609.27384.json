@@ -1,0 +1,27 @@
+{
+ "arxiv": "2609.27384",
+ "version": "v3",
+ "title": "Shape without scale: an identifiability dichotomy for a bounded tail observed through a non-additive measurement kernel",
+ "authors": [
+  "Jiarui Qi"
+ ],
+ "date": "2026-09-23",
+ "category": "math.ST",
+ "area": "Probability & Statistics",
+ "abstract": "A latent severity has a bounded lower tail with density of shape alpha and scale L. It is observed only through a fixed Markov kernel K that is biased and non-additive. The relative conditional spread of K diverges at the endpoint. Our sample is i.i.d. from the marginal Q alone, with no anchoring covariate or instrument. We prove a dichotomy. The shape index alpha is identifiable: for every admissible choice of the class constants, any two observationally equivalent members of a lean class share alpha, determined by a near-endpoint expansion of Q. The rate, namely L and the fixed-scale exceedance p_tau, does not survive. There exist admissible shared class constants and two members of a smaller regularity class whose observed laws coincide exactly. Across the pair alpha agrees, whereas L and p_tau move. A degenerate Le Cam two-point bound excludes any uniformly consistent estimator of either, and pointwise consistency fails at one member. Only the rate needs an anchor. We conjecture that a known kernel family with known edge map identifies the rate fiber by fiber if and only if the family satisfies a fixed-scale injectivity clause, and we prove the sufficiency direction. In surrogate safety, uncalibrated conflict data give the shape of near-crash risk, not its absolute rate.",
+ "problems": [
+  {
+   "id": "2609.27384-01",
+   "label": "conj:dichotomy",
+   "attribution": "Sharpened dichotomy: the scale half",
+   "statement": "Setting (only partially recoverable from the excerpt). A latent severity $S\\ge 0$ has law $F_S$ with a bounded lower tail of shape $\\alpha>0$ and scale $L>0$ (density $\\sim$ shape-$\\alpha$, scale-$L$ behaviour near the endpoint $0$). It is observed only through a Markov kernel $K$ (biased, non-additive, with relative conditional spread diverging at the endpoint); the data are i.i.d. from the marginal $Q=KF_S$. For a fixed scale $\\tau$, $p_\\tau$ denotes the fixed-scale exceedance probability of Definition \"def:psi\" of the paper. $\\mathcal M_{\\mathrm{reg}}$ is the paper's regularity class (Definition \"def:M\") of pairs $(F_S,K)$. Its precise conditions and class constants are NOT given in the excerpt.\n\nA kernel family $\\mathcal K=\\{K_\\theta:\\theta\\in\\Theta\\}$ is a candidate family if: every $K_\\theta$ has an edge map $\\ell_{K_\\theta}$ that is strictly increasing on $[0,\\infty)$; there is a severity bound $\\bar s_{\\mathcal K}<\\infty$; and (C-a) holds: within the family the edge map determines $\\theta$. Clause (C-b), fixed-scale injectivity: for every $\\theta\\in\\Theta$ the map $F\\mapsto K_\\theta F$ is injective on probability measures on $[0,\\bar s_{\\mathcal K}]$. For an admissible edge map $\\ell_0$ (one with $\\ell_0=\\ell_{K_\\theta}$ for some $\\theta$), the fiber is $\\mathcal M_{\\mathcal K}(\\ell_0)=\\{(F_S,K)\\in\\mathcal M_{\\mathrm{reg}}: K\\in\\mathcal K,\\ \\ell_K=\\ell_0,\\ \\operatorname{supp}F_S\\subseteq[0,\\bar s_{\\mathcal K}]\\}$.\n\nConjecture. For every candidate family $\\mathcal K$: the observed law $Q$ determines $(L,p_\\tau)$ on every fiber $\\mathcal M_{\\mathcal K}(\\ell_0)$ if and only if $\\mathcal K$ satisfies (C-b). The sufficiency direction ((C-b) $\\Rightarrow$ identifiability) is proved in the paper. The open part is necessity: if (C-b) fails for some $\\theta$, then some fiber contains two members with the same $Q$ but different $(L,p_\\tau)$.\n\nAmbiguity: as written, failure of (C-b) only gives two distinct measures $F\\neq F'$ with $K_\\theta F=K_\\theta F'$. Nothing forces $F,F'$ to lie in $\\mathcal M_{\\mathrm{reg}}$ or to differ in $(L,p_\\tau)$. They could differ only away from the endpoint. Whether the conjecture holds depends on the unstated definition of $\\mathcal M_{\\mathrm{reg}}$.",
+   "source_tex": "\\label{conj:dichotomy}\nOver the regularity class $\\Mreg$ of Definition~\\ref{def:M}, with identifiability read fiber by fiber (over all of $\\Mreg$ at once it fails for suitable admissible shared class constants, by Theorem~\\ref{thm:I1}), for every candidate family $\\mathcal K$,\n\\[\n\\boxed{\\quad(L,p_\\tau)\\ \\text{is identifiable on every fiber }\\Mclass_{\\mathcal K}(\\ell_0)\\ \\Longleftrightarrow\\ \\mathcal K\\ \\text{satisfies Anchor~C}.\\quad}\n\\]\nSince a candidate family satisfies (C-a) by definition, the right-hand side reduces to the injectivity clause (C-b). That is, for a candidate family $\\mathcal K$, the observed law $Q$ determines $(L,p_\\tau)$ on the fibers $\\Mclass_{\\mathcal K}(\\ell_0)$ of \\eqref{def:fiber} if and only if $\\mathcal K$ satisfies (C-b).",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Statistics"
+}

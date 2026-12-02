@@ -1,0 +1,28 @@
+{
+ "arxiv": "2610.02272",
+ "version": "v1",
+ "title": "Degree sequences of spectrally extremal connected nonregular graphs with prescribed maximum degree: the dense case",
+ "authors": [
+  "Zejun Huang",
+  "Chenxi Yang"
+ ],
+ "date": "2026-10-01",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "Let $G$ be an $n$-vertex connected nonregular graph with maximum degree $Δ$ that attains the maximum spectral radius. For $3\\leΔ\\le n-2$, Liu and Li (2008) conjectured that $G$ has the degree sequence $(Δ,\\ldots,Δ,δ)$ with $δ<Δ$ as large as possible. In this paper, we study the dense case where $Δ=n-k$ with $k\\ge4$ fixed and $n$ sufficiently large. We prove that \\[ d(G)= \\begin{cases} (Δ,\\ldots,Δ, 1), & \\text{if $n$ is even and $k$ is odd};\\\\ (Δ,\\ldots,Δ,Δ-1), & \\text{if $n$ is odd and $k$ is even};\\\\ (Δ,\\ldots,Δ,2), & \\text{if $n$ and $k$ have the same parity}. \\end{cases} \\]",
+ "problems": [
+  {
+   "id": "2610.02272-02",
+   "label": "conj2",
+   "attribution": null,
+   "statement": "All graphs are finite, simple and undirected. For a graph $G$ let $\\rho(G)$ be the spectral radius (largest eigenvalue) of its adjacency matrix $A(G)$. The degree sequence $d(G)=(d_1,\\dots,d_n)$ lists the vertex degrees in nonincreasing order; $(a_1^{m_1},\\dots,a_t^{m_t})$ means $a_i$ repeated $m_i$ times. For $n\\ge 3$ and $2\\le\\Delta\\le n-1$, let $\\mathcal{C}(n,\\Delta)$ be the class of connected, nonregular graphs on $n$ vertices with maximum degree $\\Delta$, let $\\lambda_1(n,\\Delta)=\\max_{H\\in\\mathcal{C}(n,\\Delta)}\\rho(H)$, and let $\\mathcal{G}(n,\\Delta)=\\{H\\in\\mathcal{C}(n,\\Delta):\\rho(H)=\\lambda_1(n,\\Delta)\\}$.\n\n**Conjecture (Liu).** For every fixed integer $\\Delta\\ge 3$ there is $n_0(\\Delta)$ such that for all $n\\ge n_0(\\Delta)$, every $G\\in\\mathcal{G}(n,\\Delta)$ has degree sequence $(\\Delta^{n-1},\\delta)$, where\n$$\\delta=\\begin{cases}\\Delta-1 & \\text{if }\\Delta\\text{ and }n\\text{ are both odd},\\\\ 1 & \\text{if }\\Delta\\text{ is odd and }n\\text{ is even},\\\\ \\Delta-2 & \\text{if }\\Delta\\text{ is even}.\\end{cases}$$\n\nNote on the source: the LaTeX in the paper writes $(\\Delta^n,\\delta)$, which would mean $n+1$ entries for an $n$-vertex graph; this is clearly a typo for $(\\Delta^{n-1},\\delta)$, and that is how it is restated here. The statement is asymptotic: $n_0$ is not specified. Known: Liu proved the cases $\\Delta\\in\\{3,4\\}$. In the case $\\Delta$ odd, $n$ even, this conjecture differs from the earlier Liu–Li conjecture, which predicted $\\delta=\\Delta-2$.",
+   "source_tex": "\\cite{LLL}\\label{conj2}\n  For each fixed integer $\\Delta\\ge3$ and all sufficiently large $n$, every graph $G\\in\\mathcal{G}(n,\\Delta)$ has degree sequence $(\\Delta^n,\\delta)$, where\n \\begin{equation*}\n  \\delta=\\left\\{\n  \\begin{aligned}\n  &\\Delta-1,&&\\text{if $\\Delta$ and $n$ are both odd};\\\\\n  &1,&&\\text{if $\\Delta$ is odd and $n$ is even};\\\\\n  &\\Delta-2,&&\\text{if $\\Delta$ is even}.\n  \\end{aligned}\n  \\right.\n  \\end{equation*}",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Spectral Graph Theory"
+}

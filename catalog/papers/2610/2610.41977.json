@@ -1,0 +1,27 @@
+{
+ "arxiv": "2610.41977",
+ "version": "v1",
+ "title": "Hedetniemi's conjecture for Shannon OR-capacity: counterexamples and asymptotic separation",
+ "authors": [
+  "Julius A. Zeiss"
+ ],
+ "date": "2026-10-30",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "We disprove the analogue of Hedetniemi's conjecture for Shannon OR-capacity, which asserts that the capacity of a categorical product equals the smaller capacity of its factors. For every sufficiently large complete graph, we construct a second graph of larger capacity such that their categorical product has capacity strictly below that of the complete graph. Further constructions show that, for every real threshold above an explicit constant, both factor capacities can exceed that threshold while the product capacity lies below it. We also construct graph pairs, again with one complete factor, whose capacities tend to infinity while their product capacity is subpolynomial in the smaller factor capacity. Whether the product capacity must nevertheless tend to infinity whenever both factor capacities do remains open. The proofs use spectral interpolation, which also yields a single spectral point violating Hedetniemi's identity throughout the complete-factor family. Finally, we identify the categorical product as the distinguishability graph of a random-switching model for zero-error communication. In this model, our constructions show that switching can reduce the zero-error rate to a vanishing fraction of the smaller individual rate.",
+ "problems": [
+  {
+   "id": "2610.41977-02",
+   "label": "conj:weak",
+   "attribution": "Weak Hedetniemi conjecture for Shannon OR-capacity",
+   "statement": "All graphs are finite and simple (loopless, undirected). For graphs $G,H$:\n- The OR-product (co-normal product) $G\\vee H$ has vertex set $V(G)\\times V(H)$, with distinct pairs $(g,h),(g',h')$ adjacent iff $gg'\\in E(G)$ or $hh'\\in E(H)$. Write $G^{\\vee r}$ for the $r$-fold OR-power.\n- The Shannon OR-capacity is $C_{\\mathrm{OR}}(G)=\\lim_{r\\to\\infty}\\omega(G^{\\vee r})^{1/r}$, where $\\omega$ is the clique number. Equivalently $C_{\\mathrm{OR}}(G)=\\Theta(\\overline G)$, the ordinary (AND) Shannon capacity of the complement, $\\Theta(F)=\\lim_r\\alpha(F^{\\boxtimes r})^{1/r}$.\n- The categorical (tensor) product $G\\times H$ has vertex set $V(G)\\times V(H)$, with $(g,h)\\sim(g',h')$ iff $gg'\\in E(G)$ and $hh'\\in E(H)$.\n\nConjecture (weak Hedetniemi for OR-capacity): for every sequence of pairs of graphs $(G_n,H_n)_{n\\ge1}$, if $C_{\\mathrm{OR}}(G_n)\\to\\infty$ and $C_{\\mathrm{OR}}(H_n)\\to\\infty$, then $C_{\\mathrm{OR}}(G_n\\times H_n)\\to\\infty$. Equivalently: for every $B$ there is $T(B)$ such that $C_{\\mathrm{OR}}(G),C_{\\mathrm{OR}}(H)\\ge T(B)$ implies $C_{\\mathrm{OR}}(G\\times H)\\ge B$. (Refuting it means finding some $B$ and pairs with both capacities arbitrarily large but $C_{\\mathrm{OR}}(G\\times H)\\le B$.)\n\nContext: the paper disproves the strong identity $C_{\\mathrm{OR}}(G\\times H)=\\min\\{C_{\\mathrm{OR}}(G),C_{\\mathrm{OR}}(H)\\}$ and gives families (with one complete factor $K_m$) in which both capacities tend to infinity while the product capacity is subpolynomial in the smaller one. It leaves the weak version open.",
+   "source_tex": "\\label{conj:weak}\nAlong any sequence of graph pairs, if both graph capacities tend to\ninfinity, then the capacity of their categorical product also tends\nto infinity.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Graph Theory"
+}

@@ -1,0 +1,39 @@
+{
+ "arxiv": "2606.18234",
+ "version": "v5",
+ "title": "On zero-sum problems of new types",
+ "authors": [
+  "Zhi-Wei Sun"
+ ],
+ "date": "2026-06-16",
+ "category": "math.NT",
+ "area": "Number Theory",
+ "abstract": "In this paper, we investigate zero-sum problems of new types. For example, given $2n-1$ integers $a_1,\\ldots,a_{2n-1}$ not divisible by an integer $n>1$, we prove that for some nonempty $I\\subseteq\\{1,\\ldots,2n-1\\}$ with $|I|\\leqslant n$, the sum $\\sum_{i\\in I}a_i$ is divisible by $n$ but not divisible by $n^2$. We also pose several conjectures for further research.",
+ "problems": [
+  {
+   "id": "2606.18234-01",
+   "label": null,
+   "attribution": null,
+   "statement": "Let $n>1$ be an integer. For integer vectors, congruence modulo $m$ means componentwise congruence.\n\nDefinition. For an integer $r\\ge 1$, let $w_r(n)$ be the least positive integer $k$ with the following property: for any $k$ vectors $\\mathbf a_1,\\dots,\\mathbf a_k\\in\\mathbb Z^r$, each satisfying $\\mathbf a_i\\not\\equiv\\mathbf 0\\pmod n$, there is a subset $I\\subseteq\\{1,\\dots,k\\}$ such that $\\sum_{i\\in I}\\mathbf a_i\\equiv\\mathbf 0\\pmod n$ and $\\sum_{i\\in I}\\mathbf a_i\\not\\equiv\\mathbf 0\\pmod{n^2}$. (Such an $I$ is automatically nonempty.) The paper proves that $w_1(n)=2n-1$. It also proves that for any integers $a_1,\\dots,a_{2n-1}$ not divisible by $n$ there is a nonempty $I$ with $|I|\\le n$ such that $n\\mid\\sum_{i\\in I}a_i$ and $n^2\\nmid\\sum_{i\\in I}a_i$.\n\nConjecture (Z.-W. Sun).\n(i) For any integers $a_1,\\dots,a_{2n-1}$, none divisible by $n$, there is a subset $I\\subseteq\\{1,\\dots,2n-1\\}$ with $|I|\\in\\{n,n+1\\}$ such that $n\\mid\\sum_{i\\in I}a_i$ and $n^2\\nmid\\sum_{i\\in I}a_i$.\n(ii) $w_2(n)=4n-3$. Equivalently: (a) every sequence of $4n-3$ vectors in $\\mathbb Z^2$ that are nonzero modulo $n$ has a subsequence whose sum is $\\equiv\\mathbf 0\\pmod n$ but $\\not\\equiv\\mathbf 0\\pmod{n^2}$; and (b) some sequence of $4n-4$ such vectors has no such subsequence.\n\nNote: part (b) is easy. Take $n-1$ copies each of $(1,0)$, $(-1,0)$, $(0,1)$ and $(0,-1)$. Every subsum $\\equiv\\mathbf 0\\pmod n$ is exactly $\\mathbf 0$, so it is also $\\equiv\\mathbf 0\\pmod{n^2}$. The substantive content of (ii) is the upper bound $w_2(n)\\le 4n-3$. All conditions depend only on the residues of the entries modulo $n^2$.",
+   "source_tex": "Let $n>1$ be an integer.\n\n{\\rm (i)} For any $2n-1$ integers $a_1,\\ldots,a_{2n-1}$ not divisible by $n$, there is an $I\\se\\{1,\\ldots,2n-1\\}$ with $|I|\\in\\{n,n+1\\}$ such that $\\sum_{i\\in I}a_i$ is divisible by $n$\nbut not divisible by $n^2$.\n\n{\\rm (ii)} We have $w_2(n)=4n-3$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2606.18234-02",
+   "label": "Conj1.2",
+   "attribution": null,
+   "statement": "Definitions (reconstructed; the excerpt only shows the tail of Definition 1.2, which defines $t_r(n)$). Let $n>1$ and $r\\ge1$ be integers. For vectors $\\mathbf a_1,\\dots,\\mathbf a_k\\in\\mathbb Z^r$, $\\mathbf a_i=(a_{i1},\\dots,a_{ir})$, say that the family is *good* if there is $I\\subseteq\\{1,\\dots,k\\}$ with $|I|=n$ such that\n$$\\sum_{i\\in I}\\mathbf a_i\\equiv\\mathbf 0\\pmod n\\quad\\text{but}\\quad\\sum_{i\\in I}\\mathbf a_i\\not\\equiv\\mathbf 0\\pmod{n^2},$$\nwhere congruence of vectors is coordinatewise. So the second condition means that at least one coordinate of the sum is not divisible by $n^2$.\n- $s_r(n)$ is the least $k$ such that every family of $k$ vectors in $\\mathbb Z^r$ whose entries $a_{ij}$ are **all not divisible by $n$** is good.\n- $t_r(n)$ is the same with the entries all **coprime to $n$**. Hence $s_r(n)\\ge t_r(n)$.\n\nKnown from the paper: $s_r(n)\\ge 2nr+1$ for $n>2$, and $s_r(n)\\le n^{r+1}-n+1$. For $n\\ge4$ also $s_r(n)\\le s(\\mathbb Z_n^{2r})$; in particular $s_1(n)\\le 4n-3$.\n\n**Conjecture.** For every integer $n>2$,\n$$s_1(n)=2n+1\\quad\\text{and}\\quad s_2(n)=4n+1.$$\nSince the lower bounds are proved, the content is the upper bounds:\n- every $2n+1$ integers not divisible by $n$ contain $n$ of them whose sum is $\\equiv0\\pmod n$ and $\\not\\equiv0\\pmod{n^2}$;\n- every $4n+1$ vectors in $\\mathbb Z^2$ with all four... (all entries) not divisible by $n$ contain $n$ vectors whose sum is $\\equiv\\mathbf 0\\pmod n$ and $\\not\\equiv\\mathbf 0\\pmod{n^2}$.\n\nCaveats:\n1. The precise definition of $s_r(n)$ is not shown in the excerpt. In particular, it is unclear whether the condition is \"each entry $a_{ij}$ not divisible by $n$\" or \"each vector $\\mathbf a_i\\not\\equiv\\mathbf 0\\pmod n$\". I adopt the entrywise reading by analogy with $t_r(n)$.\n2. The source has apparent typos. \"$t_2(3)=3\\times2^r+1$\" presumably means $t_r(3)=3\\cdot2^r+1$. The remark \"$s_r(3)=2\\times3^r+1$ for $r=1,2$\" contradicts the proved bound $s_r(3)\\le 2\\cdot3^r-1$ and the conjecture; presumably $3\\cdot2^r+1$ was meant.",
+   "source_tex": "\\label{Conj1.2} Let $n>2$ be an integer. Then\n\\begin{equation}\\label{st}\ns_1(n)=2n+1\\ \\ \\t{and}\\ \\ s_2(n)=4n+1.\n\\end{equation}",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Additive & Combinatorial Number Theory"
+}

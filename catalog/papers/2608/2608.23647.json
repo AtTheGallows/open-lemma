@@ -1,0 +1,27 @@
+{
+ "arxiv": "2608.23647",
+ "version": "v2",
+ "title": "A nowhere-zero point for several linear mappings simultaneously",
+ "authors": [
+  "Amir Jafari"
+ ],
+ "date": "2026-08-24",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "Let $q=p^k$, and let $A_1,\\ldots,A_{r-1}$ be invertible $n\\times n$ matrices over ${\\mathbb F}_q$. We prove that, if $k\\ge r$, there is a vector $x$ for which \\[ x,A_1x,\\ldots,A_{r-1}x \\] are all nowhere zero. For $r=2$ this recovers the theorem of Alon and Tarsi over nonprime finite fields. The proof tracks one monomial in the product of the coordinate forms. Frobenius powers keep every exponent below $p^r$, and finite-field polynomial nonvanishing supplies the required vector. The same method treats rectangular matrices with independent rows and prescribed forbidden values. The method also gives an extension-degree criterion for representable matroids and clarifies an unpublished prime-field conjecture of M. J. Moghaddamzadeh. Projective-geometric examples explain why the analogous field-size statement fails over proper extensions and, translated back to matrices, give lower bounds for the large-field problem.",
+ "problems": [
+  {
+   "id": "2608.23647-01",
+   "label": "conj:prime-field",
+   "attribution": "Moghaddamzadeh, prime-field form",
+   "statement": "Let $M$ be a finite loopless matroid of rank $n$ on ground set $E(M)$, with rank function $\\mathrm{rk}_M$. Let $\\mathrm{si}(M)$ be its simplification (delete parallel copies). Define $a(M)$ as the least number of independent sets of $\\mathrm{si}(M)$ whose union is $E(\\mathrm{si}(M))$ (with $a(M)=0$ if $M$ is empty); by Edmonds' matroid-partition theorem, for nonempty $M$,\n$$a(M)=\\max_{\\varnothing\\ne A\\subseteq E(\\mathrm{si}(M))}\\left\\lceil \\frac{|A|}{\\mathrm{rk}_{\\mathrm{si}(M)}(A)}\\right\\rceil .$$\nThe characteristic polynomial is $\\chi_M(t)=\\sum_{A\\subseteq E(M)}(-1)^{|A|}t^{\\,n-\\mathrm{rk}_M(A)}$.\n\nConjecture (M. J. Moghaddamzadeh, unpublished; prime-field form). Let $p$ be a prime and let $M$ be loopless and representable over $\\mathbb F_p$. If $p>2a(M)-1$, then $\\chi_M(p)>0$.\n\nEquivalent form (finite-field method): let $p$ be prime and let $a\\ge 0$ be an integer with $p\\ge 2a$ (equivalently $p>2a-1$). If nonzero vectors $v_e\\in\\mathbb F_p^n$ ($e\\in E$) span $\\mathbb F_p^n$ and the set of distinct projective points $\\{[v_e]\\}$ can be partitioned into at most $a$ linearly independent sets, then there is a linear functional $\\varphi\\in(\\mathbb F_p^n)^*$ with $\\varphi(v_e)\\ne0$ for all $e\\in E$. Equivalently: for every prime $p$, every integer $a$ with $2a\\le p$ and every $n\\ge1$, there is no set $S$ of points of $\\mathrm{PG}(n-1,p)$ that meets every hyperplane and satisfies $|B|\\le a\\,\\mathrm{rk}(B)$ for every nonempty $B\\subseteq S$.\n\nRemarks: both hypotheses (representability over $\\mathbb F_p$, and the field being prime) are essential per the paper's examples ($\\mathrm{PG}(5,2)$ at $23$; $\\mathrm{PG}(3,2)$ over $\\mathbb F_8$). The paper notes that the variant over $\\mathbb F_{p^k}$ with condition $p>2a(M)-1$ remains open in general.",
+   "source_tex": "\\label{conj:prime-field}\nLet $p$ be prime, and let $M$ be loopless and representable over $\\F_p$.\nIf\n\\[\n p>2a(M)-1,\n\\]\nthen $\\chi_M(p)>0$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Matroids"
+}

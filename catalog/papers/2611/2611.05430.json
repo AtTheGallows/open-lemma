@@ -1,0 +1,28 @@
+{
+ "arxiv": "2611.05430",
+ "version": "v1",
+ "title": "On the most informative Boolean function under noise",
+ "authors": [
+  "Dimiter Kramer",
+  "Mert Saglam"
+ ],
+ "date": "2026-11-03",
+ "category": "cs.IT",
+ "area": "Computer Science",
+ "abstract": "Let $X$ be a uniform random bit string and $Y$ be obtained by flipping each bit of $X$ independently with probability $p$. Let $C$ be a random bit obtained as a function of $Y$. We show that $\\mathbf{I}(C:X)\\le \\mathbf{I}(Y_1:X)$ for all $p\\in[0,1]$, which resolves a conjecture posed by Courtade and Kumar in 2013.",
+ "problems": [
+  {
+   "id": "2611.05430-01",
+   "label": "conj:continuous",
+   "attribution": null,
+   "statement": "Let $n\\ge 1$ and $p\\in[0,1/2]$, and set $\\rho=1-2p$. Let $X_\\circ$ be uniformly distributed on $[0,1]^n$. Let $Y_\\circ$ be obtained from $X_\\circ$ by doing the following independently for each coordinate $i$: keep $X_{\\circ,i}$ with probability $1-2p$, and with probability $2p$ replace it by a fresh uniform sample from $[0,1]$ that is independent of everything else. Let $C_\\circ=g(Y_\\circ)\\in\\{0,1\\}$, where $g:[0,1]^n\\to\\{0,1\\}$ is a (deterministic) Lebesgue-measurable function, i.e. $g=\\mathbf 1_A$ for a measurable $A\\subseteq[0,1]^n$. Let $\\mu=\\mathbb E[C_\\circ]=\\mathrm{Leb}(A)\\in[0,1]$, and let $T_\\mu=\\mathbf 1[Y_{\\circ,1}\\le\\mu]$, so that $\\mathbb E[T_\\mu]=\\mu$. Conjecture: for every $n\\ge1$, every $p\\in[0,1/2]$ and every such $g$,\n$$ I(C_\\circ;X_\\circ)\\le I(T_\\mu;X_\\circ), $$\nwhere $I$ denotes Shannon mutual information (in bits; the base does not affect the inequality). Equivalently, write $h$ for the binary entropy and $T_\\rho\\mathbf 1_A(x)=\\Pr[Y_\\circ\\in A\\mid X_\\circ=x]$. Then the claim is\n$$\\mathbb E_{x}\\,h\\big(T_\\rho\\mathbf 1_A(x)\\big)\\ \\ge\\ \\mu\\,h\\big(\\rho+(1-\\rho)\\mu\\big)+(1-\\mu)\\,h\\big((1-\\rho)\\mu\\big).$$\n(Remark, not part of the conjecture: suppose $C_\\circ$ is allowed to be a randomized function of $Y_\\circ$. If the statement is quantified over all $n$, the resulting statement is equivalent, because the independent randomness can be simulated with an extra coordinate $Y_{\\circ,n+1}$, and adding that coordinate only increases $I(C_\\circ;X_\\circ)$ while leaving $T_\\mu$ unchanged.)",
+   "source_tex": "\\label{conj:continuous}\nLet $X_\\circ$, $Y_\\circ$ and $C_\\circ$ be as constructed\nand $T_\\mu$ be the indicator of the event $Y_{\\circ,1}\\le\\mu$\nas above. It holds that\n\\begin{equation*}\n  \\muti{C_\\circ}{X_\\circ}\\le\\muti{T_\\mu}{X_\\circ}\n\\end{equation*}\nfor $0\\le p\\le1/2$ and $0\\le\\mu\\le1$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Information & Coding Theory"
+}

@@ -1,0 +1,29 @@
+{
+ "arxiv": "2609.24091",
+ "version": "v1",
+ "title": "Askey--Wilson polynomials with ASEP parameters",
+ "authors": [
+  "Younggwang Cho",
+  "Donghyun Kim",
+  "Jang Soo Kim"
+ ],
+ "date": "2026-09-21",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "Koornwinder moments generalize the Askey--Wilson moments arising in the asymmetric simple exclusion process. Rains conjectured that, under the specialization $t=q$, the minimal numerators of Koornwinder moments have nonnegative integer coefficients. While the one-row case of this conjecture was previously proved by Corteel, Mandelshtam, and Williams using rhombic staircase tableaux, its dual counterpart, the one-column case, has remained open. In this paper, we derive a closed, manifestly positive combinatorial formula for the normalized numerators of the coefficients of the rescaled Askey--Wilson polynomials. This proves Rains' conjecture for one-column partitions, thereby providing the exact dual counterpart to the previous result.",
+ "problems": [
+  {
+   "id": "2609.24091-01",
+   "label": "eq:5",
+   "attribution": "Rains' conjecture",
+   "statement": "Setting. Let $q,\\xi,\\alpha,\\beta,\\gamma,\\delta$ be indeterminates. The ASEP parameters $\\alpha,\\beta,\\gamma,\\delta$ are related to the Askey--Wilson parameters $a,b,c,d$ by the standard change of variables (Uchiyama--Sasamoto--Wadati / Corteel--Williams): $a,b=\\kappa^{\\pm}(\\beta,\\delta)$, $c,d=\\kappa^{\\pm}(\\alpha,\\gamma)$ with $\\kappa^{\\pm}(u,v)=\\frac{1-q-u+v\\pm\\sqrt{(1-q-u+v)^2+4uv}}{2u}$ (the exact sign and labelling conventions are those of `Definition parameter-change' in the source, which is not reproduced in the excerpt). The rescaled Askey--Wilson polynomial $P^Z_n(x)=P^Z_n(x;\\xi;\\alpha,\\beta,\\gamma,\\delta;q)$ is a fixed rescaling of the Askey--Wilson polynomial $p_n\\big(\\tfrac{\\text{(affine function of }x)+\\xi}{2\\sqrt{\\xi}};\\ a/\\sqrt{\\xi},\\ b\\sqrt{\\xi},\\ c/\\sqrt{\\xi},\\ d\\sqrt{\\xi}\\mid q\\big)$ (the exact prefactor and affine change of variable are given in the source's Definition and are only partially visible in the excerpt). Write $P^Z_n(x)=\\sum_{k=0}^n \\nu^Z_{n,k}x^k$ and $x^n=\\sum_{k=0}^n\\sigma^Z_{n,k}P^Z_k(x)$. Equivalently (Corteel--Williams; Corteel--Mandelshtam--Williams), $\\sigma^Z_{n,k}=Z_{n,k}(\\xi;\\alpha,\\beta,\\gamma,\\delta;q)$, the fugacity partition functions of the two-species/open ASEP given by weighted (rhombic) staircase tableaux, and $\\sigma^Z_n:=\\sigma^Z_{n,0}=Z_n$.\n\nFor a partition $\\lambda=(\\lambda_1\\ge\\dots\\ge\\lambda_m\\ge 0)$ with at most $m$ parts ($\\lambda\\in\\mathrm{Par}_m$), the Koornwinder moment (at $t=q$) is\n$$M^Z_\\lambda=\\det\\big(\\sigma^Z_{\\lambda_i+m-i,\\,m-j}\\big)_{i,j=1}^m .$$\n\nConjecture (Rains; Corteel--Williams 2019, Conj. 4.4). For every $m\\ge1$ and every $\\lambda\\in\\mathrm{Par}_m$,\n$$M^Z_\\lambda(\\xi;\\alpha,\\beta,\\gamma,\\delta;q)\\prod_{i=1}^m\\prod_{j=1}^{\\lambda_i}\\big(\\alpha\\beta-\\gamma\\delta\\,q^{2m-2-i+j}\\big)$$\nis a polynomial in $\\xi,\\alpha,\\beta,\\gamma,\\delta,q$ with nonnegative integer coefficients.\n\nKnown cases: $\\lambda=(n)$ and $\\lambda=(n-k,0^k)$ (one-row; Corteel--Williams, Corteel--Mandelshtam--Williams), and $\\lambda=(1^{n-k},0^k)$ (one-column; proved in this paper). The general case (e.g. $\\lambda=(2,1)$, $(2,2)$, hooks, etc.) remains open. Caveat: the excerpt does not fully reproduce the parameter change or the rescaling defining $P^Z_n$; these must be taken from the source (or from Cho et al. 2026b) to fix the statement exactly.",
+   "source_tex": "For a partition \\( \\lambda \\in \\Par_m \\), the following is a\n  polynomial in \\( \\xi, \\alpha, \\beta, \\gamma, \\delta, q \\) with\n  nonnegative integer coefficients:\n  \\begin{equation}\\label{eq:5}\n    M^{Z}_{\\lambda}(\\xi; \\alpha, \\beta, \\gamma, \\delta; q)\n    \\prod_{i=1}^m \\prod_{j=1}^{\\lambda_i}\n      \\left(\\alpha\\beta-\\gamma\\delta q^{2m-2-i+j}\\right).\n  \\end{equation}",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Algebraic Combinatorics"
+}

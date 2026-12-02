@@ -1,0 +1,39 @@
+{
+ "arxiv": "2610.06906",
+ "version": "v1",
+ "title": "Complexity, Bounds, and Exact Algorithms for Rainbow $k$-Domination in Regular Graphs",
+ "authors": [
+  "Piotr Lange"
+ ],
+ "date": "2026-10-01",
+ "category": "cs.DM",
+ "area": "Combinatorics",
+ "abstract": "A rainbow $k$-dominating function assigns the empty set or exactly one of the colors $\\{1\\},\\{2\\},\\ldots,\\{k\\}$ to each vertex of a simple graph in such a way that every vertex receiving $\\emptyset$ sees all $k$ colors in its neighborhood. This model has several facility-location interpretations where colored vertices represent sites hosting different types of services, and uncolored vertices represent the beneficiaries of those services who must have access to all of them. In this paper we study this domination variant in regular graphs. First, we develop lower and upper bounds for this class of graphs, and explore their structural consequences. Then, we use those results to prove NP-completeness of a decision formulation of this problem. Additionally, we derive exact formulas for the rainbow $k$-domination number of cycles, Möbius ladders and prisms. Lastly, we develop a dynamic-programming algorithm for generalized Petersen graphs of the form $P(6t, t)$ and state two conjectures based on the output of its implementation and related integer linear programming computations.",
+ "problems": [
+  {
+   "id": "2610.06906-01",
+   "label": "conj:petersen-two",
+   "attribution": null,
+   "statement": "Let $G=(V,E)$ be a finite simple graph and $k\\ge1$. A (singleton) rainbow $k$-dominating function is a map $f:V\\to\\{\\emptyset,\\{1\\},\\{2\\},\\dots,\\{k\\}\\}$ such that every vertex $v$ with $f(v)=\\emptyset$ satisfies $\\bigcup_{u\\in N(v)} f(u)=\\{1,\\dots,k\\}$, i.e. all $k$ colours appear among the neighbours of $v$. Its weight is $w(f)=\\sum_v |f(v)|$, which is the number of coloured vertices. The singleton rainbow $k$-domination number $\\widetilde{\\gamma}_k(G)$ is the minimum weight of such a function. (For $k=1$ this is the ordinary domination number.)\n\nFor $n\\ge 3$ and $1\\le t<n/2$, the generalized Petersen graph $P(n,t)$ has vertex set $\\{u_i,v_i: i\\in\\mathbb{Z}_n\\}$ and edges $u_iu_{i+1}$, $u_iv_i$, $v_iv_{i+t}$ (indices mod $n$). It is a cubic graph on $2n$ vertices.\n\nConjecture (Lange 2026): for every integer $t\\ge2$,\n$$\\widetilde{\\gamma}_2(P(6t,t))=\\begin{cases}18,& t=3,\\\\ 5t+1+\\lfloor t/8\\rfloor+\\lfloor (t+5)/8\\rfloor,& t\\ne3.\\end{cases}$$\nThe author computed the values exactly for $2\\le t\\le 20$ with a dynamic program that runs in $O(t)$ time but has a large constant.",
+   "source_tex": "\\label{conj:petersen-two}\nFor every integer $t\\ge 2$,\n\\[\n\\widetilde{\\gamma}_{2}(P(6t,t))=\n\\begin{cases}\n18, & \\text{if } t=3,\\\\[1mm]\n5t+1+\\left\\lfloor \\dfrac{t}{8}\\right\\rfloor+\\left\\lfloor \\dfrac{t+5}{8}\\right\\rfloor, & \\text{if } t\\neq 3.\n\\end{cases}\n\\]",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2610.06906-02",
+   "label": "conj:petersen-three",
+   "attribution": null,
+   "statement": "Let $G$ be a finite simple graph and $k\\ge1$. A (singleton) rainbow $k$-dominating function is a map $f:V(G)\\to\\{\\emptyset,\\{1\\},\\dots,\\{k\\}\\}$ such that every vertex $v$ with $f(v)=\\emptyset$ satisfies $\\bigcup_{u\\in N(v)} f(u)=\\{1,\\dots,k\\}$. Its weight is $\\sum_v |f(v)|$, i.e. the number of colored vertices, and $\\widetilde{\\gamma}_k(G)$ is the minimum weight. For $n\\ge3$ and $1\\le s<n/2$, the generalized Petersen graph $P(n,s)$ has vertices $u_0,\\dots,u_{n-1},v_0,\\dots,v_{n-1}$ and edges $u_iu_{i+1}$, $u_iv_i$ and $v_iv_{i+s}$ (indices mod $n$). For $P(6t,t)$ the inner graph is a disjoint union of $t$ six-cycles.\nConjecture: for every integer $t\\ge2$,\n$\\widetilde{\\gamma}_3(P(6t,t)) = 22$ if $t=3$; $6t$ if $t\\equiv1,5\\pmod6$; $6t+3$ if $t\\equiv0,2,4\\pmod6$; $6t+6$ if $t\\equiv3\\pmod6$ and $t\\ge9$.\nAccording to the paper, the cases $t\\equiv0,1,2,4,5\\pmod 6$ were already proved by Erveš and Žerovnik, who also showed $6t<\\widetilde\\gamma_3\\le 6t+6$ for $t\\equiv3\\pmod6$ and $21\\le\\widetilde\\gamma_3(P(18,3))\\le23$. So the genuinely new content is $\\widetilde\\gamma_3(P(18,3))=22$ together with $\\widetilde\\gamma_3(P(6t,t))=6t+6$ for all $t\\equiv3\\pmod6$, $t\\ge9$.\nPossible ambiguity: in the literature, '3-rainbow domination' (Brešar et al.) usually allows arbitrary subsets of $\\{1,2,3\\}$, with weight equal to the total cardinality. The paper attributes the cited results to $\\widetilde\\gamma_3$ (singleton version). Whether the Erveš–Žerovnik results really refer to the singleton version, or transfer to it, should be checked. The singleton number is always $\\ge$ the general one.",
+   "source_tex": "\\label{conj:petersen-three}\nFor every integer $t\\ge 2$,\n\\[\n\\widetilde{\\gamma}_{3}(P(6t,t))=\n\\begin{cases}\n22, & \\text{if } t=3,\\\\[1mm]\n6t, & \\text{if } t\\equiv 1,5 \\pmod 6,\\\\[1mm]\n6t+3, & \\text{if } t\\equiv 0,2,4 \\pmod 6,\\\\[1mm]\n6t+6, & \\text{if } t\\equiv 3 \\pmod 6 \\text{ and } t\\ge 9.\n\\end{cases}\n\\]",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Structural Graph Theory"
+}

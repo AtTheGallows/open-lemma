@@ -1,0 +1,54 @@
+{
+ "arxiv": "2607.03582",
+ "version": "v1",
+ "title": "L_p-Rogers--Shephard type inequalities for L_p-zonoids and symmetric bodies",
+ "authors": [
+  "Matthieu Fradelizi",
+  "Auttawich Manui",
+  "Mark Meyer",
+  "Cheikh Saliou Ndiaye"
+ ],
+ "date": "2026-07-03",
+ "category": "math.MG",
+ "area": "Geometry & Topology",
+ "abstract": "We study generalizations of the classical Rogers--Shephard inequalities in the framework of Firey $L_p$-summation. We first consider the class of asymmetric $L_p$-zonoids. In this setting, we show that proving a sharp $L_p$-Rogers--Shephard inequality for asymmetric $L_p$-zonoids in $\\mathbb{R}^n$ is equivalent to proving a sharp inequality between the volumes of projections of $B_q^m\\cap \\mathbb{R}^m_+$ and $B_q^m$ onto an $n$-dimensional subspace $E$, where $q$ is the Hölder conjugate of $p$. We conjecture that the inequality is sharp when the subspace $E$ is a coordinate subspace. We fully establish this inequality along with equality conditions in the case $p =2$. For general $p$, we prove it in the case $n=m-1$, $n=1$, and discuss several particular cases, including an averaged version and a local version of the inequality. We then turn to the setting of convex bodies having a center of symmetry. Rogers and Shephard also proved a sharp version of their inequality for bodies in this class. We conjecture a similar bound for the $L_p$-summation, and we establish our conjecture for the particular case of asymmetric $L_1$-zonoids, which, in particular, proves our conjecture in the planar case.",
+ "problems": [
+  {
+   "id": "2607.03582-01",
+   "label": "conj:Rogers-Shephard-ineq-p-zonoids",
+   "attribution": null,
+   "statement": "Conventions. A convex body is a compact convex set $K\\subset\\mathbb R^n$; $h_K(u)=\\max_{x\\in K}\\langle x,u\\rangle$ is its support function and $|\\cdot|$ denotes $n$-dimensional Lebesgue volume. For $1\\le p<\\infty$ and convex bodies $K,L$ containing the origin, the Firey $L_p$-sum $K\\oplus_p L$ is the convex body containing the origin with $h_{K\\oplus_p L}(u)^p=h_K(u)^p+h_L(u)^p$ for all $u\\in\\mathbb R^n$; for $p=\\infty$, $K\\oplus_\\infty L=\\mathrm{conv}(K\\cup L)$. Let $q\\in[1,\\infty]$ be the Hölder conjugate of $p\\in[1,\\infty]$, i.e. $1/p+1/q=1$. Let $B_q^n=\\{x\\in\\mathbb R^n:\\sum_i|x_i|^q\\le1\\}$ for $1\\le q<\\infty$, and let $B_\\infty^n=[-1,1]^n$. An asymmetric $L_p$-zonotope is an $L_p$-sum of finitely many segments in $\\mathbb R^n$ that contain the origin. Equivalently, it is $[0,v_1]\\oplus_p\\cdots\\oplus_p[0,v_m]$ for some vectors $v_1,\\dots,v_m\\in\\mathbb R^n$, since a segment $[-av,bv]$ with $a,b\\ge0$ equals $[0,bv]\\oplus_p[0,-av]$. An asymmetric $L_p$-zonoid is a Hausdorff limit of asymmetric $L_p$-zonotopes.\n\nConjecture. Let $1\\le p\\le\\infty$ and let $Z\\subset\\mathbb R^n$ be an asymmetric $L_p$-zonoid. Then\n$$|Z\\oplus_p(-Z)|\\le 2^n\\,|Z|.$$\nMoreover, if $p>1$, equality holds if and only if $Z$ is contained in a hyperplane, or $Z$ is the $L_p$-sum of $n$ segments each having the origin as an endpoint. The second condition is equivalent to $Z=T(B_q^n\\cap\\mathbb R^n_+)$ for some nonsingular linear map $T:\\mathbb R^n\\to\\mathbb R^n$, where $1/p+1/q=1$.",
+   "source_tex": "\\label{conj:Rogers-Shephard-ineq-p-zonoids}\n        For $p\\ge 1$, let $Z \\subset \\R^n$ be an asymmetric $L_p$-zonoid. Then\n        \\begin{equation}\\label{eq:Rogers-Shephard-ineq-p-zonoids-conj}\n            |Z \\oplus_p -Z| \\leq 2^n\\,|Z|.\n        \\end{equation}\n        Moreover, if $p>1$, equality holds if and only if $Z$ is contained in a hyperplane or is the $L_p$-sum of $n$ segments with the origin as an endpoint, or equivalently, $Z$ is the image of $B_q^n\\cap\\R_+^n$ under a nonsingular linear transform, where $q$ satisfies $1/p+1/q=1$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2607.03582-02",
+   "label": "conj:projection-cap-conj",
+   "attribution": null,
+   "statement": "Let $q\\ge 1$ be a real number. For $x\\in\\mathbb R^m$ let $B_q^m=\\{x\\in\\mathbb R^m:\\sum_{i=1}^m|x_i|^q\\le 1\\}$, and let $\\mathbb R^m_+=\\{x\\in\\mathbb R^m: x_i\\ge 0\\ \\forall i\\}$. Let $e_1,\\dots,e_m$ be the standard basis and $[m]=\\{1,\\dots,m\\}$. For a linear subspace $E\\subseteq\\mathbb R^m$, $P_E$ denotes the orthogonal projection onto $E$, and $|\\cdot|_n$ denotes $n$-dimensional Lebesgue measure on $E$.\n\nConjecture. Fix $q\\ge1$ and integers $m\\ge n\\ge 1$. Then for every $n$-dimensional linear subspace $E\\subseteq\\mathbb R^m$,\n$$|P_E B_q^m|_n\\le 2^n\\,|P_E(B_q^m\\cap\\mathbb R^m_+)|_n .$$\nMoreover, equality holds if and only if there exists a partition $U_0,U_1,\\dots,U_n$ of $[m]$ such that:\n- $U_j\\neq\\emptyset$ for every $1\\le j\\le n$;\n- $U_0=\\{i\\in[m]: P_Ee_i=0\\}$;\n- for every $1\\le j\\le n$ there is a unit vector $w_j\\in\\sum_{i\\in U_j}\\mathbb R_{>0}e_i$ (that is, $w_j=\\sum_{i\\in U_j}c_ie_i$ with all $c_i>0$) such that $E=\\operatorname{span}(w_1,\\dots,w_n)$.\n\n(Remark, not part of the conjecture: the paper also defines $B_\\infty^m=[-1,1]^m$. If $q=\\infty$ is admitted, the inequality is an identity for every $E$, so the equality characterization can only be meaningful for $1\\le q<\\infty$.)",
+   "source_tex": "\\label{conj:projection-cap-conj}\n        Fix $q \\ge 1$ and  $m\\ge n \\geq 1$. Then, for any $n$-dimensional subspace $E$ of $\\mathbb{R}^m$, one has\n        \\begin{equation} \\label{eq:projection-cap-conj}\n            | P_E B_q^m|_n\\leq 2^n|P_E(B_q^m \\cap \\mathbb{R}^m_+)|_n .\n        \\end{equation}\n    Moreover, equality holds if and only if there exists a partition  $U_0, U_1, \\dots, U_n $ of $[m]$ such that $U_j \\neq \\emptyset$ for every $ 1 \\leq j \\leq n$, $U_0 = \\{ i\\in [m] :P_E e_i = 0 \\}$, and\n\n    for every $1\\le j\\le n$, there exist unit vectors $w_j\\in\\sum_{i\\in U_j}\\R_{>0} e_i$ such that $E=\\textup{span}(w_1,\\dots,w_n)$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2607.03582-05",
+   "label": null,
+   "attribution": null,
+   "statement": "Let $p>1$. For a convex body $K\\subset\\mathbb{R}^2$ with $0\\in K$, write $h_K(u)=\\max_{x\\in K}\\langle x,u\\rangle\\ge 0$ for its support function. The Firey $L_p$-sum $K+_p(-K)$ is the convex body whose support function is $h_{K+_p(-K)}(u)=\\big(h_K(u)^p+h_K(-u)^p\\big)^{1/p}$. Suppose $K$ has a center of symmetry, i.e. $K-c=c-K$ for some $c\\in\\mathbb{R}^2$, and $0\\in K$.\n\nThe paper proves a sharp planar inequality (Corollary \"cor:center-sym\", obtained from its result for asymmetric $L_1$-zonoids) of the form $|K+_p(-K)|\\le C_p\\,|K|$. Here $|\\cdot|$ denotes area. Because both sides are invariant under linear maps, the presumed extremal value is $C_p=|Q+_p(-Q)|/|Q|$ with $Q=[0,1]^2$, i.e. a parallelogram with a vertex at the origin. This value is attained by every parallelogram that has a vertex at $0$.\n\nConjecture: for $p>1$, equality $|K+_p(-K)|=C_p|K|$ holds among centrally symmetric planar convex bodies containing the origin **only** when $K$ is a parallelogram with one vertex at the origin.\n\nAmbiguity: the corollary is not reproduced in the excerpt. So the exact form of the constant $C_p$ is reconstructed rather than quoted, and so is any normalization of the $L_p$-sum (Firey sums sometimes carry coefficients). The equality statement does not depend on the normalization, provided the corollary's bound is the one attained by such parallelograms.",
+   "source_tex": "We conjecture that among planar convex bodies with a center of symmetry and containing the origin, for $p>1$, there is equality in Corollary~\\ref{cor:center-sym} only for parallelograms with a vertex at the origin.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Metric & Discrete Geometry"
+}

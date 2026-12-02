@@ -1,0 +1,30 @@
+{
+ "arxiv": "2608.30945",
+ "version": "v1",
+ "title": "Breaking the Exponential Barrier: The First Polynomial-Time Algorithm for the Győri-Lovász Theorem",
+ "authors": [
+  "Mohammad T. Hajiaghayi",
+  "Mahdi JafariRaviz",
+  "Alireza Kaviani",
+  "Soheil Mohammadkhani"
+ ],
+ "date": "2026-08-31",
+ "category": "cs.DS",
+ "area": "Computer Science",
+ "abstract": "We give the first polynomial-time algorithm, after half a century, for the celebrated Győri-Lovász theorem, which resolved a conjecture of Frank (1975). The theorem, one of the simplest existential theorems to explain, states that every $k$-connected graph can be partitioned into $k$ disjoint connected subgraphs of arbitrary prescribed positive sizes. This is a fundamental structural result with broad applications, such as flexible allocation of connected subnetworks of prescribed sizes in sufficiently connected cloud infrastructures. While Lovász (1977) gave a highly non-constructive proof for a stronger directed version using algebraic topology, Győri's original constructive proof (1976) requires exponential time. Despite more than 50 years of effort, no polynomial-time algorithm was known even for $k>4$. Determining the computational complexity of the Győri-Lovász theorem---whether it admits even a sub-exponential-time algorithm or is computationally hard (in particular, PLS-complete or PPAD)---has remained one of the central open problems in algorithmic graph theory. In this paper, we finally resolve this long-standing problem by a fundamentally new proof of the existential theorem via introducing the novel concept of \\emph{flow-essential assignment}, which genuinely marries matching and cut structures and yields the first polynomial-time constructive algorithm for the Győri-Lovász theorem. In fact, we obtain a polynomial-time algorithm for Lovász's stronger directed version, whose proof was non-constructive even for DAGs; for DAGs, we further obtain a near-linear-time algorithm. We also develop polynomial-time algorithms for weighted generalizations where the seminal work of Chen, Kleinberg, Lovász, Rajaraman, Sundaram, and Vetta (JACM'07) on confluent flows established only existential non-constructive results.",
+ "problems": [
+  {
+   "id": "2608.30945-01",
+   "label": "conj:local-connectivity-contraction",
+   "attribution": null,
+   "statement": "Setting. $G=(V,E)$ is a finite directed graph (simple; loops/multi-edges irrelevant), $T\\subseteq V$ is a set of $k$ terminals, and $c:T\\to\\mathbb{Z}_{\\ge 0}$ are capacities with $\\sum_{t\\in T} c_t = |V\\setminus T|$.\n\nLocal connectivity. For $T'\\subseteq T$, a non-terminal $v\\in V\\setminus T$ is *locally connected* to $T'$ if there is a family of $|T'|$ directed paths from $v$ that are internally vertex-disjoint, with exactly one path ending at each terminal of $T'$. The *local connected set* $\\mathcal{L}(T')$ is the set of all non-terminals locally connected to $T'$ (with $\\mathcal{L}(\\emptyset)=V\\setminus T$ by convention). $(G,T,c)$ satisfies the *local connectivity condition* if $|\\mathcal{L}(T')|\\ge \\sum_{t\\in T'} c_t$ for every $T'\\subseteq T$. (This condition is implied by $k$-$T$-connectivity, meaning every non-terminal has $k$ internally disjoint paths to $T$, one ending at each terminal. Under the condition, the paper proves that $V$ can be partitioned into sets $V_i\\ni t_i$ with $|V_i\\setminus\\{t_i\\}|=c_{t_i}$ such that every vertex of $G[V_i]$ reaches $t_i$ inside $G[V_i]$.)\n\nConjecture. If $(G,T,c)$ satisfies the local connectivity condition, then at least one of the following holds:\n1. some terminal $t$ with $c_t=0$ can be deleted (removing $t$ from both $G$ and $T$) so that the resulting instance still satisfies the condition; or\n2. there is a non-terminal $p$ and a terminal $t$ with $(p,t)\\in E$ such that contracting $p$ into $t$ preserves the condition. Contraction means merging $p$ into the terminal $t$, so the in- and out-edges of $p$ become edges of $t$ and any loops are removed, and then replacing $c_t$ by $c_t-1$.\n\nPoints the source leaves ambiguous: (a) whether the paths in the definition may pass through terminals outside $T'$, or through terminals at all, as internal vertices. The natural reading treats terminals as ordinary vertices except at the endpoints. (b) Whether \"internally vertex-disjoint\" also forbids two paths from sharing an endpoint. With one path per terminal this is automatic. (c) In option 2 the source does not say whether $c_t\\ge 1$ is required, although decrementing only makes sense in that case. The statement is meant to cover the trivial case $V=T$ as well.",
+   "source_tex": "\\label{conj:local-connectivity-contraction}\n    Let $G = (V, E)$ be a directed graph with terminal set $T \\subseteq V$ and capacities $\\cp$ that satisfies the local connectivity condition. Then there always exists either:\n    \\begin{enumerate}\n        \\item a terminal $\\term \\in T$ where $\\cp_\\term = 0$ that can be removed from the graph while preserving the condition, or\n        \\item a pre-terminal $p \\in V \\setminus T$ and a terminal $\\term \\in T$ with $(p,\\term) \\in E$ such that contracting $p$ into $\\term$ and decrementing $\\cp_\\term$ by $1$ preserves the local connectivity condition.\n    \\end{enumerate}",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Algorithms"
+}

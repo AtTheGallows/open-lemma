@@ -1,0 +1,75 @@
+{
+ "arxiv": "2609.36045",
+ "version": "v1",
+ "title": "p-adic Rigidity and Supercongruences at Rank Two Attractors",
+ "authors": [
+  "Yu Fu"
+ ],
+ "date": "2026-09-28",
+ "category": "math.NT",
+ "area": "Number Theory",
+ "abstract": "We study a $p$-adic rigidity phenomenon suggested by rank two attractors. Near an ordinary special fiber of a Calabi--Yau family, the excellent Frobenius of Beukers and Vlasenko acts on the parameter disk. Achinger--Zdanowicz construct a canonical $W_2$-lift of the Frobenius twist, while Brantner--Taelman construct a canonical formal lift. We conjecture that the Dwork and Achinger--Zdanowicz first-order obstruction maps agree and that the fixed points of the excellent Frobenius are precisely the parameters of the Brantner--Taelman canonical formal lifts. Our main theorem gives a cohomological criterion in arbitrary dimension. Under its hypotheses, a Frobenius-stable rank two factor of the $p$-adic cohomology containing the holomorphic class forces that class to span a Cartier-stable line and gives supercongruences modulo $p^{2s}$ for every $s\\geq1$. Moreover, if the hypotheses of the Beukers--Vlasenko excellent lift theorem hold, then the excellent Frobenius fixes the corresponding parameter. We apply the criterion to the Hulek--Verrill $A_4$ family at $t_*=-1/7$, a parameter predicted to be a rank two attractor. Assuming Dummigan's Conjecture~1.1, we prove that the excellent Frobenius fixes $t_*$, the supercongruences hold, and the fiber with parameter $t_*\\bmod p^2$ is the Achinger--Zdanowicz canonical lift at every prime where the required Dwork ordinarity conditions are satisfied. A CM fiber of the mirror quartic K3 pencil gives a second application. We also prove that the $q$-power map on a split formal torus has the unit section as its unique periodic point in the identity residue disk over every finite extension of $W(\\mathbb{F}_q)[1/p]$, where $q$ is the cardinality of the residue field.",
+ "problems": [
+  {
+   "id": "2609.36045-01",
+   "label": "conj:W2-comparison",
+   "attribution": null,
+   "statement": "Setting (definitions only partially given in the source; the precise objects live in a section of the paper, \"sec:canonical-lifts\", that is not reproduced here). Let $p$ be a prime and $k=\\mathbb F_p$. Consider a one-parameter family of Calabi–Yau varieties $X\\to S$ given by a Laurent polynomial $f_t$ (Dwork/Beukers–Vlasenko setting), and a point $\\bar t\\in S(k)$ such that: the Laurent parameter is nonzero at $\\bar t$; the fiber $X_{\\bar t}$ is $1$-ordinary; the level-two Dwork quotient and the Beukers–Vlasenko excellent Frobenius $\\sigma_{\\mathrm{exc}}$ are defined on the residue disk $\\widehat S_{\\bar t}$. Let $\\iota:\\widehat S_{\\bar t}\\to \\operatorname{Def}(X_{\\bar t})$ be the classifying morphism, and assume that $\\iota$ identifies $\\widehat S_{\\bar t}$ with a one-dimensional polarized or equivariant formal subscheme $\\mathcal D_{\\bar t}\\subset\\operatorname{Def}(X_{\\bar t})$, and that the point given by the Achinger–Zdanowicz canonical $W_2$-lift of the Frobenius twist lies in $\\mathcal D_{\\bar t}(W_2(k))$. For $t\\in\\widehat S_{\\bar t}(W_2(k))$ define: the Dwork obstruction $\\operatorname{ob}_D(t)$ (measuring the failure of $t$ to be fixed by $\\sigma_{\\mathrm{exc}}$ modulo $p^2$), and the crystalline obstruction $\\operatorname{ob}_C(t)$ (measuring the failure of the lift $X_t/W_2(k)$ to be the Achinger–Zdanowicz canonical lift). These take values in different one-dimensional $k$-spaces, and $\\kappa_{\\bar t}$ is the isomorphism between them built from residue, Kodaira–Spencer and polarization maps (with a specific normalization not given in the excerpt).\n\nConjecture. For every $t\\in\\widehat S_{\\bar t}(W_2(k))$, $\\kappa_{\\bar t}(\\operatorname{ob}_D(t))=\\operatorname{ob}_C(t)$.\n\nAmbiguity note: the exact definitions of $\\operatorname{ob}_D$, $\\operatorname{ob}_C$, the \"level two Dwork quotient\" and the normalization of $\\kappa_{\\bar t}$ are not contained in the provided text, so the statement (including signs/scalars) cannot be fixed precisely from it.",
+   "source_tex": "\\label{conj:W2-comparison}\nFor every $t\\in\\widehat S_{\\bar t}(W_2(k))$, one has $\\kappa_{\\bar t}(\\operatorname{ob}_D(t)) =\\operatorname{ob}_C(t)$.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2609.36045-02",
+   "label": "conj:full-canonical-comparison",
+   "attribution": null,
+   "statement": "Setting. Let $p$ be a prime, $k=\\mathbb F_p$, $W(k)=\\mathbb Z_p$. Let $X\\to S$ be a one-parameter family of Calabi–Yau varieties (e.g. given by a Laurent polynomial, as in Beukers–Vlasenko's \"Dwork crystals\" framework). Let $\\bar t\\in S(k)$ be a point such that: (i) the Laurent parameter is nonzero at $\\bar t$; (ii) the special fiber $X_{\\bar t}$ is $1$-ordinary; (iii) the level-two Dwork quotient and the Beukers–Vlasenko excellent Frobenius lift $\\sigma_{\\mathrm{exc}}$ are defined on the residue disk $\\widehat S_{\\bar t}$ (the formal completion of $S$ at $\\bar t$). Let $\\iota:\\widehat S_{\\bar t}\\to\\operatorname{Def}(X_{\\bar t})$ be the classifying morphism of the family into the formal deformation space of $X_{\\bar t}$, and assume $\\iota$ identifies $\\widehat S_{\\bar t}$ with a one-dimensional polarized or equivariant formal subscheme $\\mathcal D_{\\bar t}\\subset\\operatorname{Def}(X_{\\bar t})$. Assume further that the Brantner–Taelman deformation group structure on $\\operatorname{Def}(X_{\\bar t})$ exists (Brantner–Taelman 2024, Theorem B), so that the unit section $e$ corresponds to the Brantner–Taelman canonical formal lift (their Definition 8.31), and that this canonical formal lift lies in $\\mathcal D_{\\bar t}$ (and, as in the companion $W_2$ conjecture, that the Achinger–Zdanowicz canonical $W_2$-lift lies in $\\mathcal D_{\\bar t}(W_2(k))$).\n\nConjecture. For every $t\\in\\widehat S_{\\bar t}(W(k))$ (i.e. every $t\\in\\mathbb Z_p$ reducing to $\\bar t$), one has $\\sigma_{\\mathrm{exc}}(t)=t$ if and only if $\\iota(t)=e$, i.e. the fixed points of the excellent Frobenius in the residue disk are exactly the parameters of the Brantner–Taelman canonical formal lift.\n\nNote: the precise definitions of $\\sigma_{\\mathrm{exc}}$, the Dwork quotient, $1$-ordinarity, and the deformation group come from Beukers–Vlasenko (Dwork crystals III) and Brantner–Taelman; the excerpt does not reproduce them, and \"polarized or equivariant\" subscheme is left somewhat informal.",
+   "source_tex": "\\label{conj:full-canonical-comparison}\nFor every $t\\in\\widehat S_{\\bar t}(W(k))$, one has $\\sigma_{\\mathrm{exc}}(t)=t$ if and only if $\\iota(t)=e$.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2609.36045-03",
+   "label": "conj:A4-modular-cycle",
+   "attribution": null,
+   "statement": "Let $X_t$ denote the Hulek–Verrill $A_4$ family of Calabi–Yau threefolds: a smooth projective (crepant) model of the compactification of the torus hypersurface $\\{(x_1,\\dots,x_5)\\in\\mathbf G_m^5/\\mathbf G_m : (x_1+\\cdots+x_5)(x_1^{-1}+\\cdots+x_5^{-1}) = \\lambda(t)\\}$, where the precise normalization of the parameter $t$ is the one used in the source paper (following Dummigan 2026); **ambiguity:** the text does not specify the relation $\\lambda(t)$ or the choice of resolution, so $t_*=-1/7$ must be interpreted in that convention, which is not reproduced in the excerpt. Let $t_*=-1/7$, a predicted rank-two attractor point. Let $E=X_0(14)$, the elliptic curve over $\\mathbb Q$ attached to the weight-2 newform $f_{14,2}$. Dummigan's Conjecture 1.1 predicts that $H^3_{\\text{ét}}(X_{t_*,\\overline{\\mathbb Q}},\\mathbb Q_\\ell)\\cong H^1_{\\text{ét}}(E_{\\overline{\\mathbb Q}},\\mathbb Q_\\ell)(-1)\\oplus V_{f_{14,4}}$, where $V_{f_{14,4}}$ is the 2-dimensional Galois representation of a weight-4 newform of level 14.\n\n**Conjecture.** There exists a cycle $Z\\in \\mathrm{CH}^2(E\\times X_{t_*})\\otimes\\mathbb Q$ such that the induced correspondence on Betti cohomology, $Z_*: H^1(E,\\mathbb Q)(-1)\\to H^3(X_{t_*},\\mathbb Q)$, $\\alpha\\mapsto (\\mathrm{pr}_2)_*(\\mathrm{pr}_1^*\\alpha\\cup \\mathrm{cl}(Z))$, is nonzero.\n\n(Equivalently, the predicted Tate/Hodge class in $H^1(E)\\otimes H^3(X_{t_*})(2)$ is algebraic; such $Z$ would yield an idempotent cutting out the $f_{14,2}(-1)$ factor and the rational Hodge splitting of $H^3(X_{t_*})$.)",
+   "source_tex": "\\label{conj:A4-modular-cycle}\nThere is a cycle $Z\\in\\mathrm{CH}^2(E\\times X_{t_*})_{\\Q}$ whose Betti realization induces a nonzero map $H^1(E)(-1)\\to H^3(X_{t_*})$.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2609.36045-04",
+   "label": "conj:A4-modular-HW",
+   "attribution": null,
+   "statement": "Setting (partly reconstructed; see ambiguities). Let $X_t$ be the Hulek–Verrill Calabi–Yau threefold family of type $A_4$, given by a Laurent polynomial $f=f_t\\in\\mathbb Z[t][x_1^{\\pm1},\\dots,x_n^{\\pm1}]$ whose Newton polytope has interior point $\\mathbf b$. Presumably $f_t=1-t\\,(1+x_1+\\dots+x_4)(1+x_1^{-1}+\\dots+x_4^{-1})$ or an equivalent normalization; the paper does not state $f$ in the excerpt. Specialize to the rank-two-attractor parameter $t_*=-1/7$. Assuming Dummigan's Conjecture 1.1, for good primes $p$ one has\n$$\\det(1-T\\,\\mathrm{Frob}_p\\mid H^3_{et}(X_{t_*,\\bar{\\mathbb Q}},\\mathbb Q_\\ell))=(1-a_p^{(4)}T+p^3T^2)(1-p\\,a_p^{(2)}T+p^3T^2).$$\nHere $a_p^{(4)}$ is the $p$-th Fourier coefficient of a weight-4 newform $f_{14,4}$ of level 14, and $a_p^{(2)}$ is that of the weight-2 newform $f_{14,2}$ of level 14 (the newform of the elliptic curve $X_0(14)$).\n\nFollowing Beukers–Vlasenko (Dwork crystals III), work with the basis $(1/f,\\theta(1/f))$, where $\\theta=t\\,d/dt$, and the coefficient Frobenius $\\sigma_0(t)=t^p$. Let $HW^{(2)}_{\\sigma_0}(t)$ be the $2\\times2$ second (level-two) Hasse–Witt matrix. Its entries are built from coefficients of $f^{p^2-1}$ and $f^{p-1}$ at lattice points in $C_{\\mathbf b}$, as in the paper's \"finite-level two\" proposition. Define\n$$h_p^{(2)}:=\\big(p^{-1}\\det HW^{(2)}_{\\sigma_0}(t_*)\\big)\\bmod p\\in\\mathbb F_p.$$\n\nConjecture: for every prime $p>5$ with $p\\neq7$, $h_p^{(2)}=a_p^{(4)}a_p^{(2)}$ in $\\mathbb F_p$.\n\nAmbiguities and dependencies:\n(i) The excerpt does not give the exact Laurent polynomial $f$, the precise definition of $HW^{(2)}$, or the identification of $f_{14,4}$ among the level-14 weight-4 newforms. These are taken from Dummigan (2026) and Beukers–Vlasenko.\n(ii) The statement depends on Dummigan's Conjecture 1.1, which gives the modular factorization.\n(iii) The paper implicitly assumes that $p^{-1}\\det HW^{(2)}$ is $p$-integral.\n\nOn the two-Dwork-ordinary locus the equality is essentially proved in the paper. The real content is at primes where $a_p^{(4)}a_p^{(2)}\\equiv0\\pmod p$ or where the second Hasse–Witt condition fails.",
+   "source_tex": "\\label{conj:A4-modular-HW}\nFor every prime $p>5$, $p\\neq7$, one has \\(h_p^{(2)}=a_p^{(4)}a_p^{(2)} \\in \\F_p.\\)",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2609.36045-05",
+   "label": "conj:A4-density",
+   "attribution": null,
+   "statement": "Let $f_{14,2}=\\sum a_n^{(2)}q^n$ be the weight-2 rational newform of level $\\Gamma_0(14)$ (attached to the elliptic curve of conductor 14, LMFDB 14.2.a.a). Let $f_{14,4}=\\sum a_n^{(4)}q^n$ be the weight-4 rational newform of level $\\Gamma_0(14)$ appearing in the paper's modular decomposition of the Hulek–Verrill $A_4$ fiber at $t_*=-1/7$. Ambiguity: $S_4^{\\mathrm{new}}(\\Gamma_0(14))$ contains more than one rational newform (LMFDB 14.4.a.a and 14.4.a.b), and the excerpt does not say which one is meant. The source fixes it via Dummigan's work.\n\nConjecture: the set $\\{p \\text{ prime}: p>5,\\ p\\neq 7,\\ a_p^{(4)}a_p^{(2)}\\not\\equiv 0 \\pmod p\\}$ has natural density one among the primes.\n\nRemarks. For $p\\ge5$, the Hasse bound gives $a_p^{(2)}\\equiv0\\pmod p \\iff a_p^{(2)}=0$. Since the elliptic curve 14a has no CM, Serre's theorem says its supersingular primes have density zero. So the weight-2 factor is already known, and the conjecture amounts to saying that the weight-4 non-ordinary primes ($p\\mid a_p^{(4)}$) have density zero.",
+   "source_tex": "\\label{conj:A4-density}\nThe set\n\\[\\{p>5:p\\neq7\\text{ and }a_p^{(4)}a_p^{(2)}\\not\\equiv0\\pmod p\\}\\]\nhas natural density one.",
+   "self_contained": false,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Modular & Automorphic Forms"
+}

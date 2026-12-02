@@ -1,0 +1,29 @@
+{
+ "arxiv": "2610.34990",
+ "version": "v1",
+ "title": "Saturation numbers of $K_3 \\vee P_k$",
+ "authors": [
+  "Huaqin Li",
+  "Lihua You",
+  "Xiaoxue Zhang"
+ ],
+ "date": "2026-10-26",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "A graph $G$ is said to be $H$-saturated if $G$ contains no copy of $H$, but $G+e$ contains a copy of $H$ for any edge $e$ of $\\overline{G}$. The saturation number of $H$, denoted by $\\mathrm{sat}(n, H)$, is the minimum number of edges among all $H$-saturated graphs of order $n$. In this paper, we investigate the saturation number of $K_3 \\vee P_k$ for $k \\ge 3$ and show that $\\mathrm{sat}(n, K_3 \\vee P_k) = 3n - 6 + \\mathrm{sat}(n-3, P_k)$ holds for all $n \\ge a_k + 3$ and $k \\ge 3$, which verifies the conjecture [Discrete Appl. Math, 394(2026) 62-80] on $\\mathrm{sat}(n, K_s \\vee P_k)$ is true for the case $s=3$, where $a_k = k$ for $3 \\le k \\le 5$, $a_k = 3 \\cdot 2^{t-1} - 2$ for $k = 2t \\ge 6$, and $a_k = 2^{t+1} - 2$ for $k = 2t + 1 \\ge 7$.",
+ "problems": [
+  {
+   "id": "2610.34990-01",
+   "label": "eq1.1",
+   "attribution": null,
+   "statement": "All graphs are finite and simple. For graphs $G,H$, the join $G\\vee H$ is the disjoint union of $G$ and $H$ plus all edges between $V(G)$ and $V(H)$. $P_k$ is the path on $k$ vertices and $K_s$ is the complete graph on $s$ vertices. A graph $G$ is $H$-saturated if $G$ contains no subgraph isomorphic to $H$, but $G+e$ contains one for every edge $e\\in E(\\overline{G})$. $\\mathrm{sat}(n,H)$ is the minimum number of edges of an $H$-saturated graph on $n$ vertices.\n\nDefine\n$$a_k=\\begin{cases}k,& 3\\le k\\le 5,\\\\ 3\\cdot 2^{t-1}-2,& k=2t\\ge 6,\\\\ 2^{t+1}-2,& k=2t+1\\ge 7.\\end{cases}$$\n\n**Conjecture (Zhang–You–Zhao, DAM 394 (2026)).** For all integers $k\\ge 3$, $s\\ge 3$ and $n\\ge a_k+s$,\n$$\\mathrm{sat}(n,K_s\\vee P_k)=\\binom{s}{2}+s(n-s)+\\mathrm{sat}(n-s,P_k).$$\nThe values of $\\mathrm{sat}(m,P_k)$ are those of Kászonyi–Tuza. The upper bound comes from $K_s\\vee G'$, where $G'$ is an extremal $P_k$-saturated graph on $n-s$ vertices.\n\n**Status.** The case $s=2$ is proved by Zhang–You–Zhao, and the case $s=3$ by Li–You–Zhang in this paper. The open part is $s\\ge 4$. Note that for $k=3$ we have $K_s\\vee P_3=K_{s+3}-e$, so that case falls under known results on nearly complete graphs.",
+   "source_tex": "Let $k,s \\geq 3$, $n \\geq a_k + s$, where\n\\begin{equation} \\label{eq1.1}\na_k = \\begin{cases}\nk, & \\text{if } 3 \\leq k \\leq 5; \\\\\n 3\\cdot 2^{t-1} - 2, & \\text{if } k \\geq 6 \\text{ and } k = 2t; \\\\\n2^{t+1} - 2, & \\text{if } k \\geq 7 \\text{ and } k = 2t+1.\n\\end{cases}\n\\end{equation}\nThen $\\operatorname{sat}(n, K_s \\vee P_k) = \\binom{s}{2} + s(n-s) + \\operatorname{sat}(n-s, P_k)$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Extremal Graph Theory"
+}

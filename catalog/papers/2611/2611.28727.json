@@ -1,0 +1,28 @@
+{
+ "arxiv": "2611.28727",
+ "version": null,
+ "title": "How many mistakes does it take to learn an interval? Exact Littlestone dimensions of intervals and their unions",
+ "authors": [
+  "Miit Daga",
+  "Swarna Priya Ramu"
+ ],
+ "date": "2026-11-21",
+ "category": "cs.LG",
+ "area": "Computer Science",
+ "abstract": "The Littlestone dimension of a hypothesis class equals the smallest number of mistakes an online learner can guarantee against an adaptive adversary. For discrete intervals and unions of $j$ intervals on $m$ points, only its order of growth was known. We determine it exactly. For every switch budget $k$ (with both end labels fixed when $k$ is odd), the smallest size on which $d$ mistakes can be forced follows a three-regime law: $d+1$ while $d\\le k$, then $2d-k+1$, and beyond $d=\\lceil 3k/2\\rceil+k-1$ doubling the size adds exactly $k$ mistakes. Unions of $j$ intervals on $m$ points correspond to $k=2j$ and size $m+1$, and a single interval gives the thresholds $1,2,3,5,7,10,14,20,\\dots$. The natural learner that waits for a positive example and binary-searches both endpoints is not optimal: it can be forced into one extra mistake for 50,847 of the domain sizes below $10^5$. Upper bounds come from a gap potential and a block-pairing learner, and lower bounds from adversary strategies and a refinement step. These tools give an explicit optimal learner with $O(\\log m)$ time per round, which on random streams makes more mistakes on average than the natural learner. For randomised learners, we compute the randomised Littlestone dimension of thresholds exactly and prove that a greedy adversary forces an explicit closed-form number of expected mistakes on intervals; this bound is within $0.64$ of optimal and, we conjecture, exact (confirmed for $m\\le70$). Exact computation tests every result, and the formulas for every switch budget are machine-checked in Lean 4.",
+ "problems": [
+  {
+   "id": "2611.28727-01",
+   "label": "conj:rl",
+   "attribution": null,
+   "statement": "Setting (reconstructed; several objects are defined only elsewhere in the paper). For a hypothesis class $H\\subseteq\\{0,1\\}^X$ on a finite domain $X$, the randomised Littlestone dimension (the optimal expected number of mistakes of a randomised online learner against an adaptive adversary in the realizable setting) satisfies the recursion $\\mathrm{RL}(H)=0$ if no point $x$ splits $H$, and otherwise\n$$\\mathrm{RL}(H)=\\max_{x:\\,H_x^0\\neq\\emptyset\\neq H_x^1} g\\bigl(\\mathrm{RL}(H_x^0),\\mathrm{RL}(H_x^1)\\bigr),\\qquad g(a,b)=\\begin{cases}\\tfrac{a+b+1}{2},&|a-b|\\le1,\\\\ \\max(a,b),&|a-b|\\ge1,\\end{cases}$$\nwhere $H_x^y=\\{h\\in H: h(x)=y\\}$. (This comes from the learner predicting 1 with probability $q$ and minimising $\\max(q+a,\\,1-q+b)$.) $\\mathrm{Int}_m$ is the class of indicator functions of discrete intervals $\\{a,\\dots,b\\}\\subseteq\\{1,\\dots,m\\}$. It is presumably taken together with the empty interval, since the paper says the problem has \"domain measure\" $m+1$. This is an ambiguity.\n\nConjecture. (i) For every position $J_S$, $\\mathrm{RL}(J_S)$ equals the value of the greedy cutting schedule started from $S$. (ii) In particular, $\\mathrm{RL}(\\mathrm{Int}_m)=R(m+1)$ for all $m\\ge0$.\n\nHere a position $J_S$ is the version space reached during play. The paper encodes it as a multiset $S$ of \"pieces\" (rods) of integer measure $\\ge2$. The game becomes a rod-cutting game (equation (rlcut) of the paper), and the greedy schedule always cuts a largest piece $p$, with $2^t\\le p<2^{t+1}$, into a power of two and a remainder: if $p=2^t+r$ with $0<r\\le2^{t-1}$, the pieces are $2^{t-1}$ and $2^{t-1}+r$; if $r>2^{t-1}$, they are $2^t$ and $r$. The value of the schedule is $\\sum_i 2^{-i}\\tilde\\lambda(p_i)$, where $p_1\\ge p_2\\ge\\cdots$ are the pieces cut, in order. $R(\\ell)$ is that greedy value for a single rod of measure $\\ell$, with closed form given in Lemma Rclosed of the paper (terms $f_j$, $\\pi_t$, $\\tilde\\lambda$). It satisfies $R(2\\ell)=R(\\ell)+1-2^{1-2\\ell}$ and $R(2^t)=t-\\sum_{s=1}^t 2^{1-2^s}$.\n\nThe text does not give the exact definitions of $J_S$, $\\tilde\\lambda$, (rlcut), $f_j$, $\\pi_t$, or the closed form of $R$. The concrete part (ii) can be fixed by computing $\\mathrm{RL}(\\mathrm{Int}_m)$ with the recursion above and comparing it to the greedy value. The authors verified (ii) exactly for $m\\le70$, and the optimality of greedy for all 5,603 multisets with total measure $\\le30$.",
+   "source_tex": "\\label{conj:rl}\nFor every position $J_S$, $\\mathrm{RL}(J_S)$ equals the value of the greedy schedule started from $S$. In particular $\\mathrm{RL}(\\Int_m)=R(m+1)$ for all $m\\ge0$.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Learning Theory"
+}

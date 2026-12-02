@@ -1,0 +1,28 @@
+{
+ "arxiv": "2607.08606",
+ "version": "v1",
+ "title": "Modular Nahm Sums for the Inverse Cartan Matrix of Type $D_r$",
+ "authors": [
+  "Liuquan Wang",
+  "Shangwen Wang"
+ ],
+ "date": "2026-07-09",
+ "category": "math.NT",
+ "area": "Number Theory",
+ "abstract": "For $r\\geq 3$ we denote by $\\mathcal{C}(D_r)$ the Cartan matrix of type $D_r$. Recently, Sun and Wang conjectured a Rogers--Ramanujan type identity for the Nahm sum associated with $\\mathcal{C}(D_r)^{-1}$ and the zero vector. They further conjecture that there exist $r-1$ companion modular Nahm sums associated with nonzero vectors. We partially prove this conjecture by constructing $\\lfloor (r+4)/2\\rfloor$ modular Nahm sums for $\\mathcal{C}(D_r)^{-1}$. To prove their modularity, we utilize the method of Bailey pairs to establish various Rogers--Ramanujan type identities. In particular, we confirm their conjectural identity.",
+ "problems": [
+  {
+   "id": "2607.08606-01",
+   "label": "conj-folklore",
+   "attribution": null,
+   "statement": "**Notation.** $(a;q)_n=\\prod_{k=0}^{n-1}(1-aq^k)$, and $q=e^{2\\pi i\\tau}$ with $\\operatorname{Im}\\tau>0$.\n\n**Nahm sum.** For a positive definite rational $r\\times r$ matrix $A$, a rational vector $B\\in\\mathbb{Q}^r$ and $C\\in\\mathbb{Q}$, set\n$$f_{A,B,C}(q)=\\sum_{n\\in\\mathbb{Z}_{\\ge0}^r}\\frac{q^{\\frac12 n^TAn+n^TB+C}}{(q;q)_{n_1}\\cdots(q;q)_{n_r}}.$$\n\n**Dynkin diagrams of type ADET.**\n- For a diagram $X$, write $\\mathcal{C}(X)$ for its Cartan matrix, $r(X)$ for its rank and $h(X)$ for its Coxeter number.\n- The types and their Coxeter numbers are:\n  - $A_n$ ($n\\ge1$): $h=n+1$.\n  - $D_n$ ($n\\ge3$ or $n\\ge4$): $h=2n-2$.\n  - $E_6,E_7,E_8$: $h=12,18,30$.\n  - The tadpole $T_n$ ($n\\ge1$): $h=2n+1$.\n- $\\mathcal{C}(T_n)$ is the $n\\times n$ tridiagonal matrix with $2$ on the diagonal and $-1$ on the off-diagonals, except that the last diagonal entry is $1$. (This is the standard convention, e.g. in the Andrews–Gordon example $\\mathcal{C}(A_1)\\otimes\\mathcal{C}(T_r)^{-1}$, where the quadratic form is $\\sum_j N_j^2$.)\n\n**Conjecture (folklore; Keegan, Lee, Sun–Wang, ...).** Let $X,Y$ be any Dynkin diagrams of ADET type. Define\n$$M(X,Y)=\\mathcal{C}(X)\\otimes\\mathcal{C}(Y)^{-1}\\quad(\\text{Kronecker product}),$$\n$$C(X,Y)=-\\frac{1}{24}\\,\\frac{r(X)\\,r(Y)\\,h(X)}{h(X)+h(Y)}.$$\nThen the Nahm sum $f_{M(X,Y),0,C(X,Y)}(q)$, a sum over $\\mathbb{Z}_{\\ge0}^{r(X)r(Y)}$, is modular.\n\n**What \"modular\" means.** As in Nahm's problem, it means that $f$, as a function of $\\tau$, is a modular function: weight zero, invariant under some finite-index (congruence) subgroup of $SL_2(\\mathbb{Z})$, or equivalently a component of a vector-valued modular function. The source does not spell out this precise notion.\n\n**Known cases.** The conjecture is known in several families: $(A_1,T_r)$ (Andrews–Gordon), $(A_{2k-1},T_r)$ (Creutzig–Garner), $(T_1,T_r)$ (Stembridge), and, per this paper, the case $X=A_1$, $Y=D_r$.",
+   "source_tex": "\\label{conj-folklore}\nLet $X$ and $Y$ be any Dynkin diagrams of ADET type. The Nahm sums associated with $(M(X,Y),0,C(X,Y))$ is modular where\n\\begin{align}\nM(X,Y)=\\mathcal{C}(X)\\otimes \\mathcal{C}(Y)^{-1}, \\quad C(X,Y)=-\\frac{1}{24}\\frac{r(X)r(Y)h(X)}{h(X)+h(Y)}.\n\\end{align}\nHere $\\otimes$ denotes the Kronecker product of matrices.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Modular & Automorphic Forms"
+}

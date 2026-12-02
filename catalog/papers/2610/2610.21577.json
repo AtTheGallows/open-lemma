@@ -1,0 +1,28 @@
+{
+ "arxiv": "2610.21577",
+ "version": "v1",
+ "title": "Generalized Erdős--Ginzburg--Ziv Constants for finite abelian groups of rank three",
+ "authors": [
+  "Hanbin Zhang",
+  "Shiwen Zhang"
+ ],
+ "date": "2026-10-15",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "Let $G$ be a finite abelian group with exponent $\\exp(G)$. For positive integer $k$, the generalized Erdős--Ginzburg--Ziv constant, denoted by $\\mathsf s_{k\\exp(G)}(G)$ is the least integer $\\ell$ such that every sequence of length at least $\\ell$ over $G$ has a zero-sum subsequence of length $k\\exp(G)$. In this paper, we prove that, for any $n\\ge 1$, \\[\\mathsf s_{3\\cdot 2^n}(C_{2^n}^3)=6\\cdot 2^n-3 \\quad\\text{and}\\quad \\mathsf s_{4\\cdot 3^n}(C_{3^n}^3)=7\\cdot 3^n-3. \\] This completes all the remaining cases in the study of $\\mathsf s_{kq}(C_q^3)$, where $q$ is a prime power and $k\\ge 3$. As a consequence, for every $k\\ge 3$, we have \\[ \\mathsf s_{kn}(C_n^3)=(k+3)n+O(\\frac{n}{\\log n}). \\] This verifies a conjecture of Kubertin asymptotically. Our approach combines the previous group ring techniques and a recent powerful generalization of the Chevalley-Warning and Ax-Katz theorems introduced by Grynkiewicz",
+ "problems": [
+  {
+   "id": "2610.21577-01",
+   "label": "Kub",
+   "attribution": null,
+   "statement": "Let $q$ be a prime power and $r\\ge 1$ an integer, and let $G=C_q^r$ be the direct product of $r$ cyclic groups of order $q$, so that $\\exp(G)=q$. A sequence over $G$ is a finite unordered multiset of elements of $G$, with repetition allowed. Its length is the number of terms, counted with multiplicity. A subsequence is a sub-multiset. For a positive integer $k$, define $\\mathsf s_{kq}(G)$ as the least positive integer $t$ such that every sequence over $G$ of length at least $t$ has a subsequence of length exactly $kq$ whose terms sum to $0$ in $G$.\n\nOlson proved $\\mathsf D(C_q^r)=r(q-1)+1$. Together with a standard construction (namely $0^{[kq-1]}$ concatenated with a zero-sum-free sequence of length $\\mathsf D(G)-1$), this gives the lower bound $\\mathsf s_{kq}(C_q^r)\\ge (k+r)q-r$ for every $k\\ge1$.\n\n**Conjecture (Kubertin).** For every prime power $q$, every $r\\ge1$ and every integer $k\\ge r$,\n$$\\mathsf s_{kq}(C_q^r)=(k+r)q-r.$$\n\nKnown status, according to the source:\n- Gao proved the conjecture when $kq\\ge |G|=q^r$.\n- For $r=3$, the paper above completes all cases $k\\ge 3$. It proves $\\mathsf s_{3\\cdot 2^n}(C_{2^n}^3)=6\\cdot 2^n-3$ and $\\mathsf s_{4\\cdot 3^n}(C_{3^n}^3)=7\\cdot 3^n-3$, which were the remaining cases.\n\nThe conjecture therefore remains open in general for $r\\ge4$ with $r\\le k<q^{r-1}$.",
+   "source_tex": "\\label{Kub}\n\t\tLet $q$ be a prime power, then\n\t\t$$\\mathsf s_{kq}(C_q^r)= (k+r)q-r$$\n\t\tholds for $k\\ge r$.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Additive Combinatorics"
+}

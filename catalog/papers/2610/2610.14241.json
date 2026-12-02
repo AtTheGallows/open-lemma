@@ -1,0 +1,28 @@
+{
+ "arxiv": "2610.14241",
+ "version": "v1",
+ "title": "Restricting Odd Antiholes in Critical Graphs via List Coloring",
+ "authors": [
+  "Alireza Fiujlaali",
+  "Jessica McDonald"
+ ],
+ "date": "2026-10-09",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "By the Strong Perfect Graph Theorem, every graph whose chromatic number exceeds its clique number contains an odd hole or an odd antihole. We investigate the structure of odd antiholes in critical graphs with fixed maximum degree. We prove that if $G$ is a $k$-critical graph with maximum degree $Δ$ then every odd antihole in $G$ has length at most $2(Δ-k)+7$, and conjecture that, in the odd-hole-free setting, equality forces the graph itself to be the corresponding odd antihole. We verify this extremal characterization when $Δ\\geq 2k-5$, extending recent results for $Δ=k$, and construct $k$-critical odd-hole-free graphs showing that the next possible odd antihole length $2(Δ-k)+5$ below the extremal bound can occur. Our proofs use a list-coloring theorem for graphs on $2\\ell-1$ vertices whose complements are hypomatchable. This motivates the conjecture that every odd antihole $\\overline{C_{2\\ell-1}}$ is strongly $\\ell$-chromatic-choosable; we show that this conjecture would imply the full extremal characterization. We also obtain degree and attachment restrictions for odd antiholes in critical graphs.",
+ "problems": [
+  {
+   "id": "2610.14241-01",
+   "label": "conj:main",
+   "attribution": null,
+   "statement": "All graphs are finite and simple. A hole is an induced cycle of length $\\ge 4$; an antihole is an induced subgraph isomorphic to $\\overline{C_t}$ (complement of the cycle $C_t$) for some $t\\ge 4$, and $t$ is its length; holes/antiholes are odd if $t$ is odd (note $\\overline{C_5}=C_5$ counts as both an odd hole and an odd antihole). A graph $G$ is $k$-critical if $\\chi(G)=k$ and $\\chi(G-v)<k$ for every $v\\in V(G)$. A graph is odd-hole-free if it has no odd hole (in particular no induced $C_5$).\n\nKnown (Fiujlaali–McDonald): if $G$ is $k$-critical with maximum degree $\\Delta$, every odd antihole in $G$ has length at most $2(\\Delta-k)+7$.\n\nConjecture. Let $G$ be an odd-hole-free $k$-critical graph with maximum degree $\\Delta$. If $G$ contains an odd antihole of length $2(\\Delta-k)+7$ (i.e. an induced $\\overline{C_{2(\\Delta-k)+7}}$), then $G\\cong\\overline{C_{2(\\Delta-k)+7}}$.\n\nRemarks: the paper proves this when $\\Delta\\le k$ and when $\\Delta\\ge 2k-5$. If $G\\neq A$ for the extremal antihole $A$, criticality forces $k\\ge \\chi(A)+1=\\Delta-k+5$, i.e. $\\Delta\\le 2k-5$. So the open range is $k+1\\le\\Delta\\le 2k-6$, which requires $k\\ge 7$; the smallest open case is $k=7$, $\\Delta=8$, antihole $\\overline{C_9}$. The paper also shows the conjecture follows from the conjecture that every $\\overline{C_{2\\ell-1}}$ is strongly $\\ell$-chromatic-choosable.",
+   "source_tex": "\\label{conj:main}  Let $G$ be an odd-hole-free  $k$-critical graph with maximum degree $\\Delta$. If $G$ contains an odd antihole of length $2(\\Delta-k)+7$, then  $G=\\overline{C_{2(\\Delta-k)+7}}$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Graph Colouring"
+}

@@ -1,0 +1,29 @@
+{
+ "arxiv": "2610.16203",
+ "version": "v1",
+ "title": "A Proof of the Erdős Matching Conjecture for Large Matchings via Sharp Tail Probability for Sums of i.i.d. Nonnegative Random Variables",
+ "authors": [
+  "Cheng Chi",
+  "Shuang Sun",
+  "Yan Wang"
+ ],
+ "date": "2026-10-12",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "We resolve a conjecture of Łuczak, Mieczkowska and Šileikis on the maximal tail probability of sums of independent and identically distributed nonnegative random variables. Specifically, for every integer $k\\ge1$ and every $0\\le x\\le1/k$, we prove \\[ \\sup_{\\mathbb E X_1\\le x}\\mathbb{P}(X_1+\\cdots+X_k\\ge1) =\\max\\{1-(1-x)^k,(kx)^k\\}, \\] where the supremum is over nonnegative i.i.d.\\ random variables $X_1,\\ldots,X_k$. We also characterize all maximizing distributions. Using this result, we prove the Erdős Matching Conjecture for every fixed $k\\ge3$, all sufficiently large $s$, and every $n\\ge k(s+1)$. More specifically, we show that in this range, the maximum number of edges in an $n$-vertex $k$-uniform hypergraph containing no $s+1$ pairwise disjoint edges is \\[ \\max\\left\\{ \\binom{k(s+1)-1}{k}, \\binom nk-\\binom{n-s}{k} \\right\\}. \\] Moreover, every extremal family consists either of all $k$-sets meeting a fixed $s$-set or of all $k$-sets contained in a fixed $(k(s+1)-1)$-set.",
+ "problems": [
+  {
+   "id": "2610.16203-02",
+   "label": "conj:emc",
+   "attribution": "Erdős",
+   "statement": "Let $n,k,s$ be positive integers with $n\\ge k(s+1)$. For a family $\\mathcal F\\subseteq\\binom{[n]}{k}$ of $k$-element subsets of $[n]=\\{1,\\dots,n\\}$ (a simple $k$-uniform hypergraph, no repeated edges), let $\\nu(\\mathcal F)$ be the maximum number of pairwise disjoint members of $\\mathcal F$. Let $C_k(s)=\\binom{k(s+1)-1}{k}$ (size of the clique family: all $k$-subsets of a fixed $(k(s+1)-1)$-set) and $M_k(n,s)=\\binom nk-\\binom{n-s}{k}$ (size of the cover family: all $k$-sets meeting a fixed $s$-set). Conjecture (Erdős 1965): if $\\nu(\\mathcal F)\\le s$ then $|\\mathcal F|\\le\\max\\{C_k(s),M_k(n,s)\\}$.\nKnown: $s=1$ (Erdős–Ko–Rado), $k\\le 2$ (Erdős–Gallai), $n=k(s+1)$ (Kleitman), $k=3$ fully (Frankl), $n\\ge(2s+1)k-s$ (Frankl), and, by the present paper, every fixed $k\\ge3$ with $s$ sufficiently large in terms of $k$ and all $n\\ge k(s+1)$. Still open: the general case, in particular the range of small or moderate $s$ relative to $k$ with $k(s+1)\\le n<(2s+1)k-s$, for $k\\ge4$ (or $k\\ge5$, depending on the $k=4$ results cited).",
+   "source_tex": "\\label{conj:emc}\n  Let $n,k,s$ be positive integers with $n\\ge k(s+1)$.\n  If $\\mathcal F\\subseteq\\binom{[n]}k$ and $\\nu(\\mathcal F)\\le s$, then $|\\mathcal F|\\le\\max\\{C_k(s),M_k(n,s)\\}$.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Hypergraphs & Set Systems"
+}

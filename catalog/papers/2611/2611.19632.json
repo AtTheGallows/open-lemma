@@ -1,0 +1,42 @@
+{
+ "arxiv": "2611.19632",
+ "version": "v1",
+ "title": "Ramsey Numbers of Most Even-Linked Double Stars",
+ "authors": [
+  "Chaitanya Karamchedu",
+  "Mithra Karamchedu",
+  "Maria Klawe",
+  "Andrés R. Vindas-Meléndez"
+ ],
+ "date": "2026-11-14",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "For $n \\geq m$, the linked double star $S_c(n, m)$ is the graph formed by taking two disjoint stars $K_{1, n}$ and $K_{1, m}$ and linking their centers with a path on $c$ vertices. In this paper, we investigate the Ramsey numbers of even-linked double stars, that is, where $c = 2p$ for some $p \\in \\mathbb{N}$. Determining the Ramsey numbers of the $p = 1$ case (classical double stars) is a longstanding open question; the $p = 2$ case was resolved by Burr and Erdős in 1976, and Liu and Chen made progress for general even-linked double stars in 2026. We extend Burr and Erdős' formula for $p = 2$, proving that the Ramsey number of $S_{2p}(n, m)$ is given by \\[r(S_{2p}(n, m)) = \\max(2n + 2p - 1, n + 2m + 3p - 1),\\]when $m \\geq p -2 \\geq 0$. Our upper bound argument hinges upon the existence (or nonexistence) of an object that we call a polarized pair. We also establish a matching lower bound that applies for all $n, m, p \\geq 2$, and as such, we conjecture that this formula applies for all even-linked double stars where $p \\geq 2$.",
+ "problems": [
+  {
+   "id": "2611.19632-01",
+   "label": "conj:conj1",
+   "attribution": null,
+   "statement": "All graphs are finite and simple. For integers $n \\ge m \\ge 1$ and $c \\ge 1$, the linked double star $S_c(n,m)$ is the tree obtained from two disjoint stars $K_{1,n}$ and $K_{1,m}$ by joining their centers with a path on $c$ vertices. The two centers are the endpoints of that path and are counted among its $c$ vertices. So $S_c(n,m)$ has $n+m+c+2-2 = n+m+c$ vertices if the centers are counted in the path. For $c=1$ the two centers would coincide, so the intended case is $c\\ge 2$. The case $c=2$ is the classical double star, where the centers are adjacent. Convention ambiguity: the source does not state whether the leaves of the stars are counted as $n$ and $m$ excluding the centers. The standard convention is that $K_{1,n}$ has $n$ leaves. The paper's lower and upper bounds are consistent with this reading. The Ramsey number $r(G)$ is the least $N$ such that every red/blue edge-coloring of $K_N$ contains a monochromatic copy of $G$.\n\nConjecture. For all integers $n \\ge m \\ge 2$ and $p \\ge 2$ (with $c=2p$),\n$$r(S_{2p}(n,m)) = \\max(2n+2p-1,\\; n+2m+3p-1).$$\n\nKnown facts:\n- The lower bound $r \\ge \\max(2n+2p-1, n+2m+3p-1)$ holds for all $n,m,p \\ge 2$.\n- The upper bound, hence equality, is proved for $m \\ge p-2$ (the 'short' case). This covers $p=2$ (Burr–Erdős) and $p=3$.\n- Liu and Chen proved the case $m=2$ with either $n=2$ or $p \\ge n+1$.\n- The open part is the 'long' case $p \\ge m+3$, apart from the Liu–Chen cases.\n\nNote: the paper writes $n,m,p\\ge2$ without explicitly stating $n\\ge m$ in the conjecture. The definition of $S_c(n,m)$ assumes $n \\ge m$.",
+   "source_tex": "\\label{conj:conj1}\n        The Ramsey numbers of even-linked double stars $S_{2p}(n, m)$ are given by \\[r(S_{2p}(n, m)) =  \\max(2n + 2p - 1, n + 2m + 3p - 1)\\]\n        for all $n, m, p \\geq 2$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2611.19632-02",
+   "label": null,
+   "attribution": null,
+   "statement": "Notation: for integers n ≥ m ≥ 1 and c ≥ 1, the linked double star S_c(n,m) is the (simple, connected) graph obtained from two disjoint stars K_{1,n} and K_{1,m} by joining their centers with a path on c vertices (the path includes the two centers as its endpoints; for c = 2 this is the classical double star, i.e. the centers are adjacent). The Ramsey number r(G) is the least N such that every red/blue edge-coloring of the complete graph K_N contains a monochromatic copy of G. Conjecture (odd-linked double stars): for all integers n ≥ m ≥ 2 and p ≥ 2, with c = 2p+1, r(S_{2p+1}(n,m)) = max(2n + 2m + 2p - 1, n + m + 3p + 1). Known context: Karamchedu and Klawe (2022) proved the lower bound r(S_{2p+1}(n,m)) ≥ max(2n+2m+2p-1, n+m+3p+1) for all n,m,p ≥ 2, and equality when n ≥ 2p+1; they also proved r(S_{2p+1}(n,2)) = n+3p+3 when m = 2 and n ≤ p-2. The open part is the upper bound in the remaining range. Ambiguity: the source does not say explicitly whether n ≥ m is assumed here, but it is the standing convention in the definition of S_c(n,m). The conjecture is also not stated in the excerpt with the constraint n ≥ m, so it is assumed.",
+   "source_tex": "The Ramsey numbers of odd-linked double stars $S_{2p + 1}(n, m)$ are given by \\[r(S_{2p + 1}(n, m)) =  \\max(2n + 2m + 2p - 1, n + m + 3p + 1)\\]\n        for all $n, m, p \\geq 2$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Ramsey Theory"
+}

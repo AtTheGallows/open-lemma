@@ -1,0 +1,28 @@
+{
+ "arxiv": "2609.11719",
+ "version": "v1",
+ "title": "Conditions for traceability under a bound on the size of even-distance sets",
+ "authors": [
+  "Rohun Easwar",
+  "Shaurya Johari"
+ ],
+ "date": "2026-09-10",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "We make partial progress towards a proof of Conjecture 189 of Written on the Wall II by showing that a connected graph $G$ satisfying $\\max\\{\\mathrm{dist_{even}}(v):v\\in V(G)\\}\\le d_2+1$, where $\\mathrm{dist_{even}}(v)$ is the number of vertices at an even distance from $v$ and $d_2$ is the second smallest degree of $G$, is traceable whenever at least one of four conditions holds. These conditions involve the vertex-connectivity, order, and diameter of $G$.",
+ "problems": [
+  {
+   "id": "2609.11719-01",
+   "label": "the conjecture",
+   "attribution": null,
+   "statement": "All graphs are finite, simple, undirected, with at least 2 vertices. Let $G=(V,E)$ be a connected graph on $n$ vertices with degree sequence $d_1\\le d_2\\le\\dots\\le d_n$, so $d_2$ is the second smallest degree, counted with multiplicity: if two vertices have minimum degree, then $d_2=d_1$. For $v\\in V$ let $\\mathrm{Even}(v)=\\{w\\in V: \\mathrm{dist}(v,w)\\text{ is even}\\}$. This set includes $v$ itself, since $\\mathrm{dist}(v,v)=0$. Let $\\mathrm{dist}_{\\mathrm{even}}(v)=|\\mathrm{Even}(v)|$.\n\n**Conjecture (Graffiti, WOWII #189).** If $\\max_{v\\in V}\\mathrm{dist}_{\\mathrm{even}}(v)\\le d_2+1$, then $G$ is traceable, i.e., $G$ has a Hamiltonian path.\n\n**Known (Easwar–Johari 2026).** The conjecture holds if any of the following is true:\n- $\\mathrm{diam}(G)\\le 2$;\n- $n\\le 2d_2+2$;\n- $n=2d_2+3$ and $G$ is 2-connected;\n- $G$ is not 2-connected.\n\nThe remaining open case is therefore: $G$ is 2-connected, $\\mathrm{diam}(G)\\ge 3$ and $n\\ge 2d_2+4$.",
+   "source_tex": "\\label{the conjecture}\nLet $G=(V,E)$ be a connected graph such that\n\\[\\max\\{\\evendist(v):v\\in V\\}\\le d_2+1.\\] Then $G$ is traceable.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Structural Graph Theory"
+}

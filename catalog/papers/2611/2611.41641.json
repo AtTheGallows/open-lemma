@@ -1,0 +1,29 @@
+{
+ "arxiv": "2611.41641",
+ "version": "v1",
+ "title": "Maximum total distance under radius and diameter constraints: algorithms, asymptotics, and structure",
+ "authors": [
+  "Stijn Cambie",
+  "Jorik Jooken",
+  "Mohammad Javad Nadjafi-Arani"
+ ],
+ "date": "2026-11-30",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "We present an algorithm that determines a graph with the maximum total distance given order $n$ and radius $r$, with time complexity $O(n^2r)$. The same approach immediately yields a modified algorithm for the corresponding problem on trees of given order and diameter, and also gives an algorithm for clique-rooted trees of given order and diameter. For fixed radius or diameter, we also obtain precise asymptotic estimates for the maximum total distance. We investigate the structure of extremal trees and give examples in which branches have different skeletons and unequal orders. We further conjecture that, for fixed diameter $d$ and sufficiently large order $n$, the maximum total distance is attained by a tree when $d$ is even and by a clique-rooted tree when $d$ is odd. Together with our algorithms, this conjecture would yield a practical resolution of the problem of Plesník for sufficiently large order. We obtain such a resolution for the radius variant and for the diameter problem at small order.",
+ "problems": [
+  {
+   "id": "2611.41641-01",
+   "label": "conj:Nlarge",
+   "attribution": null,
+   "statement": "All graphs are finite, simple, undirected and connected. For a graph $G$ of order $n$, the total distance (Wiener index) is $W(G)=\\sum_{\\{u,v\\}\\subseteq V(G)} d_G(u,v)$, and the diameter is $\\operatorname{diam}(G)=\\max_{u,v} d_G(u,v)$. A clique-rooted tree is a graph obtained from a complete graph $K_k$ ($k\\ge 1$) by attaching to each vertex of the clique a (possibly trivial) tree, i.e. a connected graph whose only cycles lie inside a single clique $K_k$, with every vertex outside the clique joined to the clique through trees. (Trees with a central vertex or central edge are clique-rooted trees with $k=1$ or $k=2$.)\n\nConjecture. For every fixed integer $d\\ge 2$ there exists $N(d)$ such that for every $n\\ge N(d)$, among all connected graphs $G$ of order $n$ with $\\operatorname{diam}(G)=d$, the maximum of $W(G)$ is attained by\n- a tree, if $d$ is even;\n- a clique-rooted tree, if $d$ is odd.\n\nAmbiguity: \"is obtained by\" is read here as \"some extremal graph is\" a tree / clique-rooted tree (the follow-up text in the paper says \"an extremal graph can be chosen to be a tree\"), not that every extremal graph has this form. The paper does not specify an explicit $N(d)$; for $d=5$ it conjectures trees are extremal for $6\\le n\\le 20$, $n\\ne 11$, and clique-rooted trees with clique order $\\ge 3$ for $n>20$.",
+   "source_tex": "\\label{conj:Nlarge}\n    For $n$ sufficiently large in terms of $d$, the maximum total distance among all graphs of order $n$ and diameter $d$ is obtained by\n    \\begin{itemize}\n        \\item a tree if $d$ is even,\n        \\item a clique-rooted tree if $d$ is odd.\n    \\end{itemize}",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Extremal Graph Theory"
+}

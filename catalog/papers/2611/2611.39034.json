@@ -1,0 +1,51 @@
+{
+ "arxiv": "2611.39034",
+ "version": "v1",
+ "title": "Arithmetic degrees of dynamical systems over fields of positive characteristic",
+ "authors": [
+  "Yubo Zhou"
+ ],
+ "date": "2026-11-28",
+ "category": "math.AG",
+ "area": "Algebraic Geometry",
+ "abstract": "In this article, we study heights and arithmetic degrees on dynamical systems $(X,f)$ over an algebraically closed field $\\mathbf{k}$ of positive characteristic. By taking spread-outs, we may choose a finitely generated field such that the system can be defined. Over such fields, we give a direct proof of the Northcott property for Moriwaki heights in this setting. These heights allow us to define the arithmetic degrees of $x$ independently of the choice of the spread-out. We also define the arithmetic dynamical degrees of $f$ on its projective models. The intersection inequalities on these models yield the formula $\\widehatλ_i(f)=\\max\\{λ_i(f),λ_{i-1}(f)\\}$, from which we deduce the fundamental inequality $\\overlineα_f(x)\\leqλ_1(f)$ for every $x\\in X_f(\\mathbf{k})$. We then formulate the Kawaguchi--Silverman conjecture in this setting. When $f$ is a surjective endomorphism and $\\mathbf{k}$ has infinite transcendence degree, we prove the predicted equality $α_f(x)=λ_1(f)$ for every purely transcendental point.",
+ "problems": [
+  {
+   "id": "2611.39034-01",
+   "label": null,
+   "attribution": null,
+   "statement": "Let $\\mathbf{k}$ be an algebraically closed field of characteristic $p>0$ (the conjecture as printed says only \"a field $\\mathbf{k}$\", but the paper's setting is algebraically closed of positive characteristic). Let $X$ be a normal projective variety over $\\mathbf{k}$ and $f:X\\dashrightarrow X$ a dominant rational self-map. Choose a finitely generated field $K\\subseteq\\mathbf{k}$ over $\\mathbb{F}_p$, with $\\operatorname{trdeg}(K/\\mathbb{F}_p)=d\\ge 1$, over which $(X,f)$ and the point are defined (a spread-out). Choose a normal projective model $B$ of $K$ over $\\mathbb{F}_q$ with a big polarization $\\overline{H}=(H_1,\\dots,H_d)$, and let $h_{X,H}$ be a Moriwaki-type height on $X(\\overline{K})$ associated to an ample divisor $H$ on $X$. Let $X_f(\\mathbf{k})$ be the set of points whose forward $f$-orbit $O_f(x)=\\{f^n(x)\\}_{n\\ge0}$ is well defined, i.e. never meets the indeterminacy locus. Define $h^+=\\max\\{1,h_{X,H}\\}$, the upper and lower arithmetic degrees $\\overline{\\alpha}_f(x)=\\limsup_n h^+(f^n(x))^{1/n}$ and $\\underline{\\alpha}_f(x)=\\liminf_n h^+(f^n(x))^{1/n}$. The paper shows these do not depend on the choice of spread-out, polarization or $H$. Let $\\lambda_1(f)=\\lim_n ((f^n)^*H\\cdot H^{\\dim X-1})^{1/n}$ be the first dynamical degree. Conjecture: (1) for every $x\\in X_f(\\mathbf{k})$ the limit $\\alpha_f(x)=\\lim_n h^+(f^n(x))^{1/n}$ exists; (2) for every $x\\in X_f(\\mathbf{k})$ whose orbit $O_f(x)$ is Zariski dense in $X$, $\\alpha_f(x)=\\lambda_1(f)$. (The paper proves $\\overline{\\alpha}_f(x)\\le\\lambda_1(f)$ in general, proves existence when $f$ is an endomorphism, and proves equality at purely transcendental points for surjective endomorphisms when $\\operatorname{trdeg}\\mathbf{k}=\\infty$.)",
+   "source_tex": "Let $X$ be a normal projective variety over a field\n$\\mathbf{k}$\nand  $f:X\\dashrightarrow X$ be a dominant\nrational self-map. Then\n\\begin{itemize}\n    \\item\n    The arithmetic degree $\\alpha_f(x)$ exists\n    for every $x\\in X_f(\\mathbf{k})$.\n\n    \\item\n    For any $x\\in X_f(\\mathbf{k})$, if the $f$-orbit $O_f(x)$ is Zariski dense,\n   then $\n        \\alpha_f(x)=\\lambda_1(f).$\n\\end{itemize}",
+   "self_contained": false,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2611.39034-02",
+   "label": "KSC",
+   "attribution": "The Kawaguchi–Silverman conjecture in positive characteristic",
+   "statement": "Let $K$ be a field finitely generated over a finite field $\\mathbb{F}_q$, let $X$ be a normal projective variety over $K$, and let $f: X \\dashrightarrow X$ be a dominant rational self-map. Let $X_f(\\overline{K})$ be the set of points $x\\in X(\\overline K)$ whose forward orbit $x, f(x), f^2(x),\\dots$ is well defined, i.e. it never meets the indeterminacy locus of $f$. Fix a big polarization of $K$: a projective model $\\mathcal{B}$ of $K$ over $\\mathbb{F}_q$ with nef/ample $H$, and a projective model $\\pi:\\mathcal{X}\\to\\mathcal{B}$ of $X$ with an ample line bundle $\\mathcal{L}$. The Moriwaki-type height is $h(x)=h^{\\mathcal B}_{\\mathcal X,\\mathcal L}(x)=\\frac{(\\mathcal L\\cdot\\pi^*H^{d-1}\\cdot\\Delta_x)}{[K(x):K]}$, where $\\Delta_x$ is the closure of $x$ in $\\mathcal X$ and $d=\\dim\\mathcal B$. Set $h^+=\\max\\{h,1\\}$. The arithmetic degrees are $\\overline{\\alpha}_f(x)=\\limsup_m h^+(f^m(x))^{1/m}$ and $\\underline{\\alpha}_f(x)=\\liminf_m h^+(f^m(x))^{1/m}$. The paper shows these do not depend on the chosen models. Let $\\lambda_1(f)$ be the first dynamical degree of $f$, and let $\\widehat{\\lambda}_1(f)$ be the first arithmetic dynamical degree, which the paper shows equals $\\max\\{\\lambda_1(f),\\lambda_0(f)\\}=\\max\\{\\lambda_1(f),1\\}=\\lambda_1(f)$.\n\nConjecture:\n(1) for every $x\\in X_f(\\overline K)$ the limit $\\alpha_f(x)=\\lim_{m\\to\\infty} h^+(f^m(x))^{1/m}$ exists;\n(2) for every $x\\in X_f(\\overline K)$ whose $f$-orbit is Zariski dense in $X$, $\\alpha_f(x)=\\widehat{\\lambda}_1(f)\\,(=\\lambda_1(f))$.\n\nThe precise conventions (the choice of $h^+$, and the definition of $\\lambda_1$ for rational maps in characteristic $p$) are fixed in definitions of the paper that the excerpt does not reproduce.",
+   "source_tex": "\\label{KSC}\nLet $K$ be a finitely generated field over $\\mathbb{F}_q$,\n$X$ be a normal projective variety over $K$,\nand $f:X\\dashrightarrow X$ be a dominant rational self-map.\nThen\n\\begin{itemize}\n  \\item the limit $\\alpha_f(x)$ in\n    Definition \\ref{Arithmetic degree} exists for every\n    $x\\in X_f(\\overline{K})$;\n    \\item for any $x\\in X_f(\\overline{K})$, if the $f$-orbit\n    of $x$ is Zariski dense in $X$, then\n    $\\alpha_f(x)=\\widehat{\\lambda}_1(f)$.\n\\end{itemize}",
+   "self_contained": false,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2611.39034-03",
+   "label": null,
+   "attribution": null,
+   "statement": "Setting (as stated in the paper; the conjecture's text says only \"over a field $\\mathbf{k}$\", but the surrounding context fixes $\\mathbf{k}$ to be an algebraically closed field of characteristic $p>0$. This mismatch is flagged here as an ambiguity in the source.)\n\nLet $X$ be a normal projective variety over $\\mathbf{k}$ and let $f: X \\dashrightarrow X$ be a dominant rational self-map. Let $X_f(\\mathbf{k})$ be the set of points $x$ whose forward orbit $O_f(x)=\\{f^n(x)\\}_{n\\ge0}$ is well defined, i.e. no iterate lands in the indeterminacy locus of $f$.\n\nHeights: pick a finitely generated field $K\\subseteq\\mathbf{k}$ over $\\mathbb{F}_q$ over which $(X,f,x)$ is defined (a spread-out). If $\\operatorname{trdeg}(K/\\mathbb{F}_q)\\ge1$, choose a big polarization $\\mathcal{B}$ of $K$ in the sense of Moriwaki, i.e. a projective model of $K$ over $\\mathbb{F}_q$ together with nef/ample divisors. Also choose a projective model $(\\mathcal{X},\\mathcal{L})$ of $X_K$ with $\\mathcal{L}$ ample. This gives a Moriwaki height $h = h^{\\mathcal{B}}_{(\\mathcal{X},\\mathcal{L})}$ on $X(\\overline{K})$, which has the Northcott property. Define\n$$\\overline{\\alpha}_f(x)=\\limsup_{n\\to\\infty}\\max\\{1,h(f^n(x))\\}^{1/n},\\qquad \\underline{\\alpha}_f(x)=\\liminf_{n\\to\\infty}\\max\\{1,h(f^n(x))\\}^{1/n}.$$\nThe paper shows these do not depend on the choices of $K$, $\\mathcal{B}$ and the model. If $K$ is finite, the orbit is finite and $\\overline{\\alpha}=\\underline{\\alpha}=1$.\n\nLet $\\lambda_1(f)=\\lim_n \\big((f^n)^*H\\cdot H^{\\dim X-1}\\big)^{1/n}$ be the first dynamical degree, with $H$ ample. The paper proves $\\overline{\\alpha}_f(x)\\le\\lambda_1(f)$.\n\nConjecture:\n(1) For every $x\\in X_f(\\mathbf{k})$, the limit $\\alpha_f(x)=\\lim_n \\max\\{1,h(f^n(x))\\}^{1/n}$ exists, i.e. $\\overline{\\alpha}_f(x)=\\underline{\\alpha}_f(x)$.\n(2) For every $x\\in X_f(\\mathbf{k})$ whose orbit $O_f(x)$ is Zariski dense in $X$, $\\alpha_f(x)=\\lambda_1(f)$.",
+   "source_tex": "Let $X$ be a normal projective variety over a field\n$\\mathbf{k}$\nand  $f:X\\dashrightarrow X$ be a dominant\nrational self-map. Then\n\\begin{itemize}\n    \\item\n    The arithmetic degree $\\alpha_f(x)$ exists\n    for every $x\\in X_f(\\mathbf{k})$.\n\n    \\item\n    For any $x\\in X_f(\\mathbf{k})$, if the $f$-orbit $O_f(x)$ is Zariski dense,\n   then $\n        \\alpha_f(x)=\\lambda_1(f).$\n\\end{itemize}",
+   "self_contained": false,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Arithmetic"
+}

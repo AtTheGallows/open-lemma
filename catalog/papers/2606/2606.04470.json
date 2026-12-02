@@ -1,0 +1,29 @@
+{
+ "arxiv": "2606.04470",
+ "version": "v2",
+ "title": "Multi-entropy in random tensor networks",
+ "authors": [
+  "Miao Hu",
+  "Simon Lin",
+  "Ion Nechita"
+ ],
+ "date": "2026-06-03",
+ "category": "hep-th",
+ "area": "Mathematical Physics",
+ "abstract": "We study the evaluation of Rényi multi-entropies $S^{(q)}_n$ in Random Tensor Network (RTN) states in the large bond-dimension limit. For the case of Rényi index $n=2$ and arbitrary number of parties $q$, we prove that that multi-entropies are determined by minimal multiway cuts through the network. When the minimal multiway cut is degenerate, we characterize the full minimizer set via compatible families of minimal cuts and give a criterion for all minimizers to come from ordinary cut partitions. For $n=2$, this gives a natural generalization of the minimal cut description of bipartite entanglement to multipartite systems with arbitrarily many parties. For the case of integer $n>2$, we show that the minimal multiway cut conjecture is in general \\emph{not true} by providing explicit counter examples for both the single random tensor and for the network built from isometric tilings. We discuss the implication for our results on the multipartite entanglement structures in RTN and holography.",
+ "problems": [
+  {
+   "id": "2606.04470-01",
+   "label": "conjecture:higher n",
+   "attribution": null,
+   "statement": "Fix integers $q\\ge 2$ (number of parties) and $n\\ge 2$ (Rényi index). Let $X=\\mathbb{Z}_n^{\\,q-1}$, so $N:=|X|=n^{q-1}$, and let $e_1,\\dots,e_{q-1}$ be the standard unit vectors. Define the boundary permutations $g_i\\in\\mathrm{Sym}(X)$ by $g_i(x)=x+e_i$ for $i=1,\\dots,q-1$, and $g_q=\\mathrm{id}$. So $g_i$ acts as the cyclic shift $\\tau_n=(1\\,2\\cdots n)$ on the $i$-th coordinate. Let $\\pi\\in\\mathrm{Sym}(X)$ be the reflection $\\pi(x)=-x$. For $g,h\\in\\mathrm{Sym}(X)$, let $d(g,h)=N-\\#\\mathrm{cycles}(g^{-1}h)$ be the Cayley distance, i.e. the minimum number of transpositions needed to go from $g$ to $h$. For a single random tensor with $q$ legs of equal bond dimension, the free energy is\n$$F(g)=\\sum_{i=1}^{q} d(g,g_i).$$\n**Conjecture:** for all $(q,n)$,\n$$\\min_{g\\in\\mathrm{Sym}(X)}F(g)=F(\\pi).$$\nExplicitly, $F(\\pi)=q(N-1)/2$ if $n$ is odd and $F(\\pi)=qN/2-2^{q-2}$ if $n$ is even.\n\nFor comparison, the multiway-cut value is $F(g_1)=(q-1)n^{q-2}(n-1)$. The two values coincide for $n=2$, and also for $(q,n)=(3,3)$. Otherwise $F(\\pi)<F(g_1)$.\n\n(Caveat on the reconstruction: the definitions of $F$ and $d$ are inferred from the surrounding text, namely $d(g,g_i)=d(gg_i^{-1},\\mathrm{id})$, the bound $d\\ge m/2$ with $m$ the number of non-fixed points, and $g_q=\\mathrm{id}$. They follow the standard convention of the multi-entropy literature with equal weights on every leg. The paper says it verified the conjecture numerically up to $(q,n)=(3,4)$.)",
+   "source_tex": "\\label{conjecture:higher n}\n  The reflection permutation $\\pi$ gives the true minimum for all $(q, n)$, i.e.\n  \\begin{equation}\n    \\min_{g\\in \\Sym(X)} F(g) = F(\\pi)\n  \\end{equation}",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Mathematical Physics"
+}

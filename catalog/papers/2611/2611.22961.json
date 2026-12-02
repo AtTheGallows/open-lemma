@@ -1,0 +1,40 @@
+{
+ "arxiv": "2611.22961",
+ "version": "v1",
+ "title": "On Ext-groups between Arthur-type modules of the graded Hecke algebras of type A",
+ "authors": [
+  "Kei Yuen Chan",
+  "Peng Zhou"
+ ],
+ "date": "2026-11-17",
+ "category": "math.RT",
+ "area": "Algebra",
+ "abstract": "Let $\\mathbb H_n$ be the graded Hecke algebra of type $A_{n-1}$. This article establishes a formula for Ext-groups between a Speh $\\mathbb H_n$-module and a $W$-type $\\mathbb H_n$-module in terms of Littlewood-Richardson coefficients. As a consequence, we obtain an explicit and efficient method to compute Ext-groups between a Speh $\\mathbb H_n$-module and an Arthur-type module of $\\mathbb H_n$. In particular, this proves new instances of a conjecture of Chan and Prasad on Ext non-vanishing between Arthur-type representations. We also discuss some other non-Ext vanishing results for calibrated modules.",
+ "problems": [
+  {
+   "id": "2611.22961-01",
+   "label": "conj non vanishing Ext",
+   "attribution": "Chan-Prasad",
+   "statement": "Let $\\mathbb H_n$ be the graded (degenerate affine) Hecke algebra of type $A_{n-1}$ with parameter $c=-1$: as a vector space $\\mathbb H_n=\\mathbb C[S_n]\\otimes \\mathbb C[\\epsilon_1,\\dots,\\epsilon_n]$; both factors are subalgebras, and the relations are $s_k\\epsilon_j=\\epsilon_j s_k$ for $j\\neq k,k+1$ and $s_k\\epsilon_k-\\epsilon_{k+1}s_k=c$ (the precise sign convention is in the source's Definition \"graded Hecke type A\"). Its center is $\\mathbb C[\\epsilon_1,\\dots,\\epsilon_n]^{S_n}$, so every finite-dimensional irreducible module has a central character, i.e. an $S_n$-orbit in $\\mathbb C^n$.\n\n$W$-type modules: for a partition $\\lambda\\vdash n$ with Specht module $\\pi_\\lambda$ and $z\\in\\mathbb C$ (the source writes $z\\in\\mathbb C^\\times$), $\\tau^*_z(\\lambda)$ is the $\\mathbb H_n$-module on the space $\\pi_\\lambda$ where $S_n$ acts as on $\\pi_\\lambda$ and the $\\epsilon_i$ act through Jucys–Murphy elements shifted by $z$ (source, Proposition \"w module jucys murphy element\"). The module is called Speh if $\\lambda$ is rectangular. It is a unitary Speh module if it is unitary in the sense of Barbasch–Ciubotaru–Trapa, Section 2.5. The source restates this as a combinatorial condition on $z$ and $\\lambda$, which is not reproduced in the excerpt. Under the Borel/Lusztig equivalence these modules correspond to the unitary Speh representations $u(\\delta,m)$ of $GL_n(F)$.\n\nParabolic induction: for an $\\mathbb H_{n_1}$-module $\\pi_1$ and an $\\mathbb H_{n_2}$-module $\\pi_2$, $\\pi_1\\times\\pi_2=\\mathbb H_{n_1+n_2}\\otimes_{\\mathbb H_{n_1}\\otimes\\mathbb H_{n_2}}(\\pi_1\\boxtimes\\pi_2)$. An irreducible $\\mathbb H_n$-module $X$ is of Arthur type if $X\\cong X_1\\times\\cdots\\times X_k$ for some unitary Speh modules $X_i$. Such a product is automatically irreducible.\n\nConjecture (Chan–Prasad; [Qadri et al. 2025, Conj. 5.1]): Let $X,Y$ be Arthur-type $\\mathbb H_n$-modules. Then $\\mathrm{Ext}^i_{\\mathbb H_n}(X,Y)\\neq 0$ for some $i\\ge 0$ if and only if $X$ and $Y$ have the same central character.\n\nNotes. (1) The source writes \"$\\mathrm{Ext}^i\\neq0$\" without quantifying $i$. The reading \"for some $i$\" is the standard one, because the \"only if\" direction is classical: different central characters force $\\mathrm{Ext}^*=0$. The real content is therefore: same central character $\\Rightarrow$ $\\mathrm{Ext}^i(X,Y)\\neq0$ for at least one $i$. (2) The paper proves the conjecture when $X$ or $Y$ is a single Speh module. The general case (products of $\\ge2$ Speh modules on both sides) remains open.",
+   "source_tex": "\\label{conj non vanishing Ext}\nLet $X$ and $Y$ be Arthur type $\\mathbb H_n$-modules. Then $\\mathrm{Ext}^i_{\\mathbb H_n}(X, Y)\\neq 0$ if and only if $X$ and $Y$ have the same central character.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2611.22961-02",
+   "label": "conj smallest ladder non vanishing",
+   "attribution": null,
+   "statement": "Let $\\mathbb H_n$ be the graded (degenerate affine) Hecke algebra of type $A_{n-1}$ (equal parameters), i.e. $\\mathbb H_n=\\mathbb C[S_n]\\otimes S(\\mathbb C^n)$ with generators $s_i$, $y_1,\\dots,y_n$ and the cross relations $s_i y_i - y_{i+1}s_i = 1$ (standard normalisation). For a skew Young diagram $\\lambda-\\mu$ with $n$ boxes and $z\\in\\mathbb C$, let $\\tau^*_z(\\lambda-\\mu)$ be the irreducible calibrated $\\mathbb H_n$-module (Ram / Cherednik construction): it has a basis $v_T$ indexed by standard tableaux $T$ of shape $\\lambda-\\mu$, $y_i$ acts diagonally by $z+$ content of the box containing $i$ (up to the paper's sign/dual convention indicated by $^*$), and $s_i$ acts by the usual explicit intertwiner formulas. Ext groups are taken in the category of $\\mathbb H_n$-modules.\n\nFor two skew hooks (connected skew diagrams with no $2\\times2$ square) $\\gamma,\\gamma'$ with $n$ boxes, with $z,z'$ chosen so that $\\tau^*_z(\\gamma)$, $\\tau^*_{z'}(\\gamma')$ have the same central character, let $i^*(\\gamma,\\gamma')$ be the least $i$ with $\\mathrm{Ext}^i(\\tau^*_z(\\gamma),\\tau^*_{z'}(\\gamma'))\\neq0$. (By Orlik's theorem on generalized Steinberg representations: if $\\mathcal D,\\mathcal D'$ are the associated \"divisions\" (subsets of simple roots), $\\mathrm{Ext}^i\\cong\\mathbb C$ exactly for $i=|\\mathcal D\\cup\\mathcal D'|-|\\mathcal D\\cap\\mathcal D'|$ and that number plus one, so $i^*=|\\mathcal D\\cup\\mathcal D'|-|\\mathcal D\\cap\\mathcal D'|$.)\n\nConjecture. Let $X=\\tau^*_z(\\lambda-\\mu)$ and $X'=\\tau^*_{z'}(\\lambda'-\\mu')$ be uniform calibrated $\\mathbb H_n$-modules with the same central character, where $\\lambda-\\mu$, $\\lambda'-\\mu'$ are uniform skew Young diagrams. Let $\\eta_1,\\dots,\\eta_d$ and $\\eta'_1,\\dots,\\eta'_d$ be their respective sequences of skew hooks. Then the smallest $i$ with $\\mathrm{Ext}^i_{\\mathbb H_n}(X,X')\\neq0$ equals $\\sum_{j=1}^d i^*(\\eta_j,\\eta'_j)$.\n\nAMBIGUITY / MISSING DEFINITIONS: the excerpt does not define \"uniform\" skew diagram/module nor \"the sequence of skew hooks\" of a skew diagram. From the worked example ($(l^d)$ gives $\\eta_1=(l,1^{d-1}),\\eta_2=(l-1,1^{d-2}),\\dots$) the sequence seems to be obtained by successively peeling off the outer rim (border strip) of the diagram, each $\\eta_j$ regarded with its own shift; it is implicitly required that both diagrams have the same number $d$ of hooks and that each pair $\\eta_j,\\eta'_j$ has equal size and matching central characters. These conventions (and the sign convention in $\\tau^*$) must be taken from the full paper.",
+   "source_tex": "\\label{conj smallest ladder non vanishing}\nLet $X$ and $X'$ be two uniform calibrated $\\mathbb H_n$-modules with the same central character. Let $X=\\tau^*_z(\\lambda-\\mu)$ and let $X'=\\tau^*_{z'}(\\lambda'-\\mu')$ for some $z, z' \\in \\mathbb C$ and some uniform skew Young diagrams $\\lambda-\\mu$ and $\\lambda'-\\mu'$. Let $\\eta_1,\\ldots, \\eta_d$ be the sequence of skew hooks for $\\lambda-\\mu$ and let $\\eta'_1, \\ldots, \\eta_d'$ be the sequence of skew hooks for $\\lambda'-\\mu'$. Then the smallest integer $i^*$ such that $\\mathrm{Ext}^{i^*}_{\\mathbb H_n}(X, X')\\neq 0$ is\n\\[  i^*(\\eta_1, \\eta_1')+\\ldots + \\ldots + i^*(\\eta_d, \\eta_d') .\n\\]",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Representation Theory"
+}

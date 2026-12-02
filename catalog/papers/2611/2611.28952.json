@@ -1,0 +1,27 @@
+{
+ "arxiv": "2611.28952",
+ "version": null,
+ "title": "Nilpotent tridiagonal matrices with entries in {-1,0,1}",
+ "authors": [
+  "Marcel Blattner"
+ ],
+ "date": "2026-11-21",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "We determine all nilpotent tridiagonal matrices with entries in $\\{-1,0,1\\}$. The problem reduces to describing the set $\\cN_n$ of pairs $(d,b)\\in\\{-1,0,1\\}^n\\times\\{-1,1\\}^{n-1}$ for which the tridiagonal matrices with diagonal $d$ and with products $b_k$ of opposite off-diagonal entries have characteristic polynomial $λ^n$. We show that $\\cN_n$ is obtained from $\\cN_{\\lfloor n/2\\rfloor}$ by one of two explicit ``folding'' operations, according to the parity of $n$. As a consequence, $\\cN_n$ is non-empty precisely when $n=1$ or $3\\cdot2^j-1\\le n\\le2^{j+2}-1$ for some $j\\ge0$, in which case it has $2^{\\lfloor\\log_2n\\rfloor}$ elements. This yields a formula for the number of nilpotent $n\\times n$ tridiagonal matrices with entries in $\\{-1,0,1\\}$, which begins $1,9,73,585,4809,39113$. The case $d=0$ is a conjecture of Corless, established in an earlier paper. The main new ingredient is a rigidity phenomenon: a pair as above, of size $n\\ge2$, whose characteristic polynomial is congruent to $λ^n$ modulo $4$ is necessarily a fold of a smaller pair. It follows that such a pair is nilpotent as soon as its characteristic polynomial is congruent to $λ^n$ modulo $2^{1+\\lfloor\\log_2n\\rfloor}$. Finally we show that the eigenvalue zero of an $m\\times m$ matrix in Corless's skew-symmetric family has multiplicity at most $2^{v_2(m+1)}-1$, with equality attained. The classification, the rigidity statement, the cardinality of the sets $\\cN_n$ and the criterion modulo $2^{1+\\lfloor\\log_2n\\rfloor}$ have been formalised in Lean~4.",
+ "problems": [
+  {
+   "id": "2611.28952-01",
+   "label": "conj:deg3",
+   "attribution": null,
+   "statement": "Let $m\\ge 2$ and $s=(s_1,\\dots,s_{m-1})\\in\\{-1,1\\}^{m-1}$. Consider the path $P_m$ with vertices $1,\\dots,m$ and edges $e_k=\\{k,k+1\\}$, where edge $e_k$ has weight $s_k$. Define the (signed) matching polynomial\n$$D_s(x)=\\sum_{M}\\prod_{e_k\\in M}(s_k\\,x),$$\nwhere the sum runs over all matchings $M$ of $P_m$, including the empty one. (Equivalently, up to the convention $x\\mapsto -x$, which does not affect degrees and only corresponds to replacing $s$ by $-s$: if $T$ is the $m\\times m$ tridiagonal matrix with zero diagonal whose opposite off-diagonal entries have products $T_{k,k+1}T_{k+1,k}=s_k$, then $\\det(\\lambda I-T)=\\lambda^m D_s(\\pm\\lambda^{-2})$. Since $D_s(0)=1$, the eigenvalue $0$ of $T$ has algebraic multiplicity exactly $m-2\\deg D_s$.) In the source, $T_m(u)$ denotes Corless's skew-symmetric tridiagonal family attached to such sign sequences; its precise definition is not reproduced in the excerpt, but the paper states that the zero eigenvalue of $T_m(u)$ has multiplicity $m-2\\deg D_s$.\n\nConjecture. Let $m=2^K-1$ with $K\\ge 4$. Then there are exactly $3\\cdot 2^{K-1}$ sequences $s\\in\\{-1,1\\}^{m-1}$ with $\\deg D_s=2$, and no sequence with $\\deg D_s=3$. In particular, the eigenvalue $0$ of $T_m(u)$ never has multiplicity $m-6$.\n\n(Known: verified by computation for $K=4,5,6$, i.e. $m=15,31,63$. The paper proves that there are $2^{K-1}$ sequences with $\\deg D_s=0$ and $2^{K-1}$ with $\\deg D_s=1$, the latter being $D_s=1\\pm 2x$. Ambiguity: the exact sign convention for $D_s$ and the exact definition of $T_m(u)$ are reconstructed from context, but the statement about degrees does not depend on them.)",
+   "source_tex": "\\label{conj:deg3}\nLet $m=2^K-1$ with $K\\ge4$. Then there are exactly $3\\cdot2^{K-1}$ sequences $s\\in\\{-1,1\\}^{m-1}$ with $\\deg D_s=2$, and none with $\\deg D_s=3$. In particular, the eigenvalue zero of $T_m(u)$ never has multiplicity $m-6$.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Structural Graph Theory"
+}

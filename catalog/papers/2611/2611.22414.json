@@ -1,0 +1,27 @@
+{
+ "arxiv": "2611.22414",
+ "version": "v1",
+ "title": "Small-ball asymptotics of Gaussian matrix products: Open Fermi shells and the Grassmannian",
+ "authors": [
+  "Jiahua Tian"
+ ],
+ "date": "2026-11-17",
+ "category": "math-ph",
+ "area": "Mathematical Physics",
+ "abstract": "Let $P=A_N\\cdots A_1$ be a product of independent standard real or complex Gaussian matrices of arbitrary fixed sizes. For complex entries we determine the exact leading terms, of the form $κ\\,\\varepsilon^C(\\log1/\\varepsilon)^q$, of the operator-norm and Frobenius small-ball probabilities of $P$, together with the corresponding asymptotics of the Laplace transform of $\\|P^2\\|_{F}$. The exponent $C$ is the known diversity order, while the logarithmic power follows a filling rule: when fermions are placed on ladders of states determined by the sizes and the last occupied level has degeneracy $μ$ and contains $h$ particles, $q=h(μ-h)$. The determinant of this last shell expands in Plücker coordinates graded by the Schubert cells of the Grassmannian $\\mathrm{Gr}(h,μ)$, with leading coefficients proportional to normalized degrees of Schubert varieties. For real entries we prove that the Frobenius small-ball probability has an exact positive leading term of order $\\varepsilon^{C/2}(\\log1/\\varepsilon)^q$ and that the operator-norm probability has the same order, which gives a proof of the known real log canonical threshold and its multiplicity that needs no explicit resolution of singularities. We evaluate the real leading coefficient in closed form for every shell with at most one logarithm, a class that contains all products of two factors, and we conjecture its general form, which agrees with the classical constant of vector chains. Applications include the outage probability of cascaded multi-antenna channels at high signal-to-noise ratio and the Bayesian evidence of deep linear networks.",
+ "problems": [
+  {
+   "id": "2611.22414-01",
+   "label": "conj:open",
+   "attribution": null,
+   "statement": "Let $P=A_N\\cdots A_1$, where $A_j$ are independent $d_j\\times d_{j-1}$ matrices with i.i.d. standard real Gaussian entries, for a fixed size vector $d=(d_0,\\dots,d_N)$. Let $n=\\min_j d_j$ (as used in the source, with $\\nu_j=d_j-n$ when $d_0=n$). The paper proves that the Frobenius small-ball probability has an exact leading term\n$$\\Pr(\\|P\\|_F\\le\\varepsilon)\\sim \\kappa_{\\mathbb R}\\,\\varepsilon^{C/2}(\\log 1/\\varepsilon)^q\\quad(\\varepsilon\\to0)$$\n(normalisation of $\\varepsilon$ as in the source; the abstract states the order $\\varepsilon^{C/2}(\\log1/\\varepsilon)^q$ for real entries versus $\\varepsilon^{C}(\\log1/\\varepsilon)^q$ for complex ones), where $C$ is the diversity order (complex codimension of the zero fibre $\\Sigma_d=\\{P=0\\}$) and $q=h(\\mu-h)$ is given by a \"fermion filling rule\": particles are placed on $N$ ladders of energy levels determined by $d$; a minimizer $e=(e_1,\\dots,e_N)$ is an occupation vector minimizing the total energy $E(e)$ (with $\\sum e_j=n$); the last occupied level $L_F$ (Fermi level) has degeneracy $\\mu$ and contains $h$ particles. For $\\beta\\in\\{1,2\\}$ set $S_\\beta(m)=\\prod_{t=1}^m\\Gamma(\\beta t/2)$ and\n$$K_\\beta(e)=\\frac{(\\beta/2)^{N\\beta C/2}}{\\Gamma(\\beta C/2+1)}\\,\\frac{\\prod_{j=1}^N S_\\beta(e_j)}{S_\\beta(n)}\\,\\frac{\\prod^*_{i\\ne\\ell(p)}\\Gamma\\big(\\beta(f_i-\\varepsilon_p)/2\\big)}{\\prod_{j=1}^N\\prod_{u=e_j+1}^{n}\\Gamma\\big(\\beta(\\nu_j+u)/2\\big)},$$\nwhere $f_i$ is the first empty energy on ladder $i$, $\\varepsilon_p$ is the energy of particle $p$, $\\ell(p)$ its ladder, and $\\prod^*$ runs over ladders $i$ and particles $p$ on other ladders, omitting pairs with $f_i=\\varepsilon_p$ (=$L_F$). The complex constant satisfies $\\kappa_F=B\\,K_2(e)$ for every minimizer $e$, where $B$ is a combinatorial constant from the paper's Definition (related to normalized degrees of Schubert varieties of $\\mathrm{Gr}(h,\\mu)$; $B=1$ when $q\\le1$).\n\nConjecture: for every size vector $d$ and every minimizer $e$, $\\kappa_{\\mathbb R}=B\\,K_1(e)$.\n\nAMBIGUITY / MISSING DEFINITIONS: the excerpt does not define precisely the ladders and their energies, $E(e)$, $f_i$, $\\varepsilon_p$, the constant $B$ (Definition \"def:constants\"), nor the exact normalisation of $\\varepsilon$ in the real small-ball probability. These must be taken from the paper. Known cases: $q\\le1$ (Theorem), $n=1$ (vector chains) and $N=2$ (two factors).",
+   "source_tex": "\\label{conj:open}\nFor every size vector $d$ and every minimizer $e$, $\\kappa_\\R=B\\,K_1(e)$, with $B$ as in Definition~\\ref{def:constants}.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Mathematical Physics"
+}

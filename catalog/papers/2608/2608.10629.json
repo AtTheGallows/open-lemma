@@ -1,0 +1,28 @@
+{
+ "arxiv": "2608.10629",
+ "version": "v1",
+ "title": "Spectral gap of the normalized distance Laplacian",
+ "authors": [
+  "Hitesh Kumar",
+  "Kamal Lochan Patra"
+ ],
+ "date": "2026-08-11",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "The smallest positive eigenvalue $\\partial_2$ of the normalized distance Laplacian matrix $\\mathcal{D}^{\\mathcal{L}}$ of a connected graph is called its \\emph{spectral gap} and is intimately related to the Cheeger constant of $\\mathcal{D}^{\\mathcal{L}}$. Byrne, Johnston, Schildkraut and Tait (2025) conjectured that \\[ \\partial_2 \\ge \\frac{2}{3}\\] for all connected graphs. We prove the following stronger result: for any connected graph $G$ of order at least 2, \\[\\partial_2 \\ge \\frac{2}{3} + \\frac{4}{3\\,t_{\\max}},\\] where $t_{\\max}$ denotes the maximum transmission in $G$. Moreover, equality holds if and only if $G\\cong K_{m,m}$ for some $m\\ge 1$.",
+ "problems": [
+  {
+   "id": "2608.10629-02",
+   "label": null,
+   "attribution": null,
+   "statement": "Let $G$ be a finite, simple, connected graph on vertex set $V$, $|V|=n\\ge 2$. Let $\\mathcal{D}=(d(u,v))_{u,v\\in V}$ be its distance matrix (shortest-path distances). The transmission of $u$ is $t(u)=\\sum_{v\\in V} d(u,v)$, and $T=\\operatorname{diag}(t(u))_{u\\in V}$. The normalized distance Laplacian is\n$$\\mathcal{D}^{\\mathcal{L}}(G)=I-T^{-1/2}\\,\\mathcal{D}\\,T^{-1/2}.$$\nIt is real symmetric with eigenvalues $0=\\partial_1\\le\\partial_2\\le\\dots\\le\\partial_n$, where $\\partial_1 = 0$ is simple (eigenvector $T^{1/2}\\mathbf{1}$). The spectral gap is $\\partial_2(G)$, the smallest positive eigenvalue.\n\nConjecture (Kumar–Patra). For every $n\\ge 2$, among all connected graphs of order $n$:\n(i) if $n=2m$, every graph minimizing $\\partial_2$ is isomorphic to $K_{m,m}$;\n(ii) if $n=2m+1$, every graph minimizing $\\partial_2$ is isomorphic to $K_{m,m+1}$.\n\n(Interpretation: the wording \"let $G$ be a $\\partial_2$-minimizer ... then $G\\cong\\dots$\" is read as saying the minimizer is unique up to isomorphism. A weaker reading would only require that the minimum is attained by $K_{m,m}$ or $K_{m,m+1}$. For reference, $\\partial_2(K_{m,m})=\\tfrac23+\\tfrac{4}{3(3m-2)}$. The same paper proves $\\partial_2(G)\\ge \\tfrac23+\\tfrac{4}{3t_{\\max}(G)}$, with equality iff $G\\cong K_{m,m}$.)",
+   "source_tex": "Let $G$ be a $\\partial_2$-minimizer among all connected graphs of given order $n$.\n\\begin{enumerate}[$(i)$]\n    \\item If $n = 2m$, then $G\\cong K_{m,m}$.\n    \\item If $n=2m+1$, then $G\\cong K_{m,m+1}$.\n\\end{enumerate}",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Spectral Graph Theory"
+}

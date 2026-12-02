@@ -1,0 +1,42 @@
+{
+ "arxiv": "2610.20101",
+ "version": "v1",
+ "title": "Connectivity keeping pendant extensions of paths in $k$-connected triangle-free graphs",
+ "authors": [
+  "Menghan Ma",
+  "Qinghai Liu",
+  "Liping Zhang",
+  "Yanmei Hong"
+ ],
+ "date": "2026-10-14",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "Motivated by Mader's conjecture on connectivity keeping trees, we study the corresponding problem in triangle-free graphs. For positive integers $k,m$, we first prove that every $k$-connected triangle-free graph $G$ with $δ(G)\\geq k+\\left \\lceil \\frac{m}{2} \\right \\rceil $ contains a path $P$ of order $m$ such that $G-V(P)$ remains $k$-connected. Moreover, if $κ(G)=k$, then for every end $F$ of $G$ and every vertex $v\\in F$, the path $P$ can be chosen in $G[F]$ with $v$ as an endvertex. If $κ(G)\\geq k+1$, then any vertex of $G$ can be chosen as an endvertex of $P$. This result confirms the conjecture of Luo, Tian and Wu on connectivity keeping trees in bipartite graphs for all paths, and it also sharpens Fujita's path theorem to the optimal minimum degree bound. For an integer $i$ with $1\\leq i\\leq m-1$, let $P_m^+(i)$ denote the tree obtained from a path of order $m-1$ by adding one pendant vertex adjacent to its $i$th vertex. Let $(X,Y)$ be the bipartition of $P_m^+(i)$. We further prove that every $k$-connected triangle-free graph $G$ with $δ(G)\\geq k+\\max\\{|X|,|Y|\\}$ contains a subgraph $T\\cong P_m^+(i)$ such that $G-V(T)$ remains $k$-connected. The minimum degree bound is sharp, and the result confirms the bipartite conjecture for all pendant extensions of paths.",
+ "problems": [
+  {
+   "id": "2610.20101-02",
+   "label": "Mad",
+   "attribution": null,
+   "statement": "All graphs are finite, simple and undirected. For a graph $G$, $\\kappa(G)$ is the vertex connectivity: the minimum size of a set $S\\subseteq V(G)$ such that $G-S$ is disconnected or has only one vertex. $G$ is $k$-connected if $\\kappa(G)\\ge k$. $\\delta(G)$ is the minimum degree, and $G-U=G[V(G)\\setminus U]$.\n\n**Conjecture (Mader, 2010).** Let $k\\ge 1$ and $m\\ge 1$ be integers and let $T$ be any tree with $m$ vertices. Then every $k$-connected graph $G$ with $\\delta(G)\\ge \\lfloor 3k/2\\rfloor + m - 1$ contains a subgraph $T'\\cong T$ (not necessarily induced) such that $\\kappa(G-V(T'))\\ge k$.\n\nKnown results: the case where $T$ is a path is Mader's theorem. The conjecture is proved for $k=1$ (Diwan–Tholiya) and for $k\\le 3$ (Hong–Liu). It also holds under stronger degree conditions such as $\\delta(G)\\ge 3k+4m-6$ (Liu–Ying–Hong). It is open for $k\\ge 4$. This paper proves only bipartite/triangle-free variants for paths and pendant extensions of paths, not this conjecture.",
+   "source_tex": "\\label{Mad}\nFor any tree $T$ of order $m$ and any positive integer $k$, every $k$-connected graph $G$ with $\\delta(G)\\ge\\left\\lfloor\\frac{3k}{2}\\right\\rfloor+m-1$ contains a subtree $T'\\cong T$ such that $\\kappa(G-V(T'))\\geq k$.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2610.20101-03",
+   "label": "cluo",
+   "attribution": null,
+   "statement": "All graphs are finite and simple. For a graph $H$, $\\kappa(H)$ denotes its vertex connectivity: the minimum size of a vertex set $S$ such that $H-S$ is disconnected or has only one vertex. With this convention $\\kappa(K_n)=n-1$. A graph is $k$-connected if $\\kappa(H)\\ge k$. $\\delta(G)$ denotes the minimum degree.\n\nConjecture (Luo, Tian and Wu). Let $k\\ge 1$ be an integer and let $T$ be a finite tree with bipartition classes $X$ and $Y$. Then every $k$-connected bipartite graph $G$ with $\\delta(G)\\ge k+\\max\\{|X|,|Y|\\}$ contains a subgraph $T'\\cong T$ (not necessarily induced) such that $\\kappa(G-V(T'))\\ge k$.\n\nKnown results: the conjecture holds for all trees when $k\\le 3$ (Hong, Wu and Liu). It holds for paths of odd order (Yang and Tian; Ji). This paper proves it for all paths, and for every tree $P_m^+(i)$ obtained from a path of order $m-1$ by attaching one pendant vertex to its $i$-th vertex. In fact the paper proves both cases for triangle-free graphs. The conjecture is open for general trees when $k\\ge 4$.",
+   "source_tex": "\\label{cluo}\nFor any tree $T$ with bipartition $X$ and $Y$, every $k$-connected bipartite graph $G$ with $\\delta(G)\\geq k+\\max\\{|X|,|Y|\\}$ contains a tree $T'\\cong T$ such that $\\kappa(G-V(T'))\\geq k$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Structural Graph Theory"
+}

@@ -1,0 +1,39 @@
+{
+ "arxiv": "2605.27233",
+ "version": "v1",
+ "title": "Inhomogeneous Approximation by Sums of Roots",
+ "authors": [
+  "Samuel Korsky"
+ ],
+ "date": "2026-05-26",
+ "category": "math.NT",
+ "area": "Number Theory",
+ "abstract": "Let $d\\geq 2$ and $k\\geq 1$ be fixed. We prove that, for every $ε>0$ and every real $β$, there exist integers $1\\leq b_1,\\ldots,b_k\\leq N$ such that \\[ \\left\\|\\sum_{j=1}^k b_j^{1/d}-β\\right\\| \\ll_{d,k,ε} N^{-k/d+ε}. \\] The proof combines Schmidt's Subspace Theorem with an explicit inhomogeneous transference argument. This improves Iyer's (2025) higher-root exponent $(k-d+1)/d^2$, and also the analogous $d$-ary full-basis exponent away from the cases where $k+1$ is a power of $d$, at the cost of ineffectivity. We also record a conjectural uniform exponent $k-1/d$. In the square-root case $d=2$, we give explicit integer-target constructions for $k=2,3,4$ attaining this conjectural value.",
+ "problems": [
+  {
+   "id": "2605.27233-01",
+   "label": "conj:uniform",
+   "attribution": "Uniform exponent",
+   "statement": "Let $\\|x\\|$ denote the distance from $x\\in\\mathbb R$ to the nearest integer, and regard $\\beta\\in\\mathbb T=\\mathbb R/\\mathbb Z$. Conjecture: for every fixed integer $d\\ge 2$, integer $k\\ge 1$ and real $\\varepsilon>0$ there is a constant $C=C(d,k,\\varepsilon)$ such that, for all $N\\ge 2$,\n\\[\n\\sup_{\\beta\\in\\mathbb T}\\ \\min_{1\\le b_1,\\dots,b_k\\le N}\\Big\\|\\sum_{j=1}^k b_j^{1/d}-\\beta\\Big\\|\\le C\\,N^{-(k-1/d)+\\varepsilon}.\n\\]\nHere $b_j$ are positive integers (repetitions allowed) and $b^{1/d}$ is the positive real $d$-th root. Remark: the $N^k$ sums lie in an interval of length about $kN^{1/d}$, so a unit interval contains about $N^{k-1/d}$ of them. The exponent $k-1/d$ is therefore the best possible up to $\\varepsilon$ by counting: the conjecture says the points are spread mod 1 essentially as evenly as possible. The paper proves the exponent $k/d-\\varepsilon$, with an ineffective constant. For $k=1$ the statement is trivial, from the gaps between consecutive $b^{1/d}$.",
+   "source_tex": "\\label{conj:uniform}\nFor every fixed $d\\geq 2$, $k\\geq 1$, and $\\eps>0$,\n\\[\n  \\sup_{\\beta\\in\\T}\n  \\min_{1\\leq b_1,\\ldots,b_k\\leq N}\n  \\left\\|\\sum_{j=1}^k b_j^{1/d}-\\beta\\right\\|\n  \\ll_{d,k,\\eps} N^{-(k-1/d)+\\eps}.\n\\]",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2605.27233-02",
+   "label": "conj:taylor",
+   "attribution": "Taylor-cancellation form",
+   "statement": "Conjecture (Korsky, 'Taylor-cancellation form'). For every pair of integers $d\\ge 2$, $k\\ge 1$ there exist positive integers $A_1,\\dots,A_k$, integers $u_1,\\dots,u_k$, $v_1,\\dots,v_k$ and a real constant $\\lambda\\neq 0$ such that, as $M\\to\\infty$ through (infinitely many) integers,\n$$\\sum_{i=1}^k A_i\\big((M+u_i)^d+v_i\\big)^{1/d}=L(M)+\\lambda M^{-(dk-1)}+O_{d,k}(M^{-dk}),$$\nwhere $L(M)$ is an integer-valued polynomial of degree $\\le 1$ in $M$. (Since the left side has a fixed asymptotic expansion in powers of $1/M$, 'for infinitely many $M$' is the same as 'for all large $M$', and necessarily $L(M)=(\\sum_i A_i)M+\\sum_i A_iu_i$.)\n\nEquivalent algebraic form: expanding $((M+u)^d+v)^{1/d}=\\sum_{m\\ge0}\\binom{1/d}{m}v^m(M+u)^{1-dm}$, the conjecture asks for $A_i>0$, $u_i,v_i\\in\\mathbb Z$ such that for every $n$ with $1\\le n\\le dk-2$\n$$c_n:=\\sum_{i=1}^k A_i\\sum_{\\substack{m\\ge1,\\ r\\ge0\\\\ dm-1+r=n}}\\binom{1/d}{m}\\binom{1-dm}{r}v_i^m u_i^r=0,$$\nwhile $c_{dk-1}\\neq 0$ (then $\\lambda=c_{dk-1}$).\n\nThe paper asserts that this is 'equivalent' to $g_{k,d}(N)\\ll_{d,k}N^{-(k-1/d)}$ for all large $N$, where $g_{k,d}(N)$ is (presumably; it is not defined in the excerpt) the minimum of $\\|\\sum_{j=1}^k b_j^{1/d}\\|$ over positive integers $b_j\\le N$ with this distance nonzero ($\\|\\cdot\\|$ = distance to the nearest integer). Ambiguity: the stated Taylor form only implies that bound (take $b_i=A_i^d((M+u_i)^d+v_i)\\asymp M^d$); the converse is not evident, so 'equivalently' should be read as 'consequently'. The paper proves the case $d=2$, $k=2,3,4$; $k=1$ is trivial.",
+   "source_tex": "\\label{conj:taylor}\nFor every $d\\geq 2$ and $k\\geq 1$, there exist positive integers $A_i$, integers $u_i,v_i$, and a nonzero real constant $\\lambda$ such that, for infinitely many integers $M$,\n\\[\n  \\sum_{i=1}^k A_i\\left((M+u_i)^d+v_i\\right)^{1/d}\n  =L(M)+\\lambda M^{-(dk-1)}+O_{d,k}(M^{-dk}),\n\\]\nwhere $L(M)$ is an integer-valued linear polynomial in $M$.\nEquivalently, after absorbing the weights $A_i$ into the radicands, one obtains\n\\[\n  g_{k,d}(N)\\ll_{d,k} N^{-(k-1/d)}\n\\]\nfor all sufficiently large $N$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Diophantine Problems"
+}

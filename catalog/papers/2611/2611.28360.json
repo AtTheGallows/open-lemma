@@ -1,0 +1,29 @@
+{
+ "arxiv": "2611.28360",
+ "version": null,
+ "title": "Triangle decompositions of two-dimensional simplicial complexes",
+ "authors": [
+  "Michelle Delcourt",
+  "Thomas Lesgourgues",
+  "Luke Postle"
+ ],
+ "date": "2026-11-20",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "We study fractional triangle decompositions of two-dimensional simplicial complexes, unifying the settings of Nash-Williams' conjecture on triangle decompositions and the high-dimensional Dirac problem for Steiner triple systems. We prove that every sufficiently large two-dimensional simplicial complex with minimum degree at least $(1-d_1)n$ and maximum missing codegree at most $d_2n$ admits a fractional triangle decomposition, provided $d_1/0.21+d_2/0.27\\leq 1$. As an immediate consequence, we prove the asymptotic form of Lee's high-dimensional Dirac conjecture: every sufficiently large admissible $3$-uniform hypergraph with minimum codegree at least $(3/4+\\varepsilon)n$ contains a Steiner triple system. We also provide constructions establishing lower bounds on this fractional decomposition threshold problem.",
+ "problems": [
+  {
+   "id": "2611.28360-01",
+   "label": "conj:MainConjSTS",
+   "attribution": "Lee",
+   "statement": "Let $\\mathcal{H}$ be a $3$-uniform hypergraph on a vertex set $V$ with $|V|=n$ (edges are $3$-element subsets of $V$, no repeated edges). For distinct $u,v\\in V$, the codegree is $d_{\\mathcal{H}}(uv)=|\\{w\\in V: \\{u,v,w\\}\\in E(\\mathcal{H})\\}|$, and the minimum codegree is $\\delta_2(\\mathcal{H})=\\min_{\\{u,v\\}\\in\\binom{V}{2}} d_{\\mathcal{H}}(uv)$. A Steiner triple system (STS) contained in $\\mathcal{H}$ is a set $\\mathcal{S}\\subseteq E(\\mathcal{H})$ of triples such that every pair $\\{u,v\\}\\in\\binom{V}{2}$ lies in exactly one triple of $\\mathcal{S}$. (An STS on $n$ points can exist only if $n\\equiv 1,3 \\pmod 6$.)\n\nConjecture (Lee): There is an absolute constant $C$ such that for every sufficiently large integer $n\\equiv 1,3\\pmod 6$, every $3$-uniform hypergraph $\\mathcal{H}$ on $n$ vertices with $\\delta_2(\\mathcal{H})\\ge \\tfrac34 n + C$ contains a Steiner triple system.\n\nContext: Lee built hypergraphs with $\\delta_2\\ge 3n/4-10$ that contain no STS, so $3/4$ would be optimal. The source paper proves the asymptotic version: for every $\\varepsilon>0$ and sufficiently large admissible $n$, $\\delta_2(\\mathcal{H})\\ge(3/4+\\varepsilon)n$ is enough. The exact additive-constant version stated here remains open.",
+   "source_tex": "\\label{conj:MainConjSTS}\n    There exists a constant $C$ such that the following holds for every sufficiently large integer $n \\equiv 1,3 \\mod{6}$.\n    Let $\\mc{H}$ be a $3$-uniform hypergraph on $n$-vertices with the minimum codegree at least $\\frac{3}{4}n + C$. Then $\\mc{H}$ contains a Steiner triple system.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Hypergraphs & Set Systems"
+}

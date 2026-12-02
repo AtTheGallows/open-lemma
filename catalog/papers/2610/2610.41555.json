@@ -1,0 +1,39 @@
+{
+ "arxiv": "2610.41555",
+ "version": "v2",
+ "title": "Haiman's conjecture for n <= 10: Kazhdan-Lusztig positivity of monomial immanants",
+ "authors": [
+  "Keith McNulty"
+ ],
+ "date": "2026-10-30",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "Haiman conjectured that for every partition $λ\\vdash n$ and every $w\\in S_n$ the polynomial $c_{λ,w}(q)$, a monomial character of the Hecke algebra evaluated at the Kazhdan-Lusztig basis, has non-negative integer coefficients and is symmetric and unimodal, and he verified this by computer for $n\\le7$. We verify it for every $n\\le10$. A stability lemma reduces the statement to $n=10$, which we settle by an exact computation that stores only the 1,252,173,030 pairs $(x,w)$ in $S_{10}$ with $x$ maximal in its double coset for the descent sets of $w$, and takes the traces of the standard basis from the class polynomials of Geck and Pfeiffer. Every stored Kazhdan-Lusztig polynomial agrees with du Cloux's Coxeter3, and the coefficients pass several independent checks, including a comparison at all 16,796 codominant $w$ with chromatic quasisymmetric functions computed from colourings. Consequently, for $n\\le10$ every monomial immanant is a non-negative integer combination of Kazhdan-Lusztig immanants, Stembridge's monomial immanant conjecture holds, and a class-function immanant is non-negative on totally non-negative matrices if and only if it is non-negative at the block matrices $J_μ$. We use this to describe the order of normalised irreducible-character immanants on totally non-negative matrices for $n\\le10$, and to prove Pate's inequalities there. On the full span of permutation monomials we give a Newton-polytope criterion for the coefficient of $\\mathrm{Imm}_w$ to be non-negative throughout the totally non-negative cone, show that for $n=4,5$ this happens exactly when $X_w$ is smooth, and check by exact computation for $n\\le10$ the proof of this for all $n$ given in a companion paper.",
+ "problems": [
+  {
+   "id": "2610.41555-01",
+   "label": "conj:Hq",
+   "attribution": "Haiman",
+   "statement": "Let $H_n$ be the Iwahori–Hecke algebra of the symmetric group $S_n$ over $\\mathbb{Z}[q^{\\pm 1/2}]$, with basis $\\{T_w\\}_{w\\in S_n}$, $T_sT_w=T_{sw}$ when $\\ell(sw)>\\ell(w)$, and quadratic relation $(T_s-q)(T_s+1)=0$ for simple transpositions $s$. Let $P_{v,w}(q)$ be the Kazhdan–Lusztig polynomials and $C'_w$ the Kazhdan–Lusztig basis element, normalised so that $q^{\\ell(w)/2}C'_w=\\sum_{v\\le w}P_{v,w}(q)\\,T_v$ (Bruhat order). For $\\mu\\vdash n$ let $\\chi^\\mu_q$ be the irreducible character of $H_n$ (over a splitting field) deforming the irreducible $S_n$-character $\\chi^\\mu$. The monomial character $\\phi^\\lambda_q$ ($\\lambda\\vdash n$) is the virtual character $\\phi^\\lambda_q=\\sum_{\\mu}(K^{-1})_{\\lambda\\mu}\\,\\chi^\\mu_q$-type combination defined by the same integer change of basis as at $q=1$: $\\phi^\\lambda=\\sum_\\mu a_{\\lambda\\mu}\\chi^\\mu$ where the Frobenius characteristic of $\\phi^\\lambda$ is the monomial symmetric function $m_\\lambda$ (equivalently $\\chi^\\mu=\\sum_\\lambda K_{\\mu\\lambda}\\phi^\\lambda$ with $K$ the Kostka matrix), and $\\phi^\\lambda_q:=\\sum_\\mu a_{\\lambda\\mu}\\chi^\\mu_q$.\n\nConjecture (Haiman). For every $n$, every $\\lambda\\vdash n$ and every $w\\in S_n$, the element $c_{\\lambda,w}(q):=\\phi^\\lambda_q\\big(q^{\\ell(w)/2}C'_w\\big)$ is a polynomial in $q$ with non-negative integer coefficients, and it is symmetric and unimodal about $q^{\\ell(w)/2}$ (i.e. $q^{\\ell(w)}c_{\\lambda,w}(q^{-1})=c_{\\lambda,w}(q)$ and the coefficient sequence is unimodal).\n\nKnown status (per the source): verified by Haiman for $n\\le7$ and in this paper for all $n\\le10$ (via a stability lemma reducing to $n=10$); proved for shapes with at most two columns, for all hooks (companion preprint), and at $q=1$ for smooth (pattern-avoiding 3412, 4231) $w$. Open in general, i.e. for $n\\ge 11$. The $q=1$ specialisation implies Stembridge's monomial immanant conjecture ($\\mathrm{Imm}_\\lambda\\ge0$ on totally non-negative matrices).",
+   "source_tex": "{Hai}}]\\label{conj:Hq}\nFor every $\\lambda\\vdash n$ and $w\\in S_n$, the polynomial $c_{\\lambda,w}(q)=\\phi^\\lambda_q(q^{\\ell(w)/2}C'_w)$ has non-negative integer coefficients, and it is symmetric and unimodal about $q^{\\ell(w)/2}$.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2610.41555-02",
+   "label": "conj:H",
+   "attribution": null,
+   "statement": "Let $S_n$ be the symmetric group with Bruhat order $\\le$ and length function $\\ell$. For $v,w\\in S_n$ let $P_{v,w}(q)\\in\\mathbb{Z}[q]$ be the Kazhdan–Lusztig polynomials (normalised so that $P_{w,w}=1$, $P_{v,w}=0$ unless $v\\le w$, $\\deg P_{v,w}\\le(\\ell(w)-\\ell(v)-1)/2$ for $v<w$), and define the element of the group algebra\n$$C'_w(1)=\\sum_{v\\le w}P_{v,w}(1)\\,v\\in\\mathbb{Z}[S_n].$$\nFor a partition $\\lambda\\vdash n$ let $\\phi^\\lambda$ be the monomial virtual character of $S_n$, defined by: for $\\sigma\\in S_n$ of cycle type $\\rho$, $\\phi^\\lambda(\\sigma)$ is the coefficient of the monomial symmetric function $m_\\lambda$ in the power-sum symmetric function $p_\\rho$, i.e. $p_\\rho=\\sum_{\\lambda\\vdash n}\\phi^\\lambda(\\sigma)\\,m_\\lambda$. (Equivalently $\\chi^\\mu=\\sum_\\lambda K_{\\mu\\lambda}\\phi^\\lambda$ with Kostka numbers $K_{\\mu\\lambda}$.) Extend $\\phi^\\lambda$ linearly to $\\mathbb{Z}[S_n]$.\n\nConjecture (Haiman, Conj. 2.1 at $q=1$; implies Stembridge's monomial immanant conjecture): for every $n$, every $\\lambda\\vdash n$ and every $w\\in S_n$,\n$$c_{\\lambda,w}:=\\phi^\\lambda(C'_w(1))=\\sum_{v\\le w}P_{v,w}(1)\\,\\phi^\\lambda(v)\\ \\ge\\ 0.$$\n(The stronger $q$-version asserts that $c_{\\lambda,w}(q)=\\phi^\\lambda_q(q^{\\ell(w)/2}C'_w)$, with $\\phi^\\lambda_q$ the monomial characters of the Hecke algebra, has non-negative integer coefficients and is symmetric and unimodal about $q^{\\ell(w)/2}$.) Known: shapes with at most two columns, hooks (companion paper), smooth $w$ for all shapes, and all cases with $n\\le 10$ (this paper); open for $n\\ge 11$ in general.",
+   "source_tex": "\\label{conj:H}\nFor every $\\lambda\\vdash n$ and $w\\in S_n$, $c_{\\lambda,w}=c_{\\lambda,w}(1)=\\phi^\\lambda(\\Cp w)\\ge 0$.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Symmetric Functions"
+}

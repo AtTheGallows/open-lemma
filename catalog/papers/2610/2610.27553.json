@@ -1,0 +1,28 @@
+{
+ "arxiv": "2610.27553",
+ "version": "v1",
+ "title": "A proof of Vince's conjecture on the average order of connected induced subgraphs",
+ "authors": [
+  "Jungang Chen",
+  "Hongxia Ma"
+ ],
+ "date": "2026-10-20",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "We prove that the average order of connected induced subgraphs of a connected simple graph of order $n$ and minimum degree at least $3$ is strictly greater than $n/2$, which settles a conjecture of Vince~[\\emph{J. Graph Theory} 97 (2021), 82--103]. We go further and show that, for connected simple graphs of order $n$ and minimum degree exactly $k\\ge3$, $K_k\\vee(K_1\\cup K_{n-k-1})$ uniquely minimizes this average under additional conditions.",
+ "problems": [
+  {
+   "id": "2610.27553-01",
+   "label": null,
+   "attribution": null,
+   "statement": "All graphs are finite, simple and undirected. For a graph $G$ on vertex set $V$, let $\\mathcal{C}(G)$ be the family of nonempty sets $U\\subseteq V$ such that the induced subgraph $G[U]$ is connected. The average order of connected induced subgraphs is\n\\[ A(G)=\\frac{\\sum_{U\\in\\mathcal{C}(G)}|U|}{|\\mathcal{C}(G)|}. \\]\nFor integers $k\\ge 3$ and $n\\ge k+1$, let $H_{n,k}=K_k\\vee(K_1\\cup K_{n-k-1})$. Here $\\vee$ is the join and $\\cup$ the disjoint union. When $n=k+1$, $K_0$ is empty and $H_{k+1,k}=K_{k+1}$. Thus $H_{n,k}$ has order $n$ and minimum degree exactly $k$. Let $\\mu_{n,k}=A(H_{n,k})$.\n\n**Conjecture.** Let $k\\ge3$ and $n\\ge k+1$. Every connected simple graph $G$ of order $n$ with minimum degree $\\delta(G)=k$ satisfies $A(G)\\ge \\mu_{n,k}$, with equality if and only if $G\\cong H_{n,k}$.\n\n(The paper proves this in three cases: when $G$ has a cut vertex; when $G=G[A]\\vee G[B]$ with $|A|,|B|\\ge2$; and when $3n\\le 4(k+1)$. The open case is 2-connected graphs with $3n>4(k+1)$ that are not such joins.)",
+   "source_tex": "Let $n\\ge k+1$ and $k\\ge3$. Every connected simple graph $G$ of order $n$ with $\\delta(G)=k$ satisfies\n\\[\n A(G)\\ge A(H_{n,k})=\\mu_{n,k},\n\\]\nwith equality if and only if $G\\cong H_{n,k}$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Extremal Graph Theory"
+}

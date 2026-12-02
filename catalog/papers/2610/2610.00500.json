@@ -1,0 +1,30 @@
+{
+ "arxiv": "2610.00500",
+ "version": "v1",
+ "title": "The Algebraic Connectivity and Laplacian Spectral Radius of Token Graphs",
+ "authors": [
+  "Xiaodi Song",
+  "Cristina Dalfó",
+  "Miquel Àngel Fiol",
+  "Shenggui Zhang"
+ ],
+ "date": "2026-09-30",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "For a graph $G=(V,E)$ of order $n$ and an integer $k$ between $1$ and $\\lfloor\\frac{n}{2}\\rfloor$, its token graph $F_k(G)$ is the graph whose vertices consist of the $\\binom{n}{k}$ $k$-subsets of $V$, and two vertices of $F_k(G)$ are adjacent whenever their symmetric difference is an edge in $E$. It was found that the algebraic connectivity of a graph is greater than or equal to that of its token graph, while the Laplacian spectral radius of a graph is less than or equal to that of its token graph. Moreover, a conjecture that the algebraic connectivity of a graph coincides with that of its token graph has been proved by using the theory of continuous Markov chains of random walks. In this paper, we derive some results about the algebraic connectivities of a graph and the same graph after adding new edges and their token graphs to obtain a combinatorial/algebraic proof. Besides, we provide some conditions under which the Laplacian spectral radius of a graph is less than that of its token graph. Finally, we characterize the graphs that have the same Laplacian spectral radius as their token graphs, including trees.",
+ "problems": [
+  {
+   "id": "2610.00500-01",
+   "label": null,
+   "attribution": null,
+   "statement": "Let $G=(V,E)$ be a finite simple graph of order $n\\ge 4$. For $1\\le k\\le \\lfloor n/2\\rfloor$, the $k$-token graph $F_k(G)$ has as vertices the $\\binom{n}{k}$ $k$-subsets of $V$; two $k$-subsets $A,B$ are adjacent iff $A\\triangle B=\\{u,v\\}$ with $uv\\in E$. For a graph $H$, let $\\rho(H)$ be the Laplacian spectral radius, i.e. the largest eigenvalue of $L(H)=D(H)-A(H)$. It is known that $\\rho(F_k(G))\\ge \\rho(G)$ for every $k$.\n\nConjecture (Song–Dalfó–Fiol–Zhang): $\\rho(F_k(G))=\\rho(G)$ holds for all $k$ with $2\\le k\\le\\lfloor n/2\\rfloor$ if and only if $G\\cong S_n=K_{1,n-1}$ (the star).\n\nAmbiguity / caveat: the source does not say explicitly that $G$ is connected. Without connectivity the statement is trivially false. For example, $G=K_2\\cup (n-2)K_1$ has $\\rho(G)=2$, and $F_k(G)$ is a disjoint union of edges and isolated vertices, so $\\rho(F_k(G))=2$. The empty graph and a star plus isolated vertices behave the same way. The intended reading is almost certainly that $G$ is connected, which is the natural setting of the paper (trees, regular graphs, bipartite graphs). Under that reading, the conjecture says: for every connected $G\\not\\cong S_n$ with $n\\ge4$, there is some $k\\in[2,\\lfloor n/2\\rfloor]$ with $\\rho(F_k(G))>\\rho(G)$. Note also that the condition says \"for all $k$\", which is weaker than requiring a strict inequality already at $k=2$.",
+   "source_tex": "Let $G$ be a graph of order  $n(\\ge 4)$, the equality $\\rho(F_k(G))=\\rho(G)$ holds for all $k$ with $2\\le k\\le \\lfloor\\frac{n}{2}\\rfloor$ if and only if $G\\cong S_n$.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Spectral Graph Theory"
+}

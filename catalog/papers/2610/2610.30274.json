@@ -1,0 +1,27 @@
+{
+ "arxiv": "2610.30274",
+ "version": "v1",
+ "title": "Denominators of Hodge integrals and Minkowski numbers",
+ "authors": [
+  "Daniel Holmes"
+ ],
+ "date": "2026-10-21",
+ "category": "math.AG",
+ "area": "Algebraic Geometry",
+ "abstract": "We prove that the least common denominator of all genus $g$ Hodge integrals is the Minkowski number $T_{2g}$ or, equivalently, the Bhargava factorial $(2g+1)!_{\\mathbb{P}}$ associated to the set of primes $\\mathbb{P}\\subset\\mathbb{N}$. As a corollary, we prove a conjecture of Liu-Xu on the multiplicity of $3$ in the least common denominators of certain descendant integrals, and generalise their result on a conjecture of Itzykson-Zuber to Hodge integrals with $λ$ classes. Namely, the order of the automorphism group of any pointed stable curve of genus $g'\\le g$ divides the least common denominator of all genus $g$ Hodge integrals. We also comment on the use of generative AI via IMProofBench, which played a fruitful part in the development of this (entirely human-written) paper.",
+ "problems": [
+  {
+   "id": "2610.30274-01",
+   "label": "conj : Liu Xu orders",
+   "attribution": "Liu–Xu",
+   "statement": "For $g\\ge 2$, let\n$$\\mathcal D_g:=\\operatorname{lcm}\\Big\\{\\operatorname{denom}\\Big(\\int_{\\overline{\\mathcal M}_{g,n}}\\psi_1^{a_1}\\cdots\\psi_n^{a_n}\\Big)\\;:\\; n\\ge 1,\\ a_i\\ge 2,\\ \\textstyle\\sum a_i=3g-3+n\\Big\\},$$\nwhere $\\overline{\\mathcal M}_{g,n}$ is the Deligne–Mumford moduli stack of stable $n$-pointed genus-$g$ curves, $\\psi_i$ are the cotangent line classes, the integrals are the Witten–Kontsevich intersection numbers $\\langle\\tau_{a_1}\\cdots\\tau_{a_n}\\rangle_g\\in\\mathbb Q$, and $\\operatorname{denom}(a/b)=b$ for coprime $a,b$ with $b>0$. Since $a_i\\ge2$ forces $n\\le 3g-3$, this is a finite lcm. For a prime $p$, $\\nu_p$ is the $p$-adic valuation.\n\nConjecture (Liu–Xu, part (iii)): for every prime $p\\ge5$ and every $g\\ge 2$,\n$$\\nu_p(\\mathcal D_g)=\\Big\\lfloor \\frac{2g}{p-1}\\Big\\rfloor .$$\n(Parts (i) $\\nu_2(\\mathcal D_g)=3g+\\nu_2(g!)$ and (ii) $\\nu_3(\\mathcal D_g)=g+\\nu_3(g!)$ are proved: (i) by Liu–Xu, (ii) in this paper.)\n\nContext: the paper proves that the lcm $\\widehat{\\mathcal D}_g$ of the denominators of all genus-$g$ Hodge integrals (ψ and λ classes, any $n$, any exponents) equals the Minkowski number $T_{2g}$, where $\\nu_p(T_m)=\\sum_{i\\ge0}\\lfloor m/((p-1)p^i)\\rfloor$. Since $\\mathcal D_g\\mid\\widehat{\\mathcal D}_g$, this gives $\\nu_p(\\mathcal D_g)\\le\\sum_{i\\ge0}\\lfloor 2g/((p-1)p^i)\\rfloor$. That bound equals the conjectured value exactly when $2g<p(p-1)$, i.e. it first differs at $p=5$, $g\\ge10$. So the open content of (iii) is whether ψ-only integrals with all $a_i\\ge2$ reach the lower value $\\lfloor 2g/(p-1)\\rfloor$ (lower bound) and never exceed it (upper bound), especially when $p(p-1)\\le 2g$.",
+   "source_tex": "\\label{conj : Liu Xu orders}\n    Let $g\\ge 2$ be an integer. Then\n    \\begin{itemize}\n        \\item[(i)] $\\nu_2(\\mathcal{D}_g) = 3g + \\nu_2(g!)$\n        \\item[(ii)] $\\nu_3(\\mathcal{D}_g) = g + \\nu_3(g!)$\n        \\item[(iii)] $\\nu_p(\\mathcal{D}_g) = \\left\\lfloor\\frac{2g}{p-1}\\right\\rfloor$ for any prime $p\\ge 5$.\n    \\end{itemize}",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Enumerative & Moduli"
+}

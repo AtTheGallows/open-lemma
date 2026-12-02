@@ -1,0 +1,28 @@
+{
+ "arxiv": "2605.00996",
+ "version": "v1",
+ "title": "Families without $s$-matchings: the other end",
+ "authors": [
+  "Andrey Kupavskii",
+  "Georgy Sokolov"
+ ],
+ "date": "2026-05-01",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "In this paper, we determine the largest family $\\mathcal F \\subset 2^{[n]}$ without $s$ pairwise disjoint sets, provided $n=ms+c$ for positive integers $m,c$, and $s \\geq s_0(m, c)$. This result can be seen as a non-uniform analogue of the results on the Erd\\H os Matching Conjecture in the regime when the clique is extremal.",
+ "problems": [
+  {
+   "id": "2605.00996-01",
+   "label": null,
+   "attribution": null,
+   "statement": "For integers $n\\ge 1$, $s\\ge 1$, let $e(n,s)$ be the maximum of $|\\mathcal F|$ over families $\\mathcal F\\subseteq 2^{[n]}$ that contain no $s$ pairwise disjoint members. (Members are distinct sets, and $\\emptyset$ may be one of them.) Following the paper, write $n=ms+c$ with integers $m\\ge 0$ and $1\\le c\\le s$, and put $\\ell:=s-c$. Use $[k]=\\{1,\\dots,k\\}$, with $[k]=\\emptyset$ for $k\\le 0$. Define\n\\begin{align*}\n\\mathcal P(m,s,\\ell) &= \\{P\\subseteq[n]: |P|+|P\\cap[\\ell-1]|\\ge m+1\\},\\\\\n\\mathcal P'(m,s,\\ell) &= \\bigcup_{i=m+1}^{n}\\binom{[n]}{i}\\ \\cup\\ \\binom{[m\\ell-1]}{m},\\\\\n\\mathcal Q(m,s,\\ell) &= \\{P\\subseteq[n]: |P|+|P\\cap[ms-c-1]|\\ge 2m\\},\\\\\n\\mathcal W(m,s,\\ell) &= \\{P\\subseteq[n]: |P\\cap[ms-1]|\\ge m\\}.\n\\end{align*}\nConjecture (as stated in the source: ``for all $n,s$''):\n$$e(n,s)=\\max\\{|\\mathcal P(m,s,\\ell)|,\\ |\\mathcal P'(m,s,\\ell)|,\\ |\\mathcal Q(m,s,\\ell)|,\\ |\\mathcal W(m,s,\\ell)|\\}.$$\n\nCaveat (not part of the source): taken literally, this statement is false in two regimes.\n(i) When $c=s$ (so $\\ell=0$ and $n=(m+1)s$), $\\mathcal P=\\mathcal P'=\\{P:|P|\\ge m+1\\}$ contains an $s$-matching, and its size exceeds $e(n,s)$. For example, $s=2$, $n=4$ gives $11>8$.\n(ii) When $m=0$ and $n=s-1$, $|\\mathcal W|=2^n>e(n,s)$.\nThe intended range is presumably $m\\ge 1$ and $n\\not\\equiv 0\\pmod s$, i.e. $1\\le c\\le s-1$ and $1\\le \\ell\\le s-1$. That range is the one compatible with Frankl–Kupavskii's convention $n=s(m+1)-\\ell$, $1\\le\\ell\\le s$. The case $n\\equiv0\\pmod s$ (Kleitman, attained by $\\mathcal W$) would then use the reparametrization $c=0$, $\\ell=s$. Downstream work should target the restricted range $m\\ge1$, $1\\le c\\le s-1$ explicitly, and treat $n\\equiv 0\\pmod s$ separately, until the authors' intended convention is confirmed.",
+   "source_tex": "For all $n,s$,\n\\[\ne(n,s)=\\max\\bigl\\{|\\mathcal P(m,s,\\ell)|,\\ |\\mathcal P'(m,s,\\ell)|,\\ |\\mathcal Q(m,s,\\ell)|,\\ |\\mathcal W(m,s,\\ell)|\\bigr\\}.\n\\]",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Hypergraphs & Set Systems"
+}

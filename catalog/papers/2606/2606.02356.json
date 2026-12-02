@@ -1,0 +1,31 @@
+{
+ "arxiv": "2606.02356",
+ "version": "v2",
+ "title": "On 2-connected graphs without cycles of length 1 modulo 3",
+ "authors": [
+  "Yandong Bai",
+  "Hojin Chu",
+  "Binlong Li",
+  "Boram Park",
+  "Homoon Ryu"
+ ],
+ "date": "2026-06-01",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "Burr and Erdős conjectured in 1976 that for all integers $k>\\ell\\geq 0$ such that $k\\mathbb{Z}+\\ell$ contains an even integer, every $n$-vertex graph without cycles of length $\\ell$ modulo $k$ has at most a linear number of edges in $n$. Bollobás confirmed the conjecture in 1977, and Erdős further asked for the exact extremal number. To the best of our knowledge, this problem has been solved only for all residues when $k\\leq 4$, and for $\\ell\\in \\{0,2\\}$ when $k\\geq 5$ is odd. In particular, Bai {\\it et al.} [arXiv:2503.03504] proved that if $G$ is an $n$-vertex graph with no cycles of length $1$ modulo $3$, then $e(G)\\le \\frac{5}{3}(n-1)$, and when $9\\mid (n-1)$ the equality holds if and only if each block of $G$ is isomorphic to the Petersen graph. Note that for $n> 18$ every extremal graph contains a cut-vertex. In this paper, we investigate the 2-connected setting and determine the maximum number of edges in a 2-connected graph with no cycles of length $1$ modulo $3$. Our results provide a sharp extremal bound and a complete characterization of the extremal graphs, revealing structural differences from the general case. Combining this with the result of Bai {\\it et al.}, we also obtain a complete characterization of all extremal graphs in the general setting, including the cases where $9\\nmid (n-1)$. Finally, we determine the maximum number of edges in a $2$-connected graph with no cycles of length $2$ modulo $4$, whose extremal graphs differ substantially from those in the general setting. Consequently, the extremal numbers for $2$-connected graphs with no cycle of a fixed length modulo $k$ are now determined for all $k\\leq 4$.",
+ "problems": [
+  {
+   "id": "2606.02356-01",
+   "label": null,
+   "attribution": null,
+   "statement": "All graphs are finite and simple. For integers $m\\ge 2$ and $r$, let $\\mathcal{C}_{r \\bmod m}$ denote the family of all cycles whose length $L$ satisfies $L\\equiv r \\pmod m$. For a family $\\mathcal F$ of graphs, $ex_2(n,\\mathcal F)$ is the maximum number of edges of a 2-connected graph on $n$ vertices that contains no member of $\\mathcal F$ as a subgraph. So $ex_2(n,\\mathcal{C}_{2\\bmod 2k})$ is the maximum number of edges in a 2-connected $n$-vertex graph with no cycle of length $\\equiv 2 \\pmod{2k}$, that is, no cycle of length $2k+2, 4k+2, 6k+2,\\dots$.\n\nConjecture (Bai–Chu–Li–Park–Ryu). For every integer $k\\ge 3$ there exists $n_0(k)$ such that for all $n\\ge n_0(k)$,\n$$ex_2(n,\\mathcal{C}_{2\\bmod 2k})=\\binom{k}{2}+k(n-k)+1,$$\nand the extremal graph is $K_k\\vee (K_2\\cup (n-k-2)K_1)$, i.e. a clique $K_k$ completely joined to a set of $n-k$ vertices that spans exactly one edge. (Its longest cycle has length $2k+1$, so it has no cycle of length $\\equiv 2 \\pmod{2k}$.) The source says \"The extremal graph is ...\". This is most naturally read as asserting uniqueness of the extremal graph for large $n$, but the text does not say so explicitly. For $k=2$ (cycles of length $2 \\bmod 4$) the paper proves a different answer.",
+   "source_tex": "For $k\\geq 3$ and $n$ large enough,\n    \\[\n        ex_2(n,\\mathcal{C}_{2\\bmod 2k})=\\binom{k}{2}+k(n-k)+1.\n    \\]\nThe extremal graph is $K_k\\vee (K_2\\cup (n-k-2)K_1)$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Extremal Graph Theory"
+}

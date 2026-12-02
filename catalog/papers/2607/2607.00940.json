@@ -1,0 +1,28 @@
+{
+ "arxiv": "2607.00940",
+ "version": "v2",
+ "title": "The Schur positivity of $\\nabla m_μ$",
+ "authors": [
+  "Dun Qiu",
+  "Minhao Zhang"
+ ],
+ "date": "2026-07-01",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "Bergeron, Garsia, Haiman and Tesler conjectured in 1999 that, for all partitions $μ,λ\\vdash n$, the polynomial $(-1)^{|μ|-\\ell(μ)}\\langle \\nabla m_μ, s_λ\\rangle$ has nonnegative integer coefficients, where $\\nabla$ is the Bergeron--Garsia nabla operator, which acts diagonally on the modified Macdonald basis, and $m_μ$ is the monomial symmetric function. In this article, we prove this conjecture, and more generally that $(-1)^{|μ|-\\ell(μ)}\\langle\\nabla^r m_μ,s_λ\\rangle\\in\\mathbb{N}[q,t]$ for all $r\\geq 1$. We establish a recursion showing that $(-1)^{|μ|-\\ell(μ)}m_μ$ has an expansion with coefficients in $\\mathbb{Q}_{\\geq 0}[q]$ in the symmetric functions $C_α(1)$, where $C_a$ denotes the operator introduced by Haglund, Morse and Zabrocki. Combining this expansion with the compositional shuffle theorems of Carlsson--Mellit and Mellit, and with the Schur positivity of LLT polynomials, completes the proof. The same method, using the $e$-positivity of column LLT polynomials after the substitution $q\\mapsto q+1$, also gives an $e$-positive analogue.",
+ "problems": [
+  {
+   "id": "2607.00940-02",
+   "label": "conjCpositive",
+   "attribution": null,
+   "statement": "Work in the ring $\\Lambda_{\\mathbb{Q}(q)}$ of symmetric functions in $X=x_1+x_2+\\cdots$ over $\\mathbb{Q}(q)$, using plethystic notation. For an integer $a\\ge 1$, the Haglund–Morse–Zabrocki operator $C_a$ acts on $P[X]\\in\\Lambda$ by\n$$C_a P[X] = \\left(-\\tfrac{1}{q}\\right)^{a-1} P\\!\\left[X-\\tfrac{1-1/q}{z}\\right]\\sum_{m\\ge0} z^m h_m[X]\\;\\Big|_{z^a},$$\nwhere $h_m$ is the complete homogeneous symmetric function and $|_{z^a}$ means taking the coefficient of $z^a$. For a composition $\\alpha=(\\alpha_1,\\dots,\\alpha_k)\\vDash n$, set $C_\\alpha(1)=C_{\\alpha_1}C_{\\alpha_2}\\cdots C_{\\alpha_k}\\cdot 1$, which is a homogeneous symmetric function of degree $n$ with coefficients in $\\mathbb{Z}[q,q^{-1}]$. (These are the functions in the compositional shuffle theorem: $\\nabla C_\\alpha(1)$ is given by parking functions whose Dyck paths touch the diagonal according to $\\alpha$.)\n\nFor a partition $\\mu\\vdash n$, let $m_\\mu$ be the monomial symmetric function and $F_\\mu=(-1)^{|\\mu|-\\ell(\\mu)}m_\\mu$.\n\n**Conjecture (Qiu–Zhang).** For every partition $\\mu\\vdash n$ there exist polynomials $c_\\alpha(q)\\in\\mathbb{N}[q]$ (nonnegative integer coefficients), $\\alpha\\vDash n$, such that\n$$F_\\mu=\\sum_{\\alpha\\vDash n} c_\\alpha(q)\\,C_\\alpha(1).$$\n\nRemarks. The $C_\\alpha(1)$, $\\alpha\\vDash n$, are $2^{n-1}$ functions in a space of dimension $p(n)$, so they are not a basis and the expansion is not unique; the conjecture only asks for the existence of some expansion. The paper proves an expansion with coefficients in $\\mathbb{N}[q]$ for $\\widetilde F_\\mu=\\prod_i m_i(\\mu)!\\,F_\\mu$ (where $m_i(\\mu)$ is the multiplicity of $i$ in $\\mu$), and hence an expansion of $F_\\mu$ with coefficients in $\\mathbb{Q}_{\\ge0}[q]$. So the conjecture holds when $\\mu$ has distinct parts. The authors verified it by computer for $|\\mu|\\le 12$. Example: $m_{(2,2)}=C_{1111}(1)+(1+q+q^2+q^3)C_{112}(1)+(1+q)C_{13}(1)+(q^2+2q)C_{22}(1)+(1+q)C_{4}(1)$. The exact normalization of $C_a$ (the sign/power prefactor) must match the paper's convention, which follows Haglund–Morse–Zabrocki. It should be checked against this example.",
+   "source_tex": "\\label{conjCpositive}\n    For every partition $\\mu$, the symmetric function\n    $F_\\mu=(-1)^{|\\mu|-\\ell(\\mu)}m_\\mu$ admits a $C$ expansion with\n    coefficients in $\\N[q]$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Symmetric Functions"
+}

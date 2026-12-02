@@ -1,0 +1,27 @@
+{
+ "arxiv": "2611.37642",
+ "version": "v1",
+ "title": "Randomized versus deterministic optimization for convex and symmetric input classes",
+ "authors": [
+  "David Krieg"
+ ],
+ "date": "2026-11-27",
+ "category": "math.OC",
+ "area": "Computer Science",
+ "abstract": "We study global optimization with function evaluations only: we want to compute the supremum of a function from a convex and symmetric class $F$ of bounded functions, using $n$ function values, that is, $n$ queries to a zeroth-order oracle. We compare deterministic algorithms with randomized algorithms in the worst case over $F$. We show that for every such class the error of the best deterministic algorithm with $8n-1$ queries is at most $Cn^2$ times the error of the best randomized algorithm with $n$ queries, where $C$ is a universal constant. The same holds, up to one function value, for the problems of finding a maximizer or minimizer. On the other hand, for all $m$ and $n$ there is a class for which deterministic algorithms with $m$ function values are worse than randomized algorithms with $n$ function values by a factor of order $n^{3/2}$, up to a logarithmic factor, for the computation of the supremum. The upper bound is obtained from a lower bound for randomized algorithms in terms of Bernstein widths. We conjecture that this bound can be improved by a factor $\\sqrt{n}$, which would make the exponent $3/2$ sharp. We also show that, for randomized algorithms, finding a point at which the supremum is almost attained can be harder than computing the supremum by a factor of order $n/\\log n$, while the two problems are known to be equivalent for deterministic algorithms and convex and symmetric input classes.",
+ "problems": [
+  {
+   "id": "2611.37642-01",
+   "label": "conj:main",
+   "attribution": null,
+   "statement": "Setting. Let $D$ be a nonempty set and $B(D)$ the space of bounded real functions on $D$ with the sup norm $\\|f\\|_\\infty=\\sup_{x\\in D}|f(x)|$. Let $F\\subset B(D)$ be nonempty, convex and symmetric ($f\\in F\\Rightarrow -f\\in F$). The target is the (nonlinear) functional $S(f)=\\sup_{x\\in D} f(x)$.\n\nRandomized algorithms. A randomized algorithm with $n$ function values is a measurable family of (possibly adaptive) deterministic algorithms $A^\\omega$, indexed by $\\omega$ in a probability space: each $A^\\omega$ chooses points $x_1,\\dots,x_n\\in D$ adaptively (with $x_i$ depending on $f(x_1),\\dots,f(x_{i-1})$ and $\\omega$) and outputs a real number $A^\\omega(f)=\\phi^\\omega(f(x_1),\\dots,f(x_n))$. Its worst-case error is $e(A,F)=\\sup_{f\\in F}\\mathbb E_\\omega|S(f)-A^\\omega(f)|$, and $e_n^{\\mathrm{ran}}(S,F)=\\inf_A e(A,F)$ over all such algorithms. (The precise measurability conventions and whether the error is in expectation, as here, follow Section 'Preliminaries' of the source paper, which is not reproduced; the standard convention in IBC is the expected absolute error as above.)\n\nBernstein widths. For $m\\in\\mathbb N_0$, $b_m(F)=\\sup\\{ r\\ge 0 : \\exists$ a linear subspace $V\\subset B(D)$ with $\\dim V = m+1$ such that $\\{f\\in V:\\|f\\|_\\infty\\le r\\}\\subset F\\}$, i.e. the largest radius of an $(m+1)$-dimensional sup-norm ball contained in $F$. (The excerpt only says ''the radius of the largest ball of dimension larger than $m$ in the uniform norm contained in $F$''; the convention $\\dim V=m+1$ is the standard one and is consistent with the paper's usage, but is inferred.)\n\nConjecture (Krieg 2026). There exist absolute constants $c>0$ and $C\\in\\mathbb N$ such that for every set $D$, every nonempty convex symmetric $F\\subset B(D)$ and every $n\\in\\mathbb N$,\n$$ e_n^{\\mathrm{ran}}(S,F)\\ \\ge\\ \\frac{c}{\\sqrt n}\\, b_{Cn}(F).$$\n\nContext: the paper proves $e_n^{\\mathrm{ran}}(S,F)\\ge \\frac{c_0}{4n} b_{4n-1}(F)$ for $n\\ge 50$ ($c_0=1/175$), even for $n$ arbitrary linear measurements. The exponent $1/2$ cannot be improved (example: $F=\\{x\\mapsto\\langle x,\\xi\\rangle: \\|\\xi\\|_1\\le1\\}$ on $[-1,1]^d$, where $b_k(F)=1$ for $k<d$ but $e_n^{\\mathrm{ran}}\\le 10 n^{-1/2}$). The author states that weaker versions with logarithmic losses, or with $b_{m(n)}$ for some $m(n)=n^{1+o(1)}$, would be equally interesting. The conjecture would imply $e^{\\mathrm{det}}_{2Cn-1}(S,F)\\le C' n^{3/2} e^{\\mathrm{ran}}_n(S,F)$, sharp up to logs.",
+   "source_tex": "\\label{conj:main}\nThere are absolute constants $c>0$ and $C\\in\\N$ such that for every nonempty, convex and symmetric class\n$F\\subset B(D)$ and all $n\\in\\N$,\n\\[\n e_{n}^{\\ran}(S,F)\\;\\ge\\; \\frac{c}{\\sqrt n}\\; b_{Cn}(F).\n\\]",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Optimization"
+}

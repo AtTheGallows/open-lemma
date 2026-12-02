@@ -1,0 +1,29 @@
+{
+ "arxiv": "2607.14878",
+ "version": "v1",
+ "title": "Second-order rigidity of coned polytope frameworks and the stress-flex conjecture from a vector-valued Schläfli formula",
+ "authors": [
+  "Eleni Pachyli",
+  "Roman Prosanov",
+  "Martin Winter"
+ ],
+ "date": "2026-07-16",
+ "category": "math.MG",
+ "area": "Geometry & Topology",
+ "abstract": "A coned polytope framework (CPF) is the bar-joint framework obtained from the 1-skeleton of a convex polytope by coning over some interior point. It was recently shown that CPFs are rigid, though the exact order of rigidity remained open. In this paper we introduce the Wachspress stress and use it to show that CPFs are prestress stable, in particular, second-order rigid. To this end, we resolve the stress-flex conjecture in the case of the Wachspress stress by identifying its dual formulation as a corollary of a vector-valued Schläfli-type formula introduced by Schlenker and Souam. We give a new and purely discrete-geometric proof of this generalized Schläfli formula.",
+ "problems": [
+  {
+   "id": "2607.14878-02",
+   "label": "conj:stress_flex",
+   "attribution": "Strong stress-flex conjecture",
+   "statement": "Setting: bar-joint frameworks in $\\mathbb{R}^3$ (the ambient dimension is not written explicitly in the conjecture, but the context of the paper is $d=3$ for surfaces). Let $S$ be a closed piecewise-linear surface realised in $\\mathbb{R}^3$: a finite closed 2-dimensional polyhedral complex with vertex positions $p_i$. It may be non-convex, of any genus, self-intersecting or non-orientable. Its edges are straight segments. Let $G_S^\\star$ be the graph made of the vertices and edges of $S$ plus one extra cone vertex $\\star$ joined to every vertex of $S$. The cone vertex has position $p_\\star\\in\\mathbb{R}^3$, which may lie outside the region bounded by $S$.\n\nA first-order flex is a vector $\\dot{\\boldsymbol p}=(\\dot p_v)_v$ with $\\langle p_u-p_v,\\dot p_u-\\dot p_v\\rangle=0$ for every edge $uv$ of $G_S^\\star$.\n\nA stress is a vector $\\boldsymbol\\omega=(\\omega_{uv})$ on the edges of $G_S^\\star$ with $\\sum_{v\\sim u}\\omega_{uv}(p_v-p_u)=0$ at every vertex $u$, including $\\star$.\n\nConjecture: for every first-order flex $\\dot{\\boldsymbol p}$ with $\\dot p_\\star=0$ and every stress $\\boldsymbol\\omega$ of $(G_S^\\star,\\boldsymbol p)$,\n$$\\sum_i \\omega_{\\star i}\\,\\dot p_i=0\\in\\mathbb{R}^3,$$\nwhere the sum runs over the vertices $i$ of $S$.\n\nEquivalent form: for every stress $\\omega$ and every $c\\in\\mathbb{R}^3$, the load \"$\\omega_{\\star i}c$ at $i$, $-\\sum_i\\omega_{\\star i}c$ at $\\star$\" can be resolved. In other words, every stress extends to first order when the cone point is moved.\n\nAmbiguity: the statement asks for no genericity or non-degeneracy hypothesis on $\\boldsymbol p$ or $p_\\star$. The following text mentions \"mild non-degeneracy assumptions\", so the authors may intend some general-position condition. Read literally, a degenerate example seems to violate it. Take the tetrahedron $abcd$ and put $p_\\star$ in the plane $abc$, for example $a=0$, $b=e_1$, $c=e_2$, $p_\\star=e_1+e_2$, $d=e_3$. Then $d$ can move along the normal to that plane ($\\dot p_d=n$, all other velocities zero), and there is a stress with $\\omega_{\\star d}\\neq0$. This still needs exact verification.",
+   "source_tex": "\\label{conj:stress_flex}\n    \\label{conj:strong_stress_flex}\n    Let $(G_S^\\star, \\bs p)$ be the coned framework of a closed piecewise linear (PL) surface $S$ (\\ie\\ the vertices and edges of the framework are the vertices and edges of the surface $S$; and there is an additional cone point $p_*$ together with cone edges connecting it to the vertices of $S$).\n    If $\\dotbs p$ is any first-order flex with $\\dot p_\\star=0$, and $\\bs\\omega$ is any stress of $(G_S^\\star, \\bs p)$, then\n\n    $$\\sum_i \\omega_{\\star i} \\dot p_i=0.$$",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Metric & Discrete Geometry"
+}

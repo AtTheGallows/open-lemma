@@ -1,0 +1,40 @@
+{
+ "arxiv": "2611.27594",
+ "version": null,
+ "title": "Energy-constrained Brownian motion",
+ "authors": [
+  "Oscar Randles",
+  "Andrew Wade"
+ ],
+ "date": "2026-11-20",
+ "category": "math.PR",
+ "area": "Probability & Statistics",
+ "abstract": "For reflected Brownian motion in an interval of length $N$, we consider the first time at which the length of time since the most recent visit to the boundary reaches $M$; this random `lifetime' comes from the interpretation in which the Brownian motion has a finite energy capacity $M$, uses energy at unit rate in the interior, and gets its energy replenished up to $M$ on every visit to the boundary. We prove distributional asymptotics for the lifetime in three different regimes depending on the relative growth of $N$ and $M$; these one-dimensional results parallel results in the random walk case by Wade and Grinfeld. We also present some initial results on the multidimensional version of the problem, for one scaling regime in the case of a ball, and conjectures on the behaviour in general domains.",
+ "problems": [
+  {
+   "id": "2611.27594-01",
+   "label": "conj:meagre",
+   "attribution": null,
+   "statement": "Let $\\mathcal D\\subset\\mathbb R^d$ ($d\\ge 2$) be a fixed smooth, connected, bounded domain. For $N>0$, let $(X_t)_{t\\ge0}$ be (normally) reflected standard Brownian motion in $\\overline{N\\mathcal D}$, started at a point of $\\partial(N\\mathcal D)$. For $M>0$ define $g_t:=\\sup\\{s\\le t: X_s\\in\\partial(N\\mathcal D)\\}$ (the time of the last boundary visit before $t$) and the lifetime\n$$\\lambda:=\\inf\\{t\\ge0:\\ t-g_t\\ge M\\},$$\ni.e. the first time the elapsed time since the most recent boundary visit reaches $M$ (interpretation: energy capacity $M$, used at unit rate in the interior, refilled to $M$ at each boundary visit).\n\nConjecture: if $M,N\\in(0,\\infty)$ vary so that $M/N^2\\to0$, then\n$$\\frac{\\lambda}{M}\\xrightarrow{d}1+\\xi,$$\nwhere $\\xi\\sim\\mathrm{DM}(1/2)$ is the Darling–Mandelbrot distribution with index $1/2$. Under the usual convention (which matches the one-dimensional case on $\\mathbb R_+$, where excursion lengths form a Poisson point process with intensity $\\propto x^{-3/2}dx$, and $\\xi$ is the total length of the excursions shorter than $1$ that occur before the first excursion of length $\\ge1$, after rescaling by $M$), it is given by\n$$\\mathbb E e^{-s\\xi}=\\Bigl(1+\\tfrac12\\int_0^1(1-e^{-sx})x^{-3/2}\\,dx\\Bigr)^{-1},\\quad s\\ge0.$$\n(Notes: the paper's exact normalization of $\\mathrm{DM}(\\alpha)$ is defined in an earlier theorem not reproduced here. The formula above is the standard one and agrees with the 1D excursion picture. It is not stated whether the limit should hold uniformly in the starting boundary point, or how $M$ and $N$ are jointly parametrized; we read it as holding along any sequence with $M/N^2\\to0$ and any boundary starting points.)",
+   "source_tex": "\\label{conj:meagre}\n    Let $M, N \\in (0,\\infty)$ with $M/ N^2  \\to 0$. For the case of general multidimensional domains described above,\n        for $\\xi\\sim \\DM(1/2)$,\n        \\[ \\frac{\\lambda}{M} \\tod 1 +\\xi.\\]",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2611.27594-02",
+   "label": "conj:confined",
+   "attribution": null,
+   "statement": "Let $\\mathcal D\\subset\\mathbb R^d$ be a fixed smooth, connected, bounded domain. For $N>0$, let $X$ be normally reflected Brownian motion (generator $\\tfrac12\\Delta$, with Neumann/normal reflection at the boundary) in the scaled domain $N\\mathcal D$, started at a point of $\\partial(N\\mathcal D)$. For $M>0$ define the lifetime\n$$\\lambda=\\inf\\{t\\ge 0:\\ t-g_t\\ge M\\},\\qquad g_t=\\sup\\{s\\le t: X_s\\in\\partial(N\\mathcal D)\\},$$\ni.e. the first time at which the time elapsed since the most recent boundary visit reaches $M$. Let $\\mu_1=\\mu_1(\\mathcal D)$ be the principal Dirichlet eigenvalue of $-\\tfrac12\\Delta$ on $\\mathcal D$, with positive eigenfunction $\\phi_1$ ($-\\tfrac12\\Delta\\phi_1=\\mu_1\\phi_1$ in $\\mathcal D$, $\\phi_1=0$ on $\\partial\\mathcal D$), and set\n$$\\kappa_{\\mathcal D}=\\mu_1\\,\\frac{\\left(\\int_{\\mathcal D}\\phi_1\\,dx\\right)^2}{|\\mathcal D|\\int_{\\mathcal D}\\phi_1^2\\,dx}.$$\nConjecture: if $M,N\\in(0,\\infty)$ vary with $M/N^2\\to\\infty$ (confined-space regime), then\n$$\\frac{\\kappa_{\\mathcal D}}{N^2}\\exp\\!\\left\\{-\\mu_1\\frac{M}{N^2}\\right\\}\\lambda\\ \\xrightarrow{d}\\ \\mathcal E,$$\nwhere $\\mathcal E$ is a unit-mean exponential random variable. (By Brownian scaling this is equivalent to: in the fixed domain $\\mathcal D$ with capacity $\\rho\\to\\infty$, $\\kappa_{\\mathcal D}e^{-\\mu_1\\rho}\\lambda\\to\\mathcal E$ in distribution. Sanity check: for $d=1$, $\\mathcal D=(0,1)$, $\\mu_1=\\pi^2/2$, $\\kappa_{\\mathcal D}=4$. The starting point on the boundary is unspecified, but it should not affect the limit.)",
+   "source_tex": "\\label{conj:confined}\n    Let $M, N \\in (0,\\infty)$ with $M/ N^2  \\to \\infty$. For the case of general multidimensional domains described above,\n        for $\\cE$ a unit-mean exponential,\n\\begin{equation}\n    \\label{eq:conjecture}\n {\n\\frac{\\kappa_\\cD}{N^2}\n\\exp\\left\\{-\\mu_1 \\frac{M}{N^2}\\right\\}\n\\lambda\n\\tod\n\\cE.\n}\n\\end{equation}",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Probability"
+}

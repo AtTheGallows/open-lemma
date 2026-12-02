@@ -1,0 +1,39 @@
+{
+ "arxiv": "2609.08713",
+ "version": "v1",
+ "title": "Coloring Small $K_t$-Minor-Free Graphs",
+ "authors": [
+  "Xinheng Lin"
+ ],
+ "date": "2026-09-08",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "Delcourt and Postle proved that every $K_t$-minor-free graph is $O(t\\log\\log t)$-colorable and reduced the Linear Hadwiger Conjecture to coloring $K_t$-minor-free graphs on $O(t\\log^4 t)$ vertices. In this paper, we use the star contraction technique to improve their bound for small graphs and use their reduction to extend this improvement to all $K_t$-minor-free graphs. Thus we improve their $O(t\\log\\log t)$ bound to $O(t\\sqrt{\\log\\log t})$.",
+ "problems": [
+  {
+   "id": "2609.08713-01",
+   "label": "conj:hadwiger",
+   "attribution": "Hadwiger's Conjecture",
+   "statement": "All graphs are finite and simple (loopless, no multiple edges; not necessarily connected). A graph $H$ is a minor of $G$ ($H \\preccurlyeq_m G$) if $H$ can be obtained from a subgraph of $G$ by contracting edges (deleting any loops or parallel edges created). Equivalently, $K_t \\preccurlyeq_m G$ iff $G$ has $t$ pairwise disjoint vertex sets $B_1,\\dots,B_t$, each inducing a connected subgraph, with at least one edge between $B_i$ and $B_j$ for every $i\\neq j$. $G$ is $K_t$-minor-free if $K_t \\not\\preccurlyeq_m G$. $\\chi(G)$ is the chromatic number of $G$ (proper vertex colorings).\n\nConjecture (Hadwiger, 1943). For every integer $t \\ge 1$, every $K_t$-minor-free graph $G$ satisfies $\\chi(G) \\le t-1$.\n\nKnown status: true for $t \\le 6$ ($t=5$ is equivalent to the Four Color Theorem; $t=6$ by Robertson–Seymour–Thomas 1993); open for every $t \\ge 7$.",
+   "source_tex": "\\label{conj:hadwiger}\nFor every integer $t\\geq1$, every $K_t$-minor-free graph is\n$(t-1)$-colorable.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2609.08713-02",
+   "label": "conj:linear-hadwiger",
+   "attribution": "Linear Hadwiger Conjecture",
+   "statement": "All graphs are finite and simple. A graph $H$ is a minor of $G$ if $H$ can be obtained from a subgraph of $G$ by contracting edges, deleting any loops and parallel edges this creates. $G$ is $K_t$-minor-free if the complete graph $K_t$ is not a minor of $G$. $\\chi(G)$ is the chromatic number of $G$.\n\n**Conjecture (Linear Hadwiger Conjecture, Reed–Seymour).** There exists an absolute constant $C>0$ such that for every integer $t\\ge 1$, every $K_t$-minor-free graph $G$ satisfies $\\chi(G)\\le C\\,t$.\n\n(Equivalently, $\\chi(G)=O(h(G))$, where $h(G)$ is the Hadwiger number of $G$. The best bound known is $O(t\\log\\log t)$ (Delcourt–Postle), which this paper improves to $O(t\\sqrt{\\log\\log t})$.)",
+   "source_tex": "\\label{conj:linear-hadwiger}\nThere exists an absolute constant $C_{\\ref{conj:linear-hadwiger}}>0$ such that, for every integer\n$t\\geq1$, every $K_t$-minor-free graph $G$ satisfies $\\chi(G)\\leq C_{\\ref{conj:linear-hadwiger}}t$.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Graph Colouring"
+}

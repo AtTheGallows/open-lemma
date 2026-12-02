@@ -1,0 +1,53 @@
+{
+ "arxiv": "2608.06437",
+ "version": "v3",
+ "title": "On colorful Helly numbers and the growth of Tverberg numbers",
+ "authors": [
+  "Chaya Keller",
+  "Skand Parvatikar",
+  "Tuan Tran"
+ ],
+ "date": "2026-08-06",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "We establish new bounds on colorful Helly and Tverberg numbers in abstract convexity spaces with Radon number $r$. We show that the colorful Helly number is at most $(r-1)2^r$, improving Holmsen--Lee's bound $r^{r^{O(\\log r)}}$ and matching the known lower bound $2^{r-1}-1$ up to a factor $O(r)$. Furthermore, we prove that the Tverberg number is $r_k=O(r^{\\lceil \\log_2 r\\rceil }k)$, reducing Pálvölgyi's coefficient $r^{r^{r^{O(\\log r)}}}$ to a quasipolynomial function of $r$. For $S_4$-separable spaces, we prove $r_k=O(r^2k)$. In the other direction, we construct a sequence of $S_4$-separable spaces with Tverberg number $r_k=Ω(r^2k)$. This shows that the weak Eckhoff conjecture, asserting that $r_k=O(rk)$ in any abstract convexity space, fails already in separable spaces. The same construction refutes the analogue of Reay's conjecture in separable spaces.",
+ "problems": [
+  {
+   "id": "2608.06437-01",
+   "label": "conj:superpoly",
+   "attribution": null,
+   "statement": "A convexity space is a pair $(X,\\mathcal C)$ with $\\mathcal C\\subseteq 2^X$ such that $\\emptyset, X\\in\\mathcal C$, $\\mathcal C$ is closed under arbitrary intersections, and $\\mathcal C$ is closed under unions of chains (nested families). The convex hull is $\\conv(A)=\\bigcap\\{C\\in\\mathcal C: A\\subseteq C\\}$. For $k\\ge 2$, the Tverberg number $r_k=r_k(X,\\mathcal C)$ is the smallest integer $m$ (if it exists) such that every set of $m$ points of $X$ (finite multisets, in the usual convention) can be partitioned into $k$ parts $A_1,\\dots,A_k$ with $\\bigcap_{i}\\conv(A_i)\\neq\\emptyset$. The Radon number is $r=r_2$. It is known (Jamison; Pálvölgyi; and in this paper $r_k=O(r^{\\lceil\\log_2 r\\rceil}k)$) that $r_k\\le c\\,k$ for some finite $c$ that depends only on $r$. Define the optimal coefficient\n$$c(r)=\\sup\\Big\\{\\frac{r_k(X,\\mathcal C)}{k} : (X,\\mathcal C)\\text{ a convexity space with Radon number } r,\\ k\\ge 2\\Big\\},$$\ni.e. the least $c$ such that $r_k\\le c\\,k$ for every convexity space with Radon number $r$ and every $k\\ge2$. Known: $\\Omega(r^2)\\le c(r)\\le O(r^{\\lceil\\log_2 r\\rceil})$.\nConjecture: $c(r)$ grows superpolynomially, i.e. for every fixed $d$, $c(r)/r^d\\to\\infty$ as $r\\to\\infty$ (equivalently, $c(r)\\neq r^{O(1)}$).\nAmbiguity: the source does not say whether it means $\\lim$ (for all large $r$) or merely $\\limsup$ (not bounded by any polynomial). Since $c(r)$ is presumably nondecreasing in $r$, these are probably close, but it is not stated. The exact convention for the Radon number (smallest $m$ such that every $m$-point set has a Radon partition) and whether multisets are allowed are standard but not fixed explicitly in the excerpt.",
+   "source_tex": "\\label{conj:superpoly}\nIf $r_k\\leq c(r)\\,k$ holds for every convexity space with Radon number $r$ and every $k\\geq2$, then $c(r)$ grows superpolynomially.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2608.06437-02",
+   "label": "conj:s3",
+   "attribution": null,
+   "statement": "A convexity space is a pair $(X,\\mathcal C)$ where $X$ is a set and $\\mathcal C\\subseteq 2^X$ satisfies: $\\emptyset, X\\in\\mathcal C$; $\\mathcal C$ is closed under arbitrary intersections; and $\\mathcal C$ is closed under unions of chains (nested families). Members of $\\mathcal C$ are called convex sets, and $\\operatorname{conv}(A)$ is the intersection of all convex sets containing $A$. A halfspace is a convex set $H$ whose complement $X\\setminus H$ is also convex. The space is $S_3$-separable if for every $C\\in\\mathcal C$ and every point $x\\in X\\setminus C$ there is a halfspace $H$ with $C\\subseteq H$ and $x\\notin H$.\n\nFor $k\\ge2$, the Tverberg number $r_k$ is the smallest integer $m$ (or $\\infty$) such that every multiset of $m$ points of $X$ can be partitioned into $k$ parts $A_1,\\dots,A_k$ with $\\bigcap_{i=1}^k\\operatorname{conv}(A_i)\\neq\\emptyset$. The Radon number is $r=r_2$, and it is assumed finite.\n\n**Conjecture.** There is an absolute constant $C$ (not depending on $r$, $k$, or the space) such that every $S_3$-separable convexity space with Radon number $r$ satisfies $r_k\\le C r^2 k$ for all $k\\ge2$.\n\nContext: the paper constructs $S_4$-separable spaces (which are also $S_3$-separable) with $r_k=\\Omega(r^2k)$, so the conjectured bound would be optimal. Cho–Holmsen–Jung–Liu proved $r_k=O(r^2\\log r)\\,k$ for $S_3$-separable spaces, and the paper proves $r_k=O(r^2k)$ under $S_4$-separability. The source does not state whether \"point sets\" means sets or multisets; this does not affect the asymptotic statement.",
+   "source_tex": "\\label{conj:s3}\nThere is an absolute constant $C$ such that every $S_3$-separable convexity space satisfies $r_k\\leq Cr^2k$ for every $k\\geq2$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2608.06437-03",
+   "label": "conj:strong-colorful",
+   "attribution": null,
+   "statement": "A convexity space is a pair $(X,\\mathcal C)$ where $X$ is a set and $\\mathcal C\\subseteq 2^X$ satisfies: $\\emptyset, X\\in\\mathcal C$; $\\mathcal C$ is closed under arbitrary intersections; and $\\mathcal C$ is closed under unions of chains (nested unions). Members of $\\mathcal C$ are convex sets, and $\\operatorname{conv}(S)$ is the intersection of all convex sets containing $S$. The Radon number $r=r(X,\\mathcal C)$ is the smallest integer $r$ such that every set $S\\subseteq X$ with $|S|= r$ (equivalently $|S|\\ge r$) admits a partition $S=A\\sqcup B$ with $\\operatorname{conv}(A)\\cap\\operatorname{conv}(B)\\neq\\emptyset$ (assumed finite). The colorful Helly number $h_c=h_c(X,\\mathcal C)$ is the smallest integer $h$ such that: for any finite nonempty families $\\mathcal F_1,\\dots,\\mathcal F_h$ of convex sets, if $\\bigcap_{i=1}^h K_i\\neq\\emptyset$ for every colorful selection $K_1\\in\\mathcal F_1,\\dots,K_h\\in\\mathcal F_h$, then $\\bigcap\\mathcal F_i\\neq\\emptyset$ for some $i$.\n\nConjecture: there is an absolute constant $C$ such that every convexity space with Radon number $r$ satisfies $h_c\\le C\\,2^r$.\n\nKnown (from the paper): $2^{r-1}-1\\le \\max h_c \\le (r-1)2^r$ (upper bound for $r\\ge3$; lower bound from Pálvölgyi's box-convexity examples). So the conjecture asks to remove the factor $O(r)$. Note: the exact convention for the Radon number (e.g. off-by-one variants in the literature) affects only constants and not the truth of the conjecture.",
+   "source_tex": "\\label{conj:strong-colorful}\n    There is an absolute constant $C$ such that every convexity space with Radon number $r$ has colorful Helly number at most $C2^r$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Polytopes & Discrete Geometry"
+}

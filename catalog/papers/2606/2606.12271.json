@@ -1,0 +1,54 @@
+{
+ "arxiv": "2606.12271",
+ "version": "v1",
+ "title": "Average degrees of edge-$Δ$-critical multigraphs",
+ "authors": [
+  "Guantao Chen",
+  "Yuying Ma",
+  "Yimo Su",
+  "Shengze Wang"
+ ],
+ "date": "2026-06-10",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "Let $G$ be a loopless multigraph with maximum degree $Δ(G)$, average degree $\\overline{d}(G)$, density $Γ(G)$, and chromatic index $χ'(G)$. A multigraph $G$ is called edge-$Δ$-critical if $Δ(G)=Δ$, $χ'(G)=Δ(G)+1$ and $χ'(H) \\le Δ(G)$ for every proper subgraph $H\\subset G$. Vizing conjectured that if $G$ is an edge-$Δ$-critical simple graph on $n$ vertices, then $\\overline{d}(G) \\ge Δ-1+\\tfrac{3}{n}$. Motivated by this, we conjecture that every edge-$Δ$-critical multigraph $G$ satisfies $\\overline{d}(G) \\ge \\tfrac{2Δ+2}{3}$, which is best possible. We first give a general lower bound in this direction. For any such graph $G$, \\[ \\overline{d}(G) \\ge \\begin{cases} \\frac{\\sqrt{17}-3}{2}(Δ+1) & \\text{if } Δ\\le 112;\\\\[4pt] \\frac{Δ+\\sqrt{2Δ-1}}{2} & \\text{if } Δ\\ge 113. \\end{cases} \\] This bound can be further improved under an additional condition on the multiplicity $μ$. In this case, \\[ \\overline{d}(G)\\ge \\min\\left\\{ \\frac{2μΔ+2μ(2μ-1)}{4μ-1},\\; \\frac{\\sqrt{17}-3}{2}(Δ+1) \\right\\}. \\] We also confirm the conjecture for $Δ\\in \\{2,3,4,5,6,7,8\\}$. As a consequence, Goldberg's conjecture~\\cite{Goldberg1984} holds for $Δ(G)\\in\\{2,3,4,5\\}$, that is, every multigraph $G$ with $χ'(G)\\ge Δ(G)+1$ satisfies $Γ(G)\\ge Δ(G)$.",
+ "problems": [
+  {
+   "id": "2606.12271-01",
+   "label": null,
+   "attribution": "Vizing",
+   "statement": "Let $G$ be a finite simple graph (no loops, no parallel edges) with $n=|V(G)|$ vertices, maximum degree $\\Delta=\\Delta(G)$ and average degree $\\overline{d}(G)=2|E(G)|/n$. The chromatic index $\\chi'(G)$ is the least $k$ such that $E(G)$ can be partitioned into $k$ matchings; by Vizing's theorem, $\\chi'(G)\\in\\{\\Delta,\\Delta+1\\}$. $G$ is called $\\Delta$-critical if $\\chi'(G)=\\Delta+1$ and $\\chi'(H)<\\chi'(G)$ for every proper subgraph $H\\subset G$. Equivalently, for edge-critical graphs without isolated vertices, $\\chi'(G-e)=\\Delta$ for every edge $e$. Such graphs are connected.\n\nConjecture (Vizing, 1968): every $\\Delta$-critical simple graph $G$ on $n$ vertices satisfies\n$$\\overline{d}(G)\\ \\ge\\ \\Delta-1+\\frac{3}{n}.$$\n\nNote: the paper this was taken from states this only as background. Its own new conjecture concerns multigraphs: $\\overline{d}(G)\\ge \\frac{2\\Delta+2}{3}$ for every $\\Delta$-critical multigraph with $\\Delta\\ge 2$. The statement being triaged here is Vizing's conjecture for simple graphs.",
+   "source_tex": "Every $\\Delta$-critical simple graph $G$ satisfies $\\overline{d}(G) \\ge \\Delta-1+\\frac{3}{|G|}$.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2606.12271-02",
+   "label": "conj:avg-degree",
+   "attribution": null,
+   "statement": "All graphs are finite, undirected and loopless, and parallel edges are allowed (multigraphs). For a multigraph $G$, let $\\Delta(G)$ be its maximum degree, counting parallel edges with multiplicity, and let $\\overline{d}(G)=2|E(G)|/|V(G)|$ be its average degree. A proper $k$-edge-coloring is a map $\\varphi:E(G)\\to[k]=\\{1,\\dots,k\\}$ in which every color class $\\varphi^{-1}(i)$ is a matching. The chromatic index $\\chi'(G)$ is the least $k$ for which such a coloring exists. $G$ is called critical if $\\chi'(H)<\\chi'(G)$ for every proper subgraph $H\\subsetneq G$. Here a subgraph may omit vertices as well as edges: $V(H)\\subseteq V(G)$, $E(H)\\subseteq E(G)$, and $H\\neq G$. In particular, a critical graph with $\\chi'(G)\\ge 2$ has no isolated vertices. $G$ is called $\\Delta$-critical if it is critical and $\\chi'(G)=\\Delta(G)+1$.\n\nConjecture: every $\\Delta$-critical multigraph $G$ with $\\Delta=\\Delta(G)\\ge 2$ satisfies $\\overline{d}(G)\\ge \\frac{2\\Delta+2}{3}$.\n\n(The bound is attained: take $K_3$ with one simple edge and the other two edges each of multiplicity $k\\ge 1$. Then $\\Delta=2k$, $\\chi'=2k+1$, the graph is $\\Delta$-critical, and $\\overline{d}=2(2k+1)/3=\\frac{2\\Delta+2}{3}$.)",
+   "source_tex": "\\label{conj:avg-degree}\n    Every $\\Delta$-critical graph $G$ with $\\Delta \\ge 2$ satisfies $\\overline{d}(G) \\ge \\frac{2\\Delta+2}{3}$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2606.12271-03",
+   "label": "conj:density",
+   "attribution": "Goldberg",
+   "statement": "Let $G$ be a finite loopless multigraph (parallel edges allowed, no loops). Let $\\Delta(G)$ be its maximum degree and $\\chi'(G)$ its chromatic index, i.e. the least $k$ such that $E(G)$ can be partitioned into $k$ matchings. Define the density\n\\[\n\\Gamma(G):=\\max_{H\\subseteq G,\\ |V(H)|\\ge 2}\\left\\lceil \\frac{|E(H)|}{\\lfloor |V(H)|/2\\rfloor}\\right\\rceil .\n\\]\nConjecture (Goldberg, 1984): if $\\Gamma(G)\\le \\Delta(G)-1$, then $\\chi'(G)=\\Delta(G)$. Equivalently, every multigraph with $\\chi'(G)\\ge \\Delta(G)+1$ satisfies $\\Gamma(G)\\ge \\Delta(G)$. Since the Goldberg–Seymour conjecture is now proved, $\\chi'(G)\\ge\\Delta+2$ forces $\\Gamma(G)=\\chi'(G)$, so the only open case is $\\chi'(G)=\\Delta(G)+1$. It suffices to consider edge-$\\Delta$-critical multigraphs. The paper proves the case $\\Delta(G)\\in\\{2,3,4,5\\}$.",
+   "source_tex": "\\label{conj:density}\n    For any graph $G$, if $\\Gamma(G) \\le \\Delta(G)-1$, then $\\chi'(G) = \\Delta(G)$.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Graph Colouring"
+}

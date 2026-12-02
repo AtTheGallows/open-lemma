@@ -1,0 +1,39 @@
+{
+ "arxiv": "2608.27593",
+ "version": "v2",
+ "title": "Cycle Counting and Character Expectations Using Alternating Structures",
+ "authors": [
+  "Noam Ta Shma"
+ ],
+ "date": "2026-08-27",
+ "category": "math.GR",
+ "area": "Algebra",
+ "abstract": "Recently, three related papers [arXiv:2412.13941, arXiv:2009.00897, arXiv:2409.03626] found a connection between two subjects: the w-cycle theorem, which is a theorem about counting appearances of cycles reading out a word w in certain graphs, and character expectations on word measures. The w-cycle theorem was proven independently by [arXiv:1410.2540] using stackings and by [arXiv:1410.2579] using bislim structures. In the current work, we generalize stackings and bislim structures to alternating stackings and alternating bislim structures. We show how this significantly strengthens the w-cycle theorem for words admitting such alternating structures, and as a result, also strengthens the recent results of [arXiv:2412.13941] and [arXiv:2409.03626]. We show that generic words admit alternating bislim structures, and therefore, the strengthened results hold for generic words. Using our new machinery, we address conjectures of Wilton, of Hanany--Puder and of Puder--Shomroni. We prove that all three conjectures hold for generic words, but we also find counterexamples for the first two.",
+ "problems": [
+  {
+   "id": "2608.27593-01",
+   "label": "conj:asymptotic_growth_conjecture_Un",
+   "attribution": null,
+   "statement": "Let $F_r=F(x_1,\\dots,x_r)$ be the free group and $w\\in F_r$ a word (presumably $w\\neq 1$). For each $n$, take $U_1,\\dots,U_r$ independent Haar-random elements of the unitary group $U(n)$, and let $w(U_1,\\dots,U_r)\\in U(n)$ be the matrix obtained by substituting $U_i$ for $x_i$. This defines the $w$-measure on $U(n)$. For a class function $\\psi$, write $\\mathbb{E}_w[\\psi]=\\mathbb{E}[\\psi(w(U_1,\\dots,U_r))]$.\n\nStable irreducible characters: given partitions $\\lambda=(\\lambda_1,\\dots,\\lambda_p)\\vdash k$ and $\\mu=(\\mu_1,\\dots,\\mu_q)\\vdash \\ell$, for $n\\ge p+q$ let $\\psi_n=s_{\\lambda,\\mu}(n)$ be the irreducible character of $U(n)$ with highest weight $(\\lambda_1,\\dots,\\lambda_p,0,\\dots,0,-\\mu_q,\\dots,-\\mu_1)$ (with $n-p-q$ zeros). Then $\\dim\\psi_n=\\Theta(n^{k+\\ell})$, and $\\mathbb{E}_w[\\psi_n]$ is a rational function of $n$ (Magee–Puder).\n\nConjecture (Magee–Puder, 'Core surfaces', Conj. 5.7): for every irreducible stable character $\\psi_n$ of $U(n)$ and every word $w$,\n$$\\mathbb{E}_w[\\psi_n]=O\\big((\\dim\\psi_n)^{-\\mathrm{sql}(w)}\\big)\\quad (n\\to\\infty),$$\nwhere $\\mathrm{sql}(w)$ is the stable square length of $w$, defined in [Magee–Puder, Def. 5.1] as a stabilised (scl-like) version of the square length: roughly, an infimum over admissible maps of surfaces/`core surfaces' whose boundary covers powers of $w$ of a normalised minus-Euler-characteristic, normalised by the total degree. Ambiguity: the exact definition of $\\mathrm{sql}$ (and conventions for $w=1$ or for proper powers) is not given in the excerpt; it must be taken from the cited source. Equivalently, since $\\dim\\psi_n=\\Theta(n^{k+\\ell})$, the claim is that the degree of the rational function $\\mathbb{E}_w[\\psi_n]$ in $n$ is at most $-(k+\\ell)\\,\\mathrm{sql}(w)$.",
+   "source_tex": "{Puder2023})}]\n\\label{conj:asymptotic_growth_conjecture_Un}Let $\\psi_{n}$ be an\nirreducible stable character of $\\U n$, and let $w$ be a word. Then\n\\[\n\\expectation{\\psi_{n}}=O\\largeparens{\\smallparens{\\dim\\psi_{n}}^{-\\ssql\\smallparens w}},\n\\]\nwhere $\\ssql\\smallparens w$ is the stable square length of $w$ (\\cite[Definition~5.1]{Puder2023}).",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2608.27593-04",
+   "label": "conj:asymptotic_growth_conjecture_Sn_spi",
+   "attribution": null,
+   "statement": "Let $F_r$ be the free group on $a_1,\\dots,a_r$ and let $w\\in F_r$ be a word. The $w$-measure on $S_n$ is the distribution of $w(\\sigma_1,\\dots,\\sigma_r)$, where $\\sigma_1,\\dots,\\sigma_r$ are independent and uniformly random in $S_n$. For a class function $f$ on $S_n$, write $\\mathbb{E}_w[f]=\\mathbb{E}[f(w(\\sigma_1,\\dots,\\sigma_r))]$.\n\nStable irreducible characters of $S_n$: fix a partition $\\lambda\\vdash k$. For $n\\ge k+\\lambda_1$, let $\\psi_n=\\chi^{\\lambda[n]}$ be the irreducible character of $S_n$ indexed by $\\lambda[n]=(n-k,\\lambda_1,\\lambda_2,\\dots)$. Then $\\dim\\psi_n=\\Theta(n^{k})$. By Magee–Puder, $\\mathbb{E}_w[\\psi_n]$ is a rational function of $n$ for large $n$.\n\nStable primitivity rank $\\mathrm{spi}(w)$ (Wilton, \"Rational curvature invariants for 2-complexes\", Def. 10.6). Roughly: consider finite core graphs $\\Gamma$ that immerse into the bouquet $X_r$ (that is, Stallings graphs of finitely generated subgroups), together with a finite collection of $w$-cycles in $\\Gamma$. A $w$-cycle is a closed path that reads $w^{m}$ for some $m\\ge1$, and its degree is $m$. Write $\\deg$ for the total degree. Restrict to admissible pairs, i.e. the non-degenerate configurations in Wilton's definition, which for example require every edge of $\\Gamma$ to be covered at least twice. Then $\\mathrm{spi}(w)$ is the infimum of $-\\chi(\\Gamma)/\\deg$ over admissible pairs, with $\\mathrm{spi}(w)=\\infty$ if there are none. The primitivity rank $\\pi(w)$ (Puder) is the minimal rank of a subgroup $H\\le F_r$ that contains $w$ as a non-primitive element, and it is $\\infty$ if no such $H$ exists. Wilton's definition gives $\\mathrm{spi}(w)\\le\\pi(w)-1$. The exact technical admissibility conditions are those of Wilton's Def. 10.6; this text does not reproduce them.\n\nConjecture (Puder–Shomroni, Conj. 1.2 of arXiv:2409.03626). For every word $w\\in F_r$ and every stable irreducible character $\\psi_n$ of $S_n$,\n$$\\mathbb{E}_w[\\psi_n]=O\\big((\\dim\\psi_n)^{-\\mathrm{spi}(w)}\\big)\\quad (n\\to\\infty).$$",
+   "source_tex": "{Puder2023})}]\n\\label{conj:asymptotic_growth_conjecture_Sn_spi}Let $\\psi_{n}$\nbe an irreducible stable character of $S_{n}$, and let $w$ be a\nword. Then\n\\[\n\\expectation{\\psi_{n}}=O\\largeparens{\\smallparens{\\dim\\psi_{n}}^{-\\spi\\smallparens w}}.\n\\]",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Group Theory"
+}

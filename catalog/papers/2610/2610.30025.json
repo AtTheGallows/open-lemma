@@ -1,0 +1,63 @@
+{
+ "arxiv": "2610.30025",
+ "version": "v1",
+ "title": "Zeros of $E_2$, quasi-periods, and Schwarz maps",
+ "authors": [
+  "Abdellah Sebbar"
+ ],
+ "date": "2026-10-21",
+ "category": "math.NT",
+ "area": "Number Theory",
+ "abstract": "We study the zeros of the Eisenstein series $E_2$, their distribution near rational cusps, and the values of modular functions at these zeros. Using Watson's inversion formula, we prove that the number of zeros in $0\\leq\\operatorname{Re}τ<1$ with imaginary part at least $Y$ satisfies \\[ N(Y)=\\frac{1}{2πY} +O\\!\\left(Y^{-1/2}\\log\\frac1Y\\right) \\qquad(Y\\to0^+). \\] We also determine the limiting distribution of the scaled displacements from the cusps and prove that two zeros whose difference is rational differ by an integer. At every zero $ρ$, classical transcendence theorems imply that both $j(ρ)$ and $λ(ρ)$ are transcendental. We use this fact to obtain an exact multiplicity formula for arithmetic quasimodular forms at arbitrary congruence level and to show that all ordinary derivatives of arithmetic modular functions on congruence subgroups, evaluated at $ρ$, are algebraic over $\\overline{\\mathbb Q}(j(ρ),j'(ρ))$. We then relate Watson's formula to the Schwarz map of a rational transform of the Legendre hypergeometric equation. Finally, we give conditional results on the transcendence of $ρ$ under modular Schanuel and period conjectures, and determine why the associated analytic subgroup fails the rank condition in Waldschmidt's theorem.",
+ "problems": [
+  {
+   "id": "2610.30025-01",
+   "label": "conj:PQ",
+   "attribution": null,
+   "statement": "Let $\\Lambda=\\mathbb Z\\omega_1+\\mathbb Z\\omega_2\\subset\\mathbb C$ be a lattice with $\\tau=\\omega_2/\\omega_1\\in\\mathfrak H$ (upper half-plane). Let $\\zeta_\\Lambda$ be the Weierstrass zeta function of $\\Lambda$ and let $\\eta_1,\\eta_2$ be its quasi-periods, defined by $\\zeta_\\Lambda(z+\\omega_k)=\\zeta_\\Lambda(z)+\\eta_k$. With the normalization used in the source, for $\\Lambda_\\tau=\\mathbb Z+\\mathbb Z\\tau$ one has $\\eta_1=\\frac{\\pi^2}{3}E_2(\\tau)$, where $E_2(\\tau)=1-24\\sum_{n\\ge1}\\sigma_1(n)e^{2\\pi i n\\tau}$. In general, $\\eta_1=\\frac{\\pi^2}{3\\omega_1}E_2(\\tau)$ and $\\eta_2=\\frac{1}{\\omega_1}\\bigl(\\frac{\\pi^2}{3}\\tau E_2(\\tau)-2\\pi i\\bigr)$. (Some normalizations use a factor 2 for the quasi-periods, but this does not affect the statement.)\n\n**Conjecture.** If $[\\eta_1:\\eta_2]\\in\\mathbb P^1(\\mathbb Q)$, i.e. $\\eta_1$ and $\\eta_2$ are linearly dependent over $\\mathbb Q$, then $\\omega_2/\\omega_1\\notin\\overline{\\mathbb Q}$.\n\n**Equivalent form (proved in the source).** Every zero $\\rho\\in\\mathfrak H$ of the quasimodular Eisenstein series $E_2$ is a transcendental number.",
+   "source_tex": "\\label{conj:PQ}\nLet $\\Lambda=\\ZZ\\omega_1+\\ZZ\\omega_2$ be a lattice in $\\CC$. If\n\\[\n [\\eta_1:\\eta_2]\\in\\PP^1(\\QQ),\n\\]\nthen\n\\[\n \\frac{\\omega_2}{\\omega_1}\\notin\\Qbar.\n\\]",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2610.30025-02",
+   "label": "conj:Eterovic-one-point",
+   "attribution": null,
+   "statement": "Let $\\mathfrak H=\\{\\tau\\in\\mathbb C:\\operatorname{Im}\\tau>0\\}$ and let $j:\\mathfrak H\\to\\mathbb C$ be Klein's modular $j$-invariant, $j(\\tau)=q^{-1}+744+196884q+\\cdots$ with $q=e^{2\\pi i\\tau}$. Let $j'=\\frac{dj}{d\\tau}$ and $j''=\\frac{d^2j}{d\\tau^2}$ denote ordinary derivatives with respect to $\\tau$. (Convention caveat: the paper's surrounding text uses $d/d\\tau$; if $j'$ were instead normalized as $\\frac{1}{2\\pi i}\\frac{d}{d\\tau}$, the generated field would differ by the transcendental factor $2\\pi i$, so the statement is read with $d/d\\tau$.) A point $\\tau\\in\\mathfrak H$ is CM if $[\\mathbb Q(\\tau):\\mathbb Q]=2$ (an imaginary quadratic irrationality).\n\nConjecture (one-point case of Eterović's modular Schanuel conjecture). For every non-CM $\\tau\\in\\mathfrak H$,\n\\[\n\\operatorname{trdeg}_{\\mathbb Q}\\,\\mathbb Q\\bigl(\\tau,\\,j(\\tau),\\,j'(\\tau),\\,j''(\\tau)\\bigr)\\ \\ge\\ 3.\n\\]",
+   "source_tex": "\\label{conj:Eterovic-one-point}\nFor every non-CM $\\tau\\in\\HH$,\n\\begin{equation}\\label{eq:Eterovic-one-point}\n \\trdeg_\\QQ\\QQ\\bigl(\\tau,j(\\tau),j'(\\tau),j''(\\tau)\\bigr)\\ge3.\n\\end{equation}",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2610.30025-03",
+   "label": "conj:APQ",
+   "attribution": null,
+   "statement": "Let $\\mathfrak H$ be the upper half-plane, and let $\\tau\\in\\mathfrak H$. Consider the lattice $\\Lambda_\\tau=\\mathbb Z\\omega_1+\\mathbb Z\\omega_2$ with $\\omega_1=1$ and $\\omega_2=\\tau$. Let $\\zeta$ be its Weierstrass zeta function, and define the quasi-periods $\\eta_k$ by $\\zeta(z+\\omega_k)=\\zeta(z)+\\eta_k$. The projective point $[\\eta_1:\\eta_2]\\in\\mathbb P^1(\\mathbb C)$ does not change under homotheties of the lattice. Legendre's relation is $\\eta_1\\omega_2-\\eta_2\\omega_1=2\\pi i$. One also has $\\eta_1=\\tfrac{\\pi^2}{3}E_2(\\tau)$ (with $\\omega_1=1$), where $E_2(\\tau)=1-24\\sum_{n\\ge1}\\sigma_1(n)q^n$ and $q=e^{2\\pi i\\tau}$. Hence, when $E_2(\\tau)\\neq0$, $\\eta_2/\\eta_1=\\tau+\\frac{6}{\\pi i E_2(\\tau)}$. Call $\\tau$ CM if it is imaginary quadratic.\n\n**Conjecture.** If $\\tau\\in\\overline{\\mathbb Q}\\cap\\mathfrak H$ is not imaginary quadratic, then $[\\eta_1:\\eta_2]\\notin\\mathbb P^1(\\overline{\\mathbb Q})$.\n\nEquivalently, by the paper's Proposition, for every algebraic non-CM $\\tau\\in\\mathfrak H$ the number $\\pi E_2(\\tau)$ is transcendental. In particular, this includes $E_2(\\tau)\\neq 0$: if $E_2(\\tau)=0$, then $\\eta_1=0$ and the point $[0:1]$ would be algebraic.\n\nTogether with Masser's theorem for the CM case, the conjecture gives the global statement: for algebraic $\\tau\\in\\mathfrak H$, $\\pi E_2(\\tau)\\in\\overline{\\mathbb Q}$ if and only if $j(\\tau)\\in\\{0,1728\\}$.\n\nNote on conventions: the sign and ordering conventions for $\\omega_k,\\eta_k$ affect only signs and do not change the algebraicity statement.",
+   "source_tex": "\\label{conj:APQ}\nIf $\\tau\\in\\Qbar\\cap\\HH$ is non-CM, then\n\\[\n [\\eta_1:\\eta_2]\\notin\\PP^1(\\Qbar).\n\\]",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2610.30025-04",
+   "label": "conj:corrected-analytic-lattice",
+   "attribution": null,
+   "statement": "Let $\\mathfrak H$ be the upper half-plane. A point $\\tau\\in\\mathfrak H$ is CM if $[\\mathbb Q(\\tau):\\mathbb Q]=2$, i.e. the elliptic curve $\\mathbb C/(\\mathbb Z+\\mathbb Z\\tau)$ has complex multiplication. Let $\\Lambda=\\mathbb Z\\omega_1+\\mathbb Z\\omega_2\\subset\\mathbb C$ be any lattice with $\\omega_2/\\omega_1=\\tau$. Let $\\zeta_\\Lambda$ be the Weierstrass zeta function of $\\Lambda$, and define the quasi-periods $\\eta_i$ by $\\zeta_\\Lambda(z+\\omega_i)=\\zeta_\\Lambda(z)+\\eta_i$, $i=1,2$. These satisfy the Legendre relation $\\omega_1\\eta_2-\\omega_2\\eta_1=2\\pi i$ under the paper's sign/orientation convention. Let $j$ be the Klein modular invariant. Conjecture: for every non-CM $\\tau\\in\\mathfrak H$ and every such lattice $\\Lambda$ (any scaling $\\omega_1\\in\\mathbb C^\\times$),\n$$\\operatorname{trdeg}_{\\mathbb Q}\\,\\mathbb Q\\bigl(\\tau,\\,e^{2\\pi i\\tau},\\,j(\\tau),\\,\\omega_1,\\,\\omega_2,\\,\\eta_1,\\,\\eta_2\\bigr)\\ \\ge\\ 4.$$\n(The paper proposes this as a weakening of the bound $5$ in Diaz's analytic-lattice formulation, which fails for the normalization $\\mathbb Z+\\mathbb Z\\rho$ at a zero $\\rho$ of $E_2$. A consequence: every zero of $E_2$ in $\\mathfrak H$ is transcendental.)",
+   "source_tex": "\\label{conj:corrected-analytic-lattice}\nLet $\\tau\\in\\HH$ be non-CM, and let\n$\\Lambda=\\ZZ\\omega_1+\\ZZ\\omega_2$ be any lattice with\n$\\tau=\\omega_2/\\omega_1$ and quasi-periods $\\eta_1,\\eta_2$. Then\n\\begin{equation}\\label{eq:corrected-analytic-lattice}\n \\trdeg_{\\QQ}\\QQ\\bigl(\n \\tau,e^{2\\pi i\\tau},j(\\tau),\n \\omega_1,\\omega_2,\\eta_1,\\eta_2\n \\bigr)\\ge4.\n\\end{equation}",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Modular & Automorphic Forms"
+}

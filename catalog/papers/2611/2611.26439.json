@@ -1,0 +1,51 @@
+{
+ "arxiv": "2611.26439",
+ "version": "v1",
+ "title": "An operator $b$-positivity conjecture for Jack characters",
+ "authors": [
+  "Jean-Yves Thibon"
+ ],
+ "date": "2026-11-19",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "Goulden and Jackson defined a Jack deformation $a_{μν}^λ(α)$ of the connection coefficients of the symmetric group and conjectured that these were polynomials in $b=α-1$ with nonnegative interger coefficients. This conjecture was extended to the structure constants of (stable) Jack characters by Śniady. We formulate a stronger operator conjecture: the differential operators $Δ_μ(α)$ that multiply by stable Jack characters should have coefficients in ${\\mathbb N}[b]$ in the normally ordered Heisenberg basis $p_ID_J$. We provide numerical evidence, as well as theoretical consequences of the conjecture which can be rigorously proved. Namely, we exhibit two families of $α$-shifted symmetric functions whose associated differential operators are ${\\mathbb N}[b]$ positive simultaneously on the bases $p_ID_J$ and $Δ_μ(α)$. These operators correspond to the Boolean cumulants of the Jack transition measure and to the Cartan generators of the affine Yangian $Y(\\widehat{\\mathfrak gl}_1)$.",
+ "problems": [
+  {
+   "id": "2611.26439-01",
+   "label": "conj:matching-jack",
+   "attribution": "Matching–Jack",
+   "statement": "Let $\\alpha$ be an indeterminate and $b=\\alpha-1$. Let $J_\\lambda^{(\\alpha)}$ be the Jack symmetric functions (integral normalization), $\\langle\\cdot,\\cdot\\rangle_1$ the Hall scalar product ($\\alpha=1$), and for $|\\lambda|=n$ define the diagonal Jack coproduct $\\Gamma_\\alpha(J_\\lambda^{(\\alpha)})=\\frac1{n!}J_\\lambda^{(\\alpha)}\\otimes J_\\lambda^{(\\alpha)}$. Define the product $\\times_\\alpha$ on symmetric functions by $\\langle f\\times_\\alpha g,h\\rangle_1=\\langle f\\otimes g,\\Gamma_\\alpha(h)\\rangle_{1\\otimes 1}$. The Goulden–Jackson deformed connection coefficients $a_{\\mu\\nu}^{\\lambda}(\\alpha)$ are the structure constants of this product on the (suitably normalized) conjugacy-class-type basis indexed by partitions of $n$ (the paper takes them as deformed structure constants of conjugacy classes; the exact normalization is given in Goulden–Jackson 1996 and is NOT fully specified in the excerpt: ambiguity). At $\\alpha=1$ they are the usual connection coefficients of the symmetric group algebra (number of ways to write a fixed permutation of cycle type $\\lambda$ as a product of permutations of types $\\mu$ and $\\nu$, up to the normalization). Conjecture (Matching-Jack): for all partitions $\\lambda,\\mu,\\nu$ of the same size $n$, $a_{\\mu\\nu}^{\\lambda}(1+b)\\in\\mathbb N[b]$, i.e. a polynomial in $b$ with nonnegative integer coefficients. (The stronger original version asks for a family of matchings $\\mathcal M_{\\mu\\nu}^\\lambda$ and a statistic with $a_{\\mu\\nu}^\\lambda(1+b)=\\sum_M b^{\\mathrm{stat}(M)}$.)",
+   "source_tex": "\\label{conj:matching-jack}\nFor partitions $\\lambda,\\mu,\\nu$ of the same size,\n\\[\n a_{\\mu\\nu}^{\\lambda}(1+b)\\in\\NN[b].\n\\]",
+   "self_contained": false,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2611.26439-02",
+   "label": "conj:sniady",
+   "attribution": "Śniady",
+   "statement": "Let $\\alpha$ be a positive real parameter and $b=\\alpha-1$. Let $\\Lambda$ be the ring of symmetric functions. Jack shifted symmetric functions give, for each partition $\\mu$, a normalized stable Jack character $\\widehat p_\\mu=\\mathrm{Ch}_\\mu^{(\\alpha)}$, a function on partitions $\\lambda$ (the normalized Jack character, whose values are the eigenvalues of the operator $\\Delta_\\mu(\\alpha)$ on the modified Jack functions $J'_\\lambda(X)=J^{(\\alpha)}_\\lambda[\\alpha X]$, where $p_n[\\alpha X]=\\alpha p_n(X)$). These characters form a basis of an algebra under the pointwise product, written $\\times_\\alpha$ in the paper. The stable structure constants $d_{\\mu\\nu}^{\\lambda}(\\alpha)$ are defined by\n$$\\widehat p_\\mu\\times_\\alpha\\widehat p_\\nu=\\sum_\\lambda d_{\\mu\\nu}^{\\lambda}(\\alpha)\\,\\widehat p_\\lambda,$$\nwhere $\\lambda,\\mu,\\nu$ are arbitrary partitions, not necessarily of the same size. The normalization of $\\widehat p_\\mu$ is fixed in the paper (equation eq:GJ-series), which is not reproduced in the supplied text. This is an ambiguity in the statement.\n\nConjecture (Śniady): for arbitrary partitions $\\lambda,\\mu,\\nu$, $d_{\\mu\\nu}^{\\lambda}(1+b)\\in\\mathbb N[b]$. In other words, it is a polynomial in $b$ with nonnegative integer coefficients. Polynomiality in $b$ is known (Dołęga–Féray). Positivity of the coefficients is the open part. The equal-size case $|\\lambda|=|\\mu|=|\\nu|$ gives the Goulden–Jackson Matching-Jack conjecture, which is also open.\n\nThe paper also states a stronger operator conjecture. Write $\\Delta_\\mu(1+b)=\\sum_{I,J}c^\\mu_{I,J}(b)\\,p_ID_J$ in normal order, with $D_r=r\\,\\partial/\\partial p_r$, and all $p$ to the left of all $D$. The conjecture says $c^\\mu_{I,J}(b)\\in\\mathbb N[b]$.",
+   "source_tex": "\\label{conj:sniady}\nFor arbitrary partitions $\\lambda,\\mu,\\nu$,\n\\[\n d_{\\mu\\nu}^{\\lambda}(1+b)\\in\\NN[b].\n\\]\nThe equal-size coefficients in \\eqref{eq:GJ-series} are the corresponding\nhomogeneous specialization, with the normalization fixed there.",
+   "self_contained": false,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2611.26439-03",
+   "label": "conj:operator",
+   "attribution": null,
+   "statement": "Setup. Let \\Lambda be the ring of symmetric functions in the power sums p_1,p_2,\\dots, and let D_r = r\\,\\partial/\\partial p_r, so that [D_r,p_s]=r\\delta_{rs} and [p_r,p_s]=[D_r,D_s]=0. For partitions I, J put p_I=\\prod_a p_{i_a} and D_J=\\prod_b D_{j_b}. An operator is in normal order if all multiplications p_r stand to the left of all derivatives D_s; the products p_I D_J form a basis of the Weyl (Heisenberg) algebra.\n\nFor a partition \\mu and a parameter \\alpha, \\Delta_\\mu(\\alpha) is the differential operator on \\Lambda that realizes multiplication by the (stable) Jack character indexed by \\mu (Lassalle/Dołęga–Féray/Śniady). It is defined in the paper's earlier sections and in the reference [ThibonStableJack]. Equivalently, it is the operator that represents the structure constants d_{\\mu\\nu}^{\\lambda}(\\alpha) of the Jack characters. It is computed recursively from the Nazarov–Sklyanin operators A^{(k)} by Newton formulas. The excerpt does not give the exact normalization, so the statement is not fully pinned down by the text alone.\n\nConjecture (operator b-positivity). Put \\alpha=1+b. For every partition \\mu, write\n\\Delta_\\mu(1+b)=\\sum_{I,J} c^{\\mu}_{I,J}(b)\\, p_I D_J\nin normal order. Then c^{\\mu}_{I,J}(b)\\in\\mathbb N[b] for all partitions I, J and \\mu. That is, every coefficient is a polynomial in b with nonnegative integer coefficients.\n\nContext. The conjecture implies the Goulden–Jackson Matching-Jack conjecture (a_{\\mu\\nu}^{\\lambda}(1+b)\\in\\mathbb N[b]) and Śniady's conjecture (d_{\\mu\\nu}^{\\lambda}(1+b)\\in\\mathbb N[b]). Both are open.",
+   "source_tex": "\\label{conj:operator}\nFor every partition $\\mu$, write the stable multiplier in normal order as\n\\begin{equation}\\label{eq:normal-order-Delta}\n \\Delta_\\mu(1+b)=\\sum_{I,J}c_{I,J}^{\\mu}(b)p_ID_J.\n\\end{equation}\nThen\n\\[\n c_{I,J}^{\\mu}(b)\\in\\NN[b]\\qquad\\text{for all }I,J,\\mu.\n\\]",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Symmetric Functions"
+}

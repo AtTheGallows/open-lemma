@@ -1,0 +1,28 @@
+{
+ "arxiv": "2611.26446",
+ "version": "v1",
+ "title": "Degree Lower Bounds for Symmetric Boolean Functions: Breaking the Prime-Gap Barrier",
+ "authors": [
+  "Xiaoming Sun",
+  "Chengu Wang"
+ ],
+ "date": "2026-11-19",
+ "category": "cs.CC",
+ "area": "Computer Science",
+ "abstract": "We prove that every nonconstant symmetric Boolean function on $n$ variables has exact real polynomial degree at least $n-O(n^{1/3}(\\log n)^{2/3})$. This makes progress toward the conjecture of von zur Gathen and Roche that the degree is always at least $n-3$. The original prime-gap argument of von zur Gathen and Roche yields a degree deficit of $O(n^{0.525})$ using the theorem of Baker, Harman, and Pintz, or $O(n^{0.52})$ using an estimate claimed in a recent preprint. Our $\\widetilde{O}(n^{1/3})$ bound on the degree deficit improves upon the $\\widetilde{O}(\\sqrt{n})$ bound obtainable from the prime-gap approach, even assuming the Riemann hypothesis or Legendre's conjecture. Notably, our proof avoids prime-gap estimates entirely. The proof combines vanishing binomial moments with the arithmetic of linear recurrences. A quantitative form of the integer Hankel determinant method in the Pólya--Carlson theorem forces the function's values on a central interval of Hamming weights to satisfy a short rational recurrence. A second determinant argument bounds the number of characteristic roots near $-1$. Through the binomial transform, these roots can then be cancelled by a polynomial test of degree below the deficit. An integer annihilator and contour estimates make the test isolate the first failure of the recurrence, yielding a contradiction with the vanishing-moment conditions. If the recurrence agrees with the function on a sufficiently long interval, arithmetic height bounds instead force a bounded period, which is ruled out by a separate polynomial test. Every numbered result in the paper has been formally verified in Lean~4.",
+ "problems": [
+  {
+   "id": "2611.26446-01",
+   "label": "conj:deficit-at-most-three",
+   "attribution": "von zur Gathen–Roche",
+   "statement": "Let n ≥ 1. A profile is a function F:{0,1,...,n} → {0,1} (equivalently a symmetric Boolean function f on n variables with f(x)=F(|x|)), and F is nonconstant if it takes both values. Let q_F ∈ Q[X] be the unique polynomial of degree at most n interpolating F on the grid {0,...,n}; then deg_R(f) = deg q_F (the exact real multilinear polynomial degree of f). Define the degree deficit δ(F) = n − deg q_F, and Δ(n) = max over nonconstant profiles F of δ(F). Conjecture (von zur Gathen–Roche): for every n ≥ 1, Δ(n) ≤ 3, i.e. every nonconstant symmetric Boolean function on n variables has degree at least n−3. Known: deficit 3 is attained in two families (so 3 is sharp); Δ(n)=0 when n+1 is prime; a computer search verified the bound for all n ≤ 128; the paper proves deg ≥ n − O(n^{1/3}(log n)^{2/3}).",
+   "source_tex": "\\label{conj:deficit-at-most-three}\n  For every $n\\ge1$, $\\Delta(n)\\le3$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Complexity"
+}

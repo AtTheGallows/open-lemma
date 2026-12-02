@@ -1,0 +1,28 @@
+{
+ "arxiv": "2611.01064",
+ "version": "v1",
+ "title": "Maximal input entropy for binary two-deletion and two-insertion channels",
+ "authors": [
+  "Haobo Ma",
+  "Wenlin Zhang"
+ ],
+ "date": "2026-10-31",
+ "category": "cs.IT",
+ "area": "Computer Science",
+ "abstract": "Under uniform transmission, we determine the received binary words that maximize input entropy for two-deletion and two-insertion channels. For two deletions the maximizers are exactly the two alternating words at every positive received length. For two insertions the same conclusion holds from received length five onward; we give all smaller cases and exact maximal values. The proof combines an embedding-count identity organized by runs with strict convexity estimates, and a grouping of two-position deletion masks. For every insertion radius we give the complete positive embedding histogram of an alternating received word. We also determine its three-deletion histogram for every length, and certify all three-deletion maximizers through received length twelve and all three-insertion maximizers through length eighteen by exact integer comparison. These computations give precise three-error conjectures with their small-length exceptions.",
+ "problems": [
+  {
+   "id": "2611.01064-01",
+   "label": "conj:3",
+   "attribution": null,
+   "statement": "For binary words $u,v$, let $e(u,v)$ denote the number of index sets $S$ with $|S|=|v|$ such that $u$ restricted to $S$ equals $v$ (the number of embeddings of $v$ as a subsequence of $u$). Let $A_n=0101\\cdots$ be the alternating binary word of length $n$ starting with 0, and $\\overline{A_n}=1010\\cdots$ its complement.\n\n**$k$-deletion channel with uniform input.** The input $X$ is uniform on $\\{0,1\\}^{n+k}$, and $k$ positions chosen uniformly at random are deleted. For a received word $y\\in\\{0,1\\}^n$, the posterior is $P(X=x\\mid Y=y)=e(x,y)/\\sum_{x'}e(x',y)$, where $\\sum_{x'\\in\\{0,1\\}^{n+k}}e(x',y)=\\binom{n+k}{k}2^k$ does not depend on $y$. Define $H_{D,k}(y)$ as the Shannon entropy of this posterior distribution.\n\n**$k$-insertion channel with uniform input.** The input $X$ is uniform on $\\{0,1\\}^{n-k}$ and $k$ symbols are inserted, so that $P(Y=y\\mid X=x)\\propto e(y,x)$. For $y\\in\\{0,1\\}^n$ ($n\\ge k$), the posterior is $P(X=x\\mid Y=y)=e(y,x)/\\binom{n}{k}$. Define $H_{I,k}(y)$ as its entropy.\n\nIn both cases the normalizer is constant in $y$. Maximizing the entropy is therefore equivalent to minimizing $Q(y)=\\prod_x e^{e}$, where $e$ is $e(x,y)$ (deletion) or $e(y,x)$ (insertion) and the product runs over the words $x$ with $e>0$.\n\n**Conjecture.**\n(a) For every $n\\ge1$, the maximizers of $H_{D,3}$ over $y\\in\\{0,1\\}^n$ are exactly $A_n$ and $\\overline{A_n}$.\n(b) For every $n\\ge7$, the maximizers of $H_{I,3}$ over $y\\in\\{0,1\\}^n$ are exactly $A_n$ and $\\overline{A_n}$.\n\nExact exceptions occur for smaller $n$, e.g. for $n=6$ the maximizers are $011001$ and $100110$.\n\nThe paper proves the case $k=2$. It verifies part (a) for $n\\le12$ and part (b) for $n\\le18$ by exact integer computation.",
+   "source_tex": "\\label{conj:3}\nFor every $n\\ge1$, the only maximizers of $H_{D,3}$ are $A_n$ and $\\overline{A_n}$. For every $n\\ge7$, the only maximizers of $H_{I,3}$ are $A_n$ and $\\overline{A_n}$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Information & Coding Theory"
+}

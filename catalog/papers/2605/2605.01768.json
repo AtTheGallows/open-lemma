@@ -1,0 +1,65 @@
+{
+ "arxiv": "2605.01768",
+ "version": "v2",
+ "title": "Hypergraph extensions of the Alon--Frankl Theorem and rainbow Turán problems",
+ "authors": [
+  "Xiamiao Zhao",
+  "Yuanpei Wang",
+  "Junpeng Zhou"
+ ],
+ "date": "2026-05-03",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "Given a graph $F$, the $r$-expansion $F^{(r)+}$ of $F$ is the $r$-uniform hypergraph obtained from $F$ by inserting $r-2$ new distinct vertices in each edge of $F$. Recently, Alon and Frankl (JCTB, 2024) and Gerbner (JGT, 2023) studied the maximum number of edges in $n$-vertex $F$-free graphs with bounded matching number, respectively. Gerbner, Tompkins and Zhou (EJC, 2025) considered the analogous Turán problems on hypergraphs with bounded matching number. In this paper, we study hypergraph extensions of the Alon--Frankl Theorem. More precisely, we determine the maximum number of hyperedges in an $n$-vertex $r$-uniform hypergraph containing neither a matching $M^r_{s+1}$ nor the expansion $K_{\\ell+1}^{(r)+}$ of the clique $K_{\\ell+1}$ for all small $s<\\frac{\\ell^2-1}{2}$ and all sufficiently large $s$, respectively. This result partly confirms a conjecture proposed by Gerbner, Tompkins and Zhou (EJC, 2025). As a key tool, we determine the rainbow hyper-Turán number for expansions of cliques, which is defined as the maximum sum of size of a sequence of hypergraphs $\\mathcal{H}_1,\\dots,\\mathcal{H}_k$ that contains no rainbow copies of expansions of cliques with given size. It extends the result of Keevash, Saks, Sudakov and Verstra{ë}te (AAM, 2004), which determined the rainbow Turán number of cliques in the graph case. These results shows a correlation between the hyper-Turán problem and the rainbow hyper-Turán number.",
+ "problems": [
+  {
+   "id": "2605.01768-01",
+   "label": "con1",
+   "attribution": null,
+   "statement": "An $r$-uniform hypergraph ($r$-graph) on vertex set $[n]$ is a family $\\mathcal{H}\\subseteq\\binom{[n]}{r}$. A matching of size $s+1$, $M^{r}_{s+1}$ (written $M^{(r)+}_{s+1}$ in the source: the $r$-expansion of the graph matching $M_{s+1}$, which is just $s+1$ pairwise disjoint $r$-sets), is a set of $s+1$ pairwise disjoint hyperedges. Let $\\mathrm{ex}_r(n,M^{r}_{s+1})$ denote the maximum of $|\\mathcal{H}|$ over all $\\mathcal{H}\\subseteq\\binom{[n]}{r}$ that contain no $s+1$ pairwise disjoint members (i.e. matching number $\\nu(\\mathcal{H})\\le s$).\n\nConjecture (Erdős, 1965). For all integers $r\\ge 2$, $s\\ge 1$ and $n\\ge (s+1)r-1$,\n$$\\mathrm{ex}_r(n,M^{r}_{s+1})\\le \\max\\left\\{\\binom{(s+1)r-1}{r},\\ \\binom{n}{r}-\\binom{n-s}{r}\\right\\}.$$\n(The two terms are achieved by $\\binom{[(s+1)r-1]}{r}$ and by all $r$-sets meeting a fixed $s$-set, so the conjecture is equivalent to equality.) Known: $r=2$ (Erdős–Gallai), $r=3$ (Frankl; Łuczak–Mieczkowska for large $n$), $n\\ge (2s+1)r-s$ (Frankl 2013), $n\\le 3(s+1)$ roughly (Kupavskii–Sokolov), and further ranges.",
+   "source_tex": "\\label{con1}\nLet integers $r\\geq2$, $s\\geq1$ and $n\\geq (s+1)r-1$. Then $$\\ex_r(n,M^{(r)+}_{s+1})\\leq \\max\\left\\{ \\binom{(s+1)r-1}{r}, \\binom{n}{r} - \\binom{n-s}{r} \\right\\}.$$",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2605.01768-02",
+   "label": "conj: zhou and Ge",
+   "attribution": null,
+   "statement": "Notation. For a graph $F$ and $r\\ge 2$, the $r$-expansion $F^{(r)+}$ is the $r$-uniform hypergraph obtained from $F$ by enlarging each edge with $r-2$ new vertices, distinct for each edge. $M^{(r)+}_{s+1}$ (written $M^{r+}_{s+1}$ in the source) is the $r$-uniform matching with $s+1$ edges. For a family $\\mathcal F$ of $r$-graphs, $\\mathrm{ex}_r(n,\\mathcal F)$ is the maximum number of edges in an $n$-vertex $r$-graph that contains no member of $\\mathcal F$.\n\nConjecture (Gerbner, Tompkins, Zhou, EJC 2025, as quoted). Let $G$ be a graph with $\\chi(G)=\\ell>r$. Suppose $G$ has an independent set $U$ such that $G_0:=G-U$ has chromatic number $\\ell-1$. Suppose also that $G_0$ has a proper $(\\ell-1)$-colouring with two colour classes spanning $m'(G)$ edges between them. Then for every sufficiently large $s$ (and $n\\to\\infty$),\n$$\\mathrm{ex}_r\\big(n,\\{G^{(r)+},M^{(r)+}_{s+1}\\}\\big)=(m(G')-1)\\binom{n}{r-1}+(s-m'(G)+1)\\binom{\\ell-2}{r-1}\\Big(\\frac{n}{\\ell-2}\\Big)^{r-1}+o(n^{r-1}).$$\n\nAMBIGUITIES. (1) The quantity $m(G')$ is not defined in the quoted text, and neither is the graph $G'$. It probably refers to a covering or decomposition parameter from the original GTZ paper, for example the minimum number of vertices whose removal reduces the chromatic number. (2) $m'(G)$ is not specified as a minimum or maximum over the choices of $U$, of the colouring, and of the pair of colour classes. Presumably it is the minimum. (3) The source contains typos (\"if chromatic number\"; $M^{r+}$ versus $M^{(r)+}$). The exact statement cannot be fixed without the original paper by Gerbner, Tompkins and Zhou.",
+   "source_tex": "\\label{conj: zhou and Ge}\n    For a graph $G$ with $\\chi(G)=\\ell >r$ and assume that there is an independent set $U$ of $G$ such that deleting $U$ from $G$ results in a graph $G_0$ if chromatic number $\\ell-1$, and there are two color classes of $G_0$ such that there are $m'(G)$ edges between them. If $s$ is sufficiently large, then\n    $$\\ex_r(n,\\{G^{(r)+},M_{s+1}^{r+}\\})=(m(G')-1)\\binom{n}{r-1}+(s-m'(G)+1)\\binom{\\ell-2}{r-1}\\left(\\frac{n}{\\ell-2}\\right)^{r-1}+o(n^{r-1}).$$",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2605.01768-04",
+   "label": null,
+   "attribution": null,
+   "statement": "**Definiciones.** Sea $r\\ge 2$. Un $r$-grafo es un hipergrafo $r$-uniforme simple, es decir, un conjunto de subconjuntos de tamaño $r$ de un conjunto de vértices. Dado un grafo $F$, su **$r$-expansión** $F^{(r)+}$ es el $r$-grafo que se obtiene ampliando cada arista $\\{u,v\\}$ de $F$ a una hiperarista $\\{u,v\\}\\cup S_{uv}$, donde los conjuntos $S_{uv}$ tienen tamaño $r-2$, son disjuntos dos a dos y son disjuntos de $V(F)$. En particular, $K_\\ell^{(r)+}$ tiene $\\binom{\\ell}{2}$ hiperaristas.\n\nSean $\\mathcal H_1,\\dots,\\mathcal H_k$ $r$-grafos sobre el mismo conjunto de vértices $[n]$. Una **copia arcoíris** de un $r$-grafo $\\mathcal F$ con aristas $e_1,\\dots,e_m$ es una copia de $\\mathcal F$ en $[n]$ junto con una aplicación inyectiva $\\phi:[m]\\to[k]$ tal que $e_j\\in\\mathcal H_{\\phi(j)}$ para todo $j$; es decir, aristas distintas proceden de hipergrafos distintos. El **número de Turán arcoíris (de suma)** es\n$$\\mathrm{ex}^{\\sum}_r(n,k,\\mathcal F)=\\max\\Big\\{\\textstyle\\sum_{i=1}^k e(\\mathcal H_i)\\;:\\;\\mathcal H_1,\\dots,\\mathcal H_k \\text{ en } [n] \\text{ sin copia arcoíris de } \\mathcal F\\Big\\}.$$\nSe permite que los $\\mathcal H_i$ coincidan o sean vacíos. $t_r(n,\\ell-1)$ denota el número de hiperaristas del $r$-grafo completo $(\\ell-1)$-partito equilibrado de $n$ vértices: los $r$-subconjuntos de $[n]$ que cortan cada parte, de tamaños casi iguales, en a lo sumo un vértice.\n\n**Conjetura (Zhao–Wang–Zhou, 2026).** Para enteros $\\ell\\ge r\\ge 3$ existe una constante $k_1=k_1(r,\\ell)\\ge\\frac{\\ell^2-1}{2}$ tal que, para $n$ suficientemente grande:\n- si $k<k_1$, entonces $\\mathrm{ex}^{\\sum}_r(n,k,K_\\ell^{(r)+})=\\min\\{k,\\binom{\\ell}{2}-1\\}\\binom{n}{r}$;\n- si $k\\ge k_1$, entonces $\\mathrm{ex}^{\\sum}_r(n,k,K_\\ell^{(r)+})=k\\cdot t_r(n,\\ell-1)$.\n\n**Observaciones.** Las cotas inferiores proceden de dos construcciones: tomar $\\min\\{k,\\binom{\\ell}{2}-1\\}$ copias completas y dejar las demás vacías, o tomar todas las $\\mathcal H_i$ iguales al $r$-grafo de Turán $(\\ell-1)$-partito. La conjetura afirma, por tanto, que el óptimo es el máximo de estas dos construcciones. Como $t_r(n,\\ell-1)\\sim\\frac{(\\ell-1)_r}{(\\ell-1)^r}\\binom{n}{r}$, el umbral $k_1$ queda esencialmente forzado por el punto de cruce. Según el artículo, el valor ya se conoce para $k<\\frac{\\ell^2-1}{2}$ y para $k\\ge k_0(r,\\ell)$ suficientemente grande; lo abierto es el rango intermedio $[\\frac{\\ell^2-1}{2},k_0)$. Ambigüedad menor: el texto no fija explícitamente si \"$n$ suficientemente grande\" depende de $k$; lo natural es que sí.",
+   "source_tex": "For integers $\\ell\\geq r\\geq 3$, there is a constant $k_1=k_1(r,\\ell)\\geq \\frac{\\ell^2-1}{2}$ such that for sufficiently large $n$, we have when $k<k_1$,\n    $$\\ex^{\\sum}_r(n,k,K_\\ell^{(r)+})= \\min\\left\\{k,\\left(\\binom{\\ell}{2}-1\\right)\\right\\}\\binom{n}{r},$$\n    and when $k\\geq k_1$,\n    $$\\ex^{\\sum}_r(n,k,K_\\ell^{(r)+})=k\\cdot t_r(n,\\ell-1).$$",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2605.01768-05",
+   "label": null,
+   "attribution": null,
+   "statement": "Definitions. An $r$-graph is an $r$-uniform hypergraph. For a graph $F$, its $r$-expansion $F^{(r)+}$ is the $r$-graph obtained from $F$ by adding $r-2$ new vertices to each edge, with the new vertices distinct for different edges. $M^{(r)+}_{s+1}$ is the expansion of a matching with $s+1$ edges, i.e. $s+1$ pairwise disjoint hyperedges ($r$-uniform matching of size $s+1$). For a family $\\mathcal F$, $\\mathrm{ex}_r(n,\\mathcal F)$ is the maximum number of hyperedges in an $n$-vertex $r$-graph containing no member of $\\mathcal F$ as a (not necessarily induced) subhypergraph. $t_m(n,p)$ is the number of hyperedges of the complete balanced $p$-partite $m$-graph on $n$ vertices (each hyperedge meets $m$ distinct parts).\n\nConjecture (Zhao–Wang–Zhou, 2026). For integers $\\ell\\ge r\\ge 3$ there is a constant $s_1=s_1(r,\\ell)\\ge \\ell^2/2$ such that for all sufficiently large $n$:\n(i) if $\\binom{\\ell}{2}\\le s<s_1$, then $\\mathrm{ex}_r(n,\\{K_{\\ell+1}^{(r)+},M_{s+1}^{(r)+}\\})=\\binom{\\ell}{2}\\binom{n-\\binom{\\ell}{2}}{r-1}$ (extremal example: fix a set $S$ of $\\binom{\\ell}{2}$ vertices and take all $r$-sets meeting $S$ in exactly one vertex);\n(ii) if $s\\ge s_1$, then $\\mathrm{ex}_r(n,\\{K_{\\ell+1}^{(r)+},M_{s+1}^{(r)+}\\})=s\\cdot t_r(n,\\ell-1)$ as written in the source.\n\nAmbiguity / probable typo: as written, (ii) uses $t_r(n,\\ell-1)=\\Theta(n^r)$, which is impossible since any $r$-graph with matching number $\\le s$ has $O(n^{r-1})$ edges. The intended quantity is almost surely an $(r-1)$-uniform Turán number (the paper's proofs use $s\\cdot t_{r-1}(n,\\ell-1)$, from $s$ vertices each with a link that is a complete $(\\ell-1)$-partite $(r-1)$-graph, though an index shift such as $t_{r-1}(n,\\ell)$ for $K_{\\ell+1}$ may be intended, and $n$ vs. $n-s$ is also unclear). The paper also mixes the thresholds $(\\ell^2-1)/2$ and $\\ell^2/2$ and the indices $K_\\ell$ vs. $K_{\\ell+1}$ between the rainbow and Turán versions. The exact intended statement cannot be fixed from the text alone.",
+   "source_tex": "For integers $\\ell\\geq r\\geq 3$, there is a constant $s_1=s_1(r,\\ell)\\geq \\frac{\\ell^2}{2}$ such that for sufficiently large $n$, we have when $\\binom{\\ell}{2}\\le s<s_1$,\n    $$\\ex_r(n,\\{K_{\\ell+1}^{(r)+},M_{s+1}^{(r)+}\\})=\\binom{\\ell}{2}\\cdot \\binom{n-\\binom{\\ell}{2}}{r-1},$$\n    and when $s\\geq s_1$,\n    $$\\ex_r(n,\\{K_{\\ell+1}^{(r)+},M_{s+1}^{(r)+}\\})=s\\cdot t_r(n,\\ell-1).$$",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Hypergraphs & Set Systems"
+}

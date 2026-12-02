@@ -1,0 +1,28 @@
+{
+ "arxiv": "2605.01410",
+ "version": "v1",
+ "title": "Facial diagrams and cycle double cover",
+ "authors": [
+  "Babak Ghanbari",
+  "Robert Šámal"
+ ],
+ "date": "2026-05-02",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "We approach the cycle double cover conjecture by looking for a circular 2-cell embedding of cubic graphs on an arbitrary surface. It is easy to see that if such an embedding exists, we can get to it from an arbitrary starting 2-cell embedding by repeating ``twists of an edge''. We study this twisting operation in detail and deduce bounds on the number of singular edges (edges where a face meets itself).",
+ "problems": [
+  {
+   "id": "2605.01410-01",
+   "label": "rnd-emb-conj",
+   "attribution": null,
+   "statement": "Let $G$ be a bridgeless cubic graph with $m=|E(G)|$ edges; whether loops or multiple edges are allowed is not specified in the excerpt. A 2-cell embedding of $G$ on some closed surface, orientable or not, is encoded by a pair $(\\pi,\\lambda)$. Here $\\pi$ is a rotation system: for each vertex, one of its 2 cyclic orders of the incident half-edges. $\\lambda\\colon E(G)\\to\\{+1,-1\\}$ is an edge signature. The facial walks (faces) are obtained with the standard face-tracing procedure for signed rotation systems. A *random embedding* takes $\\pi$ uniform over all $2^{|V|}$ rotation systems and $\\lambda$ uniform over all $2^{m}$ signatures, chosen independently. Under this model, every pair $(\\pi,\\lambda)$ has probability $2^{-|V|-m}$, even though different pairs can give the same embedding up to switching equivalence.\n\nAn edge $e$ is *singular* if both sides of $e$ lie on the same face, so the same facial walk traverses $e$ twice. Otherwise $e$ is *regular*. Singular edges are split into *good* and *bad*: the good ones are those whose link gets sign $-$ in the paper's facial diagram, and the bad ones get sign $+$. Presumably the sign is set by the relative direction of the two traversals of $e$ by its face. The excerpt does not give this definition explicitly, so it must be taken from the paper.\n\n**Conjecture.** For every bridgeless cubic graph $G$, in a random embedding:\n(1) $\\mathbb{E}[\\#\\text{bad singular edges}]=m/3$;\n(2) $\\mathbb{E}[\\#\\text{good singular edges}]=m/3$;\n(3) $\\mathbb{E}[\\#\\text{regular edges}]=m/3$.\n\nThe three counts always add up to $m$, so any two of the claims imply the third.\n\nAmbiguity: the text says that experiments \"indicate\" these values. It does not say whether the equality is meant to be exact for every $G$ or only approximate or asymptotic. The literal reading is exact equality for every bridgeless cubic $G$.",
+   "source_tex": "\\label{rnd-emb-conj}\nIn a random embedding of a bridgeless cubic graph $G$,\n    \\begin{enumerate}\n        \\item The expected number of bad singular edges is $\\frac{m}{3}$.\n        \\item The expected number of good singular edges is $\\frac{m}{3}$.\n        \\item The expected number of regular edges is $\\frac{m}{3}$.\n    \\end{enumerate}",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Polytopes & Discrete Geometry"
+}

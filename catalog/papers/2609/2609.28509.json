@@ -1,0 +1,51 @@
+{
+ "arxiv": "2609.28509",
+ "version": "v1",
+ "title": "Rank-two Nahm sums, modularity obstructions, and the McKay--Thompson series $T_{31A}$",
+ "authors": [
+  "Cetin Hakimoglu-Brown"
+ ],
+ "date": "2026-09-20",
+ "category": "math.NT",
+ "area": "Number Theory",
+ "abstract": "We conjecture a positive four-shift identity for rank-two Nahm sums with denominator steps $(1,31)$, giving a mixed-base realization of the Monster McKay--Thompson series $T_{31A}$ through the classical Rogers--Ramanujan function $U(1,31)$. A theta dissection directly derives the modular target. For the underlying quadratic exponent $3r^2+31rs+93s^2$, we prove nonmodularity of every individual sum with rational linear terms and normalization, together with an exclusion from finite Fricke systems with meromorphic finite-width expansions at infinity. Exact agreement through $q^{2000}$ and six vanishing radial corrections support the proposed combination; a five-term dilogarithm certificate and an exact amplitude calculation prove its leading asymptotic behavior. We further propose a three-component Fricke law for a dual combination, with an explicit icosahedral matrix involving fifth-root constants, and a quadratic identity linking its components to $T_{31A}$. The dual translation law and matrix algebra are proved; its Fricke transformation and moonshine identity remain conjectural, supported respectively by numerical evaluations and exact finite coefficient checks.",
+ "problems": [
+  {
+   "id": "2609.28509-01",
+   "label": "conj:main",
+   "attribution": null,
+   "statement": "Let $|q|<1$, $(a;q)_n=\\prod_{j=0}^{n-1}(1-aq^j)$. For $a,b\\in\\mathbb Q$ define the mixed-base rank-two Nahm sum\n$$F_{a,b}(q)=\\sum_{r,s\\ge 0}\\frac{q^{3r^2+31rs+93s^2+ar+bs}}{(q;q)_r\\,(q^{31};q^{31})_s}.$$\nLet $G(q)=\\sum_{n\\ge0}\\frac{q^{n^2}}{(q;q)_n}$ and $H(q)=\\sum_{n\\ge0}\\frac{q^{n^2+n}}{(q;q)_n}$ be the Rogers–Ramanujan functions, and\n$$U(1,31)=H(q)G(q^{31})-q^{6}G(q)H(q^{31}).$$\nSet $S_{31}(q)=F_{0,0}(q)+q^2F_{3,31}(q)-q^{22}F_{16,93}(q)$ (the paper proves this equals the positive combination $F_{0,0}+q^2F_{5,31}+q^8F_{9,62}+q^9F_{11,62}$).\nConjecture: $S_{31}(q)=U(1,31)$ as formal power series in $q$ (equivalently, as analytic functions on $|q|<1$). Since the paper proves $T_{31A}(\\tau)=q^{-1}U(1,31)^3$ with $q=e^{2\\pi i\\tau}$, the conjecture is equivalent to $q^{-1}S_{31}(q)^3=T_{31A}(\\tau)$ (cube-root branch fixed by $S_{31}=1+O(q^2)$).",
+   "source_tex": "\\label{conj:main}\nFor $|q|<1$,\n\\begin{equation}\\label{eq:mainconjecture}\n \\Ssum(q)=U(1,31).\n\\end{equation}",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2609.28509-02",
+   "label": "conj:dual-fricke",
+   "attribution": "Fricke symmetry of the dual",
+   "statement": "Let $\\tau\\in\\mathbb H$, $q=e^{2\\pi i\\tau}$, and $q^c:=e^{2\\pi i c\\tau}$ for $c\\in\\mathbb Q$. Let $(x;q)_n=\\prod_{k=0}^{n-1}(1-xq^k)$. For $\\alpha,\\beta\\in\\mathbb Q$ define the rank-two (mixed-base) Nahm sum\n$$F^{\\vee}_{\\alpha,\\beta}(q)=\\sum_{r,s\\ge0}\\frac{q^{(3r^2-31rs+93s^2)/5+\\alpha r+\\beta s}}{(q;q)_r\\,(q^{31};q^{31})_s},$$\nwhose quadratic form is positive definite (discriminant $31^2-4\\cdot3\\cdot93=-155<0$), so the series converges locally uniformly on $\\mathbb H$. Set\n$$S^*(\\tau)=q^{-1}F^{\\vee}_{0,0}(q)+q^{12/5}F^{\\vee}_{-13/5,\\,93/5}(q)-q^{2/5}F^{\\vee}_{3/5,\\,62/5}(q).$$\nAll exponents of $q$ occurring in $S^*$ lie in $\\{0,2/5,3/5\\}+\\mathbb Z$ (with $u=r+4s$, five times the full exponents in the three summands are $\\equiv 3u^2,3(u+2)^2,3(u+3)^2 \\pmod 5$). Hence there is a unique decomposition $S^*=S_0+S_2+S_3$ with $S_j\\in q^{j/5}\\mathbb Z((q))$, where $S_j$ collects all terms with exponents in $j/5+\\mathbb Z$. (Reported initial terms: $S_0=q^{-1}+1+q+3q^2+4q^3+\\dots$, $S_2=2q^{7/5}+4q^{12/5}+\\dots$, $S_3=2q^{-2/5}+2q^{3/5}+\\dots$.)\n\nConjecture. For every $\\tau\\in\\mathbb H$,\n$$\\begin{pmatrix}S_0(-1/(31\\tau))\\\\S_2(-1/(31\\tau))\\\\S_3(-1/(31\\tau))\\end{pmatrix}=\\frac1{\\sqrt5}\\begin{pmatrix}1&1&1\\\\2&2\\cos(2\\pi/5)&2\\cos(4\\pi/5)\\\\2&2\\cos(4\\pi/5)&2\\cos(2\\pi/5)\\end{pmatrix}\\begin{pmatrix}S_0(\\tau)\\\\S_2(\\tau)\\\\S_3(\\tau)\\end{pmatrix}$$\n(a weight-zero law, no factor of $\\tau$). Equivalently: $S_0(W_{31}\\tau)=S^*(\\tau)/\\sqrt5$, $S^*(W_{31}\\tau)=\\sqrt5\\,S_0(\\tau)$, and $(S_2-S_3)(W_{31}\\tau)=(S_2-S_3)(\\tau)$, where $W_{31}\\tau=-1/(31\\tau)$.",
+   "source_tex": "\\label{conj:dual-fricke}\nFor every $\\tau\\in\\HH$,\n\\begin{equation}\\label{eq:dual-fricke}\n \\begin{pmatrix}\n S_0\\!\\left(-\\dfrac1{31\\tau}\\right)\\\\[3pt]\n S_2\\!\\left(-\\dfrac1{31\\tau}\\right)\\\\[3pt]\n S_3\\!\\left(-\\dfrac1{31\\tau}\\right)\n \\end{pmatrix}\n =\\underbrace{\\frac1{\\sqrt5}\n \\begin{pmatrix}\n 1&1&1\\\\\n 2&2\\cos(2\\pi/5)&2\\cos(4\\pi/5)\\\\\n 2&2\\cos(4\\pi/5)&2\\cos(2\\pi/5)\n \\end{pmatrix}}_{\\displaystyle\\mathbf M_{31}}\n \\begin{pmatrix}S_0(\\tau)\\\\S_2(\\tau)\\\\S_3(\\tau)\\end{pmatrix}.\n\\end{equation}",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2609.28509-03",
+   "label": "conj:dual-quadratic",
+   "attribution": "Quadratic moonshine identity",
+   "statement": "Let $q=e^{2\\pi i\\tau}$, $\\tau\\in\\mathbb H$. Let $T_{31A}$ be the normalized Monster McKay--Thompson series for class 31A, i.e. the normalized Hauptmodul of $\\Gamma_0(31)^+$, $T_{31A}(\\tau)=q^{-1}+0+O(q)$. The paper writes it as $T_{31A}=q^{-1}U(1,31)^3$, with $U(1,31)$ a classical Rogers--Ramanujan-type function that the excerpt does not define further. Let $S_0,S_2,S_3$ be the three components of a \"dual\" rank-two Nahm-sum combination $V=(S_0,S_2,S_3)^T$. They are defined by the paper's equation (dual-splitting), which is NOT reproduced in the available text. The components are $q$-series, apparently with exponents in $\\tfrac15\\mathbb Z$ shifted by residue class, since $V(\\tau+1)=\\mathrm{diag}(1,\\zeta_5^2,\\zeta_5^3)V(\\tau)$. They come from Nahm sums with quadratic form related to $3r^2+31rs+93s^2$ and denominator steps $(1,31)$. Conjecture: as formal $q$-series (equivalently, as holomorphic functions on $\\mathbb H$), $$S_0(\\tau)^2+S_2(\\tau)S_3(\\tau)+4=\\bigl(T_{31A}(\\tau)+1\\bigr)^2.$$ Ambiguity: without the exact definition of $S_0,S_2,S_3$ (Nahm matrix, linear terms, normalizing powers of $q$, and the splitting into residue classes), the statement cannot be pinned down from the excerpt. The paper reports exact verification through $q^{519}$.",
+   "source_tex": "\\label{conj:dual-quadratic}\nFor the dual components \\eqref{eq:dual-splitting},\n\\begin{equation}\\label{eq:dual-quadratic}\n S_0(\\tau)^2+S_2(\\tau)S_3(\\tau)+4\n   =\\bigl(T_{31A}(\\tau)+1\\bigr)^2.\n\\end{equation}",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Modular & Automorphic Forms"
+}

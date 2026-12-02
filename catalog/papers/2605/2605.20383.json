@@ -1,0 +1,28 @@
+{
+ "arxiv": "2605.20383",
+ "version": "v1",
+ "title": "Dual Affine Robinson-Schensted Correspondence",
+ "authors": [
+  "Daoji Huang",
+  "Sylvester W. Zhang"
+ ],
+ "date": "2026-05-19",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "We introduce the dual affine Robinson-Schensted correspondence that gives a bijection between the extended affine symmetric group and tuples $(\\bar{P},\\bar{Q},λ,N)$, where $\\bar{P}$ and $\\bar{Q}$ are tabloids, $λ$ is a partition, and $N$ is an integer, subject to compatibility conditions. The construction generalizes Fomin's growth diagrams and Viennot's shadow lines for the classical Robinson-Schensted correspondence on the symmetric group, and is dual to the affine matrix ball construction as well as Shi's correspondence, in the sense that the $P$-tabloids are the same, and the $Q$-tabloids are related by affine evacuation. As a consequence, our construction also parametrizes Kazhdan-Lusztig cells in affine type $A$. We conjecture that the growth diagrams we construct admit a natural geometric realization in terms of relative positions of affine flags, similar to the interpretation given by Steinberg and van Leeuwen in the classical case.",
+ "problems": [
+  {
+   "id": "2605.20383-01",
+   "label": "conj:main-geometry",
+   "attribution": null,
+   "statement": "Let $\\mathcal{O}=\\mathbb{C}[[t^{-1}]]$ and $\\mathcal{K}=\\mathbb{C}((t^{-1}))$; for $0\\neq f=\\sum_{i\\ge N}a_it^{-i}$, $\\operatorname{ord}(f)$ is the least $i$ with $a_i\\neq0$. Let $e_1,\\dots,e_n$ be the standard $\\mathcal{K}$-basis of $\\mathcal{K}^n$, and set $e_{j+nc}:=t^ce_j$ for $c\\in\\mathbb{Z}$. Standard lattices: $E_j=\\mathcal{O}\\langle e_j,e_{j-1},\\dots,e_{j-n+1}\\rangle=\\mathrm{fSpan}_{\\mathbb{C}}\\langle e_k\\rangle_{k\\le j}$. The affine flag variety $Fl_n$ consists of chains of $\\mathcal{O}$-lattices $(L_i)_{i\\in\\mathbb{Z}}$, $L_i\\subset L_{i+1}$, with $L_{i+n}=tL_i$ and $\\dim_{\\mathbb{C}}L_i/L_{i-1}=1$. $GL_n(\\mathcal{K})$ acts on $Fl_n$ and the orbits of the diagonal action on $Fl_n\\times Fl_n$ are indexed by the extended affine symmetric group $\\tilde S_n$ (bijections $w:\\mathbb{Z}\\to\\mathbb{Z}$ with $w(j+n)=w(j)+n$): the orbit $O_w$ contains $(E,wE)$, where $wE$ is the chain $(E_{w(j)})_{j\\in\\mathbb{Z}}$. The relative position $w(F,F')$ is the $w$ with $(F,F')\\in O_w$. For $F\\in Fl_n$, let $\\mathfrak{n}_F=\\{\\eta\\in\\mathfrak{gl}_n(\\mathcal{K}):\\eta(F_i)\\subseteq F_{i-1}\\ \\forall i\\}$. For $\\eta\\in\\mathfrak{n}_F\\cap\\mathfrak{n}_{F'}$, $\\eta$ induces a nilpotent operator on the finite-dimensional space $V_{ij}=F_i/(F_i\\cap F'_j)$ for all $i,j\\in\\mathbb{Z}$.\n\nConjecture (Huang–Zhang). Let $(F,F')\\in Fl_n\\times Fl_n$ with $w=w(F,F')$. There is an open set $\\mathcal{N}\\subseteq\\mathfrak{n}_F\\cap\\mathfrak{n}_{F'}$ such that for every $\\eta\\in\\mathcal{N}$ and all $i,j\\in\\mathbb{Z}$, the Jordan type of $\\eta|_{V_{ij}}$ is the partition $\\Gamma_w(i,j)$, i.e. the partition at position $(i,j)$ of the (dual affine Robinson–Schensted) growth diagram of $w$ constructed in the paper.\n\nNotes on ambiguity / missing information: (1) The growth diagram $\\Gamma_w$ (the local rules of the dual affine RS construction, generalizing Fomin's growth diagrams and Viennot's shadow lines) is defined in the body of the paper and is NOT reproduced in the given text, so the statement is not self-contained. (2) \"Open set\" must mean a nonempty (hence dense) open set in a suitable (Zariski / pro-algebraic) topology on $\\mathfrak{n}_F\\cap\\mathfrak{n}_{F'}$; otherwise the statement is trivial with $\\mathcal{N}=\\emptyset$. Equivalently: the generic Jordan type of $\\eta|_{V_{ij}}$ equals $\\Gamma_w(i,j)$, simultaneously for all $(i,j)$. (3) By $GL_n(\\mathcal{K})$-equivariance one may take $F=E$, $F'=wE$. The indexing convention for $(i,j)$ in $\\Gamma_w$ must match the paper's.",
+   "source_tex": "\\label{conj:main-geometry}\n\tSuppose $(F,F')\\in Fl_n\\times Fl_n$, and let $V_{ij} = F_i/(F_i\\cap F_j')$ and $w=w(F,F')$, the relative position of $F$ and $F'$. There is an open set $\\mathcal{N}$ of $\\mathfrak{n}_{F}\\cap \\mathfrak{n}_{F'}$ such that for any $\\eta\\in \\mathcal{N}$, the Jordan type $\\operatorname{JCF}(\\eta|_{V_{ij}})$ is $\\Gamma_w(i,j)$, the partition at position $(i,j)$ in the growth diagram of $w$.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Algebraic Combinatorics"
+}

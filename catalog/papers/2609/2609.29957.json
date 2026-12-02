@@ -1,0 +1,28 @@
+{
+ "arxiv": "2609.29957",
+ "version": "v1",
+ "title": "Theta operators at $t=1$, Macdonald cumulants, and LLT positivity",
+ "authors": [
+  "Jim Haglund",
+  "Vasu Tewari"
+ ],
+ "date": "2026-09-24",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "We study the Theta operators of D'Adderio-Iraci-Vanden Wyngaerd at $t=1$ and show that the power-sum-indexed operators $Θ_{\\mathsf p_k}|_{t=1}$ agree with a commuting family of derivations when restricted to symmetric functions of positive degree. Writing $\\widetilde{h}_a$ for the modified Macdonald function indexed by the single row $(a)$ we establish that $Θ_{\\mathsf p_μ}\\widetilde{h}_a|_{t=1}$ is, up to a normalization, the single-row Macdonald cumulant of Dolęga. We use these results to show that $Θ_{\\mathsf p_μ}\\widetilde{h}_a|_{t=1}$ and $Θ_{\\mathsf e_λ}\\widetilde{h}_a|_{t=1}$ are both sums of vertical-strip LLT polynomials indexed by certain plane trees. The former further shows that single-row Macdonald cumulants are LLT-positive, thereby yielding a stronger form of the higher-order Macdonald positivity conjecture of Dolęga when all shapes are single rows.",
+ "problems": [
+  {
+   "id": "2609.29957-01",
+   "label": "conj:dolega",
+   "attribution": null,
+   "statement": "Let $\\Lambda$ be the ring of symmetric functions over $\\mathbb{Q}(q,t)$ and $\\widetilde H_\\mu(X;q,t)$ the modified Macdonald polynomials (Haglund's convention, e.g. $\\widetilde H_\\mu=\\sum_\\lambda \\widetilde K_{\\lambda\\mu}(q,t)s_\\lambda$, with $\\widetilde H_{(n)}$ corresponding to a single row). For partitions $\\lambda,\\mu$ let $\\lambda\\oplus\\mu$ be the partition with parts $(\\lambda\\oplus\\mu)_i=\\lambda_i+\\mu_i$ (row-wise sum of Young diagrams). For partitions $\\lambda^1,\\dots,\\lambda^r$, Dołęga's Macdonald cumulant is\n$$\\kappa(\\lambda^1,\\dots,\\lambda^r)=\\frac{1}{(q-1)^{r-1}}\\sum_{\\pi\\in\\Pi_r}(-1)^{|\\pi|-1}(|\\pi|-1)!\\prod_{B\\in\\pi}\\widetilde H_{\\bigoplus_{i\\in B}\\lambda^i},$$\nwhere $\\Pi_r$ is the set of set partitions of $\\{1,\\dots,r\\}$ (cumulant with respect to $\\oplus$). Dołęga proved (strong factorization property) that the alternating sum is divisible by $(q-1)^{r-1}$, and that the Schur coefficients of $\\kappa$ (the multivariate $q,t$-Kostka polynomials) lie in $\\mathbb{Z}[q,t]$.\n\nConjecture (Dołęga 2017, Conj. 1.6; Dołęga, Conj. 1.2): for all $r\\ge1$ and all partitions $\\lambda^1,\\dots,\\lambda^r$, $\\kappa(\\lambda^1,\\dots,\\lambda^r)$ is Schur positive, i.e. all its Schur coefficients lie in $\\mathbb{Z}_{\\ge0}[q,t]$.\n\nNote on ambiguity: the excerpt does not reproduce the definition of $\\kappa$. The definition above is the one recalled from Dołęga's paper. The exact normalization must be checked against the original source: whether one divides by $(q-1)^{r-1}$ or by $(1-q)^{r-1}$, i.e. whether there is a global sign $(-1)^{r-1}$, and whether $\\oplus$ is the row-wise sum. For $r=1$ the statement is Haiman's theorem (Macdonald positivity). The paper proves an LLT-positive strengthening when all $\\lambda^i$ are single rows.",
+   "source_tex": "{Dol17}, \\cite[Conj.~1.2]{DolG}}]\\label{conj:dolega}\nFor all partitions $\\lambda^1,\\dots,\\lambda^r$, the Macdonald cumulant\n$\\kappa(\\lambda^1,\\dots,\\lambda^r)$ is Schur positive, i.e. its Schur\ncoefficients lie in $\\mathbb Z_{\\ge0}[q,t]$.",
+   "self_contained": false,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Symmetric Functions"
+}

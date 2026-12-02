@@ -1,0 +1,112 @@
+{
+ "arxiv": "2610.10665",
+ "version": "v2",
+ "title": "On Densities in the Erdős-Falconer Distance Problems over the Integers",
+ "authors": [
+  "Eyvindur Ari Palsson",
+  "Jian-An Wang"
+ ],
+ "date": "2026-10-07",
+ "category": "math.MG",
+ "area": "Geometry & Topology",
+ "abstract": "Motivated by the classical Erdős and Falconer distance problems and Magyar's work on distance sets in $\\mathbb Z^d$, we study discrete analogues of the Erdős-Falconer unpinned and pinned distance problems over the integers. We ask how the discrete Hausdorff dimension of a set $A\\subseteq\\mathbb Z^d$ influences the size of its squared-distance sets, measured by generalized upper natural density and upper discrete mass dimension. We propose conjectures for both problems and prove the unpinned conjecture in dimensions $d=1,2,3$ and the pinned conjecture in dimensions $d=1,2$. For the unpinned problem in higher dimensions, we obtain explicit lower bounds for the dimensions of distance sets using elementary integer sphere counting, results on the Erdős distinct distances problem, and $\\ell^p$-improving inequalities for discrete spherical averages. For the pinned problem, we obtain lower bounds for the dimensions of distance sets for some or every pin. We also establish more general results involving upper discrete mass dimension, upper discrete Banach dimension, and affine dimension, including bounds on the affine dimension of the exceptional set of pins. We construct examples showing that both conjectures are sharp in low dimensions. Further examples demonstrate how the distinctions among discrete Hausdorff dimension, upper discrete mass dimension, and upper discrete Banach dimension lead to different phenomena in the unpinned and pinned distance problems, including limitations on the nontrivial upper bounds these dimensions can provide for the dimensions of distance sets.",
+ "problems": [
+  {
+   "id": "2610.10665-01",
+   "label": null,
+   "attribution": "Erdős",
+   "statement": "Let $d\\ge 2$. For a finite set $A\\subseteq\\mathbb R^d$ with $|A|=n$, define $\\Delta^2(A)=\\{\\|x-y\\|^2 : x,y\\in A\\}$, where $\\|x-y\\|^2=\\sum_{i=1}^d (x_i-y_i)^2$. (Including $0$ changes the count by at most 1, and counting squared distances is the same as counting distances.) Conjecture (Erdős): there is a constant $C_d>0$, depending only on $d$, such that for every such $A$ with $n\\ge 2$,\n$$|\\Delta^2(A)|\\ \\ge\\ C_d\\cdot\\begin{cases} n/\\sqrt{\\log n}, & d=2,\\\\ n^{2/d}, & d\\ge 3.\\end{cases}$$\nThe bounds would be sharp: they are attained, up to constants, by sections of the integer lattice $\\mathbb Z^d$. Known results: Guth–Katz prove $\\gtrsim n/\\log n$ for $d=2$; Tidor–Yu–Zakharov prove $\\gtrapprox n^{2/3}$ (up to subpolynomial factors) for $d=3$; Solymosi–Vu give near-optimal exponents for $d\\ge 4$. The conjecture in exactly this form is still open in every dimension.",
+   "source_tex": "Let $d\\geq2$ and $A\\subseteq\\R^d$ with $|A|=n$. Then\n$$\n\\left|\\Delta^2(A)\\right|\\gtrsim\n\\left\\{\n\\begin{array}{ll}\n    \\frac{n}{\\sqrt{\\log{n}}}&\\text{if }d=2  \\vspace{0.1cm}\\\\\n    n^{\\frac{2}{d}}&\\text{if }d\\geq3\n\\end{array}\n\\right.\n$$",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2610.10665-02",
+   "label": null,
+   "attribution": "Falconer",
+   "statement": "Let $d\\ge 2$ and let $A\\subseteq\\mathbb{R}^d$ be compact. Define the distance set $\\Delta^1(A)=\\{|x-y| : x,y\\in A\\}\\subseteq[0,\\infty)$, where $|\\cdot|$ is the Euclidean norm. Conjecture (Falconer, 1985): if $\\dim_{\\mathcal H}(A)>d/2$ (Hausdorff dimension), then $\\mathcal L_1(\\Delta^1(A))>0$, where $\\mathcal L_1$ is one-dimensional Lebesgue measure. The best known thresholds are $5/4$ for $d=2$ and $d/2+1/4-1/(8d+4)$ for $d\\ge3$.",
+   "source_tex": "Let $d\\geq2$, and let $A$ be a compact subset of $\\R^d$. Then\n    $$\n    \\dim_{\\mathcal{H}}(A)>\\frac{d}{2}\\Longrightarrow\\mathcal{L}_1\\left(\\Delta^1(A)\\right)>0\n    $$\n    where $\\dim_{\\mathcal{H}}$ is the Hausdorff dimension and $\\mathcal{L}_1$ is the Lebesgue measure.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2610.10665-03",
+   "label": "finitefields",
+   "attribution": "Iosevich and Rudnev",
+   "statement": "Let $q$ be an odd prime power and $\\mathbb F_q$ the finite field with $q$ elements. For $A\\subseteq\\mathbb F_q^d$ define the (squared) distance set $\\Delta^2(A)=\\{\\|x-y\\|:=\\sum_{i=1}^d (x_i-y_i)^2 : x,y\\in A\\}\\subseteq\\mathbb F_q$. Conjecture (Iosevich–Rudnev, as restated in the source): let $d\\ge 2$ and suppose either $d$ is even, or $d\\equiv q\\equiv 3\\pmod 4$. Then there are constants $C,c>0$ depending only on $d$ (not on $q$ or $A$) such that every $A\\subseteq\\mathbb F_q^d$ with $|A|\\ge C q^{d/2}$ satisfies $|\\Delta^2(A)|\\ge c\\,q$. Remarks on ambiguity: the source writes only \"$|A|\\gtrsim q^{d/2}\\Rightarrow|\\Delta^2(A)|\\gtrsim q$\"; the reading with implicit constants uniform in $q$ is the standard one. The condition \"$d,q\\equiv 3\\pmod 4$\" is read as both $d\\equiv 3$ and $q\\equiv 3 \\pmod 4$ (the cases where the $(d+1)/2$ sharpness examples of Hart–Iosevich–Koh–Rudnev do not apply). This is an asymptotic statement as $q\\to\\infty$; it is quoted in the paper only as background.",
+   "source_tex": "\\label{finitefields}\n    Let $\\F_q$ be a finite field with odd $q$ elements. Suppose that $d\\geq2$ is even or $d,q\\equiv3\\pmod{4}$. Let $A$ be a subset of $\\F_q^d$. Then\n    $$\n    |A|\\gtrsim|\\F_q|^{\\frac{d}{2}}\\Longrightarrow\\left|\\Delta^2(A)\\right|\\gtrsim|\\F_q|\n    $$",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2610.10665-04",
+   "label": null,
+   "attribution": null,
+   "statement": "For a finite set $A\\subseteq\\mathbb{R}^d$ and a point $x\\in\\mathbb{R}^d$, define the pinned squared-distance set $\\Delta^2(A,x)=\\{\\|x-a\\|^2 : a\\in A\\}$, where $\\|\\cdot\\|$ is the Euclidean norm. (Since $t\\mapsto t^2$ is injective on $[0,\\infty)$, $|\\Delta^2(A,x)|$ equals the number of distinct distances from $x$ to points of $A$.)\n\nConjecture (Erdős pinned distance conjecture, as stated in the source). Let $d\\ge 2$. There is a constant $c_d>0$ such that every set $A\\subseteq\\mathbb{R}^d$ with $|A|=n$ (for $n\\ge 2$, so that the logarithm is defined) contains a point $x\\in A$ with\n$$|\\Delta^2(A,x)|\\ \\ge\\ c_d\\cdot\\begin{cases} \\dfrac{n}{\\sqrt{\\log n}} & d=2,\\\\[4pt] n^{2/d} & d\\ge 3.\\end{cases}$$\nHere $\\gtrsim$ is read as \"up to a constant depending only on $d$\". This is an asymptotic statement. The bounds match the integer-lattice examples. Known results: Katz–Tardos give $\\max_x|\\Delta^2(A,x)|\\gtrsim n^{0.8641\\ldots}$ for $d=2$, and Solymosi–Vu-type recursion gives bounds for $d\\ge3$. The source restates the conjecture as background and does not prove it.",
+   "source_tex": "Let $d\\geq2$ and $A\\subseteq\\R^d$ with $|A|=n$. Then there exists $x\\in A$ such that\n$$\n\\left|\\Delta^2(A,x)\\right|\\gtrsim\n\\left\\{\n\\begin{array}{ll}\n    \\frac{n}{\\sqrt{\\log{n}}}&\\text{if }d=2  \\vspace{0.1cm}\\\\\n    n^{\\frac{2}{d}}&\\text{if }d\\geq3\n\\end{array}\n\\right.\n$$",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2610.10665-05",
+   "label": null,
+   "attribution": null,
+   "statement": "Let $d\\ge 2$ and let $A\\subseteq\\mathbb{R}^d$ be compact. For $x\\in\\mathbb{R}^d$ define the pinned distance set $\\Delta^1(A,x)=\\{|x-y| : y\\in A\\}\\subseteq[0,\\infty)$, where $|\\cdot|$ is the Euclidean norm. Let $\\dim_{\\mathcal H}$ denote Hausdorff dimension and $\\mathcal L_1$ one-dimensional Lebesgue measure. Conjecture: if $\\dim_{\\mathcal H}(A)>d/2$, then there exists $x\\in A$ such that $\\mathcal L_1(\\Delta^1(A,x))>0$.\n\nNote on the source wording: the paper writes \"there exists $x\\in A$ such that [$\\dim_{\\mathcal H}(A)>d/2 \\Rightarrow \\mathcal L_1(\\Delta^1(A,x))>0$]\". Since the hypothesis does not depend on $x$, this is equivalent to the standard form above (for nonempty $A$; if $\\dim_{\\mathcal H}(A)\\le d/2$ the implication holds vacuously). This is the classical Falconer pinned distance conjecture (Peres–Schlag). Known results: the threshold $5/4$ for $d=2$ (Guth–Iosevich–Ou–Wang) and $\\frac d2+\\frac14-\\frac1{8d+4}$ for $d\\ge3$ (Du–Ou–Ren–Zhang and others).",
+   "source_tex": "Let $d\\geq2$, and let $A$ be a compact subset of $\\R^d$. Then there exists $x\\in A$ such that\n$$\n\\dim_{\\mathcal{H}}(A)>\\frac{d}{2}\\Longrightarrow\\mathcal{L}_1\\left(\\Delta^1(A,x)\\right)>0\n$$",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2610.10665-06",
+   "label": null,
+   "attribution": null,
+   "statement": "Let $q$ be an odd prime power and $\\mathbb F_q$ the field with $q$ elements. For $x,y\\in\\mathbb F_q^d$ set $\\|x-y\\|=\\sum_{i=1}^d (x_i-y_i)^2\\in\\mathbb F_q$. For $A\\subseteq\\mathbb F_q^d$ and $x\\in A$, the pinned (squared) distance set is $\\Delta^2(A,x)=\\{\\|x-y\\|: y\\in A\\}$. Assume either $d\\ge 2$ is even, or $d\\equiv q\\equiv 3\\pmod 4$.\n\nConjecture (intended reading): there exist constants $C,c>0$ depending only on $d$ such that for every such $q$ and every $A\\subseteq\\mathbb F_q^d$ with $|A|\\ge C q^{d/2}$, there exists $x\\in A$ with $|\\Delta^2(A,x)|\\ge c\\,q$.\n\nNotes on ambiguity: the source writes \"there exists $x\\in A$ such that $|A|\\gtrsim q^{d/2}\\Rightarrow|\\Delta^2(A,x)|\\gtrsim q$\". Read literally, this quantifier order is odd. The intended meaning is clearly the one above: the hypothesis is on $|A|$, and the conclusion is the existence of a good pin. The implicit constant $C$ must be large. For example, for even $d$ with $-1$ a square in $\\mathbb F_q$, a totally isotropic subspace of size $q^{d/2}$ has all distances equal to $0$. The statement is asymptotic in $q$, and the source cites it as a known conjecture from the literature, not as a conjecture of this paper.",
+   "source_tex": "Let $\\F_q$ be a finite field with odd $q$ elements. Suppose that $d\\geq2$ is even or $d,q\\equiv3\\pmod{4}$. Let $A$ be a subset of $\\F_q^d$. Then there exists $x\\in A$ such that\n$$\n|A|\\gtrsim|\\F_q|^{\\frac{d}{2}}\\Longrightarrow\\left|\\Delta^2(A,x)\\right|\\gtrsim|\\F_q|\n$$",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2610.10665-07",
+   "label": "conj",
+   "attribution": null,
+   "statement": "Setting. For $A\\subseteq\\mathbb Z^d$ let $\\Delta^2(A)=\\{|x-y|^2: x,y\\in A\\}\\subseteq\\mathbb Z_{\\ge0}$ be its squared Euclidean distance set (the paper's convention; presumably $x\\neq y$ is not required, though this does not matter for densities).\n\n$\\theta$-upper natural density: for $E\\subseteq\\mathbb Z$ and $\\theta\\in[0,1]$,\n$$\\mathcal N^*_\\theta(E)=\\limsup_{N\\to\\infty}\\frac{|E\\cap[-N/2,N/2]|}{|[-N/2,N/2]\\cap\\mathbb Z|^{\\theta}}.$$\nUpper discrete mass dimension: $\\dim^{\\rm dis}_{\\mathcal{UM}}(E)=\\limsup_{N\\to\\infty}\\frac{\\log|E\\cap[-N,N]^k|}{\\log N}$ for $E\\subseteq\\mathbb Z^k$.\n\nDiscrete Hausdorff dimension (Barlow–Taylor; the source excerpt does not restate it, so this is the standard definition and is assumed to be the paper's): let $V_0=\\{x:|x|<1\\}$ and $V_n=\\{x\\in\\mathbb R^d:2^{n-1}\\le|x|<2^n\\}$ for $n\\ge1$. For $\\alpha\\ge0$ set\n$$\\nu_\\alpha(A,V_n)=\\min\\Big\\{\\sum_{i}\\Big(\\tfrac{s(C_i)}{2^n}\\Big)^{\\alpha}: A\\cap V_n\\subseteq\\bigcup_i C_i\\Big\\},$$\nwhere the $C_i$ are cubes of side length $s(C_i)\\ge1$. Then $\\dim^{\\rm dis}_{\\mathcal H}(A)=\\inf\\{\\alpha\\ge0:\\sum_{n\\ge0}\\nu_\\alpha(A,V_n)<\\infty\\}$.\n\nConjecture (Palsson–Wang). Let $A\\subseteq\\mathbb Z^d$ and $\\theta\\in[0,1]$. If $\\dim^{\\rm dis}_{\\mathcal H}(A)>2\\theta$ when $d=1$, or $\\dim^{\\rm dis}_{\\mathcal H}(A)>d\\theta$ when $d\\ge2$, then $\\mathcal N^*_\\theta(\\Delta^2(A))>0$. The paper says this is equivalent to\n$$\\dim^{\\rm dis}_{\\mathcal{UM}}(\\Delta^2(A))\\ge\\begin{cases}\\dim^{\\rm dis}_{\\mathcal H}(A)/2,& d=1,\\\\ \\dim^{\\rm dis}_{\\mathcal H}(A)/d,& d\\ge2.\\end{cases}$$\nThe hypothesis can only hold when $\\theta<1/2$ (for $d=1$) or $\\theta<1$ (for $d\\ge2$). The paper proves the conjecture for $d=1,2,3$. It remains open for $d\\ge4$, where the paper only proves weaker thresholds: the sphere-counting bound $d-2+2\\theta$, the finite Erdős-type bound $\\frac{d^2+2d+c_d}{d+1}\\theta$, and, for $d\\ge5$, the $\\ell^p$-improving bound $\\frac{(d+2)\\theta+d-2}{2}$.",
+   "source_tex": "\\label{conj}\n    Let $A\\subseteq\\Z^d$. Then\\footnote{Note that Conjecture \\ref{conj} is applicable only when $\\theta\\in\\left[0,\\frac{1}{2}\\right)$ if $d=1$ and $\\theta\\in[0,1)$ if $d\\geq2$. This is similar to the fact that the Falconer conjecture fails trivially for $d=1$.}\n    $$\n    \\dim_{\\mathcal{H}}^{\\text{dis}}(A)>\n    \\left\\{\n    \\begin{array}{ll}\n          2\\theta &\\text{if }d=1\\\\\n         d\\theta &\\text{if }d\\geq2\n    \\end{array}\n    \\right.\n    \\Longrightarrow \\mathcal{N}_{\\theta}^{*}\\big(\\Delta^2(A)\\big)>0\n    $$\n    or equivalently,\n    $$\n    \\dim_{\\mathcal{UM}}^{\\text{dis}}\\big(\\Delta^2(A)\\big)\\geq\n    \\left\\{\n    \\begin{array}{ll}\n        \\frac{\\dim_{\\mathcal{H}}^{\\text{dis}}(A)}{2} &\\text{if }d=1 \\vspace{0.1cm}\\\\\n        \\frac{\\dim_{\\mathcal{H}}^{\\text{dis}}(A)}{d} &\\text{if }d\\geq2\n    \\end{array}\n    \\right.\n    $$",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2610.10665-08",
+   "label": "conjpin",
+   "attribution": null,
+   "statement": "**Definiciones.** Sea $A\\subseteq\\mathbb Z^d$.\n\n* **Dimensión de Hausdorff discreta** $\\dim_{\\mathcal H}^{\\rm dis}(A)$ (Barlow–Taylor). Se definen las capas $V_0=[-1,1)^d$ y $V_n=[-2^n,2^n)^d\\setminus[-2^{n-1},2^{n-1})^d$ para $n\\ge1$. Para $\\alpha\\ge0$ sea\n  $$\\nu_\\alpha(A\\cap V_n)=\\min\\Big\\{\\sum_i\\big(\\mathrm{side}(C_i)/2^n\\big)^\\alpha\\Big\\},$$\n  donde el mínimo es sobre los recubrimientos de $A\\cap V_n$ por cubos $C_i$ de $\\mathbb Z^d$ con lado $\\ge1$. Entonces\n  $$\\dim_{\\mathcal H}^{\\rm dis}(A)=\\inf\\Big\\{\\alpha:\\ \\sum_{n\\ge0}\\nu_\\alpha(A\\cap V_n)<\\infty\\Big\\}.$$\n  El extracto no reproduce la definición exacta del artículo; se supone la convención estándar de Barlow–Taylor.\n* **Conjunto de distancias al cuadrado con pin** $x\\in A$: $\\Delta^2(A,x)=\\{|a-x|^2: a\\in A\\}\\subseteq\\mathbb Z_{\\ge0}$, con $|\\cdot|$ la norma euclídea.\n* **Densidad natural superior de orden $\\theta$:** para $B\\subseteq\\mathbb Z_{\\ge0}$,\n  $$\\mathcal N^*_\\theta(B)=\\limsup_{N\\to\\infty}\\frac{|B\\cap[0,N]|}{N^{\\theta}}.$$\n  La normalización exacta se infiere del contexto.\n* **Dimensión de masa discreta superior:**\n  $$\\dim_{\\mathcal{UM}}^{\\rm dis}(B)=\\limsup_{N\\to\\infty}\\frac{\\log|B\\cap[-N,N]^k|}{\\log N}.$$\n\n**Conjetura (pinned).** Sea $A\\subseteq\\mathbb Z^d$ y $\\theta\\in[0,1/2)$ si $d=1$, o $\\theta\\in[0,1)$ si $d\\ge2$. Si\n$$\\dim_{\\mathcal H}^{\\rm dis}(A)>2\\theta\\ (d=1)\\qquad\\text{o}\\qquad \\dim_{\\mathcal H}^{\\rm dis}(A)>d\\theta\\ (d\\ge2),$$\nentonces existe $x\\in A$ con $\\mathcal N^*_\\theta(\\Delta^2(A,x))>0$.\n\n**Forma equivalente según el artículo.** Existe $x\\in A$ con\n$$\\dim_{\\mathcal{UM}}^{\\rm dis}(\\Delta^2(A,x))\\ge \\frac{\\dim_{\\mathcal H}^{\\rm dis}(A)}{2}\\ (d=1)\\qquad\\text{o}\\qquad \\ge\\frac{\\dim_{\\mathcal H}^{\\rm dis}(A)}{d}\\ (d\\ge2).$$\n\n**Ambigüedad.** En la primera forma el pin $x$ podría depender de $\\theta$, mientras que la segunda exige un único $x$ válido para todos los $\\theta$. El artículo las declara equivalentes sin precisar este punto.\n\n**Estado.** El artículo la demuestra para $d=1,2$. Para $d\\ge3$ solo obtiene el umbral más débil $2(d-1)\\theta$. El caso abierto es $d\\ge3$.",
+   "source_tex": "\\label{conjpin}\n    Let $A\\subseteq\\Z^d$. Then there exists $x\\in A$ such that\\footnote{Note that Conjecture \\ref{conjpin} is applicable only when $\\theta\\in\\left[0,\\frac{1}{2}\\right)$ if $d=1$ and $\\theta\\in[0,1)$ if $d\\geq2$. This is similar to the fact that the Falconer pinned conjecture fails trivially for $d=1$.}\n    $$\n    \\dim_{\\mathcal{H}}^{\\text{dis}}(A)>\n    \\left\\{\n    \\begin{array}{ll}\n          2\\theta &\\text{if }d=1\\\\\n         d\\theta &\\text{if }d\\geq2\n    \\end{array}\n    \\right.\n    \\Longrightarrow \\mathcal{N}_{\\theta}^{*}\\big(\\Delta^2(A,x)\\big)>0\n    $$\n    or equivalently,\n    $$\n    \\dim_{\\mathcal{UM}}^{\\text{dis}}\\big(\\Delta^2(A,x)\\big)\\geq\n    \\left\\{\n    \\begin{array}{ll}\n        \\frac{\\dim_{\\mathcal{H}}^{\\text{dis}}(A)}{2} &\\text{if }d=1 \\vspace{0.1cm}\\\\\n        \\frac{\\dim_{\\mathcal{H}}^{\\text{dis}}(A)}{d} &\\text{if }d\\geq2\n    \\end{array}\n    \\right.\n    $$",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Metric & Discrete Geometry"
+}

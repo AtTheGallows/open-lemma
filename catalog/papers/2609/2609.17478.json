@@ -1,0 +1,123 @@
+{
+ "arxiv": "2609.17478",
+ "version": "v2",
+ "title": "Hypothetical connection of the theta functions of Dirichlet characters with the real cyclotomic fields",
+ "authors": [
+  "Yuri Matiyasevich"
+ ],
+ "date": "2026-09-15",
+ "category": "math.NT",
+ "area": "Number Theory",
+ "abstract": "We consider a possible approach to the Lindelöf hypothesis for Dirichlet $L$-functions. It is based on a special form of the functional equation for the corresponding theta functions. To estimate $L_χ(0.5+it)$ we need to solve certain systems of linear equations. The entries to the corresponding matrices are formed by the summands to the series for theta functions and their derivatives. Numerical data suggest that the inverse matrices have a deep structure and allow us to state a number of conjectures. In particular, it seems that for a character modulo $q$ certain entries to the inverse matrices tend to finite limits when the sizes of the matrices run over arithmetical progressions with step $2q$. Moreover, these limits belong to the real cyclotomic field $\\mathbb{Q}(\\cos(π/q))$ (up to a scaling factor of $\\sqrt{q}$).",
+ "problems": [
+  {
+   "id": "2609.17478-02",
+   "label": "limexists",
+   "attribution": null,
+   "statement": "Setting (Matiyasevich, \"Hypothetical connection of the theta functions of Dirichlet characters with the real cyclotomic fields\"). For an integer $q\\ge 1$, a parity $d\\in\\{0,1\\}$ and $N\\ge 1$, the paper defines a $2N\\times 2N$ real matrix $B_N(d,q)$. Its entries are built from the summands of the series for the theta function attached to Dirichlet characters modulo $q$ of parity $d$, and from their derivatives. They come from a special form of the theta functional equation. **The exact definition of $B_N(d,q)$ is NOT contained in the supplied excerpt; it is in an earlier section of the paper.** Write the entries of the inverse as\n$$B_N^{-1}(d,q)=\\begin{pmatrix}\\alpha_{N,0,N}&\\cdots&\\alpha_{N,0,1}&\\beta_{N,0,1}&\\cdots&\\beta_{N,0,N}\\\\ \\vdots&&\\vdots&\\vdots&&\\vdots\\\\ \\alpha_{N,2N-1,N}&\\cdots&\\alpha_{N,2N-1,1}&\\beta_{N,2N-1,1}&\\cdots&\\beta_{N,2N-1,N}\\end{pmatrix}.$$\nSo row $0$ (the top row) is $(\\alpha_{N,0,N}(d,q),\\dots,\\alpha_{N,0,1}(d,q),\\beta_{N,0,1}(d,q),\\dots,\\beta_{N,0,N}(d,q))$.\n\nConjecture. Fix $d=0$. For every $q\\ge1$, every residue $M$ (an integer with $qL+M\\ge j$ for large $L$) and every $j\\ge1$, the limits\n$$\\alpha^\\infty_{M,j}(q)=\\lim_{L\\to\\infty}\\alpha_{qL+M,0,j}(0,q),\\qquad \\beta^\\infty_{M,j}(q)=\\lim_{L\\to\\infty}\\beta_{qL+M,0,j}(0,q)$$\nexist in $\\mathbb{R}\\cup\\{\\pm\\infty\\}$ (finite or infinite).\n\nAmbiguities. (i) The abstract speaks of progressions with step $2q$, but the conjecture uses step $q$ ($N=qL+M$). (ii) The text allows \"infinite\" limits without saying whether that means $\\pm\\infty$ with a fixed sign or divergence in absolute value. (iii) It does not say whether $B_N(0,q)$ is invertible for every $N$; this is implicitly assumed.",
+   "source_tex": "\\label{limexists}\n   For every $q$, $M$, and $j$, there are (finite or infinite) limits\n\\begin{equation}\\label{alims}\n  {\\alpha_{M,j}^\\infty(q)=}\n   \\lim_{L\\rightarrow\\infty}\\alpha_{qL+M,0,j}(0,q)\n   \\qquad \\textrm{and} \\qquad\n{\\beta_{M,j}^\\infty(q)=}\n  \\lim_{L\\rightarrow\\infty}\\beta_{qL+M,0,j}(0,q).\n\\end{equation}",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2609.17478-03",
+   "label": "perij",
+   "attribution": null,
+   "statement": "Setting (from Matiyasevich, \"Hypothetical connection of the theta functions of Dirichlet characters with the real cyclotomic fields\"). For a modulus $q$ and a parity parameter $d\\in\\{0,1\\}$, the paper defines a $2N\\times 2N$ matrix $B_N(d,q)$. Its entries are formed by the summands of the series for the theta function of a Dirichlet character modulo $q$ (of parity $d$) and their derivatives. The entries of row $i$ ($i=0,\\dots,2N-1$) of $B_N(d,q)^{-1}$ are written $\\alpha_{N,i,1}(d,q),\\dots,\\alpha_{N,i,N}(d,q)$ (left half) and $\\beta_{N,i,1}(d,q),\\dots,\\beta_{N,i,N}(d,q)$ (right half). WARNING: the excerpt does not give the explicit definition of $B_N(d,q)$: the exact entries, how rows and columns are indexed, the normalisation, and whether it depends on a specific character $\\chi$ or only on $(d,q)$. So the statement cannot be pinned down from the given text alone.\n\nPreliminary conjecture (Conj. \"limexists\"): for every $q$, every $M$ and every $j\\ge 1$, the limits $\\alpha^\\infty_{M,j}(q)=\\lim_{L\\to\\infty}\\alpha_{qL+M,0,j}(0,q)$ and $\\beta^\\infty_{M,j}(q)=\\lim_{L\\to\\infty}\\beta_{qL+M,0,j}(0,q)$ exist (finite or infinite). Here row $0$ is the top row of $B_N(0,q)^{-1}$. These limits are then $q$-periodic in $M$ by definition. Note: the abstract speaks of progressions with step $2q$, while the formula uses step $q$. This is an inconsistency in the source.\n\nConjecture (periodicity in $j$): for every $q$, $M$ and $j\\ge1$,\n$$\\alpha^\\infty_{M,j+q}(q)=\\alpha^\\infty_{M,j}(q)\\quad\\text{and}\\quad \\beta^\\infty_{M,j+q}(q)=\\beta^\\infty_{M,j}(q).$$\nThis implicitly assumes the limits in Conj. \"limexists\" exist.",
+   "source_tex": "\\label{perij}\n For every $q$, $M$,   $j$,\n  \\begin{equation}\\label{perj}\n    \\alpha_{M,j+q}^\\infty(q)=\\alpha_{M,j}^\\infty(q)\n     \\qquad and \\qquad\n       \\beta_{M,j+q}^\\infty(q)=\\beta_{M,j}^\\infty(q).\n  \\end{equation}",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2609.17478-04",
+   "label": "consymm",
+   "attribution": null,
+   "statement": "Setting (Matiyasevich, approach to Lindelöf for Dirichlet L-functions). Fix a modulus q and a Dirichlet character χ mod q of parity d∈{0,1} (here d=0, i.e. even characters). For each N one forms a 2N×2N real/complex matrix B_N(d,q) whose entries are built from the summands of the series of the theta function θ_χ(t)=Σ_{n≥1} χ(n) n^d e^{-π n^2 t/q} and of its dual under the theta functional equation, together with their successive t-derivatives (rows indexed k=0,…,2N−1 by derivative order; the left N columns indexed j=1,…,N correspond to the summands of θ_χ, the right N columns to those of the dual theta series). Write the entries of row k of B_N(d,q)^{-1} as α_{N,k,j}(d,q) (left half, j=1..N) and β_{N,k,j}(d,q) (right half, j=1..N). WARNING: the excerpt does not give the exact definition of B_N(d,q) (precise summands, evaluation point, normalisation, whether entries depend on χ or only on q and d); the above is a reconstruction and the exact matrix must be taken from the paper.\n\nAssume (Conjecture \"limexists\") that for every q, M∈ℤ and j≥1 the limits α^∞_{M,j}(q)=lim_{L→∞} α_{qL+M,0,j}(0,q) and β^∞_{M,j}(q)=lim_{L→∞} β_{qL+M,0,j}(0,q) exist in ℝ∪{±∞}; they are q-periodic in M, and conjecturally q-periodic in j.\n\nConjecture. For every q, M, j_1, j_2 with j_1+j_2 ≡ 0 (mod q),\n α^∞_{M,j_1}(q)=α^∞_{M,j_2}(q) and β^∞_{M,j_1}(q)=β^∞_{M,j_2}(q).\n(Ambiguity: the statement presupposes the existence of the limits, which is itself conjectural; and the exact definition of B_N is not in the excerpt.)",
+   "source_tex": "\\label{consymm}\n For every $q$, $M$,   $j_1$, and $j_2$,\n if $j_1+j_2\\equiv 0\\bmod{q}$ then\n  \\begin{equation}\\label{symj}\n    \\alpha_{M,j_1}^\\infty(q)=\\alpha_{M,j_2}^\\infty(q)\n     \\qquad and \\qquad\n       \\beta_{M,j_1}^\\infty(q)=\\beta_{M,j_2}^\\infty(q).\n  \\end{equation}",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2609.17478-05",
+   "label": "j=0",
+   "attribution": null,
+   "statement": "Setting (from Matiyasevich, 'Hypothetical connection of the theta functions of Dirichlet characters with the real cyclotomic fields'). For a modulus q and a size parameter N, the paper defines a square matrix B_N(0,q). Its entries are built from the summands of the series for the theta function of a Dirichlet character modulo q, and from the derivatives of those summands. The matrix comes from a special form of the functional equation of that theta function. The entries of the top row of B_N(0,q)^{-1} are split into a left half, denoted \\alpha_{N,0,j}(0,q), and a right half, denoted \\beta_{N,0,j}(0,q), indexed by j. WARNING: the excerpt does not give the exact definition of B_N(0,q). It also does not fix which character is meant by the argument '0', the size of the matrix in terms of N, or the range of j. So the statement cannot be pinned down without the full paper.\n\nAssumed (Conjecture 'limexists'): for every q, M and j, the limits\n\\alpha^\\infty_{M,j}(q)=\\lim_{L\\to\\infty}\\alpha_{qL+M,0,j}(0,q) and \\beta^\\infty_{M,j}(q)=\\lim_{L\\to\\infty}\\beta_{qL+M,0,j}(0,q) exist (finite or infinite).\n\nConjecture: for all q, M and j with j \\equiv 0 \\pmod q,\n\\alpha^\\infty_{M,j}(q) = -2 and \\beta^\\infty_{M,j}(q) = 0.",
+   "source_tex": "\\label{j=0}\n  For all $q$,  $M$,  and $j$, if $j\\equiv 0\\bmod{q}$\n  then\n\\begin{equation}\\label{20}\n\\alpha^\\infty_{M,j}(q)=-2\n      \\qquad \\textrm{and} \\qquad\n      \\beta^\\infty_{M,j}(q)=0.\n   \\end{equation}",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2609.17478-06",
+   "label": null,
+   "attribution": null,
+   "statement": "Setting (from Matiyasevich, \"Hypothetical connection of the theta functions of Dirichlet characters with the real cyclotomic fields\"). For a modulus $q$ and a Dirichlet character modulo $q$, the paper writes the functional equation of the associated theta function in a special form. Estimating $L_\\chi(1/2+it)$ then reduces to solving linear systems of size depending on $N$. The matrix entries are built from the summands of the theta series and their derivatives. From the inverse matrices (or the solutions) the paper extracts numbers $\\alpha_{N,m,j}(t,q)$ and $\\beta_{N,m,j}(t,q)$. **The excerpt does not give the exact definitions of these quantities**: which character is used, the precise matrix entries, and which entries of the inverse are meant. These definitions have to be taken from the earlier sections of the paper.\n\nDefine, assuming the limits exist (Conjecture \"limexists\" of the paper, where they may also be infinite):\n$$\\alpha^\\infty_{M,j}(q)=\\lim_{L\\to\\infty}\\alpha_{qL+M,0,j}(0,q),\\qquad \\beta^\\infty_{M,j}(q)=\\lim_{L\\to\\infty}\\beta_{qL+M,0,j}(0,q).$$\n\nConjecture. For all $q\\ge 2$, all $j$ and all $M$: if $\\alpha^\\infty_{M,j}(q)$ is finite, then\n$$\\alpha^\\infty_{M,j}(q)\\in\\mathbb{Q}(\\cos(\\pi/q)),$$\nthe maximal totally real subfield of $\\mathbb{Q}(\\zeta_{2q})$. Moreover, if $q$ is even, then\n$$\\alpha^\\infty_{M,j}(q)\\in\\mathbb{Q}(\\cos(2\\pi/q)).$$\n\nRemarks.\n- The statement depends on the existence of the limits, which is itself only conjectural.\n- The objects $\\alpha_{N,m,j}$ are not defined in the excerpt.\n- The abstract mentions progressions of step $2q$, while the definition above uses step $q$. This is a possible inconsistency in the source.",
+   "source_tex": "For all $q$, $j$, and $M$,\n  if the  value of  $\\alpha^\\infty_{M,j}(q)$\n  is finite, then it\n belongs to the totally\n  real cyclotomic\n  field~$\\mathbb{Q}(\\cos(\\pi/q))$; moreover, if $q$ is even,\n  then  $\\alpha^\\infty_{M,j}(q)$ belongs already to~$\\mathbb{Q}(\\cos(2\\pi/q))$.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2609.17478-07",
+   "label": null,
+   "attribution": null,
+   "statement": "Setting (only partially recoverable from the excerpt). Fix an integer modulus $q\\ge 2$. Following Matiyasevich, one takes the functional equation of the theta function attached to a Dirichlet character modulo $q$ and writes it in a special form. To estimate $L_\\chi(1/2+it)$ this leads to square linear systems with matrices $B_N(0,q)$ of size depending on $N$ (definition (defB) in the paper). Their entries come from the summands of the theta series (terms like $e^{-\\pi n^2 x/q}$, possibly multiplied by powers of $n$) and from their derivatives. The parameter $q$ appears in these entries only through real denominators, and no character values are used. From the inverse matrices one gets entries $\\alpha_{N,0,j}(0,q)$ and $\\beta_{N,0,j}(0,q)$. For residues $M$ one defines (eq. (alims), not reproduced here)\n$$\\alpha^\\infty_{M,j}(q)=\\lim_{k\\to\\infty}\\alpha_{M+2kq,\\,0,\\,j}(0,q),\\qquad \\beta^\\infty_{M,j}(q)=\\lim_{k\\to\\infty}\\beta_{M+2kq,\\,0,\\,j}(0,q),$$\nthat is, the limits taken as the matrix size runs over an arithmetic progression with step $2q$. These limits may be infinite or fail to exist. By definition they satisfy $\\beta^\\infty_{M+q,j}=\\beta^\\infty_{M,j}$. The exact indexing in (alims), including whether the progression is in $N$ or in $M$ and the exact role of $M$ versus $N$, cannot be pinned down from the excerpt.\n\nConjecture. For all $q\\ge 2$, all $M$ and all $j$: if $\\beta^\\infty_{M,j}(q)$ exists and is finite, then $\\sqrt{q}\\,\\beta^\\infty_{M,j}(q)\\in\\mathbb{Q}(\\cos(\\pi/q))$. Moreover, if $q$ is even, then $\\sqrt{q}\\,\\beta^\\infty_{M,j}(q)\\in\\mathbb{Q}(\\cos(2\\pi/q))$.\n\nAmbiguity and missing data: the exact definitions of $B_N(0,q)$, of the inverse-matrix entries $\\beta_{N,0,j}(0,q)$, and of the limit in (alims) are not in the excerpt. Without them the statement is not fully determined.",
+   "source_tex": "For all $q$, $j$, and $M$,\n    if the  value  of  $\\beta^\\infty_{M,j}(q)$ is finite, then\n $\\sqrt{q}\\beta^\\infty_{M,j}(q)$\n belongs to the totally\n  real cyclotomic\n  field~$\\mathbb{Q}(\\cos(\\pi/q))$; moreover, if $q$ is even,\n  then  $\\sqrt{q}\\beta^\\infty_{M,j}(q)$ belongs already to its subfield\n  ~$\\mathbb{Q}(\\cos(2\\pi/q))$.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2609.17478-08",
+   "label": "conjsum1",
+   "attribution": null,
+   "statement": "Setting (Matiyasevich, approach to the Lindelöf hypothesis for Dirichlet $L$-functions). For a modulus $q\\ge 1$ (and, implicitly, a Dirichlet character $\\chi$ mod $q$; the notation $\\alpha_{N,0,j}(0,q)$, $\\beta_{N,0,j}(0,q)$ suggests a parameter value $0$ and dependence only on $q$), one builds, for each size $N$, a square linear system whose matrix entries are the summands of the series for the theta function of $\\chi$ and its derivatives (from a special form of the functional equation of that theta function). $\\alpha_{N,0,j}(0,q)$ and $\\beta_{N,0,j}(0,q)$, $j=0,1,\\dots$, are certain entries of the inverse matrices (or of the solution vectors) of these systems.\n**The excerpt does NOT give the precise definitions** (the matrices, the meaning of the indices $0$ and $(0,q)$, which character, the normalisation). They must be taken from the earlier sections of the paper.\n\nConjecture. For every $q$ and every fixed integer $L\\ge 0$,\n$$\\sum_{j=0}^{q-1}\\alpha_{N,0,L+j}(0,q)\\to 0\\quad\\text{and}\\quad\\sum_{j=0}^{q-1}\\sqrt q\\,\\beta_{N,0,L+j}(0,q)\\to 2q\\qquad (N\\to\\infty).$$\n(This generalises the observed identities $\\sum_{j=0}^{q-1}\\alpha^\\infty_{M,j}(q)=0$ and $\\sum_{j=0}^{q-1}\\sqrt q\\,\\beta^\\infty_{M,j}(q)=2q$ for the limits $\\alpha^\\infty_{M,j}(q)=\\lim_{L\\to\\infty}\\alpha_{qL+M,0,j}(0,q)$, when those limits are finite. Note that here $N\\to\\infty$ along all integers, not only along residue classes mod $2q$.)",
+   "source_tex": "\\label{conjsum1}\n For all $q$ and $L$,\n  \\begin{equation}\\label{sumAinf1}\n    \\sum_{j=0}^{q-1}\\alpha_{N,0,L+j}(0,q)\\rightarrow 0\n\\qquad\n\\text{and}\\qquad\n    \\sum_{j=0}^{q-1}\\sqrt{q}\\beta_{N,0,L+j}(0,q)\\rightarrow 2q\n  \\end{equation}\nas $N$ tends to infinity.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2609.17478-09",
+   "label": "conjlimgen1",
+   "attribution": null,
+   "statement": "Setting (Matiyasevich, approach to the Lindelöf hypothesis for Dirichlet L-functions). For a Dirichlet character modulo q, one forms, for each size N, a finite linear system whose matrix has entries built from the summands of the series of the associated theta function and its derivatives (coming from a special form of the functional equation of the theta function). From the inverse of this matrix (or equivalently the solution of the system) one obtains quantities \\alpha_{N,0,j}(0,q) and \\beta_{N,0,j}(0,q), indexed by j. The precise definitions (the matrix, which character is used for given q, the meaning of the indices '0' and the argument '0', and the range of j) are given earlier in the paper and are NOT reproduced in the provided excerpt; the statement cannot be pinned down without them.\n\nConjecture. For every modulus q, every residue M (0 \\le M \\le q-1), and all indices j_1, j_2 with j_1 \\equiv j_2 \\pmod q,\n\\[ \\frac{\\alpha_{qL+M,0,j_2}(0,q)}{\\alpha_{qL+M,0,j_1}(0,q)} \\to 1 \\quad\\text{and}\\quad \\frac{\\beta_{qL+M,0,j_2}(0,q)}{\\beta_{qL+M,0,j_1}(0,q)} \\to 1 \\]\nas L \\to \\infty (N = qL+M runs over an arithmetic progression of step q). This is claimed even in the cases where the individual limits \\alpha^\\infty_{M,j}(q) = \\lim_L \\alpha_{qL+M,0,j}(0,q) (resp. \\sqrt q\\,\\beta) are 0 or \\infty.\n\nAmbiguities: (i) the definitions of \\alpha, \\beta are missing from the excerpt; (ii) the abstract speaks of progressions of step 2q while here the step is q; (iii) the implicit range of j_1, j_2 (presumably bounded nonnegative integers, fixed while L \\to \\infty) and nonvanishing of the denominators for large L are not stated.",
+   "source_tex": "\\label{conjlimgen1}\n{For every $q$, $M,$  $j_1$ and $j_2$,\nif $ j_1\\equiv  j_2\\bmod{ q}\n$\nthen}\n \\begin{equation}\\label{limgen1}\n  \\frac{ \\alpha_{qL+M,0,j_2}(0,q)}{ \\alpha_{qL+M,0,j_1}(0,q)}\\rightarrow 1\n\\qquad \\text{and} \\qquad\n  \\frac{ \\beta_{qL+M,0,j_2}(0,q)}{ \\beta_{qL+M,0,j_1}(0,q)}\\rightarrow\n1\n\\end{equation}\nas $L$ tends to infinity.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2609.17478-10",
+   "label": "conjlimgen2",
+   "attribution": null,
+   "statement": "Setting (Matiyasevich, approach to Lindelöf for Dirichlet L-functions). For a Dirichlet character modulo q, the paper defines finite N×N-type linear systems whose matrices (its eq. (defB)) have entries built from the summands of the series for the theta function of the character and from their derivatives. Solving these systems gives quantities $\\alpha_{N,i,j}(d,q)$ and $\\beta_{N,i,j}(d,q)$, which are entries of the inverse matrices. Here N is the matrix size, i and j are indices, and d is a further parameter. The paper's limits $\\alpha^\\infty_{M,j}(q)$ are defined in its eq. (alims), as the limits of $\\alpha_{qL+M,0,j}(0,q)$ as $L\\to\\infty$.\n\nIMPORTANT: The excerpt does not give the exact definitions of the matrices, of $\\alpha_{N,i,j}(d,q)$, $\\beta_{N,i,j}(d,q)$, of the parameter d, of the character used, or of the normalisations. So the statement cannot be pinned down without the full paper.\n\nConjecture (conjlimgen2). For every modulus q, every residue/offset M, and all indices $j_1, j_2$ with $j_1+j_2\\equiv 0 \\pmod q$,\n$$\\frac{\\alpha_{qL+M,0,j_2}(0,q)}{\\alpha_{qL+M,0,j_1}(0,q)}\\to 1 \\quad\\text{and}\\quad \\frac{\\beta_{qL+M,0,j_2}(0,q)}{\\beta_{qL+M,0,j_1}(0,q)}\\to 1 \\qquad (L\\to\\infty).$$\nThis is claimed even when the individual limits $\\alpha^\\infty_{M,j}(q)$ (resp. the $\\beta$ analogues) are 0 or infinite. When those limits are finite and nonzero, the statement follows from the paper's Conjecture \"consymm\", which says $\\alpha^\\infty_{M,j_1}=\\alpha^\\infty_{M,j_2}$ when $j_1+j_2\\equiv0$ mod q.\n\nAmbiguities. The excerpt does not say:\n- whether q ranges over all moduli or only over those of a specific character type (for example, real or primitive);\n- which character the quantities depend on;\n- the allowed ranges of M and j (relative to N).",
+   "source_tex": "\\label{conjlimgen2}\n{For every $q$, $M,$  $j_1$ and $j_2$,\nif\n$ j_1+ j_2\\equiv 0\\bmod{ q}\n$\nthen}\n \\begin{equation}\\label{limgen2}\n  \\frac{ \\alpha_{qL+M,0,j_2}(0,q)}{ \\alpha_{qL+M,0,j_1}(0,q)}\\rightarrow\n1\n\\qquad \\text{and} \\qquad\n  \\frac{ \\beta_{qL+M,0,j_2}(0,q)}{ \\beta_{qL+M,0,j_1}(0,q)}\\rightarrow\n1\n\\end{equation}\nas $L$ tends to infinity.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Modular & Automorphic Forms"
+}

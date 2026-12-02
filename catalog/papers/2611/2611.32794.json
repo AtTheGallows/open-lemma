@@ -1,0 +1,65 @@
+{
+ "arxiv": "2611.32794",
+ "version": null,
+ "title": "Spanning cyclability of split graphs",
+ "authors": [
+  "Jingfan Zai",
+  "Wenjing Lv",
+  "Eminjan Sabir"
+ ],
+ "date": "2026-11-24",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "For a positive integer $k$, a graph $G$ is called $k$-spanning cyclable (resp. $k$-edge spanning cyclable) if, given any $k$ distinct vertices $v_1, v_2, \\ldots, v_k$ (resp. $k$ independent edges $e_1, e_2, \\ldots, e_k$) of $G$, there exist $k$ vertex-disjoint cycles $C_1, C_2, \\ldots, C_k$ in $G$ such that $v_i \\in V(C_i)$ (resp. $e_i \\in E(C_i)$) for each $i$ and $V(C_1) \\cup \\cdots \\cup V(C_k) = V(G)$. In particular, the notion of 1-spanning cyclable coincides with the existence of a Hamiltonian cycle, and a Hamilton-connected graph is necessarily 1-edge spanning cyclable. For a positive integer $r \\ge 3$, a graph $G$ is $K_{1,r}$-free if $G$ does not have an induced subgraph isomorphic to $K_{1,r}$, and $K_{1,4} + e$ denotes the graph obtained by adding an edge $e$ between two nonadjacent vertices of $K_{1,4}$. There are several interesting conjectures and sparse results relative to these conjectures on Hamiltonian properties of $K_{1,r}$-free split graphs, whose vertex set can be partitioned into a maximum clique $W$ and an independent set $J$. In this paper, we extend some of these results by proving the following: (1) every $(k+1)$-connected $K_{1,3}$-free split graph of order at least $4k-1$ is $k$-spanning cyclable for $k \\ge 1$; in particular, every 2-connected $K_{1,3}$-free split graph of order at least 3 is Hamiltonian; (2) every $2k$-connected $K_{1,3}$-free split graph is $k$-edge spanning cyclable for $k \\ge 2$; (3) every $(k+1)$-connected $\\{K_{1,4}, K_{1,4}+e\\}$-free split graph with $|W| \\ge |J| \\ge 3k+5$ is $k$-spanning cyclable for $k \\ge 1$; in particular, every 2-connected $\\{K_{1,4}, K_{1,4}+e\\}$-free split graph with $|W| \\ge |J| \\ge 8$ is Hamiltonian; (4) every $2k$-connected $\\{K_{1,4}, K_{1,4}+e\\}$-free split graph with order at least $4k+9$ is $k$-edge spanning cyclable for $k \\ge 2$.",
+ "problems": [
+  {
+   "id": "2611.32794-01",
+   "label": "Conjecture 1.5",
+   "attribution": null,
+   "statement": "All graphs are finite, simple and undirected. A graph $G$ is a \\emph{split graph} if it is connected and its vertex set can be partitioned into two disjoint sets $W$ and $J$ (either may be empty), where $W$ is a maximum clique and $J$ is an independent set. For an integer $s\\ge 3$, $G$ is \\emph{$K_{1,s}$-free} if $G$ has no induced subgraph isomorphic to the star $K_{1,s}$. A graph is \\emph{$r$-connected} if it has more than $r$ vertices and removing any fewer than $r$ vertices leaves it connected. \\textbf{Conjecture (Dai et al.).} Let $r\\ge 2$ be an integer, so that $r+1\\ge 3$ as the definition of $K_{1,s}$-freeness requires. Let $G$ be a $K_{1,r+1}$-free split graph with at least three vertices. If $G$ is $r$-connected, then $G$ is Hamiltonian, i.e. $G$ has a cycle through all of its vertices. (The cases $r=2$ and $r=3$ are known results: Theorems 1.1 and 1.4 of the source. Some readings take $r\\ge 3$; see the ambiguities.)",
+   "source_tex": "(Dai et al. \\cite{07}) \\label{Conjecture 1.5}\n\t\t Let $G$ be a $K_{1,r+1}$-free split graph with at least three vertices. If $G$ is $r$-connected, then $G$ is Hamiltonian.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2611.32794-02",
+   "label": "Conjecture 1.7",
+   "attribution": null,
+   "statement": "All graphs are finite, simple and undirected. A graph $G$ is a split graph if $V(G)=W\\cup J$ (disjoint) where $W$ is a maximum clique and $J$ is an independent set (either may be empty; in the source a split graph is also assumed connected). For $r\\ge 3$, $G$ is $K_{1,r}$-free if it has no induced subgraph isomorphic to the star $K_{1,r}$. $G$ is $r$-connected if $|V(G)|>r$ and removing any fewer than $r$ vertices leaves it connected. $G$ is Hamilton-connected if for every pair of distinct vertices $u,v$ there is a Hamiltonian path of $G$ from $u$ to $v$.\n\nConjecture (Liu et al.): Let $r\\ge 3$ be an integer. Every $r$-connected $K_{1,r}$-free split graph is Hamilton-connected.\n\nKnown: true for $r=3$ and $r=4$ (Liu et al. 2023). Open for $r\\ge 5$. (Ambiguity: the text does not state the minimum order explicitly. $r$-connectivity implies $|V|\\ge r+1$.)",
+   "source_tex": "(Liu et al. \\cite{06}) \\label{Conjecture 1.7}\n\t\t Let $r\\ge 3$ be an integer. Every $r$-connected $K_{1,r}$-free split graph is Hamilton-connected.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2611.32794-03",
+   "label": "Conjecture 1.10",
+   "attribution": null,
+   "statement": "All graphs are finite, simple, undirected. Let K_{1,4} be the star with one center and four leaves, and let K_{1,4}+e be the graph obtained from K_{1,4} by adding one edge between two of its leaves (two nonadjacent vertices of K_{1,4}). A graph G is {K_{1,4}, K_{1,4}+e}-free if G has no induced subgraph isomorphic to K_{1,4} or to K_{1,4}+e. Conjecture (Ryjáček et al.): Every 4-connected {K_{1,4}, K_{1,4}+e}-free graph G with minimum degree \\delta(G) \\ge 6 is Hamiltonian (i.e., has a cycle through all vertices). Note: the paper states that this is equivalent to the conjecture that every 4-connected line graph with minimum degree at least 5 is Hamiltonian (Conjecture 1.11), and that the 5-connected version is listed as a theorem (Theorem 1.9) in the text, which is probably a misprint in the source, since it is the conjecture of Ryjáček et al. for 5-connected graphs. Ambiguity: the exact definition of 'order' or the case of small graphs is not specified; take all graphs satisfying the hypotheses.",
+   "source_tex": "(Ryj\\'a\\v{c}ek et al. \\cite{18}) \\label{Conjecture 1.10}\n\t\tEvery $4$-connected $\\{K_{1,4}, K_{1,4}+e\\}$-free graph with minimum degree at least $6$ is Hamiltonian.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2611.32794-04",
+   "label": "Conjecture 1.11",
+   "attribution": null,
+   "statement": "Conjecture (Ryjáček, Vrána, et al.). Every 4-connected line graph $L(H)$ (simple finite graphs, $L(H)$ the line graph of a graph $H$) with minimum degree $\\delta(L(H))\\ge 5$ is Hamiltonian, i.e. contains a cycle through all vertices. Connectivity is vertex connectivity. Note: this is stated in the source as equivalent to the conjecture that every 4-connected $\\{K_{1,4},K_{1,4}+e\\}$-free graph with minimum degree at least 6 is Hamiltonian (the source says 'two equivalent conjectures'; the minimum degree thresholds 5 and 6 in the two statements are as written in the source and the equivalence is not verified here). It is a weakening of Thomassen's conjecture (every 4-connected line graph is Hamiltonian), which is equivalent to Matthews–Sumner's conjecture and is still open.",
+   "source_tex": "(Ryj\\'a\\v{c}ek et al. \\cite{18}) \\label{Conjecture 1.11}\n\t\tEvery $4$-connected line graph with minimum degree at least $5$ is Hamiltonian.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Structural Graph Theory"
+}

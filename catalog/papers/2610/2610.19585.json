@@ -1,0 +1,30 @@
+{
+ "arxiv": "2610.19585",
+ "version": "v1",
+ "title": "A short open space curve of unit width",
+ "authors": [
+  "Tinko Sebastian Bartels",
+  "Dennis Kevin Choy",
+  "Ruixiang Wu",
+  "Tongxin Li"
+ ],
+ "date": "2026-10-14",
+ "category": "math.MG",
+ "area": "Geometry & Topology",
+ "abstract": "In this work, we propose a curve to be a minimum of length among rectifiable, continuous curves of unit width in three-dimensional Euclidean space. We show that a previously conjectured minimizer of that problem is not of unit width, give the numerical derivation of a candidate family of unit width curves, prove that it admits a strict local minimum within that candidate family and that this minimum is of unit width and length $3.905124162243593\\ldots$. The curve consists of eight straight segments, two cone geodesics, and three circular helices. Its parameters are specified by a uniquely isolated solution of the joining and stationarity equations. To establish unit width in every direction, we combine analytic estimates with interval arithmetic on a finite covering of the remaining directions. We conjecture that the curve is globally minimizing. We supplement this work with the programs used to identify the candidates, replicate the computer-assisted parts of our proof, as well as a formalization of our proof in Lean.",
+ "problems": [
+  {
+   "id": "2610.19585-01",
+   "label": "conj:global-minimum",
+   "attribution": null,
+   "statement": "For a continuous curve $\\gamma:[0,1]\\to\\mathbb R^3$, define its width\n$$w(\\gamma)=\\min_{u\\in S^2}\\Big(\\max_{t}\\langle\\gamma(t),u\\rangle-\\min_{t}\\langle\\gamma(t),u\\rangle\\Big),$$\ni.e. the minimal width of a closed slab between two parallel planes containing the image of $\\gamma$. This equals the width of the convex hull $\\operatorname{conv}\\gamma([0,1])$. Let $L(\\gamma)$ be the length of $\\gamma$. Let $\\Gamma$ be the specific curve built in the paper (Bartels–Choy–Wu–Li, 2026). It consists of eight straight segments, two cone geodesics and three circular helices. Its parameters are the isolated solution of certain joining and stationarity equations. The paper proves that $w(\\Gamma)=1$ and that $L(\\Gamma)=3.905124162243593\\ldots$. Conjecture: every rectifiable curve $\\gamma:[0,1]\\to\\mathbb R^3$ with $w(\\gamma)=1$ satisfies $L(\\gamma)\\ge L(\\Gamma)$. Equivalently, the infimum of $L(\\gamma)/w(\\gamma)$ over open rectifiable space curves equals $3.905124162243593\\ldots$, and $\\Gamma$ attains it. (Note: the exact parameters of $\\Gamma$ are not given in this excerpt. For the falsifiable part, only the numerical value of $L(\\Gamma)$ matters. Any curve with $L/w<3.905124162243593$ would refute the conjecture.)",
+   "source_tex": "\\label{conj:global-minimum}\nThe curve $\\Gamma$ is a shortest rectifiable curve in $\\R^3$ of unit width, i.e.\nevery rectifiable curve $\\gamma:[0,1]\\to\\R^3$ with $w(\\gamma)=1$ satisfies\n\\[\n L(\\gamma)\\ge L(\\Gamma).\n\\]",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Metric & Discrete Geometry"
+}

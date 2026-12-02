@@ -1,0 +1,29 @@
+{
+ "arxiv": "2611.00572",
+ "version": "v1",
+ "title": "Total dominating sets and four-colorings of planar triangulations",
+ "authors": [
+  "Hyemin Kwon",
+  "Boram Park",
+  "Yoshio Sano"
+ ],
+ "date": "2026-10-31",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "In 2018, Goddard and Henning conjectured that every planar triangulation on at least four vertices has two disjoint total dominating sets. It was proved by Francis, Illickan, Jose, and Rajendraprasad in 2024. As a strengthening of this result, Goddard and Henning also conjectured that every planar triangulation with at least four vertices has a proper $4$-coloring with color classes $C_1,C_2,C_3,C_4$ such that $C_1\\cup C_2$ and $C_3\\cup C_4$ are total dominating sets. In this paper, we disprove this conjecture: for every $n\\ge 36$ there is a planar triangulation with $n$ vertices without such a coloring. As another strengthening of the result by Francis, Illickan, Jose, and Rajendraprasad, they conjectured that every near-triangulation has a $4$-coloring, not necessarily proper, in which every vertex $v$ sees at least $\\min \\{ \\operatorname{deg}(v),3 \\}$ colors on its neighbors. We prove this conjecture for all planar triangulations.",
+ "problems": [
+  {
+   "id": "2611.00572-02",
+   "label": "conj:FIJR",
+   "attribution": null,
+   "statement": "A near-triangulation is a simple 2-connected plane graph $G$ in which every bounded face is a triangle; the outer face is bounded by a cycle of arbitrary length. (This is the usual convention; the excerpt does not define it.) A planar triangulation is the special case where the outer face is also a triangle. A 4-coloring is any map $c: V(G)\\to\\{1,2,3,4\\}$. It does not have to be proper. A vertex $v$ sees the colors in $c(N(v))$, where $N(v)$ is the open neighborhood of $v$.\n\nConjecture (Francis, Illickan, Jose, Rajendraprasad 2024, Conj. 1): every near-triangulation $G$ has a 4-coloring $c$ such that $|c(N(v))|\\ge \\min\\{\\deg(v),3\\}$ for every $v\\in V(G)$.\n\nEquivalently, when $\\delta(G)\\ge 3$: there are color classes $C_1,\\dots,C_4$ such that $C_i\\cup C_j$ is a total dominating set for every $i\\ne j$.\n\nStatus: Kwon–Park–Sano (2026) prove this for every planar triangulation. The case of near-triangulations whose outer face is not a triangle is not covered by their theorem and is still open. It does not follow trivially: adding an apex vertex adjacent to the whole outer cycle gives a triangulation, but the outer vertices then lose a neighbor, so the property is not inherited.",
+   "source_tex": "{FIJR}}]\\label{conj:FIJR}\nEvery near-triangulation $G$ has a $4$-coloring in which every vertex $v$ sees at least $\\min\\{\\deg(v),3\\}$ colors.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Graph Colouring"
+}

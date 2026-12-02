@@ -1,0 +1,29 @@
+{
+ "arxiv": "2609.32738",
+ "version": "v1",
+ "title": "Network Topology That Excludes Braess's Paradox and Maintains Monotonicity in Flows Over Time",
+ "authors": [
+  "Xujin Chen",
+  "Xiyuan Deng",
+  "Changjun Wang"
+ ],
+ "date": "2026-09-26",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "In the game of \\emph{flow over time}, infinitesimal flow particles aim to travel from a source to a sink in a network as quickly as possible. Under the Vickrey bottleneck model, the congestion effects on network edges are captured through FIFO queues, which arise when the inflow into an edge exceeds its capacity. This work addresses two open conjectures about the game: 1) the characterization of networks that are immune to Braess's paradox, and 2) the monotonicity relationship between the network inflow rate and the overall flow makespan. We show that a single class of network topologies, called \\emph{chains of bipolar pseudo-arborescences} (\\emph{BPAs}), fully resolves the first conjecture and yields partial progress on the second. Chains of BPAs constitute precisely the cases left open by Macko et al.~(2013) in their study of Braess's paradox for flow over time. By structurally characterizing the dynamic evolution of Nash flows over time on such networks, we prove that removing edges from these networks never decreases the maximum equilibrium latency. Combined with the results of Macko et al., this establishes a necessary and sufficient condition: \\emph{a network does not admit Braess's paradox for flow over time if and only if it is a chain of BPAs}, thereby resolving their conjecture. Furthermore, we confirm the monotonicity conjecture of Correa et al.~(2021) for all chains of BPAs. This result strictly generalizes the previously known monotonicity for chains of parallel paths under uniform inflows.",
+ "problems": [
+  {
+   "id": "2609.32738-02",
+   "label": null,
+   "attribution": "Monotonicity Conjecture",
+   "statement": "**Model.** Let $G=(V,E)$ be a finite directed graph with source $s$ and sink $t$. Each arc $e$ has a capacity $\\nu_e>0$ and a transit time $\\tau_e\\ge 0$. Assume that every directed cycle has strictly positive total transit time. (Without loss of generality, every node lies on some $s$–$t$ path.) The dynamics follow the Vickrey point-queue model. A particle that enters $e$ at time $\\theta$ first waits in a FIFO queue of length $z_e(\\theta)$ and then traverses $e$ in time $\\tau_e$. The queue grows whenever the inflow rate exceeds $\\nu_e$, and the outflow rate is at most $\\nu_e$. Flow enters at $s$ at constant rate $\\mu>0$ during $[0,M/\\mu]$, so the total volume is $M>0$. (Equivalently, the inflow runs at rate $\\mu$ forever and we look only at the first $M$ units; by causality this gives the same result.) A *dynamic equilibrium* (Nash flow over time, Koch–Skutella) is a feasible flow over time in which almost every particle uses a path that is a shortest path for its departure time, i.e. one that minimizes its arrival time. Its earliest-arrival labels $\\ell_v(\\theta)$ are uniquely determined (Cominetti–Correa–Larré).\n\n**Conjecture (Monotonicity; Correa–Cristi–Oosterwijk).** Let $T^{\\mathrm{EQ}}(\\mu)=\\ell_t(M/\\mu)$ be the equilibrium makespan, i.e. the time by which all $M$ units of flow have reached $t$. Then for every such network $(G,\\nu,\\tau,s,t)$, every $M>0$ and all rates $\\mu_1>\\mu_2>0$,\n$$T^{\\mathrm{EQ}}(\\mu_1)\\le T^{\\mathrm{EQ}}(\\mu_2).$$",
+   "source_tex": "Consider a network $G$ and two fixed inflow rates $\\mu_1 > \\mu_2$, with corresponding dynamic equilibria. Let $T_1^{\\mathrm{EQ}}$ and $T_2^{\\mathrm{EQ}}$ denote the makespans for routing $M$ units of flow under these equilibria. Then $T_1^{\\mathrm{EQ}} \\le T_2^{\\mathrm{EQ}}$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Games on Graphs"
+}

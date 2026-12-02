@@ -1,0 +1,39 @@
+{
+ "arxiv": "2608.27058",
+ "version": "v2",
+ "title": "Modular periodicity of the Euler up/down numbers at odd prime powers",
+ "authors": [
+  "Berke Güleç"
+ ],
+ "date": "2026-08-27",
+ "category": "math.NT",
+ "area": "Number Theory",
+ "abstract": "Let $E_n$ denote the number of alternating permutations of $\\{1,\\dots,n\\}$, equivalently characterized by $\\sum_{n\\ge0}E_nz^n/n!=\\sec z+\\tan z$. For every $q\\ge1$, the sequence $(E_n\\bmod q)_{n\\ge0}$ is eventually periodic; let $d(q)$ and $s(q)$ denote its minimal eventual period and preperiod. For every odd prime $p$, Knuth and Buckholtz proved $d(p)=\\operatorname{lcm}(p-1,4)$ together with \\[ d(p^r)\\mid p^{r-1}d(p), \\qquad s(p^r)\\le r, \\] and Ramassamy conjectured that both bounds are attained for every $r\\ge1$. In this paper, we introduce an algebraic frequency expansion for the Euler zig-zag numbers using Hurwitz series over the coefficient ring $S_r=(\\mathbb Z/p^r\\mathbb Z)[x]/(x^2+1)$. More precisely, the corresponding Hurwitz series is represented as a finite combination of formal exponential modes, in a manner reminiscent of Fourier analysis. Using this expansion, we prove \\[ d(p^r)=p^{r-1}d(p) \\qquad \\text{for every odd prime $p$ and every $r\\ge1$}, \\] thereby establishing Ramassamy's period conjecture. We also disprove the preperiod conjecture by proving \\[ s(5^5)=4<5. \\] Finally, we prove that $5^5$ is the smallest odd prime power for which $s(p^r)\\ne r$, and based on our findings we further conjecture \\[ s(p^r)\\ge r-2 \\] for every odd prime $p$ and every $r\\ge2$.",
+ "problems": [
+  {
+   "id": "2608.27058-01",
+   "label": "conj:preperiod-lower",
+   "attribution": null,
+   "statement": "Let $E_n$ ($n\\ge0$) be the Euler zig-zag (up/down) numbers, defined by $\\sum_{n\\ge0}E_n z^n/n!=\\sec z+\\tan z$. So $E_0=E_1=E_2=1$, $E_3=2$, $E_4=5$, $E_5=16$, $E_6=61,\\dots$, and for $n\\ge1$, $E_n$ counts the alternating permutations of $\\{1,\\dots,n\\}$. For every integer $q\\ge1$ the sequence $(E_n \\bmod q)_{n\\ge0}$ is eventually periodic. Let $d(q)$ be its minimal eventual period and let $s(q)$ be its preperiod, i.e. the least $s\\ge0$ such that $E_{n+d(q)}\\equiv E_n \\pmod q$ for all $n\\ge s$. Known results: $d(p)=\\operatorname{lcm}(p-1,4)$ and $s(p^r)\\le r$ (Knuth–Buckholtz), and $d(p^r)=p^{r-1}d(p)$ (proved in the source paper).\n\n**Conjecture.** For every odd prime $p$ and every integer $r\\ge2$,\n$$ s(p^r)\\ge r-2. $$\n\nRemark (from the source; the full criterion table is not reproduced in the excerpt): the paper reduces $s(p^r)$ to elementary divisibility tests on $E_{r-1},E_{r-2},\\dots$. From the worked example ($5\\mid E_4$ and $5^2\\nmid E_3$ give $s(5^5)=4$) and the reported example $s(43^{980})=978$, the criterion seems to be $s(p^r)=r-k$, where $k\\ge0$ is the largest integer such that $p^j\\mid E_{r-j}$ for $j=1,\\dots,k$. Under this reading, a counterexample is an odd prime $p$ and an $n\\ge0$ (with $r=n+3$) such that $p\\mid E_{n+2}$, $p^2\\mid E_{n+1}$ and $p^3\\mid E_n$. This reading is inferred and has not been checked against the paper's table. It should be confirmed, for example by computing $s(p^r)$ directly for small cases.",
+   "source_tex": "\\label{conj:preperiod-lower}\nFor every odd prime $p$ and every $r\\ge2$,\n\\[\ns(p^r)\\ge r-2.\n\\]",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2608.27058-02",
+   "label": null,
+   "attribution": null,
+   "statement": "Let $E_n$ be the Euler up/down (zig-zag) numbers, $\\sum_{n\\ge0}E_n z^n/n! = \\sec z+\\tan z$ (so $E_0=E_1=E_2=1, E_3=2, E_4=5, E_5=16, E_6=61,\\dots$). For an integer $q\\ge1$ the sequence $(E_n \\bmod q)_{n\\ge0}$ is eventually periodic; let $d(q)$ be its minimal eventual period and $s(q)$ its preperiod, i.e. the least $s\\ge0$ such that $E_{n+d(q)}\\equiv E_n \\pmod q$ for all $n\\ge s$. Known: for odd primes $p$, $d(p^r)=p^{r-1}\\operatorname{lcm}(p-1,4)$ and $1\\le s(p^r)\\le r$.\n\nConjecture A (Güleç): for every odd prime $p$ and every $r\\ge2$, $s(p^r)\\ge r-2$.\n\nStatement under consideration (Conjecture B): If Conjecture A is false (i.e. there exist an odd prime $p$ and $r\\ge2$ with $s(p^r)\\le r-3$), then for every integer $k\\ge3$ there exist an odd prime $p$ and an integer $r\\ge2$ with $s(p^r)=r-k$.\n\nRemarks: B is a conditional (meta) statement; it holds vacuously if A is true. Since $s(p^r)\\ge1$, $s(p^r)=r-k$ requires $r\\ge k+1$. The paper reduces $s(p^r)$ to a table of divisibility tests (apparently $s(p^r)<r$ iff $p\\mid E_{r-1}$, and deeper drops need further conditions such as $p^2\\mid E_{r-2}$, etc.), but the excerpt does not state that criterion completely.",
+   "source_tex": "If Conjecture~\\ref{conj:preperiod-lower} is false, then for every\ninteger $k\\ge3$ there exist an odd prime $p$ and an integer $r\\ge 2$ such that\n\\[\ns(p^r)=r-k.\n\\]",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Partitions & q-Series"
+}

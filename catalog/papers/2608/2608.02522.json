@@ -1,0 +1,27 @@
+{
+ "arxiv": "2608.02522",
+ "version": "v2",
+ "title": "Locally bipartite subgraphs via multicolor Ramsey numbers",
+ "authors": [
+  "Raphael Steiner"
+ ],
+ "date": "2026-08-03",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "A famous conjecture of Erdős and Hajnal (1969) states that for every integer $g\\ge 4$ there is a smallest function $f_g:\\mathbb{N}\\to\\mathbb{N}$ such that every graph of chromatic number at least $f_g(k)$ contains a subgraph of chromatic number $k$ and girth at least $g$. So far, this has only been proved for $g=4$ by Rödl (1977), with $f_4(k)$ bounded by a tower of height $Θ(k^2\\log k)$. We exhibit a surprising connection between finding high-chromatic subgraphs of large odd-girth (avoiding short odd cycles) and lower-bounding multicolor Ramsey numbers of odd cycles. Using this connection, we prove that for every odd $g\\ge 5$ there is a function $h_g:\\mathbb{N}\\to\\mathbb{N}$ growing as a power tower of height $\\frac{g-3}{2}$ such that every graph of chromatic number at least $h_g(k)$ contains a subgraph of chromatic number at least $k$ and odd-girth at least $g$. This proves a conjecture of Mohar and Wu (2018), addresses a question of Erdős and Hajnal (1975), and for $g=5$ improves Rödl's bound on $f_4(k)$ to a single-exponential. We extend this to a much more general meta-theorem which applies to many graph parameters: if $f$ is the fractional chromatic number, the Hall ratio, or the strict vector chromatic number (Lovász-Theta-function of the complement), then for every $k,g\\in\\mathbb{N}$, every graph $G$ with sufficiently large $f(G)$ contains a subgraph $G'$ of odd-girth at least $g$ with $f(G')\\ge k$. The key Ramsey-theoretic ingredient is a new lower bound on Ramsey numbers of odd cycles. For $p\\ge 1$, let $\\mathcal{O}_p=\\{C_3,C_5,\\ldots,C_{2p+1}\\}$. We show that $R_k(\\mathcal{O}_p)\\ge(\\log^{(p-1)}k)^{k/3-o(k)}$ for every fixed $p$, where $\\log^{(p-1)}$ denotes the $(p-1)$-fold iterated logarithm. This yields the first superexponential lower bound on multicolor Ramsey numbers of fixed odd cycles, and extends the recent breakthrough by OpenAI for triangles.",
+ "problems": [
+  {
+   "id": "2608.02522-01",
+   "label": "con:erdhajnal",
+   "attribution": null,
+   "statement": "All graphs are finite and simple. The chromatic number $\\chi(G)$ is the least number of colors in a proper vertex coloring of $G$. The girth of $G$ is the length of a shortest cycle in $G$ ($\\infty$ if $G$ is acyclic). A subgraph of $G$ is any graph $H$ with $V(H)\\subseteq V(G)$ and $E(H)\\subseteq E(G)$; it does not have to be induced.\n\nConjecture (Erdős–Hajnal, 1969). For every integer $g\\ge 4$ there is a function $f_g:\\mathbb{N}\\to\\mathbb{N}$ with the following property. For every $k\\in\\mathbb{N}$, every graph $G$ with $\\chi(G)\\ge f_g(k)$ contains a subgraph $H$ with $\\chi(H)\\ge k$ and girth at least $g$.\n\nEquivalently: for all $g\\ge 4$ and $k$ there is a number $N=N(g,k)$ such that every graph with $\\chi(G)\\ge N$ has a subgraph with $\\chi\\ge k$ and no cycles of length less than $g$. The word \"smallest\" in the source only refers to the least such function, which exists whenever some such function exists.\n\nKnown results: Rödl (1977) proved the case $g=4$ (triangle-free subgraphs). The case $g\\ge 5$ is open. Pettie–Tardos–Walczak showed that $f_5(k)$, if it exists, grows at least like a tower of height linear in $k$. The paper under discussion proves the weaker odd-girth version, a conjecture of Mohar–Wu.",
+   "source_tex": "\\label{con:erdhajnal}\nFor every integer $g\\ge 4$ there exists a (smallest) function $f_g:\\mathbb{N}\\rightarrow \\mathbb{N}$ such that every graph $G$ of chromatic number at least $f_g(k)$ contains a subgraph with chromatic number at least $k$ and girth at least $g$.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Graph Colouring"
+}

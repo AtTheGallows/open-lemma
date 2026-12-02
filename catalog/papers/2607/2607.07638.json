@@ -1,0 +1,51 @@
+{
+ "arxiv": "2607.07638",
+ "version": "v3",
+ "title": "A new kind of numbers and related congruences",
+ "authors": [
+  "Zhi-Wei Sun"
+ ],
+ "date": "2026-07-08",
+ "category": "math.NT",
+ "area": "Number Theory",
+ "abstract": "For integers $l>0$ and $m\\geqslant0$, we introduce the numbers $$S_l^{(m)}(n) = \\sum_{k_1,\\ldots,k_l\\in\\mathbb N\\atop k_1+\\cdots+k_l = n} \\binom n{k_1,\\ldots,k_l}^m \\ \\ (n=0,1,2,\\ldots),$$ and prove that for any prime $p$ not dividing $l+1$ we have the congruence $$\\sum_{n=1}^{p-1}\\frac{(-1)^{mn}}{n^{m-1}}S_l^{(m)}(n)\\equiv0\\pmod p.$$ We also obtain a $q$-analogue of this result. For the Domb numbers given by $$D(n)=\\sum_{k=0}^n\\binom nk^2\\binom{2k}k\\binom{2(n-k)}{n-k}=S_4^{(2)}(n)\\ \\ (n=0,1,2,\\ldots),$$ we confirm a previous conjecture which states that $$\\sum_{n=1}^{p-1}\\frac{D(n)}n\\equiv\\left(\\frac p3\\right)\\frac 25pB_{p-2}\\left(\\frac13\\right)\\pmod{p^2}$$ for any prime $p$, where $(\\frac p3)$ is the Legendre symbol, and $B_{p-2}(x)$ is the Bernoulli polynomial of degree $p-2$.",
+ "problems": [
+  {
+   "id": "2607.07638-01",
+   "label": null,
+   "attribution": null,
+   "statement": "For $n\\in\\mathbb N=\\{0,1,2,\\dots\\}$ let the Domb numbers be\n$$D(n)=\\sum_{k=0}^n\\binom nk^2\\binom{2k}k\\binom{2(n-k)}{n-k}$$\n(so $D(0),D(1),\\dots = 1,4,28,256,2716,\\dots$). Conjecture (Z.-W. Sun, 2011; Conjecture 5.1 in Sun 2013 and Conjecture 76 in Sun 2019): for every prime $p>5$,\n$$\\sum_{k=0}^{p-1}D(k)\\equiv\\begin{cases}4x^2-2p \\pmod{p^2} & \\text{if } p\\equiv 1,4 \\pmod{15} \\text{ and } p=x^2+15y^2\\ (x,y\\in\\mathbb Z),\\\\ 2p-12x^2 \\pmod{p^2} & \\text{if } p\\equiv 2,8 \\pmod{15} \\text{ and } p=3x^2+5y^2\\ (x,y\\in\\mathbb Z),\\\\ 0 \\pmod{p^2} & \\text{if } \\left(\\frac{-15}{p}\\right)=-1,\\ \\text{i.e. } p\\equiv 7,11,13,14 \\pmod{15}.\\end{cases}$$\nHere $\\left(\\frac{\\cdot}{p}\\right)$ is the Legendre symbol. (The representations exist by genus theory for discriminant $-60$, and $x^2$ is uniquely determined, so the right-hand sides are well defined.)",
+   "source_tex": "Let $p>5$ be a prime. Then\n\\begin{align*}&\\sum_{k=0}^{p-1}D(k)\n\\\\\\eq&\\begin{cases} 4x^2-2p\\pmod{p^2}&\\t{if}\\ p\\eq1,4\\ (\\mo\\ 15)\\ \\t{and}\\ p=x^2+15y^2,\n\\\\2p-12x^2\\pmod{p^2}&\\t{if}\\ p\\eq2,8\\ (\\mo\\ 15)\\ \\t{and}\\ p=3x^2+5y^2,\n\\\\0\\pmod{p^2}&\\t{if}\\ (\\f{-15}{p})=-1,\\ \\t{i.e.,}\\ p\\eq 7,11,13,14\\pmod{15}.\\end{cases}\n\\end{align*}\nwhere $(\\f{\\cdot}p)$ is the Legendre symbol, and $x$ and $y$ are integers.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2607.07638-02",
+   "label": null,
+   "attribution": null,
+   "statement": "Domb numbers: $D(n)=\\sum_{k=0}^n\\binom nk^2\\binom{2k}k\\binom{2(n-k)}{n-k}$ for $n\\ge 0$. Lucas sequences with parameters $(11,1)$: $u_0=0$, $u_1=1$, $u_{n+1}=11u_n-u_{n-1}$; $v_0=2$, $v_1=11$, $v_{n+1}=11v_n-v_{n-1}$ (for $n\\ge1$). So $u_n=(\\alpha^n-\\beta^n)/(\\alpha-\\beta)$ and $v_n=\\alpha^n+\\beta^n$ with $\\alpha,\\beta=(11\\pm3\\sqrt{13})/2$; the discriminant is $117=9\\cdot13$.\n\nConjecture (Z.-W. Sun). Let $p$ be an odd prime.\n(i) If $\\left(\\frac p3\\right)=1$ or $\\left(\\frac p{13}\\right)=1$ (Legendre symbols), then $\\sum_{k=0}^{p-1}D(k)u_k\\equiv0\\pmod{p^2}$. If moreover $\\left(\\frac p3\\right)=\\left(\\frac p{13}\\right)=1$, then $\\sum_{k=0}^{p-1}D(k)u_k\\equiv0\\pmod{p^3}$.\n(ii) If the Jacobi symbol $\\left(\\frac p{39}\\right)=-1$, then $\\sum_{k=0}^{p-1}D(k)v_k\\equiv0\\pmod{p^2}$.\n\n(The paper does not prove this. The symbols are $0$ for $p=3$ or $p=13$, so for those primes the hypothesis depends only on the other symbol.)",
+   "source_tex": "Let $p$ be an odd prime.\n\n{\\rm (i)} If one of the Legendre symbols $(\\frac p3)$ and $(\\frac p{13})$ is $1$, then\n$$\\sum_{k=0}^{p-1}D(k)u_k\\equiv0\\pmod{p^2}.$$\nMoreover, when $(\\frac p3)=(\\frac p{13})=1$, we have\n$$\\sum_{k=0}^{p-1}D(k)u_k\\equiv0\\pmod{p^3}.$$\n\n{\\rm (ii)} If the Jacobi symbol $(\\frac p{39})$ is $-1$, then\n$$\\sum_{k=0}^{p-1}D(k)v_k\\equiv0\\pmod{p^2}.$$",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2607.07638-03",
+   "label": null,
+   "attribution": null,
+   "statement": "For integers $n\\ge 0$ define\n$$S_3^{(3)}(n)=\\sum_{\\substack{k_1,k_2,k_3\\in\\mathbb N=\\{0,1,2,\\dots\\}\\\\ k_1+k_2+k_3=n}}\\binom{n}{k_1,k_2,k_3}^3=\\sum_{k_1+k_2+k_3=n}\\left(\\frac{n!}{k_1!\\,k_2!\\,k_3!}\\right)^3 .$$\nSo $S_3^{(3)}(0)=1$, $S_3^{(3)}(1)=3$, $S_3^{(3)}(2)=3+3\\cdot 8=27$, and so on.\n\nConjecture (Z.-W. Sun):\n(a) The sequence $\\big(S_3^{(3)}(n+1)/S_3^{(3)}(n)\\big)_{n\\ge 0}$ is strictly increasing and converges to $27$.\n(b) The sequence $\\Big(\\sqrt[n+1]{S_3^{(3)}(n+1)}\\big/\\sqrt[n]{S_3^{(3)}(n)}\\Big)_{n\\ge 1}$ is strictly decreasing and converges to $1$.\n\nPart (a) is equivalent to strict log-convexity of $S_3^{(3)}(n)$ for $n\\ge 0$, together with the limit. The limits follow from the asymptotics $S_3^{(3)}(n)\\sim C\\,27^n n^{-2}$ that one expects from a saddle-point or Laplace estimate. The open content is the strict monotonicity for every $n$.",
+   "source_tex": "The sequence $(S_3^{(3)}(n+1)/S_3^{(3)}(n))_{n\\gs0}$\nis strictly increasing to the limit $27$, and the sequence\n$$\\l(\\!\\!\\root{n+1}\\of{S_3^{(3)}(n+1)}\\bigg/\\root n\\of{S_3^{(3)}(n)}\\r)_{n\\gs1}$$\nis strictly decreasing to the limit $1$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Modular & Automorphic Forms"
+}

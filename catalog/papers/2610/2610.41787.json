@@ -1,0 +1,42 @@
+{
+ "arxiv": "2610.41787",
+ "version": "v1",
+ "title": "Ore-degree conditions for hypergraph matchings",
+ "authors": [
+  "Mingyang Guo",
+  "Tianhong Kan",
+  "Hongliang Lu",
+  "Feihong Yuan"
+ ],
+ "date": "2026-10-30",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "Let $σ_k(H)$ be the minimum sum of the vertex degrees over all non-edges of an $n$-vertex $k$-uniform hypergraph $H$. For every $k\\ge3$, $n\\geq ks$ and sufficiently large $n$, we establish a sharp Ore-type degree condition that forces a matching of size $s$ in $H$. Specifically, we prove that if \\[ σ_k(H)>\\max\\left\\{ k\\left(\\binom{n-1}{k-1}-\\binom{n-s}{k-1}\\right), (k-c)\\binom{ks-2}{k-1}\\right\\}, \\] then $H$ has a matching of size $s$, where $c=n-ks+1$. In particular, this proves a conjecture of Balogh, Palmer and Raeisi for $k\\geq 3$ and sufficiently large $n$.",
+ "problems": [
+  {
+   "id": "2610.41787-01",
+   "label": "EMCconj",
+   "attribution": "Erdős Matching Conjecture",
+   "statement": "Let $n,s,k$ be positive integers with $k\\ge 2$ and $n\\ge k(s+1)-1$. A $k$-uniform hypergraph ($k$-graph) $H$ on vertex set $[n]=\\{1,\\dots,n\\}$ is a family $E(H)\\subseteq\\binom{[n]}{k}$ of $k$-element subsets (no repeated edges); $e(H)=|E(H)|$. A matching is a set of pairwise disjoint edges, and $\\nu(H)$ is the maximum size of a matching. Conjecture (Erdős, 1965): if $\\nu(H)\\le s$, then\n$$e(H)\\le \\max\\left\\{\\binom{n}{k}-\\binom{n-s}{k},\\ \\binom{k(s+1)-1}{k}\\right\\}.$$\nThe two terms correspond to the extremal constructions: all $k$-sets meeting a fixed $s$-set, and all $k$-subsets of a fixed $(k(s+1)-1)$-set. (For $k=2$ this is the Erdős–Gallai theorem; the case $k=3$ was settled by Frankl; for general $k$ it is known for $n\\ge \\tfrac{5}{3}sk$ or so and for large $n$ relative to $s,k$ (Frankl, Kupavskii et al.), but it remains open in the intermediate range in general.)",
+   "source_tex": "\\label{EMCconj}\n\tLet $n,s,k$ be three positive integers such that $k\\geq2$ and $n\\geq k(s+1)-1$. If $H$ is a $k$-graph on $[n]$ and $\\nu(H)\\leq s$, then\n\t\\begin{equation*}\n\te(H)\\leq\\max\\left\\{\\binom{n}{k}-\\binom{n-s}{k},\\binom{k(s+1)-1}{k}\\right\\}.\n\t\\end{equation*}",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2610.41787-02",
+   "label": "conj:BPR",
+   "attribution": "Balogh–Palmer–Raeisi",
+   "statement": "Let $k\\ge 3$, $s\\ge 2$, and $n>2ks$ be integers. A $k$-graph $H$ on vertex set $V$ with $|V|=n$ is a simple $k$-uniform hypergraph: $E(H)\\subseteq\\binom{V}{k}$. Here $d_H(v)$ is the number of edges containing $v$. A matching of size $s$ is a set of $s$ pairwise disjoint edges, and $\\nu(H)$ is the maximum size of a matching. The Ore-degree is\n$$\\sigma_k(H)=\\min\\Big\\{\\sum_{v\\in S} d_H(v)\\;:\\; S\\in\\binom{V}{k}\\setminus E(H)\\Big\\},$$\nthe minimum degree sum over all non-edges. (Convention, not stated explicitly in the source: if $H$ is complete, $\\sigma_k(H)=+\\infty$. Then the statement is trivial in that case, because $n\\ge ks$.)\n\nConjecture (Balogh–Palmer–Raeisi): if\n$$\\sigma_k(H)>k\\left(\\binom{n-1}{k-1}-\\binom{n-s}{k-1}\\right),$$\nthen $\\nu(H)\\ge s$.\n\nThe bound is tight. Take $H_k(n,s)$: split $V=U\\cup W$ with $|W|=s-1$, and let the edges be all $k$-sets $e$ with $1\\le|e\\cap W|\\le k-1$. This hypergraph has $\\nu=s-1$ and $\\sigma_k=k\\big(\\binom{n-1}{k-1}-\\binom{n-s}{k-1}\\big)$.\n\nStatus:\n- Balogh–Palmer–Raeisi proved it for $n\\ge 3k^2(s-1)$.\n- Zhang–Cao–Lu proved it for $n\\ge 3ks$ and $s$ sufficiently large.\n- Guo–Kan–Lu–Yuan (this paper) prove a sharp theorem for all $n\\ge ks$ and $n\\ge n_0(k)$. When $n>2ks$ the second term of their maximum is nonpositive, so their theorem implies the conjecture for every $n\\ge n_0(k)$.\n\nWhat remains open is only the range $2ks<n<n_0(k)$, where $n_0(k)$ is ineffective or unspecified. This is a finite set of triples $(n,s)$ for each $k$, but it is infinite over all $k$.",
+   "source_tex": "{BPR}}]\\label{conj:BPR}\nLet $n,s,k$ be integers such that $k\\ge3$, $s\\ge2$ and $n>2ks$. Every $n$-vertex $k$-graph $H$ satisfying\n\\[\n \\sigma_k(H)>k\\left(\\binom{n-1}{k-1}-\\binom{n-s}{k-1}\\right)\n\\]\ncontains a matching of size $s$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Hypergraphs & Set Systems"
+}

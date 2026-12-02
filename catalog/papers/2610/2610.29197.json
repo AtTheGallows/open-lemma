@@ -1,0 +1,41 @@
+{
+ "arxiv": "2610.29197",
+ "version": "v1",
+ "title": "The Local Dyadic Conjecture",
+ "authors": [
+  "Mahtab Alghasi",
+  "Bertrand Guenin",
+  "Levent Tunçel"
+ ],
+ "date": "2026-10-21",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "A rational with denominator a power of two is said to be dyadic. A long standing conjecture of Paul Seymour predicts that for an ideal clutter, the dual of the set covering problem always admits an optimal solution where all variables take dyadic values. We present a local version of this conjecture, and motivate it by proving an important special case.",
+ "problems": [
+  {
+   "id": "2610.29197-01",
+   "label": "dyadic-cn",
+   "attribution": null,
+   "statement": "A clutter $\\mathcal C$ is a family of subsets of a finite ground set $E$ such that no member properly contains another; assume $\\mathcal C$ is non-trivial, i.e. $\\mathcal C\\neq\\emptyset$ and $\\mathcal C\\neq\\{\\emptyset\\}$. Let $M(\\mathcal C)$ be the $0,1$ matrix whose rows are the incidence vectors of the members of $\\mathcal C$. $\\mathcal C$ is ideal if the polyhedron $P(\\mathcal C)=\\{x\\in\\mathbb R^E: x\\ge 0,\\ M(\\mathcal C)x\\ge \\mathbf 1\\}$ is integral, meaning all of its vertices are integer vectors. A rational number is dyadic if it can be written as $r/2^q$ with $r\\in\\mathbb Z$ and $q\\in\\mathbb Z_{\\ge0}$. A vector is dyadic if every entry is dyadic.\n\nConjecture (Seymour, 1975; Schrijver, Combinatorial Optimization, §79.3e): Let $\\mathcal C$ be an ideal clutter. Then for every $w\\in\\mathbb Z_{\\ge0}^{E}$ the linear program $\\max\\{\\mathbf 1^\\top y : M(\\mathcal C)^\\top y\\le w,\\ y\\ge 0\\}$ has an optimal solution $y$ that is dyadic.\n\nSince $\\mathcal C$ is ideal, the optimum equals $\\min\\{w^\\top x: x\\in P(\\mathcal C)\\}$, which is an integer.",
+   "source_tex": "\\label{dyadic-cn}\nLet $\\zC$ be an ideal clutter. Then for every $w\\in\\Z_+^{E(\\zC)}$ the linear program \\eqref{dual} has an optimal solution that is dyadic.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2610.29197-02",
+   "label": "corner-cn",
+   "attribution": null,
+   "statement": "A clutter $\\mathcal C$ on a finite ground set $E=E(\\mathcal C)$ is a family of subsets of $E$ (members) such that no member contains another. Let $M(\\mathcal C)\\in\\{0,1\\}^{\\mathcal C\\times E}$ be its member–element incidence matrix and $P(\\mathcal C)=\\{x\\in\\mathbb R^E: x\\ge 0,\\ M(\\mathcal C)x\\ge \\mathbf 1\\}$ its set-covering polyhedron (pointed). For $w\\in\\mathbb Z_+^E$ consider the primal $\\min\\{w^\\top x: x\\in P(\\mathcal C)\\}$ and its LP dual\n$$(\\mathrm{D})\\qquad \\max\\{\\mathbf 1^\\top y:\\ M(\\mathcal C)^\\top y\\le w,\\ y\\ge 0\\}.$$\n(The source labels the dual as an equation not shown in the excerpt; this is the standard dual, assumed here.) The set of optimal primal solutions is a face $F$ of $P(\\mathcal C)$, the $w$-optimal face. Two vertices of a pointed polyhedron are adjacent if they lie in a common 1-dimensional face (edge); a vertex $v$ is an integral corner if $v$ and all vertices adjacent to $v$ lie in $\\mathbb Z^E$ (extreme rays are not involved). A cover is a set $B\\subseteq E$ meeting every member; it is $w$-minimum if it minimizes $w(B)=\\sum_{j\\in B}w_j$. The weights $w$ are minimal if $w\\in\\mathbb Z_+^E$ and every $j\\in E$ lies in some $w$-minimum cover. A rational is dyadic if its reduced denominator is a power of $2$; a vector is dyadic if all its entries are.\n\nConjecture. Let $\\mathcal C$ be a clutter and $w$ minimal weights of $\\mathcal C$. If the $w$-optimal face of $P(\\mathcal C)$ contains a vertex that is an integral corner of $P(\\mathcal C)$, then (D) has an optimal solution that is dyadic.\n\nRemarks: adjacency/integral corner is meant with respect to $P(\\mathcal C)$ (not the face $F$); the reading “$F$ contains a vertex of $P(\\mathcal C)$ that is an integral corner of $P(\\mathcal C)$” is assumed. Since in an ideal clutter every vertex is an integral corner, the conjecture implies Seymour's Dyadic Conjecture (ideal clutter $\\Rightarrow$ (D) has a dyadic optimum for all $w\\in\\mathbb Z_+^E$).",
+   "source_tex": "\\label{corner-cn}\nLet $\\zC$ be a clutter and let $w$ be minimal weights of $\\zC$.\nIf the $w$-optimal face of $P(\\zC)$ contains an integral corner then \\eqref{dual} has an optimal solution that is dyadic.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Other Combinatorics"
+}

@@ -1,0 +1,40 @@
+{
+ "arxiv": "2609.00186",
+ "version": "v2",
+ "title": "Macroscopic scalar curvature bounds on surfaces",
+ "authors": [
+  "Otis Chodosh",
+  "Noa Vikman"
+ ],
+ "date": "2026-08-31",
+ "category": "math.DG",
+ "area": "Geometry & Topology",
+ "abstract": "We prove the generalized Geroch conjecture, and the corresponding hyperbolic conjecture, in dimension two.",
+ "problems": [
+  {
+   "id": "2609.00186-01",
+   "label": "conj:torus",
+   "attribution": "Generalized Geroch conjecture",
+   "statement": "Let $n\\ge 2$ and fix $r>0$. For a closed Riemannian manifold $(M^n,g)$, let $(\\tilde M,\\tilde g)$ be its universal cover with the lifted metric. Say $(M,g)$ has macroscopic scalar curvature positive at scale $r$, written $\\mathrm{scal}_r>0$, if for every $\\tilde x\\in\\tilde M$ the metric ball satisfies $\\mathrm{Vol}_{\\tilde g}(B_{\\tilde g}(\\tilde x,r))<\\omega_n r^n$, where $\\omega_n$ is the volume of the Euclidean unit ball in $\\mathbb R^n$. (By compactness this is the same as $\\max_{\\tilde x}\\mathrm{Vol}_{\\tilde g}(B_{\\tilde g}(\\tilde x,r))<\\omega_n r^n$.)\n\nConjecture (Gromov; stated by Guth): for every $n$ and every $r>0$, the torus $T^n$ has no Riemannian metric $g$ with $\\mathrm{scal}_r>0$. Equivalently, for every metric $g$ on $T^n$ and every $r>0$ there is a point $\\tilde x\\in\\mathbb R^n=\\tilde T^n$ with $\\mathrm{Vol}_{\\tilde g}(B(\\tilde x,r))\\ge\\omega_n r^n$.\n\nStatus: the paper proves the case $n=2$ (together with the hyperbolic analogue: if $(M^n,g_0)$ is closed hyperbolic and $\\mathrm{Vol}_g(M)<\\mathrm{Vol}_{g_0}(M)$, then $\\max_{\\tilde x}\\mathrm{Vol}_{\\tilde g}(B(\\tilde x,r))>\\mathrm{Vol}_{\\mathbb H^n}(B(o,r))$ for all $r>0$). The case of general $n\\ge 3$ stays open. As $r\\to0$ the condition recovers the classical theorem that $T^n$ has no metric of positive scalar curvature (Schoen–Yau, Gromov–Lawson).",
+   "source_tex": "\\label{conj:torus}\n    Fix $r>0$. The $n$-dimensional torus does not admit a Riemannian metric with $\\Scal_r>0$.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2609.00186-02",
+   "label": "conj:hyperbolic",
+   "attribution": null,
+   "statement": "Let $n\\ge 2$ and let $(M^n,g_0)$ be a closed (compact, without boundary) hyperbolic manifold, i.e. $g_0$ has constant sectional curvature $-1$. Let $g$ be any other Riemannian metric on $M$ with $\\mathrm{Vol}_g(M)<\\mathrm{Vol}_{g_0}(M)$. Let $\\tilde M$ be the universal cover of $M$ and $\\tilde g$ the lifted metric. Conjecture (Guth): for every $r>0$,\n$$\\max_{\\tilde x\\in\\tilde M}\\mathrm{Vol}_{\\tilde g}\\big(B_{\\tilde g}(\\tilde x,r)\\big)>\\mathrm{Vol}_{\\mathbb H^n}\\big(B(o,r)\\big),$$\nwhere $B_{\\tilde g}(\\tilde x,r)$ is the closed (or open; this makes no difference to the statement) metric ball of radius $r$ in $(\\tilde M,\\tilde g)$, and the right-hand side is the volume of a radius-$r$ ball in hyperbolic $n$-space. The maximum exists because $\\tilde g$ is invariant under the cocompact deck group. In the source paper (Chodosh–Vikman, 2026) the case $n=2$ is proved; the conjecture remains open for $n\\ge 3$. It is the macroscopic version of Schoen's conjecture that $\\mathrm{scal}_g\\ge -n(n-1)$ implies $\\mathrm{Vol}_g(M)\\ge\\mathrm{Vol}_{g_0}(M)$.",
+   "source_tex": "\\label{conj:hyperbolic}\n    Let $(M^n,g_0)$ be a closed hyperbolic manifold, and let $g$ be another metric on $M$ with $\\Vol_g(M)<\\Vol_{g_0}(M)$. Then the following inequality holds for all $r>0$\n    \\begin{equation*}\n    \\max_{\\tilde x\\in \\tilde M}\\Vol_{\\tilde g}(B_{\\tilde g}(\\tilde x,r))> \\Vol_{\\mathbb H^n}(B(o,r)).\n    \\end{equation*}",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Differential Geometry"
+}

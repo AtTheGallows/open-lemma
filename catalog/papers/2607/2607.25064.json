@@ -1,0 +1,51 @@
+{
+ "arxiv": "2607.25064",
+ "version": "v2",
+ "title": "Elementary equivalence of convex bodies in affine and projective languages",
+ "authors": [
+  "David Victor Feldman"
+ ],
+ "date": "2026-07-27",
+ "category": "math.MG",
+ "area": "Geometry & Topology",
+ "abstract": "Convex subsets of R^n carry two first-order structures: barycentric (affine) structure, with operations C_l(p,q)=(1-l)p+lq for l in [0,1], and betweenness (projective) structure, with ternary relation B(a,x,b) meaning x lies in [a,b]. Isomorphism means affine equivalence in the first and, for n at least 2 and sets open or closed, projective equivalence in the second. We ask when elementary equivalence already determines the body. Main theorem: two compact convex bodies of any dimension, with no regularity hypotheses, are elementarily equivalent in the barycentric language if and only if they are affinely equivalent. The proof rests on a definable compact family of gauges: simplices stationary for barycentric coordinates, with volume bounded below via the anticomplementary simplex. For the betweenness language we develop an interior von Staudt calculus, all quantifiers ranging over the body, making harmonic conjugacy and rational cross-ratio comparisons first-order; a relativization scheme then propagates planar separations to R^n. Consequences: the closed unit ball is separated from sum x_i^4 <= 1 for every n at least 2; and in the plane, projective categoricity holds outright for convex polygons and for bodies with real-analytic, positively curved, non-conic boundary, the latter via a definable finite projective invariant, the conic-cluster set: the points whose every boundary arc contains six co-conic extreme points. A general reduction isolates what remains of the projective conjecture: recovery of boundary coordinates in dimension at least three, and a definable compact gauge, obstructed exactly by non-compact projective symmetry, as on the quadric. For closed noncompact bodies the asymptotic structure is itself elementary: the dimensions of the recession cone and of the lineality space are determined by the betweenness theory, separating the solid cylinder from the slab.",
+ "problems": [
+  {
+   "id": "2607.25064-01",
+   "label": "conj:cat-projective",
+   "attribution": "Projective categoricity",
+   "statement": "Let $n\\ge 2$. A compact convex body is a compact convex set $K\\subseteq\\mathbb{R}^n$ (the paper's usage suggests nonempty interior; the source says \"compact convex bodies\" without restating whether full-dimensional, which we take as intended). View $K$ as a first-order structure in the betweenness language $\\mathcal{L}_B=\\{B\\}$, with $B$ a ternary relation interpreted on $K$ by $B(a,x,b)\\iff x\\in[a,b]=\\{(1-t)a+tb: t\\in[0,1]\\}$. Write $K\\equiv_{\\mathcal{L}_B}K'$ if the structures $(K,B)$ and $(K',B)$ satisfy exactly the same first-order $\\mathcal{L}_B$-sentences (quantifiers range over the points of the body). Two bodies are projectively equivalent if there is a projective transformation $T\\in\\mathrm{PGL}(n+1,\\mathbb{R})$, regular (no point sent to infinity) on $K$, with $T(K)=K'$.\n\nConjecture (projective categoricity). For compact convex bodies $K,K'\\subseteq\\mathbb{R}^n$, $n\\ge2$: $K\\equiv_{\\mathcal{L}_B}K'$ if and only if $K$ and $K'$ are projectively equivalent.\n\nThe \"if\" direction is immediate (a projective equivalence is an $\\mathcal{L}_B$-isomorphism). The paper proves the affine analogue (barycentric language, affine equivalence) and, in the projective language, the special cases of planar convex polygons and planar bodies with real-analytic, positively curved, non-conic boundary; it also separates the ball from $\\sum x_i^4\\le1$. The general case is left open, including the subconjecture that $K\\equiv_{\\mathcal{L}_B}$ the closed ball iff $K$ is a solid ellipsoid.",
+   "source_tex": "\\label{conj:cat-projective}\nLet $K,K'\\subseteq\\R^n$ be compact convex bodies, $n\\ge2$. Then\n$K\\equiv_{\\LB}K'$ if and only if $K$ and $K'$ are projectively equivalent.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2607.25064-02",
+   "label": "conj:ball-LB",
+   "attribution": null,
+   "statement": "Let $n\\ge 2$. A convex set $K\\subseteq\\mathbb{R}^n$ is viewed as a first-order structure in the betweenness language $\\mathcal{L}_B=\\{B\\}$, where $B$ is ternary and $K\\models B(a,x,b)$ iff $x$ lies on the closed segment $[a,b]$ (all points taken from $K$; quantifiers range over $K$). Write $K\\equiv_{\\mathcal{L}_B} L$ if $K$ and $L$ satisfy the same first-order $\\mathcal{L}_B$-sentences. Let $\\overline{B}^{\\,n}=\\{x\\in\\mathbb{R}^n:\\|x\\|\\le1\\}$ be the closed unit ball.\n\nConjecture. For a compact convex body $K\\subseteq\\mathbb{R}^n$ (compact convex set with nonempty interior), $K\\equiv_{\\mathcal{L}_B}\\overline{B}^{\\,n}$ if and only if $\\partial K$ is a quadric, i.e. iff $K$ is projectively equivalent to $\\overline{B}^{\\,n}$ (for a compact body this means $K$ is an ellipsoid, i.e. affinely equivalent to the ball).\n\nRemarks: the direction \"projectively equivalent $\\Rightarrow$ elementarily equivalent\" is immediate since a projective map defined on $K$ preserves betweenness, so the content is the converse. The paper proves the special case $K=\\{\\sum x_i^4\\le 1\\}$ via first-order sentences $\\sigma_q$ (relativized to definable planar sections) comparing the two Steiner pencil cross-ratios of six extreme points against rational $q$. The phrase \"compact convex body\" is assumed to mean full-dimensional; if lower-dimensional $K$ are allowed one must also check that dimension is $\\mathcal{L}_B$-definable.",
+   "source_tex": "\\label{conj:ball-LB}\nFor a compact convex body $K\\subseteq\\R^n$ \\textup($n\\ge2$\\textup):\\;\n$K\\equiv_{\\LB}\\Ball$ if and only if $\\partial K$ is a quadric, i.e., if and\nonly if $K$ is projectively equivalent to $\\Ball$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2607.25064-03",
+   "label": "conj:noncompact",
+   "attribution": null,
+   "statement": "Let $\\mathcal{L}_B$ be the first-order language with one ternary relation symbol $B$. A convex set $C\\subseteq\\mathbb{R}^n$ becomes an $\\mathcal{L}_B$-structure with universe $C$ if we interpret $B(a,x,b)$ as $x\\in[a,b]=\\{(1-t)a+tb: t\\in[0,1]\\}$. Quantifiers range only over points of $C$. A convex set $C\\subseteq\\mathbb{R}^n$ is called *properly convex* if it contains no complete affine line. Equivalently, in the projective sense, its closure in $\\mathbb{RP}^n$ misses some projective hyperplane, so the closure lies in an affine chart. The usual reading is that $C$ is also an open subset of $\\mathbb{R}^n$, i.e. it has nonempty interior and $n\\ge 2$. Two such sets $C\\subseteq\\mathbb{R}^n$ and $C'\\subseteq\\mathbb{R}^{m}$ are *projectively equivalent* if $n=m$ and some projective transformation $g\\in\\mathrm{PGL}_{n+1}(\\mathbb{R})$ that is defined on all of $C$ satisfies $g(C)=C'$.\n\n**Conjecture.** Let $C$ and $C'$ be open, properly convex subsets of $\\mathbb{R}^n$ with $n\\ge 2$. Then $C\\equiv C'$ in $\\mathcal{L}_B$, meaning they satisfy the same first-order $\\mathcal{L}_B$-sentences, if and only if $C$ and $C'$ are projectively equivalent.\n\nThe direction \"projectively equivalent $\\Rightarrow$ elementarily equivalent\" is easy, because such a map is an $\\mathcal{L}_B$-isomorphism. The open content is the converse. In the paper this conjecture is stated as an extension of a conjecture about compact convex bodies (Conjecture cat-projective). That conjecture is not reproduced in the excerpt. The paper proves it in the plane for polygons and for bodies with real-analytic, positively curved, non-conic boundary. In general it leaves open recovering boundary coordinates when $n\\ge 3$ and finding a definable compact gauge.",
+   "source_tex": "\\label{conj:noncompact}\nConjecture~\\ref{conj:cat-projective} extends to open, properly convex\nsubsets of $\\R^n$: two such sets are $\\LB$-elementarily equivalent if and\nonly if they are projectively equivalent.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Metric & Discrete Geometry"
+}

@@ -1,0 +1,29 @@
+{
+ "arxiv": "2610.02913",
+ "version": "v1",
+ "title": "A finite threshold for the double-comet conjecture",
+ "authors": [
+  "Dongxiu Cai",
+  "Zhenbo Chen",
+  "Xiao-Dong Zhang"
+ ],
+ "date": "2026-10-02",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "For a tree $T$, let $g(T)=λ_1(T)-λ_2(T)$ be the difference between its two largest adjacency eigenvalues. A balanced double comet is obtained by attaching equally many leaves to the two endpoints of a path. Jovović, Koledin and Stanić conjectured that such a tree attains the minimum adjacency spectral gap among trees of any fixed order. We prove that every minimizing tree of order $n\\ge200$ is a balanced double comet. We also show that, for any finite irreducible reversible continuous-time Markov chain, the inverse spectral gap differs from the effective resistance between two states times the stationary variance of their hitting probability by at most the inverse Dirichlet gap for killing at those states. For Perron chains, we give an exact two-vertex Schur-complement formula for this resistance--variance quantity.",
+ "problems": [
+  {
+   "id": "2610.02913-01",
+   "label": "conj:double-comet",
+   "attribution": null,
+   "statement": "Let $T$ be a tree (finite, simple, connected, acyclic) on $n\\ge 2$ vertices, and let $\\lambda_1(T)>\\lambda_2(T)\\ge\\cdots\\ge\\lambda_n(T)$ be the eigenvalues of its (0/1, symmetric) adjacency matrix. Define the adjacency spectral gap $g(T)=\\lambda_1(T)-\\lambda_2(T)$ and $g_n=\\min\\{g(T): T \\text{ a tree of order } n\\}$. For integers $k\\ge 0$ and $\\ell\\ge 2$, the balanced double comet $C(k,\\ell)$ is the tree obtained from the path $P_\\ell$ by attaching $k$ new pendant leaves to each of the two endpoints of the path; it has order $2k+\\ell$, and $C(0,n)=P_n$.\n\nConjecture (Jovović–Koledin–Stanić 2018). For every $n\\ge 2$ there is a balanced double comet $C(k,n-2k)$ with $0\\le k\\le\\lfloor (n-2)/2\\rfloor$ such that $g(C(k,n-2k))=g_n$; equivalently, $g_n=\\min_{0\\le k\\le\\lfloor (n-2)/2\\rfloor} g(C(k,n-2k))$.\n\nStatus: computer verification was reported for $n\\le 20$ (JKS 2018), and Cai–Chen–Zhang (2026) prove it for all $n\\ge 200$ (together with the stronger statement that every minimizer is a balanced double comet). The open part is therefore exactly the finite range $21\\le n\\le 199$. Note: \"attained by\" means that at least one minimizer is a balanced double comet; the stronger reading \"every minimizer is a balanced double comet\" is a separate claim (proved only for $n\\ge 200$).",
+   "source_tex": "\\label{conj:double-comet}\nFor every $n\\ge2$, the minimum adjacency spectral gap among trees of\norder $n$ is attained by a balanced double comet.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Spectral Graph Theory"
+}

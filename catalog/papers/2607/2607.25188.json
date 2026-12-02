@@ -1,0 +1,27 @@
+{
+ "arxiv": "2607.25188",
+ "version": "v1",
+ "title": "Nordhaus-Gaddum Inequalities for Dominating-Set Counts in Bipartite Graphs",
+ "authors": [
+  "T. N. Sanh"
+ ],
+ "date": "2026-07-28",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "A dominating set in a graph $G$ is a subset $S$ of its vertices such that each vertex in $G$ is either in $S$ or adjacent to a vertex in $S$. Nordhaus-Gaddum inequalities relate the values of a graph parameter on a graph and its complement. In this setting, Keough and Shane conjecture that any graph $G$ on $n$ vertices satisfies $\\partial(G) + \\partial(\\bar{G}) \\leq 2(2^{\\lfloor n/2 \\rfloor} - 1)(2^{\\lceil n/2 \\rceil} - 1) + 2$, where $\\partial(G)$ is the number of dominating sets in $G$. We partially resolve this conjecture for the bipartite case by proving the stronger bound: for a bipartite graph $G$ with nonempty bipartition $(A,B)$, it holds that $\\partial(G) + \\partial(\\bar{G}) \\leq 2(2^{|A|} - 1)(2^{|B|} - 1) + 2$. We also characterize the bipartite graphs for which equality holds.",
+ "problems": [
+  {
+   "id": "2607.25188-01",
+   "label": "con:main",
+   "attribution": null,
+   "statement": "Let $G$ be a finite simple (undirected, loopless, no multiple edges) graph on $n\\ge 1$ vertices, and let $\\bar G$ be its complement on the same vertex set. A set $S\\subseteq V(G)$ is \\emph{dominating} in $G$ if every vertex of $G$ lies in $S$ or is adjacent to some vertex of $S$; the whole vertex set always counts, while the empty set counts only when $V(G)=\\emptyset$. Let $\\partial(G)$ be the number of dominating sets of $G$.\n\nConjecture (Keough–Shane): for every such graph $G$ on $n$ vertices,\n$$\\partial(G)+\\partial(\\bar G)\\le 2\\bigl(2^{\\lfloor n/2\\rfloor}-1\\bigr)\\bigl(2^{\\lceil n/2\\rceil}-1\\bigr)+2.$$\n\nEquality holds for $G=K_{\\lfloor n/2\\rfloor,\\lceil n/2\\rceil}$. Known results: Keough–Shane proved the weaker bound $2^{n+1}-2^{\\lfloor n/2\\rfloor}-2^{\\lceil n/2\\rceil-1}$. Sanh (2026) proved the stronger bound $2(2^{|A|}-1)(2^{|B|}-1)+2$ for every bipartite $G$ with nonempty bipartition $(A,B)$. The conjecture for arbitrary (non-bipartite) graphs is open.",
+   "source_tex": "\\label{con:main}\n    For a graph $G$ on $n$ vertices, it holds that\n    \\begin{equation*}\n        \\partial(G) + \\partial(\\bar{G}) \\leq 2(2^{\\lfloor n/2 \\rfloor} - 1)(2^{\\lceil n/2 \\rceil} - 1) + 2.\n    \\end{equation*}",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Enumerative Combinatorics"
+}

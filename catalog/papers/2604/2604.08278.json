@@ -1,0 +1,41 @@
+{
+ "arxiv": "2604.08278",
+ "version": "v2",
+ "title": "Counting HyperGraphlets via Color Coding: a Quadratic Barrier and How to Break It",
+ "authors": [
+  "Marco Bressan",
+  "Stefano Clemente",
+  "Giacomo Fumagalli"
+ ],
+ "date": "2026-04-09",
+ "category": "cs.DS",
+ "area": "Computer Science",
+ "abstract": "We study the problem of counting $k$-hypergraphlets, an interesting but surprisingly ignored primitive, with the aim of understanding whether efficient algorithms exist. To this end, we consider color coding, a well-known technique for approximately counting $k$-graphlets in graphs. Our first result is that, on hypergraphs, color coding encounters a quadratic barrier: under the Orthogonal Vector Conjecture, no implementation can run in sub-quadratic time in the input size. We then introduce a simple property, $(α,β)$-niceness, that hypergraphs from real-world datasets appear to satisfy for small values of $α$ and $β$. Intuitively, an $(α,β)$-nice hypergraph can be split into two sub-hypergraphs having respectively rank at most $α$ and degree at most $β$. By applying different techniques to each sub-hypergraph and carefully combining the outputs, we show how to run color coding in time $2^{O(k)} \\cdot (2^β|V| + α^k |E| + α^2 β\\|H\\|)$, where $H=(V,E)$ is the input hypergraph. Afterwards, we can sample colorful $k$-hypergraphlets uniformly in expected $k^{O(k)} \\cdot (β^2 + \\ln |V|)$ time per sample. Experiments on real-world hypergraphs show that our algorithm significantly outperforms the naive quadratic algorithm, sometimes by more than an order of magnitude.",
+ "problems": [
+  {
+   "id": "2604.08278-01",
+   "label": "conj:OVC",
+   "attribution": "Moderate-dimension OVC",
+   "statement": "**Orthogonal Vectors (OV).** Input: a set $A$ of $n$ vectors in $\\{0,1\\}^d$. Question: do there exist $u,v\\in A$ with $\\langle u,v\\rangle=\\sum_{i=1}^d u[i]v[i]=0$?\n\n**Moderate-dimension Orthogonal Vectors Conjecture** (Gao–Impagliazzo–Kolokolova–Williams): for every $\\varepsilon>0$, there is no algorithm that solves OV on all inputs (all $n$ and all $d$) in time $O(n^{2-\\varepsilon}\\,\\mathrm{poly}(d))$.\n\nConventions and ambiguities: the computation model is the word-RAM with $O(\\log n)$-bit words. The paper does not say whether randomized algorithms are excluded too; the standard version excludes them. The polynomial in $d$ is arbitrary but fixed. The conjecture follows from the Strong Exponential Time Hypothesis (SETH), by Williams's reduction. The paper uses it only as a hypothesis for a conditional lower bound and does not prove it.",
+   "source_tex": "\\label{conj:OVC}\nThere is no algorithm for OV running in time ${O}(n^{2-\\varepsilon}poly(d))$ for any $\\varepsilon > 0$.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2604.08278-02",
+   "label": "conj:OVC",
+   "attribution": "Moderate-dimension OVC",
+   "statement": "Orthogonal Vectors problem (OV): given a set $A=\\{v_1,\\dots,v_n\\}\\subseteq\\{0,1\\}^d$ of $n$ Boolean vectors of dimension $d$, decide whether there exist $u,v\\in A$ with $u\\cdot v=\\sum_{i=1}^d u[i]v[i]=0$. (Some standard formulations instead use two sets $A,B$ with $u\\in A$, $v\\in B$; these are equivalent up to constant factors for this purpose.)\n\nModerate-dimension Orthogonal Vectors Conjecture: for every $\\varepsilon>0$ there is no (randomized, word-RAM with $O(\\log n)$-bit words) algorithm that solves OV in time $O(n^{2-\\varepsilon}\\operatorname{poly}(d))$ for all $n$ and $d$.\n\nNotes: this is the standard moderate-dimension OVC (Gao–Impagliazzo–Kolokolova–Williams), implied by SETH. The paper uses it as a hypothesis, not as its own conjecture. In the source, the block appears inside an \\ignore macro but is referenced via \\Cref; the intended statement is clear. The computational model is not stated in the paper and is the standard word-RAM.",
+   "source_tex": "\\label{conj:OVC}\nThere is no algorithm for OV running in time ${O}(n^{2-\\varepsilon}poly(d))$ for any $\\varepsilon > 0$.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Algorithms"
+}

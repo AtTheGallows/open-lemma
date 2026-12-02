@@ -1,0 +1,30 @@
+{
+ "arxiv": "2608.12126",
+ "version": "v1",
+ "title": "Two Relaxations of the Dominating Hadwiger's Conjecture",
+ "authors": [
+  "António Girão",
+  "Sergey Norin",
+  "Youri Tamitegama",
+  "Jane Tan"
+ ],
+ "date": "2026-08-12",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "Illingworth and Wood recently proposed the Dominating Hadwiger's Conjecture, a strengthening of Hadwiger's Conjecture which asserts that every graph with no dominating $K_t$-model is $(t-1)$-colorable. We prove two relaxations of this conjecture. First, we show that every graph with average degree $Ct (\\log t)^2$ contains a dominating $K_t$-model for some absolute constant $C$. This bound improves on the $2^{t-2}$ due to Illingworth and Wood and is within an $O(\\log t)$ factor from optimal. Second, we prove that the vertices of every graph with no dominating $K_t$-model can be partitioned into $t-1$ parts such that the subgraph induced by each part has bounded maximum degree.",
+ "problems": [
+  {
+   "id": "2608.12126-02",
+   "label": null,
+   "attribution": "The Clustered Dominating Hadwiger's conjecture",
+   "statement": "All graphs are finite and simple. A $K_t$-model in $G$ is a family $(X_1,\\dots,X_t)$ of pairwise disjoint nonempty vertex sets (branch sets) such that each $G[X_i]$ is connected and, for all $i\\neq j$, some edge of $G$ joins $X_i$ and $X_j$. Following Illingworth and Wood, the model is *dominating* if, for all $1\\le i<j\\le t$, every vertex of $X_j$ has a neighbour in $X_i$. (The source paper does not restate this definition in the excerpt. This is the standard Illingworth–Wood definition, which depends on the ordering of the branch sets. The reader should check it against the paper.)\n\n**Conjecture (Clustered Dominating Hadwiger).** For every positive integer $t$ there is a constant $c_t>0$ with the following property. If a graph $G$ has no dominating $K_t$-model, then $V(G)$ can be partitioned into $t-1$ parts $X_1,\\dots,X_{t-1}$ such that, for every $i$, each connected component of $G[X_i]$ has at most $c_t$ vertices. In other words, $G$ has a $(t-1)$-colouring with clustering bounded by a function of $t$ alone.\n\nKnown results: the paper proves the weaker statement in which each $G[X_i]$ only has bounded maximum degree. For ordinary (non-dominating) $K_t$-minors, the clustered version was proved by Dujmović et al.",
+   "source_tex": "For every  positive integer $t$ there exists $c_t>0$ such that the vertex set of any graph $G$ that does not contain a dominating $K_t$-model can be partitioned into $t-1$ parts $X_1,\\dotsc, X_{t-1}$ so that $G[X_i]$ has no component with more than $c_t$ vertices for every $1 \\leq i \\leq t-1$.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Coxeter & Lie Combinatorics"
+}

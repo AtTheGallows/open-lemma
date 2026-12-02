@@ -1,0 +1,40 @@
+{
+ "arxiv": "2610.40034",
+ "version": "v1",
+ "title": "Quasimodularity of $q$-series associated to root lattices",
+ "authors": [
+  "Antun Milas",
+  "Jan-Willem M. van Ittersum"
+ ],
+ "date": "2026-10-29",
+ "category": "math.NT",
+ "area": "Number Theory",
+ "abstract": "Motivated by conjectures arising in part from the study of class-$\\mathcal{S}$ vertex algebras associated with four-dimensional supersymmetric field theories, we study multiple $q$-zeta functions attached to finite-dimensional simple Lie algebras. We prove their conjectured quasimodularity for all classical Lie algebras of types $A$, $B$, $C$, and $D$, as well as a more general Weyl-symmetrized version in which the exponents attached to the positive roots are allowed to vary, under a suitable parity condition. Our proof is based on a substantially more general result. We introduce new combinatorial objects, called sets of level one and pairs of level two, which generalize the configurations arising from classical root systems. To these we associate multivariable lattice sums and prove that, under a natural admissibility condition, they are Fourier expansions of polar quasi-Jacobi forms of level one and level two, respectively. Quasimodularity of the Lie-theoretic $q$-series follows by specialization of the elliptic variables. The positive roots of type $A$ form a set of level one, and those of types $B$, $C$, and $D$ are described by pairs of level two. The proof combines a structural analysis of these new combinatorial configurations with reduction procedures and induction on the rank. The resulting framework applies to a much wider class of lattice sums than those coming from root systems and supports more general quasimodularity conjectures for $q$-series associated with integral hyperplane arrangements.",
+ "problems": [
+  {
+   "id": "2610.40034-01",
+   "label": null,
+   "attribution": null,
+   "statement": "Let $\\mathfrak g$ be a finite-dimensional complex simple Lie algebra of rank $n$, with root system $\\Phi$, positive roots $\\Delta_+$, weight lattice $P$, dominant weights $P_+$, Weyl vector $\\rho$, and invariant bilinear form $(\\cdot,\\cdot)$ normalized as in the source (in the source's coordinates $(\\lambda,\\alpha)=\\bm v\\cdot\\bm m$ is a positive integer for $\\lambda\\in\\rho+P_+$, $\\alpha\\in\\Delta_+$; the exact normalization of $(\\cdot,\\cdot)$ and the pairing with roots vs. coroots is taken from the paper and is not fully restated in the excerpt). For integers $\\ell\\ge 0$, $k\\ge 1$ define (presumably eq. (Fq) of the paper, as reconstructed from the symmetrized formula given)\n$$F_{\\mathfrak g,\\ell,k}(q)=\\sum_{\\lambda\\in P_+}\\dim(V_\\lambda)^{\\ell}\\,\\frac{q^{\\frac k2\\sum_{\\alpha\\in\\Delta_+}(\\lambda+\\rho,\\alpha)}}{\\prod_{\\alpha\\in\\Delta_+}\\bigl(1-q^{(\\lambda+\\rho,\\alpha)}\\bigr)^{k}},\\qquad \\dim V_\\lambda=\\prod_{\\alpha\\in\\Delta_+}\\frac{(\\lambda+\\rho,\\alpha)}{(\\rho,\\alpha)},$$\nwhich is the $\\zeta\\to 1$ limit of the refined series $F_{\\mathfrak g,\\ell,k}(\\bm\\zeta;q)$ in which $\\dim V_\\lambda$ is replaced by the Weyl character $\\mathrm{ch}(V_\\lambda)(\\bm\\zeta)$.\n\nConjecture. If $k\\equiv \\ell \\pmod 2$, then $F_{\\mathfrak g,\\ell,k}(q)$ lies in the ring $\\widetilde M(\\Gamma)$ of quasimodular forms (possibly of mixed weight) for some congruence subgroup $\\Gamma\\subseteq \\mathrm{SL}_2(\\mathbb Z)$.\n\nStatus in the source: proved for type $A$ (all $k\\equiv\\ell$ mod 2) and for types $B,C,D$ when $k,\\ell$ are both even. It remains open for types $B,C,D$ with $k,\\ell$ both odd, and for the exceptional types $E_6,E_7,E_8,F_4,G_2$. Ambiguity: the precise definition (eq. Fq) and normalization of $(\\cdot,\\cdot)$ are not in the excerpt and were reconstructed.",
+   "source_tex": "For $k \\equiv \\ell \\pmod 2$ the function\n$F_{\\mathfrak{g},\\ell,k}$ belongs to the ring of quasimodular forms $\\widetilde{M}(\\Gamma)$, where~$\\Gamma$ is a congruence subgroup of~$\\SL_2(\\Z)$.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2610.40034-02",
+   "label": null,
+   "attribution": null,
+   "statement": "Let $\\mathfrak g$ be a finite-dimensional complex simple Lie algebra with root system $\\Delta$, positive roots $\\Delta_+$, Weyl group $W$, weight lattice $P$, dominant weights $P_+$, Weyl vector $\\rho$, and invariant bilinear form $(\\cdot,\\cdot)$ (normalized, as is standard, so that long roots satisfy $(\\alpha,\\alpha)=2$; the paper's normalization is assumed). For $\\lambda\\in P_+$, let $V_\\lambda$ be the irreducible module of highest weight $\\lambda$, so $\\dim V_\\lambda=\\prod_{\\alpha\\in\\Delta_+}\\frac{(\\lambda+\\rho,\\alpha)}{(\\rho,\\alpha)}$. Fix an integer $\\ell\\ge 0$ and a vector $\\mathbf k=\\{k_\\alpha\\in\\mathbb N:\\alpha\\in\\Delta_+\\}$; set $k_{-\\alpha}:=k_\\alpha$. Define\n$$F^W_{\\mathfrak g,\\ell,\\mathbf k}(q)=\\sum_{w\\in W}\\sum_{\\lambda\\in P_+}(\\dim V_\\lambda)^{\\ell}\\,\\frac{q^{\\frac12\\sum_{\\alpha\\in\\Delta_+}k_{w\\alpha}(\\lambda+\\rho,\\alpha)}}{\\prod_{\\alpha\\in\\Delta_+}\\bigl(1-q^{(\\lambda+\\rho,\\alpha)}\\bigr)^{k_{w\\alpha}}},$$\nthe $\\boldsymbol\\zeta\\to 1$ specialization of the refined series in which $\\dim V_\\lambda$ is replaced by the character $\\mathrm{ch}(V_\\lambda)(\\boldsymbol\\zeta)$ (here $w\\alpha\\in\\Delta$ and $k_{w\\alpha}$ uses $k_{-\\alpha}=k_\\alpha$).\n\nConjecture: if $k_\\alpha\\equiv\\ell\\pmod 2$ for all $\\alpha\\in\\Delta_+$, then $F^W_{\\mathfrak g,\\ell,\\mathbf k}(q)$ lies in the ring $\\widetilde M(\\Gamma)$ of quasimodular forms (allowing mixed weight, i.e. polynomials in $E_2$ over modular forms, possibly in fractional powers of $q$) for some congruence subgroup $\\Gamma\\subseteq\\mathrm{SL}_2(\\mathbb Z)$.\n\nStatus in the source: the paper proves it for type $A$ (all admissible $\\mathbf k$) and for types $B,C,D$ when all exponents are even (hence $\\ell$ even). What remains open is types $B,C,D$ with odd exponents/odd $\\ell$, and the exceptional types $E_6,E_7,E_8,F_4,G_2$. Ambiguity: the precise normalization of $(\\cdot,\\cdot)$ for non-simply-laced types affects the exponents, and the conjecture is presumably meant for that fixed normalization.",
+   "source_tex": "If $k_\\alpha \\equiv \\ell \\pmod 2$ for all~$\\alpha \\in \\Delta_+$, then\n$F^W_{\\mathfrak{g},\\ell,\\mathbf{k}}$ belongs to the ring of quasimodular forms $\\widetilde{M}(\\Gamma)$, for some congruence subgroup~$\\Gamma$ of~$\\SL_2(\\Z)$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Modular & Automorphic Forms"
+}

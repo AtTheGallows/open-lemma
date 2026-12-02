@@ -1,0 +1,52 @@
+{
+ "arxiv": "2606.30287",
+ "version": "v1",
+ "title": "On the Probability a Weighted Bernoulli Sum Exceeds Its Mean",
+ "authors": [
+  "Aleksa Milojevic",
+  "Benny Sudakov"
+ ],
+ "date": "2026-06-29",
+ "category": "math.PR",
+ "area": "Probability & Statistics",
+ "abstract": "Let $w_1, \\dots, w_m$ be positive real weights whose sum is $1$, and let $v_1, \\dots, v_m$ be i.i.d. Bernoulli$(p)$ random variables. If we let $X=\\sum_{i=1}^m w_i v_i$, then we conjecture that for all $0\\leq p\\leq 1/3$ we have \\[\\mathbb{P}\\big[X\\geq \\mathbb{E}[X]\\big]\\geq p.\\] In this short note, we observe a connection of this conjecture with a version of the Manickam-Miklós-Singhi conjecture, which allows one to prove it for sufficiently small values of $p$.",
+ "problems": [
+  {
+   "id": "2606.30287-01",
+   "label": "conj:prob",
+   "attribution": null,
+   "statement": "Let $0\\le p\\le 1/3$ be a fixed real number. Let $m\\ge 1$ and let $w=(w_1,\\dots,w_m)\\in\\mathbb{R}_{>0}^m$ be strictly positive weights with $\\sum_{i=1}^m w_i=1$. Let $v=(v_1,\\dots,v_m)\\in\\{0,1\\}^m$ have i.i.d. coordinates with $\\mathbb{P}[v_i=1]=p$. Let $X=\\langle v,w\\rangle=\\sum_i w_i v_i$, so $\\mathbb{E}[X]=p$. Conjecture: $$\\mathbb{P}[X\\ge p]\\ \\ge\\ p.$$ Equivalently, $\\sum_{S\\subseteq[m]:\\ w(S)\\ge p} p^{|S|}(1-p)^{m-|S|}\\ge p$, where $w(S)=\\sum_{i\\in S}w_i$. The inequality is non-strict ($X\\ge p$), and equality holds for $m=1$. Known facts from the source: the bound holds for $p=1/n$ ($n$ a positive integer), by a coupling argument of Alon–Emek–Feldman–Tennenholtz, and for all sufficiently small $p$ (this paper). For $p>1/3$ with $p\\ne 1/2$ the statement fails, so $1/3$ is the conjectured threshold.",
+   "source_tex": "\\label{conj:prob}\nLet $0\\leq p\\leq 1/3$ be a fixed real number. Let $w\\in \\bR_{>0}^m$ be such that $\\sum_{i=1}^m w_i=1$, and let $v\\in \\{0, 1\\}^m$ be a random vector with i.i.d. Bernoulli$(p)$ coordinates. Then\n\\[\\Pb[\\langle v, w\\rangle\\geq p]\\geq p.\\]",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2606.30287-02",
+   "label": "conj:MMS",
+   "attribution": null,
+   "statement": "Let $n,k$ be positive integers with $n \\ge 4k$. Let $x_1,\\dots,x_n\\in\\mathbb{R}$ satisfy $\\sum_{i=1}^n x_i = 0$. Then the number of $k$-element subsets $S\\subseteq [n]=\\{1,\\dots,n\\}$ with $\\sum_{i\\in S} x_i \\ge 0$ is at least $\\binom{n-1}{k-1}$.\n\n(The bound is attained, e.g., by $x_1 = n-1$, $x_i=-1$ for $i\\ge 2$: exactly the $k$-sets containing $1$ are nonnegative. The constant $4$ is the conjectured threshold; the Bier–Manickam construction shows it cannot be lowered to $3$. In the source paper this is quoted as a known open conjecture, used as a tool toward the paper's own main conjecture, which states that for $0\\le p\\le 1/3$, positive weights $w_1,\\dots,w_m$ summing to $1$ and i.i.d. Bernoulli$(p)$ variables $v_i$, $\\mathbb{P}[\\sum_i w_i v_i \\ge p]\\ge p$.)",
+   "source_tex": "\\label{conj:MMS}\nLet $n,k$ be positive integers, with $n\\ge 4k$. For any real numbers $x_1,\\dots,x_n$ whose sum is $0$, at least $\\binom{n-1}{k-1}$ of the $k$-element subsets $S\\subseteq [n]$ satisfy\n\\[\n  \\sum_{i\\in S} x_i \\ge 0.\n\\]",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2606.30287-03",
+   "label": "q:MMS_variant",
+   "attribution": null,
+   "statement": "Conjecture (Milojević–Sudakov, restricted MMS variant). For all constants $\\varepsilon>0$ and $C>0$ there is $N_0=N_0(\\varepsilon,C)$ such that the following holds for all integers $n,k\\ge N_0$ with $n\\ge(3+\\varepsilon)k$. Let $x_1,\\dots,x_n\\in\\mathbb{R}$ satisfy $\\sum_{i=1}^n x_i=0$, assume that at most $C$ of the $x_i$ are nonnegative, and assume that all negative entries are equal (i.e. $x_i,x_j<0\\Rightarrow x_i=x_j$). Then the number of $k$-element subsets $S\\subseteq[n]$ with $\\sum_{i\\in S}x_i\\ge 0$ is at least $\\binom{n-1}{k-1}$.\n\nEquivalent concrete form: after scaling, the vector consists of $n-m$ entries equal to $-a$ (with $a>0$) and $m\\le C$ entries $y_1,\\dots,y_m\\ge 0$ with $\\sum_j y_j=(n-m)a$. The count equals $\\sum_{T\\subseteq[m]}\\binom{n-m}{k-|T|}\\,\\mathbf{1}\\big[\\sum_{j\\in T}y_j\\ge a(k-|T|)\\big]$, and the claim is that this is $\\ge\\binom{n-1}{k-1}$.\n\nContext: the unrestricted MMS conjecture (true for $n\\ge 10^{46}k$ by Pokrovskiy) fails for $3<n/k<\\alpha\\approx3.1479$ (Bier–Manickam construction with three negative entries). The paper proves: if this variant holds for all $(n,k)$ with $n\\ge ck$, then for every $p<1/c$, all positive weights $w_1,\\dots,w_m$ with $\\sum w_i=1$ and i.i.d. $v_i\\sim\\mathrm{Bernoulli}(p)$, $X=\\sum w_iv_i$ satisfies $\\mathbb{P}[X\\ge\\mathbb{E}X]\\ge p$ (the paper's main conjecture, stated for $0\\le p\\le1/3$). The statement is asymptotic (\"sufficiently large $n,k$\"), so it is not directly refutable by one finite instance.",
+   "source_tex": "\\label{q:MMS_variant}\nFor any constants $\\eps, C>0$, and every sufficiently large integers $n, k$ satisfying $n\\geq (3+\\eps)k$, we have the following. Let $x_1, \\dots, x_n$ be real numbers whose sum is $0$, such that at most $C$ among them are nonnegative and such that any two negative values $x_i, x_j$ are equal. Then, at least $\\binom{n-1}{k-1}$ of the $k$-element subsets $S\\subseteq [n]$ have nonnegative sum.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Probability"
+}

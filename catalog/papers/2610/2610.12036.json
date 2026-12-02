@@ -1,0 +1,40 @@
+{
+ "arxiv": "2610.12036",
+ "version": "v1",
+ "title": "Constructing pathological symmetric abstract rigidity matroids",
+ "authors": [
+  "Sean Dewar",
+  "Joannes Vermant"
+ ],
+ "date": "2026-10-08",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "We prove that for each $d \\geq 2$, there exist infinitely many symmetric abstract $d$-rigidity matroids that are not the $d$-rigidity matroid, the $d$-hyperconnectivity matroid, or the $d$-cofactor matroid. When $d=2$, our constructed matroids are pathological, in the sense that they are not contained within any abstract 2-rigidity matroid family. Our construction additionally provides a counter-example to a conjecture of Tyomkyn.",
+ "problems": [
+  {
+   "id": "2610.12036-02",
+   "label": null,
+   "attribution": null,
+   "statement": "Fix integers $d\\ge 1$, $n\\ge 1$. For $E\\subseteq E(K_n)$ let $V(E)$ be the set of vertices incident to $E$, and for $X\\subseteq[n]$ let $K(X)$ be the edge set of the complete graph on $X$. A matroid $\\mathcal M$ on ground set $E(K_n)$ with closure operator $\\mathrm{cl}$ is an \\emph{abstract $d$-rigidity matroid} (Graver) if:\n(1) whenever $E_1,E_2\\subseteq E(K_n)$ satisfy $|V(E_1)\\cap V(E_2)|\\le d-1$, we have $\\mathrm{cl}(E_1\\cup E_2)\\subseteq K(V(E_1))\\cup K(V(E_2))$;\n(2) whenever $E_1,E_2$ are rigid in $\\mathcal M$ (i.e. $\\mathrm{cl}(E_i)=K(V(E_i))$) and $|V(E_1)\\cap V(E_2)|\\ge d$, then $E_1\\cup E_2$ is rigid, i.e. $\\mathrm{cl}(E_1\\cup E_2)=K(V(E_1)\\cup V(E_2))$.\n$\\mathcal M$ is \\emph{symmetric} if it is invariant under the natural action of the symmetric group $S_n$ on $E(K_n)$. An \\emph{abstract $d$-rigidity matroid family} is a sequence $(\\mathcal M_m)_{m\\ge 1}$ in which each $\\mathcal M_m$ is an abstract $d$-rigidity matroid on $E(K_m)$ and, for $m<m'$, the restriction of $\\mathcal M_{m'}$ to $E(K_m)$ (for $K_m\\subseteq K_{m'}$; by symmetry/consistency, any copy) equals $\\mathcal M_m$. A matroid $\\mathcal M$ on $E(K_n)$ is \\emph{contained in} a family if $\\mathcal M=\\mathcal M_n$ for that family.\nConjecture: for every $d\\ge 2$ there are infinitely many $n$ such that there exists a symmetric abstract $d$-rigidity matroid on $E(K_n)$ that is not contained in any abstract $d$-rigidity matroid family.\n(Ambiguity: the source excerpt does not reproduce the paper's exact definitions of 'family' and 'contained'; whether families are required to be symmetric and whether restriction is to every copy of $K_m$ or to a fixed one should be checked against the paper. The case $d=2$ is proved in the paper (Corollary maincor2); the open content is $d\\ge 3$.)",
+   "source_tex": "For each $d \\geq 2$, there are infinitely many positive integers $n$ for which there exists a symmetric abstract $d$-dimensional rigidity matroid on $K_n$ that is not contained in any abstract $d$-rigidity matroid family.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2610.12036-03",
+   "label": null,
+   "attribution": null,
+   "statement": "Let $\\mathcal{R}_{2,n}$ be the generic 2-dimensional rigidity matroid on the edge set $E(K_n)$ of the complete graph on $[n]$. Its rank is $2n-3$ and its bases are the Laman graphs (minimally rigid graphs) on $[n]$. An \\emph{abstract 2-rigidity matroid} on $E(K_n)$ is a matroid $\\mathcal{M}$ on $E(K_n)$ with these two properties: (i) whenever $E_1, E_2 \\subseteq E(K_n)$ are closed sets with $|V(E_1)\\cap V(E_2)|\\le 1$, the union $E_1\\cup E_2$ is closed; (ii) the closure of any edge set $F$ with $|V(F)| \\ge 2$ that is complete on its vertex set... more simply, $\\operatorname{rank}(K_m) = 2m-3$ for every complete subgraph $K_m$ with $m \\ge 2$. (This is the standard Graver/Whiteley definition.) Such a matroid is \\emph{symmetric} if it is invariant under the action of $S_n$ on $E(K_n)$.\nFor a graph $G=([n],E)$, $\\mathcal{M}_G(\\mathcal{R}_{2,n})$ denotes the matroid built in the paper from $\\mathcal{R}_{2,n}$ by making every isomorphic copy $\\sigma G$ ($\\sigma\\in S_n$) dependent. In the paper's proof each $\\sigma G$ is a circuit, so $|E| = 2n-3$ and $G$ is a basis of $\\mathcal{R}_{2,n}$. The most plausible reading is that the bases of $\\mathcal{M}_G$ are the Laman graphs on $[n]$ that are not isomorphic to $G$, so that every copy of $G$ becomes a circuit-hyperplane; this is the inverse of a relaxation. AMBIGUITY: the exact construction of $\\mathcal{M}_G$ is not in the excerpt and has to be taken from the paper's main section.\nConjecture (Dewar–Vermant). Let $G=([n],E)$ be a graph such that $\\mathcal{M}_G(\\mathcal{R}_{2,n})$ is an abstract 2-rigidity matroid. If $G\\not\\cong K_{3,3}$, then $\\mathcal{M}_G(\\mathcal{R}_{2,n})$ is not linearly representable over any field of characteristic $0$. Here linearly representable means representable by an arbitrary matrix, not only by a rigidity matrix. (For $G=K_{3,3}$ the matroid is representable: take the rigidity matrix of a generic configuration on a conic.)",
+   "source_tex": "Let $G=([n],E)$ be a graph where $\\mathcal{M}_G(\\mathcal{R}_{2,n})$ is an abstract 2-rigidity matroid.\n    If $G$ is not isomorphic to $K_{3,3}$,\n    then $\\mathcal{M}_G(\\mathcal{R}_{2,n})$ is not linearly realisable over any field of characteristic 0.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Matroids"
+}

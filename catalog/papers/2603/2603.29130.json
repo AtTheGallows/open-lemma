@@ -1,0 +1,123 @@
+{
+ "arxiv": "2603.29130",
+ "version": "v1",
+ "title": "On flat shadow boundaries from point light sources and the characterization of ellipsoids",
+ "authors": [
+  "Bartłomiej Zawalski"
+ ],
+ "date": "2026-03-31",
+ "category": "math.MG",
+ "area": "Geometry & Topology",
+ "abstract": "In his classical work, W. Blaschke proved that a convex body whose shadow boundaries are flat for every direction of parallel illumination must be an ellipsoid. An extension recently proposed by I. Gonzalez-García, J. Jerónimo-Castro, E. Morales-Amaya, and D.J. Verdusco-Hernández predicts that the same conclusion holds for illumination by point light sources located on a hypersurface enclosing the body. We confirm this conjecture for convex bodies with sufficiently smooth boundaries. We further develop a duality framework relating illumination by point light sources to classical symmetry properties of hyperplane sections, linking several known and conjectured characterizations of quadrics from these complementary viewpoints.",
+ "problems": [
+  {
+   "id": "2603.29130-01",
+   "label": null,
+   "attribution": null,
+   "statement": "Let $K\\subset\\mathbb R^n$, $n\\ge 3$, be a convex body (compact, convex, with nonempty interior). Let $S\\subset\\mathbb R^n$ be a hypersurface that is the image of a topological embedding of the sphere $\\mathbb S^{n-1}$, such that $K$ lies in the interior (the bounded component of $\\mathbb R^n\\setminus S$) of $S$. For a point $x\\notin K$ (a point light source), the shadow boundary of $K$ from $x$ is the set of points where the supporting cone of $K$ with apex $x$ touches $\\partial K$, i.e. $\\partial K\\cap \\partial C_x$, where $C_x=\\bigcup_{\\lambda\\ge0}\\{x+\\lambda(y-x): y\\in K\\}$. This shadow boundary is called flat if it lies in a hyperplane. Conjecture: if for every $x\\in S$ the shadow boundary of $K$ from $x$ is flat, then $K$ is an ellipsoid.\n\nStatus/ambiguity notes: the source paper (Zawalski, 2026) proves this when $\\partial K$ is of class $C^3$ (its main theorem is stated for $n\\ge4$, with even weaker hypotheses: finitely many sources on each tangent hyperplane). What remains open is the case of general convex bodies without the $C^3$ regularity assumption (and possibly $n=3$ under the weakened hypotheses). The text does not fully specify whether \"flat\" means the contact set lies in a hyperplane, or that it equals $\\partial K\\cap H$ for some hyperplane $H$; the standard reading in this literature is the former.",
+   "source_tex": "{Gonzalez_Garcia2022}, \\cite[Conjecture~1]{https://doi.org/10.1112/mtk.12176}, \\cite[Conjecture~3.1]{flatgrazesconvexbodies}}]\\thlabel{con:01}\nLet $K\\subset\\mathbb R^n$, $n\\geq 3$, be a convex body and let $S$ be a hypersurface, which is the image of an embedding of the sphere $\\mathbb S^{n-1}$, such that $K$ is contained in the interior of $S$. If any point light source on $S$ creates a flat shadow boundary on $K$, then $K$ is an ellipsoid.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2603.29130-02",
+   "label": null,
+   "attribution": null,
+   "statement": "Let $n\\ge 3$ and let $K\\subset\\mathbb R^n$ be a strictly convex body (compact, convex, nonempty interior, boundary contains no segments). Let $\\mathcal S$ be a family of affine hyperplanes of $\\mathbb R^n$ which is the image of a (topological) embedding $T\\mathbb S^{n-1}\\to\\Graff_{n-1}(\\mathbb R^n)$ of the tangent bundle of the sphere $\\mathbb S^{n-1}$ into the space of affine hyperplanes. (In the original Bianchi–Gruber formulation one has in mind, e.g., for each unit normal $u$ a family of hyperplanes with normal $u$; the precise compatibility required between the embedding and the hyperplane normals is not specified in the source text.) Assume every $H\\in\\mathcal S$ meets $\\operatorname{int}K$. Suppose that for every $H\\in\\mathcal S$ the section $K\\cap H$ is centrally symmetric, and that, apart from \"possibly a few exceptions\", $K\\cap H$ does not contain the center of symmetry of $K$ (if $K$ is centrally symmetric). Conjecture: $K$ is an ellipsoid.\n\nAmbiguities: (i) \"with, possibly, a few exceptions\" is not quantified (finitely many? a measure-zero / nowhere-dense set?); (ii) the regularity of the embedding (continuous vs. smooth) and its relation to hyperplane normals are not stated. The statement is the paper's paraphrase of Bianchi–Gruber (1987), Conjecture 1.",
+   "source_tex": "{Bianchi1987}}]\\thlabel{con:02}\nLet $K\\subset\\mathbb R^n$, $n\\geq 3$, be a strictly convex body and let $\\mathcal S$ be a family of hyperplanes, which is the image of an embedding of the tangent bundle of the sphere $\\mathbb S^{n-1}$, such that every hyperplane in $\\mathcal S$ intersects the interior of $K$. If any such intersection is centrally symmetric and (with, possibly, a few exceptions) does not contain a possibly existing center of symmetry of $K$, then $K$ is an ellipsoid.",
+   "self_contained": false,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2603.29130-03",
+   "label": null,
+   "attribution": null,
+   "statement": "Let $n\\ge 3$ and let $K,S\\subset\\mathbb R^n$ be convex bodies (compact convex sets with nonempty interior) such that $S\\subset\\operatorname{int}K$. Suppose that for every affine hyperplane $H$ supporting $S$ (i.e. $H\\cap S\\neq\\emptyset$ and $S$ lies in one of the closed half-spaces bounded by $H$), the section $K\\cap H$ is centrally symmetric (as a convex subset of $H$, i.e. there is $c\\in H$ with $K\\cap H=2c-(K\\cap H)$). Conjecture (Barker–Larman 2001, Conjecture 1): then $K$ is an ellipsoid. (No smoothness or symmetry of $K$ or $S$ is assumed in the stated version; known partial results add hypotheses, e.g. $K$ origin-symmetric and $S$ a Euclidean ball not containing the origin.)",
+   "source_tex": "{BARKER200179}}]\nLet $K,S\\subset\\mathbb R^n$, $n\\geq 3$, be convex bodies and let $S\\subset\\Int K$. Suppose that for every hyperplane $H$ supporting $S$, the section $K\\cap H$ is centrally symmetric. Then $K$ is an ellipsoid.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2603.29130-04",
+   "label": null,
+   "attribution": null,
+   "statement": "Let $n\\ge 3$ and let $K\\subset\\mathbb R^n$ be a strictly convex body (a compact convex set with nonempty interior whose boundary contains no segments). Let $\\mathcal S$ be a family of affine hyperplanes of $\\mathbb R^n$ which is the image of an embedding of the tangent bundle $T\\mathbb S^{n-1}$ into the space of affine hyperplanes $\\Graff(n,n-1)$ (an $(2n-2)$-dimensional manifold). Assume every $X\\in\\mathcal S$ meets $\\operatorname{int}K$. Suppose that for every $X\\in\\mathcal S$ there exists $Y\\in\\mathcal S$, $Y\\neq X$, such that the sections $K\\cap X$ and $K\\cap Y$ \"differ by a non-trivial projective involution\", i.e. there is a non-trivial projective involution $\\varphi$ of $\\mathbb{RP}^n\\supset\\mathbb R^n$ with $\\varphi(X)=Y$ and $\\varphi(K\\cap X)=K\\cap Y$. (The paper notes that every projective map between two hyperplanes induced this way is the restriction of a central projection, possibly from a point at infinity, fixing $X\\cap Y$ pointwise; $\\varphi$ may depend on $X$.) Conjecture: then there is a single non-trivial projective involution $\\psi$ with $\\psi(K)=K$ and $\\psi(\\mathcal S)=\\mathcal S$.\n\nAmbiguities/caveats: (i) the precise meaning of \"differ by a projective involution\" (map of whole space vs. perspectivity between the two hyperplanes, real centre vs. centre at infinity) is not formally defined; (ii) as literally stated the conjecture seems to admit a trivial counterexample: for $K$ the Euclidean ball, any two hyperplane sections appear to be related by a perspectivity (e.g. for parallel sections, from a centre of similitude on the common axis, or by a translation if radii are equal), which extends to a harmonic homology of $\\mathbb{RP}^n$; then any embedded family $\\mathcal S\\cong T\\mathbb S^{n-1}$ of hyperplanes meeting $\\operatorname{int}K$ satisfies the hypothesis, while a generic such $\\mathcal S$ is invariant under no non-trivial projective involution. Presumably the author intends a different normalization (e.g. excluding ellipsoids or requiring the involution to be tied to the pairing), but the text does not say so.",
+   "source_tex": "\\thlabel{con:04}\nLet $K\\subset\\mathbb R^n$, $n\\geq 3$, be a strictly convex body and let $\\mathcal S$ be a family of hyperplanes, which is the image of an embedding of the tangent bundle of the sphere $\\mathbb S^{n-1}$, such that every hyperplane in $\\mathcal S$ intersects the interior of $K$. Suppose that for every $X\\in\\mathcal S$ there exists a different $Y\\in\\mathcal S$ such that the sections of $K$ by hyperplanes $X$ and $Y$ differ by a non-trivial projective involution. Then $K$ and $\\mathcal S$ are both invariant under the same non-trivial projective involution.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2603.29130-05",
+   "label": null,
+   "attribution": null,
+   "statement": "Let $n\\ge 3$ and let $K,S\\subset\\mathbb R^n$ be convex bodies (compact convex sets with nonempty interior) with $S\\subset\\operatorname{int}K$. Assume: for every unit vector $u\\in\\mathbb S^{n-1}$, let $H_1=H_1(u)$ and $H_2=H_2(u)$ be the two distinct supporting hyperplanes of $S$ orthogonal to $u$, and let $p_1\\in S\\cap H_1$, $p_2\\in S\\cap H_2$ be contact points. Then the $(n-1)$-dimensional sections $K\\cap H_1$ and $K\\cap H_2$ are inversely homothetic (i.e. $K\\cap H_2=c+\\lambda\\,(K\\cap H_1-c)$ for some $\\lambda<0$) with centre $c$ lying on the segment $[p_1,p_2]$. Conclusion (conjectured): $K$ and $S$ are both centrally symmetric with respect to the same point.\n\nAmbiguities in the source: (i) the source says \"contact points of $K$ with $H_1,H_2$\", but $H_i$ support $S$, not $K$ (they cut $K$, since $S\\subset\\operatorname{int}K$); the intended meaning is almost certainly contact points of $S$. (ii) The conclusion says \"$K,L$\", where $L$ is undefined; it must mean $K,S$. (iii) If $S$ is not strictly convex, the contact points are not unique, and it is not specified whether the condition must hold for some choice or for all choices of contact points. (iv) It is not specified whether $\\lambda=-1$ is allowed or required; any negative ratio seems allowed.",
+   "source_tex": "{Morales_Jeronimo_Verdusco_2022}}]\\thlabel{con:05}\nLet $K,S\\subset\\mathbb R^n$, $n\\geq 3$, be convex bodies and let $S\\subset\\Int K$. Suppose that for every pair of parallel hyperplanes $H_1,H_2$ supporting $S$, the sections $K\\cap H_1,K\\cap H_2$ are inversely homothetic with respect to the point lying on the segment connecting the contact points of $K$ with $H_1,H_2$. Then $K,L$ are centrally symmetric with respect to the same point.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2603.29130-06",
+   "label": null,
+   "attribution": null,
+   "statement": "Let $n\\ge 3$ and let $K\\subset\\mathbb R^n$ be a convex body (compact convex set with nonempty interior). Let $S\\subset\\mathbb R^n$ be a hypersurface that is the image of an embedding of the sphere $\\mathbb S^{n-1}$. Assume that $K$ lies in the interior of the bounded region enclosed by $S$, and that $S$ is star-convex with respect to the origin $o$: every ray from $o$ meets $S$ exactly once. This implicitly requires $o$ to lie in the open region bounded by $S$; the text does not say whether $o\\in\\operatorname{int}K$. For a point $x$ outside $K$, the supporting cone $C_x$ is the union of all rays from $x$ through points of $K$, and $\\partial C_x$ is its boundary. Hypothesis: for every $x\\in S$ there is a point $y\\in S$ with $y\\neq x$ such that the line $xy$ passes through $o$, and the set $\\partial C_x\\cap\\partial C_y$ is flat, i.e. contained in a hyperplane. By star-convexity, $y$ is then the unique point of $S$ on the ray opposite to $x$. Conclusion (conjectured): $K$ is an ellipsoid. Ambiguities: (i) the source does not require $K$ to be strictly convex or smooth; (ii) \"flat\" is read as \"contained in an affine hyperplane\", and it is not specified whether the relevant part of $\\partial C_x\\cap\\partial C_y$ is the whole intersection or only the component near $K$. This is Conjecture 1 of Morales-Amaya (2025), restated as Conjecture con:03 in Zawalski (2026). There it is shown to be equivalent, via polarity, to this dual statement: if $\\mathcal S$ is a family of hyperplanes meeting $\\operatorname{int}K$ that is the image of an embedding of $T\\mathbb S^{n-1}$, and every $X\\in\\mathcal S$ has a different parallel $Y\\in\\mathcal S$ with $K\\cap X$ and $K\\cap Y$ directly homothetic, then $K$ is an ellipsoid.",
+   "source_tex": "{moralesamaya2025characterizationsellipsoidsmeansstrong}}]\\thlabel{con:03}\nLet $K\\subset\\mathbb R^n$, $n\\geq 3$, be a convex body and let $S$ be a hypersurface, which is the image of an embedding of the sphere $\\mathbb S^{n-1}$, such that $K$ is contained in the interior of $S$, and $S$ is star-convex with respect to the origin. Suppose that for every $x\\in S$ there exists a different $y\\in S$ such that the line $xy$ passes through $o$ and the intersection of the boundaries of supporting cones of $K$ with apexes at $x$ and $y$ is flat. Then $K$ is an ellipsoid.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2603.29130-07",
+   "label": null,
+   "attribution": null,
+   "statement": "Let $n\\ge 3$ and let $K\\subset\\mathbb R^n$ be a convex body (a compact convex set with nonempty interior) whose boundary $\\partial K$ is a hypersurface of class $C^3$. For a point light source $s\\in\\mathbb R^n\\setminus K$, the *shadow boundary* of $K$ from $s$ is the set $S_s(K)=\\{x\\in\\partial K:\\ s\\in T_x\\partial K\\}$, i.e. the points $x$ where the outer normal $\\nu(x)$ satisfies $\\nu(x)\\cdot(x-s)=0$. Following the paper's example with $B_p^n$, sources \"at infinity\" (parallel illumination in a direction $v$, with $S_v(K)=\\{x:\\nu(x)\\perp v\\}$) seem to be allowed. In that case \"sources on $T_p\\partial K$\" should be read in the projective closure. This reading is not fully pinned down. The shadow boundary is *flat* if $S_s(K)$ lies in an affine hyperplane.\n\n**Hypothesis.** For every $p\\in\\partial K$ there are at least $n+1$ point light sources $s_1,\\dots,s_{n+1}$ on the tangent hyperplane $T_p\\partial K$, each producing a flat shadow boundary on $K$. They must be \"in general linear position with respect to $p$\". The most natural reading is that the vectors $s_i-p$, which lie in the $(n-1)$-dimensional space $T_p\\partial K-p$, are in general linear position: any $n-1$ of them are linearly independent. If a source is at infinity, its direction is used instead. The paper does not define this exactly, so this is an ambiguity.\n\n**Conclusion (conjectured).** $K$ is an ellipsoid.\n\n**Context.** The paper proves the statement with $n+1$ replaced by $L(n)$, where $L(3)=31$, $L(4)=7$ and $L(n)=n+2$ for $n\\ge5$. With only $n$ sources the statement fails: $B_p^n$, $p>1$, is a counterexample with sources on the coordinate axes. So the conjecture asks whether the threshold is exactly $n+1$.",
+   "source_tex": "Let $K\\subset\\mathbb R^n$, $n\\geq 3$, be a convex body with boundary of class $C^3$. Suppose that for every point $p\\in\\partial K$ on the boundary, there are at least $n+1$ point light sources on the tangent hyperplane $T_p\\partial K$ in a general linear position with respect to $p$, that create flat shadow boundaries on $K$. Then $K$ is an ellipsoid.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2603.29130-08",
+   "label": null,
+   "attribution": null,
+   "statement": "Let $n\\ge 3$ and let $K,L\\subset\\mathbb R^n$ be convex bodies (compact convex sets with nonempty interior) with $L\\subseteq K$. For a point $p\\in\\partial K$, the supporting cone of $L$ with apex $p$ is the boundary of the cone $\\bigcup_{\\lambda\\ge0}\\{p+\\lambda(y-p): y\\in L\\}$, i.e. the union of the rays from $p$ that touch $L$ but do not meet $\\operatorname{int}L$. For a point light source $x$, $L$ casts a shadow on $\\partial K$: the set of points of $\\partial K$ hidden from $x$ by $L$ (points $z\\in\\partial K$ such that the segment $[x,z]$ meets $L$, taken with the appropriate convention near the source). The shadow has a *flat boundary* if its relative boundary in $\\partial K$ lies in a hyperplane.\n\nConjecture (Zawalski, Conj. con:06). Suppose that for every $p\\in\\partial K$ there are at least $L(n)$ point light sources $x$ lying on the supporting cone of $L$ with apex $p$ such that the shadow that $L$ casts on $\\partial K$ from $x$ has flat boundary. Then $K$ and $L$ are concentric, homothetic ellipsoids.\n\nAmbiguities, stated explicitly: (i) $L(n)$ is not defined in the quoted excerpt; it refers to a minimum number of light sources discussed earlier in the paper (in connection with Theorem thm:01, Blaschke-type flat shadow boundaries from point sources), and its value is itself part of the open question. So the conjecture really reads \"for some suitable finite $L(n)$\". (ii) The exact meaning of \"on the supporting cone\" (on the cone surface, any point of it, possibly beyond $p$ or between $p$ and $L$) and the precise definition of the cast shadow and its \"flat boundary\" are not pinned down in the excerpt. (iii) The case $K=L$ is stated to reduce to Theorem thm:01, which the paper proves only for sufficiently smooth boundaries. The remark after the statement, \"$L=-\\tfrac1n K$\" for inscribed/circumscribed cones, also seems to need an implicit convention about centring.",
+   "source_tex": "\\thlabel{con:06}\nLet $K,L\\subset\\mathbb R^n$, $n\\geq 3$, be convex bodies with $L\\subseteq K$. Suppose that for every point $p\\in\\partial K$ on the boundary, there are at least $L(n)$ point light sources on the supporting cone of $L$ with apex at $p$, such that $L$ casts a shadow with flat boundary on $K$. Then $K,L$ are concentric, homothetic ellipsoids.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2603.29130-09",
+   "label": null,
+   "attribution": null,
+   "statement": "Let $n\\ge 3$ and let $M\\subset\\mathbb R^n$ be an open connected patch of a $C^2$ hypersurface. For $p\\in M$ let $T_pM$ denote the affine tangent hyperplane at $p$ and $\\mathrm{II}_p$ the second fundamental form of $M$ at $p$, a symmetric bilinear form on the tangent space. Let $\\Gamma_1,\\Gamma_2\\subset\\mathbb R^n$ be space curves. Assume that for every $p\\in M$: (i) $T_pM\\cap\\Gamma_1=\\{u_1(p)\\}$ and $T_pM\\cap\\Gamma_2=\\{u_2(p)\\}$ are single points; (ii) $\\mathrm{II}_p\\big(u_1(p)-p,\\;u_2(p)-p\\big)=0$. Conjecture: then $M$ is contained in a quadric, that is, in the zero set of a polynomial of degree $\\le 2$.\n\nAmbiguities: the source does not require $\\mathrm{II}_p$ to be nondegenerate, says nothing about the regularity or nondegeneracy of $\\Gamma_i$, and does not say whether degenerate quadrics count. Read literally, the statement seems false. Take a cone $M$ with apex $a$ over a non-conic curve (for $n=3$; in general, over a nonquadric hypersurface of a hyperplane). Away from the apex it is smooth. Take $\\Gamma_1$ to be a short segment through $a$, transverse to the tangent planes of the patch, and $\\Gamma_2$ a generic line. Every $T_pM$ contains $a$, so $u_1=a$. Then $u_1-p$ lies along the ruling, which is the kernel of $\\mathrm{II}_p$, so (ii) holds trivially. The intended version presumably requires $\\mathrm{II}_p$ nondegenerate, for example $M$ with positive Gaussian curvature, as in the context of convex bodies.",
+   "source_tex": "\\thlabel{con:07}\nLet $M\\subset\\mathbb R^n$, $n\\geq 3$, be an open patch of a hypersurface of class $C^2$, and let $\\Gamma_1,\\Gamma_2$ be space curves. Suppose that for every point $p\\in M$, there exist unique intersection points $u_1=\\Gamma_1\\cap T_pM,u_2=\\Gamma_2\\cap T_pM$ of the tangent hyperplane $T_pM$ with $\\Gamma_1,\\Gamma_2$, respectively, and that the vectors $u_1-p,u_2-p\\in T_pM$ are orthogonal with respect to the second fundamental form $\\mathrm{II}_p$ of $M$ at $p$. Then $M$ is contained in a quadric.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Metric & Discrete Geometry"
+}

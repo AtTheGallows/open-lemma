@@ -1,0 +1,31 @@
+{
+ "arxiv": "2605.12822",
+ "version": "v1",
+ "title": "Unimodality of $q$-Fibonomial coefficients for small cases",
+ "authors": [
+  "Brendan B. Connelly",
+  "Ezekiel Ito",
+  "Thomas C. Martinez",
+  "Olha Shevchenko",
+  "Kacey Yang"
+ ],
+ "date": "2026-05-12",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "Bergeron--Ceballos--Küstner introduced the $q$-Fibonomial coefficients \\( \\qfibonom{m+n}{n}\\), gave a combinatorial interpretation of the $q$-Fibonomial coefficients via a weighted path-domino tiling model, and conjectured that these polynomials are unimodal. We prove the conjecture for $n\\leq3$. For the $n=2$ case, we give a combinatorial proof of both unimodality and symmetry by defining a nearly symmetric saturated chain decomposition on the set of tilings. For all three cases, we give an algebraic proof. Finally, for the $n=3$ case, we establish a more general unimodality result for certain products of $q$-analogs and propose several related conjectures.",
+ "problems": [
+  {
+   "id": "2605.12822-02",
+   "label": "conj:unimodalitylemma",
+   "attribution": null,
+   "statement": "For a positive integer $n$ let $[n]_q = 1+q+\\dots+q^{n-1}$, and $[n]_{q^r}=1+q^r+\\dots+q^{r(n-1)}$. A polynomial $\\sum_t c_t q^t$ with nonnegative coefficients is unimodal if there is an index $m$ such that $c_0\\le c_1\\le\\dots\\le c_m\\ge c_{m+1}\\ge\\dots\\ge c_D$, where $D$ is the degree. (The paper does not say how internal zeros are handled; with the standard convention, a sequence with internal zeros is not unimodal.)\n\nConjecture. Let $r\\ge 2$, $k\\ge 1$, and let $a_1,\\dots,a_k,b$ be positive integers. Consider $P=[a_1]_q\\cdots[a_k]_q\\,[b]_{q^r}$.\n(i) Sufficiency: if $r\\mid a_i$ for some $i$, or if $b\\le 1+\\sum_{i=1}^k\\lfloor a_i/r\\rfloor$, then $P$ is unimodal.\n(ii) Necessity: if $k\\le 3$ or $r\\le 3$, the condition in (i) is also necessary. That is, if $r\\nmid a_i$ for all $i$ and $b>1+\\sum_i\\lfloor a_i/r\\rfloor$, then $P$ is not unimodal.\n\nRemark: as written, with \"or\", part (ii) seems to fail. Take $r=3$, $k=6$, $a_i=2$, $b=2$. Then $r\\nmid 2$ and $b=2>1+0$, yet $(1+q)^6(1+q^3)$ has coefficients $1,6,15,21,21,21,21,15,6,1$, which are unimodal. A plausible intended reading is \"$k\\le 3$ and $r\\le 3$\", or a bound on $k$.",
+   "source_tex": "\\label{conj:unimodalitylemma}\nLet $\\pow \\geq2, k \\geq 1$ and let $a_1,\\ldots, a_k,b$ be positive integers. Then if $\\pow \\mid a_i$ for any $1 \\leq i \\leq k$ or\n\\[\nb \\leq 1+\\sum_{i=1}^{k}\\left\\lfloor\\frac{a_i}{\\pow}\\right\\rfloor,\n\\]\nthe polynomial $[a_1]_q\\dots[a_k]_q[b]_{q^{\\pow}}$ is unimodal. Moreover, if $k \\leq 3$ or $\\pow \\leq 3$, this condition is also necessary.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Algebraic Combinatorics"
+}

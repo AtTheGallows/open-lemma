@@ -1,0 +1,27 @@
+{
+ "arxiv": "2609.28707",
+ "version": "v1",
+ "title": "On the Alzer-Berg problem: an optimal Bernstein boundary and a uniqueness conjecture",
+ "authors": [
+  "Valmir Krasniqi"
+ ],
+ "date": "2026-09-23",
+ "category": "math.CA",
+ "area": "Analysis & Dynamics",
+ "abstract": "We study the two-parameter exponential family associated with the complete-monotonicity problem of Alzer and Berg. Strict necessary parameter bounds place every possible Bernstein function in the domain of a regularized Laplace representation. A quantitative positivity-transfer inequality then yields a linear sufficient condition with the largest possible universal coefficient, expressed in terms of the exact one-parameter critical exponent. To describe the whole admissible region, we derive convolution identities for parameter derivatives and prove that increasing either normalized parameter destroys positivity at every zero of a nonnegative density. Combined with uniform tail estimates, this excludes gaps in the admissible parameter intervals and gives a continuous, strictly monotone optimal boundary. Global nonnegativity of the density and contact with zero characterize that boundary; its inverse determines the complete admissible interval for the second parameter. The characterization is implicit and requires neither uniqueness nor nondegeneracy of the contact points. Published numerical approximations of the one-parameter exponent are distinguished from the exact results and from the finite rational certificate used in the proofs. We also derive a variational formula and a rigorous framework for validated numerical enclosure of the boundary, and formulate a boundary-contact conjecture asserting uniqueness and quadratic contact at every interior boundary point.",
+ "problems": [
+  {
+   "id": "2609.28707-01",
+   "label": "conj:unique-contact",
+   "attribution": "Boundary-contact uniqueness",
+   "statement": "Setting (partly reconstructed; the excerpt does not define all objects). For parameters $a>0$ and $b\\in\\mathbb R$, consider the two-parameter exponential family from the Alzer–Berg problem,\n$$F_{a,b}(x)=\\Bigl(1+\\frac{a}{x}\\Bigr)^{x+b},\\qquad x>0,$$\nwhich agrees with the example $(1+\\alpha_*/(2x))^{x-1/2}$ at $(a,b)=(\\alpha_*/2,-1/2)$. Here $\\alpha_*$ is the exact critical exponent of the one-parameter problem, $\\alpha_*\\approx 2.2997$. A function $f:(0,\\infty)\\to[0,\\infty)$ is Bernstein if $f\\ge0$ and $f'$ is completely monotone. The paper shows that every Bernstein $F_{a,b}$ admits a regularized Laplace representation whose density is written $D_{a,c}(t)$, $t\\ge0$, with $c=-b$, so that $F_{a,b}\\in\\mathrm{BF}$ iff $D_{a,-b}(t)\\ge0$ for all $t\\ge0$. **The explicit formula for $D_{a,c}$ (and for $\\rho_{a,b}$) is not given in the excerpt.** Presumably $D$ is, up to a positive normalization, the inverse Laplace transform (density) of $F_{a,b}'$ or of an associated regularized function, but this is an assumption. For $-1<b<0$, $A(b)$ is the optimal boundary: $F_{a,b}\\in\\mathrm{BF}$ iff $0<a\\le A(b)$. The paper proves that $A$ is continuous and strictly monotone, and that $D_{A(b),-b}\\ge0$ on $[0,\\infty)$ with a nonempty finite set of positive zeros, each of finite even order $\\ge2$.\n\nConjecture. For every $-1<b<0$ there is a unique $t_b>0$ with $D_{A(b),-b}(t_b)=0$. Moreover this zero has order exactly two, i.e. $\\partial_t D(A(b),-b,t_b)=0$ and $\\partial_t^2 D(A(b),-b,t_b)>0$.",
+   "source_tex": "\\label{conj:unique-contact}\nFor every $-1<b<0$ there exists a unique $t_b>0$ such that\n\\begin{equation}\\label{eq:conjecture-contact}\nD_{A(b),-b}(t_b)=0.\n\\end{equation}\nMoreover, this zero is exactly of order two; equivalently,\n\\begin{equation}\\label{eq:conjecture-double}\nD_t(A(b),-b,t_b)=0,\n\\qquad\nD_{tt}(A(b),-b,t_b)>0.\n\\end{equation}",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Classical Analysis"
+}

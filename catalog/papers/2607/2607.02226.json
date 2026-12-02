@@ -1,0 +1,51 @@
+{
+ "arxiv": "2607.02226",
+ "version": "v1",
+ "title": "One-Weight Colorings, the Symmetric Class, and Lower Bounds for Hales--Jewett Numbers",
+ "authors": [
+  "Younes Mouhib"
+ ],
+ "date": "2026-07-02",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "A coloring of the Hales--Jewett cube $[t]^n$ is symmetric if it is invariant under all coordinate permutations, and one-weight if it reads only an integer-weighted count of the letters. We prove that the two classes coincide -- a radix weight realizes every symmetric coloring -- so the symmetric lower-bound problem for the Hales--Jewett numbers is exactly a one-dimensional coloring problem about homothetic copies of a $t$-point set, the case $d=1$ of Gallai's theorem. Optimizing the weight yields $\\mathrm{HJ}(3,3)\\ge22$ and $\\mathrm{HJ}(4,2)\\ge14$, the latter in closed form from the new Gallai homothety numbers $G_2(\\{0,2,3,5\\})=67$ and $G_2(\\{0,1,5,6\\})=80$; new values at three colors -- $G_3(\\{0,1,3\\})=42$, $G_3(\\{0,1,4\\})=57$ and $G_3(\\{0,2,5\\})\\ge77$ -- give $\\mathrm{HJ}(3,3)\\ge16$ from a one-line certificate. An anatomy of the $(4,2)$ palette locates the source of its compression: it is an extremal object of the bracket regime plus a single boundary scale. An exhaustive census shows how thin the class is: of the $1644$ line-free $2$-colorings of $[3]^3$, exactly $36$ are symmetric. For lines with at most $K$ active coordinates the same machinery gives infinite bracket numbers, $\\mathrm{HJ}^{[12]}(3,3)=\\mathrm{HJ}^{[12]}(4,2)=\\infty$, strictly beyond the sum-type ceilings $κ_{\\mathrm{sum}}(3,3)=11$ and $κ_{\\mathrm{sum}}(4,2)=10$; for lines whose active set is an interval the machinery is provably blind, the interval ceiling $λ(3,r)$ is settled for every $r$ by assembling the known bounds, and a SAT computation gives the exact value $\\mathrm{HJ}^{(1)}(3)=5>4=\\mathrm{HJ}(3)$. We close with the Collapse, diagonal-only, and symmetric-extremality conjectures and with open problems on optimal weights. Every certificate displayed in this note has been re-verified by direct enumeration, independently of any solver.",
+ "problems": [
+  {
+   "id": "2607.02226-01",
+   "label": "conj:collapse",
+   "attribution": "Collapse",
+   "statement": "Let $t,r\\ge 2$ and $[t]=\\{1,\\dots,t\\}$. A combinatorial line in $[t]^n$ is given by a root $\\tau\\in([t]\\cup\\{*\\})^n$ with nonempty active set $A(\\tau)=\\{i:\\tau_i=*\\}$; the line $L_\\tau$ consists of the $t$ words obtained by substituting the same letter $a\\in[t]$ in all active coordinates. For $K\\ge1$ let $L^{[K]}([t]^n)$ be the set of lines with $|A(\\tau)|\\le K$. Define $\\mathrm{HJ}^{[K]}(t,r)$ as the least $n$ such that every $r$-coloring of $[t]^n$ contains a monochromatic line in $L^{[K]}([t]^n)$, and $\\mathrm{HJ}^{[K]}(t,r)=\\infty$ if no such $n$ exists. Let $\\mathrm{HJ}(t,r)$ be the usual Hales–Jewett number (no restriction on active coordinates). Since every line of $[t]^{\\mathrm{HJ}(t,r)}$ has at most $\\mathrm{HJ}(t,r)$ active coordinates, $\\mathrm{HJ}^{[\\mathrm{HJ}(t,r)]}(t,r)=\\mathrm{HJ}(t,r)$; moreover, $\\mathrm{HJ}^{[K]}$ is nonincreasing in $K$. Let $\\kappa_{\\mathrm{all}}(t,r)$ be the largest $K$ with $\\mathrm{HJ}^{[K]}(t,r)=\\infty$.\n\nConjecture (Collapse): for all $t,r\\ge2$, $\\mathrm{HJ}^{[\\mathrm{HJ}(t,r)-1]}(t,r)=\\infty$, that is, for every $n$ there is an $r$-coloring of $[t]^n$ with no monochromatic line having at most $\\mathrm{HJ}(t,r)-1$ active coordinates. Equivalently, $\\kappa_{\\mathrm{all}}(t,r)=\\mathrm{HJ}(t,r)-1$.\n\n(Note: the definition of $\\kappa_{\\mathrm{all}}$ is not shown explicitly in the excerpt; it is reconstructed from the stated equivalence. The conjecture is known to hold for $(2,r)$ and $(3,2)$.)",
+   "source_tex": "\\label{conj:collapse}\n$\\HJ^{[\\HJ(t,r)-1]}(t,r)=\\infty$ for all $t,r\\ge2$; equivalently\n$\\kall(t,r)=\\HJ(t,r)-1$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2607.02226-02",
+   "label": "conj:diag",
+   "attribution": "Diagonal-only",
+   "statement": "Let $t,r\\ge 2$ and $[t]=\\{1,\\dots,t\\}$. For $n\\ge1$, a root (variable word) is $\\tau\\in([t]\\cup\\{*\\})^n\\setminus[t]^n$, i.e. a word with at least one occurrence of the wildcard $*$; its active set is $\\{i:\\tau_i=*\\}$. The combinatorial line $L_\\tau=\\{\\tau(a):a\\in[t]\\}\\subseteq[t]^n$, where $\\tau(a)$ replaces every $*$ by $a$. The diagonal is $L_{*\\cdots*}=\\{a a\\cdots a: a\\in[t]\\}$. An $r$-coloring $c:[t]^n\\to[r]$ makes $L_\\tau$ monochromatic if $c$ is constant on $L_\\tau$. $\\mathrm{HJ}(t,r)$ is the least $n$ such that every $r$-coloring of $[t]^n$ has a monochromatic combinatorial line (finite by the Hales–Jewett theorem).\n\nConjecture (Diagonal-only). For all $t,r\\ge2$ and every $1\\le n\\le \\mathrm{HJ}(t,r)$ there exists an $r$-coloring $c$ of $[t]^n$ such that the diagonal $L_{*\\cdots*}$ is monochromatic and no other combinatorial line $L_\\tau$ (with $\\tau\\ne *\\cdots*$) is monochromatic.\n\n(The coloring is not required to use all $r$ colors. The paper proves that no such coloring exists for $n>\\mathrm{HJ}(t,r)$, and reports that the conjecture holds for $(t,r)=(3,2)$, where $\\mathrm{HJ}=4$, and for every $(2,r)$. Since $\\mathrm{HJ}(t,r)$ is unknown in general (e.g. $\\mathrm{HJ}(3,3)\\ge22$, $\\mathrm{HJ}(4,2)\\ge14$), the range of $n$ is only implicitly defined.)",
+   "source_tex": "\\label{conj:diag}\nFor every $n\\le\\HJ(t,r)$ some $r$-coloring of $[t]^n$ has the diagonal as\nits only monochromatic line.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2607.02226-03",
+   "label": "conj:sym",
+   "attribution": "Symmetric colorings are extremal",
+   "statement": "Let $t,r\\ge 2$, $[t]=\\{1,\\dots,t\\}$. A combinatorial line in $[t]^n$ is given by a root $\\tau\\in([t]\\cup\\{*\\})^n$ with nonempty active set $S=\\{i:\\tau_i=*\\}$; the line $L_\\tau$ consists of the $t$ words obtained by replacing every $*$ by the same letter $a\\in[t]$. $\\mathrm{HJ}(t,r)$ is the least $n$ such that every $r$-coloring of $[t]^n$ contains a monochromatic combinatorial line (finite by the Hales–Jewett theorem). A coloring $c:[t]^n\\to[r]$ is symmetric if $c(w_{\\sigma(1)},\\dots,w_{\\sigma(n)})=c(w)$ for every permutation $\\sigma\\in S_n$, i.e. $c(w)$ depends only on the type of $w$ (the vector $(m_1,\\dots,m_t)$, $m_a=\\#\\{i:w_i=a\\}$). Define $\\mathrm{HJ}_{\\mathrm{sym}}(t,r)$ as the least $n$ such that every symmetric $r$-coloring of $[t]^n$ contains a monochromatic combinatorial line. Equivalently (on types), a symmetric line-free coloring of $[t]^n$ is a coloring of $\\{m\\in\\mathbb{Z}_{\\ge0}^t:\\sum m_a=n\\}$ with no monochromatic set $\\{\\mu+k e_a: a\\in[t]\\}$ with $k\\ge1$, $\\mu\\ge0$, $\\sum\\mu_a=n-k$. Trivially $\\mathrm{HJ}_{\\mathrm{sym}}(t,r)\\le\\mathrm{HJ}(t,r)$.\n\nConjecture: $\\mathrm{HJ}_{\\mathrm{sym}}(t,r)=\\mathrm{HJ}(t,r)$ for all $t,r\\ge2$, i.e. for every $n<\\mathrm{HJ}(t,r)$ there is a symmetric $r$-coloring of $[t]^n$ with no monochromatic combinatorial line.",
+   "source_tex": "\\label{conj:sym}\n$\\HJ_{\\mathrm{sym}}(t,r)=\\HJ(t,r)$ for all $t,r\\ge2$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Ramsey Theory"
+}

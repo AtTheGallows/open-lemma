@@ -1,0 +1,64 @@
+{
+ "arxiv": "2608.10591",
+ "version": "v1",
+ "title": "No extremal square-free words over alphabets of size at least 5",
+ "authors": [
+  "Eng Keat Hng",
+  "Silas Rathke"
+ ],
+ "date": "2026-08-11",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "A word over an alphabet $\\mathbb A$ contains a square if it has a subword of the form $XX$ where $X$ is a word. A word $W$ is \\emph{extremal square-free} if it does not contain a square, but it contains a square as soon as any letter of $\\mathbb A$ is inserted at any position of $W$. Grytczuk, Kordulewski, and Niewiadomski conjectured that there are no extremal square-free words over alphabets of size at least 4. We prove this for alphabets of size at least 5. Our proof also implies that the sequence of \\emph{nonchalant words} defined by Grytczuk, Kordulewski, and Niewiadomski is infinite and converges to an infinite word for all alphabets of size at least 5.",
+ "problems": [
+  {
+   "id": "2608.10591-01",
+   "label": "conj:no-extremal-squarefree-4",
+   "attribution": null,
+   "statement": "Let $\\mathbb A$ be a finite alphabet. A word is a finite sequence of letters of $\\mathbb A$. A square is a word $XX$ with $X$ nonempty. A word is square-free if no factor (a block of consecutive letters) is a square. An extension of a word $W$ is any word $W_1 x W_2$ with $W = W_1W_2$ ($W_1, W_2$ possibly empty) and $x \\in \\mathbb A$. That is, one letter is inserted at any of the $|W|+1$ positions, including the two ends. A word $W$ is extremal square-free if $W$ is square-free and no extension of $W$ is square-free.\n\nConjecture (Grytczuk–Kordulewski–Niewiadomski; Mol–Rampersad): if $|\\mathbb A| \\ge 4$, there is no extremal square-free word over $\\mathbb A$.\n\nStatus: Hng and Rathke (2026) prove this for $|\\mathbb A| \\ge 5$, so only the case $|\\mathbb A| = 4$ remains open. Equivalently: every square-free word $W$ over a 4-letter alphabet admits a position and a letter whose insertion leaves the word square-free. Over 2 letters the extremal words are exactly $010$ and $101$. Over 3 letters there are infinitely many.",
+   "source_tex": "\\label{conj:no-extremal-squarefree-4}\n\t\tThere is no extremal square-free word over an alphabet of size at least~$4$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2608.10591-02",
+   "label": "conj:nonchalant-infinite",
+   "attribution": null,
+   "statement": "A word over a finite alphabet $\\mathbb A$ is square-free if it has no factor (contiguous subword) of the form $XX$ with $X$ nonempty. An extension of a word $W$ is a word $W_1 x W_2$ where $W = W_1W_2$ ($W_1, W_2$ possibly empty) and $x \\in \\mathbb A$. Fix a linear order $\\prec$ on $\\mathbb A$, $|\\mathbb A| = k$. The sequence of nonchalant words $(N_0, N_1, \\dots)$ is defined as follows: $N_0$ is the empty word. For $i \\ge 1$, write $N_{i-1} = PS$ and let $N_i = PxS$ be the square-free extension of $N_{i-1}$ in which, first, the suffix $S$ is as short as possible (so the insertion point is as far right as possible), and second, among those, the letter $x$ is $\\prec$-minimal. If $N_{i-1}$ has no square-free extension (that is, $N_{i-1}$ is extremal square-free), the sequence stops and is finite.\n\nConjecture (Grytczuk–Kordulewski–Niewiadomski; Grytczuk–Kordulewski–Pawlik): for every alphabet with $k \\ge 3$ letters and every linear order $\\prec$, the sequence of nonchalant words is infinite.\n\nRemarks: relabeling letters shows the order does not matter, so for each $k$ there is essentially a single sequence. Hng and Rathke (2026) prove the statement, and in fact convergence to an infinite word, for all $k \\ge 5$; Hong and Zhang had earlier proved it for $k \\ge 17$. The open cases are $k = 3$ and $k = 4$. For $k = 3$ extremal square-free words exist, so the claim is not automatic there.",
+   "source_tex": "\\label{conj:nonchalant-infinite}\n\t\tFor any alphabet~$\\A$ of size~$k\\ge3$ with a linear ordering~$\\prec$, the sequence of nonchalant words over~$(\\A,\\prec)$ is infinite.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2608.10591-03",
+   "label": "conj:nonchalant-convergence-3",
+   "attribution": null,
+   "statement": "Let $\\mathbb A$ be a finite alphabet of size $k\\ge 3$ with a linear order $\\prec$. A word contains a square if it has a factor (contiguous subword) of the form $XX$ with $X$ nonempty. An extension of a word $W$ is any word $W_1xW_2$ with $W=W_1W_2$ ($W_1,W_2$ possibly empty) and $x\\in\\mathbb A$. The nonchalant sequence $(N_0,N_1,\\dots)$ is defined by $N_0=\\varepsilon$ (empty word), and for $i\\ge1$: $N_i$ is the square-free extension $PxS$ of $N_{i-1}=PS$ such that, first, the suffix $S$ is as short as possible, and second, among those, the letter $x$ is $\\prec$-minimal. If no square-free extension exists, the sequence stops; this happens only when $N_{i-1}$ is extremal square-free. Conjecture: for every such $(\\mathbb A,\\prec)$ the sequence is infinite and converges to an infinite word. Convergence means that for every $n$ the length-$n$ prefix of $N_i$ is eventually constant as $i\\to\\infty$. By symmetry, the order only matters up to relabeling, so each $k$ gives one sequence. The conjecture is known for $k\\ge5$ (Hng–Rathke; Hong–Zhang for $k\\ge17$), so the open cases are $k=3$ and $k=4$.",
+   "source_tex": "\\label{conj:nonchalant-convergence-3}\n\t\tFor any alphabet~$\\A$ of size~$k\\ge3$ with a linear ordering~$\\prec$, the sequence of nonchalant words over~$(\\A,\\prec)$ converges to an infinite word.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2608.10591-04",
+   "label": "conj:no-extremal-squarefree-4-only",
+   "attribution": null,
+   "statement": "Let $\\mathbb A$ be a finite alphabet with $|\\mathbb A| = 4$. A (finite) word $W$ over $\\mathbb A$ contains a square if it has a factor (contiguous subword) of the form $XX$ with $X$ a nonempty word; $W$ is square-free otherwise. A word $W = w_1 w_2\\cdots w_n$ is extremal square-free if (i) $W$ is square-free, and (ii) for every position $i \\in \\{0,1,\\dots,n\\}$ and every letter $a \\in \\mathbb A$, the word $w_1\\cdots w_i\\, a\\, w_{i+1}\\cdots w_n$ obtained by inserting $a$ there contains a square. (Insertions at both ends, $i=0$ and $i=n$, count.)\nConjecture (Grytczuk–Kordulewski–Niewiadomski): there is no extremal square-free word over an alphabet of size 4.\n(Context: over 3 letters extremal square-free words exist, e.g. of length 25. Hng–Rathke proved non-existence for every alphabet of size $\\ge 5$, so the case of size 4 is the only one left.)",
+   "source_tex": "\\label{conj:no-extremal-squarefree-4-only}\n\t\tThere is no extremal square-free word over an alphabet of size~$4$.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Permutations & Patterns"
+}

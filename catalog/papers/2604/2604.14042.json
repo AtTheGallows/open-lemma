@@ -1,0 +1,29 @@
+{
+ "arxiv": "2604.14042",
+ "version": "v1",
+ "title": "On the Scalability of Quasi-Complementary Sequence Sets: Quadratic and Cubic Laws",
+ "authors": [
+  "Huaning Liu",
+  "Lirong Guo",
+  "Zilong Liu"
+ ],
+ "date": "2026-04-15",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "This work is concerned with the fundamental scaling laws of quasi-complementary sequence sets (QCSSs) by understanding how large the set size (denoted by $M$) can grow with the flock size ($K$) and the sequence length ($N$). We first establish a geometric framework that transforms a QCSS into a complex unit-norm codebook, through which and by exploiting the density thresholds of the codebooks, certain polynomial upper bounds of the QCSS set size are obtained. Sharp quadratic and cubic scaling laws are then introduced. Specifically, we show that asymptotically optimal QCSSs with tightness factor $ρ=1$ satisfy $M \\le (1+o(1))K^2N$, while asymptotically near-optimal QCSSs satisfy $M \\le (1+o(1))K^3N^2$ for $ρ< {(1+\\sqrt{5})}/{2}$. To validate these upper bounds, we further propose explicit additive-character and mixed-character based constructions for QCSSs that achieve $M = K^2N + K$ and $M = K^3N^2 + 2K^2N + K$, respectively, thereby showing that the quadratic and cubic scaling laws are asymptotically tight. Our proposed constructions admit flexible parameter choices, and their maximum correlation estimates are shown to be tight through explicit extremal examples. Additionally, it is conjectured that the cubic scaling law is universal for all $1<ρ\\le 2$, i.e., any asymptotically near-optimal QCSSs should satisfy $M \\le (1+o(1))K^3N^2$. This identifies a fundamental cubic barrier for QCSS scalability.",
+ "problems": [
+  {
+   "id": "2604.14042-01",
+   "label": "conj:cubic",
+   "attribution": "Cubic universality",
+   "statement": "A quasi-complementary sequence set (QCSS) with parameters $(M,K,N,\\delta_{\\max})$ is a family $\\mathcal{C}=\\{C^{(1)},\\dots,C^{(M)}\\}$ of $M$ \"complementary sequence sets\", each $C^{(m)}=\\{c^{(m)}_1,\\dots,c^{(m)}_K\\}$ consisting of $K$ complex unimodular sequences of length $N$ ($K$ = flock size). For $m,m'$ and a shift $\\tau$ define the (aperiodic or periodic — the excerpt does not fix which) correlation sum $R_{m,m'}(\\tau)=\\sum_{k=1}^{K} R_{c^{(m)}_k,c^{(m')}_k}(\\tau)$; the maximum correlation magnitude $\\delta_{\\max}$ is the maximum of $|R_{m,m'}(\\tau)|$ over all $m\\ne m'$ and all $\\tau$, together with all $m=m'$, $\\tau\\neq 0$. Let $\\delta_{\\mathrm{opt}}(M,K,N)$ be the relevant known lower bound on $\\delta_{\\max}$ (Welch/Levenshtein-type bound for QCSS used in the paper; its exact form is not given in the excerpt), and the tightness factor $\\rho=\\lim \\delta_{\\max}/\\delta_{\\mathrm{opt}}$ along a family with growing parameters. A family is asymptotically optimal if $\\rho=1$ and asymptotically near-optimal if $1<\\rho\\le 2$ (presumably $\\rho$ a constant). Conjecture (cubic universality): every asymptotically near-optimal QCSS family with $\\rho\\le 2$ satisfies $M\\le (1+o(1))K^3N^2$ as the parameters grow. (The paper proves this for $\\rho<(1+\\sqrt5)/2$, via a reduction to unit-norm codebooks and a third-order threshold $U>V^3$.) Ambiguities: periodic vs aperiodic correlation, exact definition of $\\delta_{\\mathrm{opt}}$ and $\\rho$, and which parameter(s) tend to infinity are not fixed in the excerpt.",
+   "source_tex": "\\label{conj:cubic}\n\t\tAny asymptotically near-optimal QCSS with $\\rho \\le 2$ satisfies\n\t\t\\[\n\t\tM \\le (1+o(1))K^3N^2.\n\t\t\\]",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Other Combinatorics"
+}

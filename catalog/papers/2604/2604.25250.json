@@ -1,0 +1,42 @@
+{
+ "arxiv": "2604.25250",
+ "version": "v2",
+ "title": "Triangle packings in randomly perturbed graphs",
+ "authors": [
+  "Xinbu Cheng",
+  "Hong Liu",
+  "Lanchao Wang",
+  "Zhifei Yan"
+ ],
+ "date": "2026-04-28",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "The longstanding Nash-Williams conjecture asserts that every $K_3$-divisible graph $G$ with $δ(G)\\ge 3n/4$ admits a triangle decomposition. In the random setting, Frankl and Rödl showed that, with high probability, $G(n,p)$ contains a triangle packing covering all but $o(n^2p)$ edges whenever $p\\ge n^{-1/2+\\varepsilon}$. In this paper, we study near-perfect triangle packings in randomly perturbed graphs. We prove that for every $d>0$ and every $p>2d/(1+2d)$, if $G_d$ is a $dn$-regular graph on $n$ vertices, then with high probability the union $G_d\\cup G(n,p)$ contains a triangle packing covering all but $o(n^2)$ edges. Moreover, this bound on $p$ is best possible for $0<d\\le 1/2$, thereby determining the threshold in this range. A key ingredient in the proof is a new triangle-weighting lemma for weighted complete graphs.",
+ "problems": [
+  {
+   "id": "2604.25250-01",
+   "label": "conj:NW",
+   "attribution": "Nash-Williams",
+   "statement": "Let $G$ be a finite simple graph on $n$ vertices. A \\emph{triangle packing} is a set of pairwise edge-disjoint triangles ($K_3$ subgraphs) of $G$; it is \\emph{perfect} (a triangle decomposition) if every edge of $G$ lies in exactly one of its triangles. $G$ is \\emph{$K_3$-divisible} if $3 \\mid e(G)$ and every vertex of $G$ has even degree. Conjecture (Nash-Williams, 1970): every $K_3$-divisible graph $G$ on $n$ vertices with minimum degree $\\delta(G) \\ge 3n/4$ has a triangle decomposition. (The usual formulation is for all $n$, or for all sufficiently large $n$; the source states it without restricting $n$. Small exceptions are not known to be the point of the conjecture, but the source does not specify whether it is meant for all $n$ or only asymptotically.)",
+   "source_tex": "\\label{conj:NW}\nEvery $K_3$-divisible graph $G$ on $n$ vertices with $\\delta(G) \\geq 3n/4$ has a perfect triangle packing.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2604.25250-02",
+   "label": "conj:d>1/2",
+   "attribution": null,
+   "statement": "Let $1/2 < d < 1$ be fixed. Let $p\\in[0,1]$ be fixed with $p > \\frac{3-4d}{4-4d}$. For each $n$ (with $dn$ an integer and $dn\\cdot n$ even), let $G_d$ be an arbitrary (simple) $dn$-regular graph on vertex set $[n]$, and let $G(n,p)$ be the Erdős–Rényi random graph on the same vertex set $[n]$, independent of $G_d$. Conjecture: for every $\\varepsilon>0$ there is $n_0$ such that for all $n\\ge n_0$ and every such $G_d$, with probability $1-o(1)$ (as $n\\to\\infty$) the graph $G = G_d\\cup G(n,p)$ contains a triangle packing (a collection of pairwise edge-disjoint triangles) covering all but at most $\\varepsilon n^2$ edges of $G$. Equivalently, writing $p_d$ for the infimum of such $p$, the conjecture says $p_d = \\max\\{0,(3-4d)/(4-4d)\\}$ for $d>1/2$ (the lower bound $p_d\\ge (3-4d)/(4-4d)$ for $1/2<d\\le 3/4$ is proved in the paper via a complete bipartite graph plus a $(d-1/2)n$-regular graph inside each side). Remarks: (i) uniformity over $G_d$ (whether $n_0$ and the $o(1)$ may depend on $G_d$) is not specified in the source; the natural reading is that the statement holds for every sequence $G_d=G_d(n)$. (ii) For $d>3/4$ the threshold is negative, so $p=0$ is allowed and the statement asserts that every $dn$-regular graph with $d>3/4$ has a triangle packing covering all but $o(n^2)$ edges — by Haxell–Rödl this is equivalent to a fractional-decomposition statement at minimum degree $3n/4+\\Omega(n)$ for regular graphs, i.e. essentially the (open) fractional Nash-Williams conjecture restricted to regular graphs.",
+   "source_tex": "\\label{conj:d>1/2}\nLet $d>1/2$ and $p>(3-4d)/(4-4d)$ and let $G_d$ be a $dn$-regular graph. Then with high probability there exists a triangle packing in $G_d\\cup G(n,p)$, which covers all but $o(n^2)$ edges.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Extremal Graph Theory"
+}

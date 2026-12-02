@@ -1,0 +1,27 @@
+{
+ "arxiv": "2611.05178",
+ "version": "v1",
+ "title": "Weighted Max Cut in Subcubic Graphs",
+ "authors": [
+  "Will Hausmann"
+ ],
+ "date": "2026-11-03",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "For a graph $G$ with nonnegative edge weights, let $\\operatorname{mc}(G,w)$ denote the maximum total weight of a cut and let $w(G)$ denote the total edge weight. We prove that every edge-weighted triangle-free subcubic graph satisfies $\\operatorname{mc}(G,w)\\geq \\frac{15}{19}w(G)$, improving the bound of $\\frac{8}{11}$ due to Gutin and Yeo. For subcubic graphs of odd girth at least seven and nine, we strengthen this bound to $\\frac{47}{59}w(G)$ and $\\frac45w(G)$, respectively, establishing the conjecture of Gutin and Yeo for graphs of odd girth at least nine. Our proofs combine structural properties of vertex partitions with randomized cut constructions and convex combinations of the resulting bounds.",
+ "problems": [
+  {
+   "id": "2611.05178-01",
+   "label": "conj: maxcut conj",
+   "attribution": "Gutin and Yeo",
+   "statement": "Let $G=(V,E)$ be a finite simple graph that is triangle-free (contains no $K_3$) and subcubic (every vertex has degree at most 3), and let $w:E\\to\\mathbb{R}_{\\ge 0}$ be any nonnegative edge weighting. Write $w(G)=\\sum_{e\\in E}w(e)$. A cut is an edge set $\\delta(S)=\\{uv\\in E: u\\in S, v\\notin S\\}$ for some $S\\subseteq V$, and $\\operatorname{mc}(G,w)=\\max_{S\\subseteq V} w(\\delta(S))$. Conjecture (Gutin–Yeo 2023): for every such $G$ and $w$,\n\\[ \\operatorname{mc}(G,w)\\ \\ge\\ \\tfrac45\\, w(G). \\]\nEquivalent form (by LP duality/minimax, for each fixed $G$): every triangle-free subcubic graph admits a probability distribution on cuts under which each edge lies in the cut with probability at least $4/5$. Since zero weights are allowed and every triangle-free subcubic graph is a subgraph of a triangle-free cubic graph, it suffices to consider connected triangle-free cubic graphs. Known: the unweighted case (Bondy–Locke) is true; the weighted bound $15/19$ holds in general and the full $4/5$ holds for odd girth $\\ge 9$ (Hausmann 2026). Equality holds e.g. for the Petersen graph and the dodecahedron with unit weights.",
+   "source_tex": "\\label{conj: maxcut conj}\nLet $G=(V,E,w)$ be an edge-weighted triangle-free subcubic graph.\nThen\n\\[\n\\operatorname{mc}(G,w)\\geq\\frac45w(G).\n\\]",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Extremal Graph Theory"
+}

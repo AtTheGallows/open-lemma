@@ -1,0 +1,39 @@
+{
+ "arxiv": "2606.27066",
+ "version": "v1",
+ "title": "On Meyniel's Conjecture in Random Hypergraphs",
+ "authors": [
+  "Gabriel Dias"
+ ],
+ "date": "2026-06-25",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "The game of \\emph{Cops and Robbers} is a two player pursuit game on graphs where a team of cops attempts to catch a robber. The cop number $c(G)$ of a graph $G$ is the minimum number of cops needed to guarantee a winning strategy in $G$. A famous conjecture of Meyniel says that if $G$ is connected, then $c(G)=O(\\sqrt{n})$. Erde, Kang, Lehner, Mohar and Schmid considered its generalization to $k$-uniform hypergraphs and conjectured that the cop number of such hypergraphs is $O(\\sqrt{n/k})$. This may be understood as a hypergraph version of Meyniel's conjecture. In this paper we prove this conjecture for a class of \\textit{expanding} hypergraphs and show that with high probability the conjecture holds for random hypergraphs $H^k(n,p))$ provided $k\\geq \\log^3n$ and the typical degree, $p\\binom{n-1}{k-1}$, is $ω(\\log^3n)$.",
+ "problems": [
+  {
+   "id": "2606.27066-01",
+   "label": null,
+   "attribution": null,
+   "statement": "Cops and Robbers on a finite simple undirected graph $G$: the cop player first places $m$ cops on vertices (several may share a vertex); then the robber chooses a vertex with full information. Players then alternate, cops first: on the cops' turn each cop independently either stays or moves to an adjacent vertex; on the robber's turn she either stays or moves to an adjacent vertex. Full information throughout. The cops win if at some finite time a cop occupies the robber's vertex. The cop number $c(G)$ is the least $m$ for which the cops have a winning strategy.\n\nMeyniel's conjecture: there is an absolute constant $C>0$ such that for every connected graph $G$ on $n$ vertices, $c(G)\\le C\\sqrt{n}$. (Equivalently, $c(G)=O(\\sqrt n)$ uniformly over all connected $n$-vertex graphs.) This is an asymptotic statement; the constant $C$ is not specified.",
+   "source_tex": "If $G$ is a connected graph with $n$ vertices, then $c(G)=O(\\sqrt{n}$).",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2606.27066-02",
+   "label": "conj:conj",
+   "attribution": null,
+   "statement": "Let $H=(V,E)$ be a $k$-uniform hypergraph on $n$ vertices, with $2\\le k\\le n$: every edge is a $k$-element subset of $V$. $H$ is connected if its 2-section graph is connected. The 2-section graph $G_H$ joins two distinct vertices whenever they lie in a common edge of $H$. The game of Cops and Robbers on $H$ is the classical game played on $G_H$. First, $m$ cops choose starting vertices. Then the robber chooses a starting vertex. After that the players alternate, cops moving first. On the cops' turn, each cop either stays put or moves to a vertex that shares an edge with the cop's current vertex. The robber moves the same way on their turn. The game has perfect information. The cops win if at some point a cop occupies the robber's vertex. The cop number $c(H)$ is the least $m$ for which the cops have a winning strategy.\n\n**Conjecture (Erde, Kang, Lehner, Mohar, Schmid).** There is an absolute constant $C$ such that for all $n$ and $k$, every connected $k$-uniform hypergraph $H$ on $n$ vertices satisfies $c(H)\\le C\\sqrt{n/k}$.\n\nFor $k=2$ this is exactly Meyniel's conjecture, $c(G)=O(\\sqrt n)$ for connected graphs. The conjecture is uniform in $k$, which may depend on $n$. The source does not say whether $H$ may have repeated edges; this does not affect $c(H)$.",
+   "source_tex": "\\cite{HyperLog}\\label{conj:conj}\n    If $H$ is a connected $k$-uniform hypergraph with $n$ vertices, then $c(H)=O(\\sqrt{n/k})$.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Games on Graphs"
+}

@@ -1,0 +1,40 @@
+{
+ "arxiv": "2610.22875",
+ "version": "v1",
+ "title": "Overtake and the recursive-line equality for second-order Zarankiewicz numbers",
+ "authors": [
+  "Chen Ouyang",
+  "Liqun Qi"
+ ],
+ "date": "2026-10-16",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "We study two questions about the second-order Zarankiewicz numbers. The first is the recursive-line equality $z_2(m,n)=z_{RL}(m,n)$, known to hold in every computed case and conjectured in general. The second, here called \\emph{overtake}, is the strict inequality $z_{2A}(m,n)>z_2(m,n)$ between the second-order augmented number and the second-order number. Both are governed by the number $H_{\\mathrm{limited}}(m,n)$ of unoccupied cells in a limited extremal configuration. We prove that the first increase $z_2\\to z_2+1$ already costs three unoccupied cells, forcing a unit of one-edge deficit, and the cell identity then bounds the excess $z_{2A}-z_2$ by $\\lfloor(H_{\\mathrm{limited}}-1)/2\\rfloor$. In particular, when the recursive-line hole count is at most two, no overtake occurs. We conjecture the sharp budget $\\lfloor H_{\\mathrm{limited}}/3\\rfloor$ and that $H_{\\mathrm{limited}}\\ge5$ is the threshold for an overtake. In the computed range $n\\le7$, no overtake occurs at any order, the sole exception being the known case $(4,4)$. The recursive-line equality $z_2=z_{RL}$ is verified at every order in the range where both values are determined; the orders at which it remains unsettled are $(12,4)$ and $(14,4)$ at width four, $(11,5)$ at width five, and $(8,7)$ at width seven.",
+ "problems": [
+  {
+   "id": "2610.22875-01",
+   "label": "conj:budget",
+   "attribution": "Sharp hole budget",
+   "statement": "Notation (only partly recoverable from the excerpt): $z(m,n)$ is the classical Zarankiewicz number, i.e. the maximum number of 1's in an $m\\times n$ $0$-$1$ matrix with no $2\\times 2$ all-ones submatrix. $\\mathcal Z(m,n)=\\lfloor (mn+z(m,n))/2\\rfloor$ is the \"universal cell bound\". The second-order Zarankiewicz number $z_2(m,n)$ and the second-order augmented number $z_{2A}(m,n)$ are maxima of the \"displayed length\" $R(G)$ over certain configurations $G$ on the $m\\times n$ grid (defined in earlier papers of Qi and coauthors, e.g. [qc26], [lq26]; definitions NOT given in this excerpt). Each configuration $G$ has a number $H(G)$ of unoccupied cells (\"holes\") and a one-edge deficit $d(G)\\ge 0$; $G$ is \"limited\" when $d(G)=0$. The following cell identity holds: $2R(G)=mn+(z(m,n)-d(G))-H(G)$. $H_{\\mathrm{limited}}(m,n)$ is the number of unoccupied cells in a limited extremal configuration, so that $2z_2(m,n)=mn+z(m,n)-H_{\\mathrm{limited}}(m,n)$. It is known that $z_{2A}\\ge z_2$.\n\nConjecture (sharp hole budget). For all $m,n\\ge 2$,\n$$z_{2A}(m,n)\\le z_2(m,n)+\\left\\lfloor \\frac{H_{\\mathrm{limited}}(m,n)}{3}\\right\\rfloor,$$\nequivalently every configuration $G$ counted by $z_{2A}(m,n)$ satisfies $H(G)+d(G)\\ge H_{\\mathrm{limited}}-2\\lfloor H_{\\mathrm{limited}}/3\\rfloor$, equivalently (by the parity constraint $H(G)+d(G)\\equiv H_{\\mathrm{limited}}\\pmod 2$) $H(G)+d(G)\\ge\\lceil H_{\\mathrm{limited}}/3\\rceil$. The paper shows this holds for $H_{\\mathrm{limited}}\\in\\{0,1,2,3,4,6\\}$ and, for $H_{\\mathrm{limited}}\\in\\{5,7\\}$, is equivalent to $z_{2A}(m,n)<\\mathcal Z(m,n)$. It is sharp at $(4,4)$ ($H_{\\mathrm{limited}}=5$, $z_{2A}-z_2=1$).\n\nAMBIGUITY: the exact definitions of \"configuration\", $z_2$, $z_{2A}$, displayed length, irreducibility, $H(G)$ and $d(G)$ are not in the provided text; the statement cannot be fixed without the cited papers.",
+   "source_tex": "\\label{conj:budget}\nFor all \\(m,n\\ge2\\),\n\\begin{equation}\\label{eq:third}\nz_{2A}(m,n)\\le z_2(m,n)\n+\\left\\lfloor\\frac{H_{\\mathrm{limited}}(m,n)}{3}\\right\\rfloor ,\n\\end{equation}\nequivalently, every configuration counted by \\(z_{2A}(m,n)\\)\nsatisfies\n\\[\nH(G)+d(G)\\ge H_{\\mathrm{limited}}(m,n)\n-2\\left\\lfloor\\frac{H_{\\mathrm{limited}}(m,n)}{3}\\right\\rfloor ,\n\\]\nwhich is equivalent, under the parity constraint, to\n\\(H(G)+d(G)\\ge\\lceil H_{\\mathrm{limited}}(m,n)/3\\rceil\\).\nThe bound is sharp at \\((4,4)\\), where \\(H_{\\mathrm{limited}}=5\\) and\n\\(z_{2A}-z_2=1\\).",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2610.22875-02",
+   "label": "conj:threshold",
+   "attribution": "Threshold",
+   "statement": "Setting (definitions are NOT given in the excerpt; they come from earlier papers by Qi and coauthors, refs [lq26], [qc26]). For an $m\\times n$ grid, $z(m,n)$ is the classical Zarankiewicz number (the maximum number of 1's in an $m\\times n$ 0-1 matrix with no $2\\times2$ all-ones submatrix). $\\Z(m,n)=\\lfloor (mn+z(m,n))/2\\rfloor$ is the \"universal cell bound\". $z_2(m,n)$ is the second-order Zarankiewicz number: the maximum displayed length of a \"limited irreducible\" configuration $G$ on the $m\\times n$ grid. $z_{2A}(m,n)\\ge z_2(m,n)$ is the second-order augmented number: the same maximum taken over a larger (\"augmented\") class of configurations. For a configuration $G$, $H(G)$ is its number of unoccupied cells and $d(G)$ its one-edge deficit. The cell identity is $2\\,\\mathrm{length}(G)=mn+(z(m,n)-d(G))-H(G)$. $H_{\\mathrm{limited}}(m,n)$ is the number of unoccupied cells in a limited extremal configuration, so that $2z_2(m,n)=mn+z(m,n)-H_{\\mathrm{limited}}(m,n)$. An \"overtake\" at $(m,n)$ means $z_{2A}(m,n)>z_2(m,n)$.\n\nConjecture (Threshold). For all $m,n$ with $\\min(m,n)\\ge3$: $z_{2A}(m,n)>z_2(m,n)$ if and only if $H_{\\mathrm{limited}}(m,n)\\ge5$.\n\nKnown facts from the paper: if $H_{\\mathrm{limited}}\\le2$ there is no overtake, and in general $z_{2A}-z_2\\le\\lfloor (H_{\\mathrm{limited}}-1)/2\\rfloor$. At $(4,4)$, $H_{\\mathrm{limited}}=5$ and $z_{2A}-z_2=1$ (overtake). For $n\\le7$ the only overtake is at $(4,4)$. At width 2 the conjecture fails ($H_{\\mathrm{limited}}(6,2)=5$, no overtake), which is why $\\min(m,n)\\ge3$ is assumed.\n\nAmbiguity: the precise definitions of \"configuration\", \"limited\", \"irreducible\", \"augmented\", \"displayed length\" and \"one-edge deficit\" are not in the excerpt. The statement cannot be fixed without the cited papers.",
+   "source_tex": "\\label{conj:threshold}\n{ For \\(\\min(m,n)\\ge3\\), an overtake occurs if and only if \\(H_{\\mathrm{limited}}(m,n)\\ge5\\).}",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Extremal Graph Theory"
+}

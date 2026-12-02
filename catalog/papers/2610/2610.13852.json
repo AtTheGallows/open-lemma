@@ -1,0 +1,43 @@
+{
+ "arxiv": "2610.13852",
+ "version": "v1",
+ "title": "Clique and chromatic numbers of graph powers: spectral bounds and anticodes",
+ "authors": [
+  "Aida Abiad",
+  "Gabriel Coutinho",
+  "Hitesh Kumar",
+  "Emanuel Juliano",
+  "Michael Tait"
+ ],
+ "date": "2026-10-09",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "Using spectral and polynomial methods, we show several sharp spectral bounds for the clique and chromatic numbers of graph powers that only use spectral information from the original graph. In particular, we strengthen earlier spectral-radius estimates to obtain an asymptotically sharp colouring bound for general graph powers, and prove a sharp bound for powers of line graphs with a complete characterisation of equality. We also develop polynomial methods yielding upper and lower bounds for clique numbers of graph powers. Regarding the connection between the clique and coloring parameters of graph powers, we propose a spectral analogue of Wegner's conjecture, determine the extremal values for graph squares, and establish the conjecture for all powers when the spectral-radius bound is sufficiently small. Finally, we connect our spectral polynomial method with coding theory: we prove that for distance-regular graphs, optimisation over the adjacency algebra recovers Delsarte's linear programming bound for anticodes.",
+ "problems": [
+  {
+   "id": "2610.13852-01",
+   "label": "conj:Wegner",
+   "attribution": "Wegner's conjecture cf",
+   "statement": "All graphs are finite, simple and undirected; they need not be connected. For a graph $G$ and an integer $k\\ge 1$, the $k$-th power $G^k$ has vertex set $V(G)$, and two distinct vertices are adjacent in $G^k$ iff their distance in $G$ is at most $k$. Write $\\omega_k(G):=\\omega(G^k)$ for the clique number of $G^k$, i.e. the largest set of vertices pairwise at distance $\\le k$ in $G$, and $\\chi_k(G):=\\chi(G^k)$ for its chromatic number. Let $\\Delta(G)$ be the maximum degree. For integers $k\\ge1$ and $D\\ge1$ define\n$$\\omega_\\Delta(k,D):=\\max_{\\Delta(G)\\le D}\\omega_k(G),\\qquad \\chi_\\Delta(k,D):=\\max_{\\Delta(G)\\le D}\\chi_k(G),$$\nwith the maxima taken over all finite graphs of maximum degree at most $D$. These maxima are finite, since $\\chi_k(G)\\le \\Delta(G^k)+1\\le 1+D\\sum_{i=0}^{k-1}(D-1)^i$. Trivially $\\omega_\\Delta(k,D)\\le\\chi_\\Delta(k,D)$.\n\n**Conjecture (Wegner's conjecture for general graphs, as stated in the source following Cranston's survey).** For every $k\\ge 2$ and $D\\ge 3$, $\\omega_\\Delta(k,D)=\\chi_\\Delta(k,D)$.\n\nKnown cases with $k\\ge2$, $D\\ge3$: $(k,D)=(2,3)$ with value 10, $(2,4)$ with 15, $(2,5)$ with 24, $(2,7)$ with 50, and $(3,3)$ with 20. Note on attribution: Wegner's 1977 conjecture is best known for planar graphs. This 'general max-degree' form is the one the paper attributes to Wegner via Cranston (2023), and this statement follows the paper's version.",
+   "source_tex": "\\label{conj:Wegner} For $k\\ge 2$ and $D\\ge 3$, we have\n\\[  \\omega_\\Delta(k,D) =\\chi_\\Delta(k,D).\\]",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2610.13852-02",
+   "label": "conj:spectraL_Wegner",
+   "attribution": null,
+   "statement": "All graphs are finite, simple and undirected; they need not be connected. For a graph $G$ and an integer $k\\ge 1$, the $k$-th power $G^k$ has vertex set $V(G)$, and two distinct vertices are adjacent in $G^k$ iff their distance in $G$ is at most $k$. Let $\\omega_k(G):=\\omega(G^k)$ (clique number) and $\\chi_k(G):=\\chi(G^k)$ (chromatic number). Let $\\lambda_1(G)$ be the largest eigenvalue (spectral radius) of the adjacency matrix of $G$. For an integer $k\\ge 1$ and a real number $r\\ge 1$, define\n$$\\omega_\\lambda(k,r):=\\max\\{\\omega_k(G): \\lambda_1(G)\\le r\\},\\qquad \\chi_\\lambda(k,r):=\\max\\{\\chi_k(G): \\lambda_1(G)\\le r\\}.$$\nBoth are finite because $\\Delta(G)\\le\\lambda_1(G)^2\\le r^2$ (the maximum is over all finite graphs, of any order). Trivially $\\omega_\\lambda(k,r)\\le\\chi_\\lambda(k,r)$.\n\n**Conjecture.** For every integer $k\\ge1$ and every real $r\\ge1$, $\\omega_\\lambda(k,r)=\\chi_\\lambda(k,r)$.\n\n(The paper proves it for $k=1$, where both equal $1+\\lfloor r\\rfloor$; for $k=2$, where both equal $1+\\lfloor r^2\\rfloor$; and for all $k$ when $r$ is sufficiently small. Note that the extremal graphs for $\\chi_\\lambda$ and for $\\omega_\\lambda$ need not be the same graph.)",
+   "source_tex": "\\label{conj:spectraL_Wegner} For any integer $k\\ge 1$ and real number $r\\ge 1$, we have\n\\[ \\omega_\\lambda(k,r) = \\chi_\\lambda(k,r).\\]",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Graph Colouring"
+}

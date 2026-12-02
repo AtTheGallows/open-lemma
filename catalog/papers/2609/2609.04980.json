@@ -1,0 +1,40 @@
+{
+ "arxiv": "2609.04980",
+ "version": "v1",
+ "title": "On the Divisibility Relation $σ(n)\\midσ(n+h)$ and a Generalized Erdős--Sierpiński Conjecture",
+ "authors": [
+  "Amirali Fatehizadeh",
+  "Florian Luca"
+ ],
+ "date": "2026-09-04",
+ "category": "math.NT",
+ "area": "Number Theory",
+ "abstract": "For each fixed positive integer $h$, we study the divisibility relation $σ(n)\\midσ(n+h)$. We isolate an explicit regular family arising from integral quotients of shifted abundancy indices and show that the complementary set satisfies a subexponential saving; in particular, the number of solutions up to $x$ is $O_h(x/(\\log x)^2)$. We also study the proportionality equation $σ(n+h)=λσ(n)$. For every fixed nonzero integer $h$, uniformly for all real $λ>0$, the number of solutions up to $x$ is $O(x/\\sqrt{\\log\\log\\log x})$, with an absolute implied constant once $x$ exceeds an $h$-dependent threshold. Finally, we give an explicit family which, under Schinzel's Hypothesis $H$, produces infinitely many solutions of $σ(n+1)=2σ(n)$; the Bateman--Horn conjecture yields a precise asymptotic for the number of members of this family up to $x$. We conjecture that $σ(n+h)=kσ(n)$ has infinitely many positive integer solutions for every fixed $h,k\\ge1$.",
+ "problems": [
+  {
+   "id": "2609.04980-01",
+   "label": "conj:generalized-ES",
+   "attribution": null,
+   "statement": "Let $\\sigma(n)=\\sum_{d\\mid n,\\,d\\ge1} d$ denote the sum-of-divisors function. Conjecture: for every pair of positive integers $h\\ge1$ and $k\\ge1$, the equation\n\\[\\sigma(n+h)=k\\,\\sigma(n)\\]\nhas infinitely many solutions in positive integers $n$, i.e. $\\#\\{n\\ge1:\\sigma(n+h)=k\\sigma(n)\\}=\\infty$. The special case $(h,k)=(1,1)$, i.e. $\\sigma(n+1)=\\sigma(n)$ infinitely often, is the classical Erdős–Sierpiński conjecture. (The paper proves that under Schinzel's Hypothesis H there are infinitely many solutions for $(h,k)=(1,2)$, and unconditionally that the number of solutions up to $x$ is $O_h(x/(\\log x)^2)$ uniformly in $k$.)",
+   "source_tex": "\\label{conj:generalized-ES}\nFor every pair of positive integers $h$ and $k$,\n\\[\n\\#\\{n\\ge1:\\sigma(n+h)=k\\sigma(n)\\}=\\infty.\n\\]",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2609.04980-02",
+   "label": "conj:V1",
+   "attribution": null,
+   "statement": "Let $\\sigma(n)=\\sum_{d\\mid n} d$ be the sum-of-divisors function and $I(n)=\\sigma(n)/n$ the abundancy index. Define $\\mathcal V_1=\\{v\\ge 2:\\ I(v)/I(v+1)\\in\\mathbb N\\}$, where $\\mathbb N=\\{1,2,3,\\dots\\}$. (The source gives this set only through the stated equivalence, and its exact definition is in a section not quoted here. We take the equivalent form as the definition. Note that the quotient value $1$, i.e. $I(v)=I(v+1)$, counts as an element of $\\mathbb N$.)\n\nConjecture: $\\mathcal V_1=\\varnothing$, i.e. for every integer $v\\ge 2$,\n$$\\frac{I(v)}{I(v+1)}=\\frac{\\sigma(v)\\,(v+1)}{v\\,\\sigma(v+1)}\\notin\\mathbb N.$$\n\nRemark from the paper: since $\\gcd(v,v+1)=1$, any $v\\in\\mathcal V_1$ must satisfy $v\\mid\\sigma(v)$, so $v$ would be multiperfect with $I(v)=k\\in\\mathbb N$, and then $I(v+1)=k/m$ for some integer $1\\le m<k$.",
+   "source_tex": "\\label{conj:V1}\nOne has $\\mathcal V_1=\\varnothing$. Equivalently,\n\\[\n\\frac{I(v)}{I(v+1)}\\notin\\N\\qquad(v\\ge2).\n\\]",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Analytic Number Theory"
+}

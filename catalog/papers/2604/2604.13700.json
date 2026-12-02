@@ -1,0 +1,63 @@
+{
+ "arxiv": "2604.13700",
+ "version": "v2",
+ "title": "Openly disjoint cycles and directed tree-width of regular digraphs",
+ "authors": [
+  "Raphael Steiner"
+ ],
+ "date": "2026-04-15",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "Given a digraph $D$, let $c(D)$ denote the largest integer $k$ such that there are $k$ openly disjoint cycles through a vertex, i.e., a collection of directed cycles $C_1,\\ldots,C_k$ through a common vertex $v$ such that $C_1-v,\\ldots,C_k-v$ are pairwise vertex-disjoint. The famous Caccetta-Häggkvist conjecture and its regular variant due to Behzad, Chartrand and Wall from 1970, have motivated the study of degree conditions forcing $c(D)$ to be large. In 1985 Thomassen constructed digraphs of arbitrarily high minimum out- and in-degree such that $c(D)\\le 2$. In 2005, Seymour asked whether in contrast every $r$-regular digraph satisfies $c(D)=r$, which would have implied the Behzad-Chartrand-Wall conjecture. In 2008, Mader answered this negatively for every $r\\ge 8$, but conjectured that nevertheless the minimum value $c_r$ of $c(D)$ over all $r$-regular digraphs grows with $r$, i.e. $\\lim_{r\\rightarrow\\infty}c_r=\\infty$. As the first main result of our paper, we prove Mader's conjecture in a strong form by showing $c_r\\ge \\lceil\\frac{3}{22} r\\rceil$ for every $r\\in \\mathbb{N}$. We also show $c_r\\le 7\\left\\lceil \\frac{r}{8}\\right\\rceil$, improving the previous best upper bound $c_r\\le r-Θ(\\sqrt{r})$ due to Mader. In our second main result we show that every $r$-regular digraph has directed tree-width $Ω(r)$. This is tight up to the implied constant and cannot be extended to digraphs of minimum out- and in-degree at least $r$. As a corollary we obtain the existence of a function $f:\\mathbb{N}\\rightarrow \\mathbb{N}$ such that every regular digraph with degree at least $f(k)$ contains a subdivision of the cylindrical wall of order $k$, and hence of a large class of planar digraphs. This makes progress on the notoriously difficult problem of finding degree conditions guaranteeing subdivisions of digraphs, related to a well-known conjecture of Mader from 1985.",
+ "problems": [
+  {
+   "id": "2604.13700-01",
+   "label": "con:1",
+   "attribution": "Caccetta and Häggkvist 1978",
+   "statement": "Let $r,g\\in\\mathbb{N}$ (positive integers). Let $D$ be a finite digraph without loops and without parallel arcs (simple digraph; opposite arcs $uv$, $vu$ are allowed but form a directed 2-cycle). The girth of $D$ is the length of a shortest directed cycle (infinite if $D$ is acyclic; a finite digraph with $\\delta^+\\ge 1$ always has a cycle). Conjecture (Caccetta–Häggkvist, 1978): if $\\delta^+(D)\\ge r$ (every vertex has out-degree at least $r$) and $D$ has girth at least $g$, then $|V(D)|\\ge r(g-1)+1$. Equivalently: every simple digraph on $n$ vertices with minimum out-degree at least $r$ contains a directed cycle of length at most $\\lceil n/r\\rceil$. The bound is attained by circulant digraphs, e.g. on $\\mathbb{Z}_{r(g-1)+1}$ with arcs $i\\to i+1,\\dots,i+r$.",
+   "source_tex": "\\label{con:1}\nLet $r,g\\in \\mathbb{N}$. Every digraph $D$ with minimum out-degree $\\delta^+(D)\\ge r$ and girth at least $g$ contains at least $r(g-1)+1$ vertices.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2604.13700-02",
+   "label": "con:2",
+   "attribution": "Behzad, Chartrand and Wall 1970",
+   "statement": "Conventions: a digraph is finite, has no loops and no parallel arcs (two opposite arcs $uv, vu$ are allowed and form a directed cycle of length 2). A digraph $D$ is $r$-regular if every vertex has out-degree and in-degree exactly $r$. The girth of $D$ is the length of a shortest directed cycle (infinite if $D$ is acyclic; an $r$-regular digraph with $r\\ge 1$ always has a directed cycle).\n\nConjecture (Behzad, Chartrand, Wall 1970). Let $r,g\\in\\mathbb{N}$ (with $r\\ge 1$, $g\\ge 2$). Every $r$-regular digraph $D$ with girth at least $g$ satisfies $|V(D)|\\ge r(g-1)+1$.\n\n(Equality is attained by the circulant digraph on $\\mathbb{Z}_{r(g-1)+1}$ with arcs $i\\to i+j$, $j=1,\\dots,r$. It is the regular special case of the Caccetta–Häggkvist conjecture, where only $\\delta^+(D)\\ge r$ is assumed.)",
+   "source_tex": "\\label{con:2}\nLet $r,g\\in\\mathbb{N}$. Every $r$-regular digraph with girth at least $g$ has at least $r(g-1)+1$ vertices.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2604.13700-03",
+   "label": null,
+   "attribution": "Hoang and Reed 1978",
+   "statement": "Let $r\\in\\mathbb{N}$. Let $D$ be a finite digraph (no loops, no parallel arcs in the same direction; pairs of opposite arcs, i.e. directed 2-cycles, are allowed — the source does not state the convention explicitly, and this is the usual one) with minimum out-degree $\\delta^+(D)\\ge r$. A directed cycle has length at least 2 and its vertices are pairwise distinct. Conjecture (Hoang–Reed): $D$ contains a sequence $C_1,\\dots,C_r$ of directed cycles such that for every $i\\in[r]$\n$$\\Bigl|V(C_i)\\cap \\bigcup_{1\\le j<i} V(C_j)\\Bigr|\\le 1.$$\n(Each new cycle meets the union of the earlier ones in at most one vertex.) This would imply the Caccetta–Häggkvist conjecture.",
+   "source_tex": "Let $r\\in \\mathbb{N}$. Every digraph $D$ with $\\delta^+(D)\\ge r$ contains a sequence $C_1,\\ldots,C_r$ of directed cycles such that for each $i\\in [r]$ it holds that $$\\left|V(C_i)\\cap \\bigcup_{1\\le j<i}V(C_j)\\right|\\le 1.$$",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2604.13700-05",
+   "label": "con:mader",
+   "attribution": "Mader, 1985",
+   "statement": "Digraphs are finite, have no loops and no parallel arcs; a pair of opposite arcs $uv, vu$ is allowed. For a digraph $D$, $\\delta^+(D)$ is the minimum out-degree. A digraph $F$ is acyclic if it has no directed cycle. A subdivision of $F$ is a digraph obtained from $F$ by replacing some of its arcs $uv$ by directed $u$–$v$ paths, which are internally vertex-disjoint from each other and from $V(F)$. $D$ contains a subdivision of $F$ if some subdigraph of $D$ is isomorphic to a subdivision of $F$.\n\nConjecture (Mader 1985): for every acyclic digraph $F$ there is an integer $K=K(F)$ such that every digraph $D$ with $\\delta^+(D)\\ge K$ contains a subdivision of $F$.\n\nRemarks: the hypothesis bounds only the minimum out-degree. Acyclicity of $F$ is necessary: Thomassen's construction gives digraphs with arbitrarily large minimum out- and in-degree that contain no subdivision of $\\overleftrightarrow{K}_3$. The conjecture is known only for a few $F$, such as orientations of paths and cycles, some oriented trees, and acyclic digraphs on at most 4 vertices. A natural conjectured choice of $F$, the transitive tournament $TT_5$, remains open.",
+   "source_tex": "\\label{con:mader}\nFor every acyclic digraph $F$ there exists a number $K=K(F)$ such that every digraph $D$ with $\\delta^+(D)\\ge K$ contains a subdivision of $F$.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Directed Graphs"
+}

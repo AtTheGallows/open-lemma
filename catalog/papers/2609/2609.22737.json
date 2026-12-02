@@ -1,0 +1,39 @@
+{
+ "arxiv": "2609.22737",
+ "version": "v1",
+ "title": "Special valuations and automorphisms of affine log Calabi--Yau varieties",
+ "authors": [
+  "Yuchen Liu"
+ ],
+ "date": "2026-09-19",
+ "category": "math.AG",
+ "area": "Algebraic Geometry",
+ "abstract": "Let $U$ be an affine log Calabi--Yau variety. Although special and finitely generated valuations are defined using a log CY-Fano compactification of $U$, we prove that the corresponding skeleta in the dual complex are independent of this choice, and hence invariant under $\\mathrm{Aut}(U)$. We also show that a finitely generated valuation is special if and only if it is maximal with respect to a natural partial order induced by regular functions on $U$. We then consider the affine log Calabi--Yau threefold obtained as the complement of the Markov cubic surface in $\\mathbb{A}^3$. We describe the action of the three Vieta involutions on the special skeleton and relate it to the $(\\infty,\\infty,\\infty)$-triangle reflection group on the hyperbolic plane. We also show that, for every finite triangulation of the dual complex, the special skeleton fails to be locally closed on some simplex. Via the cone construction, this provides a counterexample to a conjecture of the author and Xu.",
+ "problems": [
+  {
+   "id": "2609.22737-01",
+   "label": "conj:fg-affine",
+   "attribution": null,
+   "statement": "Work over an algebraically closed field of characteristic 0 (presumably $\\mathbb{C}$). Let $U$ be an affine log Calabi–Yau variety, and fix a log CY-Fano compactification $(X,D;\\Delta)$ of $U$ as in the paper: $X$ is a normal projective variety with $U = X\\setminus \\operatorname{Supp} D$, $(X,D)$ is a log canonical log Calabi–Yau pair ($K_X+D\\sim_{\\mathbb{Q}}0$), and $\\Delta\\le D$ is a boundary such that $(X,\\Delta)$ is klt and $-(K_X+\\Delta)$ is ample (precise conditions as in the paper's definition). Choose $l\\in\\mathbb{N}$ sufficiently divisible so that $L:=-l(K_X+\\Delta)$ is Cartier, and set\n$$A:=\\Gamma(U,\\mathcal{O}_U),\\qquad R:=R(X,L)=\\bigoplus_{m\\ge0}H^0(X,mL).$$\nLet $U^{\\mathrm{trop}}$ be the set of (real) valuations $v$ on the function field $K(U)$ with log discrepancy $A_{(X,D)}(v)=0$, i.e. $v$ lies in the cone over the dual complex of $(X,D)$ (these are quasi-monomial valuations centered at the boundary; the set is independent of the compactification). Each such $v$ induces a filtration on $A$, $\\mathcal{F}^\\lambda_v A=\\{f\\in A: v(f)\\ge\\lambda\\}$ ($\\lambda\\in\\mathbb{R}$, note $v$ may be negative on $A$), and a filtration on each $R_m=H^0(X,mL)$, defined via $v$ in the paper's convention (presumably $\\mathcal{F}^\\lambda_v R_m=\\{s: v(s)\\ge\\lambda\\}$ with $v(s)$ computed after the natural identification of $mL$ with a divisor supported on $D$ / a local trivialization; the paper defines finite generation of $v$ as finite generation of $\\operatorname{gr}_v R$). Let $\\operatorname{gr}_v A=\\bigoplus_\\lambda \\mathcal{F}^{\\lambda}_vA/\\mathcal{F}^{>\\lambda}_vA$ and $\\operatorname{gr}_v R$ the associated bigraded algebra.\n\nConjecture: For every $v\\in U^{\\mathrm{trop}}$, $\\operatorname{gr}_v R$ is a finitely generated $\\mathbb{C}$-algebra if and only if $\\operatorname{gr}_v A$ is a finitely generated $\\mathbb{C}$-algebra.\n\n(The paper notes the forward direction $\\Rightarrow$ follows from a localization construction of the Rees algebra; the open part is $\\Leftarrow$. Ambiguity: the exact normalization of the filtration on $R$ is not given in the excerpt and must be taken from the paper's earlier definitions.)",
+   "source_tex": "\\label{conj:fg-affine}\n    For any valuation $v\\in U^{\\trop}$, we have that $\\gr_v R$ is finitely generated if and only if $\\gr_v A$ is finitely generated.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2609.22737-02",
+   "label": "conj:max-fg",
+   "attribution": null,
+   "statement": "Setting (work over an algebraically closed field of characteristic 0, presumably $\\mathbb{C}$). Let $U$ be an affine log Calabi–Yau variety, i.e. $U = X\\setminus D$ for a projective pair $(X, D+\\Delta)$ that is a log CY-Fano compactification as in the paper: $(X,D+\\Delta)$ is log canonical with $K_X+D+\\Delta\\sim_{\\mathbb{Q}}0$, and $-(K_X+\\Delta)$ is ample. (The precise definition of \"log CY-Fano compactification\" is in the paper and not reproduced in the excerpt.) Let $A=\\Gamma(U,\\mathcal{O}_U)$. Choose $l$ sufficiently divisible so that $L=-l(K_X+\\Delta)$ is Cartier, and let $R=R(X,L)=\\bigoplus_{m\\ge 0}H^0(X,mL)$.\n\n$U^{\\mathrm{trop}}$ denotes the set of (real) valuations $v$ on the function field of $U$ that are log canonical places of $(X,D+\\Delta)$, i.e. $A_{X,D+\\Delta}(v)=0$ (equivalently, $v$ lies in the cone over the dual complex of $(X,D+\\Delta)$); by the paper this set is intrinsic to $U$. A valuation $v\\in U^{\\mathrm{trop}}$ is called *finitely generated* if the associated graded ring $\\mathrm{gr}_v R$ (for the filtration of $R$ induced by $v$) is a finitely generated algebra. *Special* valuations are defined in the paper via the compactification (they are those inducing special test configurations / degenerations; the exact definition is not in the excerpt).\n\nThe paper defines a natural partial order $\\preceq$ on $U^{\\mathrm{trop}}$ \"induced by regular functions on $U$\" (Theorem maximality-intro: a finitely generated $v$ is special iff $v$ is maximal for $\\preceq$). **The definition of $\\preceq$ is not given in the excerpt**; a plausible reading is a comparison of $v$ and $w$ through their values on (or the induced filtrations of) $A=\\Gamma(U,\\mathcal{O}_U)$, e.g. $v\\preceq w$ iff the filtration of $A$ induced by $v$ is dominated by that of $w$ in a suitable normalized sense — but this is a guess and must be checked against the source.\n\nConjecture. Let $v\\in U^{\\mathrm{trop}}$. If $v$ is maximal with respect to $\\preceq$, then $v$ is finitely generated (i.e. $\\mathrm{gr}_vR$ is finitely generated). Combined with the theorem, this would characterize special valuations as exactly the $\\preceq$-maximal elements of $U^{\\mathrm{trop}}$.",
+   "source_tex": "\\label{conj:max-fg}\nLet $v\\in U^{\\trop}$ be a valuation. If $v$ is maximal with respect to $\\preceq$, then $v$ is finitely generated.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "General Algebraic Geometry"
+}

@@ -1,0 +1,63 @@
+{
+ "arxiv": "2608.21351",
+ "version": "v1",
+ "title": "Pattern avoidance in canon permutations",
+ "authors": [
+  "Robert Laudone"
+ ],
+ "date": "2026-08-21",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "A canon permutation is a $k$-regular word over $[n]$ in which, for each $j$, the $j$-th copies of the letters form the same permutation $σ$. These were introduced by Elizalde as a generalization of nonnesting multipermutations, which are the case $k = 2$. We study classical pattern avoidance in them for arbitrary $k$. We show that avoiding any one of $112$, $122$, $211$ or $221$ is counted by the $k$-Catalan numbers $\\frac{1}{n}\\binom{kn}{n-1}$. We enumerate the classes obtained by forbidding one of these together with any $τ\\in \\mathcal{S}_3$, and we give a bijection with $k$-ary trees that we use to generalize a theorem of Gabriel, Peske, Pudwell and Tay. We then show that avoiding a set of patterns closed under relabeling reduces, up to a factor of $n!$, to avoidance in $k$-regular lattice words. We use this to enumerate the canon permutations avoiding some natural generalizations of the nonnesting and noncrossing patterns, as well as the family $\\{1^a21^b, 2^a12^b\\}$. We close with several conjectures and questions.",
+ "problems": [
+  {
+   "id": "2608.21351-01",
+   "label": "conj: 1213",
+   "attribution": null,
+   "statement": "Fix integers $n\\ge 2$, $k\\ge 2$. A \\emph{canon permutation} is a word $w$ over $[n]=\\{1,\\dots,n\\}$ in which every letter occurs exactly $k$ times ($k$-regular) and there is a permutation $\\sigma\\in\\mathcal S_n$ such that for every $j\\in[k]$ the subsequence formed by the $j$-th occurrences of the letters, read left to right, is $\\sigma$. Let $\\mathcal C_n^k$ be the set of these words. A word $w$ \\emph{contains} a pattern $p=p_1\\cdots p_m$ (a word on $[r]$ using all letters $1,\\dots,r$) if there are indices $i_1<\\dots<i_m$ with $w_{i_s}<w_{i_t}\\iff p_s<p_t$ and $w_{i_s}=w_{i_t}\\iff p_s=p_t$ (classical order-isomorphism); otherwise it avoids $p$. Let $\\mathcal O(1213)=\\{1213,1312,2123,2321,3132,3231\\}$ be the orbit of $1213$ under all relabelings of its letters by permutations of $\\{1,2,3\\}$; equivalently, $w$ avoids $\\mathcal O(1213)$ iff there are no positions $i_1<i_2<i_3<i_4$ with $w_{i_1}=w_{i_3}=x$, $w_{i_2}=y$, $w_{i_4}=z$ and $x,y,z$ pairwise distinct. Let $c_n^k(\\mathcal O(1213))$ be the number of $w\\in\\mathcal C_n^k$ avoiding every pattern in $\\mathcal O(1213)$. Conjecture: for all $n\\ge2$, $k\\ge2$,\n$$c_n^k(\\mathcal O(1213)) = n!\\,C_k,\\qquad C_k=\\tfrac{1}{k+1}\\binom{2k}{k}.$$\nEquivalently (since the forbidden set is closed under relabeling, canon permutations with $\\sigma=\\mathrm{id}$ are exactly the $k$-regular lattice words, i.e. words in which every prefix has $\\#1\\ge\\#2\\ge\\dots\\ge\\#n$, and relabeling by $\\sigma$ gives a bijection), the number of $k$-regular lattice words over $[n]$ avoiding $\\mathcal O(1213)$ equals $C_k$ for every $n\\ge2$ (for $n=2$ this is the ballot-number count, trivially).",
+   "source_tex": "\\label{conj: 1213}\n    For $n \\ge 2$ and $k \\ge 2$,\n    \\[\n    c_n^k(\\O(1213)) = n! \\; C_k,\n    \\]\n    where $C_k$ is the $k$-th Catalan number.  In particular the lattice word enumeration does not depend on $n$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2608.21351-02",
+   "label": "conj: 12112",
+   "attribution": null,
+   "statement": "**Definitions.** Fix integers $n\\ge 1$ and $k\\ge 1$. A word $w$ over $[n]=\\{1,\\dots,n\\}$ is *$k$-regular* if every letter $i\\in[n]$ occurs exactly $k$ times. A *canon permutation* is a $k$-regular word $w$ over $[n]$ with the following property. For each $j\\in[k]$, read off the $j$-th occurrences of the letters $1,\\dots,n$ in the order they appear in $w$. This gives a permutation $\\sigma^{(j)}$ of $[n]$, and we require $\\sigma^{(1)}=\\sigma^{(2)}=\\dots=\\sigma^{(k)}$. For $k=2$ these are exactly the nonnesting multipermutations.\n\nA word $w$ *contains* a pattern $p=p_1\\cdots p_m$ (a word over positive integers) if $w$ has a subsequence $w_{i_1}\\cdots w_{i_m}$ with $i_1<\\dots<i_m$ that is order-isomorphic to $p$. Order-isomorphic means $w_{i_s}<w_{i_t}\\iff p_s<p_t$ and $w_{i_s}=w_{i_t}\\iff p_s=p_t$. Otherwise $w$ *avoids* $p$.\n\nFor a pattern $\\lambda$, its *orbit* $\\mathcal O(\\lambda)$ is the set of all words obtained from $\\lambda$ by applying bijections of its alphabet to itself. For example, $\\mathcal O(1213)=\\{1213,1312,2123,2321,3132,3231\\}$, and $\\mathcal O(12112)=\\{12112,\\,21221\\}$.\n\nLet $c_n^k(\\Lambda)$ be the number of canon permutations ($k$-regular over $[n]$) that avoid every pattern in $\\Lambda$.\n\n**Conjecture (Laudone).** For all $n\\ge 1$ and $k\\ge 2$,\n$$c_n^k(\\{12112,21221\\}) = n!\\,\\mathcal C_{k,n},\\qquad \\mathcal C_{k,n}=\\frac{1}{n}\\binom{kn}{n-1}=\\frac{1}{(k-1)n+1}\\binom{kn}{n}.$$\n\n**Notes.**\n- The source writes the right-hand side as $\\mathcal C_{k,n}$ and calls it a Fuss–Catalan number. I identified it with the $k$-Catalan numbers $\\frac1n\\binom{kn}{n-1}$ from the paper's abstract. I checked this reading by hand in three cases: $(n,k)=(1,k)$ gives $1$, $(2,2)$ gives $4=2!\\cdot2$, and $(2,3)$ gives $6=2!\\cdot3$.\n- By the paper's reduction for sets closed under relabeling, the conjecture is equivalent to\n$$|\\mathcal L_n^k(\\{12112,21221\\})|=\\mathcal C_{k,n},$$\nwhere $\\mathcal L_n^k$ is the set of $k$-regular lattice (Yamanouchi) words over $[n]$: in every prefix, the number of $i$'s is at least the number of $(i+1)$'s.\n- By reversal, the same is expected for $\\mathcal O(12212)$.",
+   "source_tex": "\\label{conj: 12112}\n    For $n \\ge 1$ and $k \\ge 2$,\n    \\[\n    c_n^k(\\O(12112)) = n! \\; \\C_{k,n}.\n    \\]",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2608.21351-03",
+   "label": "conj: 1231",
+   "attribution": null,
+   "statement": "Fix integers $k\\ge 1$, $n\\ge 1$. A word $w=w_1\\cdots w_{kn}$ over $[n]=\\{1,\\dots,n\\}$ is $k$-regular if each letter $1,\\dots,n$ occurs exactly $k$ times. It is a lattice (Yamanouchi) word if for every prefix $w_1\\cdots w_m$ and every $1\\le i<n$, the number of $i$'s in the prefix is at least the number of $(i+1)$'s. Let $\\mathcal{L}_n^k$ be the set of $k$-regular lattice words over $[n]$; these are in bijection with standard Young tableaux of rectangular shape $(k^n)$, so $|\\mathcal{L}_2^k|=C_k=\\frac{1}{k+1}\\binom{2k}{k}$. A word $w$ contains a pattern $p=p_1\\cdots p_\\ell$ (a word over positive integers) if there are indices $i_1<\\dots<i_\\ell$ such that $w_{i_a}<w_{i_b}\\iff p_a<p_b$ and $w_{i_a}=w_{i_b}\\iff p_a=p_b$; otherwise $w$ avoids $p$. Let $\\mathcal{O}(1231)=\\{1231,1321,2132,2312,3123,3213\\}$ (all relabelings of 1231 by permutations of $\\{1,2,3\\}$). Equivalently, $w$ avoids $\\mathcal{O}(1231)$ iff there are no indices $i_1<i_2<i_3<i_4$ with $w_{i_1}=w_{i_4}=x$ and $w_{i_2},w_{i_3}$, $x$ pairwise distinct; i.e. for each letter $x$, strictly between any two occurrences of $x$ at most one distinct other letter appears. Let $a_n=|\\mathcal{L}_n^k(\\mathcal{O}(1231))|$ be the number of words in $\\mathcal{L}_n^k$ avoiding every pattern in $\\mathcal{O}(1231)$.\n\nConjecture (Laudone): $a_1=1$, $a_2=C_k$, and for all $n\\ge 3$, $k\\ge 1$: $a_n=a_{n-1}+(C_k-1)\\,a_{n-2}$. (Equivalently, the number of canon permutations with $n$ letters and $k$ copies avoiding $\\mathcal{O}(1231)$ is $n!\\,a_n$; for $k=2$ this gives $n!F_{n+1}$.)",
+   "source_tex": "\\label{conj: 1231}\n    Let $a_n = |\\mathcal{L}_n^k(\\O(1231))|$. Then $a_1 = 1$, $a_2 = C_k$, and for $n \\ge 3$ and $k \\ge 1$,\n    \\[\n    a_n = a_{n-1} + (C_k - 1) \\, a_{n-2}.\n    \\]",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2608.21351-04",
+   "label": null,
+   "attribution": null,
+   "statement": "Let $n,k\\ge 1$. A \\emph{canon permutation} of $[n]$ with $k$ copies is a word $w$ of length $kn$ over $[n]$ in which each letter appears exactly $k$ times ($k$-regular) and such that there is a permutation $\\sigma\\in\\mathcal S_n$ with the property that, for every $j\\in[k]$, the subsequence of $w$ formed by the $j$-th occurrences of the letters $1,\\dots,n$ (read left to right) is $\\sigma$. (For $k=2$ these are the nonnesting multipermutations.) A word $w$ contains a pattern $\\tau\\in\\mathcal S_m$ if it has a subsequence of length $m$ that is order-isomorphic to $\\tau$ (in particular with distinct letters); otherwise $w$ avoids $\\tau$. Let $c_n^k(\\Lambda)$ be the number of canon permutations of $[n]$ with $k$ copies avoiding every pattern of $\\Lambda$, and $C_k=\\frac{1}{k+1}\\binom{2k}{k}$.\n\\textbf{Conjecture.} For every $k\\ge 1$, $c_3^k(\\{213,312\\})=4C_k$.\nConcretely: count words $w$ over $\\{1,2,3\\}$, each letter $k$ times, whose $j$-th copies appear in the same relative order for all $j$, with no subsequence $2\\,1\\,3$ and no subsequence $3\\,1\\,2$.",
+   "source_tex": "For $k \\geq 1$, $c_3^k(213,312) = 4 C_k$ where $C_k$ is the $k$-th Catalan number.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Permutations & Patterns"
+}

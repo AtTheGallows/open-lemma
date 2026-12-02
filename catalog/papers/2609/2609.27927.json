@@ -1,0 +1,27 @@
+{
+ "arxiv": "2609.27927",
+ "version": "v2",
+ "title": "Resilient forest universality in percolated dense graphs",
+ "authors": [
+  "Mostafa Mirabi"
+ ],
+ "date": "2026-08-24",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "Christoph, Müyesser and Wigderson recently asked whether an approximate form of the Erdős-Sós conjecture is robust under random edge deletions. We establish a density-sensitive transference theorem that converts global resilience for bounded-degree trees in sparse random graphs into resilient forest universality in arbitrary dense host graphs. More precisely, if $F$ is an $N$-vertex graph of edge density $λ$ bounded away from zero and $p\\in[K/N,1]$, then, with probability $1-o(1)$ uniformly over the host and the percolation parameter, every subgraph obtained from $F_p$ by deleting at most an $α$-fraction of its edges contains every bounded-degree forest on at most $((1-α)λ-ξ)N$ vertices. Consequently, for every $c>0$, $L\\ge1$, fixed $D$ and $α<c$, every graph $F$ on at most $Ld$ vertices with average degree at least $d$ has the property that, after percolation at any rate $p\\in[K/d,1]$ and any subsequent deletion of at most an $α$-fraction of the surviving edges, the remaining graph is universal for all forests on at most $(1-c)d$ vertices and maximum degree at most $D$. This includes vertex-disjoint packings of any prescribed collection of bounded-degree trees of that total order. We further obtain forest-universality results for graphs whose connected components have vertex-cover number at most $Cd$, and for graphs that can be brought into this form by deleting sufficiently few edges on the $dn$-scale.",
+ "problems": [
+  {
+   "id": "2609.27927-01",
+   "label": "conj:cmw",
+   "attribution": null,
+   "statement": "All graphs are finite and simple. For a graph $G$ and $p\\in[0,1]$, $G_p$ denotes the random spanning subgraph of $G$ obtained by keeping each edge independently with probability $p$.\n\nConjecture (Christoph–Müyesser–Wigderson). For every $c>0$ there exists $K=K(c)$ such that the following holds. Let $G$ be an $n$-vertex graph with average degree $d$ (that is, $2|E(G)|/n=d$). Let $T$ be a tree on $\\lfloor (1-c)d\\rfloor$ vertices with maximum degree at most $\\Delta$. If $p\\in[0,1]$ and $p\\ge K\\Delta/d$, then $\\Pr[G_p \\text{ contains a copy of } T]\\to 1$ as $n\\to\\infty$.\n\nAmbiguities and implicit conventions in the source: (i) It does not say how $d$, $\\Delta$, $T$, $p$ and $G$ may depend on $n$. The natural reading is that they are arbitrary sequences indexed by $n$ and the probability tends to 1 uniformly; $K$ depends only on $c$ and not on $\\Delta$, so $\\Delta$ may grow with $n$. (ii) Since $p\\le 1$ is required, the condition only has content when $d\\ge K\\Delta$. (iii) It does not say whether $G$ must be connected; it need not be. The cited paper proves the case where $\\Delta$ is fixed and $G$ is dense (on $O(d)$ vertices, with edge density bounded away from 0), not the general conjecture.",
+   "source_tex": "\\label{conj:cmw}\nFor every $c>0$ there is $K=K(c)$ such that the following holds. Let $G$ be an $n$-vertex graph with average degree $d$, and let $T$ be a tree on $\\lfloor(1-c)d\\rfloor$ vertices with maximum degree at most $\\Delta$. If $p\\in[0,1]$ and\n$\n        p\\ge K\\Delta/d,\n$\nthen $G_p$ contains a copy of $T$ with probability tending to $1$ as $n\\to\\infty$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Random & Probabilistic"
+}

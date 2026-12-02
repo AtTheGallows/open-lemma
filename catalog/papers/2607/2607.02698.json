@@ -1,0 +1,53 @@
+{
+ "arxiv": "2607.02698",
+ "version": "v1",
+ "title": "An improved bound for the strong clique index of graphs",
+ "authors": [
+  "Hitesh Kumar",
+  "Bojan Mohar",
+  "Shivaramakrishna Pragada"
+ ],
+ "date": "2026-07-02",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "For a graph $G$ with line graph $L(G)$, $χ(L(G)^2)$ and $ω(L(G)^2)$ are called the \\emph{strong chromatic index} and \\emph{strong clique index} of $G$, respectively. A well-known conjecture of Erdős and Nešetřil (1985) posits that $χ(L(G)^2)\\le \\frac{5}{4}Δ(G)^2$. Related to that, Faudree, Gyárfás, Schelp and Tuza (1990) conjectured that $ω(L(G)^2) \\le \\frac{5}{4}Δ(G)^2$. We show that $ω(L(G)^2) \\le \\frac{2607}{1987}Δ(G)^2 < \\frac{21}{16}Δ(G)^2$ improving the upper bound $\\frac{4}{3}Δ(G)^2$ of Faron and Postle. Indeed, we make progress towards a stronger conjecture of Faron and Postle in terms of Ore-degree. For positive integers $Δ$ and $t$, let $h_t(Δ)$ denote the smallest integer such that any graph $G$ with size at least $h_t(Δ)$ and maximum degree $Δ(G)\\le Δ$, contains two edges with distance at least $t$. An old problem of Erdős and Nešetřil (1986) concerns estimating the quantity $h_t(Δ)$ and can be thought of as the edge-version of the degree-diameter problem. Chung, Gyárfás, Tuza and Trotter established the sharp inequality $h_2(Δ)\\le \\frac{5}{4}Δ^2+1$. We disprove two conjectures of Cambie, Cames van Batenburg, Joannis de Verclos and Kang concerning the next open case $h_3(Δ)$.",
+ "problems": [
+  {
+   "id": "2607.02698-01",
+   "label": "conj:chi_line_square",
+   "attribution": null,
+   "statement": "Let $G$ be a finite simple graph with maximum degree $\\Delta(G)$. Let $L(G)$ be its line graph, and let $L(G)^2$ be the square of $L(G)$. Equivalently, $L(G)^2$ has vertex set $E(G)$, and two distinct edges are adjacent exactly when they share an endpoint or are joined by a third edge. The strong chromatic index of $G$ is $\\chi'_s(G)=\\chi(L(G)^2)$. This is the least number of colours in an edge colouring of $G$ where every colour class is an induced matching.\n\n**Conjecture (Erdős–Nešetřil, 1985).** For every graph $G$,\n$$\\chi(L(G)^2)\\le \\tfrac54\\,\\Delta(G)^2.$$\n\nThe commonly cited refined form is $\\chi'_s(G)\\le \\tfrac54\\Delta^2$ for even $\\Delta$ and $\\chi'_s(G)\\le \\tfrac14(5\\Delta^2-2\\Delta+1)$ for odd $\\Delta$. The paper states only the $\\tfrac54\\Delta^2$ version. The blow-up $C_5^{(t)}$ is tight, with $\\Delta=2t$ and $L(C_5^{(t)})^2=K_{5t^2}$.",
+   "source_tex": "\\label{conj:chi_line_square} For any graph $G$,\n\\[ \\chi(L(G)^2) \\le \\frac{5}{4}\\Delta(G)^2.\\]",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2607.02698-02",
+   "label": "conj:omega_line_square",
+   "attribution": "Faudree–Gyárfás–Schelp–Tuza",
+   "statement": "Let $G$ be a finite simple graph with maximum degree $\\Delta(G)$. Let $L(G)$ be its line graph, and let $L(G)^2$ be the square of $L(G)$: its vertex set is $E(G)$, and two distinct edges $e,f$ of $G$ are adjacent in $L(G)^2$ iff their distance in $L(G)$ is at most 2. Equivalently, $e$ and $f$ either share an endpoint or are joined by a third edge of $G$. The strong clique index of $G$ is $\\omega(L(G)^2)$. This is the maximum size of a set $S\\subseteq E(G)$ in which every two edges are within distance at most 2 in $L(G)$. The distance is measured in all of $G$, not only inside $S$.\n\nConjecture (Faudree–Gyárfás–Schelp–Tuza, 1990): for every finite simple graph $G$,\n$$\\omega(L(G)^2)\\le \\tfrac54\\,\\Delta(G)^2.$$\n\nThe bound is tight for the blow-up $C_5^{(t)}$, where each vertex of $C_5$ is replaced by an independent set of size $t$: there $\\Delta=2t$ and $L(C_5^{(t)})^2=K_{5t^2}$. Known upper bounds: $\\tfrac32\\Delta^2$ (Śleszyńska-Nowak), $\\tfrac43\\Delta^2$ (Faron–Postle), and $\\tfrac{2607}{1987}\\Delta^2$ (Kumar–Mohar–Pragada, this paper).",
+   "source_tex": "\\label{conj:omega_line_square}\n    For any graph $G$,\n    \\[\\omega(L(G)^2) \\le \\frac{5}{4}\\Delta(G)^2.\\]",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2607.02698-03",
+   "label": "conj:bipartite_subgraph",
+   "attribution": null,
+   "statement": "All graphs are finite and simple. For a graph $G$, $L(G)$ is its line graph and $L(G)^2$ its square: two distinct edges $e,f\\in E(G)$ are adjacent in $L(G)^2$ iff they share an endpoint or some edge of $G$ joins an endpoint of $e$ to an endpoint of $f$ (i.e. their distance in $L(G)$ is at most 2). A set of edges $F\\subseteq E(G)$ is a clique in $L(G)^2$ if every two edges of $F$ are adjacent in $L(G)^2$. For a nonempty subgraph $H\\subseteq G$, the Ore-degree of $H$ in $G$ is $\\sigma_G(H)=\\max_{xy\\in E(H)}(\\deg_G(x)+\\deg_G(y))$, with degrees taken in $G$ (not in $H$); $\\sigma_G(H)=0$ if $H$ has no edges.\n\nConjecture (Faron–Postle 2019). Let $G$ be any graph and let $H$ be a bipartite subgraph of $G$ (not necessarily induced; the edges of $G$ used to witness adjacency in $L(G)^2$ may lie outside $H$, and $G$ itself need not be bipartite) such that $E(H)$ is a clique in $L(G)^2$. Then\n$$|E(H)|\\le \\tfrac14\\,\\sigma_G(H)^2.$$\n\nThis implies the Faudree–Gyárfás–Schelp–Tuza conjecture $\\omega(L(G)^2)\\le \\tfrac54\\Delta(G)^2$ (via Faron–Postle's conditional theorem). Equality holds e.g. for $H=G=K_{t,t}$. The paper (Kumar–Mohar–Pragada) proves a weaker bound with constant $>1/4$ but does not settle the conjecture.",
+   "source_tex": "\\label{conj:bipartite_subgraph} Let $H$ be a bipartite subgraph of $G$ such that $E(H)$ forms a clique in $L(G)^2$. Then\n\\[ |E(H)|\\le \\frac{1}{4} \\ \\sigma_G(H)^2.\\]",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Graph Colouring"
+}

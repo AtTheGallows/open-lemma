@@ -1,0 +1,87 @@
+{
+ "arxiv": "2610.16245",
+ "version": "v1",
+ "title": "Tournaments with many Hamilton cycles",
+ "authors": [
+  "N. C. Wormald"
+ ],
+ "date": "2026-10-12",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "The object of interest is the maximum number, $h(n)$, of Hamilton cycles in an $n$-tournament. By considering the expected number of Hamilton cycles in various classes of random tournaments, we obtain new asymptotic lower bounds on $h(n)$. The best result so far is approximately $ 2.85584...$ times the expected number $g(n)$ of Hamilton cycles in a random $n$-tournament, and it is conjectured that $h(n)\\sim cg(n)$ where $c\\approx 2.855958$. The same statements hold for Hamilton paths.",
+ "problems": [
+  {
+   "id": "2610.16245-01",
+   "label": null,
+   "attribution": null,
+   "statement": "Let $R_d$ ($d$ odd) be the cyclic (rotational) tournament on $\\mathbb{Z}_d$ with arc $i\\to j$ iff $j-i\\in\\{1,\\dots,(d-1)/2\\}\\pmod d$. For a tournament $T^*$ on $d$ vertices and an integer $n$, Wormald defines a random tournament model $\\mathcal{T}(T^*)$ on $dn$ vertices. In it, each vertex of $T^*$ is replaced by a class of $n$ vertices, and the arcs between classes are mostly dictated by $T^*$, with the remaining arcs random. The text describes $\\mathcal{T}(R_d)$ as a \"regular version\" of $\\mathcal{R}(R_d)$, whose tournaments contain about a $(d-1)/d$ fraction of the arcs of $R_{dn}$ and have random other arcs. The exact definitions of $\\mathcal{T}(\\cdot)$ and $\\mathcal{R}(\\cdot)$ are given earlier in the paper and are NOT reproduced in the excerpt. Let $H(T)$ be the number of Hamilton cycles of $T$. Conjecture (Wormald, Conj. 1): for every odd $d\\ge 3$ and all sufficiently large $n$, the maximum of $\\mathbf{E}[H(\\mathcal{T}(T^*))]$ over all tournaments $T^*$ on $d$ vertices is achieved at $T^*=R_d$. Ambiguities: (i) the text says \"for all $d\\ge3$\" but also \"$d$ odd\", so presumably only odd $d$ is meant; (ii) \"for $n$ sufficiently large\" may mean literally for each large $n$, or asymptotically, i.e. comparing the constants $\\rho_{\\mathcal{T}}(T^*)=\\sqrt{d/\\mathcal{H}}$ that appear in the asymptotic formula $\\mathbf{E}[H]\\sim\\rho\\,g(dn)$; (iii) it is unclear whether the model requires $T^*$ to be regular.",
+   "source_tex": "\\lab{con1}\n For all $d\\ge 3$, the maximum of\n$  \\ex [H(\\T(T^*))] $, over all tournaments $T^*$ on $d$ vertices ($d$ odd,\nand $n$ sufficiently large), is achieved for $T^*=R_d$.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2610.16245-02",
+   "label": null,
+   "attribution": null,
+   "statement": "Let $R_d$ ($d$ odd, $d\\ge 3$) be the cyclic (rotational) tournament on $\\mathbb{Z}_d$ with an arc $i\\to j$ iff $j-i\\in\\{1,\\dots,(d-1)/2\\}\\pmod d$. For a tournament $T^*$ on $d$ vertices, Wormald defines a class $\\mathcal{R}(T^*)$ of random tournaments on $dn$ vertices: the vertex set is split into $d$ parts of size $n$ indexed by $V(T^*)$, the arcs between parts follow $T^*$ in a randomised/regular way, and the arcs inside the parts are random. (The exact model, including the precise role of $\\mathcal{R}$ versus $\\mathcal{T}$ and $\\mathcal{R}_0$, is defined earlier in the paper and is **not** given in the excerpt.) Let $g(N)=(N-1)!/2^N$ be the expected number of Hamilton cycles in a uniformly random $N$-tournament, and let $H(T)$ be the number of Hamilton cycles of $T$. Define\n$$\\rho_{\\mathcal R}(T^*)=\\lim_{n\\to\\infty}\\frac{\\mathbb{E}[H(\\mathcal{R}(T^*))]}{g(dn)},$$\na constant depending only on $T^*$, which the paper shows to exist. The excerpt also states $\\rho_{\\mathcal T}(R_d)=\\sqrt{d/\\mathcal{H}}$ for some quantity $\\mathcal{H}$ (seemingly rational and given by a determinant-type expression).\n\n**Conjecture (Wormald, Conj. 2).** The limit $\\lim_{d\\to\\infty,\\ d\\text{ odd}}\\rho_{\\mathcal R}(R_d)$ exists. (Numerical extrapolation suggests it is about $2.8559579$.)\n\nCaveat: the statement is not self-contained without the paper's definitions of $\\mathcal{R}(T^*)$ and $\\rho_{\\mathcal R}$.",
+   "source_tex": "\\lab{con2}\n  The limit $\\lim_{d\\to\\infty} \\rho_\\R(R_d)$ ($d$ odd) exists.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2610.16245-03",
+   "label": null,
+   "attribution": null,
+   "statement": "An $n$-tournament is an orientation of the complete graph $K_n$: between each pair of distinct vertices there is exactly one arc. For a tournament $T$, let $H(T)$ be the number of (directed) Hamilton cycles of $T$, i.e. directed cycles through all $n$ vertices, counted as cyclic sequences (so each cycle is counted once, not $n$ times). Let $h(n)=\\max\\{H(T): T \\text{ an } n\\text{-tournament}\\}$. For odd $n$, the cyclic (rotational) tournament $R_n$ has vertex set $\\mathbb{Z}_n$ and an arc $i\\to j$ iff $j-i\\in\\{1,2,\\dots,(n-1)/2\\} \\pmod n$.\n\nConjecture (Wormald; following a suggestion of Alon): there is $n_0$ such that for every odd $n\\ge n_0$, $H(R_n)=h(n)$; that is, no $n$-tournament has more Hamilton cycles than $R_n$.\n\nRemarks: the statement only concerns odd $n$ (for even $n$ $R_n$ is not defined) and is explicitly asymptotic (\"for $n$ sufficiently large\"). Counterexamples at small $n$ are therefore compatible with it, and no finite computation can refute it. It is a much stronger statement than $h(n)=\\Theta(g(n))$, where $g(n)=(n-1)!/2^n$ is the expected number of Hamilton cycles in a uniformly random $n$-tournament.",
+   "source_tex": "\\lab{con3}\n  $H(R_n)=h(n)$ for $n$ sufficiently large (and odd).",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2610.16245-04",
+   "label": null,
+   "attribution": null,
+   "statement": "An $n$-tournament is an orientation of the complete graph $K_n$: for every pair of distinct vertices $u,v$, exactly one of the arcs $u\\to v$, $v\\to u$ is present. A Hamilton cycle is a directed cycle through all $n$ vertices. Cycles are counted as cyclic sequences, so each one is counted once, not once per starting vertex. Let $H(T)$ be the number of Hamilton cycles of the tournament $T$, and let $h(n)=\\max\\{H(T): T \\text{ an } n\\text{-tournament}\\}$. Let $g(n)=\\mathbb{E}[H(T_n)]=(n-1)!/2^{n}$, where $T_n$ is a uniformly random $n$-tournament, i.e. each arc is oriented independently with probability $1/2$.\n\n**Conjecture (Wormald).** The limit $\\lim_{n\\to\\infty} h(n)/g(n)$ exists.\n\nWormald also conjectures (Conjecture 5) that this limit is about $2.855958$, and he states the analogous conjecture for Hamilton paths, with $h'(n)$ and $g'(n)=n!/2^{n-1}$.\n\nPossible ambiguity: the text does not say explicitly whether the limit must be finite. In context (it is \"stronger than $h(n)=\\Theta(g(n))$\" and is compared with $2.855958$), the intended reading is that the limit exists and is finite. The text also does not restrict $n$ to odd values in this conjecture, although Conjecture 3 does.",
+   "source_tex": "\\lab{con4}\n  The limit\n$\\lim_{n\\to\\infty} h(n)/g(n)$  exists.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2610.16245-05",
+   "label": null,
+   "attribution": null,
+   "statement": "An $n$-tournament is an orientation of the complete graph $K_n$. Let $H(T)$ be the number of (directed) Hamilton cycles of a tournament $T$, let $h(n)=\\max_{|V(T)|=n} H(T)$, and let $g(n)=\\mathbb{E}[H(T_n)]=(n-1)!/2^n$ be the expected number of Hamilton cycles in a uniformly random $n$-tournament. For odd $d$, $R_d$ is the cyclic (rotational) regular tournament on $\\mathbb{Z}_d$ with $i\\to j$ iff $j-i\\in\\{1,\\dots,(d-1)/2\\}\\pmod d$. For a fixed tournament $T^*$ on $d$ vertices, $\\mathcal{R}(T^*)$ is a random tournament on $dn$ vertices obtained by blowing up $T^*$: the vertex set is split into $d$ classes of size $n$ indexed by $V(T^*)$, all arcs between classes $i$ and $j$ are oriented as $i\\to j$ in $T^*$, and arcs inside each class are oriented uniformly at random (the paper also uses a regularised version $\\mathcal{T}(T^*)$; the precise definitions of $\\mathcal{R}$, $\\mathcal{T}$ are given in the source paper and only paraphrased here). Define $\\rho_{\\mathcal{R}}(T^*)=\\lim_{n\\to\\infty}\\mathbb{E}[H(\\mathcal{R}(T^*))]/g(dn)$.\n\nConjecture (Wormald): the limits $\\lim_{d\\to\\infty,\\ d\\text{ odd}}\\rho_{\\mathcal{R}}(R_d)$ and $\\lim_{n\\to\\infty} h(n)/g(n)$ both exist, are equal, and their common value is approximately $2.855958$ (numerical estimate $2.8559579\\ldots$ obtained by polynomial extrapolation in $1/d$).\n\nAmbiguities: \"approximate value\" is not a precise mathematical claim; the definitions of $\\mathcal{R}(T^*)$ and $\\rho_{\\mathcal{R}}$ are only reconstructed from context. The analogous statement is also conjectured for Hamilton paths ($H',h',g'$).",
+   "source_tex": "\\lab{con5}\n The limits $\\lim_{d\\to\\infty} \\rho_\\R(R_d)$  and $\\lim_{n\\to\\infty}\nh(n)/g(n)$ are equal and have the approximate value 2.855958.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2610.16245-06",
+   "label": null,
+   "attribution": null,
+   "statement": "Setting (Wormald, \"Tournaments with many Hamilton cycles\"): for a fixed tournament $T^*$ on vertex set $\\{1,\\dots,d\\}$ and large $n$, $\\mathcal T(T^*)$ (resp. $\\mathcal R(T^*)$) is a random $dn$-vertex tournament obtained by blowing up each vertex $i$ of $T^*$ into a random $n$-tournament $T_i$ and orienting all arcs between $T_i$ and $T_j$ according to the arc $ij$ of $T^*$ (in $\\mathcal R$ some additional randomisation is used). Let $g(N)=(N-1)!/2^N$ be the expected number of Hamilton cycles of a uniformly random $N$-tournament, and $\\rho_{\\mathcal T}(T^*)=\\lim_{n\\to\\infty}\\mathbb E[H(\\mathcal T(T^*))]/g(dn)$. The paper defines a quantity $\\mathcal H=\\mathcal H(T^*)$ (from a saddle-point/Gaussian evaluation of the generating-function formula $\\mathbb E[H(\\mathcal T(T^*))]=(n!/2^n)^d\\sum_{j_1,\\dots,j_d\\ge1} j_1^{-1}[x_1^{j_1}\\cdots x_d^{j_d}]f(x_1,\\dots,x_d)\\prod_i\\binom{n-1}{j_i-1}2^{j_i}$, presumably the determinant of a Hessian-type matrix built from $T^*$) such that for regular $T^*$ one has $\\rho_{\\mathcal T}(T^*)=\\sqrt{d/\\mathcal H}$.\n\nConjecture: For every regular tournament $T^*$ on $d\\ge 3$ vertices ($d$ odd, every vertex of out-degree $(d-1)/2$), $\\mathcal H\\neq 0$ and $d/\\mathcal H$ is the square of a rational number; equivalently $\\rho_{\\mathcal T}(T^*)\\in\\mathbb Q$.\n\nAMBIGUITY: the excerpt does not give the exact definition of $\\mathcal H$ (nor of $f$); it must be recovered from earlier sections of the paper before the statement can be tested. The paper reports e.g. that for the rotational tournament $R_{11}$ the denominator of $\\rho_{\\mathcal T}(R_{11})$ is $53\\times 297535471$, consistent with rationality.",
+   "source_tex": "For every regular tournament $T^*$ on at least three vertices,\n$\\HH\\ne 0$ and $d/\\HH$ is the square of a rational.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Directed Graphs"
+}

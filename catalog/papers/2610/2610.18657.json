@@ -1,0 +1,28 @@
+{
+ "arxiv": "2610.18657",
+ "version": "v1",
+ "title": "Multidimensional Szemerédi Theorem for Pairwise Independent Jointly Intersective Polynomials",
+ "authors": [
+  "Nikos Frantzikinakis",
+  "Davide Sclosa"
+ ],
+ "date": "2026-10-13",
+ "category": "math.DS",
+ "area": "Analysis & Dynamics",
+ "abstract": "We develop a new approach to the Joint Intersectivity Conjecture of Bergelson, Leibman, and Lesigne for commuting transformations. The conjecture asserts that the necessary divisibility condition is the only obstruction to polynomial multiple recurrence and, consequently, to the multidimensional polynomial Szemerédi theorem. We establish the conjecture for pairwise independent polynomials, obtaining the first general result for sequences of arbitrary length beyond the classical one-transformation setting. Our argument is inspired by the Furstenberg-Katznelson approach and its polynomial enhancement due to Bergelson-Leibman. Its main novelty, however, lies in the development of new techniques that allow us to bypass the use of the polynomial van der Waerden theorem, on which these methods traditionally rely, and for which no suitable analogue is currently available in our setting. In particular, we prove a Nil-Bohr returns theorem for compact extensions in systems with nilpotent structure, as well as a nil-plus-null decomposition for polynomial multicorrelation sequences that preserves joint intersectivity and positivity.",
+ "problems": [
+  {
+   "id": "2610.18657-01",
+   "label": "Con:BLL",
+   "attribution": null,
+   "statement": "**Definitions.** An *integral polynomial* is a polynomial $p\\in\\mathbb{Q}[t]$ with $p(\\mathbb{Z})\\subseteq\\mathbb{Z}$. A family $p_1,\\dots,p_\\ell$ of integral polynomials is *jointly intersective* if for every $r\\in\\mathbb{N}$ there is some $n\\in\\mathbb{N}$ such that $r\\mid p_i(n)$ for all $i=1,\\dots,\\ell$. Constant terms need not be zero.\n\n**Conjecture (Bergelson–Leibman–Lesigne, 2008).** Let $(X,\\mathcal{X},\\mu)$ be a probability space. Let $T_1,\\dots,T_\\ell$ be pairwise commuting, invertible, measure-preserving transformations of $X$. Invertibility is implicit in the source, which uses $T_i^{-p_i(n)}$ for polynomials that may take negative values. Let $p_1,\\dots,p_\\ell$ be jointly intersective integral polynomials. Then for every $A\\in\\mathcal{X}$ with $\\mu(A)>0$,\n$$\\liminf_{N\\to\\infty}\\frac1N\\sum_{n=1}^N \\mu\\bigl(A\\cap T_1^{-p_1(n)}A\\cap\\cdots\\cap T_\\ell^{-p_\\ell(n)}A\\bigr)>0.$$\nBy Walsh's theorem this liminf is actually a limit. Through the Furstenberg correspondence principle, the conjecture implies the multidimensional polynomial Szemerédi theorem for jointly intersective families: every $\\Lambda\\subseteq\\mathbb{Z}^d$ of positive upper density contains configurations $m,\\ m+p_1(n)v_1,\\dots,m+p_\\ell(n)v_\\ell$.\n\nKnown cases: all $T_i$ powers of a single transformation (Bergelson–Leibman–Lesigne; Frantzikinakis for $\\ell=2,3$). The paper proves the case where the polynomials are pairwise independent. The general case remains open.",
+   "source_tex": "\\label{Con:BLL}\nLet $p_1,\\ldots,p_\\ell$ be jointly intersective and $T_1,\\ldots,T_\\ell$ be commuting measure-preserving transformations on $(X,\\mathcal{X},\\mu)$. Then for every $A \\in \\mathcal{X}$ with $\\mu(A)>0$, one has\n$$\n\\liminf_{N\\to\\infty}\\frac{1}{N}\\sum_{n=1}^N\n\\mu\\bigl(A \\cap T_1^{-p_1(n)}A \\cap \\cdots \\cap T_\\ell^{-p_\\ell(n)}A\\bigr)>0.\n$$",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Dynamical Systems"
+}

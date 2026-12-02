@@ -1,0 +1,41 @@
+{
+ "arxiv": "2610.05568",
+ "version": "v1",
+ "title": "On the factorization of $x^{d_{r}} + x^{d_{r-1}} + \\cdots + x^{d_{2}} + x^{d_{1}} + p$ and a conjecture of C. Nicol",
+ "authors": [
+  "Michael Filaseta",
+  "Lilit Martirosyan",
+  "London Cameron Swan"
+ ],
+ "date": "2026-10-04",
+ "category": "math.NT",
+ "area": "Number Theory",
+ "abstract": "For an arbitrary prime $p$ and arbitrary positive integers $r$ and $d_{1}, \\ldots, d_{r}$ with $d_{r} > \\cdots > d_{1}$, we show that $x^{d_{r}} + x^{d_{r-1}} + \\cdots + x^{d_{2}} + x^{d_{1}} + p$ removed of all of its monic irreducible reciprocal factors is irreducible. As a consequence, we establish a number of results related to a conjecture of Charles Nicol that, over the rationals, the sum of two cyclotomic polynomials $Φ_{n}(x) + Φ_{m}(x)$ is a product of cyclotomic polynomials times either $2$ or an irreducible polynomial, where $n$ and $m$ are integers exceeding $1$. We also establish similar results for $Φ_{n}(x)Φ_{m}(x)+1$.",
+ "problems": [
+  {
+   "id": "2610.05568-01",
+   "label": "nicolconj",
+   "attribution": "Charles Nicol",
+   "statement": "Let $\\Phi_k(x)\\in\\mathbb Z[x]$ denote the $k$-th cyclotomic polynomial. For $w(x)\\in\\mathbb Z[x]$, the non-cyclotomic part of $w$ is $w(x)$ with all its cyclotomic factors removed, counted with multiplicity. Conjecture (C. Nicol): for all integers $n,m\\ge 2$ (including $n=m$), the non-cyclotomic part of $\\Phi_n(x)+\\Phi_m(x)$ is either the constant $2$ or irreducible in $\\mathbb Q[x]$. Irreducibility is meant over $\\mathbb Q$, so constant factors such as $2$ do not count. Over $\\mathbb Z$ there are exceptions: for example, $\\Phi_{42}+\\Phi_{21}$ has the non-cyclotomic factors $2$ and $x^{12}-x^8+x^6-x^4+1$. Equivalently, after removing cyclotomic factors and content, what remains is a constant or a single irreducible polynomial of positive degree, of multiplicity 1. The constant case $2$ can occur only if $\\varphi(n)=\\varphi(m)$.",
+   "source_tex": "\\label{nicolconj}\nIf $n$ and $m$ are integers exceeding $1$, then the non-cyclotomic part of the polynomial $\\Phi_{n}(x) + \\Phi_{m}(x)$ is either $2$ or irreducible in $\\mathbb Q[x]$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2610.05568-02",
+   "label": "newconj",
+   "attribution": null,
+   "statement": "For an integer $k\\ge1$ let $\\Phi_k(x)\\in\\mathbb Z[x]$ be the $k$-th cyclotomic polynomial. For a nonzero $f\\in\\mathbb Z[x]$, its *non-cyclotomic part* is the polynomial obtained by dividing $f$ by all of its cyclotomic factors $\\Phi_k(x)$, counted with multiplicity. Equivalently, it is $f$ divided by the largest-degree product of cyclotomic polynomials dividing $f$; this quotient is unique up to sign.\n\n**Conjecture (Filaseta–Martirosyan–Swan).** For all integers $n\\ge2$ and $m\\ge2$, with $n=m$ allowed, the non-cyclotomic part of\n$$F_{n,m}(x)=\\Phi_n(x)\\,\\Phi_m(x)+1$$\nis irreducible over $\\mathbb Q$.\n\nRemarks. $F_{n,m}$ is monic and has constant term $2$, so it is not reciprocal and has at least one non-reciprocal irreducible factor. The conjecture says the non-cyclotomic part is irreducible. This rules out any extra factors, including non-cyclotomic reciprocal irreducible factors. The paper proves special cases, e.g. $(n,m)=(2^e p_1p_2,\\,2^e q_1)$ with distinct odd primes $p_1,p_2,q_1$ and $e\\ge0$. The authors report computational verification for $2\\le n,m\\le 500$. The conjecture is analogous to C. Nicol's conjecture on $\\Phi_n+\\Phi_m$.",
+   "source_tex": "\\label{newconj}\nIf $n$ and $m$ are integers exceeding $1$, then the non-cyclotomic part of the polynomial $\\Phi_{n}(x)\\,\\Phi_{m}(x)+1$ is irreducible.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Other Number Theory"
+}

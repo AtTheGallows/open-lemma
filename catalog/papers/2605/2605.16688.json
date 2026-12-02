@@ -1,0 +1,29 @@
+{
+ "arxiv": "2605.16688",
+ "version": "v2",
+ "title": "On small-step quarter plane lattice walks with a non D-finite univariate generating function",
+ "authors": [
+  "Marni Mishna",
+  "Lucas Pannier",
+  "Juan Pulido"
+ ],
+ "date": "2026-05-15",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "We report on the status of the conjecture of Bousquet-Mélou and Mishna that the univariate counting generating function of a small-step quarter-plane lattice model is D-finite if and only if a particular group associated to the walk is finite. While the finite-group case is fully resolved, the infinite-group case remains incomplete. First we survey the known cases. By invoking asymptotics results from probability theory and a case analysis completed by Bostan, Raschel and Salvy (2014), we establish that the generating functions of 14 infinite-group models are not D-finite, and that for an additional 18 models the generating function for walks that end on an axis is not D-finite. We conclude with a discussion of limitations of asymptotic arguments to resolve the remaining cases.",
+ "problems": [
+  {
+   "id": "2605.16688-01",
+   "label": "conj:q11",
+   "attribution": "Bousquet-Mélou and Mishna, 2010; Mishna 2009",
+   "statement": "Let $S\\subseteq\\{-1,0,1\\}^2\\setminus\\{(0,0)\\}$ be a step set. A quarter-plane walk of length $n$ is a sequence $\\omega_1\\cdots\\omega_n$ with $\\omega_i\\in S$ such that every partial sum $\\omega_1+\\dots+\\omega_k$ ($0\\le k\\le n$, starting at the origin $(0,0)$) lies in $\\mathbb{N}^2$. Let $c_S(n)$ be the number of such walks of length $n$ (with $c_S(0)=1$) and let $Q_S(t)=\\sum_{n\\ge0}c_S(n)t^n = Q_S(1,1;t)$, where $Q_S(x,y;t)=\\sum_{n,i,j} a_S(i,j;n)x^iy^jt^n$ and $a_S(i,j;n)$ counts walks of length $n$ ending at $(i,j)$.\nThe group of the model (Fayolle–Iasnogorodski–Malyshev; Bousquet-Mélou–Mishna): write $\\sum_{(a,b)\\in S}x^ay^b = A_{-1}(x)y^{-1}+A_0(x)+A_1(x)y = B_{-1}(y)x^{-1}+B_0(y)+B_1(y)x$. Let $\\Phi(x,y)=\\bigl(x^{-1}B_{-1}(y)/B_1(y),\\,y\\bigr)$ and $\\Psi(x,y)=\\bigl(x,\\,y^{-1}A_{-1}(x)/A_1(x)\\bigr)$, birational involutions of $\\mathbb{C}(x,y)$; the group $G(S)=\\langle\\Phi,\\Psi\\rangle$.\nAmong the 256 step sets, after discarding trivial models, models equivalent to half-plane/half-line problems (whose $Q_S(t)$ is algebraic), and identifying models related by the reflection $x\\leftrightarrow y$, there remain 79 nontrivial non-isomorphic models: 23 with finite $G(S)$ and 56 with infinite $G(S)$.\nConjecture (Bousquet-Mélou–Mishna 2010; Mishna 2009): for each of these 79 models, $Q_S(t)$ is D-finite (satisfies a nonzero linear ODE in $t$ with polynomial coefficients) if and only if $G(S)$ is finite.\nStatus: the direction \"finite group ⇒ D-finite\" is proved (Bousquet-Mélou–Mishna, with Gessel's model by Bostan–Kauers). The open part is: for each of the 56 infinite-group models, $Q_S(1,1;t)$ is not D-finite. (The trivariate series $Q_S(x,y;t)$ is known to be non-D-finite in these cases (Kurkova–Raschel); this paper proves non-D-finiteness of $Q_S(1,1;t)$ for 14 of them, and of the axis series for 18 more.)",
+   "source_tex": "\\label{conj:q11}\nFor any one of the 79 nontrivial small-step quarter-plane lattice path models, the counting generating function satisfies a linear differential equation with polynomial coefficients, that is, is D-finite, if and only if a particular group associated to the model is finite.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Posets & Lattices"
+}

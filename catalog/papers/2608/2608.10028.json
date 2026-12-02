@@ -1,0 +1,32 @@
+{
+ "arxiv": "2608.10028",
+ "version": "v4",
+ "title": "Disproving the Petersen Coloring Conjecture: Theoretical Analysis and an Infinite Family of Counterexamples",
+ "authors": [
+  "Jan Goedgebeur",
+  "Jorik Jooken",
+  "Edita Máčajová",
+  "Davide Mattiolo",
+  "Giuseppe Mazzuoccolo",
+  "Nikolay Ulyanov"
+ ],
+ "date": "2026-08-09",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "In 1988, Jaeger conjectured that every bridgeless cubic graph $G$ admits a Petersen coloring; that is, a map $E(G) \\to E(P)$ mapping any two adjacent edges of $G$ to two adjacent edges of the Petersen graph $P$. A positive resolution of Jaeger's conjecture would have immediately resolved several other famous and long-standing problems in graph theory. In July 2026, a 68-vertex counterexample was announced on X. Shortly afterwards, Putman independently presented two non-isomorphic 112-vertex counterexamples, relying solely on computer-assisted verification. In this paper, we present two counterexamples of order $52$, currently the smallest known, and provide a purely theoretical proof. In the second part, we construct an infinite family of cyclically $4$-edge-connected cubic graphs without a Petersen coloring for every even order at least $60$. Additionally, through computational verification, we show that any counterexample must have order at least $40$. Moreover, we show that our counterexamples provide a negative answer to other related problems. Finally, we conclude the paper by discussing key open problems and highlighting avenues for future work.",
+ "problems": [
+  {
+   "id": "2608.10028-02",
+   "label": "conj:normalchromaticindex",
+   "attribution": null,
+   "statement": "Let $G$ be a finite bridgeless cubic graph. (The source does not say whether parallel edges are allowed. Loops are impossible anyway, because a loop at a vertex of degree 3 forces the remaining edge at that vertex to be a bridge. We state the conjecture for loopless multigraphs, possibly with parallel edges. The case of simple graphs is a special case of this statement and is the weakest reasonable reading.) For a vertex $u$, let $\\partial_G(u)$ denote the set of edges incident with $u$. A \\emph{normal $k$-edge-coloring} of $G$ is a proper edge-coloring $c\\colon E(G)\\to\\{1,\\dots,k\\}$ (edges sharing an end-vertex receive distinct colors; $c$ need not be surjective) such that for every edge $uv\\in E(G)$,\n$$\\bigl|\\{c(e) : e\\in \\partial_G(u)\\cup\\partial_G(v)\\}\\bigr|\\in\\{3,5\\}.$$\nThe \\emph{normal chromatic index} $\\chi'_N(G)$ is the least $k$ for which $G$ admits a normal $k$-edge-coloring. (Context, not part of the conjecture: every simple cubic graph has a normal $7$-edge-coloring (Mazzuoccolo–Mkrtchyan). For bridgeless cubic graphs this bound is a reformulation of Jaeger's $8$-flow theorem. By Jaeger, $G$ has a normal $5$-edge-coloring if and only if $G$ admits a Petersen coloring.)\n\nConjecture (attributed to Šámal): every bridgeless cubic graph $G$ satisfies $\\chi'_N(G)\\le 6$.",
+   "source_tex": "\\label{conj:normalchromaticindex}\n    Let $G$ be a bridgeless cubic graph. Then, $\\chi'_N(G)\\leq 6$.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Graph Colouring"
+}

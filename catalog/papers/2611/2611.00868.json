@@ -1,0 +1,27 @@
+{
+ "arxiv": "2611.00868",
+ "version": "v1",
+ "title": "Noise Stability on the Hypercube: Order $7/8$",
+ "authors": [
+  "Lei Yu"
+ ],
+ "date": "2026-10-31",
+ "category": "cs.IT",
+ "area": "Computer Science",
+ "abstract": "For a balanced Boolean function $f$ on the discrete hypercube, we study the $α$-stability $\\mathbb{E}[(T_ρf)^α]$, where $T_ρ$ is the Boolean noise operator and $0<α<1$. Using the asymmetric Hellinger kernel estimates recently established by OpenAI, we prove that dictators minimize the $7/8$-stability in every dimension and at every correlation $0\\leρ\\le1$. At interior correlations they are the only minimizers. As a consequence, dictators minimize the $α$-stability for every $7/8\\leα<1$, maximize the $α$-stability for every $1<α<2$, and maximize the one-sided Shannon entropy stability $\\mathbb{E}[T_ρf\\log T_ρf]$. This resolves a conjecture of Li and Médard and strengthens the Courtade--Kumar conjecture in the balanced setting.",
+ "problems": [
+  {
+   "id": "2611.00868-01",
+   "label": "conj:main",
+   "attribution": null,
+   "statement": "Let $n\\ge1$, let $X$ be uniform on $\\{-1,1\\}^n$, let $0\\le\\rho\\le1$, and set $p=(1-\\rho)/2$, $\\bar p=1-p=(1+\\rho)/2$. Obtain $Y$ from $X$ by flipping each coordinate independently with probability $p$, and define the Bonami–Beckner noise operator $T_\\rho f(x)=\\mathbb E[f(Y)\\mid X=x]$. A Boolean indicator $f:\\{-1,1\\}^n\\to\\{0,1\\}$ is balanced if $\\mathbb E f=1/2$. Define $M_\\alpha(\\rho)=\\frac{p^\\alpha+\\bar p^\\alpha}{2}$. This equals $\\mathbb E[(T_\\rho d(X))^\\alpha]$ for a dictator $d(x)=(1\\pm x_i)/2$.\n\nConjecture (the $1/2$-stability conjecture of Yu): for every $n\\ge1$, every $\\alpha\\in[1/2,1)$, every $\\rho\\in[0,1]$, and every balanced $f:\\{-1,1\\}^n\\to\\{0,1\\}$,\n$$\\mathbb E\\big[(T_\\rho f(X))^\\alpha\\big]\\ \\ge\\ M_\\alpha(\\rho).$$\nThat is, dictators minimize the $\\alpha$-stability among balanced Boolean indicators.\n\n(Context, not part of the conjecture: the source paper states that it proves the inequality for every $\\alpha\\in[7/8,1)$, all $n$ and all $\\rho\\in[0,1]$. Whether the inequality at one exponent $\\alpha_0$ implies it for all $\\alpha\\in[\\alpha_0,1)$ is NOT asserted here. Unless that implication is proved separately, settling only $\\alpha=1/2$ does not settle the whole range $[1/2,7/8)$.)",
+   "source_tex": "\\label{conj:main}\nFor every $1/2\\le\\alpha<1$, every correlation, and every balanced Boolean functions $f$,\n\\begin{equation}\\label{eq:target}\n \\E[(T_\\rho f)^\\alpha] \\ge  M_\\alpha(\\rho).\n\\end{equation}",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Information & Coding Theory"
+}

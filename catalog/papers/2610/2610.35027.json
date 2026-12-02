@@ -1,0 +1,29 @@
+{
+ "arxiv": "2610.35027",
+ "version": "v1",
+ "title": "On almost perfect additive complements",
+ "authors": [
+  "Wouter van Doorn",
+  "Boning Liu",
+  "Quanyu Tang"
+ ],
+ "date": "2026-10-26",
+ "category": "math.NT",
+ "area": "Number Theory",
+ "abstract": "Let $A, B$ be infinite sets of non-negative integers with $n\\in A+B$ for all sufficiently large integers $n$. We prove that if $A(x)B(x)-x$ does not tend to infinity, then $$\\limsup_{x\\to\\infty}\\frac{A(x)B(x)}{x}\\in\\Big[\\frac{3}{2}, 2\\Big].$$ The lower bound is sharp, and confirms a conjecture of Chen. Our proof is based on the weak limits and the convolution factorization theorem of Gabardo and Lai. A discrete proof of the same bound was also given by Zhang. Motivated by the known spectrum of perfect additive complements, we conjecture that the interval $(3/2, 8/5)$ is also excluded for almost perfect additive complements.",
+ "problems": [
+  {
+   "id": "2610.35027-01",
+   "label": "conj:almost_perfect_gap",
+   "attribution": null,
+   "statement": "Let $A,B\\subseteq\\mathbb{Z}_{\\ge 0}$ and $A(x)=\\#\\{a\\in A:0\\le a\\le x\\}$, $B(x)=\\#\\{b\\in B:0\\le b\\le x\\}$.\n- $A,B$ are *infinite* if both sets are infinite.\n- $A,B$ are *additive complements* if every sufficiently large integer $n$ can be written as $n=a+b$ with $a\\in A$, $b\\in B$.\n- Additive complements $A,B$ are *almost perfect* if $A(x)B(x)-x\\not\\to\\infty$ as $x\\to\\infty$, i.e. $\\liminf_{x\\to\\infty}(A(x)B(x)-x)<\\infty$.\n\nKnown results:\n1. (Theorem in the source paper, Chen's conjecture) For infinite almost perfect additive complements, $\\limsup_{x\\to\\infty}A(x)B(x)/x\\in[3/2,2]$.\n2. (Bárány–Fang–Sándor) For infinite perfect additive complements (every $n\\ge 0$ has exactly one representation $n=a+b$), $\\limsup_{x\\to\\infty}A(x)B(x)/x\\in\\{3/2\\}\\cup[8/5,2]$.\n\n**Conjecture.** If $A,B$ are infinite almost perfect additive complements, then\n$$\\limsup_{x\\to\\infty}\\frac{A(x)B(x)}{x}\\in\\Big\\{\\frac32\\Big\\}\\cup\\Big[\\frac85,2\\Big].$$\nEquivalently, no pair of infinite almost perfect additive complements has $\\limsup_{x\\to\\infty}A(x)B(x)/x$ in the open interval $(3/2,8/5)$.",
+   "source_tex": "\\label{conj:almost_perfect_gap}\n\tIf $A, B$ are infinite almost perfect additive complements, then\n\t$$\\limsup_{x\\to\\infty}\\frac{A(x)B(x)}{x}\\in\\Big\\{\\frac{3}{2}\\Big\\}\\cup\\Big[\\frac{8}{5}, 2\\Big].$$",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Additive & Combinatorial Number Theory"
+}

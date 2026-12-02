@@ -1,0 +1,64 @@
+{
+ "arxiv": "2606.01919",
+ "version": "v2",
+ "title": "The 1/2-Conjecture for $q$-Binomial Coefficients with Fractional Index",
+ "authors": [
+  "Guo-Niu Han",
+  "Huan Xiong"
+ ],
+ "date": "2026-06-01",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "For a nonnegative integer $k$ and a rational number $r\\in\\mathbb{Q}^+$, we define the generalized Gaussian binomial coefficient $\\qbinom{r+k}{k} = \\frac{(q^{r+1}; q)_k}{(q; q)_k}$. When $r=a/b$ with $a,b$ coprime positive integers and $b\\geq 2$, expanding $\\qbinom{r+k}{k}$ via the finite $q$-binomial theorem produces fractional powers of $q$, so that $\\qbinom{r+k}{k}$ is a \\emph{Puiseux series} in $q$ with nonnegative exponents; concretely it lies in $\\mathbb{Q}[[q^{1/b}]]$. The notion we single out is the \\emph{integer trace} of this expansion, the subseries consisting of those terms $c_r(d)\\,q^d$ whose exponent $d$ is an integer, with all fractional powers discarded. This projection is not standard, and there is no a~priori reason for the surviving coefficients to behave coherently as $r$ varies. Nonetheless, ordering the family by the coefficientwise partial order leads to the \\emph{$\\tfrac{1}{2}$-Conjecture}: among all $r\\in\\mathbb{Q}^+$, the value $r=\\tfrac{1}{2}$ maximizes the integer trace, in the sense that the coefficients of $\\qbinom{1/2+k}{k}$ dominate those of $\\qbinom{r+k}{k}$ coefficientwise for every $r$. That so elementary a definition should single out $\\tfrac{1}{2}$ this cleanly came as a surprise to us. We prove the conjecture in several special cases and provide further computational evidence.",
+ "problems": [
+  {
+   "id": "2606.01919-01",
+   "label": "conj:main",
+   "attribution": null,
+   "statement": "Let $(x;q)_k=\\prod_{i=0}^{k-1}(1-xq^i)$. For an integer $k\\ge 1$ and a positive rational $r\\in\\mathbb{Q}^+$, define\n$$\\begin{bmatrix} r+k\\\\ k\\end{bmatrix}_q=\\frac{(q^{r+1};q)_k}{(q;q)_k}.$$\nBy the finite $q$-binomial theorem, $(q^{r+1};q)_k=\\sum_{s=0}^k(-1)^s q^{E(s,r)}\\begin{bmatrix} k\\\\ s\\end{bmatrix}_q$ with $E(s,r)=s(s+1)/2+rs$, where $\\begin{bmatrix} k\\\\ s\\end{bmatrix}_q$ is the ordinary Gaussian binomial coefficient. If $r=a/b$ with $\\gcd(a,b)=1$, then the expression lies in $\\mathbb{Q}[[q^{1/b}]]$, after expanding $1/(q;q)_k=\\sum_n p_k(n)q^n$, where $p_k(n)$ is the number of partitions of $n$ into at most $k$ parts. The integer trace $\\mathrm{Tr}_{\\mathbb Z}$ of a series $\\sum_{e\\in\\frac1b\\mathbb{Z}_{\\ge0}} c_e q^e$ is $\\sum_{d\\in\\mathbb{Z}_{\\ge0}} c_d q^d$, so all terms with non-integer exponents are dropped. Write $\\mathrm{Tr}_{\\mathbb Z}\\begin{bmatrix} r+k\\\\ k\\end{bmatrix}_q=\\sum_{d\\ge0}c_r(d)q^d$. Equivalently,\n$$c_r(d)=\\sum_{s\\in S_r}(-1)^s\\sum_{n\\ge0}\\beta_{k,s}(n)\\,p_k(d-n-E(s,r)),$$\nwhere $S_r=\\{0\\le s\\le k: E(s,r)\\in\\mathbb{Z}\\}$ (for $r=a/b$ with $b\\ge2$ this is $\\{s\\le k: b\\mid s\\}$) and $\\beta_{k,s}(n)=[q^n]\\begin{bmatrix} k\\\\ s\\end{bmatrix}_q$. The order $F\\ge_q G$ means that $\\mathrm{Tr}_{\\mathbb Z}(F)-\\mathrm{Tr}_{\\mathbb Z}(G)$ has all coefficients nonnegative.\n\nConjecture (the 1/2-Conjecture): for every $r\\in\\mathbb{Q}^+$, every integer $k\\ge1$ and every integer $d\\ge0$, $c_{1/2}(d)\\ge c_r(d)$.\n\nSpecial case singled out in the paper: $r=1/4$.\n\nNote: $\\mathbb{Q}^+$ includes integer $r$. In that case the trace is the whole polynomial $\\begin{bmatrix} r+k\\\\ k\\end{bmatrix}_q$, and the inequality is easy because it counts partitions inside a $k\\times r$ box.",
+   "source_tex": "\\label{conj:main}\nFor every $r\\in\\mathbb{Q}^+$ and every integer $k\\geq 1$,\n\\begin{equation}\n \\qbinom{1/2+k}{k} \\geq_q \\qbinom{r+k}{k}.\n\\end{equation}",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2606.01919-02",
+   "label": "conj:1/4",
+   "attribution": null,
+   "statement": "For $r\\in\\mathbb{Q}^+$ and an integer $k\\ge 1$, define\n$$\\begin{bmatrix} r+k\\\\ k\\end{bmatrix}_q=\\frac{(q^{r+1};q)_k}{(q;q)_k}=\\frac{\\prod_{j=1}^{k}(1-q^{r+j})}{\\prod_{j=1}^{k}(1-q^{j})}.$$\nWhen $r=a/b$ in lowest terms, this is a power series in $q^{1/b}$ (a Puiseux series with nonnegative exponents). By the finite $q$-binomial theorem,\n$$(q^{r+1};q)_k=\\sum_{s=0}^{k}(-1)^s q^{rs+s(s+1)/2}\\begin{bmatrix} k\\\\ s\\end{bmatrix}_q .$$\nThe **integer trace** $\\operatorname{Tr}_{\\mathbb Z}F$ of a Puiseux series $F=\\sum_{e} c(e)q^e$ is $\\sum_{d\\in\\mathbb Z_{\\ge0}} c(d)q^d$: keep only the terms whose exponent is an integer. We write $F\\ge_q G$ when $\\operatorname{Tr}_{\\mathbb Z}(F-G)$ has all coefficients $\\ge 0$. Since $1/(q;q)_k$ has integer exponents, the integer trace of the numerator can be taken first. So\n$$\\operatorname{Tr}_{\\mathbb Z}\\begin{bmatrix} r+k\\\\ k\\end{bmatrix}_q=\\frac{1}{(q;q)_k}\\sum_{s\\in[0,k],\\ rs\\in\\mathbb Z}(-1)^s q^{rs+s(s+1)/2}\\begin{bmatrix} k\\\\ s\\end{bmatrix}_q .$$\n**Conjecture (special case $r=1/4$ of the 1/2-conjecture).** For every integer $k\\ge1$, all coefficients of the power series\n$$\\frac{1}{(q;q)_k}\\left(\\sum_{\\substack{0\\le s\\le k\\\\ s\\equiv 0\\ (2)}} q^{s/2+s(s+1)/2}\\begin{bmatrix} k\\\\ s\\end{bmatrix}_q-\\sum_{\\substack{0\\le s\\le k\\\\ s\\equiv 0\\ (4)}} q^{s/4+s(s+1)/2}\\begin{bmatrix} k\\\\ s\\end{bmatrix}_q\\right)$$\nare nonnegative, i.e. $\\begin{bmatrix} 1/2+k\\\\ k\\end{bmatrix}_q\\ge_q\\begin{bmatrix} 1/4+k\\\\ k\\end{bmatrix}_q$. This is a condition on infinitely many coefficients for each $k$.",
+   "source_tex": "\\label{conj:1/4}\nFor all $k\\geq 1$,\n\\[\n \\qbinom{1/2+k}{k} \\;\\geq_q\\;  \\qbinom{1/4+k}{k} .\n\\]",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2606.01919-03",
+   "label": "conj:1/4:nu",
+   "attribution": null,
+   "statement": "Notation: $(a;q)_k=\\prod_{i=0}^{k-1}(1-aq^i)$, and $\\left[{k\\atop j}\\right]_q=\\frac{(q;q)_k}{(q;q)_j(q;q)_{k-j}}$ is the ordinary Gaussian binomial coefficient, a polynomial in $q$ with nonnegative integer coefficients. For a polynomial $P$, $P\\ge_q 0$ means that every coefficient of $P$ is $\\ge 0$.\n\nContext: for rational $r>0$, the finite $q$-binomial theorem gives $\\left[{r+k\\atop k}\\right]_q=\\frac{(q^{r+1};q)_k}{(q;q)_k}=\\frac{\\sum_{j=0}^k(-1)^j q^{rj+j(j+1)/2}\\left[{k\\atop j}\\right]_q}{(q;q)_k}$. The integer trace of this expression keeps only the terms whose exponent of $q$ is an integer. Comparing the integer traces for $r=1/2$ and $r=1/4$ leads to the numerator polynomial\n$$H_k(q)=\\sum_{\\ell=1}^{\\lfloor k/2\\rfloor} q^{2\\ell(\\ell+1)}\\left[{k\\atop 2\\ell}\\right]_q-\\sum_{\\ell=1}^{\\lfloor k/4\\rfloor} q^{\\ell(8\\ell+3)}\\left[{k\\atop 4\\ell}\\right]_q.$$\nThese are the integer-exponent terms with $j=2\\ell$ for $r=1/2$ and with $j=4\\ell$ for $r=1/4$; the $\\ell=0$ terms cancel.\n\nConjecture: for every integer $k\\ge 19$, $H_k(q)\\ge_q 0$.\n\nCaveat: the paper's definition of $H_k$ (its equation (eq:Hk)) is not included in the excerpt. The formula above is a reconstruction. It uses the conjecture's label (1/4) and the exact analogy with the displayed formula for $U_k$ in the case $r=1/3$, $U_k=\\sum_{\\ell} q^{2\\ell(\\ell+1)}\\left[{k\\atop 2\\ell}\\right]_q-\\sum_{\\ell}(-1)^\\ell q^{\\ell(9\\ell+5)/2}\\left[{k\\atop 3\\ell}\\right]_q$. It should be checked against the source. The paper reports that $H_k$ has a negative coefficient for every $4\\le k\\le 18$ and is nonnegative for $19\\le k\\le 150$ (exact computation).",
+   "source_tex": "\\label{conj:1/4:nu}\n\tFor all $k\\geq 19$, we have $H_k(q)\\geq_q 0$, where $H_k(q)$ is defined by~\\eqref{eq:Hk}.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2606.01919-04",
+   "label": "conj:1/3:nu",
+   "attribution": null,
+   "statement": "For an integer $k\\ge 0$ let $\\left[{k\\atop j}\\right]_q=\\frac{(q;q)_k}{(q;q)_j(q;q)_{k-j}}$ be the usual Gaussian binomial coefficient, where $(q;q)_m=(1-q)(1-q^2)\\cdots(1-q^m)$; it is a polynomial in $q$ with nonnegative integer coefficients. Define the polynomial\n$$U_k(q)=\\sum_{\\ell=1}^{\\lfloor k/2\\rfloor} q^{2\\ell(\\ell+1)}\\left[{k\\atop 2\\ell}\\right]_q-\\sum_{\\ell=1}^{\\lfloor k/3\\rfloor}(-1)^{\\ell}\\,q^{\\ell(9\\ell+5)/2}\\left[{k\\atop 3\\ell}\\right]_q\\in\\mathbb Z[q].$$\n(E.g. $U_1=0$, $U_2=q^4$, $U_3=q^4+q^5+q^6+q^7$, $U_4=q^4+q^5+2q^6+2q^7+2q^8+q^9+q^{10}+q^{12}$.) Context: $U_k(q)/(q;q)_k$ is the integer trace (the subseries of integer-exponent terms) of $\\left[{1/2+k\\atop k}\\right]_q-\\left[{1/3+k\\atop k}\\right]_q$, where $\\left[{r+k\\atop k}\\right]_q=(q^{r+1};q)_k/(q;q)_k$ expanded in $\\mathbb Q[[q^{1/6}]]$.\n\nConjecture: for every integer $k\\ge 19$, all coefficients of $U_k(q)$ are nonnegative ($U_k(q)\\ge_q 0$).\n\nKnown (from the paper): $U_k$ has a negative coefficient exactly for $k\\in\\{6,8,10,12,18\\}$ among $k\\le 18$; $U_k\\ge_q0$ was verified for $19\\le k\\le150$; all prefix sums of coefficients of $U_k$ are nonnegative for $k\\le150$.",
+   "source_tex": "\\label{conj:1/3:nu}\n\tFor all $k\\geq 19$, we have $U_k(q)\\geq_q 0$, where $U_k(q)$ is defined by~\\eqref{eq:Uk}.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Partitions & q-Series"
+}

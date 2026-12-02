@@ -1,0 +1,27 @@
+{
+ "arxiv": "2610.05068",
+ "version": "v1",
+ "title": "Connectivity of the reconfiguration graph of Hamiltonian paths",
+ "authors": [
+  "Albi Kazazi"
+ ],
+ "date": "2026-10-04",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "A backbite on a Hamiltonian path of a graph $G$ adds an edge of $G$ from an endpoint $u$ of the path to a vertex $v$ and deletes an edge of the path at $v$ so that the result is again a Hamiltonian path. We study the connectivity of the reconfiguration graph $R(G)$, whose vertices are the Hamiltonian paths of $G$, with two adjacent when a single backbite carries one to the other. We prove that $R(G)$ is connected whenever $G$ contains the square of a Hamiltonian path as a spanning subgraph, and that any two Hamiltonian paths can be reconfigured using $O(n^2)$ backbites. Combining the theorem with known results on spanning squared paths gives connectivity for every graph with $δ(G)\\ge\\lceil\\frac{2n-1}3\\rceil$, for the circulants $\\mathrm{Circ}(n;S)$ with $a,2a\\in S$ for some $a$ coprime to $n$, and, with high probability, for the random graph $G(n,p)$ with $p\\ge c/\\sqrt n$, for a sufficiently large constant $c$. In the other direction, graphs with arbitrarily high connectivity may have disconnected reconfiguration graphs. For every $n\\ge8$ and every $1\\le m\\le\\lfloor n/2\\rfloor-3$ we construct a graph on $n$ vertices with $κ=λ=δ=m$ whose reconfiguration graph is disconnected, with at least $(n-2m-4)!$ components. We conjecture that $δ(G)\\ge n/2$ suffices for connectivity.",
+ "problems": [
+  {
+   "id": "2610.05068-01",
+   "label": "conj:half",
+   "attribution": null,
+   "statement": "Let $G$ be a finite simple undirected graph on $n$ vertices. A Hamiltonian path of $G$ is a path visiting every vertex exactly once; we identify a Hamiltonian path with its edge set, so a path and its reversal are the same object, as in the paper's Corollary on component counts. Let $P=(p_1,\\dots,p_n)$ be a Hamiltonian path and let $u$ be one of its endpoints, say $u=p_1$. A backbite at $u$ picks a vertex $v=p_i$ with $uv\\in E(G)$ and $i\\ge 3$, adds the edge $uv$ and deletes the path edge $p_{i-1}p_i$. This is the unique edge at $v$ whose deletion leaves a Hamiltonian path. The result is the Hamiltonian path $(p_{i-1},p_{i-2},\\dots,p_1,p_i,p_{i+1},\\dots,p_n)$. When $i=n$, the move closes a Hamiltonian cycle and opens it at $p_{n-1}p_n$. Backbites at $p_n$ are defined symmetrically. The reconfiguration graph $R(G)$ has the Hamiltonian paths of $G$ as vertices, and two paths are adjacent when one backbite turns one into the other. Backbites are reversible, so $R(G)$ is undirected.\n\nConjecture: if $\\delta(G)\\ge n/2$, i.e. $\\delta(G)\\ge\\lceil n/2\\rceil$, then $R(G)$ is connected. In other words, any two Hamiltonian paths of $G$ can be joined by a finite sequence of backbites.\n\nRemarks: the paper proves connectivity when $G$ contains the square of a Hamiltonian path as a spanning subgraph, which holds for instance when $\\delta(G)\\ge\\lceil(2n-1)/3\\rceil$. The open range is therefore $\\lceil n/2\\rceil\\le\\delta(G)<\\lceil(2n-1)/3\\rceil$, restricted to graphs with no spanning squared path. There is a minor ambiguity: if paths were oriented sequences rather than edge sets, connectivity would also require reaching the reversal. The paper uses edge sets.",
+   "source_tex": "\\label{conj:half}\nLet $G$ be a graph on $n$ vertices with minimum degree at least $n/2$. Then the backbite\nreconfiguration graph $R(G)$ is connected, that is, any two Hamiltonian paths of $G$ can be reconfigured into one another\nby a sequence of backbite moves.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Structural Graph Theory"
+}

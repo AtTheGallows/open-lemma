@@ -1,0 +1,53 @@
+{
+ "arxiv": "2610.16724",
+ "version": "v1",
+ "title": "Universal Varieties for Signatures of Membranes",
+ "authors": [
+  "Carlos Améndola",
+  "Gabriel Riffo",
+  "Leonard Schmitz"
+ ],
+ "date": "2026-10-12",
+ "category": "math.AG",
+ "area": "Algebraic Geometry",
+ "abstract": "Membranes are sufficiently smooth vector-valued functions defined on the unit square, widely used in applications such as interpolation of image data. The signature of a membrane is a collection of nonlinear features that capture its essential geometry. We index these features in the graded Hopf algebra of two-parameter shuffle products and study the algebraic varieties for each graded component. At each truncation level, we obtain the dimension of this variety via a novel Witt-type formula. We propose a Chen-Chow theorem for membranes, provably at the second truncation level, and conjecturally for higher levels with extensive computational evidence in the computer algebra system OSCAR.",
+ "problems": [
+  {
+   "id": "2610.16724-01",
+   "label": "conj:closedFormDimL",
+   "attribution": null,
+   "statement": "Setting (following Améndola–Riffo–Schmitz, \"Universal Varieties for Signatures of Membranes\"). A membrane is a sufficiently smooth map $X:[0,1]^2\\to\\mathbb{R}^d$. Its (two-parameter) signature is the collection of iterated-integral features indexed by the graded Hopf algebra $H=\\bigoplus_\\ell H_\\ell$ of two-parameter shuffles ($\\dim H_\\ell=\\ell!\\,d^\\ell$); $\\sigma^{(2)}(X)$ denotes its truncation to weights $\\le 2$ (equivalently its weight-2 graded component, in the paper's convention). A piecewise bilinear membrane of order $(m,n)$ is the membrane that is bilinear on each cell of the uniform $m\\times n$ grid of $[0,1]^2$; it is determined by a matrix $A\\in\\mathbb{R}^{d\\times mn}$ of increments (for polynomial membranes the paper uses $A*\\mathsf{Mom}^{m,n}$, and a theorem in the paper shows $\\dim\\mathcal P_{d,2,(m,n)}=\\dim\\mathcal L_{d,2,(m,n)}$). Let $\\mathcal{L}_{d,2,(m,n)}$ be the Zariski closure of the image of $\\sigma^{(2)}$ restricted to piecewise bilinear membranes of order $(m,n)$ in $\\mathbb{R}^d$; its dimension equals the generic rank of the Jacobian of the polynomial (quadratic) parametrization $A\\mapsto\\sigma^{(2)}(\\cdot)$. The universal (full) dimension is $d(3d+1)/2$.\n\nConjecture. For all $d,m,n\\in\\mathbb{N}_{\\ge1}$,\n$$\\dim\\mathcal{L}_{d,2,(m,n)} = d\\,mn - s_d(m) - s_d(n) - s_d\\bigl((m-1)(n-1)\\bigr),\\qquad s_d(k)=\\begin{cases}\\binom{k}{2}, & k\\le d,\\\\ dk-\\binom{d+1}{2}, & k\\ge d.\\end{cases}$$\n(For $m,n\\ge d$ and $(m-1)(n-1)\\ge d$ this equals $d(3d+1)/2$.) Verified computationally by the authors for $d\\le 12$, $1\\le m,n\\le d+1$.\n\nCaveat: the excerpt does not give the exact definition of the two-parameter signature at level 2 nor of the parametrization of piecewise bilinear membranes; these must be taken from the paper (and its reference RS26). The statement is not fully self-contained from the excerpt alone.",
+   "source_tex": "\\label{conj:closedFormDimL}\nFor all $d,m,n\\in\\mathbb{N}$,\n\\begin{equation}\\label{eq:closedFormDimL}\n\\dim\\mathcal{L}_{d,2,(m,n)} = d\\,mn - s_d(m) - s_d(n) - s_d\\bigl((m-1)(n-1)\\bigr),\n\\end{equation}\nwhere\n\\begin{equation*}\ns_d(m):=\\begin{cases}\\binom{m}{2} & \\text{if $m\\le d$,}\\\\[2pt] dm-\\binom{d+1}{2} & \\text{if $m\\ge d$.}\\end{cases}\n\\end{equation*}",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2610.16724-02",
+   "label": "conj:stabilizingGridUniversalVarity",
+   "attribution": null,
+   "statement": "Setting (reconstructed from the paper; several definitions are not in the excerpt). A membrane is a sufficiently smooth map $X:[0,1]^2\\to\\mathbb R^d$. Its two-parameter (id/\"corner\") signature $\\sigma(X)$ is the family of iterated integrals $\\sigma_{(\\mathbf w,\\tau)}(X)$ of $\\partial_{12}X$, indexed by the two-parameter shuffle Hopf algebra $H$ (matrix compositions / pairs (word $\\mathbf w$ over $\\{\\mathbf 1,\\dots,\\mathbf d\\}$, permutation $\\tau$)), graded by weight. For a truncation level $k$, let $\\sigma_{\\le k}(X)$ (or the level-$k$ graded component, as in the paper) be the corresponding finite-dimensional vector.\n- $\\mathcal U_{d,k}$ (universal variety): the Zariski closure of $\\{\\sigma_{k}(X): X \\text{ a membrane}\\}$; by the paper's Witt-type formula, e.g. $\\dim\\mathcal U_{d,3}=d/6+3d^2/2+13d^3/3$ (41, 131, 302, 580 for $d=2,\\dots,5$).\n- $\\mathcal P_{d,k,(m,n)}$: Zariski closure of the signatures (level $k$) of polynomial membranes of bidegree $\\le (m,n)$ (parametrization with $d\\,m\\,n$ effective parameters, the data of $\\partial_{12}X$ up to normalization).\n- $\\mathcal L_{d,k,(m,n)}$: Zariski closure of the signatures of piecewise bilinear membranes on an $m\\times n$ grid of $[0,1]^2$.\nThese form a grid of varieties increasing in $(m,n)$ (eq. \"grid_of_varieties\").\n\nConjecture. For every $d\\ge 1$ and every $k\\ge3$:\n$$\\mathcal U_{d,k}=\\bigcup_{M,N\\to\\infty}\\mathcal P_{d,k,(M,N)}=\\bigcup_{M,N\\to\\infty}\\mathcal L_{d,k,(M,N)},$$\nand the limit is attained at $M=N=\\lceil\\sqrt{\\dim\\mathcal U_{d,k}/d}\\,\\rceil$, i.e. $\\mathcal P_{d,k,(M,M)}=\\mathcal U_{d,k}$ (and presumably also $\\mathcal L_{d,k,(M,M)}=\\mathcal U_{d,k}$) for this $M$.\n\nAmbiguities: (i) the exact definitions of $\\mathcal P,\\mathcal L$ (degree conventions, whether the level-$k$ component or the truncation up to $k$ is used, normalization of the parametrization) are not in the excerpt; (ii) it is unclear whether the threshold $M=N=\\lceil\\sqrt{\\dim\\mathcal U_{d,k}/d}\\rceil$ is claimed for $\\mathcal P$, for $\\mathcal L$, or both; (iii) the tables suggest the stronger implicit statement $\\dim\\mathcal P_{d,k,(m,n)}=\\min(d\\,m\\,n,\\dim\\mathcal U_{d,k})$ (non-defectivity), which is not literally what is stated.",
+   "source_tex": "\\label{conj:stabilizingGridUniversalVarity}\nThe grid \\eqref{eq:grid_of_varieties} stabilizes in the $k$-level universal variety, i.e.,\n\\begin{equation*}\n  \\mathcal{U}_{d,k}\\;=\\;\\bigcup_{M,N\\to\\infty}\\mathcal{P}_{d,k,(M,N)}\\;=\\;\\bigcup_{M,N\\to\\infty}\\mathcal{L}_{d,k,(M,N)}\n\\end{equation*}\nand the limit is reached at $M=N=\\left\\lceil\\sqrt{\\frac{\\dim\\mathcal{U}_{d,k}}d}\\;\\right\\rceil$ for all $k\\geq 3$.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2610.16724-03",
+   "label": "con:algebraicChenChowAllTruncLevels",
+   "attribution": "Chen-Chow for membranes",
+   "statement": "Setting (reconstructed; the excerpt does not define $\\Sigma_\\ell$ or the shuffle identity, so details below follow the standard two-parameter \"id-signature\" framework and should be checked against the paper). A membrane is a sufficiently smooth map $X:[0,1]^2\\to\\mathbb{R}^d$; write $Z=\\partial_1\\partial_2X$. For $\\ell\\ge1$, let $\\Sigma_\\ell$ be the set of shapes $\\nu\\in\\{0,1\\}^{m\\times n}$ (any $m,n\\ge1$) with exactly $\\ell$ ones and no zero row or column; $\\Sigma_0=\\{\\emptyset\\}$. A word of shape $\\nu$ assigns a letter $w_{ij}\\in\\{1,\\dots,d\\}$ to each cell with $\\nu_{ij}=1$, so the coefficients of shape $\\nu$ form a tensor in $(\\mathbb{R}^d)^{\\otimes\\ell}$. The signature is\n$$\\sigma(X)_{\\nu,w}=\\int_{0<s_1<\\dots<s_m<1}\\int_{0<t_1<\\dots<t_n<1}\\prod_{(i,j):\\nu_{ij}=1}Z^{w_{ij}}(s_i,t_j)\\,ds\\,dt,$$\nwith level-0 entry $1$. The $k$-truncated signature is $\\sigma_{\\le k}(X)\\in\\bigoplus_{\\ell=0}^k\\bigoplus_{\\nu\\in\\Sigma_\\ell}(\\mathbb{R}^d)^{\\otimes\\ell}$. Signatures satisfy the two-parameter shuffle identity: $\\sigma(X)_{a}\\,\\sigma(X)_{b}=\\sigma(X)_{a\\,\\text{⧢}\\,b}$, where ⧢ is the two-parameter (quasi-)shuffle product of the paper's graded Hopf algebra on matrix compositions (Theorem \"shuffle-identity\"). This identity holds for every pair $a,b$ of total weight $\\le k$. The universal variety $\\mathcal{U}_{d,k}$ is the variety cut out by these identities. Its dimension (Witt-type formula) is, e.g., $\\dim\\mathcal{U}_{d,3}=d/6+3d^2/2+13d^3/3$. A piecewise bilinear membrane is a continuous $X$ that is bilinear in $(s,t)$ on each cell of some $M\\times N$ rectangular grid of $[0,1]^2$.\n\nConjecture (algebraic Chen–Chow for membranes). For every $k\\ge1$, $d\\ge1$ and every real $s\\in\\bigoplus_{\\ell=0}^k\\bigoplus_{\\nu\\in\\Sigma_\\ell}(\\mathbb{R}^d)^{\\otimes\\ell}$ with $s_\\emptyset=1$ whose entries satisfy the two-parameter shuffle identity up to weight $k$, there is a piecewise bilinear membrane $X$ with $\\sigma_{\\le k}(X)=s$.\n\nRemarks. (i) This is a claim about surjectivity onto the real points, not only Zariski density. The paper proves it for $k=2$. It also conjectures separately that the Zariski closures of the images of $M\\times N$ piecewise bilinear membranes equal $\\mathcal{U}_{d,k}$ once $M=N=\\lceil\\sqrt{\\dim\\mathcal{U}_{d,k}/d}\\rceil$. (ii) The exact definitions of $\\Sigma_\\ell$ and of ⧢ are not in the excerpt, so the statement is pinned down only up to the paper's conventions.",
+   "source_tex": "\\label{con:algebraicChenChowAllTruncLevels}\n  For every sequence  $s\\in\\bigoplus_{\\ell=0}^k\\bigoplus_{\\nu\\in\\Sigma_\\ell}(\\R^{d})^{\\otimes\\ell}$ with entries satisfying the two-parameter shuffle identity (\\Cref{thm:shuffle-identity}) there is a piecewise bilinear membrane such that its $k$-truncated signature coincides with $s$.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "General Algebraic Geometry"
+}

@@ -1,0 +1,91 @@
+{
+ "arxiv": "2610.37351",
+ "version": "v1",
+ "title": "Toric Varieties from Multiple Zeta Values",
+ "authors": [
+  "Annika Burmester",
+  "Steven Charlton",
+  "Abhiram Kidambi",
+  "Felix Lotter",
+  "Rosa Preiß"
+ ],
+ "date": "2026-10-27",
+ "category": "math.AG",
+ "area": "Algebraic Geometry",
+ "abstract": "The linear relations among fixed weight multiple zeta values (MZVs) are a well-studied subject in number theory. Elements of putative linear bases for this fixed-weight space are, however, not algebraically independent; they satisfy non-linear relations. We study these relations by approximating them through motivic MZVs, formal MZVs and numerical computations. We show that motivic MZVs in fixed weight span a projective toric variety and explore its geometry. We define an outer approximation to the variety of formal MZVs in fixed weight by introducing toric varieties coming from shuffle and stuffle relations and taking their intersection. We conjecture that this intersection in fact agrees with the variety of formal MZVs and hence conjecturally also with the variety of motivic MZVs. This leads to a novel conjecture on a generating set for the extended double shuffle relations, which we checked computationally up to weight $23$.",
+ "problems": [
+  {
+   "id": "2610.37351-01",
+   "label": "conj:transendence",
+   "attribution": "Transcendence conjecture",
+   "statement": "Let $\\zeta(k)=\\sum_{n\\ge1} n^{-k}$ for integers $k\\ge 2$. Conjecture (folklore transcendence conjecture for zeta values): the real numbers $\\pi, \\zeta(3), \\zeta(5), \\zeta(7), \\ldots$ (i.e. $\\pi$ together with all odd zeta values $\\zeta(2k+1)$, $k\\ge1$) are algebraically independent over $\\mathbb{Q}$. That is, for every $n\\ge1$ and every nonzero polynomial $P\\in\\mathbb{Q}[x_0,x_1,\\dots,x_n]$, one has $P(\\pi,\\zeta(3),\\zeta(5),\\dots,\\zeta(2n+1))\\neq 0$. In particular every odd zeta value would be transcendental. (The paper quotes this as background folklore and does not prove it; it is a well-known consequence of Grothendieck's period conjecture for mixed Tate motives over $\\mathbb{Z}$.)",
+   "source_tex": "\\label{conj:transendence}\nThe numbers $\\pi, \\zeta(3),\\zeta(5), \\zeta(7),\\ldots$ are algebraically independent over $\\mathbb{Q}$.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2610.37351-02",
+   "label": "conj:weightgrading",
+   "attribution": "Weight grading conjecture",
+   "statement": "For a tuple $\\underline{k}=(k_1,\\dots,k_r)$ of positive integers with $k_r\\ge 2$ (\"admissible\"), define the multiple zeta value $\\zeta(k_1,\\dots,k_r)=\\sum_{0<n_1<\\cdots<n_r} n_1^{-k_1}\\cdots n_r^{-k_r}\\in\\mathbb R$. Its weight is $\\mathrm{wt}(\\underline{k})=k_1+\\cdots+k_r$. For $j\\ge 2$ let $\\mathcal Z_j\\subset\\mathbb R$ be the $\\mathbb Q$-vector space spanned by all MZVs of weight $j$. Set $\\mathcal Z_0=\\mathbb Q$ (the empty MZV $\\zeta(\\varnothing)=1$) and $\\mathcal Z_1=0$. Let $\\mathcal Z=\\sum_j \\mathcal Z_j$, which is a $\\mathbb Q$-subalgebra of $\\mathbb R$ (stuffle product). Conjecture (Hoffman 1997, weight grading conjecture): the sum is direct, $\\mathcal Z=\\bigoplus_{j\\ge 0}\\mathcal Z_j$. Equivalently, there is no nontrivial $\\mathbb Q$-linear relation among MZVs of different weights: if $x_j\\in\\mathcal Z_j$ for finitely many $j$ and $\\sum_j x_j=0$, then every $x_j=0$. (Convention note: the source does not state the conventions for $\\mathcal Z_0$ and $\\mathcal Z_1$ explicitly. They are the standard ones. The conjecture implies, for example, that every nonzero element of $\\mathcal Z_j$ with $j\\ge 1$ is transcendental, so in particular all MZVs are transcendental.)",
+   "source_tex": "\\label{conj:weightgrading}\n$\\displaystyle \\Z = \\bigoplus\\nolimits_j \\Z_j$, i.e., the algebra of MZVs is weight graded.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2610.37351-03",
+   "label": "conj:dimQZ",
+   "attribution": "Zagier",
+   "statement": "For integers $k_1,\\dots,k_r\\ge 1$ with $k_r\\ge 2$ (admissible index), define the multiple zeta value $\\zeta(k_1,\\ldots,k_r)=\\sum_{0<n_1<\\cdots<n_r} n_1^{-k_1}\\cdots n_r^{-k_r}\\in\\mathbb R$, with weight $k_1+\\dots+k_r$. For $j\\ge 0$ let $\\mathcal Z_j\\subset\\mathbb R$ be the $\\mathbb Q$-vector space spanned by all MZVs of weight $j$ (with $\\mathcal Z_0=\\mathbb Q$ and $\\mathcal Z_1=0$). Define $d_m$ by $\\frac{1}{1-t^2-t^3}=\\sum_{m\\ge0} d_m t^m$, so that $d_0=1,d_1=0,d_2=1$ and $d_m=d_{m-2}+d_{m-3}$. Conjecture (Zagier): $\\dim_{\\mathbb Q}\\mathcal Z_j=d_j$ for every $j\\ge 0$. The upper bound $\\dim_{\\mathbb Q}\\mathcal Z_j\\le d_j$ is a theorem (Terasoma; Deligne–Goncharov; Brown). The open part is the lower bound, which would imply e.g. that $\\zeta(2),\\zeta(3),\\zeta(5),\\ldots$ are algebraically independent over $\\mathbb Q$ (in particular all of them are irrational/transcendental).",
+   "source_tex": "\\label{conj:dimQZ}\n    Let $\\displaystyle \\frac{1}{1-t^2 - t^3} = \\sum_{m=0}^\\infty d_m t^m$. Then, $\\dim_{\\mathbb Q} \\Z_j=d_j$.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2610.37351-04",
+   "label": "conj:inner-form-approx-eq",
+   "attribution": null,
+   "statement": "Setting (following Burmester–Charlton–Kidambi–Lotter–Preiß, \"Toric Varieties from Multiple Zeta Values\", and Ihara–Kaneko–Zagier 2006).\n\nLet $S^{*}=\\mathbb{Q}\\langle \\mathbb N\\rangle$ be the free noncommutative algebra over $\\mathbb Q$ on letters $\\mathtt 1,\\mathtt 2,\\mathtt 3,\\dots$ (the word $\\mathtt k_1\\cdots\\mathtt k_r$ encodes the index $(k_1,\\dots,k_r)$, weight $k_1+\\dots+k_r$), equipped with the stuffle (harmonic/quasi-shuffle) product $*$. Let $S^{ш}$ be the corresponding space of words in $\\mathbb Q\\langle x_0,x_1\\rangle$ ending in $x_1$ (i.e. $x_0^{k_1-1}x_1\\cdots x_0^{k_r-1}x_1$), with the shuffle product $ш$; the letter $\\mathtt 1$ in $S^{ш}$ denotes the word for index $(1)$. Both are graded by weight; $S^*_j$, $S^{ш}_j$ are the weight-$j$ pieces (dimension $2^{j-1}$). Let $\\rho_j: S^*_j\\to S^{ш}_j$ be the linear isomorphism of the paper (the identification of index-words; in IKZ the comparison between stuffle- and shuffle-regularisations is encoded by the map $\\rho$; the paper's diagram uses $\\rho_j$ to identify $\\mathrm{Sym}\\,S^*_j\\cong\\mathrm{Sym}\\,S^{ш}_j$ — the exact definition of $\\rho_j$ must be taken from the paper, which is not fully reproduced here).\n\nLet $\\mathcal Z^{\\mathfrak f}=S^*/I_{\\mathrm{EDS}}$ be the algebra of formal MZVs, where $I_{\\mathrm{EDS}}$ is the ideal of extended (regularised) double shuffle relations of Ihara–Kaneko–Zagier (with $\\zeta(1)$ regularised to $0$); $\\mathcal Z^{\\mathfrak f}_j$ is its weight-$j$ part. Let $(\\mathtt 1 * S^*)_j$ be the span of all $\\mathtt 1 * w$ with $w$ a word of weight $j-1$, and $(\\mathtt 1\\, ш\\, S^{ш})_j$ the span of all $\\mathtt 1\\, ш\\, w$ with $w\\in S^{ш}_{j-1}$.\n\nPolynomial (main) conjecture: let $\\psi_*:\\mathrm{Sym}\\,S^*_j\\to S^{*,\\mathrm r}$ and $\\psi_ш:\\mathrm{Sym}\\,S^{ш}_j\\to S^{ш,\\mathrm r}$ be the natural multiplication maps to the stuffle- resp. shuffle-regularised algebras (quotients by $\\mathtt 1$), so $\\ker\\psi_*=J_{\\mathtt 1,*,j}+I_{S^{*,r},j}$, $\\ker\\psi_ш=J_{\\mathtt 1,ш,j}+I_{S^{ш,r},j}$, where $J_{\\mathtt 1,*,j}=\\langle(\\mathtt 1*S^*)_j\\rangle$, $J_{\\mathtt 1,ш,j}=\\langle(\\mathtt 1ш S^ш)_j\\rangle$ are ideals generated by linear forms, and $I_{\\cdot,j}$ are the relation (toric) ideals of the weight-$j$ elements. Let $p:\\mathrm{Sym}\\,S^*_j\\to\\mathrm{Sym}\\,\\mathcal Z^{\\mathfrak f}_j$ be the projection and $I_{\\mathcal Z^{\\mathfrak f},j}$ the kernel of $\\mathrm{Sym}\\,\\mathcal Z^{\\mathfrak f}_j\\to\\mathcal Z^{\\mathfrak f}$. Conjecture: for every $j\\ge 1$,\n$$J_{\\mathtt 1,*,j}+I_{S^{*,r},j}+(\\mathrm{Sym}\\,\\rho_j)^{-1}\\big(J_{\\mathtt 1,ш,j}+I_{S^{ш,r},j}\\big)=p^{-1}(I_{\\mathcal Z^{\\mathfrak f},j}),$$\n(the inclusion $\\subseteq$ is known).\n\nEquivalent linear form (proved equivalent in the paper): for all $j$,\n$$S^*_j\\big/\\big((\\mathtt 1*S^*)_j+\\rho_j^{-1}((\\mathtt 1\\,ш\\,S^{ш})_j)\\big)\\;\\cong\\;\\mathcal Z^{\\mathfrak f}_j,$$\ni.e. $I_{\\mathrm{EDS}}=\\langle\\mathtt 1\\rangle_*+\\rho^{-1}(\\langle\\mathtt 1\\rangle_ш)$. Verified by the authors for $j\\le 23$. Caveat: the exact definitions of $\\rho$ and of the regularised algebras are only sketched in the excerpt.",
+   "source_tex": "\\label{conj:inner-form-approx-eq}\n    The inclusion in \\eqref{eq:inner-form-approx}\n    is an equality.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2610.37351-05",
+   "label": "conj:lin-form-approx-eq",
+   "attribution": null,
+   "statement": "**Setup.**\n\n*Stuffle algebra.* Let $Y=\\{y_1,y_2,\\dots\\}$, with $y_n$ of weight $n$. Let $S^\\ast=\\mathbb{Q}\\langle Y\\rangle$ be the vector space spanned by words in $Y$, equipped with the stuffle (quasi-shuffle) product $\\ast$ defined by\n$$y_a u \\ast y_b v = y_a(u\\ast y_b v)+y_b(y_a u\\ast v)+y_{a+b}(u\\ast v).$$\nThe paper writes $\\mathtt 1$ for the letter $y_1$. Let $S^\\ast_j$ be the weight-$j$ part.\n\n*Shuffle algebra.* Let $S^\\sqcup$ be the shuffle algebra on the letters $x_0,x_1$, with $x_1$ also written $\\mathtt 1$. It is restricted to words that correspond to multiple zeta values, i.e. the span of words $x_0^{k_1-1}x_1\\cdots x_0^{k_r-1}x_1$ (or the mirror-image convention), and it is graded by word length (= weight).\n\n*Comparison map.* $\\rho:S^\\ast\\to S^\\sqcup$ is the weight-preserving linear bijection on words\n$$y_{k_1}\\cdots y_{k_r}\\mapsto x_0^{k_1-1}x_1\\cdots x_0^{k_r-1}x_1$$\n(up to the paper's choice of word orientation). $\\rho_j$ is its weight-$j$ restriction. **Ambiguity:** here $\\rho$ is presumably this naive identification of words, not the regularization map $\\rho$ of Ihara–Kaneko–Zagier. The excerpt does not say which.\n\n*Formal MZVs.* $\\mathcal Z^{\\mathfrak f}=S^\\ast/I_{\\mathrm{EDS}}$, where $I_{\\mathrm{EDS}}$ is the ideal of extended double shuffle relations: stuffle relations, shuffle relations transported by $\\rho$, and the regularized relations with $\\zeta(1)=0$ in both regularizations. $\\mathcal Z^{\\mathfrak f}_j$ is the weight-$j$ part.\n\nDefine the linear subspaces\n$$(\\mathtt 1\\ast S^\\ast)_j=\\operatorname{span}\\{y_1\\ast w:\\ w \\text{ a word of weight } j-1\\},\\qquad (\\mathtt 1\\sqcup S^\\sqcup)_j=\\operatorname{span}\\{x_1\\sqcup w:\\ w \\text{ a word of weight } j-1\\}.$$\n\n**Conjecture.** For every weight $j\\ge1$, the natural surjection $S^\\ast_j\\to\\mathcal Z^{\\mathfrak f}_j$ induces an isomorphism\n$$S^\\ast_j\\Big/\\Big((\\mathtt 1\\ast S^\\ast)_j+\\rho_j^{-1}\\big((\\mathtt 1\\sqcup S^\\sqcup)_j\\big)\\Big)\\;\\cong\\;\\mathcal Z^{\\mathfrak f}_j.$$\nEquivalently, the weight-$j$ part of $I_{\\mathrm{EDS}}$ equals the linear span $(y_1\\ast S^\\ast)_j+\\rho^{-1}\\big((x_1\\sqcup S^\\sqcup)_j\\big)$. Summed over all $j$:\n$$I_{\\mathrm{EDS}}=\\langle\\mathtt 1\\rangle_\\ast+\\rho^{-1}(\\langle\\mathtt 1\\rangle_\\sqcup).$$\nThe inclusion $\\supseteq$ is known; the content of the conjecture is $\\subseteq$. The paper shows this is equivalent to its conjecture that its toric outer approximation (built from the stuffle and shuffle relation ideals) cuts out exactly the variety of formal MZVs of weight $j$. The authors verified the conjecture by computer for $j\\le 23$.",
+   "source_tex": "\\label{conj:lin-form-approx-eq}\nWe have\n    \\[S^\\stuffle_j / \\big((\\letter 1 \\stuffle S^\\stuffle)_j +  \\rho_j^{-1}((\\letter 1 \\shuffle S^\\shuffle)_j))\\big) \\simeq \\formZ_j \\]\nfor all $j$. In other words,\n    \\[S^\\stuffle/(\\langle \\letter 1 \\rangle_\\stuffle + \\rho^{-1}(\\langle \\letter 1 \\rangle_\\shuffle)) \\simeq \\formZ.\\]\n    Note that this implies in particular that\n    \\[I_{\\mathrm{EDS}} = \\langle \\letter 1 \\rangle_\\stuffle + \\rho^{-1}(\\langle \\letter 1 \\rangle_\\shuffle).\\]",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2610.37351-06",
+   "label": null,
+   "attribution": null,
+   "statement": "**Notación.** Las palabras se forman con el alfabeto $\\{0,1\\}$. Sea $X=(X_0,X_1):[a,b]\\to\\mathbb R^2$ un camino continuo de variación acotada. Su signatura de integrales iteradas es\n$$\\langle \\mathrm{IIS}(X), i_1\\cdots i_k\\rangle=\\int_{a<t_1<\\dots<t_k<b} dX_{i_1}(t_1)\\cdots dX_{i_k}(t_k),$$\ny la palabra vacía vale $1$. La primera letra corresponde a la variable de integración más temprana. Sea $Y(t)=(\\log t,\\,-\\log(1-t))$ para $t\\in(0,1)$, de modo que $dY_0=dt/t$ y $dY_1=dt/(1-t)$. Para una palabra admisible $1w0$ (que empieza por $1$ y termina por $0$), la cantidad $\\langle \\mathrm{IIS}(Y),1w0\\rangle$ es el valor zeta múltiple (MZV) dado por la representación habitual como integral iterada. Sea $\\zeta^{ш,\\mathrm r}$ el único morfismo de álgebras $(\\mathbb Q\\langle 0,1\\rangle,ш)\\to\\mathbb R$ que coincide con esta integral en las palabras admisibles y satisface $\\zeta^{ш,\\mathrm r}(0)=\\zeta^{ш,\\mathrm r}(1)=0$; es decir, la regularización shuffle de los MZVs.\n\n**Camino.** Para $l\\in\\mathbb N$ con $l\\ge 3$, se define el camino continuo $Y_l:[-1,2]\\to\\mathbb R^2$ mediante\n- $Y_l(t)=(\\log(-t),0)$ en $[-1,-1/l)$;\n- $Y_l(t)=(\\log(1/l),\\,-\\tfrac12(lt+1)\\log(1-1/l))$ en $[-1/l,1/l]$;\n- $Y_l(t)=(\\log t,\\,-\\log(1-t))$ en $(1/l,1-1/l)$;\n- $Y_l(t)=(\\tfrac12(-l(t-1)+1)\\log(1-1/l),\\,-\\log(1/l))$ en $[1-1/l,1+1/l]$;\n- $Y_l(t)=(0,\\,-\\log(t-1))$ en $(1+1/l,2]$.\n\nAsí, $Y_l$ es un lazo basado en el origen: un segmento horizontal hasta $(-\\log l,0)$, un segmento vertical diminuto, el trozo de $Y$ sobre $[1/l,1-1/l]$, un segmento horizontal diminuto hasta $(0,\\log l)$ y un segmento vertical de vuelta al origen.\n\n**Conjetura.** Para toda palabra $w$ en $\\{0,1\\}$,\n$$\\lim_{l\\to\\infty}\\langle \\mathrm{IIS}(Y_l),w\\rangle=\\zeta^{ш,\\mathrm r}(w).$$\n\nPor la identidad de Chen, esto equivale a que, coeficiente a coeficiente,\n$$e^{-L e_0}\\,e^{\\varepsilon e_1}\\,S_{[1/l,\\,1-1/l]}(Y)\\,e^{\\varepsilon e_0}\\,e^{-L e_1}\\longrightarrow \\sum_w \\zeta^{ш,\\mathrm r}(w)\\,w,\\qquad L=\\log l,\\quad \\varepsilon=-\\log(1-1/l).$$\nAquí el producto se toma en el orden temporal de concatenación.\n\n**Advertencia.** El resultado depende de la convención sobre el orden de las letras: la primera letra se integra primero, y la letra $1$ debe ir a la izquierda en las palabras admisibles. El texto fija esta convención implícitamente, al identificar $\\langle\\mathrm{IIS}(Y),1w0\\rangle$ con un MZV.",
+   "source_tex": "We have\n    \\begin{equation*}\n        \\lim_{l\\to\\infty}\\,\\langle\\IIS(Y_l),w\\rangle=\\zetashreg(w)\n    \\end{equation*}\n    for any word $w$ in letters $\\{\\letter 0,\\letter 1\\}$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "General Algebraic Geometry"
+}

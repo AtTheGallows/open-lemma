@@ -1,0 +1,27 @@
+{
+ "arxiv": "2609.25101",
+ "version": "v1",
+ "title": "The weighted union-set conjecture is false",
+ "authors": [
+  "Yimeng Wang"
+ ],
+ "date": "2026-09-19",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "We disprove a weighted generalization of the union-set conjecture [Fra95] raised in [Gow16]. We construct nonnegative weights on subsets of a finite ground set satisfying $w(\\varnothing)=0$ and $w(A\\cup B)\\ge\\min\\{w(A),w(B)\\}$, while every coordinate belongs to an arbitrarily small fraction of the total weight.",
+ "problems": [
+  {
+   "id": "2609.25101-01",
+   "label": "conj:frankl",
+   "attribution": "Frankl's union-set conjecture",
+   "statement": "Let $V$ be a finite set. A family $\\mathcal{F}\\subseteq 2^V$ is \\emph{union-closed} if $A\\cup B\\in\\mathcal{F}$ for all $A,B\\in\\mathcal{F}$. Conjecture (Frankl, 1979): for every finite $V$ and every union-closed family $\\mathcal{F}\\subseteq 2^V$ that contains at least one nonempty set, there is an element $i\\in V$ with $|\\{S\\in\\mathcal{F}: i\\in S\\}|\\ge \\tfrac12|\\mathcal{F}|$.\n\nNote on the source wording: the paper states it as \"there exists a constant $c_{\\mathrm{us}}\\ge 1/2$ such that this holds with $c_{\\mathrm{us}}|\\mathcal{F}|$ in place of $\\tfrac12|\\mathcal{F}|$\". If such a constant exists, the inequality also holds with $1/2$, and the two-set family $\\{\\{1\\},\\{1,2\\}\\}$... does not lower it. So the wording is equivalent to the classical statement with constant $1/2$. That constant is optimal: take $\\mathcal{F}=\\{\\varnothing,\\{1\\}\\}$, or more generally the power set $2^{V}$.",
+   "source_tex": "\\label{conj:frankl}\n    There exists a constant $c_{\\mathrm{us}} \\geq 1/2$ such that the following holds: fix a finite universe $V$. Let $\\calF \\subseteq 2^{V}$ be a union-closed set family containing at least one non-empty set. Then there exists an element $i \\in V$ such that\n    \\[\n    |\\{S \\in \\calF: i \\in S\\}| \\geq c_{\\mathrm{us}} |\\calF|.\n    \\]",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Hypergraphs & Set Systems"
+}

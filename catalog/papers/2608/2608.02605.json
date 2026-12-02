@@ -1,0 +1,28 @@
+{
+ "arxiv": "2608.02605",
+ "version": "v2",
+ "title": "Many Antipodal Pairs Force Many Neighboring Pairs",
+ "authors": [
+  "Gábor Damásdi",
+  "Laurentiu Ploscaru"
+ ],
+ "date": "2026-04-28",
+ "category": "math.MG",
+ "area": "Geometry & Topology",
+ "abstract": "Let $X=\\{x_1,\\dots,x_n\\}\\subset \\mathbb{R}^2$ be a finite set of points of diameter at most $1$. It is natural to expect that if many pairs $(x_i,x_j)$ lie at distance close to $1$ from each other, then some clustering phenomenon must occur, implying that a significant number of these pairs are also very close to each other. %For $0<\\varepsilon<1$, we call a pair $(x_i,x_j)$ $\\varepsilon$-antipodal if $\\|x_i-x_j\\|\\ge 1-\\varepsilon$ and $\\varepsilon$-neighboring if $\\|x_i-x_j\\|\\le \\varepsilon$. We prove that there exists a universal constant $c>0$ such that for all $0<\\varepsilon<1$, whenever $n$ is large enough, we have: \\[ \\big|\\{(i,j):\\|x_i-x_j\\|\\le \\varepsilon\\}\\big| \\geq c\\cdot \\varepsilon^{1/2}\\cdot \\big|\\{(i,j):\\|x_i-x_j\\|\\geq 1-\\varepsilon\\}\\big|. \\] This confirms a recent conjecture of Steinerberger, who asked whether the $\\varepsilon^{1/2}$ ratio is the best possible. We also study a two-parameter version of Steinerberger's question by considering the number of pairs at distance at most $\\varepsilon_1$ and at distance at least $1-\\varepsilon_2$. We show that in this case the optimal ratio is $\\varepsilon_1^2\\cdot\\varepsilon_2^{-3/2}$ when $\\varepsilon_1\\leq\\varepsilon_2$, and $\\varepsilon_1^{1/2}$ otherwise. The proof proceeds by introducing an auxiliary graph associated with the set $X$ and reducing the problem to bounding the largest eigenvalue of its adjacency matrix. Our main result is the outcome of human--AI interactions using ChatGPT 5.4.",
+ "problems": [
+  {
+   "id": "2608.02605-01",
+   "label": "conj:general",
+   "attribution": null,
+   "statement": "Let $d\\ge 3$. For a finite set $X=\\{x_1,\\dots,x_n\\}\\subset\\mathbb{R}^d$ of diameter at most $1$ and for $0<\\varepsilon<1$, define\n$$\\mathcal{N}_{\\varepsilon}(X)=\\{(i,j): \\|x_i-x_j\\|\\le\\varepsilon\\},\\qquad \\mathcal{A}_{\\varepsilon}(X)=\\{(i,j): \\|x_i-x_j\\|\\ge 1-\\varepsilon\\},$$\nwhere $\\|\\cdot\\|$ is the Euclidean norm and the pairs are ordered pairs of indices. (Ambiguity: the source does not say explicitly whether the diagonal pairs $i=j$ are counted in $\\mathcal{N}_\\varepsilon$. The abstract writes $(i,j)$ with no restriction, so they may be included. Because of the hypothesis $n\\ge c_1\\varepsilon_1^{-d}$, the two readings should differ only by constants, but this has not been checked rigorously.)\n\n**Conjecture.** For each fixed $d\\ge3$ there exist constants $c_1,c_2>0$, depending only on $d$, such that the following holds for all $0<\\varepsilon_1,\\varepsilon_2<1$ and every finite $X\\subset\\mathbb{R}^d$ of diameter $\\le 1$ with $|X|\\ge c_1\\varepsilon_1^{-d}$:\n$$\\frac{|\\mathcal{N}_{\\varepsilon_1}(X)|}{|\\mathcal{A}_{\\varepsilon_2}(X)|}\\ \\ge\\ \\begin{cases} c_2\\,\\varepsilon_1^{d}\\,\\varepsilon_2^{-(d+1)/2}, & \\varepsilon_1\\le\\varepsilon_2,\\\\[2pt] c_2\\,\\varepsilon_1^{(d-1)/2}, & \\varepsilon_1>\\varepsilon_2.\\end{cases}$$\n(If $\\mathcal{A}_{\\varepsilon_2}(X)=\\emptyset$, the statement holds trivially.) The conjectured extremal configuration is a set of points distributed uniformly in the shell between concentric balls of diameters $1$ and $1-\\varepsilon_2$. In $\\mathbb{R}^2$, the paper proves the analogue with exponents $\\varepsilon_1^2\\varepsilon_2^{-3/2}$ and $\\varepsilon_1^{1/2}$.",
+   "source_tex": "\\label{conj:general}\n    For each fixed $d\\geq3$, there are constants $c_1,c_2>0$, depending only on $d$, such that for any $0<\\varepsilon_1,\\varepsilon_2<1$ and any finite set $X\\subset \\mathbb{R}^d$ of diameter at most $1$ with $|X|\\ge c_1\\varepsilon_1^{-d}$ the following holds:\n\\[\n\\dfrac{|\\mathcal{N}_{\\eps_1}(X)|}{|\\mathcal{A}_{\\eps_2}(X)|} \\ge\n\\begin{cases}\nc_2\\cdot \\eps_1^d\\cdot \\eps_2^{-(d+1)/2}, & \\eps_1 \\le \\eps_2; \\\\\n c_2\\cdot \\eps_1^{(d-1)/2}, & \\eps_1 > \\eps_2.\n\\end{cases}\n\\]",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Metric & Discrete Geometry"
+}

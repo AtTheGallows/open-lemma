@@ -1,0 +1,63 @@
+{
+ "arxiv": "2611.37138",
+ "version": null,
+ "title": "Higher Kloosterman sums in finite semi-simple algebras",
+ "authors": [
+  "Daqing Wan"
+ ],
+ "date": "2026-11-27",
+ "category": "math.NT",
+ "area": "Number Theory",
+ "abstract": "An asymptotic formula with a square root error term is obtained for higher Kloosterman sums over semi-simple algebras over a finite field. This asymptotic formula has an intermediate main term whose vanishing depends on the vanishing of a one variable exponential sum over the finite field. This leads to a non-vanishing conjecture for such exponential sums, which can be viewed as an exponential sum analogue of Lenstra's theorem on the Carlitz-Wan conjecture for permutation polynomials.",
+ "problems": [
+  {
+   "id": "2611.37138-01",
+   "label": "con",
+   "attribution": null,
+   "statement": "Let $p$ be a prime, $q=p^m$, $\\mathbb{F}_q$ the finite field with $q$ elements, and $\\psi:\\mathbb{F}_q\\to\\mathbb{C}^*$ the canonical additive character $\\psi(x)=\\exp(2\\pi i\\,\\mathrm{Tr}_{\\mathbb{F}_q/\\mathbb{F}_p}(x)/p)$ (the source presumably uses this; the text does not define it explicitly). Conjecture: Let $f(t)\\in\\mathbb{F}_q[t]$ be a polynomial of degree $r\\ge 1$ with $\\gcd(r,p)=1$, and assume $\\gcd(r,q-1)>1$. If the characteristic $p$ is sufficiently large compared to $r$ (i.e. there exists a bound $p_0(r)$ depending only on $r$ such that for all $p>p_0(r)$ and all $m\\ge1$, all such $f$), then $\\sum_{a\\in\\mathbb{F}_q}\\psi(f(a))\\neq 0$. Note: the precise meaning of 'sufficiently large' (dependence only on r, uniformly in m) is not fully spelled out; the paper says it cannot be weakened to q large relative to r. For q=p the statement follows from the Carlitz-Wan/Lenstra theorem, since the sum vanishes iff f permutes F_p.",
+   "source_tex": "\\label{con} Let $f(t) \\in \\F_q[t]$ be a polynomial of degree $r\\geq 1$ with $(r, p)=1$. Assume $(r, q-1)>1$.\nIf the characteristic $p$ is sufficiently large compared to $r$,  then $\\sum_{a\\in \\F_q}\\psi(f(a)) \\not =0$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2611.37138-02",
+   "label": "conj",
+   "attribution": null,
+   "statement": "Let q = p^m be a power of a prime p, and let \\psi be a nontrivial additive character of \\mathbb{F}_q (the paper's S_q(f) is, by the cited proposition, the quantity with S_q(f)=0 iff the Artin-Schreier surface z^p - z = f(x) - f(y) has exactly q^2 rational points over \\mathbb{F}_q). Reading from the examples, S_q(f) = \\sum_{x\\in\\mathbb{F}_q} \\psi(f(x)) with \\psi = \\psi_0\\circ \\mathrm{Tr}_{\\mathbb{F}_q/\\mathbb{F}_p}, or a closely related normalization (the exact definition is not in the excerpt: AMBIGUITY, to be checked in the paper. In the q=25 example \"half the absolute trace\" is used, which suggests a normalization of \\psi). Conjecture: for every integer r\\ge 1 there is a constant p_0(r) such that, if p > p_0(r), (r, q-1) > 1 and p \\nmid r, then S_q(f) \\neq 0 for every polynomial f \\in \\mathbb{F}_q[t] of degree exactly r. (The text states \"p sufficiently large compared to r\"; whether the threshold depends only on r, and not on q or m, is implied but should be confirmed.) It is an exponential-sum analogue of Lenstra's theorem on the Carlitz-Wan conjecture: if (r,q-1)=1 then S_{q^e}(t^r)=0 for infinitely many e.",
+   "source_tex": "\\label{conj}\nLet $(r, q-1)>1$.\nIf the characteristic $p$ is sufficiently large compared to $r$,  then $S_q(f) \\not =0$ for all $f(t) \\in \\nfq [t]$ of degree $r$.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2611.37138-03",
+   "label": "conj2",
+   "attribution": null,
+   "statement": "Let p be a prime, q = p^e, and \\mathbb{F}_q the finite field with q elements. A polynomial g in \\mathbb{F}_q[t] is a permutation polynomial over \\mathbb{F}_q if the map a \\mapsto g(a) is a bijection of \\mathbb{F}_q. Conjecture (Conjecture conj2 of Wan, \"Higher Kloosterman sums in finite semi-simple algebras\"; equivalent, via the paper's Proposition prop5, to the non-vanishing conjecture for the exponential sum S_q(f)=\\sum_{a\\in\\mathbb{F}_q}\\psi(f(a)), where \\psi is a nontrivial additive character of \\mathbb{F}_q): For every integer r \\ge 2 there exists a constant p_0(r) such that the following holds. Let p > p_0(r), let q = p^e be any power of p (e \\ge 1 arbitrary) with \\gcd(r, q-1) > 1. Then for every f \\in \\mathbb{F}_q[t] of degree exactly r and every h \\in \\mathbb{F}_q[t] (of arbitrary degree), the polynomial f(t) + h(t)^p - h(t) is NOT a permutation polynomial over \\mathbb{F}_q. Notes: \"sufficiently large compared to r\" is not quantified in the source (ambiguity); the threshold depends only on r, not on e. The paper remarks the hypothesis cannot be weakened to \"q large compared to r\" (example f = t^{pr_1} - t^{r_1} + t), and that the condition \\gcd(r,q-1)>1 cannot be dropped. The case q = p follows from the tame Carlitz–Wan (Lenstra) theory, and the case r | p-1 is proved in the paper.",
+   "source_tex": "\\label{conj2}\nLet $(r, q-1)>1$.\nIf the characteristic $p$ is sufficiently large compared to $r$,  then for every polynomial $f(t) \\in \\nfq[t]$ of degree $r$ and every polynomial $h(t) \\in \\nfq[t]$, the new polynomial\n$f(t) + h(t)^p -h(t)$ is not a permutation polynomial over $\\nfq$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2611.37138-04",
+   "label": "conj3",
+   "attribution": null,
+   "statement": "Let $q=p^e$ be a power of a prime $p$, and $\\mathbb{F}_q$ the finite field with $q$ elements. A polynomial $g\\in\\mathbb{F}_q[t]$ is called exceptional over $\\mathbb{F}_q$ if the only absolutely irreducible factors over $\\overline{\\mathbb{F}}_q$ of $(g(x)-g(y))/(x-y)$ that are defined over $\\mathbb{F}_q$ are none, i.e. $(g(x)-g(y))/(x-y)$ has no absolutely irreducible factor in $\\mathbb{F}_q[x,y]$. (Equivalent: $g$ permutes $\\mathbb{F}_{q^k}$ for infinitely many $k$. By Cohen, exceptional implies permutation polynomial over $\\mathbb{F}_q$.)\n\nConjecture: Let $r\\ge 1$ be an integer. There is a constant $C(r)$ (depending only on $r$, not on $e$) such that if $p>C(r)$, $q=p^e$, and $(r,q-1)>1$, then for every $f\\in\\mathbb{F}_q[t]$ of degree exactly $r$ and every $h\\in\\mathbb{F}_q[t]$, the polynomial $f(t)+h(t)^p-h(t)$ is not exceptional over $\\mathbb{F}_q$.\nNotes: the paper's exact definition of exceptional is not in the shown excerpt; the above standard one is assumed. Also it is ambiguous whether the \"sufficiently large\" bound may depend on e (the intended reading: only on r). The conjecture is a weaker consequence of the paper's Conjecture 2 (such f+h^p-h is never a permutation polynomial).",
+   "source_tex": "\\label{conj3}\nLet $(r, q-1)>1$.\nIf the characteristic $p$ is sufficiently large compared to $r$,  then for every polynomial $f(t) \\in \\nfq[t]$ of degree $r$ and every polynomial $h(t) \\in \\nfq[t]$, the new polynomial\n$f(t) + h(t)^p -h(t)$ is not an exceptional polynomial over $\\nfq$.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Algebraic Number Theory"
+}

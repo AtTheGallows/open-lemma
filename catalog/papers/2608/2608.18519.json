@@ -1,0 +1,39 @@
+{
+ "arxiv": "2608.18519",
+ "version": "v1",
+ "title": "The radial derivative on the graded Möbius algebra",
+ "authors": [
+  "Thomas Sinclair"
+ ],
+ "date": "2026-08-19",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "Let $M$ be a simple matroid and let $B(M)$ be the graded Möbius algebra of its lattice of flats. The ordered-basis weights of flats define an inner product for which the adjoints of atom multiplication become ordinary coordinate derivatives under the basis-polynomial realization. From this, we construct a canonical global lowering operator $D_β$ which acts as ordinary differentiation on a canonical ``radial'' copy of a truncated polynomial algebra. Allowing both $D_β$ and the coordinate derivatives to act produces a graded cyclic module with Hilbert series \\[ H_{β,M}(q)=\\sum_{k=0}^r h_k^β(M)q^k. \\] We give examples of matroids with the same Derksen $\\mathcal G$-invariant and the same classical apolar Hilbert series but different $H_β$. Hence $H_β$ cannot be the restriction to simple matroids of a valuative matroid invariant. We conjecture that $H_β$ is log-concave and top-heavy in differential degree. For the generalized theta family containing Larson's counterexample to Whitney log-concavity, we compute the first four coefficients and prove the critical log-concavity inequality. Exact computation verifies both conjectures for all $950$ simple matroids on eight elements.",
+ "problems": [
+  {
+   "id": "2608.18519-01",
+   "label": "conj:lc",
+   "attribution": "Log-concavity",
+   "statement": "Let $M$ be a simple matroid of rank $r$ on ground set $E$, with lattice of flats $L(M)$, atoms $A$ (the singletons, since $M$ is simple), and graded Möbius algebra $B(M)=\\bigoplus_{F\\in L(M)}\\mathbb R\\,y_F$, where $y_F y_G=y_{F\\vee G}$ if $\\operatorname{rk}F+\\operatorname{rk}G=\\operatorname{rk}(F\\vee G)$ and $0$ otherwise. Equip $B(M)$ with the inner product in which the $y_F$ are orthogonal and $\\langle y_F,y_F\\rangle$ is the 'ordered-basis weight' of $F$ (presumably the number of ordered bases of $M|F$, i.e. $\\operatorname{rk}(F)!\\cdot\\#\\{\\text{bases of }M|F\\}$). For $a\\in A$ let $L_a^\\beta$ be the adjoint of multiplication by $y_a$ with respect to this inner product; under the basis-polynomial realization $y_F\\mapsto$ (basis-generating polynomial of $M|F$) these adjoints become the coordinate derivatives $\\partial/\\partial x_a$. Let $D_\\beta$ be the paper's canonical global lowering operator. There are 'radial' vectors $v_0,\\dots,v_r$ ($v_k$ lies in rank layer $k$, and $v_r$ is in the top layer) with $D_\\beta v_k=k\\,v_{k-1}$. **The excerpt does not give the explicit definition of $D_\\beta$ or of the $v_k$, so the statement cannot be fully pinned down from the text given here.** Define the cyclic module $\\mathcal C_0^\\beta=\\mathbb R v_r$ and $\\mathcal C_{k+1}^\\beta=D_\\beta\\mathcal C_k^\\beta+\\sum_{a\\in A}L_a^\\beta\\mathcal C_k^\\beta$. Set $h_k^\\beta(M)=\\dim\\mathcal C_k^\\beta(M)$ for $0\\le k\\le r$. Known facts: $h_k^0\\le h_k^\\beta\\le W_{r-k}$, where $h^0$ is the Hilbert function of the Macaulay inverse system of the basis-generating polynomial $B_M$, and $W_j$ is the number of rank-$j$ flats.\n\n**Conjecture (log-concavity).** For every simple matroid $M$ of rank $r$, $(h_k^\\beta)^2\\ge h_{k-1}^\\beta h_{k+1}^\\beta$ for all $1\\le k\\le r-1$.",
+   "source_tex": "\\label{conj:lc}\nFor every simple matroid $M$,\n\\[\n(h_k^\\beta)^2\\ge h_{k-1}^\\beta h_{k+1}^\\beta,\n\\qquad 1\\le k\\le r-1.\n\\]",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2608.18519-02",
+   "label": "conj:front",
+   "attribution": "Front-loading",
+   "statement": "Let $M$ be a simple matroid of rank $r$ on ground set $E$ with set of atoms $A$ (rank-one flats = elements), and let $B(M)=\\bigoplus_{k=0}^r B_k(M)$ be the graded Möbius algebra of its lattice of flats $\\mathcal L(M)$, where $B_k$ has basis $\\{y_F : F\\in\\mathcal L(M),\\ \\mathrm{rk}F=k\\}$ and $y_F y_G = y_{F\\vee G}$ if $\\mathrm{rk}(F\\vee G)=\\mathrm{rk}F+\\mathrm{rk}G$, and $0$ otherwise. Let $W_k(M)=\\dim B_k(M)$ (Whitney numbers of the second kind).\n\nPaper's construction (only partly given in the excerpt): the flats carry \"ordered-basis weights\", which define an inner product $\\langle\\cdot,\\cdot\\rangle_\\beta$ on $B(M)$. With respect to this inner product, $L_a^\\beta$ ($a\\in A$) is the adjoint of multiplication by the atom $y_a$. Under the \"basis-polynomial realization\" these adjoints become the coordinate derivatives $\\partial/\\partial x_a$ acting on the basis-generating polynomial $B_M=\\sum_{\\text{bases }S}\\prod_{a\\in S}x_a$. $D_\\beta$ is a canonical global lowering operator ($B_k\\to B_{k-1}$) acting as ordinary differentiation on a canonical \"radial\" copy of a truncated polynomial algebra; it does not commute with the $L_a^\\beta$ in general. $v_r$ is the distinguished top-degree element (corresponding to $B_M$, i.e. $y_E$ under the realization). **The exact definitions of the ordered-basis weights, of the inner product, and of $D_\\beta$ are not given in the provided text; they must be taken from the paper (Sinclair, \"The radial derivative on the graded Möbius algebra\", 2026).**\n\nDefine the cyclic module $\\mathcal C^\\beta(M)$ by\n$\\mathcal C_0^\\beta(M)=\\mathbb R v_r$, $\\mathcal C_{k+1}^\\beta(M)=D_\\beta\\mathcal C_k^\\beta(M)+\\sum_{a\\in A}L_a^\\beta\\mathcal C_k^\\beta(M)$, and let $h_k^\\beta(M)=\\dim\\mathcal C_k^\\beta(M)$, $H_{\\beta,M}(q)=\\sum_{k=0}^r h_k^\\beta(M)q^k$. Omitting $D_\\beta$ gives the Macaulay inverse system of $B_M$ with Hilbert function $h_k^0(M)$, which is symmetric ($h_k^0=h_{r-k}^0$). One has $h_k^0\\le h_k^\\beta\\le W_{r-k}$. Put $\\delta_k=h_k^\\beta-h_k^0$.\n\n**Conjecture (front-loading).** For every simple matroid $M$ of rank $r$ and every integer $0\\le k\\le r/2$: $\\delta_k(M)\\ge\\delta_{r-k}(M)$, equivalently $h_k^\\beta(M)\\ge h_{r-k}^\\beta(M)$.",
+   "source_tex": "\\label{conj:front}\nFor every simple rank-$r$ matroid $M$,\n\\[\n\\delta_k(M)\\ge\\delta_{r-k}(M),\\qquad k\\le r/2.\n\\]\nEquivalently,\n\\[\nh_k^\\beta(M)\\ge h_{r-k}^\\beta(M),\\qquad k\\le r/2.\n\\]",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Matroids"
+}

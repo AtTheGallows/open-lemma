@@ -1,0 +1,39 @@
+{
+ "arxiv": "2609.12372",
+ "version": "v1",
+ "title": "4-Arc-Pancyclicity of Regular Multipartite Tournaments",
+ "authors": [
+  "Weihao Xia"
+ ],
+ "date": "2026-09-11",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "A multipartite tournament is an orientation of a complete multipartite graph. We prove that every $r$-regular $c$-partite tournament with common partite-set cardinality $α$ is $4$-arc-pancyclic whenever $c\\ge93$; that is, every arc belongs to a cycle of each length from $4$ to $cα$. This confirms the conjecture of Zhou and Zhang for all sufficiently large $c$ and provides a multipartite analog of Alspach's arc-pancyclicity theorem. Moreover, we also give a construction to show that 4-arc-pancyclic is the best possible. Next, we prove that every arc belongs to at least $cα-α-1$ cycles of pairwise distinct lengths when $c\\ge7$ and $α\\ge2$. For regular $3$-partite tournaments with common partite-set cardinality $α\\ge2$, we obtain the sharp lower bound $α$, settling the remaining case of a conjecture of Xia, Cai, Guo, and Wang.",
+ "problems": [
+  {
+   "id": "2609.12372-01",
+   "label": "conj:four-arc-pancyclic",
+   "attribution": null,
+   "statement": "A $c$-partite tournament is an orientation of a complete $c$-partite graph $K_{\\alpha_1,\\dots,\\alpha_c}$: the vertex set is partitioned into $c$ nonempty partite sets, there are no arcs inside a partite set, and between any two vertices in different partite sets there is exactly one arc (in one direction). A digraph is $r$-regular if $d^+(v)=d^-(v)=r$ for every vertex $v$. For a regular $c$-partite tournament all partite sets have the same size $\\alpha$, and $r=(c-1)\\alpha/2$, so $(c-1)\\alpha$ must be even. A cycle means a directed cycle with no repeated vertices; its length is its number of arcs. An arc $e$ of a digraph $D$ is $k$-pancyclic if for every integer $\\ell$ with $k\\le \\ell\\le |V(D)|$ there is a directed cycle of length $\\ell$ in $D$ containing $e$. $D$ is $k$-arc-pancyclic if every arc is $k$-pancyclic.\n\nConjecture (Zhou–Zhang 2002). Let $c\\ge 6$ and $\\alpha\\ge 1$, and let $T$ be an $r$-regular $c$-partite tournament in which every partite set has size $\\alpha$. Then $T$ is 4-arc-pancyclic: every arc of $T$ lies on a directed cycle of every length $\\ell$ with $4\\le \\ell\\le c\\alpha$.\n\nKnown status according to the source: proved for $c\\ge 93$ (Xia 2026). Lengths $4\\le\\ell\\le c$ were done for $c\\ge 6$ by Zhou–Zhang. For $\\alpha=1$ the statement follows from Alspach's theorem. The open range is $6\\le c\\le 92$ with $\\alpha\\ge 2$.",
+   "source_tex": "\\label{conj:four-arc-pancyclic}\nLet $c\\ge6$, and let $T$ be an $r$-regular\n$c$-partite tournament in which every partite set has cardinality\n$\\alpha$.\nThen  $T$ is 4-arc-pancyclic.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2609.12372-03",
+   "label": "conj:n-3",
+   "attribution": null,
+   "statement": "A $c$-partite tournament is an orientation of a complete $c$-partite simple graph $K_{\\alpha,\\dots,\\alpha}$ (here all $c$ partite sets have the same cardinality $\\alpha$): between any two vertices in different partite sets there is exactly one arc, and there are no arcs inside a partite set. $T$ is $r$-regular if every vertex has out-degree and in-degree $r$; necessarily $r=(c-1)\\alpha/2$, so $(c-1)\\alpha$ must be even. A cycle is a directed cycle (no repeated vertices); its length is its number of vertices, between $3$ and $c\\alpha$.\n\nConjecture. Let $c\\ge4$ and $\\alpha\\ge2$, and let $T$ be an $r$-regular $c$-partite tournament with all partite sets of cardinality $\\alpha$. Then for every arc $e$ of $T$, the set $\\{|C| : C \\text{ a directed cycle of } T \\text{ containing } e\\}$ has at least $c\\alpha-3$ elements.\n\nNotes: the paper proves the case $c\\ge 93$ (every arc lies on cycles of every length $4,\\dots,c\\alpha$). For $\\alpha=2$ the paper's corollary gives $2c-3=c\\alpha-3$ for all $c\\ge4$ (via a theorem for $c\\ge7$ plus a computer check for $c=4,5,6$). So the open cases are $\\alpha\\ge3$, $4\\le c\\le 92$, with $(c-1)\\alpha$ even; the smallest are $(c,\\alpha)=(5,3)$ with $n=15$, $(4,4)$ with $n=16$, and $(5,4)$, $(7,3)$, $(4,6)$, and so on.",
+   "source_tex": "\\label{conj:n-3}\nLet $c\\ge4$ and $\\alpha\\ge2$, and let $T$ be an $r$-regular\n$c$-partite tournament in which every partite set has cardinality\n$\\alpha$.\nThen every arc of $T$ belongs to at least $c\\alpha-3$ cycles of pairwise distinct lengths.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Directed Graphs"
+}

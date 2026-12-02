@@ -1,0 +1,41 @@
+{
+ "arxiv": "2609.10148",
+ "version": "v4",
+ "title": "Inverse theorems and non-arithmetic critical pairs for restricted sumsets in $\\mathbb{Z}_p$",
+ "authors": [
+  "Jiantao Li",
+  "Haobo Long",
+  "Xinyi Liang"
+ ],
+ "date": "2026-09-09",
+ "category": "math.NT",
+ "area": "Number Theory",
+ "abstract": "Let $A,B\\subset\\mathbb{Z}_p$ be nonempty with $|A|\\neq|B|$, and let $A\\rplus B$ be the set of sums $a+b$ with $a\\in A$, $b\\in B$ and $a\\neq b$. Alon, Nathanson and Ruzsa proved $|A\\rplus B|\\ge\\min\\{p,|A|+|B|-2\\}$. Liu and Qian conjectured that when $|A|+|B|\\le p$ equality forces $A$ and $B$ to be arithmetic progressions with a common difference, with $B$ the first or the last $|B|$ terms of $A$. We refute the conjecture. For every prime $p\\ge11$ there is a critical pair with $|A|+|B|=p$, $A+B=\\mathbb{Z}_p$ and neither set an arithmetic progression, and for $p=13$ one with $|A|+|B|=p-2$. These pairs satisfy $|A|+2|B|\\ge p+2$, and the inequality $|A+B|\\le|A\\rplus B|+|A\\cap B|$ shows that no counterexample can do better. We conjecture that every critical pair with $|A|+2|B|\\le p+1$ is arithmetic, and prove this when $|A+B|=|A|+|B|-1$. In the conjectured range the statement is equivalent to the minimality of the ordinary sumset, to a defect of one element, and to the emptiness of the band $|A|+|B|\\le|A+B|\\le p-1$. We also describe all critical pairs with $A+B=\\mathbb{Z}_p$ at $p=|A|+2|B|-2$, and prove that every critical pair satisfies $|A\\cap(A+t)|\\ge|A|-|B|$ for $t\\in B-B$ and that one with a uniquely represented restricted sum is arithmetic whenever all critical pairs with a smaller second set are.",
+ "problems": [
+  {
+   "id": "2609.10148-02",
+   "label": "conj:B",
+   "attribution": null,
+   "statement": "Let $p$ be an odd prime and $A,B\\subseteq\\mathbb{Z}_p$ nonempty with $|A|=k$, $|B|=l$. The restricted sumset is $A\\,\\widehat{+}\\,B=\\{a+b: a\\in A,\\ b\\in B,\\ a\\ne b\\}$. By Alon–Nathanson–Ruzsa, if $k\\ne l$ then $|A\\,\\widehat{+}\\,B|\\ge\\min\\{p,k+l-2\\}$; the pair $(A,B)$ is called critical if equality holds. Under the hypotheses below, $k+l\\le p-2$, so critical means $|A\\,\\widehat{+}\\,B|=k+l-2$.\n\nConjecture. Suppose $l\\ge3$, $k\\ge l+3$ and $k+2l\\le p+1$. If $(A,B)$ is critical, then there exist $a_0,d\\in\\mathbb{Z}_p$ with $d\\ne0$ such that $A=\\{a_0,a_0+d,\\dots,a_0+(k-1)d\\}$, and $B$ is either $\\{a_0,\\dots,a_0+(l-1)d\\}$ (the first $l$ terms of $A$) or $\\{a_0+(k-l)d,\\dots,a_0+(k-1)d\\}$ (the last $l$ terms of $A$).\n\nEquivalent forms proved in the paper for the same class: every such critical pair has $|A+B|=k+l-1$; equivalently, no such critical pair has $k+l\\le|A+B|\\le p-1$. The paper proves the conjecture when $|A+B|=k+l-1$. It also shows the bound $k+2l\\le p+1$ cannot be relaxed to $p+2$. Note: the definition of \"critical\" is inferred from the abstract (equality in the ANR bound), and the role of the side conditions $l\\ge3$, $k\\ge l+3$ is not explained in the excerpt.",
+   "source_tex": "\\label{conj:B}\nLet $A,B\\subset\\mathbb{Z}_p$ with $|A|=k$, $|B|=l$, where $l\\ge3$, $k\\ge l+3$ and $k+2l\\le p+1$. If $(A,B)$ is critical, then $A$ and $B$ are arithmetic progressions with a common difference and $B$ consists of the first $l$ terms or the last $l$ terms of $A$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2609.10148-03",
+   "label": "conj:dichotomy",
+   "attribution": "dichotomy",
+   "statement": "Let $p$ be a prime and $\\mathbb{Z}_p=\\mathbb{Z}/p\\mathbb{Z}$. For nonempty $A,B\\subseteq\\mathbb{Z}_p$ define the restricted sumset $A\\,\\widehat{+}\\,B=\\{a+b: a\\in A,\\ b\\in B,\\ a\\neq b\\}$ and the ordinary sumset $A+B=\\{a+b:a\\in A,\\ b\\in B\\}$. Let $|A|=k$, $|B|=l$ with $k\\neq l$. By Alon–Nathanson–Ruzsa, $|A\\,\\widehat{+}\\,B|\\ge\\min\\{p,k+l-2\\}$. The ordered pair $(A,B)$ is called a critical pair if equality holds; when $k+l\\le p$ this means $|A\\,\\widehat{+}\\,B|=k+l-2$. (This definition is reconstructed: the source excerpt does not state it, and it should be checked against the paper.)\n\nConjecture (dichotomy). Let $(A,B)$ be a critical pair in $\\mathbb{Z}_p$ with $|A|=k$, $|B|=l$, where $l\\ge 3$, $k\\ge l+3$ and $k+l\\le p$. Then\n$$|A+B|\\in\\{k+l-1,\\ p\\}.$$\n(By Cauchy–Davenport, $|A+B|\\ge k+l-1$. So the claim is that no critical pair in this range satisfies $k+l\\le|A+B|\\le p-1$. The value $|A+B|=p-1$ is included in what must be excluded.)",
+   "source_tex": "\\label{conj:dichotomy}\nLet $(A,B)$ be a critical pair with $|A|=k$, $|B|=l$, where $l\\ge3$,\n$k\\ge l+3$ and $k+l\\le p$. Then\n\\[\n|A+B|\\in\\{k+l-1,\\;p\\}.\n\\]\nEquivalently, a critical pair with $A+B\\ne\\mathbb{Z}_p$ has exactly one\nisolated point.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Additive & Combinatorial Number Theory"
+}

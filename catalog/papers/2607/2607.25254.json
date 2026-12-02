@@ -1,0 +1,39 @@
+{
+ "arxiv": "2607.25254",
+ "version": "v1",
+ "title": "Linear Programming Bounds for Fibered Sphere Packings",
+ "authors": [
+  "Andrew Salmon"
+ ],
+ "date": "2026-07-28",
+ "category": "math.MG",
+ "area": "Geometry & Topology",
+ "abstract": "We study linear programming (LP) bounds for sphere packings that fiber over translates of a fixed lattice of lower rank, as well as their dual formulations. In doing so, we place the work of Conway and Sloane on fibered packings in the context of linear programming bounds for packing problems on $\\mathbb{R}^k \\times A$, where $A$ is a compact abelian group. For these programs we prove that the primal and the dual both attain their optima, so that every instance has an optimal pair satisfying complementary slackness. We study cases in which the LP bounds considered here achieve the best known sphere packing densities in dimensions $\\le 9$ with prescribed translational symmetry, recovering analogues of Propositions 2, 3, 5, and 8 of Conway and Sloane, and we show that the Barnes-Wall lattice achieves the optimal sphere packing density for any $16$-dimensional packing that fibers over translates of $E_8$. In dimension $6$, we show that the natural LP bound fibering over translates of $D_4$ is in fact equivalent to the LP bound in dimension $2$ for ordinary sphere packing, while the LP bound for $4$-dimensional packings that fiber over $A_2$ translates is implied by the LP bound in dimension $2$ but has additional rigid structure that may make it more tractable. Finally, using the discrete reduction framework of Li, we show that the linear programming bound for packings fibering over translates of $A_3$ is strictly above $1$, so the linear programming bound alone cannot prove Conjecture 4.1 of Cohn and Rajagopal.",
+ "problems": [
+  {
+   "id": "2607.25254-01",
+   "label": "conj:planar-lp",
+   "attribution": "Sharpness of the planar LP",
+   "statement": "Use the Fourier normalization $\\widehat f(\\xi)=\\int_{\\mathbb{R}^2} f(x)e^{-2\\pi i\\langle x,\\xi\\rangle}\\,dx$. Call a function $f:\\mathbb{R}^2\\to\\mathbb{R}$ admissible (Cohn–Elkies) if it is continuous and integrable, $\\widehat f$ is integrable (e.g. $f$ is Schwartz, or in the usual wider admissible class), $\\widehat f(0)>0$, and\n(i) $f(x)\\le 0$ for all $|x|\\ge 1$;\n(ii) $\\widehat f(\\xi)\\ge 0$ for all $\\xi\\in\\mathbb{R}^2$.\nBy Cohn–Elkies, every packing of points in $\\mathbb{R}^2$ with minimal distance $\\ge 1$ has upper number density (points per unit area) at most $f(0)/\\widehat f(0)$. The two-dimensional LP value is $\\mathrm{LP}_2:=\\inf_f f(0)/\\widehat f(0)$ over admissible $f$.\n\nConjecture: $\\mathrm{LP}_2 = 2/\\sqrt3$, i.e. the number density of the hexagonal lattice $A_2$ scaled to minimal distance $1$ (covolume $\\sqrt3/2$). Moreover, the infimum is attained: there is an admissible \"magic function\" $f$ with $f(0)/\\widehat f(0)=2/\\sqrt3$. (Equivalently, with sphere radius $1/2$ the classical center density would be $1/(2\\sqrt3)$. The paper calls $2/\\sqrt3$ the \"center density\", meaning number density at minimal distance 1.) A sharp $f$ has to vanish on all nonzero vectors of the hexagonal lattice, and $\\widehat f$ has to vanish on all nonzero vectors of the dual lattice.\n\nAmbiguity: the paper does not fix the function class for \"attained\". Whether an optimizer exists can depend on the class (Schwartz versus the broader admissible or measure-theoretic class). The core open question is the value $\\mathrm{LP}_2=2/\\sqrt3$.",
+   "source_tex": "\\label{conj:planar-lp}\nThe two-dimensional Cohn--Elkies linear program at minimal distance~$1$\nhas value $2/\\sqrt3$, attained by a magic function for the hexagonal\nlattice.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2607.25254-02",
+   "label": "conj:d4a2",
+   "attribution": null,
+   "statement": "Setting (reconstructed from the paper; the precise normalizations of both LPs are defined earlier in the paper and are only partially recoverable from the excerpt).\n\n(1) Two-point $\\mathbb{Z}/3$-colored LP for \"$D_4$ over $A_2$\". Consider packings in $\\mathbb{R}^2$ whose points carry colors in $C=\\mathbb{Z}/3$, with constraints: two distinct points of the same color are at distance $\\ge \\sqrt2$, and two points of different colors are at distance $\\ge 2/\\sqrt3$. An admissible kernel is a family $f(x,c)$, $x\\in\\mathbb{R}^2$, $c\\in\\mathbb{Z}/3$ (the kernel between colors $i,j$ is $f(x,i-j)$). For each character $\\chi$ of $\\mathbb{Z}/3$ the channel is $f_\\chi(x)=\\sum_c f(x,c)\\overline{\\chi(c)}$. Feasibility means: $f(x,0)\\le 0$ for $|x|\\ge\\sqrt2$; $f(x,c)\\le 0$ for $|x|\\ge 2/\\sqrt3$ when $c\\ne0$; and $\\widehat{f_\\chi}\\ge 0$ on $\\mathbb{R}^2$ for every $\\chi$ (the kernel is positive definite). The LP value is the infimum over feasible $f$ of the paper's objective, normalized so that for a kernel supported only on the trivial channel, $f(x,c)=h(x)$, the value is $h(0)/\\widehat h(0)$. A \"magic kernel\" is a feasible $f$ that attains the value.\n\n(2) Cylinder LP for aligned $A_2$-fibered packings of $\\mathbb{R}^4$ at exclusion distance $\\sqrt2$. Let $\\Lambda\\subset\\mathbb{R}^2$ be a copy of $A_2$ with minimal distance $\\sqrt2$, so its covering radius is $\\sqrt{2/3}$. Let $T=\\mathbb{R}^2/\\Lambda$ and $X=\\mathbb{R}^2\\times T$ with $d_X((x,\\bar y),0)^2=|x|^2+d_T(\\bar y,0)^2$. Feasible functions are $f:X\\to\\mathbb{R}$ with $f\\le0$ whenever $d_X((x,\\bar y),0)\\ge\\sqrt2$, and with nonnegative Fourier transform on $\\widehat X=\\mathbb{R}^2\\times\\Lambda^*$. The value is $f(0,0)/\\widehat f(0,0)$ in the paper's density normalization. A \"cylinder magic function\" is a feasible $f$ attaining it.\n\nConjecture. Both LPs have value exactly $\\sqrt3/2$, which matches the properly 3-colored hexagonal lattice and the $D_4$ packing respectively. Moreover, each optimum is attained by a sharp function: a magic kernel for (1) and a cylinder magic function for (2).\n\nRemarks. The paper proves that the planar Cohn–Elkies conjecture implies this conjecture. The planar conjecture says the dimension-2 LP bound at minimal distance 1 equals $2/\\sqrt3$ and is attained by a magic function. The exact density normalization of the objectives is not fully specified in the excerpt.",
+   "source_tex": "\\label{conj:d4a2}\nThe two-point $\\Z/3$-colored LP for $D_4$ over $A_2$ and the cylinder\nLP for aligned $A_2$-fibered packings of $\\R^4$ at exclusion distance\n$\\sqrt2$ both have value $\\sqrt3/2$, attained by a magic kernel and a\ncylinder magic function, respectively.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Metric & Discrete Geometry"
+}

@@ -1,0 +1,28 @@
+{
+ "arxiv": "2607.03315",
+ "version": "v4",
+ "title": "A unified approach to cross-intersection problems with applications to Hilton--Milner type theorems and stability",
+ "authors": [
+  "Jie Wen",
+  "Benjian Lv"
+ ],
+ "date": "2026-07-03",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "We develop a new approach to cross-intersection problems in extremal set theory. The method builds on the iterative procedure introduced by Kupavskii and Zakharov (2024) and the $t$-cover method. It provides a flexible framework for deriving extremal and stability results for cross $t$-intersecting families. Our approach applies to a variety of combinatorial objects. As an application, we prove a product version of the seminal Erdős--Ko--Rado theorem for sufficiently spread set systems. Two families $\\mathcal{F}$ and $\\mathcal{G}$ of $k$-subsets of $[n]$ are called cross $t$-intersecting if $|F\\cap G|\\geq t$ for all $F\\in\\mathcal{F}$ and $G\\in\\mathcal{G}$. We determine the families maximizing $\\min\\{|\\mathcal{F}|, |\\mathcal{G}|\\}$ for large $n$ and all $t\\ge2$, generalizing results of Mörs (1985) and Füredi (1995) for cross $1$-intersecting families. We then determine the families maximizing $|\\mathcal{F}||\\mathcal{G}|$ under the condition $\\max\\{|\\cap_{F\\in\\mathcal{F}}F|,|\\cap_{G\\in\\mathcal{G}}G|\\}<t$ for large $n$. This improves the bound obtained by Frankl and Wang (2024), and provides a characterization of extremal configurations. For a family $\\mathcal{F}$ of subsets of $[n]$, we introduce its $t$-diversity $γ_t(\\mathcal{F})$, defined as the minimum number of sets from $\\mathcal{F}$ not containing a fixed $t$-subset. This serves as a natural generalization of the important notion of diversity for $t=1$. We obtain a stability result via $γ_t$, and determine the maximum of $\\min\\{γ_t(\\mathcal{F}),γ_t(\\mathcal{G})\\}$ for cross $t$-intersecting families $\\mathcal{F}$ and $\\mathcal{G}$. These yield new results for $t$-intersecting families, including a stability theorem towards a conjecture of Ellis, Keller and Lifshitz (2019), which may also be regarded as a $t$-intersection version, for large $n$, of an influential theorem of Frankl (1987).",
+ "problems": [
+  {
+   "id": "2607.03315-02",
+   "label": null,
+   "attribution": null,
+   "statement": "Notation: $[n]=\\{1,\\dots,n\\}$, $\\binom{[n]}{k}$ is the set of $k$-subsets of $[n]$. A family $\\mathcal F\\subseteq\\binom{[n]}{k}$ is $t$-intersecting if $|F\\cap F'|\\ge t$ for all $F,F'\\in\\mathcal F$. The $t$-diversity of $\\mathcal F$ is\n$$\\gamma_t(\\mathcal F)=\\min_{T\\in\\binom{[n]}{t}}\\,|\\{F\\in\\mathcal F: T\\not\\subseteq F\\}|.$$\n$\\mathcal L(n,k,t,u,v)$ is a specific $t$-intersecting family of $k$-sets defined in the source paper (Wen–Lv, 2026), a $t$-intersecting analogue of the extremal families in Frankl's 1987 diversity theorem, parametrized by $u,v\\in[3,k-t+1]$; **its explicit definition is NOT given in the excerpt available here**, so the statement below is only fully determined once that definition is taken from the paper.\n\nConjecture. For every $t\\ge2$ there is a constant $C=C(t)$ such that for all $k\\ge t+2$, all $n\\ge Ck$, and all $d\\in[t+3,k-t+1]$ the following holds: if $\\mathcal F\\subseteq\\binom{[n]}{k}$ is $t$-intersecting and $|\\mathcal F|\\ge|\\mathcal L(n,k,t,d,d)|$, then $\\gamma_t(\\mathcal F)\\le\\gamma_t(\\mathcal L(n,k,t,d,d))$.\n\n(The paper proves this when $n$ is of order $(k-t)k^2$ or similar; the conjecture asks for a linear bound $n\\ge C(t)k$ when $t$ is fixed and $k$ large. The range $d\\ge t+3$ is imposed because of the Ahlswede–Khachatrian-type family $\\mathcal A(n,k,t)$.)",
+   "source_tex": "For every $t\\geq2$, there is a constant $C=C(t)$ such that the following holds for all $k\\geq t+2$ and $n\\geq Ck$. Let $d\\in[t+3,k-t+1]$, and let\n$\\mathcal{F}\\subseteq\\binom{[n]}{k}$ be a $t$-intersecting family. If $|\\mathcal{F}|\\geq|\\mathcal{L}(n,k,t,d,d)|$, then $\\gamma_t(\\mathcal{F})\\leq\\gamma_t(\\mathcal{L}(n,k,t,d,d))$.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Hypergraphs & Set Systems"
+}

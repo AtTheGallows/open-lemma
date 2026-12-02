@@ -1,0 +1,54 @@
+{
+ "arxiv": "2608.11183",
+ "version": "v1",
+ "title": "A reformulation of the discrete Convexity Conjecture via $k$-thresholds",
+ "authors": [
+  "Ruben Ascoli",
+  "Xiaoyu He",
+  "Jinyoung Park",
+  "Michel Talagrand"
+ ],
+ "date": "2026-08-11",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "We introduce the notion of \"$k$-thresholds'' and show that Talagrand's discrete convexity conjecture is equivalent to the assertion that, for some universal integer $k \\ge 2$, the $k$-threshold of every increasing family is at most a universal constant times its expectation threshold. We prove a reduction theorem that bounds the $k$-threshold of any increasing graph property in terms of ordinary thresholds of graphs in suitable decompositions of its members. As a consequence, we determine, up to a constant factor, the $k$-threshold of every fixed graph in terms of a natural $k$-density parameter. We also prove that $k=2$ suffices for several classical spanning graph containment properties. More generally, we establish the conjectured comparison between $k$-thresholds and expectation thresholds for broad classes of graph containment properties whose target graphs have low degeneracy.",
+ "problems": [
+  {
+   "id": "2608.11183-01",
+   "label": "conj:DCC",
+   "attribution": "Talagrand",
+   "statement": "Let $X$ be a finite set and $p\\in(0,1)$. Let $X_p$ be the random subset of $X$ containing each element independently with probability $p$, and let $\\mu_p$ be its law on $2^X$: $\\mu_p(\\mathcal A)=\\sum_{A\\in\\mathcal A}p^{|A|}(1-p)^{|X\\setminus A|}$. A family $\\mathcal D\\subseteq 2^X$ is decreasing if $B\\subseteq A\\in\\mathcal D$ implies $B\\in\\mathcal D$. For a positive integer $k$ define $\\mathcal D_{(k)}=\\{D_1\\cup\\cdots\\cup D_k: D_i\\in\\mathcal D\\}$ and $\\mathcal D^{(k)}=2^X\\setminus\\mathcal D_{(k)}$. This is an increasing family. For $S\\subseteq X$ let $\\langle S\\rangle=\\{T\\subseteq X: T\\supseteq S\\}$, so that $\\mu_p(\\langle S\\rangle)=p^{|S|}$. A family $\\mathcal I\\subseteq 2^X$ is called $q$-small if there is a family $\\mathcal G\\subseteq 2^X$ with $\\mathcal I\\subseteq\\bigcup_{S\\in\\mathcal G}\\langle S\\rangle$ and $\\sum_{S\\in\\mathcal G}q^{|S|}\\le 1/2$.\n\n**Conjecture (Talagrand's discrete convexity conjecture).** There exist a positive integer $k$ and a universal constant $L\\ge1$ such that, for every $p\\in(0,1)$, every finite set $X$ and every decreasing family $\\mathcal D\\subseteq 2^X$ (families are assumed nontrivial) with $\\mu_p(\\mathcal D)\\ge 1-1/(2k)$, the family $\\mathcal D^{(k)}$ is $(p/L)$-small.\n\nTalagrand's original formulation reads: $\\mu_p(\\mathcal D)\\ge 1-1/k$ implies that $\\mathcal D^{(k)}$ is $p$-small. According to the paper, the two formulations are equivalent up to changing the constants.\n\nEquivalent form given in the paper: for some universal $k\\ge2$, the $k$-threshold $p_k(\\mathcal I)$ of every increasing family $\\mathcal I$ is at most $C\\cdot p_{\\mathbb E}(\\mathcal I)$, where $p_{\\mathbb E}$ is the expectation threshold. Here $p_k(\\mathcal I)$ is the infimum of the $p$ such that every decreasing $\\mathcal D$ with $\\mu_p(\\mathcal D)\\ge1-1/(2k)$ satisfies $\\mathcal D_{(k)}\\cap\\mathcal I\\neq\\emptyset$.",
+   "source_tex": "\\label{conj:DCC}\n    There exist a positive integer $k$ and a universal constant $L\\ge 1$ such that, for every $p \\in (0,1)$, finite set $X$, and decreasing family $\\cD \\sub 2^X$, if $\\mu_p(\\cD) \\ge 1-1/(2k)$ then $\\cD^{(k)}$ is $(p/L)$-small.\\footnote{The original formulation of the discrete convexity conjecture asks\n    for the stronger-looking conclusion that $\\cD^{(k)}$ is $p$-small, with\n    the assumption $\\mu_p(\\cD)\\ge 1-1/k$. As noted in\n    \\cite{talagrand2010many}, allowing a constant-factor change in the\n    parameter of smallness gives an equivalent conjecture, after changing the\n    universal constant $k$. Similarly, replacing $1/k$ by $1/(2k)$ in the hypothesis also gives an equivalent formulation.}",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2608.11183-02",
+   "label": "conj:DCC_k",
+   "attribution": null,
+   "statement": "Let $X$ be a finite set. For $p\\in[0,1]$, $\\mu_p$ is the product measure on $2^X$ under which each element is included independently with probability $p$. A family $\\mathcal I\\subseteq 2^X$ is increasing (an up-set) if $A\\in\\mathcal I$ and $A\\subseteq B$ imply $B\\in\\mathcal I$; it is decreasing (a down-set) if it is closed under taking subsets.\n\n**$p$-small.** $\\mathcal I$ is $p$-small if there is a family $\\mathcal G\\subseteq 2^X$ such that every $A\\in\\mathcal I$ contains some $S\\in\\mathcal G$ and $\\sum_{S\\in\\mathcal G}p^{|S|}\\le 1/2$. The expectation threshold is $q(\\mathcal I)=\\max\\{p:\\mathcal I \\text{ is } p\\text{-small}\\}$.\n\n**$k$-fold unions.** For a decreasing family $\\mathcal D$ and an integer $k\\ge1$, let $\\mathcal D_{(k)}=\\{D_1\\cup\\cdots\\cup D_k: D_i\\in\\mathcal D\\}$. (This is the reading implied by the paper's context; the defining equation is not reproduced in the excerpt.)\n\n**$k$-threshold.** For an increasing family $\\mathcal I$, $p_k(\\mathcal I)$ is the infimum of the $p\\in[0,1]$ such that every decreasing $\\mathcal D\\subseteq 2^X$ with $\\mu_p(\\mathcal D)\\ge 1-1/(2k)$ satisfies $\\mathcal D_{(k)}\\cap\\mathcal I\\neq\\emptyset$. When $k=1$ this equals the usual threshold $p_c(\\mathcal I)$, the value of $p$ with $\\mu_p(\\mathcal I)=1/2$.\n\n**Conjecture.** There exist an integer $k\\ge2$ and a universal constant $L\\ge1$ such that for every finite set $X$ and every increasing family $\\mathcal I\\subseteq 2^X$,\n$$p_k(\\mathcal I)\\le L\\,q(\\mathcal I).$$\n\nThe paper proves this is equivalent to Talagrand's discrete convexity conjecture: there are $k$ and $L$ such that whenever $\\mathcal D$ is decreasing with $\\mu_p(\\mathcal D)\\ge 1-1/(2k)$, the family of sets that are not unions of $k$ members of $\\mathcal D$ is $(p/L)$-small.",
+   "source_tex": "\\label{conj:DCC_k}There exist an integer $k\\ge 2$ and a universal constant $L \\ge 1$ such that, for every finite set $X$ and increasing family $\\cI \\sub 2^X$,\n\\beq{eq:reform_conc} p_k(\\cI) \\le Lq(\\cI).\\enq",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2608.11183-03",
+   "label": "conj:DCC_k_str",
+   "attribution": null,
+   "statement": "Setting: $n$ is a positive integer and $K_n$ is the complete graph on $[n]$. $G(n,p)$ is the binomial random graph, where each edge of $K_n$ is present independently with probability $p$. For a graph $J$ on at most $n$ vertices, the containment property $\\mathcal{F}_J$ is the increasing family of subgraphs of $K_n$ that contain a (not necessarily induced) copy of $J$.\n- $p_c(J)$ is the threshold of $\\mathcal{F}_J$: the unique $p$ with $\\Pr[G(n,p)\\supseteq J]=1/2$. If $J$ is edgeless, $p_c(J)=0$.\n- $q(H)$ is the expectation threshold of $\\mathcal{F}_H$ in the sense of Kahn–Kalai/Talagrand. It is the largest $p$ for which there is a family $\\mathcal{G}$ of edge sets such that every member of $\\mathcal{F}_H$ contains some $S\\in\\mathcal{G}$, and $\\sum_{S\\in\\mathcal{G}}p^{|S|}\\le 1/2$.\n- A $k$-decomposition of $H$ is a $k$-tuple $(H_1,\\dots,H_k)$ of spanning subgraphs of $H$ whose edge sets partition $E(H)$.\n\nAmbiguities: these definitions are inferred and the paper's excerpt does not state them. First, $q(H)$ might instead mean the fractional expectation threshold. In the proof shown, the paper also uses a graph-specific quantity $\\tilde p_{\\mathbb E}(H)=\\max_{I\\subseteq H}(\\mathrm{aut}(I)/n^{v_I})^{1/e_I}$, which is of the same order up to constants. Second, it is not confirmed that the pieces must partition the edges, rather than merely cover them.\n\nConjecture: there exist an integer $k\\ge 2$ and a constant $L\\ge 1$ such that, for every $n$ and every graph $H$ on at most $n$ vertices, $H$ has a $k$-decomposition $(H_1,\\dots,H_k)$ with $p_c(H_i)\\le L\\,q(H)$ for every $i\\in[k]$.\n\nBy the paper's Theorem (k-thr), this would imply the $k$-threshold version of Talagrand's discrete convexity conjecture for every graph containment property.",
+   "source_tex": "\\label{conj:DCC_k_str}\n    There exist an integer $k \\ge 2$ and a constant $L \\ge 1$ such that, for every $n$ and every graph $H$ on at most $n$ vertices, $H$ admits a $k$-decomposition $(H_1, \\ldots, H_k)$ satisfying $p_c(H_i) \\le Lq(H)$ for every $i \\in [k]$.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Random & Probabilistic"
+}

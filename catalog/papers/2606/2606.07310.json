@@ -1,0 +1,28 @@
+{
+ "arxiv": "2606.07310",
+ "version": "v1",
+ "title": "On growth rates of infinite and finite sumsets",
+ "authors": [
+  "Felipe Hernández",
+  "Luke Hetzel"
+ ],
+ "date": "2026-06-05",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "We study growth rates of infinite and finite sumset patterns in sets of positive density. In the infinite setting, we show that no such rate exists, answering a question of Kra, Moreira, Ritcher, and Robertson. Namely, for any proposed growth rate $\\mathcal{H}: \\mathbb{N} \\to \\mathbb{N}$ tending to infinity, we construct a set $A$ of lower density $1$ such that whenever $B,C \\subseteq \\mathbb{N}$ are infinite and $B+C \\subseteq A$ we have the minimum of $|B\\cap [N]|$ and $|C \\cap [N]|$ is less than $\\mathcal{H}(N)$ for infinitely many $N$. In the finitary setting, we prove that for all $δ\\in (0,1)$, for all sufficiently large $N$, for all subsets $A$ of $\\{1,\\dots,N\\}$ of proportion $δ$, one can always find sumset patterns $B+C\\subseteq A$ with $|B|$ and $|C|$ of order $\\log N$, partially resolving a conjecture of Kra, Moreira, Richter, and Robertson. Moreover, we generalize our second result to the case of the $k$-fold sum $B_1 + B_2 + \\ldots + B_k \\subseteq A$.",
+ "problems": [
+  {
+   "id": "2606.07310-01",
+   "label": "finite-growth-rate-conj",
+   "attribution": null,
+   "statement": "Let $[N]=\\{1,\\dots,N\\}$. For $\\delta\\in(0,1)$ and $N\\in\\mathbb N$, let $\\phi_\\delta(N)$ be the largest integer $m$ such that every $A\\subseteq[N]$ with $|A|\\ge\\delta N$ contains a sumset $B+C=\\{b+c: b\\in B, c\\in C\\}\\subseteq A$ for some $B,C\\subseteq[N]$ with $\\min\\{|B|,|C|\\}\\ge m$.\n\nConjecture (Kra–Moreira–Richter–Robertson, Conjecture 4.10). For every $\\delta\\in(0,1)$:\n(i) $\\liminf_{N\\to\\infty}\\phi_\\delta(N)/\\log N>0$, and\n(ii) $\\limsup_{N\\to\\infty}\\phi_\\delta(N)/\\log N<\\infty$.\n\nStatus in the source: part (i) is proved in this paper (Hernández–Hetzel). Part (ii) remains open; the authors call it \"out of reach\". The best known upper bound they mention follows from Konyagin [Theorem 2]: for $\\delta\\in[0,1/2]$ and every $\\epsilon>0$, $\\phi_\\delta(N)=o(\\log N(\\log\\log N)^{10+\\epsilon})$. So the open content is (ii): $\\phi_\\delta(N)=O_\\delta(\\log N)$.",
+   "source_tex": "{Kra_Moreira_Richter_Robertson_problems}}]\\label{finite-growth-rate-conj}\n    Let $\\delta \\in (0,1).$ Then\n    \\begin{equation}\\label{conj-item-1}\n        0<\\liminf_{N \\to \\infty} \\frac{\\phi_{\\delta}(N)}{\\log(N)},\n    \\end{equation}\n    and\n    \\begin{equation}\\label{conj-item-2}\n      \\limsup_{N \\to \\infty} \\frac{\\phi_{\\delta}(N)}{\\log(N)} < \\infty.\n    \\end{equation}",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Additive Combinatorics"
+}

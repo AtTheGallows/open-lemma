@@ -1,0 +1,39 @@
+{
+ "arxiv": "2607.24370",
+ "version": "v1",
+ "title": "Multiplicative irreducibility of shifted multiplicative subgroups in the extremal case",
+ "authors": [
+  "Semin Yoo"
+ ],
+ "date": "2026-07-27",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "In a recent breakthrough, Kalmynin proved a conjecture of Sárközy on additive irreducibility of the set of quadratic residues in a prime field. More recently, Kim, Yip, and Yoo initiated the study of a multiplicative analogue of the conjecture for shifted multiplicative subgroups. Specifically, they showed that for an odd prime $p$, a proper multiplicative subgroup $G$ of $\\mathbb F_p^*$, and $λ\\in G$, there do not exist sets $A,B\\subseteq \\mathbb F_p^*$ with $|A|,|B|\\ge 2$ such that $AB=(G-λ)\\setminus\\{0\\}$. In this paper, when $λ\\in \\mathbb F_p^* \\setminus G$, we completely resolve this problem in the equality case from a Stepanov bound in a prime field.",
+ "problems": [
+  {
+   "id": "2607.24370-01",
+   "label": "conj:M_S",
+   "attribution": "Sárközy",
+   "statement": "Let $p$ be an odd prime, $\\mathbb F_p$ the field with $p$ elements, and $\\mathcal R_p=\\{x^2: x\\in\\mathbb F_p^*\\}$ the set of nonzero quadratic residues. For $A,B\\subseteq\\mathbb F_p$ let $AB=\\{ab: a\\in A, b\\in B\\}$. Conjecture (Sárközy): there is $p_0$ such that for every prime $p>p_0$ and every $\\lambda\\in\\mathbb F_p^*$ there are no sets $A,B\\subseteq\\mathbb F_p$ with $|A|,|B|\\ge 2$ and\n$$AB=(\\mathcal R_p-\\lambda)\\setminus\\{0\\},$$\nwhere $\\mathcal R_p-\\lambda=\\{r-\\lambda: r\\in\\mathcal R_p\\}$. (Since the right-hand side excludes $0$, necessarily $A,B\\subseteq\\mathbb F_p^*$.) Known: the case $\\lambda\\in\\mathcal R_p$ is proved by Kim–Yip–Yoo (for any proper subgroup $G$ in place of $\\mathcal R_p$); the remaining open case is $\\lambda$ a quadratic nonresidue. The paper only settles the equality case of the Stepanov bound $|A||B|\\le |G|+|B\\cap(-\\lambda A^{-1})|+|A|-1$ for $\\lambda\\notin G$. The threshold $p_0$ is unspecified, so the statement is asymptotic.",
+   "source_tex": "\\label{conj:M_S}\nLet $p$ be a large enough prime. Then for each $\\lambda\\in \\F_p^*$, the set $(\\mathcal{R}_p-\\lambda)\\setminus\\{0\\}$ has no nontrivial multiplicative decomposition, that is,  there are no two subsets $A,B$ of $\\F_p$ with $|A|,|B|\\geq 2$, such that \\[AB=(\\mathcal{R}_p-\\lambda)\\setminus\\{0\\}.\\]",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2607.24370-02",
+   "label": "conj:MS2",
+   "attribution": null,
+   "statement": "Notation: for a prime power $q$, $\\mathbb F_q^*=\\mathbb F_q\\setminus\\{0\\}$. For $A,B\\subseteq\\mathbb F_q$, $AB=\\{ab: a\\in A,\\ b\\in B\\}$. A set $S\\subseteq\\mathbb F_q$ has a *nontrivial multiplicative decomposition* if there exist $A,B\\subseteq\\mathbb F_q$ with $|A|,|B|\\ge 2$ and $AB=S$.\n\n**Conjecture (Kim–Yip–Yoo, Conj. 1.9 in KYY).** Fix an integer $d\\ge 2$. There is $q_0(d)$ such that for every prime power $q\\equiv 1\\pmod d$ with $q\\ge q_0(d)$ the following holds. Let $G$ be the unique multiplicative subgroup of $\\mathbb F_q^*$ of index $d$, i.e. $|G|=(q-1)/d$. Then for every $\\lambda\\in\\mathbb F_q^*$, the set $(G-\\lambda)\\setminus\\{0\\}$ has no nontrivial multiplicative decomposition: there are no $A,B\\subseteq\\mathbb F_q$ with $|A|,|B|\\ge 2$ and $AB=(G-\\lambda)\\setminus\\{0\\}$.\n\nRemarks. The case $d=2$, $q=p$ prime is Sárközy's multiplicative conjecture (the set $\\mathcal R_p$ of nonzero squares). Known: for $q=p$ prime and $\\lambda\\in G$, there is no decomposition with $A,B\\subseteq\\mathbb F_p^*$, for any proper subgroup $G$ (KYY26, Thm. 1.10). The present paper treats only the case $\\lambda\\notin G$ when equality holds in the Stepanov bound $|A||B|\\le |G|+|B\\cap(-\\lambda A^{-1})|+|A|-1$. The conjecture is asymptotic (\"sufficiently large $q$\"), and the bound $q_0(d)$ is not specified. Since $0\\notin (G-\\lambda)\\setminus\\{0\\}$, any decomposition must have $A,B\\subseteq\\mathbb F_q^*$.",
+   "source_tex": "{KYY}}]\\label{conj:MS2}\nLet $d \\geq 2$ be fixed. Let $q \\equiv 1 \\pmod d$ be a sufficiently large prime power. Let $G$ be the multiplicative subgroup of $\\F_q$ of index $d$. Then\nfor each $\\lambda\\in\\F_q^*$, the set $(G-\\lambda)\\setminus\\{0\\}$\nhas no nontrivial multiplicative decomposition.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Designs & Codes"
+}

@@ -1,0 +1,39 @@
+{
+ "arxiv": "2610.15145",
+ "version": "v1",
+ "title": "Nim heaps in the Game of Cycles: the parity conjecture fails on trees",
+ "authors": [
+  "Muchen Xu"
+ ],
+ "date": "2026-10-10",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "The Game of Cycles, invented by Francis Su, is a two-player game in which the players take turns drawing arrows on the edges of a plane graph, never creating a sink or a source. On a tree only the sink-source rule matters, and the player who makes the last move wins. Several authors conjectured that on a tree the second player wins exactly when the number of markable edges is even. We show that this parity conjecture is false, and we explain why. The explanation is a hidden game of Nim: a path segment that is blocked by an arrow at one end and free at the other behaves exactly like a nim heap whose size is its length. Combined with a calculus for cutting and gluing trees at vertices next to leaves, this shows that the conjecture fails as soon as a single tree has Grundy value at least 2. The smallest counterexamples have 15 vertices. Trees with Grundy values 2 and 4 first appear at 17 vertices, and every value up to 63 occurs, which answers a question of Fokkink and Zandee. We also refute a related conjecture of Zandee. We then look closely at spiders. The spiders S(2,3,z) violate the conjecture for every z >= 14. The Grundy values of S(1,2j,z) are given by an exact formula governed by binary carries. For 99 pairs (x,y), the value of S(x,y,z) is eventually the parity of z. On the positive side, the conjecture holds for all trees in which every thread has at most two edges, and this bound is sharp. Along the way we prove a twin-branch reduction, give an algorithm that is polynomial for spiders with a fixed number of legs, and collect the questions that we could not answer. The boldest asks whether every non-negative integer is the Grundy value of some tree.",
+ "problems": [
+  {
+   "id": "2610.15145-02",
+   "label": "conj:eventual",
+   "attribution": "Eventual parity for spiders",
+   "statement": "**Game of Cycles on a tree (normal play).** Let $T$ be a finite tree. Two players alternate. A move marks one currently unmarked edge with an orientation. A move is legal only if, afterwards, no vertex is a *sink* (all of its incident edges marked and pointing into it) or a *source* (all of its incident edges marked and pointing out of it). The player who makes the last legal move wins. An edge is *markable* if it can be marked legally in the initial position. $\\mathrm{m}(T)$ is the number of markable edges. $\\mathrm{g}(T)$ is the Sprague–Grundy value of the starting position. The *parity conjecture* (refuted in the paper) says that the second player wins, i.e. $\\mathrm{g}(T)=0$, if and only if $\\mathrm{m}(T)$ is even.\n\n**Spiders.** For positive integers $x,y,z$, $S(x,y,z)$ is the tree made of one centre vertex of degree 3 and three pendant paths (legs) of lengths $x,y,z$.\n\n**Convention caveat.** The excerpt does not fix two things: whether a leg length counts all of its edges, and how the sink/source rule treats leaves. Under the literal reading, a leaf whose edge is marked would always be a sink or a source, so leaf edges could never be marked and $\\mathrm{g}(S(1,1,1))=0$. The paper instead uses $\\mathrm{m}(S(x,y,z))=x+y+z$ and $\\mathrm{g}(S(1,1,1))=1$. So the intended convention must make all $x+y+z$ leg units markable: either leaves are exempt from the sink/source rule, or $x,y,z$ count markable edges. This must be checked against the source paper. The statement below uses the paper's convention, with $\\mathrm{m}(S(x,y,z))=x+y+z$.\n\n**Conjecture.** Let $1\\le x\\le y$ be integers with $(x,y)$ not of the form $(1,2j)$, $j\\ge1$. Then there exists $z_0=z_0(x,y)$ such that\n$$\\mathrm{g}(S(x,y,z)) = z \\bmod 2 \\quad \\text{for all } z\\ge z_0.$$\nConsequently, for all large $z$, $S(x,y,z)$ satisfies the parity conjecture when $x\\equiv y \\pmod 2$ and violates it when $x\\not\\equiv y\\pmod 2$.\n\nKnown (per the paper): the case $x=y$ holds for all $z$. The conjecture is proved for $(2,3)$, for 73 computed pairs, and for $(2,y)$ with $y\\le 40$; the abstract says 99 pairs in total. For $(1,2j)$ the values are periodic in $z$ but are not eventually the parity of $z$.",
+   "source_tex": "\\label{conj:eventual}\nLet $1\\le x\\le y$ with $(x,y)$ not of the form $(1,2j)$. Then $\\gv(\\Sp(x,y,z))=z\\bmod2$ for all sufficiently large $z$. Consequently, for all sufficiently large $z$ the spider $\\Sp(x,y,z)$ satisfies the parity conjecture if $x\\equiv y\\pmod2$ and violates it if $x\\not\\equiv y\\pmod 2$.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2610.15145-03",
+   "label": "conj:unbounded",
+   "attribution": "Unbounded Grundy values",
+   "statement": "**Game of Arrows on a tree** (the Game of Cycles of F. Su restricted to trees, where the cycle-completion rule cannot apply). Let $T$ be a finite tree (simple, connected, acyclic). A position is an assignment to each edge of either \"unmarked\" or one of its two orientations. Initially every edge is unmarked. Two players alternate; a move consists of choosing an unmarked edge and orienting it, subject to the **sink–source rule**: after the move, no vertex may be a *sink* (all incident edges marked and all pointing into it) or a *source* (all incident edges marked and all pointing out of it). In particular, a pendant edge can never be marked, because its leaf would immediately become a sink or a source. Normal play: a player with no legal move loses, i.e. the player who makes the last move wins. Every play is finite, so by Sprague–Grundy theory every position has a Grundy value $\\gv = \\mex$ of the Grundy values of its options. Let $\\gv(T)$ be the Grundy value of the initial (all-unmarked) position of $T$, and let $\\mathcal G = \\{\\gv(T) : T \\text{ a finite tree}\\}\\subseteq \\mathbb N=\\{0,1,2,\\dots\\}$.\n\n**Conjecture.** $\\mathcal G$ is unbounded. More strongly, $\\mathcal G = \\mathbb N$: every non-negative integer is the Grundy value of some tree.\n\nKnown facts from the source: $\\mathcal G$ is closed under nim-sum (XOR), so it is an $\\mathbb F_2$-subspace. Hence $\\mathcal G=\\mathbb N$ if and only if for every $r\\ge 0$ some tree has Grundy value in $[2^r,2^{r+1})$. This is proved for $r\\le 5$, i.e. every value $\\le 63$ occurs. Computationally, a value of $62$ is reached, but no value $\\ge 64$ is reported.\n\nInterpretation note: the sink/source condition is read in the standard Game of Cycles sense (it applies only once every edge at the vertex is marked). The paper's \"markable edges\" $\\m$ are the non-pendant edges.",
+   "source_tex": "\\label{conj:unbounded}\nThe Grundy values of the Game of Arrows on trees are unbounded. In fact $\\G=\\NN$: every non-negative integer is the Grundy value of some tree.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Games on Graphs"
+}

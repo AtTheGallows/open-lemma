@@ -1,0 +1,29 @@
+{
+ "arxiv": "2605.01760",
+ "version": "v1",
+ "title": "Two-place Laplacian matching root integral variations are impossible",
+ "authors": [
+  "Sebastian M. Cioabă",
+  "Lele Liu",
+  "Yi Wang"
+ ],
+ "date": "2026-05-03",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "Wang, Cui, and Cioabă introduced the Laplacian matching root integral variation of a graph and proved that it cannot occur in one place. They also showed that the two-place variation is impossible for connected graphs satisfying $g(G)/c(G)>7/6$, where $g(G)$ is the girth and $c(G)$ is the dimension of the cycle space, and conjectured that no connected graph admits such a two-place variation. In this paper, we confirm this conjecture. The proof combines a structural relation obtained in their paper with two new power-sum identities for Laplacian matching roots.",
+ "problems": [
+  {
+   "id": "2605.01760-02",
+   "label": null,
+   "attribution": null,
+   "statement": "All graphs are finite and simple. For a graph $G$ on $n$ vertices with degrees $d(v)$, the Laplacian matching polynomial (Mohammadian) is\n$$\\mathscr{LM}(G,x)=\\sum_{M}(-1)^{|M|}\\prod_{v\\notin V(M)}(x-d(v)),$$\nwhere the sum runs over all matchings $M$ of $G$ (including the empty one) and $V(M)$ is the set of vertices covered by $M$. This polynomial is monic of degree $n$. All its roots are real and nonnegative; they are the Laplacian matching roots $\\lambda_1(G),\\dots,\\lambda_n(G)$, counted with multiplicity, and they sum to $2|E(G)|$.\n\nLet $G$ be connected. Let $F\\subseteq E(\\overline G)$ be a nonempty set of non-edges, and let $H=G+F$ be the graph on the same vertex set with edge set $E(G)\\cup F$. We say that multi-edge Laplacian matching root integral variation occurs for $G$ (with respect to $F$) if there are integers $t_1,\\dots,t_n\\ge 0$ with $t_1+\\cdots+t_n=2|F|$ such that, as multisets,\n$$\\{\\lambda_1(H),\\dots,\\lambda_n(H)\\}=\\{\\lambda_1(G)+t_1,\\dots,\\lambda_n(G)+t_n\\}.$$\nIn this condition the roots of $G$ may be matched to the roots of $H$ in any order.\n\nConjecture: for every connected graph $G$ and every nonempty $F\\subseteq E(\\overline G)$, multi-edge Laplacian matching root integral variation does not occur.\n\nThe case $|F|=1$ (patterns $(2,0)$ and $(1,1)$) is proved in the paper. The authors report a computer verification for $n\\le 9$.",
+   "source_tex": "Let $G$ be a connected graph. Then multi-edge Laplacian matching root integral variation does not occur for $G$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Spectral Graph Theory"
+}

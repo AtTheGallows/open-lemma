@@ -1,0 +1,41 @@
+{
+ "arxiv": "2609.34382",
+ "version": "v1",
+ "title": "Splitting the Matroid Determinant",
+ "authors": [
+  "Clara Briand",
+  "Leonie Kayser",
+  "Julian Weigert"
+ ],
+ "date": "2026-09-28",
+ "category": "math.AC",
+ "area": "Algebra",
+ "abstract": "The principal matroid determinant $E_L$ of a linear space $L \\subseteq \\mathbb{P}^n$ has been introduced in recent work by Matsubara-Heo and Telen. In this paper, we give the complete factorization of this polynomial into its irreducible components, proving a conjecture of the aforementioned authors. Our methods rely on bounding local multiplicities and an étale-local description of the strata of reciprocal linear spaces developed by Elias, Proudfoot and Wakefield. We also discuss analogous questions for other coordinate-wise powers of linear spaces.",
+ "problems": [
+  {
+   "id": "2609.34382-01",
+   "label": null,
+   "attribution": null,
+   "statement": "Let $\\mathbb{K}$ be an algebraically closed field of characteristic 0 (e.g. $\\mathbb{C}$). Let $L\\subseteq\\mathbb{P}^n$ be a linear subspace of projective dimension $d$, and let $M$ be its matroid on the ground set $E=\\{0,\\dots,n\\}$ (rank $d+1$; a set of coordinates is independent iff the corresponding coordinate functions are linearly independent on $L$). For a flat $F$ write $L_F$ for the projection of $L$ to the coordinates in $F$; $M|_F$ is the restriction and $M/F$ the contraction. A flat $F$ is *connected* if $M|_F$ is a connected matroid.\n\nThe reciprocal linear space is $L^{-1}=\\overline{\\{(x_0^{-1}:\\dots:x_n^{-1}) : x\\in L\\cap(\\mathbb{K}^*)^{n+1}\\}}\\subseteq\\mathbb{P}^n$, an irreducible variety of dimension $d$. Let $\\mathrm{Ch}(L^{-1})$ be its Chow form, i.e. the polynomial in Plücker coordinates of $(n-d-1)$-dimensional linear subspaces $\\Lambda\\subseteq\\mathbb{P}^n$ vanishing exactly when $\\Lambda\\cap L^{-1}\\neq\\emptyset$. The (reciprocal) matroid determinant $E_{L,-1}(z)\\in\\mathbb{K}[z_0,\\dots,z_n]$ is obtained (Definition matroid_det in the paper, following Matsubara-Heo–Telen) by pulling back $\\mathrm{Ch}(L^{-1})$ along the map $z\\mapsto\\Lambda_z:=\\{x\\in\\mathbb{P}^n: (x_0z_0,\\dots,x_nz_n)\\in L^{\\perp}\\}$, where $L^\\perp$ is the orthogonal complement w.r.t. the standard bilinear form. (The precise maps $r,i$ of the definition are not reproduced in the excerpt; this is the description consistent with the proof given.) The paper proves (Lemma k=-1) that\n$$E_{L,-1}(z)=\\prod_{F\\ \\text{connected flat of }M}\\Big(\\sum_{i\\in F}z_i\\Big)^{m_{F,-1}}$$\nfor some integers $m_{F,-1}\\ge 0$ (up to a nonzero scalar), and that $E_{L,-1}$ depends only on the labeled matroid $M$.\n\n**Conjecture.** For every connected flat $F$ of $M$,\n$$m_{F,-1}=\\mu^+(M/F)\\,\\beta(M|_F),$$\nwhere $\\mu^+(N)=|\\mu_{\\mathcal{L}(N)}(\\hat 0,\\hat 1)|$ is the unsigned Möbius invariant of the lattice of flats of $N$ (with $\\mu^+=1$ for the empty matroid, and $\\mu^+(N)=0$ if $N$ has a loop), and $\\beta$ is Crapo's beta invariant, $\\beta(N)=(-1)^{r(N)}\\sum_{A\\subseteq E(N)}(-1)^{|A|}r(A)$.\n\nAmbiguity note: the exact definition of $E_{L,-1}$ ($i^*r^*\\mathrm{Ch}(L^{-1})$) and conventions for loops/coloops and for $F=\\emptyset$ or $F=E$ are not given in the excerpt; the reconstruction above is inferred from the proof of the lemma.",
+   "source_tex": "The multiplicities in \\Cref{lem: k=-1} satisfy\n\\[\nm_{F,-1}=\\mu^+(M/F)\\beta(M|_F)\n\\]\nfor every connected flat $F$ of $M$.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2609.34382-02",
+   "label": "conj: positivek",
+   "attribution": null,
+   "statement": "Let $\\mathbb{K}$ be an algebraically closed field of characteristic 0 (e.g. $\\mathbb{C}$). Let $L\\subseteq\\mathbb{P}^n$ be a linear subspace of projective dimension $d$, the row span of a full-rank $(d+1)\\times(n+1)$ matrix $A$, and let $M=M(L)$ be its matroid on $[n+1]$, i.e. the column matroid of $A$. Assume $M$ is connected, which in particular makes it loopless. For $k\\in\\mathbb{Z}_{\\ge1}$, let $L^{k}=\\overline{\\{(x_0^k:\\dots:x_n^k): x\\in L\\}}\\subseteq\\mathbb{P}^n$ be the coordinatewise (Hadamard) $k$-th power of $L$. It is an irreducible variety of dimension $d$.\n\nLet $\\mathrm{Ch}(L^k)$ be the Chow form of $L^k$. It is a polynomial in a $(d+1)\\times(n+1)$ matrix $U$ of indeterminates and vanishes exactly when the linear space $\\{Ux=0\\}$ meets $L^k$. The paper's Definition (def:matroid_det) is not reproduced in the excerpt. It sets $E_{L,k}:=i^*r^*\\mathrm{Ch}(L^k)$, and the $k=1$ example ($E_{L,1}(z)=\\det(A\\,\\mathrm{diag}(z)A^{T})$, $\\mathrm{Res}(L)(u)=\\det(UA^T)$) suggests that $E_{L,k}(z)=\\mathrm{Ch}(L^k)(A\\,\\mathrm{diag}(z))$. Under this reading, $E_{L,k}$ is a polynomial in $z=(z_0,\\dots,z_n)$ that vanishes iff there exists $x\\in L^k$ with $z\\star x\\in L^{\\perp}$, where $\\star$ is the coordinatewise product. This identification is an inference from the example and should be checked against the paper. The paper proves (Lemma) that $\\deg E_{L,k}=(d+1)k^{\\,d-c(M)+1}$, where $c(M)$ is the number of connected components.\n\nLet $\\Delta(L^{k+1})$ be the defining polynomial of the projectively dual hypersurface $(L^{k+1})^\\vee\\subseteq(\\mathbb{P}^n)^*$. The paper notes that the zero locus of $E_{L,k}$ contains $(L^{k+1})^\\vee$.\n\n**Conjecture.** For every $k\\ge1$ and every such $L$ with connected matroid, $E_{L,k}=\\Delta(L^{k+1})$ up to a nonzero scalar. In particular $E_{L,k}$ is irreducible, $(L^{k+1})^\\vee$ is a hypersurface, and $\\deg (L^{k+1})^\\vee=(d+1)k^{d}$.\n\nThe source writes \"$L\\subseteq\\mathbb{P}^d$ of dimension $d$\", which is evidently a typo for $L\\subseteq\\mathbb{P}^n$. The case $k=1$ is proved in the paper via Cauchy–Binet and the irreducibility of the basis generating polynomial of a connected matroid.",
+   "source_tex": "\\label{conj: positivek}\n    Let $k\\geq 1$ and let $L\\subseteq \\PP^d$ be of dimension $d$ and such that its matroid $M$ is connected, then $E_{L,k}=\\Delta(L^{k+1})$. In particular $\\deg(L^{k+1})^\\vee=(d+1)k^d$.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Commutative Algebra"
+}

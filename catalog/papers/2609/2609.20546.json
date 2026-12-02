@@ -1,0 +1,51 @@
+{
+ "arxiv": "2609.20546",
+ "version": "v2",
+ "title": "Fractional expectation thresholds and the \"second\" Kahn-Kalai conjecture",
+ "authors": [
+  "Tuan Tran"
+ ],
+ "date": "2026-09-17",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "We show that the uniform probability measure on copies of a nonempty graph $H$ in $K_n$ is $Cq_H\\log(2e(H))$-spread, where $q_H$ is its graphic expectation threshold. Consequently, the fractional expectation threshold of $H$ is at most $Cq_H\\log(2e(H))$. We remove the logarithmic factor for trees and for graphs whose average degree is at least the logarithm of their maximum degree. This proves the ``second'' Kahn-Kalai conjecture for these two classes, which encompass most of the standard families studied in random graph containment problems.",
+ "problems": [
+  {
+   "id": "2609.20546-01",
+   "label": null,
+   "attribution": "Kahn and Kalai",
+   "statement": "Setup: for $n\\ge 1$ let $K_n$ be the complete graph on $[n]$ and $G_{n,p}$ the Erdős–Rényi random graph (each edge independently with probability $p$). Let $H$ be a simple graph with at least one edge and at most $n$ vertices, with isolated vertices ignored. Let $\\mathcal F_H$ be the increasing family of (edge sets of) graphs on $[n]$ that contain a copy of $H$ as a not-necessarily-induced subgraph. Define $p_c(H)=\\inf\\{p:\\Pr(G_{n,p}\\in\\mathcal F_H)\\ge 1/2\\}$. For graphs $I,G$ let $\\mathrm{Inj}(I,G)$ be the number of injective edge-preserving maps $V(I)\\to V(G)$, $\\mathrm{Aut}(I)=\\mathrm{Inj}(I,I)$, and $N_I(G)=\\mathrm{Inj}(I,G)/\\mathrm{Aut}(I)$. Then $\\mathbb E_p N_I(G_{n,p})=N_I(K_n)p^{e(I)}$. The graphic expectation threshold is\n$$p_{\\mathbb E}(H)=\\inf\\{p:\\ N_I(K_n)p^{e(I)}\\ge 1/2\\ \\text{for every subgraph } I\\subseteq H \\text{ with } e(I)\\ge1\\}.$$\nConjecture (the \"second\" Kahn–Kalai conjecture): there is an absolute constant $C$ such that for all $n$ and every $H\\subseteq K_n$ with $e(H)\\ge 1$,\n$$p_c(H)\\le C\\,p_{\\mathbb E}(H)\\,\\log(2e(H)).$$",
+   "source_tex": "There is an absolute constant $C$ such that every nonempty $H\\subseteq K_n$\nsatisfies\n\\[\n\\pc(H)\\le C\\pe(H)\\log(2e(H)).\n\\]",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2609.20546-02",
+   "label": null,
+   "attribution": "Dubroff, Kahn, and Park",
+   "statement": "All graphs are finite and simple. Fix $n$ and let $H\\subseteq K_n$ be a subgraph with at least one edge. A *copy* of a graph $I$ in $K_n$ is a subgraph of $K_n$ isomorphic to $I$. Copies are identified by their edge sets, so isolated vertices play no role. Let $N_I(K_n)$ be the number of copies of $I$ in $K_n$, i.e. $N_I(K_n)=(n)_{v(I)}/|\\mathrm{Aut}(I)|$ when $I$ has no isolated vertices. Define\n$$q_H:=\\max_{\\varnothing\\neq I\\subseteq H} N_I(K_n)^{-1/e(I)},$$\nwhere the maximum is over all subgraphs $I$ of $H$ with $e(I)\\ge1$. Let $\\nu_H$ be the uniform probability measure on the set of copies of $H$ in $K_n$. For $a>0$, a probability measure $\\mu$ on subgraphs of $K_n$ is *$a$-spread* if $\\mu(\\{S: A\\subseteq E(S)\\})\\le a^{|A|}$ for every nonempty $A\\subseteq E(K_n)$. Equivalently, for $\\nu_H$: let $J$ be the graph spanned by $A$. Then $\\nu_H(A\\subseteq E(S))=\\mathrm{Inj}(J,H)/(n)_{v(J)}$, where $\\mathrm{Inj}(J,H)$ is the number of injective homomorphisms $J\\to H$.\n\n**Conjecture (Dubroff–Kahn–Park).** There is an absolute constant $C$ such that for every $n$ and every nonempty $H\\subseteq K_n$, the measure $\\nu_H$ is $Cq_H$-spread. In other words, for every graph $J$ without isolated vertices and with $e(J)\\ge1$,\n$$\\frac{\\mathrm{Inj}(J,H)}{(n)_{v(J)}}\\le (Cq_H)^{e(J)}.$$\n\nThis implies the \"second\" Kahn–Kalai conjecture $p_c(H)\\le C\\,p_{\\mathbb E}(H)\\log(2e(H))$. Known results: DKP proved it with an extra factor $\\log^2 n$. This paper (Tran) proves it with a factor $\\log(2e(H))$, and without any loss for trees and for graphs with average degree $\\ge\\log(\\text{max degree})$.",
+   "source_tex": "There is an absolute constant $C$ such that $\\nu_H$ is $Cq_H$-spread for every\nnonempty $H\\subseteq K_n$.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2609.20546-03",
+   "label": null,
+   "attribution": null,
+   "statement": "Let $X$ be a finite set. For $p\\in[0,1]$, $X_p$ is the $p$-random subset of $X$ (each element is included independently with probability $p$), and $\\mu_p$ is its law on $2^X$. For laws $P,Q$ on $2^X$ and $\\delta\\in[0,1]$, write $P\\preceq_\\delta Q$ if there is a coupling $(Y,W)$ with $Y\\sim P$, $W\\sim Q$ and $\\mathbb P(Y\\subseteq W)\\ge 1-\\delta$. A random subset $B\\subseteq X$ is called $a$-spread ($a>0$) if $\\mathbb P(S\\subseteq B)\\le a^{|S|}$ for every $S\\subseteq X$. (This is the standard definition in this literature; the excerpt does not restate it.)\n\nConjecture. There is an absolute constant $C$ such that the following holds for every finite $X$, every $a>0$, every real $r\\ge 1$ and every $p\\in[0,1]$. Suppose $B$ is an $a$-spread random subset of $X$ with $|B|\\le r$ almost surely, and $X_p$ is independent of $B$. If $p\\ge C a\\log(2r)$, then\n$$\\mathcal L(B\\cup X_p)\\ \\preceq_{1/4}\\ \\mu_{\\min\\{1,\\,p+Ca\\}}.$$\n\nThe paper notes that, up to changing $C$, this is equivalent to: for every $0<\\delta<1$, $\\mathcal L(B\\cup X_p)\\preceq_\\delta\\mu_{\\min\\{1,p+Ca\\}}$ whenever $p\\ge Ca\\log(2r/\\delta)$.",
+   "source_tex": "\\label[conjecture]{conj:reserve-coupling}\nThere is an absolute constant $C$ such that, whenever $B$\nis an $a$-spread random subset of $X$, $|B|\\le r$ almost\nsurely with $r\\ge1$, and $X_p$ is independent of $B$,\n\\[\n\\cL(B\\cup X_p)\\preceq_{1/4}\\mu_{\\min\\{1,p+Ca\\}}\n\\qquad\\text{if }p\\geq Ca\\log(2r).\n\\]",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Random & Probabilistic"
+}

@@ -1,0 +1,41 @@
+{
+ "arxiv": "2611.11389",
+ "version": "v1",
+ "title": "Smooth approximations to character sums and zeta sums",
+ "authors": [
+  "Zikang Dong",
+  "Shengbo Zhao",
+  "Guang-Liang Zhou"
+ ],
+ "date": "2026-11-08",
+ "category": "math.NT",
+ "area": "Number Theory",
+ "abstract": "We study smooth approximations to Dirichlet character sums and zeta sums. The uniform upper-bound consequence of the Granville--Soundararajan conjecture, when imposed on all nonprincipal characters including imprimitive ones, implies the Riemann hypothesis for every primitive nonprincipal Dirichlet \\(L\\)-function. The proof uses characters induced to moduli divisible by all small primes. In the other direction, assuming the Riemann hypothesis for \\(L(s,χ)\\), we establish the conjectured approximation uniformly for \\(q^a\\le x\\le q\\), where \\(0<a\\le1\\) is fixed, with \\(y=(\\log q+(\\log x)^2)(\\log\\log q)^C\\) for every fixed \\(C>6\\). In this range both the character sum and its smooth restriction, and hence their difference, are exponentially small relative to the number of \\(y\\)-smooth integers coprime to \\(q\\). We establish the corresponding approximation for \\(\\sum_{n\\le x}n^{-it}\\) under the Riemann hypothesis for the zeta function, uniformly for \\(T^a\\le x\\le T\\) and \\(2T\\le t\\le5T\\). We also show that the full zeta-sum smooth-approximation conjecture implies the Lindelöf hypothesis.",
+ "problems": [
+  {
+   "id": "2611.11389-01",
+   "label": "conj:GS",
+   "attribution": "Granville–Soundararajan",
+   "statement": "Notation. For a Dirichlet character $\\chi \\bmod q$ and real $x\\ge1$, let $S(x,\\chi)=\\sum_{n\\le x}\\chi(n)$. Let $P^+(n)$ be the largest prime factor of $n$, with $P^+(1)=1$. For $y\\ge1$, let $\\Psi(x,y;\\chi)=\\sum_{n\\le x,\\,P^+(n)\\le y}\\chi(n)$. Write $\\chi_0$ for the principal character mod $q$, so $\\Psi(x,y;\\chi_0)=\\#\\{n\\le x: P^+(n)\\le y,\\ (n,q)=1\\}$. Logarithms are natural and $\\log_2 q=\\log\\log q$.\n\nConjecture (Granville–Soundararajan, Conjecture 1 of \"Large character sums\"). There is a constant $A>0$ such that, uniformly over every modulus $q$, every nonprincipal character $\\chi \\bmod q$ (primitive or imprimitive, with no primitivity assumption) and every $1\\le x\\le q$,\n$$S(x,\\chi)=\\Psi\\bigl(x,Y_A(x,q);\\chi\\bigr)+o\\bigl(\\Psi(x,Y_A(x,q);\\chi_0)\\bigr)\\qquad (q\\to\\infty),$$\nwhere $Y_A(x,q)=\\bigl(\\log q+(\\log x)^2\\bigr)(\\log_2 q)^A$. Here the $o(\\cdot)$ term is uniform in $\\chi$ and $x$. More precisely: there is a function $\\varepsilon(q)\\to0$ such that $|S(x,\\chi)-\\Psi(x,Y_A;\\chi)|\\le\\varepsilon(q)\\,\\Psi(x,Y_A;\\chi_0)$ for all such $\\chi$ and $x$.",
+   "source_tex": "\\label{conj:GS}\nThere is a constant \\(A>0\\) such that, uniformly for every nonprincipal\ncharacter \\(\\chi\\bmod q\\) and every \\(1\\le x\\le q\\),\n\\begin{equation}\\label{eq:GSconj}\n S(x,\\chi)=\\Psi(x,Y_A(x,q);\\chi)\n       +o\\bigl(\\Psi(x,Y_A(x,q);\\chiz)\\bigr)\n \\qquad(q\\to\\infty),\n\\end{equation}\nwhere\n\\begin{equation}\\label{eq:Y}\n Y_A(x,q)=\\bigl(\\log q+(\\log x)^2\\bigr)(\\log_2 q)^A.\n\\end{equation}",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2611.11389-02",
+   "label": "conj:zeta",
+   "attribution": "Yang, Conjecture 1",
+   "statement": "For real $t$ and $x\\ge1$, let $S(x,t)=\\sum_{n\\le x} n^{-it}$ and $\\Psi(x,y;t)=\\sum_{n\\le x,\\ P^+(n)\\le y} n^{-it}$, where $P^+(n)$ is the largest prime factor of $n$ (with $P^+(1)=1$). Let $\\Psi(x,y)=\\#\\{n\\le x: P^+(n)\\le y\\}$ be the number of $y$-smooth integers up to $x$. For $A>0$, define the cutoff $Y_A(x,T)$. The excerpt does not give its definition; by analogy with the Granville–Soundararajan conjecture and the paper's choice $Y_C$, it is presumably $Y_A(x,T)=(\\log T+(\\log x)^2)(\\log\\log T)^A$. This reading is an assumption and must be checked against the paper.\n\nConjecture (Yang, Conjecture 1): there is a constant $A>0$ such that, uniformly for $1\\le x\\le T$ and $2T\\le t\\le 5T$,\n$$S(x,t)=\\Psi\\bigl(x,Y_A(x,T);t\\bigr)+o\\bigl(\\Psi(x,Y_A(x,T))\\bigr)\\qquad (T\\to\\infty).$$\n\nThe paper shows that this conjecture implies the Lindelöf hypothesis. It also proves the conjecture under RH, but only in the range $T^a\\le x\\le T$ for fixed $a>0$ and with exponent $C>6$.",
+   "source_tex": "\\label{conj:zeta}\nThere is a constant \\(A>0\\) such that, uniformly for\n\\[\n 1\\le x\\le T,\\qquad 2T\\le t\\le5T,\n\\]\nwe have\n\\[\n S(x,t)=\\Psi(x,Y_A(x,T);t)\n            +o\\bigl(\\Psi(x,Y_A(x,T))\\bigr)\n \\qquad(T\\to\\infty).\n\\]",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Analytic Number Theory"
+}

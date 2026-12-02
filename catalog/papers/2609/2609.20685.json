@@ -1,0 +1,40 @@
+{
+ "arxiv": "2609.20685",
+ "version": "v1",
+ "title": "Phase transitions in non-Hermitian spherical integrals",
+ "authors": [
+  "Pierre Bousseyroux",
+  "Marc Potters"
+ ],
+ "date": "2026-09-17",
+ "category": "math-ph",
+ "area": "Mathematical Physics",
+ "abstract": "We study the large-$N$ asymptotics of a constrained spherical integral for non-Hermitian random matrices, in which the norms and mutual scalar product of two vectors are fixed. In the delocalized regime, the asymptotics are governed by the non-Hermitian transforms $\\mathcal R_1$ and $\\mathcal R_2$. At saddle-point level, the constrained integral exhibits a transition to a localized regime controlled by the largest singular value of a shifted matrix and by the overlap of its associated left and right singular vectors. Motivated by the Hermitian spherical-integral mechanism and by the Coulomb-gas picture, we formulate conjectures for one-eigenvalue large deviations and boundary fluctuations. Throughout, our analysis is carried out in the spirit of mathematical physics.",
+ "problems": [
+  {
+   "id": "2609.20685-01",
+   "label": "thm:ld",
+   "attribution": "One-eigenvalue large deviations",
+   "statement": "Let $\\mathbf M_N$ be an $N\\times N$ complex random matrix with law\n$$\\mathrm d\\mathbb P_N(\\mathbf M)\\propto \\exp\\{-N\\,\\mathrm{Tr}\\,W(\\mathbf M,\\mathbf M^*)\\}\\,\\mathrm d\\mathbf M,$$\nwhere $W$ is a self-adjoint noncommutative polynomial in two variables and the normalizing integral converges (Lebesgue measure on $\\mathbb C^{N\\times N}$). Assume the empirical spectral distribution of $\\mathbf M_N$ converges to a deterministic probability measure $\\mu$ on $\\mathbb C$ whose support $S$ is connected. Let $U_\\mu$ be the logarithmic (electrostatic) potential of $\\mu$ as in the paper's eq. (log_potential_intro) — not reproduced in the excerpt; presumably $U_\\mu(z)=\\int\\log|z-w|\\,\\mathrm d\\mu(w)$ (up to a factor/sign convention that is not fixed by the excerpt).\nLet $\\Psi(z)$ denote the one-eigenvalue large-deviation rate function: for $z\\notin S$, $\\mathbb P(\\mathbf M_N\\text{ has an eigenvalue near }z)\\approx e^{-N\\Psi(z)}$ (the precise normalization, e.g. $N$ vs $2N$, and the precise meaning of \"near\" are not fixed in the excerpt).\nAssume that the \"bulk branch\" of the potential, regarded as a function $V(z,\\bar z)$ of independent variables $z,\\bar z$, admits an analytic continuation $V_{\\mathrm{bulk}}$ from $S$ to the exterior region under consideration, characterized by $V_{\\mathrm{bulk}}(z,\\bar z)=U_\\mu(z)$ for $z\\in S$ (it is not assumed to come from a Coulomb-gas confining potential). Conjecture: wherever this continuation is defined, for $z\\notin S$,\n$$\\Psi(z)=V_{\\mathrm{bulk}}(z,\\bar z)-U_\\mu(z).$$\n(For a 2D Coulomb gas with potential $Q$ and equilibrium relation $Q-U_\\mu=\\ell_Q$ on $S$ this reduces to the classical $\\Psi=Q-U_\\mu-\\ell_Q$.)\nAmbiguities: the excerpt does not define $U_\\mu$'s sign convention, the normalization of $\\Psi$, what \"generic\" means, nor uniqueness of the analytic continuation (real-analytic continuation off a 2D set $S$ via $V_{\\mathrm{bulk}}=U_\\mu$ on $S$ is only meaningful if $U_\\mu$ is real-analytic in the interior of $S$, then continued across $\\partial S$).",
+   "source_tex": "\\label{thm:ld}\nLet $\\mathbf M_N$ be an ensemble of the form\n\\eqref{eq:nonhermitian_test_class}. Suppose that its\nlimiting spectral support $S$ is connected and that the bulk branch of the\nelectrostatic potential, viewed as a function of the independent variables\n$z$ and $z^*=\\bar z$, admits an analytic continuation\n$V_{\\mathrm{bulk}}$ to the exterior domain under consideration, defined by\n\\begin{equation}\n    V_{\\mathrm{bulk}}(z,\\bar z)=U_\\mu(z),\n    \\qquad z\\in S,\n    \\label{eq:bulk_equilibrium_relation}\n\\end{equation}\nwith $U_\\mu$ as in \\eqref{eq:log_potential_intro}. Here $V_{\\mathrm{bulk}}$\nis defined by this continuation; it is not a confining potential from a\nCoulomb-gas density. Then, wherever this continuation is defined, for\n$z\\notin S$,\n\\begin{equation}\n    \\Psi(z)\n    =\n    V_{\\mathrm{bulk}}(z,\\bar z)-U_\\mu(z).\n    \\label{eq:ld_theorem_formula}\n\\end{equation}\nThus $\\Psi$ is the difference between the analytic continuation of the\nbulk branch and the electrostatic potential on its true exterior branch.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2609.20685-02",
+   "label": "thm:maximal_distance",
+   "attribution": "Maximal distance from the support",
+   "statement": "Let $\\mathbf M_N$ be an $N\\times N$ random matrix from the class of non-Hermitian ensembles labeled (nonhermitian\\_test\\_class) in the source. AMBIGUITY: the defining equation of this class is not reproduced in the provided excerpt. From context it is presumably a class of unitarily (or bi-unitarily) invariant non-Hermitian ensembles, e.g. of the form $\\mathbf M_N=\\mathbf U\\Sigma\\mathbf V$ with Haar unitaries, or with density $\\propto e^{-N\\operatorname{Tr}V(\\mathbf M\\mathbf M^*)}$, normalized so that the empirical spectral distribution converges to a deterministic probability measure $\\mu$ on $\\mathbb C$. Assume the following. The support $S=\\operatorname{supp}\\mu$ is connected and has a regular (e.g. smooth) boundary. $\\mu$ has a density $\\rho_\\mu$ that is continuous on $S$ and strictly positive on $\\partial S$. Let $\\lambda_1,\\dots,\\lambda_N$ be the eigenvalues of $\\mathbf M_N$ and set $D_N=\\max_{1\\le j\\le N}\\operatorname{dist}(\\lambda_j,S)$.\n\nConjecture: as $N\\to\\infty$,\n$$D_N\\sim\\sqrt{\\frac{\\log N}{4\\pi N\\rho_*}},\\qquad \\rho_*:=\\min_{z\\in\\partial S}\\rho_\\mu(z).$$\nThe mode of convergence (in probability or almost surely) is not specified in the source. Sanity check: for complex Ginibre ($\\rho=1/\\pi$ on the unit disk) the formula gives $D_N\\sim\\sqrt{\\log N/(4N)}$, which agrees with Rider's theorem on the spectral radius. When $S$ is an annulus, eigenvalues inside the hole also count.",
+   "source_tex": "\\label{thm:maximal_distance}\nLet $\\mathbf M_N$ be an ensemble of the form\n\\eqref{eq:nonhermitian_test_class}. Suppose that its connected limiting support\n$S\\subset\\C$ has a regular boundary, and that the limiting spectral density\n$\\rho_\\mu$ is continuous and stays\npositive on $\\partial S$. Write\n$\\lambda_1,\\ldots,\\lambda_N$ for its\neigenvalues and set\n\\begin{equation}\n    D_N\n    =\n    \\max_{1\\leq j\\leq N}\n    \\operatorname{dist}(\\lambda_j,S).\n    \\label{eq:maximal_distance_definition}\n\\end{equation}\nThen\n\\begin{equation}\n    D_N\n    \\underset{N\\to+\\infty}{\\sim}\n    \\sqrt{\n        \\frac{\\log N}\n        {4\\pi N\\rho_*}\n    },\n    \\qquad\n    \\rho_*\n    :=\n    \\min_{z\\in\\partial S}\\rho_\\mu(z).\n    \\label{eq:maximal_distance_final}\n\\end{equation}",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Mathematical Physics"
+}

@@ -1,0 +1,27 @@
+{
+ "arxiv": "2609.17561",
+ "version": "v1",
+ "title": "A closed form for the block-statistic generating function of the $2\\times n$ rectangle: the two-row case of Kahane's conjecture",
+ "authors": [
+  "Patrick White"
+ ],
+ "date": "2026-07-22",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "Kahane (arXiv:2607.11225) proves that for a fence poset $P$ of size $n$, $n!\\,Ω(P;t)=\\sum_{σ\\in S_n} t^{\\mathrm{bl}(σ)}$, with $\\mathrm{bl}(σ)$ a canonical block count, and conjectures (Conjecture 4.4) that the identity extends to the cell poset of any skew shape, with $\\mathrm{bl}$ replaced by a constructively-defined extension $\\widetilde{\\mathrm{bl}}$. We prove the conjecture for every $2\\times n$ rectangle -- the first genuinely two-dimensional case, where blocks are no longer path-intervals and the statistic is a correlated function of both rows. We introduce a two-parameter growth-state generating function $W_n(α,β;t)$ refining $\\sum_σt^{\\widetilde{\\mathrm{bl}}(σ)}$ by the rank $α$ of the bottom-row minimum and the rank $β$ of the rightmost top cell's block-root, and prove the closed form $W_n(α,β;t)=(α-1)!\\,B(n,β-2)\\,S_n(α,β;t)$ ($n\\ge 1$), where $B(n,k)$ is the Catalan triangle and $S_n$ a rising-factorial skeleton. The proof is an induction on $n$ through Kahane's column-insertion transition, whose load-bearing structural fact -- the block-root below a newly inserted top cell is always the global bottom-row minimum -- reduces the induction to a Catalan-triangle computation. Summing over $(α,β)$ telescopes to $C_n\\,t^{\\overline{n}}(t+1)^{\\overline{n}}$, which by MacMahon's product formula equals $(2n)!\\,Ω(R_{2,n};t)$. Every load-bearing step is a complete general-$n$ argument; the transition table and the inductive step are cross-checked by exhaustive enumeration (through $n=8$ and $n=9$) via an independent from-scratch implementation. General skew shapes and $m>2$ rows remain open.",
+ "problems": [
+  {
+   "id": "2609.17561-01",
+   "label": "conj:kahane",
+   "attribution": null,
+   "statement": "Let $\\lambda/\\mu$ be a skew shape with $n$ cells, and let $P$ be its cell poset. The order is the usual one in which each cell is $\\le$ the cells weakly to its right in its row and weakly below/above it in its column, under the convention used by Kahane (arXiv:2607.11225); for the rectangle $(n,n)$ this poset is $[2]\\times[n]$. For $t\\in\\mathbb{N}$, let $\\Omega(P;t)$ be the order polynomial, i.e. the number of order-preserving maps $P\\to\\{1,\\dots,t\\}$. For a bijective labeling $\\sigma:P\\to[n]$, Kahane defines constructively a canonical partition of $P$ into \"blocks\", which are connected convex subsets on which $\\sigma$ is monotone in a precise sense, by means of a column-insertion / block-root procedure. Let $\\widetilde{\\mathrm{bl}}_P(\\sigma)$ be the number of blocks. For fences this reduces to Kahane's statistic $\\mathrm{bl}$, for which he proves $n!\\,\\Omega(P;t)=\\sum_\\sigma t^{\\mathrm{bl}(\\sigma)}$.\n\n**Conjecture (Kahane, Conj. 4.4).** For every skew shape of size $n$,\n$$ n!\\,\\Omega(P;t)=\\sum_{\\sigma\\in S_n} t^{\\widetilde{\\mathrm{bl}}_P(\\sigma)}, $$\nwhere the sum runs over all $n!$ labelings $\\sigma:P\\to[n]$.\n\nKnown cases: fences and circular fences (Kahane); the leading coefficient in general (Kahane, Rem. 4.5); $2\\times n$ rectangles (White, 2026). Still open: general skew shapes and $m\\times n$ rectangles with $m\\ge 3$.\n\n**Caveat:** the exact definition of $\\widetilde{\\mathrm{bl}}$ is not given in this excerpt and must be taken from Kahane's paper. The orientation convention for the cell poset also has to be fixed from that source.",
+   "source_tex": "{Kahane}}]\\label{conj:kahane}\nLet $P$ be the cell poset of a skew shape of size $n$. Then\n\\[\n  n!\\,\\Omega(P;t)=\\sum_{\\sigma\\in S_n} t^{\\bl_P(\\sigma)}.\n\\]",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Symmetric Functions"
+}

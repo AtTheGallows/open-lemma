@@ -1,0 +1,28 @@
+{
+ "arxiv": "2610.17046",
+ "version": "v1",
+ "title": "Discrete total variation under the multinomial, Part 2: variance under the uniform null",
+ "authors": [
+  "Nikola Banić",
+  "Neven Elezović"
+ ],
+ "date": "2026-10-12",
+ "category": "math.PR",
+ "area": "Probability & Statistics",
+ "abstract": "For the counts $(X_1,\\dots,X_n)\\sim\\mathrm{Mult}(N;1/n,\\dots,1/n)$ of $N$ observations in $n$ ordered bins we study the variance of the discrete total variation $d=\\sum_{i=1}^{n-1}|X_{i+1}-X_i|$. An exact decomposition splits $\\mathrm{Var}(d)$ into per-edge, adjacent-pair and disjoint-pair terms and yields, for fixed $n$ as $N\\to\\infty$, $\\mathrm{Var}(d)/N=α(n)-β(n)/N+γ(n)/N^2+o(N^{-2})$. For every $n\\ge 2$, $Nα(n)$ is the classical normal-theory variance (Hoel, Kamat) of the sum of absolute successive differences of $n$ independent $N(0,N/n)$ variables; the correction $β(n)$ is obtained in closed form for $n\\ge 3$ (the case $n=2$ is treated separately). Two disjoint edge differences $D_1=X_2-X_1$ and $D_3=X_4-X_3$ are exactly uncorrelated and asymptotically independent, yet $\\mathrm{Cov}(|D_1|,|D_3|)=-1/(πn)+O(1/N)$: a correlation of relative order $1/N$, invisible in the Gaussian limit and absent under Poissonized sampling, whose constant is proportional to the exact joint fourth cumulant $κ_{2,2}(D_1,D_3)=-4N/n^2$ and is proved here on the lattice. The adjacent pair contributes the lattice-Edgeworth constant $a_*=-2\\sqrt{3}/(9π)$, of which one quarter is a smooth Edgeworth term and three quarters a lattice-corner term; the disjoint skeleton $h(m)$ is closed through a Bessel generating function; and $γ(n)$ ($n\\ge 5$) is expressed through a single triangular-lattice constant whose closed form we conjecture. Together with the mean of Part 1, the variance supplies the two moments used by moment-matched approximations to the null law of $d$. This is Part 2 of a series; the cyclic statistic $d^{c}$ will be treated in Part 5.",
+ "problems": [
+  {
+   "id": "2610.17046-01",
+   "label": "conj:atriangle",
+   "attribution": "Closed form of the adjacent second-order constant",
+   "statement": "Let $n\\ge 2$ and $N\\ge 1$ be integers, and let $(X_1,\\dots,X_n)\\sim\\mathrm{Mult}(N;1/n,\\dots,1/n)$. Define the discrete total variation $d=\\sum_{i=1}^{n-1}|X_{i+1}-X_i|$ and $\\sigma^2(n,N)=\\mathrm{Var}(d)/N$. The source paper proves that for fixed $n$, as $N\\to\\infty$, $\\sigma^2(n,N)=\\alpha(n)-\\beta(n)/N+\\gamma(n)/N^2+o(N^{-2})$. For $n\\ge5$ it also proves $\\gamma(n)=(n-1)p_1(n)+2(n-2)q_1(n)+(n-2)(n-3)r_1(n)$, where $p_1(n)=\\frac{n^2-4n-4}{32\\pi n}$, $r_1(n)=-\\frac{n+1}{8\\pi n}$ and $q_1(n)=\\frac{a_\\triangle n}{\\pi}-\\frac{n+1}{8\\pi n}$. Here $q_1$ is the $1/N$ coefficient of the adjacent-pair block, i.e. of the covariance contribution of $(|X_2-X_1|,|X_3-X_2|)$. The constant $a_\\triangle$ is a \"triangular-lattice constant\" defined in the paper (eq. atriangle-def), but that definition is NOT reproduced in the excerpt.\n\n**Conjecture:** $a_\\triangle=\\frac1{32}-\\frac{4\\sqrt3}{243}$. Equivalently, using only the self-contained objects above: for every $n\\ge5$,\n$$\\gamma(n)=-\\frac{n(n+1)}{32\\pi}-\\frac{8\\sqrt3\\,n(n-2)}{243\\pi}+\\frac{n-1}{8\\pi n},$$\nand so $\\gamma_2=\\lim\\gamma(n)/n^2=-\\frac1{32\\pi}-\\frac{8\\sqrt3}{243\\pi}$.\n\nThe paper also states consequences for the degenerate cases, where the coefficient depends on the residue of $N$:\n- $\\gamma(3;N)=-\\frac{7}{24\\pi}-\\frac{8\\sqrt3}{81\\pi}+\\frac{8\\sqrt3}{9\\pi}\\cos\\frac{2\\pi N}{3}$;\n- $\\gamma(4;N)=-\\frac{17}{32\\pi}-\\frac{64\\sqrt3}{243\\pi}+\\frac{(-1)^N}{2\\pi}$.\n\nAn equivalent form uses the origin-saddle constants $b_r$ ($r\\in\\mathbb Z/3$): $b_r=d_0+\\frac{4\\sqrt3}{9\\pi}\\cos\\frac{2\\pi r}{3}$ with $d_0=-\\frac{4\\sqrt3}{81\\pi}$.\n\n**Caveat:** the exact definition of $a_\\triangle$ is not in the excerpt. The formulation through $\\gamma(n)$ (or $\\gamma(3;N)$) is equivalent only via the paper's own theorems.",
+   "source_tex": "\\label{conj:atriangle}\n\tThe adjacent triangular-lattice constant in \\eqref{eq:atriangle-def} is\n\t\\[\n\t\ta_\\triangle=\\frac1{32}-\\frac{4\\sqrt3}{243}.\n\t\\]\n\tEquivalently,\n\t\\[\n\t\t\\gamma_2\n\t\t=\n\t\t-\\frac1{32\\pi}-\\frac{8\\sqrt3}{243\\pi},\n\t\\]\n\tand, in terms of the origin-saddle constant of Lemma~\\ref{lem:atriangle-existence},\n\t$d_0=\\tfrac13\\sum_rb_r=-\\tfrac{4\\sqrt3}{81\\pi}$, i.e., $b_0=\\tfrac{32\\sqrt3}{81\\pi}$ and\n\t$b_1=b_2=-\\tfrac{22\\sqrt3}{81\\pi}$; the residue-class coefficients are then\n\t$b_r=d_0+\\tfrac{4\\sqrt3}{9\\pi}\\cos\\tfrac{2\\pi r}{3}$.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Probability"
+}

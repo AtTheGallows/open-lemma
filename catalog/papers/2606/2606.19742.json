@@ -1,0 +1,29 @@
+{
+ "arxiv": "2606.19742",
+ "version": "v2",
+ "title": "Extremal eigenvalues of combinatorial Hodge Laplacians",
+ "authors": [
+  "Zhen Chen",
+  "Suil O",
+  "Jianfeng Wang"
+ ],
+ "date": "2026-06-18",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "For a finite simplicial complex on $[n]$, the combinatorial Hodge Laplacian splits as $L_k=L_k^{\\mathrm{up}}+L_k^{\\mathrm{down}}$, and Duval and Reiner showed that $λ_{\\max}(L_k^{\\mathrm{up}})\\le n$ in every dimension. We conjecture that $λ_{\\max}(L_k^{\\mathrm{up}})$ is in fact non-increasing in $k$, equivalently that $σ_{\\max}(\\partial_{k+1})\\leσ_{\\max}(\\partial_k)$, and prove this unconditionally in two cases: when every missing $(k+1)$-face has at most $k+1$ missing facets, and for shifted complexes, where we also identify the extremal eigenvalue exactly, as the number of vertices lying in a $(k+1)$-face. In general we prove \\[ λ_{\\max}\\big(L_k^{\\mathrm{up}}\\big)\\ \\le\\ ν_{k-1}+\\tfrac1{k+2}\\big(n-ν_{k-1}\\big), \\qquad ν_{k-1}=λ_{\\max}\\big(L_{k-1}^{\\mathrm{up}}\\big), \\] refining that ceiling. The proofs run through a localization on the cycle space $\\ker\\partial_k$, which turns the comparison into a statement about the complement. In dimension one the complex is the clique complex of a graph, $L_1$ is its Helmholtzian, the conjecture is a question of Lu, Shi, Stanić, Wang and Wang, and the first case reads $α(G)\\le2$. We also characterize the connected graphs of order at least seven with $λ_2(L_1)\\le 3$ as the firefly graphs.",
+ "problems": [
+  {
+   "id": "2606.19742-01",
+   "label": "conj:general",
+   "attribution": null,
+   "statement": "Let $G$ be a finite abstract simplicial complex on vertex set $[n]$ (a family of subsets of $[n]$ closed under taking subsets); a member of size $j+1$ is a $j$-face. Fix an arbitrary orientation of each face (e.g. by the increasing order of its vertices) and let $\\partial_j: C_j(G;\\mathbb{R})\\to C_{j-1}(G;\\mathbb{R})$ be the usual signed boundary matrix (rows indexed by $(j-1)$-faces, columns by $j$-faces, entries $\\pm1$ for codimension-one incidences, $0$ otherwise). Define the up-Laplacian $L_k^{\\mathrm{up}} = \\partial_{k+1}\\partial_{k+1}^{\\top}$ (a symmetric PSD matrix indexed by the $k$-faces; its spectrum does not depend on the chosen orientations), and set $\\nu_k(G)=\\lambda_{\\max}(L_k^{\\mathrm{up}}(G))$, with $\\nu_k=0$ if $G$ has no $(k+1)$-faces. In particular $\\nu_0(G)$ is the largest Laplacian eigenvalue of the 1-skeleton graph of $G$.\n\nConjecture: For every finite simplicial complex $G$ and every $k\\ge 1$,\n$$\\nu_k(G)\\le \\nu_{k-1}(G),$$\nequivalently $\\sigma_{\\max}(\\partial_{k+1})\\le\\sigma_{\\max}(\\partial_k)$ (since $\\nu_k=\\sigma_{\\max}(\\partial_{k+1})^2$).\n\nKnown (Duval–Reiner): $\\nu_k(G)\\le n$ for all $k$. The paper proves the conjecture when every missing $(k+1)$-face (a $(k+2)$-subset of $[n]$ not in $G$) has at most $k+1$ missing facets, and for shifted complexes, and proves in general $\\nu_k\\le \\nu_{k-1}+\\frac{1}{k+2}(n-\\nu_{k-1})$. The case $k=1$ restricted to clique complexes of graphs is a question of Lu, Shi, Stanić, Wang and Wang. The complex need not be pure.",
+   "source_tex": "\\label{conj:general}\nFor every finite simplicial complex $G$ and every $k\\ge 1$,\n\\[\n\\nu_k(G)\\ \\le\\ \\nu_{k-1}(G);\n\\]\nequivalently, $\\sigma_{\\max}(\\partial_{k+1})\\le\\sigma_{\\max}(\\partial_{k})$, the largest singular value of the boundary operator not increasing with the dimension.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Spectral Graph Theory"
+}

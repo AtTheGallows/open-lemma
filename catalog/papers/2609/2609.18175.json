@@ -1,0 +1,41 @@
+{
+ "arxiv": "2609.18175",
+ "version": "v1",
+ "title": "A near-linear upper bound for Burr's conjecture",
+ "authors": [
+  "Liangdong Fan",
+  "Junying Lu",
+  "Yaojun Chen"
+ ],
+ "date": "2026-09-16",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "Let $f(k)$ denote the smallest integer such that every oriented graph $D$ with chromatic number at least $f(k)$ contains every oriented tree on $k$ vertices. Burr (1980) showed that $f(k)\\le (k-1)^2$ and conjectured that $f(k)=2k-2$. Bessy, Gonçalves and Reinald (2025) proved that $f(k)=O(k^{3/2})$. In this paper, by using an absorbing set method, we show that $f(k)\\le \\lfloor 31\\log (k!)\\rfloor=O(k\\log k)$.",
+ "problems": [
+  {
+   "id": "2609.18175-01",
+   "label": "c1",
+   "attribution": "Burr",
+   "statement": "An oriented graph is a finite digraph with no loops, no parallel arcs and no digons (i.e. an orientation of a simple graph). Its chromatic number $\\chi(D)$ is the chromatic number of its underlying undirected graph. An oriented tree on $k$ vertices is an orientation of a tree on $k$ vertices; $D$ contains $T$ if $T$ is isomorphic to a (not necessarily induced) subdigraph of $D$, with arc directions preserved. Let $f(k)$ be the smallest integer such that every oriented graph $D$ with $\\chi(D)\\ge f(k)$ contains every oriented tree on $k$ vertices.\n\nConjecture (Burr, 1980): for every $k\\ge 2$, $f(k)=2k-2$.\n\nThe lower bound $f(k)\\ge 2k-2$ is known: a regular tournament on $2k-3$ vertices has $\\chi=2k-3$ and every out-degree equals $k-2$, so it does not contain the out-star on $k$ vertices. So the open part is the upper bound: every oriented graph with $\\chi(D)\\ge 2k-2$ contains every oriented tree of order $k$. (Small cases need care: for $k=2$, $2k-2=2$ and any graph with an edge contains the single arc. Burr stated the conjecture for all $k$.)",
+   "source_tex": "\\label{c1}\n$f(k)=2k-2$.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2609.18175-02",
+   "label": null,
+   "attribution": "Sumner",
+   "statement": "Sumner's universal tournament conjecture. A tournament is an orientation of a complete simple graph, i.e. a loopless digraph in which every pair of distinct vertices is joined by exactly one arc. An oriented tree on $k$ vertices is an orientation of a (simple, undirected) tree on $k$ vertices, so each edge gets exactly one direction and the orientations are arbitrary. A digraph $T$ contains an oriented tree $A$ if there is an injective map $\\varphi:V(A)\\to V(T)$ such that $(\\varphi(u),\\varphi(v))\\in A(T)$ for every arc $(u,v)\\in A(A)$. Here $A(\\cdot)$ denotes the arc set; this is an embedding as a not-necessarily-induced subdigraph.\n\nConjecture: for every integer $k\\ge 2$, every tournament on $2k-2$ vertices contains every oriented tree on $k$ vertices.\n\nThe bound is tight. A regular tournament on $2k-3$ vertices (odd order) has every out-degree equal to $k-2$, so it contains no out-star on $k$ vertices. The source states the conjecture without any quantifier on $k$; the standard reading, used here, is \"for all $k\\ge 2$\".",
+   "source_tex": "Every tournament on $2k-2$ vertices contains every oriented tree on $k$ vertices.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Graph Colouring"
+}

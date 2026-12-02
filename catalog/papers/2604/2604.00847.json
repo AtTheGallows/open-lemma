@@ -1,0 +1,40 @@
+{
+ "arxiv": "2604.00847",
+ "version": "v1",
+ "title": "Dynkin diagrams, generalized Nahm sums and 2d CFTs",
+ "authors": [
+  "Kaiwen Sun",
+  "Haowu Wang"
+ ],
+ "date": "2026-04-01",
+ "category": "math-ph",
+ "area": "Mathematical Physics",
+ "abstract": "A folklore conjecture states that the Nahm sum associated with a pair of Dynkin diagrams of type $ADET$ is a modular function. In this paper, we extend this conjecture to Dynkin diagrams of type $ABCDEFGT$ in the context of generalized Nahm sums. The modular Nahm sums are closely related to the characters of 2d rational conformal field theories. In this work, we identify many specific generalized Nahm sums with characters of some well-studied 2d CFTs. For example, we find that the generalized Nahm sums associated with $(T_1, C_r)$ and $(T_1,D_r)$ correspond to the supersymmetric Virasoro minimal models $\\mathrm{SM}(4r+6, 4)$ and $\\mathrm{SM}(8r+4, 2)$, respectively.",
+ "problems": [
+  {
+   "id": "2604.00847-01",
+   "label": "Conj:main",
+   "attribution": null,
+   "statement": "Notation: $q=e^{2\\pi i\\tau}$, $\\tau\\in\\mathbb H$; $(x;q)_n=\\prod_{k=0}^{n-1}(1-xq^k)$; $\\mathbb N=\\{0,1,2,\\dots\\}$.\n\nGeneralized Nahm sum (Mizuno). Let $D=\\mathrm{diag}(d_1,\\dots,d_r)$ with $d_j\\in\\mathbb Z_{>0}$, $A\\in\\mathbb Q^{r\\times r}$ such that $AD$ is symmetric positive definite, $B\\in\\mathbb Q^r$, $C\\in\\mathbb Q$. Define\n$$f_{A,B,C,D}(\\tau)=\\sum_{n\\in\\mathbb N^r}\\frac{q^{\\frac12 n^tADn+n^tB+C}}{(q^{d_1};q^{d_1})_{n_1}\\cdots(q^{d_r};q^{d_r})_{n_r}}.$$\nThe quadruple $(A,B,C,D)$ is called modular if $f_{A,B,C,D}$ is a modular function (weight 0) for some congruence subgroup of $\\mathrm{SL}_2(\\mathbb Z)$.\n\nDynkin data. $X$ ranges over the finite-type Dynkin diagrams $A_r,B_r,C_r,D_r,E_{6,7,8},F_4,G_2$ and the tadpoles $T_r$. $C(X)$ is the Cartan matrix; for $T_r$, $C(T_r)$ equals $C(A_r)$ except that $C(T_r)_{rr}=1$. $D(X)=\\mathrm{diag}(\\alpha_j^2/\\beta^2)$, where $\\alpha_j$ are the simple roots and $\\beta$ is a short root. So $D=I$ for ADE (and, presumably, for $T_r$). For $B_r$, $C_r$ and $F_4$ the long/short ratio is 2, and for $G_2$ it is 3. The Cartan-matrix convention must make $C(X)D(X)$ symmetric, i.e. $C_{ij}=2(\\alpha_i,\\alpha_j)/(\\alpha_j,\\alpha_j)$. This is the transpose of Kac's convention. $h(X)$ is the Coxeter number: $h(A_r)=r+1$, $h(B_r)=h(C_r)=2r$, $h(D_r)=2r-2$, $h(E_6,E_7,E_8)=12,18,30$, $h(F_4)=12$, $h(G_2)=6$, $h(T_r)=2r+1$.\n\nConjecture (Sun–Wang). For every pair $X,Y$ of such diagrams set $A(X,Y)=C(X)\\otimes C(Y)^{-1}$ and $D(X,Y)=D(X)\\otimes D(Y)$ (Kronecker products), together with\n$$c(X,Y)=\\frac{\\mathrm{tr}(D(X,Y))\\,h(X)}{h(X)+h(Y)},\\qquad C(X,Y)=-\\frac{c(X,Y)}{24}.$$\nThen $(A(X,Y),0,C(X,Y),D(X,Y))$ is modular, i.e. $f_{A(X,Y),0,C(X,Y),D(X,Y)}(\\tau)$ is a modular function for some congruence subgroup.\n\nRestricted to $X,Y$ of type ADET with $D=I$, this is the folklore conjecture attached to Nahm's conjecture. Points of ambiguity: (i) the Cartan-matrix convention (transpose) and the labelling of the simple roots for $F_4$ and $G_2$; (ii) the source does not state $D(T_r)$ explicitly (the natural choice is $I$); (iii) 'Coxeter number' is taken literally, not the dual Coxeter number.",
+   "source_tex": "\\label{Conj:main}\nLet $X$ and $Y$ be Dynkin diagrams of type $ABCDEFGT$ with Cartan matrices $C(X)$ and $C(Y)$, respectively. Let $D(X)$ denote the diagonal matrix whose $j$-th diagonal entry is defined as the quotient $\\alpha_j^2/\\beta^2$ of the square lengths of the simple roots, where $\\alpha_j$ is the $j$-th simple root and $\\beta$ is a short root.  We set\n\\begin{equation}\nA(X,Y)=C(X)\\otimes C(Y)^{-1} \\quad \\text{and} \\quad D(X,Y)=D(X)\\otimes D(Y),\n\\end{equation}\nwhere $\\otimes$ is the Kronecker product of two matrices. We also set\n$$\nC(X,Y)=-c(X,Y)/24,\n$$\nwhere the central charge $c(X,Y)$ is given by\n\\begin{equation}\\label{eq:cXY}\nc(X,Y)=\\frac{\\mathrm{tr}\\big(D(X,Y)\\big)h(X)}{h(X)+h(Y)},\n\\end{equation}\nand $h(-)$ is the Coxeter number. Then $\\big(A(X,Y),0,C(X,Y),D(X,Y)\\big)$ is a modular quadruple.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2604.00847-02",
+   "label": "conj:A1",
+   "attribution": null,
+   "statement": "Setting. For a pair of Dynkin diagrams $(X,Y)$ of type $ABCDEFGT$, Sun–Wang define a (generalized) Nahm sum $f_{X,Y}(q)=\\sum_{n}\\frac{q^{\\frac12 n^T A n + b^T n}}{\\prod_i (q^{d_i};q^{d_i})_{n_i}}$, built from the Cartan matrices of $X$ and $Y$ (tensor-product type quadratic form $A=C(X)\\otimes C(Y)^{-1}$, suitably symmetrized) and the symmetrizers $d_i$ of the non-simply-laced diagram. In particular for $(A_1,E_8)$: $\\sum_{n\\in\\mathbb N^8} q^{n^T C(E_8)^{-1} n}/\\prod_i (q;q)_{n_i}$. The exact normalization for non-simply-laced $Y$ (the choice of symmetrizer, linear term $b$, and the $q^{d_i}$-Pochhammers) is fixed in the paper and is not fully reproduced in the excerpt. For each pair the paper attaches, conjecturally, a 2d rational CFT $\\mathbf{CFT}(A_1,Y)$ whose characters (one of which is $q^{-c/24}f_{A_1,Y}$, up to a power of $q$) span a modular-invariant space. For simply-laced $Y$ this is expected to be the coset $(Y)_1\\times(Y)_1/(Y)_2$.\n\nFolding. Let $G$ be of type $ADE$ and $G'$ a folding of $G$ in the sense of the paper, meaning a twist combined with exchanging long and short roots, so that the Coxeter number is preserved. The pairs are $\\{G,G'\\}=\\{A_{2r-1},B_r\\},\\{D_r,C_{r-1}\\},\\{E_6,F_4\\},\\{D_4,G_2\\}$. Then $c(A_1,G')=c(A_1,G)$.\n\nConjecture. $\\mathbf{CFT}(A_1,G')$ embeds conformally in $\\mathbf{CFT}(A_1,G)$. That is, it is a conformal subalgebra with the same central charge, so every character of $\\mathbf{CFT}(A_1,G)$, and in particular the Nahm sum $f_{A_1,G}$, is a nonnegative-integer linear combination of characters of $\\mathbf{CFT}(A_1,G')$. Equivalently, the partition function of $\\mathbf{CFT}(A_1,G)$ is a (non-diagonal) modular invariant of $\\mathbf{CFT}(A_1,G')$.\n\nStatus and ambiguity. $\\mathbf{CFT}(A_1,Y)$ has no rigorous definition, and for $(A_1,B_r)$ with $r\\ge4$ it has not even been identified. The authors report checks for $\\{E_6,F_4\\}$, $\\{D_4,G_2\\}$, $\\{D_r,C_{r-1}\\}$ and $\\{A_{2r-1},B_r\\}$ with $r=2,3$. These checks compare $q$-series to high order rather than giving proofs. The only part that is precisely stated is the $q$-series consequence: $f_{A_1,G}$ is a linear combination of characters of an explicit rational CFT whose characters include $f_{A_1,G'}$.",
+   "source_tex": "\\label{conj:A1}\n\\begin{align}\n \\mathrm{\\bf CFT}(A_1,G')\\subset   \\mathrm{\\bf CFT}(A_1,G)  .\n\\end{align}",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Mathematical Physics"
+}

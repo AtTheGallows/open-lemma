@@ -1,0 +1,65 @@
+{
+ "arxiv": "2609.06462",
+ "version": "v1",
+ "title": "Feedback edge set in bipartite digraph",
+ "authors": [
+  "Bin Chen",
+  "Jianfeng Hou",
+  "Siyue Liu"
+ ],
+ "date": "2026-09-06",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "Let \\(β(G)\\) denote the minimum size of a feedback edge set of a digraph \\(G\\), and let \\(γ(G)\\) denote the number of unordered pairs of nonadjacent vertices. Motivated by the Chudnovsky--Seymour--Sullivan conjecture for \\(3\\)-free digraphs, we study the corresponding feedback-edge problem for bipartite digraphs. In the bipartite setting, \\(γ(G)\\) is taken to count only nonadjacent pairs with ends in distinct partite sets. We prove that every \\(4\\)-free bipartite digraph \\(G\\) satisfies \\(β(G)\\le γ(G)/2\\). We also determine the exact Turán number of \\(2k\\)-free strong bipartite digraphs with partite sets \\(X\\) and \\(Y\\): if \\(|X|,|Y|\\ge k+1\\), then the maximum number of edges is $$(|X|-(k-1))(|Y|-(k-1))+2k-2.$$ Finally, for the extremal case \\(k=2\\), we analyze the structure of \\(4\\)-free strong bipartite Turán digraphs and prove the sharper bound \\(β(G)\\le γ(G)/3\\) for all such digraphs. This constant is attained by a natural balanced three-block construction.",
+ "problems": [
+  {
+   "id": "2609.06462-01",
+   "label": "1.1",
+   "attribution": null,
+   "statement": "Let $G=(V,E)$ be a finite digraph without loops or parallel edges (a pair of opposite edges $uv$, $vu$ would form a directed 2-cycle). Call $G$ \\emph{3-free} if it has no directed cycle of length at most 3, i.e. no directed 2-cycle and no directed triangle. So a 3-free digraph is an oriented graph with no directed triangle. Let $\\beta(G)$ be the minimum size of a set $X\\subseteq E$ such that $G\\setminus X$ is acyclic (the minimum feedback arc set). Let $\\gamma(G)$ be the number of unordered pairs $\\{u,v\\}$ of distinct vertices such that neither $uv$ nor $vu$ is an edge of $G$.\n\nConjecture (Chudnovsky, Seymour, Sullivan 2008): every 3-free digraph $G$ satisfies $\\beta(G)\\le \\tfrac12\\gamma(G)$.\n\n(Known results: $\\beta\\le\\gamma$ [CSS 2008], $\\beta\\le 0.88\\gamma$ [Dunkum–Hamburger–Pór 2011] and $\\beta\\le 0.8616\\gamma$ [Chen–Karson–Liu–Shen 2015]. The constant $1/2$ would be sharp.)",
+   "source_tex": "\\label{1.1}\\textnormal{(\\cite{chudnovsky2008cycles})}\n\t\t\tIf $G$ is a $3$-free digraph, then $\\beta(G) \\leq \\frac{1}{2}\\gamma(G)$.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2609.06462-02",
+   "label": "1.2",
+   "attribution": null,
+   "statement": "Let $G$ be a finite digraph on $n$ vertices, loopless and without parallel edges (pairs of opposite edges $uv, vu$ are allowed). If every vertex of $G$ has out-degree at least $n/3$, then $G$ contains a directed cycle of length at most 3. Remark: if $G$ has a digon (a pair of opposite edges), that is already a directed cycle of length 2, so the substantive case is oriented graphs, where the claim is that $G$ contains a directed triangle. This is the $r=3$ case of the Caccetta–Häggkvist conjecture (1978). The general conjecture says that minimum out-degree at least $n/r$ forces a directed cycle of length at most $r$.",
+   "source_tex": "\\label{1.2}\\textnormal{(\\cite{caccetta1978minimal})}\n\t\t\tEvery digraph on $n$ vertices with minimum out-degree at least $n/3$ contains a directed triangle.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2609.06462-03",
+   "label": "k.2k",
+   "attribution": null,
+   "statement": "Let $G$ be a finite bipartite digraph with a fixed bipartition $V(G)=X\\cup Y$: no loops, no parallel arcs, and every arc goes between $X$ and $Y$ (in either direction). For an integer $\\ell$, $G$ is called $\\ell$-free if it has no directed cycle of length at most $\\ell$. In particular, a $2k$-free digraph has no digons (directed 2-cycles), so every pair $\\{x,y\\}$ with $x\\in X$, $y\\in Y$ is joined by at most one arc. Let $\\beta(G)$ be the minimum size of a feedback arc set, i.e. the minimum number of arcs whose deletion makes $G$ acyclic. Let $\\gamma(G)$ be the number of unordered pairs $\\{x,y\\}$ with $x\\in X$, $y\\in Y$ that are nonadjacent. Equivalently, $\\gamma(G)=|X||Y|-|E(G)|$ when $G$ is digon-free.\n\nConjecture: for every integer $k\\ge 2$ and every $2k$-free bipartite digraph $G$,\n$$\\beta(G)\\le \\frac{\\gamma(G)}{k^2-1}.$$\nThe case $k=2$ reads $\\beta(G)\\le\\gamma(G)/3$ for every 4-free bipartite digraph.\n\nRemarks: the constant would be tight. The directed $(2k+2)$-cycle, and its balanced blow-up in which each vertex is replaced by an independent set of size $t$ with consecutive blocks completely joined, gives $\\beta=t^2$ and $\\gamma=(k^2-1)t^2$. The paper proves only $\\beta\\le\\gamma/2$ for $k=2$, and proves $\\beta\\le\\gamma/3$ for 4-free strong bipartite digraphs that attain the Turán number $(|X|-1)(|Y|-1)+2$. Ambiguity: $\\gamma$ depends on the chosen bipartition when $G$ is disconnected; we take the bipartition to be part of the data, so the statement must hold for any valid bipartition.",
+   "source_tex": "\\label{k.2k}\n\tIf \\(G\\) is a \\(2k\\)-free bipartite digraph for \\(k\\ge2\\), then\n\t\\[\n\t\\beta(G)\\le \\frac{1}{k^2-1}\\gamma(G).\n\t\\]",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2609.06462-04",
+   "label": "k=2",
+   "attribution": null,
+   "statement": "Let $G$ be a bipartite digraph with partite sets $X,Y$: every arc goes between $X$ and $Y$, in either direction. There are no loops and no parallel arcs in the same direction. Call $G$ \\emph{$4$-free} if it contains no directed cycle of length at most $4$. Since $G$ is bipartite, this means it has no directed $2$-cycle (digon) and no directed $4$-cycle. So $G$ is an orientation of a simple bipartite graph with no directed $C_4$. Let $\\beta(G)$ be the minimum number of arcs whose deletion makes $G$ acyclic (minimum feedback arc set). Let $\\gamma(G)$ be the number of pairs $\\{x,y\\}$ with $x\\in X$, $y\\in Y$ that are nonadjacent, i.e. there is no arc in either direction between them. Pairs inside the same partite set are not counted. \\textbf{Conjecture:} every $4$-free bipartite digraph $G$ satisfies $\\beta(G)\\le \\tfrac13\\gamma(G)$. (Ambiguity: when $G$ is disconnected or the bipartition is not unique, $\\gamma$ depends on the chosen bipartition $(X,Y)$. The natural reading is that the inequality must hold for the given bipartition, or for every bipartition. The paper does not say which.) The equality $\\beta=\\gamma/3$ holds, for example, for the directed $6$-cycle and for its balanced blow-ups.",
+   "source_tex": "\\label{k=2}\n\tIf \\(G\\) is a \\(4\\)-free bipartite digraph, then\n\t\\[\n\t\\beta(G)\\le \\frac13\\gamma(G).\n\t\\]",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Directed Graphs"
+}

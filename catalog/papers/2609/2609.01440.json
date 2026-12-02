@@ -1,0 +1,40 @@
+{
+ "arxiv": "2609.01440",
+ "version": "v1",
+ "title": "Diagrammatic Okada monoid and cellularity of the Okada algebra",
+ "authors": [
+  "Florent Hivert",
+  "Jeanne Scott"
+ ],
+ "date": "2026-09-01",
+ "category": "math.RT",
+ "area": "Algebra",
+ "abstract": "It is well known that the Young lattice is the Bratelli diagram of the symmetric groups, expressing how irreducible representations restrict from $\\mathfrak{S}_{N}$ to $\\mathfrak{S}_{N-1}$. In 1975, Stanley discovered a similar lattice called the Young-Fibonacci lattice which was identified as the Bratelli diagram of a family of algebras $\\{\\mathbf{O}_N(X,Y)\\}_{N \\geq 0}$ by Okada in 1994. In this paper, we first realize the Okada algebra $\\mathbf{O}_N(X,Y)$ and the associated monoid $\\mathbf{O}_N$ using a labelled version of non-crossing arc-diagrams appearing in the description of the Temperley-Lieb algebra and Jones monoid. We establish, for general parameters $(X,Y)$, that the dimension of the Okada algebra $\\mathbf{O}_N(X,Y)$ is $N!$, noting that Okada proved this result only in the semisimple case. We interpret a natural bijection between permutations and labelled arc-diagrams as an incarnation of Fomin's version of the Robinson-Schensted correspondence associated to the Young-Fibonacci lattice. The arc-diagram formalism allow us to probe the structure of the Okada monoid and algebra. In particular we prove that the Okada monoid is a regular, aperiodic $*$-monoid and we describe its Green relations and order. These results allow us to construct a cellular basis of the Okada algebra and to show that $\\{\\mathbf{O}_N(X,Y)\\}_{N \\geq 0}$ forms a coherent tower of cellular algebras in the sense of Goodman and Graber. We present some conjectures expressing the Gram determinant of the invariant bilinear form attached to each cell module in terms of Okada's clone Schur functions. We conclude the paper by presenting two follow-up, ongoing projects along with a series of questions pushing further the analogy between the symmetric groups and the Okada algebras.",
+ "problems": [
+  {
+   "id": "2609.01440-01",
+   "label": "conj::SGram-Determinant",
+   "attribution": null,
+   "statement": "Setting (Hivert–Scott, \"Diagrammatic Okada monoid and cellularity of the Okada algebra\"). Let $X=(x_1,x_2,\\dots)$, $Y=(y_1,y_2,\\dots)$ be indeterminates (or generic parameters in a field $\\mathbb K$). For each $N\\ge 0$, $\\mathbf O_N(X,Y)$ is the Okada algebra, of dimension $N!$, realised in the paper with a basis of labelled non-crossing arc diagrams (Okada monoid $\\mathbf O_N$), where multiplying two diagrams gives a diagram times a monomial in the $x_i,y_i$. The algebra is cellular (Graham–Lehrer); its cell modules $V^S$ are indexed by rank-$N$ Fibonacci sets $S$, equivalently by Fibonacci words $\\mathrm{Fib}(S)$ over $\\{1,2\\}$ of digit sum $N$ (the vertices of rank $N$ in Stanley's Young–Fibonacci lattice $\\mathbb{YF}$). $V^S$ has a basis of half diagrams $H$ with propagating-label set $S$, and the invariant bilinear form $\\varphi_S$ is defined by $(H\\,|\\,H)\\bullet K = \\varphi_S(H,K)\\,H$, where $(H|H)$ is the full diagram obtained by gluing $H$ to its reflection; $\\varphi_S(H,K)$ is a monomial in $X,Y$. Let $G^S_N=[\\varphi_S(H,K)]_{H,K}$ be the Gram matrix.\n\nClone Schur functions: $s_v(X,Y)$ denotes Okada's clone Schur function of the Fibonacci word $v$ (Okada 1994). Weights: for a covering relation $v\\lessdot w$ in $\\mathbb{YF}$, let $u$ be the maximal common suffix, so that either $v=2^k u$, $w=2^k1u$, or $v=2^k1u$, $w=2^{k+1}u$ ($k\\ge0$); set $\\gamma_{X,Y}(v\\lessdot w)=s_v(X,Y)/s_u(X,Y)$. For a saturated chain $\\underline v=(v_0\\lessdot\\cdots\\lessdot v_N)$ set $\\gamma_{X,Y}(\\underline v)=\\prod_{k=1}^N\\gamma_{X,Y}(v_{k-1}\\lessdot v_k)$.\n\nConjecture. For every rank-$N$ Fibonacci set $S$,\n$$\\det G^S_N=\\prod_{\\varnothing=v_0\\lessdot v_1\\lessdot\\cdots\\lessdot v_N=\\mathrm{Fib}(S)}\\gamma_{X,Y}(v_0\\lessdot\\cdots\\lessdot v_N),$$\nthe product over all saturated chains in $\\mathbb{YF}$ from $\\varnothing$ to $\\mathrm{Fib}(S)$, as an identity of rational functions (in fact polynomials) in $X,Y$.\n\nCaveat: the excerpt does not define the diagram multiplication rule (labels, how closed loops/arcs contribute $x_i$ or $y_i$), the bijection $S\\mapsto\\mathrm{Fib}(S)$, the order/sign conventions for half diagrams, or the explicit clone Schur function recursion; these must be taken from the paper and from Okada (1994). The determinant is only defined up to the choice of basis ordering (no sign ambiguity, since the ordering of rows and columns is the same).",
+   "source_tex": "\\label{conj::SGram-Determinant}\nLet $S \\in \\YFSn[N]$ be a Fibonacci set\nof rank $N$ then\n\\begin{equation}\n\\label{eqn:SGram-Determinant}\n\\det G^S_N \\, = \\,\n\\prod_{v_0 \\lessdot v_1\n    \\lessdot \\, \\cdots \\, \\lessdot v_N}\n\\gamma_{\\scriptscriptstyle X,Y}\n\\big(v_0  \\lessdot  v_1 \\lessdot \\,  \\cdots \\, \\lessdot v_N \\big)\n \\end{equation}\n where the product is taken over all saturated chains $v_0  \\lessdot  v_1\n \\lessdot \\,  \\cdots \\, \\lessdot v_N$ in the $\\YF$-lattice\n beginning at $v_0 = \\varnothing$ and terminating at $v_N = \\FibWord(S)$.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2609.01440-02",
+   "label": "conj:discriminant-factorization",
+   "attribution": null,
+   "statement": "Setting (Hivert–Scott). For $N\\ge 0$ let $\\mathbf O_N(X,Y)$ be the Okada algebra over $\\mathbb Z[X_1,X_2,\\dots,Y_1,Y_2,\\dots]$ (or its fraction field), realised in the paper via labelled non-crossing arc diagrams; it has a basis $\\{E_\\sigma\\}_{\\sigma\\in\\mathfrak S_N}$ indexed by permutations (via a Fomin-type Robinson–Schensted bijection between permutations and Okada arc diagrams), so $\\dim \\mathbf O_N(X,Y)=N!$. It is a cellular algebra whose cell modules $V^S$ are indexed by the Fibonacci sets $S\\in\\mathcal{YF}_N$ of rank $N$ (equivalently by Fibonacci words $\\mathrm{FibWord}(S)$ of rank $N$ in the Young–Fibonacci lattice $\\mathbb{YF}$). $V^S$ has a basis of Okada half arc-diagrams with propagating labelling $S$, so $\\dim V^S$ is the number of saturated chains $\\varnothing=v_0\\lessdot\\cdots\\lessdot v_N=\\mathrm{FibWord}(S)$ in $\\mathbb{YF}$. Let $\\varphi_S$ be the cellular invariant bilinear form on $V^S$ and $G^S_N=[\\varphi_S(H,K)]_{H,K}$ its Gram matrix (entries are monomials in the $X$'s and $Y$'s). Define the discriminant matrix $G_N$, of size $N!\\times N!$, by $[G_N]_{\\sigma,\\tau}=\\mathrm{tr}\\big[\\varrho^{\\mathrm{reg}}(E_\\sigma)\\varrho^{\\mathrm{reg}}(E_\\tau)\\big]$, where $\\varrho^{\\mathrm{reg}}$ is the left regular representation.\n\nConjecture. $\\displaystyle \\det G_N=\\prod_{S\\in\\mathcal{YF}_N}\\big[\\det G^S_N\\big]^{2\\dim(\\mathrm{Fib}(S))}$, where $\\mathrm{Fib}(S)$ is (presumably) the cell/irreducible module attached to $S$, so $\\dim\\mathrm{Fib}(S)=\\dim V^S$.\n\nAmbiguities / caveats: (i) the precise definitions of the monoid, the basis $E_\\sigma$, the labelled arc diagrams and $\\varphi_S$ are only given in the paper, not here; (ii) $\\mathrm{Fib}(S)$ is not defined in the excerpt; (iii) a general argument for generically semisimple cellular algebras gives $\\det G_N=\\pm(\\det P)^2\\prod_S d_S^{\\,d_S^2}\\,(\\det G^S_N)^{2d_S}$ with $d_S=\\dim V^S$ and $P$ the change of basis from $\\{E_\\sigma\\}$ to a cellular basis, so the identity as literally written may only hold up to sign and integer constant factors (e.g. $2^4$ already for $N=3$ if some $d_S=2$). It is unclear whether the equality is meant exactly or up to such units/constants.",
+   "source_tex": "\\label{conj:discriminant-factorization}\n\\[ \\det  G_N  \\, = \\,\n\\prod_{S \\, \\in \\, \\YFSn[N]}\\,  \\Big[ \\det G^S_N \\Big]^{2 \\dim(\\mathrm{Fib}(S))}\\,. \\]",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Representation Theory"
+}

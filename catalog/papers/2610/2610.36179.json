@@ -1,0 +1,30 @@
+{
+ "arxiv": "2610.36179",
+ "version": "v1",
+ "title": "Mutation-acyclicity in rank four is decidable but not semialgebraic",
+ "authors": [
+  "Kymani T. K. Armstrong-Williams",
+  "Edward Hirst",
+  "Blake Jackson",
+  "Kyu-Hwan Lee"
+ ],
+ "date": "2026-10-26",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "We prove that mutation-acyclicity of quivers on four vertices is decidable. If a four-vertex quiver $Q$ is mutation-acyclic, then some sequence of mutations takes it to an acyclic quiver without any arrow multiplicity exceeding $\\operatorname{max}\\{\\operatorname{ht}(Q),m(Q)\\}$, where $\\operatorname{ht}(Q)$ is the largest arrow multiplicity of $Q$ and $m(Q)$ is the Markov invariant of Fomin and Neville evaluated on the totally proper wiggle class of $Q$. A search within a computable form of this bound decides mutation-acyclicity of four-vertex quivers with $O(h^{24})$ states for input height $h\\ge1$. Together with a theorem of Caldero and Keller, it also decides mutation equivalence of two four-vertex quivers up to relabeling whenever one of them is mutation-acyclic. We conjecture that $\\operatorname{ht}(Q)$ alone suffices as the bound, which would reduce the search to $O(h^{6})$ states, and we verify this for all four-vertex quivers of height at most three. In the other direction, for every $n\\ge4$ we construct an affine family of connected $n$-vertex quivers whose nonnegative even members are mutation-acyclic and whose positive odd members are mutation-cyclic. Consequently, unlike in rank three, no fixed finite Boolean combination of polynomial equations and strict polynomial inequalities in the arrow weights (i.e., a semialgebraic criterion) decides mutation-acyclicity of $n$-vertex quivers, even allowing polynomials that are not mutation-invariant. Finally, we correct the criterion for four-vertex quivers of height at most two stated in our earlier paper, and recover its classification counts with short certificates. The calculations in the proof of the height bound are verified by computer for all values of their parameters.",
+ "problems": [
+  {
+   "id": "2610.36179-01",
+   "label": "conj:height",
+   "attribution": null,
+   "statement": "A quiver on vertex set $\\{1,2,3,4\\}$ (no loops, no 2-cycles, arrows with multiplicities) is encoded by a skew-symmetric integer matrix $B=(b_{ij})_{1\\le i,j\\le 4}$, where $b_{ij}>0$ means there are $b_{ij}$ arrows $i\\to j$. The paper encodes it as the six-tuple $\\mathbf b(Q)=(b_{12},b_{13},b_{14},b_{23},b_{24},b_{34})$. (We assume this is the ordering. The excerpt does not define it, but the statement does not depend on it.) Mutation at vertex $k$ is Fomin–Zelevinsky matrix mutation: $b'_{ij}=-b_{ij}$ if $k\\in\\{i,j\\}$, and otherwise $b'_{ij}=b_{ij}+\\operatorname{sgn}(b_{ik})\\max(b_{ik}b_{kj},0)$. Equivalently, $b'_{ij}=b_{ij}+\\tfrac12(|b_{ik}|b_{kj}+b_{ik}|b_{kj}|)$. The height is $\\operatorname{ht}(Q)=\\max_{i<j}|b_{ij}|$, the largest arrow multiplicity. $Q$ is acyclic if it has no oriented cycle. $Q$ is mutation-acyclic if some finite sequence of mutations takes it to an acyclic quiver.\n\nConjecture: let $Q$ be a mutation-acyclic quiver on four vertices. Then there is a mutation sequence $Q=Q_0,Q_1,\\dots,Q_r$ with $Q_r$ acyclic and $\\operatorname{ht}(Q_t)\\le \\operatorname{ht}(Q)$ for every $t$.\n\nContext: the paper proves this with the bound $\\max\\{\\operatorname{ht}(Q),m(Q)\\}$, where $m(Q)$ is the Fomin–Neville Markov invariant on the totally proper wiggle class. It checks the conjecture for all connected quivers of height at most 3. For a disconnected quiver the question reduces to the rank 3 case or to smaller ranks.",
+   "source_tex": "\\label{conj:height}\n    Every mutation-acyclic four-vertex quiver $Q$ admits a mutation sequence to an acyclic quiver along which every arrow multiplicity is at most $\\htq(Q)$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Algebraic Combinatorics"
+}

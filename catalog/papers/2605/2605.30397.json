@@ -1,0 +1,51 @@
+{
+ "arxiv": "2605.30397",
+ "version": "v1",
+ "title": "On Modular Invariants of Truncated Polynomial Rings",
+ "authors": [
+  "Hoang Le Xuan"
+ ],
+ "date": "2026-05-28",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "Modular Invariant Theory is a branch of mathematics that explores the behavior of polynomial functions invariant under group actions, particularly over fields with positive characteristic. Overall, modular invariant theory serves as a vital link connecting algebraic methods with combinatorial and topological applications. Based on the existing literature, this undergraduate thesis aims to investigate conjectures and problems emerging from the work of Macdonald (1992), and the recent work of Lewis, Reiner, and Stanton (2017), as well as subsequent developments by L. M. Ha, N. D. H. Hai, and N. V. Nghia (2024). In particular, we state and prove a generalization of Conjecture (7.25) by Macdonald (1992), leading to an extension of the Stong-Tamagawa formula, which is a basis-free characterization of Schur functions over finite fields. Besides, we examine conjectures by Lewis-Reiner-Stanton (2017) about invariant spaces of truncated polynomial algebras under the action of parabolic subgroups, and the proof for the Borel subgroups by Ha, Hai, and Nghia (2024), from which we extend the investigation to the invariant rings under the unipotent group's action. Additionally, we consider the delta operators-a pivotal family of operators used in the proof of Ha, Hai, and Nghia (2024)-with particular attention to their polynomiality properties.",
+ "problems": [
+  {
+   "id": "2605.30397-01",
+   "label": "conj:parabolic_conj",
+   "attribution": null,
+   "statement": "Let $q$ be a prime power, $n\\ge 1$, and let $G=GL_n(\\mathbb{F}_q)$ act by invertible linear substitutions of the variables on $S=\\mathbb{F}_q[x_1,\\dots,x_n]$ (graded, $\\deg x_i=1$). For $m\\ge 0$ let $I_{n,m}=(x_1^{q^m},\\dots,x_n^{q^m})$, which is $G$-stable, and let $Q(m,n)=S/I_{n,m}$ (the truncated polynomial ring, a finite-dimensional graded $G$-representation of dimension $q^{mn}$).\n\nFor a composition $\\alpha=(\\alpha_1,\\dots,\\alpha_\\ell)$ of $n$ (positive parts), let $P_\\alpha\\le G$ be the standard parabolic subgroup of block-triangular matrices with diagonal blocks of sizes $\\alpha_1,\\dots,\\alpha_\\ell$. Convention: $P_\\alpha$ is the stabilizer of the coordinate flag for which $S^{P_\\alpha}$ has Hilbert series\n$$\\mathrm{Hilb}(S^{P_\\alpha},t)=\\prod_{i=1}^{\\ell}\\prod_{j=0}^{\\alpha_i-1}\\bigl(1-t^{q^{A_i}-q^{A_{i-1}+j}}\\bigr)^{-1},\\qquad A_i=\\alpha_1+\\dots+\\alpha_i$$\n(as in Lewis–Reiner–Stanton 2017; the source text does not spell out upper vs. lower block-triangular, and since the formula below is not symmetric under reversing $\\alpha$, the convention must be the one consistent with this formula).\n\nFor a composition $\\gamma=(\\gamma_1,\\dots,\\gamma_k)\\in\\mathbb{Z}_{\\ge0}^k$ of $N$ with partial sums $C_i$, define the $(q,t)$-multinomial\n$$\\begin{bmatrix}N\\\\ \\gamma\\end{bmatrix}_{q,t}=\\frac{\\prod_{k'=0}^{N-1}(1-t^{q^N-q^{k'}})}{\\prod_{i=1}^{k}\\prod_{j=0}^{\\gamma_i-1}(1-t^{q^{C_i}-q^{C_{i-1}+j}})},$$\nwhich is a polynomial in $t$.\n\nConjecture (LRS 2017, Parabolic Conjecture 1.5). For all $m\\ge0$ and compositions $\\alpha$ of $n$,\n$$\\mathrm{Hilb}(Q(m,n)^{P_\\alpha},t)=\\sum_{\\substack{\\beta\\in\\mathbb{Z}_{\\ge0}^{\\ell},\\ \\beta\\le\\alpha\\\\ |\\beta|\\le m}} t^{e(m,\\alpha,\\beta)}\\begin{bmatrix}m\\\\ \\beta_1,\\dots,\\beta_\\ell,\\,m-|\\beta|\\end{bmatrix}_{q,t},$$\nwhere $\\beta\\le\\alpha$ means $\\beta_i\\le\\alpha_i$ for all $i$, $|\\beta|=\\sum\\beta_i$, $B_i=\\beta_1+\\dots+\\beta_i$, and\n$$e(m,\\alpha,\\beta)=\\sum_{i=1}^{\\ell}(\\alpha_i-\\beta_i)(q^m-q^{B_i}).$$\n(The source writes the condition as \"$\\beta\\le m$\"; it is interpreted as $|\\beta|\\le m$, which is needed for the multinomial to make sense.) Here $Q(m,n)^{P_\\alpha}$ denotes the honest invariants of $P_\\alpha$ in the quotient ring (not the image of $S^{P_\\alpha}$).\n\nKnown cases: $\\alpha=(1,\\dots,1)$ (Borel; Ha–Hai–Nghia 2024), $\\alpha=(n)$ (full $GL_n$; Ha–Hai–Nghia), and all $\\alpha$ when $n\\le3$. Open in general.",
+   "source_tex": "{Lewis_Reiner_Stanton_2017}}]\\label{conj:parabolic_conj}\\index{parabolic conjecture}\n    For $m\\geq 0$ and $\\alpha$ a composition of $n$, the invariant ring $Q(m, n)^{P_{\\alpha}}$ has Hilbert series\n    \\begin{equation*}\n        Hilb(Q(m, n)^{P_{\\alpha}}, t) = \\sum\\limits_{\\substack{\\beta\\leq \\alpha\\\\ \\beta\\leq m}}t^{e(m, \\alpha, \\beta)}\\genfrac{[}{]}{0pt}{}{m}{\\beta, m-|\\beta|}_{q, t},\n    \\end{equation*}\n    where\n    \\begin{equation*}\n        e(m, \\alpha, \\beta) = \\sum\\limits_{i=1}^{\\ell}(\\alpha_i - \\beta_i)(q^m-q^{B_i}).\n    \\end{equation*}",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2605.30397-02",
+   "label": null,
+   "attribution": null,
+   "statement": "Let $q$ be a prime power, $n\\ge 1$, $m\\ge 0$. Let $S=\\mathbb{F}_q[x_1,\\dots,x_n]$ with $GL_n(\\mathbb{F}_q)$ acting linearly on $V^*=\\mathrm{span}(x_1,\\dots,x_n)$ (and hence on $S$ by algebra automorphisms). Let $Q(m,n)=S/(x_1^{q^m},\\dots,x_n^{q^m})$. The ideal is $GL_n$-stable because $\\ell\\mapsto \\ell^{q^m}$ is additive, so $Q(m,n)$ is a graded $GL_n(\\mathbb{F}_q)$-algebra, with top degree $n(q^m-1)$.\n\nFor a composition $\\alpha=(\\alpha_1,\\dots,\\alpha_\\ell)$ of $n$ with partial sums $A_i=\\alpha_1+\\dots+\\alpha_i$ ($A_0=0$), let $P_\\alpha\\le GL_n(\\mathbb{F}_q)$ be the parabolic subgroup of block-triangular matrices with diagonal blocks of sizes $\\alpha_1,\\dots,\\alpha_\\ell$. Equivalently, $P_\\alpha$ is the stabilizer of the flag $\\mathrm{span}(x_1,\\dots,x_{A_1})\\subset \\mathrm{span}(x_1,\\dots,x_{A_2})\\subset\\cdots$; this is the convention of Lewis–Reiner–Stanton, and the opposite (transposed) convention can change which exponents appear. For $\\alpha=(1^n)$ the group $P_\\alpha$ is the Borel subgroup, and for $\\alpha=(n)$ it is $GL_n$.\n\nConjecture (Lewis–Reiner–Stanton 2017, Parabolic Conjecture 1.5): for all $m\\ge0$ and all compositions $\\alpha$ of $n$,\n$$\\mathrm{Hilb}(Q(m,n)^{P_\\alpha},t)=\\sum_{\\substack{\\beta\\le\\alpha\\\\ |\\beta|\\le m}} t^{e(m,\\alpha,\\beta)}\\begin{bmatrix} m\\\\ \\beta,\\ m-|\\beta|\\end{bmatrix}_{q,t},\\qquad e(m,\\alpha,\\beta)=\\sum_{i=1}^{\\ell}(\\alpha_i-\\beta_i)(q^m-q^{B_i}).$$\nHere:\n- $\\beta=(\\beta_1,\\dots,\\beta_\\ell)$ ranges over weak compositions (entries $\\ge 0$) with $\\beta_i\\le\\alpha_i$ for every $i$ and $|\\beta|=\\sum\\beta_i\\le m$.\n- $B_i=\\beta_1+\\dots+\\beta_i$.\n- For a weak composition $\\gamma=(\\gamma_1,\\dots,\\gamma_k)$ of $N$ with partial sums $C_j$, the $(q,t)$-multinomial is\n$$\\begin{bmatrix} N\\\\ \\gamma\\end{bmatrix}_{q,t}=\\frac{\\prod_{i=0}^{N-1}(1-t^{q^N-q^i})}{\\prod_{j=1}^{k}\\prod_{i=C_{j-1}}^{C_j-1}(1-t^{q^{C_j}-q^i})}.$$\nThis equals $\\mathrm{Hilb}(S_N^{P_\\gamma},t)/\\mathrm{Hilb}(S_N^{GL_N},t)$ and is a polynomial in $t$.\n\nThe paper does not include the definitions of $P_\\alpha$ or of the $(q,t)$-multinomial. They are reconstructed from Lewis–Reiner–Stanton.\n\nKnown cases: the Borel case $\\alpha=(1^n)$ was proved by Ha–Hai–Nghia (2024). The $GL_n$ case and some low-rank parabolic cases were also proved by Ha–Hai–Nghia. The general parabolic case appears to remain open.",
+   "source_tex": "{Lewis_Reiner_Stanton_2017}}]\n    For $m\\geq 0$ and $\\alpha$ a composition of $n$, the invariant ring $Q(m, n)^{P_{\\alpha}}$ has Hilbert series\n    \\begin{equation*}\n        Hilb(Q(m, n)^{P_{\\alpha}}, t) = \\sum\\limits_{\\substack{\\beta\\leq \\alpha\\\\ \\beta\\leq m}}t^{e(m, \\alpha, \\beta)}\\genfrac{[}{]}{0pt}{}{m}{\\beta, m-|\\beta|}_{q, t},\n    \\end{equation*}\n    where\n    \\begin{equation*}\n        e(m, \\alpha, \\beta) = \\sum\\limits_{i=1}^{\\ell}(\\alpha_i - \\beta_i)(q^m-q^{B_i}).\n    \\end{equation*}",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2605.30397-03",
+   "label": "conj:polynomiality",
+   "attribution": null,
+   "statement": "Fix a prime power $q$, an integer $m\\ge 0$ and $n\\ge 1$. Let $S_n=\\mathbb{F}_q[x_1,\\dots,x_n]$ and let $\\mathcal{D}_n=S_n^{GL_n(\\mathbb{F}_q)}$ be the Dickson algebra. For each $n$ there is an operator $\\delta_n=\\delta_{n;m}$ (from the source paper, following Ha–Hai–Nghia 2024) sending $f\\in S_{n-1}$ to a rational function in $x_1,\\dots,x_n$. **Its exact definition is not given in the supplied excerpt.** From context it is a finite sum of substitutions of the form $f(x_1+c_1x_n,\\dots)$ divided by a power of $x_n$, or of a Moore/Vandermonde-type determinant, involving $q^m$. For $n=2$ the paper's Theorem implicitly uses $(f(x_1,x_2)-f(x_1+x_2,x_2))/x_2^{q^m}$. A polynomial $f\\in S_n$ is called $(n+1,m)$-excellent if $\\delta_{n+1}(f)$ is a polynomial. Let $A^{(n)}_m$ be the set of such $f$. Known facts: $A^{(n)}_m$ is a $\\mathcal{D}_n$-module, and its elements are symmetric and lie in $\\mathbb{F}_q[x_1^{q-1},\\dots,x_n^{q-1}]$. Also $A^{(1)}_m=\\mathbb{F}_q[x_1^{q-1}]$, and $(x_1\\cdots x_n)^{q^m-1}\\in A^{(n)}_m\\setminus\\mathcal{D}_n$ for $n\\ge2$, $m>0$.\n\n**Conjecture.** For every $n\\ge 2$ (and all $q$, $m$), $A^{(n)}_m$ is generated as a $\\mathcal{D}_n$-module by $G^{(n)}_m=\\{1\\}\\cup\\{\\delta_n(g): g\\in A^{(n-1)}_m\\}$.\n\nThe paper proves a stronger form for $n=2$: $A^{(2)}_m$ is free with basis $\\{1\\}\\cup\\{\\delta_2(x_1^{s(q-1)}):2\\le s\\le q\\}$. Ambiguity: the precise definition of $\\delta_{n;m}$ must be taken from the source (Lemma \"functional_eq\", equation \"fundamental_functional_eq\") or from Ha–Hai–Nghia 2024.",
+   "source_tex": "\\label{conj:polynomiality}\n   For $n\\geq 2$, $A_{m}^{(n)}$ is generated as a $\\mathcal{D}_n$-module by the set\n    \\begin{equation*}\n        G_{m}^{(n)} = \\{1\\}\\cup \\{\\delta_{n}(g)\\mid g\\in A_{m}^{(n-1)}\\}.\n    \\end{equation*}",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Algebraic Combinatorics"
+}

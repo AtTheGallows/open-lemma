@@ -1,0 +1,77 @@
+{
+ "arxiv": "2607.03116",
+ "version": "v1",
+ "title": "A Lam--Postnikov--Pylyavskyy inequality for hybrid Grothendieck polynomials",
+ "authors": [
+  "Peter L. Guo",
+  "Mingyang Kang",
+  "Jiaji Liu"
+ ],
+ "date": "2026-07-03",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "We prove a multivariate Lam--Postnikov--Pylyavskyy type inequality for hybrid Grothendieck polynomials, unifying and refining results for stable and dual stable Grothendieck polynomials established by Chan--Chen--Pak--Soskin. We also conjecture extensions of the Lam--Postnikov--Pylyavskyy inequality and a conjecture by Thomas--Yong to the (equivariant) Schubert and Grothendieck polynomial setting.",
+ "problems": [
+  {
+   "id": "2607.03116-01",
+   "label": "con-1jefi",
+   "attribution": "vexillary Schubert LPP inequality",
+   "statement": "**Notation.** For $w\\in S_n$, the Lehmer code is $c(w)=(c_1(w),\\dots,c_n(w))$ with $c_i(w)=\\#I_i(w)$, where $I_i(w)=\\{j: i<j\\le n,\\ w(i)>w(j)\\}$. A sequence $(c_1,\\dots,c_n)$ with $0\\le c_i\\le n-i$ is the code of exactly one permutation in $S_n$. Define $u\\vee v$ and $u\\wedge v$ as the permutations whose Lehmer codes are the componentwise maximum and componentwise minimum of $c(u)$ and $c(v)$. (The excerpt does not state this definition. I inferred it from the paper's worked example and checked that it agrees: $u=5712364$, $v=3514672$ give $u\\vee v=5713462$ and $u\\wedge v=3512476$.)\n\n$\\mathfrak S_w(\\mathbf x)$ is the Schubert polynomial of Lascoux–Schützenberger. For polynomials $f,g$, write $f\\le_{\\mathfrak S} g$ if $g-f$ is a nonnegative integer combination of Schubert polynomials $\\mathfrak S_w$, $w\\in S_\\infty$.\n\nA permutation $w$ is vexillary if it avoids $2143$: there are no $i<j<k<\\ell$ with $w(j)<w(i)<w(\\ell)<w(k)$.\n\nThe Wachs flag is defined as follows. For each $i$ with $c_i(w)>0$, set $\\beta_i(w)=\\min I_i(w)-1$. Then $\\phi(w)$ is the multiset $\\{\\beta_i(w): c_i(w)>0\\}$ written as a weakly increasing sequence.\n\nFor sequences $a=(a_1,\\dots,a_r)$ and $b=(b_1,\\dots,b_s)$, write $a\\preceq b$ if $a$ is a prefix of $b$, i.e. $r\\le s$ and $a_i=b_i$ for all $i\\le r$.\n\n**Conjecture.** Let $u,v\\in S_n$ be vexillary with $\\phi(u)\\preceq\\phi(v)$. Then\n$$\\mathfrak S_u(\\mathbf x)\\,\\mathfrak S_v(\\mathbf x)\\ \\le_{\\mathfrak S}\\ \\mathfrak S_{u\\vee v}(\\mathbf x)\\,\\mathfrak S_{u\\wedge v}(\\mathbf x).$$\nIn other words, the difference $\\mathfrak S_{u\\vee v}\\mathfrak S_{u\\wedge v}-\\mathfrak S_u\\mathfrak S_v$ is Schubert-positive. Note that $u\\vee v$ and $u\\wedge v$ need not be vexillary. The authors report verifying the conjecture for $n\\le 8$. When $u$ and $v$ are both $k$-Grassmannian, it reduces to the Lam–Postnikov–Pylyavskyy inequality for Schur polynomials.",
+   "source_tex": "\\label{con-1jefi}\nLet $u,v\\in S_n$ be vexillary permutations.  Suppose that their Wachs\nflags satisfy $\\phi(u)\\preceq \\phi(v)$.\nThen\n\\[\n\\mathfrak S_u(\\mathbf x) \\mathfrak S_v(\\mathbf x)\n\\leq_{\\mathfrak S}\n\\mathfrak S_{u\\vee v}(\\mathbf x) \\mathfrak S_{u\\wedge v}(\\mathbf x).\n\\]",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2607.03116-02",
+   "label": "con-1jefi-equi",
+   "attribution": "vexillary equivariant Schubert LPP inequality",
+   "statement": "**Notación.** Para $w\\in S_n$, el código de Lehmer es $c(w)=(c_1,\\dots,c_n)$, con $c_i=\\#\\{j>i: w(j)<w(i)\\}$. Una permutación queda determinada por su código. Para $u,v\\in S_n$ se definen $u\\vee v$ y $u\\wedge v$ como las permutaciones cuyos códigos son, respectivamente, el máximo y el mínimo componente a componente de $c(u)$ y $c(v)$. Esto se ha comprobado con el ejemplo del artículo: $c(5713462)=(4,5,0,1,1,1,0)$ y $c(3512476)=(2,3,0,0,0,1,0)$. Ambos vectores son siempre códigos válidos, porque cualquier vector con $c_i\\le n-i$ lo es.\n\n$w$ es *vexilar* si evita el patrón $2143$. La *bandera de Wachs* $\\phi(w)$ de una $w$ vexilar se obtiene así: para cada $i$ con $c_i>0$ se toma $e_i=\\max\\{j\\ge i: c_j\\ge c_i\\}$, y las entradas $e_i$ se listan de forma débilmente creciente, emparejadas con la partición $\\lambda(w)$, que es el código ordenado de forma decreciente. Esto reproduce el ejemplo del artículo: $\\phi(5712364)=(2,2,6)$ y $\\phi(3514672)=(2,2,6,6,6)$. El orden $\\phi(u)\\preceq\\phi(v)$ **no se define en el extracto**. La lectura plausible es: $\\ell(\\phi(u))\\le\\ell(\\phi(v))$ y $\\phi(u)_i\\le\\phi(v)_i$ para $i\\le\\ell(\\phi(u))$. Si ambas permutaciones son $k$-Grassmannianas, ambas banderas son constantes iguales a $k$ y la condición debe reducirse a la desigualdad LPP clásica. Hay que confirmar esta definición en el artículo.\n\n**Polinomios de Schubert dobles.** $\\mathfrak S_{w_0}(\\mathbf x;\\mathbf y)=\\prod_{i+j\\le n}(x_i-y_j)$. Si $w(i)<w(i+1)$, entonces $\\mathfrak S_w=\\partial_i\\mathfrak S_{ws_i}$, donde $\\partial_i$ es la diferencia dividida en las variables $\\mathbf x$. Sea $\\alpha_i=y_{i+1}-y_i$. Se escribe $f\\le^{\\mathrm{equiv}}_{\\mathfrak S} g$ si $g-f\\in\\sum_w\\mathbb R_{\\ge0}[\\alpha_1,\\alpha_2,\\dots]\\,\\mathfrak S_w(\\mathbf x;\\mathbf y)$. Es decir, al desarrollar $g-f$ en la base de Schubert doble (sobre $\\mathbb Z[\\mathbf y]$, con $w\\in S_\\infty$), cada coeficiente es un polinomio en las $\\alpha_i$ con coeficientes no negativos.\n\n**Conjetura.** Sean $u,v\\in S_n$ vexilares con $\\phi(u)\\preceq\\phi(v)$. Entonces\n$$\\mathfrak S_u(\\mathbf x;\\mathbf y)\\,\\mathfrak S_v(\\mathbf x;\\mathbf y)\\le^{\\mathrm{equiv}}_{\\mathfrak S}\\mathfrak S_{u\\vee v}(\\mathbf x;\\mathbf y)\\,\\mathfrak S_{u\\wedge v}(\\mathbf x;\\mathbf y).$$\nCon $\\mathbf y=0$ se recupera la versión no equivariante, verificada en el artículo para $n\\le 8$.",
+   "source_tex": "\\label{con-1jefi-equi}\nLet $u,v\\in S_n$ be vexillary permutations.  Suppose that their Wachs\nflags satisfy $\\phi(u)\\preceq \\phi(v)$.\nThen\n\\[\n\\mathfrak S_u(\\mathbf x; \\mathbf y) \\mathfrak S_v(\\mathbf x; \\mathbf y)\n\\leq_{\\mathfrak S}^{\\mathrm{equiv}}\n\\mathfrak S_{u\\vee v}(\\mathbf x; \\mathbf y) \\mathfrak S_{u\\wedge v}(\\mathbf x; \\mathbf y).\n\\]\nThis conjecture  will  specialize to Conjecture \\ref{con-1jefi}  by taking $\\mathbf y=\\mathbf 0$.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2607.03116-03",
+   "label": "equi-nlvnsln-12",
+   "attribution": "equivariant Schur LPP inequality",
+   "statement": "Fix $k\\ge 1$ and variables $\\mathbf x_k=(x_1,\\dots,x_k)$, $\\mathbf y=(y_1,y_2,\\dots)$. For a partition $\\lambda$ with $\\ell(\\lambda)\\le k$, the double (factorial) Schur polynomial is\n$$s_\\lambda(\\mathbf x_k;\\mathbf y)=\\sum_{T}\\prod_{(i,j)\\in\\lambda}\\bigl(x_{T(i,j)}-y_{T(i,j)+j-i}\\bigr),$$\nthe sum over semistandard Young tableaux $T$ of shape $\\lambda$ with entries in $\\{1,\\dots,k\\}$; set $s_\\lambda(\\mathbf x_k;\\mathbf y)=0$ if $\\ell(\\lambda)>k$. Equivalently, $s_\\lambda(\\mathbf x_k;\\mathbf y)=\\mathfrak S_w(\\mathbf x;\\mathbf y)$ for the Grassmannian permutation $w$ with unique descent at $k$ and shape $\\lambda$, where double Schubert polynomials are defined by $\\mathfrak S_{w_0}=\\prod_{i+j\\le n}(x_i-y_j)$ and $\\mathfrak S_{w}=\\partial_i\\mathfrak S_{ws_i}$ when $w(i)<w(i+1)$ ($\\partial_i$ acting on $\\mathbf x$). (Ambiguity: the paper gives no explicit formula for the double Schur polynomial, only this identification; the tableau formula above is the standard one consistent with it.)\n\nLet $\\alpha_i=y_{i+1}-y_i$. For polynomials $f,g$ (symmetric in $\\mathbf x_k$, coefficients polynomial in $\\mathbf y$), write $f\\le_s^{\\mathrm{equiv}} g$ if\n$$g-f\\in\\sum_{\\nu}\\mathbb R_{\\ge0}[\\alpha_1,\\alpha_2,\\dots]\\cdot s_\\nu(\\mathbf x_k;\\mathbf y),$$\ni.e. when $g-f$ is expanded in the basis $\\{s_\\nu(\\mathbf x_k;\\mathbf y)\\}_{\\ell(\\nu)\\le k}$, each coefficient is a polynomial in the $\\alpha_i$ with nonnegative coefficients. For partitions $\\lambda,\\mu$ let $\\lambda\\vee\\mu=(\\max(\\lambda_i,\\mu_i))_i$ and $\\lambda\\wedge\\mu=(\\min(\\lambda_i,\\mu_i))_i$.\n\nConjecture: for all $k$ and all partitions $\\lambda,\\mu$,\n$$s_\\lambda(\\mathbf x_k;\\mathbf y)\\,s_\\mu(\\mathbf x_k;\\mathbf y)\\ \\le_s^{\\mathrm{equiv}}\\ s_{\\lambda\\vee\\mu}(\\mathbf x_k;\\mathbf y)\\,s_{\\lambda\\wedge\\mu}(\\mathbf x_k;\\mathbf y).$$\nSetting $\\mathbf y=0$ recovers the Lam–Postnikov–Pylyavskyy theorem that $s_{\\lambda\\vee\\mu}s_{\\lambda\\wedge\\mu}-s_\\lambda s_\\mu$ is Schur-positive.",
+   "source_tex": "\\label{equi-nlvnsln-12}\nFor   partitions $\\lambda$ and $\\mu$, we have\n\\[\n   s_\\lambda(\\mathbf x_k; \\mathbf y)s_\\mu(\\mathbf x_k; \\mathbf y)\n   \\leq_s^{\\mathrm{{equiv}}}\n   s_{\\lambda\\vee\\mu}(\\mathbf x_k; \\mathbf y)s_{\\lambda\\wedge\\mu}(\\mathbf x_k; \\mathbf y).\n\\]\nThis conjecture will   specialize  to the classical  LPP inequality  by taking $\\mathbf y=\\mathbf 0$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2607.03116-04",
+   "label": "con-1jefi-G",
+   "attribution": "vexillary Grothendieck LPP inequality",
+   "statement": "Setting. For $w\\in S_n$, define the $\\beta$-Grothendieck polynomial $\\mathfrak G^{(\\beta)}_w(\\mathbf x)\\in\\mathbb Z[\\beta][x_1,\\dots,x_n]$ (Fomin–Kirillov) by $\\mathfrak G^{(\\beta)}_{w_0}=x_1^{n-1}x_2^{n-2}\\cdots x_{n-1}$ and $\\mathfrak G^{(\\beta)}_{ws_i}=\\pi^{(\\beta)}_i\\mathfrak G^{(\\beta)}_w$ whenever $\\ell(ws_i)<\\ell(w)$. Here $\\pi^{(\\beta)}_i(f)=\\partial_i\\big((1+\\beta x_{i+1})f\\big)$ and $\\partial_i f=(f-s_if)/(x_i-x_{i+1})$. At $\\beta=0$ this gives the Schubert polynomials $\\mathfrak S_w$; at $\\beta=-1$ it gives the Lascoux–Schützenberger Grothendieck polynomials. For polynomials $f,g$, write $f\\le_{\\mathfrak G^{(\\beta)}} g$ if $g-f\\in\\sum_{w}\\mathbb R_{\\ge0}[\\beta]\\,\\mathfrak G^{(\\beta)}_w$, where $w$ runs over permutations in $S_\\infty$.\n\nA permutation is vexillary if it is $2143$-avoiding. A vexillary permutation $w$ is determined by its shape $\\lambda(w)$ (the partition obtained by sorting its Lehmer code) and its Wachs flag $\\phi(w)$, a weakly increasing sequence of flag bounds, one per row of $\\lambda(w)$.\n\nConjecture (Guo–Kang–Liu, 2026). Let $u,v\\in S_n$ be vexillary with $\\phi(u)\\preceq\\phi(v)$. Then\n$$\\mathfrak G^{(\\beta)}_u\\,\\mathfrak G^{(\\beta)}_v\\le_{\\mathfrak G^{(\\beta)}}\\mathfrak G^{(\\beta)}_{u\\vee v}\\,\\mathfrak G^{(\\beta)}_{u\\wedge v}.$$\n\nAmbiguity / missing definitions. The excerpt does not define the following:\n- the precise convention for the Wachs flag $\\phi(w)$;\n- the partial order $\\preceq$ on flags;\n- the vexillary permutations $u\\vee v$ and $u\\wedge v$.\n\nPresumably $u\\vee v$ and $u\\wedge v$ are the vexillary permutations with shapes $\\lambda(u)\\vee\\lambda(v)$ and $\\lambda(u)\\wedge\\lambda(v)$ (componentwise max and min of the parts, i.e. union and intersection of diagrams) and with suitably combined flags. These definitions must be taken from the earlier part of the paper (the Schubert version, Conjecture con-1jefi).\n\nSpecial cases. At $\\beta=0$ this is the paper's vexillary Schubert LPP conjecture. For $k$-Grassmannian $u,v$ (with $\\beta=1$) it reduces to Thomas–Yong's Conjecture 9.2: $\\widetilde G_\\lambda\\widetilde G_\\mu\\le_{\\widetilde G}\\widetilde G_{\\lambda\\vee\\mu}\\widetilde G_{\\lambda\\wedge\\mu}$ for stable Grothendieck polynomials.",
+   "source_tex": "\\label{con-1jefi-G}\nLet $u,v\\in S_n$ be vexillary permutations.  Suppose that their Wachs\nflags satisfy $\\phi(u)\\preceq \\phi(v)$.\nThen\n\\[\n\\mathfrak{G}_u^{(\\beta)}(\\mathbf x)\\mathfrak{G}_v^{(\\beta)}(\\mathbf x)\n\\leq_{\\mathfrak{G}^{(\\beta)}}\n\\mathfrak{G}^{(\\beta)}_{u\\vee v}(\\mathbf x)\\mathfrak{G}^{(\\beta)}_{u\\wedge v}(\\mathbf x).\n\\]\nThis conjecture will specialize to Conjecture \\ref{con-1jefi} by taking $\\beta=0$.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2607.03116-05",
+   "label": "dsj-0sdj-09",
+   "attribution": null,
+   "statement": "Let $\\mathbf x=(x_1,x_2,\\dots)$. For a partition $\\lambda$, a set-valued tableau of shape $\\lambda$ is a filling of each cell of the Young diagram of $\\lambda$ with a nonempty finite subset of $\\mathbb Z_{>0}$ such that $\\max(A)\\le\\min(B)$ when $B$ is right of $A$ in the same row, and $\\max(A)<\\min(B)$ when $B$ is directly below $A$ in the same column. Define the (sign-normalized, $\\beta=1$) stable Grothendieck polynomial\n$$\\widetilde G_\\lambda(\\mathbf x)=\\sum_{T}\\ \\mathbf x^{T},$$\nsummed over all set-valued tableaux $T$ of shape $\\lambda$, where $\\mathbf x^T=\\prod_i x_i^{\\#\\{\\text{occurrences of } i \\text{ in } T\\}}$. (Equivalently, $\\widetilde G_\\lambda=\\beta^{-|\\lambda|}G^{(\\beta)}_\\lambda$ at $\\beta=1$ in the Fomin–Kirillov convention where all coefficients are nonnegative; the source only writes $\\widetilde G_\\lambda$, and this is the standard convention for which products expand positively.) By Buch's theorem, $\\widetilde G_\\lambda\\widetilde G_\\mu=\\sum_\\nu c_{\\lambda\\mu}^{\\nu}\\widetilde G_\\nu$ is a finite sum with $c^\\nu_{\\lambda\\mu}\\in\\mathbb Z_{\\ge0}$.\nFor symmetric (formal) series $f,g$ write $f\\le_{\\widetilde G} g$ if $g-f=\\sum_\\nu a_\\nu\\widetilde G_\\nu$ with all $a_\\nu\\ge 0$.\nFor partitions $\\lambda=(\\lambda_1\\ge\\lambda_2\\ge\\cdots)$ and $\\mu$, set $\\lambda\\vee\\mu=(\\max(\\lambda_i,\\mu_i))_i$ and $\\lambda\\wedge\\mu=(\\min(\\lambda_i,\\mu_i))_i$.\nConjecture (Thomas–Yong, Conj. 9.2): for all partitions $\\lambda,\\mu$,\n$$\\widetilde G_\\lambda(\\mathbf x)\\,\\widetilde G_\\mu(\\mathbf x)\\ \\le_{\\widetilde G}\\ \\widetilde G_{\\lambda\\vee\\mu}(\\mathbf x)\\,\\widetilde G_{\\lambda\\wedge\\mu}(\\mathbf x),$$\ni.e. $c^{\\nu}_{\\lambda\\vee\\mu,\\lambda\\wedge\\mu}\\ge c^{\\nu}_{\\lambda\\mu}$ for every $\\nu$.",
+   "source_tex": "{TY-1}}]\\label{dsj-0sdj-09}\nFor   partitions $\\lambda$ and $\\mu$, we have\n\\[\n   \\widetilde{G}_\\lambda(\\mathbf x)\\widetilde{G}_\\mu(\\mathbf x)\n\\leq_{\\widetilde{G}}\n   \\widetilde{G}_{\\lambda\\vee\\mu}(\\mathbf x)\\widetilde{G}_{\\lambda\\wedge\\mu}(\\mathbf x).\n\\]",
+   "self_contained": false,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Symmetric Functions"
+}

@@ -1,0 +1,30 @@
+{
+ "arxiv": "2610.03131",
+ "version": "v1",
+ "title": "A note on partitioning the vertex set of a graph into a dominating set and a locating dominating set",
+ "authors": [
+  "Dipayan Chakraborty",
+  "Florent Foucaud",
+  "Michael A. Henning",
+  "Tero Laihonen"
+ ],
+ "date": "2026-10-02",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "A set $S$ of vertices in a graph $G$ is a dominating set of $G$ if every vertex not in $S$ has a neighbor in $S$, where two vertices are neighbors if they are adjacent. The domination number, $γ(G)$, of $G$ is the minimum cardinality among all dominating sets of $G$. Given a set $S$ of vertices of a graph $G$, two vertices are located by $S$ if they have distinct sets of neighbors in $S$. Moreover, if $S$ locates every pair of vertices not in $S$, then it is called a locating set of $G$. A locating dominating set of $G$ is both a dominating and a locating set of $G$. The locating domination number, $γ^{\\rm LD}(G)$, is the minimum cardinality among all locating dominating sets of $G$. A notable conjecture in the study of locating dominating sets is to show that the locating domination number of an isolate-free and twin-free graph of order $n$ is at most $\\frac{1}{2}n$. So far, the best approximation to this upper bound conjecture is known to be $\\left \\lceil \\frac{5}{8}n \\right \\rceil$. Much in line with the conjecture, an even stronger reformulation proposed in the literature asks if it is possible to partition the vertex set of an isolate-free and twin-free graph into two locating sets. However, such partitions into locating sets may not exist if the graph is also allowed to have twins. Continuing with this line of research, we show that if $G$ is an isolate-free (and not necessarily twin-free) graph, then the vertex set of $G$ can be partitioned into a dominating set and a locating dominating set. As a consequence, we infer that every isolate-free graph $G$ of order $n$ satisfies $γ(G) + γ^{\\rm LD}(G) \\le n$, and we show that the last bound is tight. Moreover, our proof of the existence of a partition of the vertex set of an isolate-free graph into a dominating and a locating dominating set also provides a polynomial-time algorithm to construct such a partition.",
+ "problems": [
+  {
+   "id": "2610.03131-01",
+   "label": "conj:Ldom-bound",
+   "attribution": null,
+   "statement": "Let $G=(V,E)$ be a finite simple undirected graph of order $n=|V|$ (not necessarily connected). $G$ is \\emph{isolate-free} if it has no vertex of degree $0$. Two distinct vertices $u,v$ are \\emph{twins} if $N(u)=N(v)$ (open twins) or $N[u]=N[v]$ (closed twins), where $N(x)$ is the open neighbourhood and $N[x]=N(x)\\cup\\{x\\}$; $G$ is \\emph{twin-free} if it has no pair of twins. A set $S\\subseteq V$ is \\emph{dominating} if every $v\\in V\\setminus S$ has a neighbour in $S$. $S$ is a \\emph{locating-dominating set} (LD-set) if it is dominating and $N(u)\\cap S\\neq N(v)\\cap S$ for all distinct $u,v\\in V\\setminus S$. The locating-domination number $\\gamma^{LD}(G)$ is the minimum size of an LD-set of $G$.\n\nConjecture (Garijo, González, Márquez 2014; reformulated by Foucaud and Henning 2016): if $G$ is isolate-free and twin-free of order $n$, then $\\gamma^{LD}(G)\\le n/2$.",
+   "source_tex": "{\\rm (\\cite{GaGpMa-14,FoHe-16b})}\n\\label{conj:Ldom-bound}\nIf $G$ is an isolate-free, twin-free graph of order~$n$, then $\\gL(G) \\le \\frac{1}{2}n$.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Designs & Codes"
+}

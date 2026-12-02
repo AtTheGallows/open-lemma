@@ -1,0 +1,27 @@
+{
+ "arxiv": "2611.41076",
+ "version": "v1",
+ "title": "On the lower bounds of the variance of a reflexive polytope",
+ "authors": [
+  "Antoine Douai"
+ ],
+ "date": "2026-11-30",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "Motivated by the global version of Hertling's conjecture about the variance of the spectrum of an isolated hypersurface singularity, we suggest lower bounds for the variance of a reflexive polytope. This provides information about the h*-vectors of reflexive polytopes, in particular linear inequalities among their coefficients. We also deduce linear approximations for these coefficients in dimension four and five, highlighting \"critical\" lines.",
+ "problems": [
+  {
+   "id": "2611.41076-01",
+   "label": "conj:Conj",
+   "attribution": null,
+   "statement": "Let $P\\subset\\mathbb{R}^n$ be a reflexive lattice polytope: a full-dimensional lattice polytope containing the origin in its interior whose polar $P^\\circ$ is also a lattice polytope. Let $h^*(P)=(h^*_0,\\dots,h^*_n)$ be its Ehrhart $h^*$-vector, defined by $\\sum_{k\\ge0}|kP\\cap\\mathbb{Z}^n|t^k=\\sum_i h^*_i t^i/(1-t)^{n+1}$. Since $P$ is reflexive, $h^*$ is palindromic ($h^*_i=h^*_{n-i}$) and $h^*_0=1$. Let $\\mu_P=\\sum_i h^*_i=n!\\,\\mathrm{vol}(P)$ be the normalized volume. The spectrum of $P$ is the multiset of integers $i$, each taken with multiplicity $h^*_i$; its mean is $n/2$. The variance of $P$ is\n$$V_P=\\frac{1}{\\mu_P}\\sum_{i=0}^n h^*_i\\,(i-n/2)^2 .$$\n(Checks: for $n=2$ this gives $V_P=2/\\mu_P$, and for $n=3$ it gives $V_P=1/4+4/\\mu_P$.) Set $r_P:=V_P-n/12$ and $r_n:=\\min\\{r_P : P\\in\\mathrm{RP}_n\\}$, where $\\mathrm{RP}_n$ is the finite set of unimodular-equivalence classes of reflexive $n$-polytopes. Known values: $r_1=1/6$ and $r_2=r_3=1/18$.\n\nConjecture (Douai).\n(1) The sequence $(r_n)_{n\\ge1}$ is weakly decreasing and consists of positive rational numbers. Since $r_n$ is a minimum over a finite nonempty set of rationals, positivity is equivalent to $V_P>n/12$ for every reflexive $n$-polytope $P$.\n(2) Let $n\\ge4$. Then $r_n=r_{P_{\\max}}$, where $P_{\\max}$ is the reflexive $n$-polytope of maximal normalized volume. By Balletti–Kasprzyk–Nill, Cor. 1.2, $P_{\\max}$ is unique up to unimodular equivalence for $n\\ge4$. With the Sylvester sequence $s_1=2$, $s_{k+1}=s_k^2-s_k+1$ (so $2,3,7,43,1807,\\dots$), $P_{\\max}$ is the polar of the reflexive simplex with weights $\\bigl(1,1,\\tfrac{2(s_n-1)}{s_1},\\dots,\\tfrac{2(s_n-1)}{s_{n-1}}\\bigr)$, and $\\mu_{P_{\\max}}=2(s_n-1)^2$. Moreover, $r_P$ is close to $r_{P_{\\max}}$ if $\\mu_P$ is large enough. This last clause is informal and has no precise mathematical formulation in the source.\n\nRemark for $n=4$: $P_{\\max}$ is the polar of the simplex with weights $(1,1,12,28,42)$, with $\\mu=3528$, $|P_{\\max}\\cap\\mathbb{Z}^4|=680$ and $r_{P_{\\max}}=13/252$. For any reflexive 4-polytope, $r_P=(8+2h^*_1)/\\mu_P-1/3$, where $\\mu_P=2+2h^*_1+h^*_2$ and $h^*_1=|P\\cap\\mathbb{Z}^4|-5$. So the first claim of (2) for $n=4$ is equivalent to $(8+2h^*_1)/\\mu_P\\ge 97/252$ for every reflexive 4-polytope $P$.",
+   "source_tex": "\\label{conj:Conj}\n\\begin{enumerate}[leftmargin=*]\n\\item The sequence $(r_n)_{n\\in\\nit^*}$ is a weakly decreasing sequence of positive rational numbers.\n\\item Let $n\\geq 4$. Then $r_n =r_{P_{\\max}}$ where $P_{\\max}$ is the reflexive polytope with maximal normalized volume and $r_P$ is close to $r_{P_{\\max}}$ if $\\mu_P$ is large enough.\n\\end{enumerate}",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Polytopes & Discrete Geometry"
+}

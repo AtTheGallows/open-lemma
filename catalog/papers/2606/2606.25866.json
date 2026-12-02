@@ -1,0 +1,51 @@
+{
+ "arxiv": "2606.25866",
+ "version": "v3",
+ "title": "Proofs of five conjectural identities on modular rank four Nahm sums",
+ "authors": [
+  "Haijun Li"
+ ],
+ "date": "2026-06-24",
+ "category": "math.NT",
+ "area": "Number Theory",
+ "abstract": "Nahm sums and Rogers-Ramanujan type identities have attracted considerable attention in recent years. In this paper, we provide analytic proofs of five conjectural identities on modular rank four Nahm sums that were proposed by Cao and Wang. Moreover, we reveal that the conjectures of Shi-Wang and Cao-Wang are closely related.",
+ "problems": [
+  {
+   "id": "2606.25866-01",
+   "label": "conj:CW33",
+   "attribution": null,
+   "statement": "Notation: $q$ is a formal variable (or $|q|<1$). For $n\\ge 0$, $(a;q)_n=\\prod_{m=0}^{n-1}(1-aq^m)$, $(a;q)_\\infty=\\prod_{m\\ge0}(1-aq^m)$, and $J_k:=(q^k;q^k)_\\infty$.\n\nConjecture (Cao–Wang, Conjecture 3.3 in CW25; restated as open in H. Li, \"Proofs of five conjectural identities on modular rank four Nahm sums\"). As formal power series in $q$,\n$$\\sum_{i,j,k,l\\ge 0}\\frac{q^{2i^2+j^2+2k^2+l^2-2ik-2il-jl+2i-j-2k}}{(q^2;q^2)_i(q^2;q^2)_j(q^2;q^2)_k(q^2;q^2)_l}=9\\,\\frac{J_3^3J_6^2}{J_1J_2^4}.$$\n(The quadratic form $2i^2+j^2+2k^2+l^2-2ik-2il-jl$ is positive definite, so the left side is a well-defined power series with integer coefficients. It is a rank-four Nahm sum with matrix $A=\\begin{pmatrix}4&0&-2&-2\\\\0&2&0&-1\\\\-2&0&4&0\\\\-2&-1&0&2\\end{pmatrix}$ in $q^{\\frac12 n^TAn+b^Tn}/\\prod(q^2;q^2)_{n_i}$ form.)\n\nLi shows that this would follow from an auxiliary conjecture: with\n$\\hat Z_e(q)=\\sum_{a,j,s\\ge0}\\frac{q^{a^2-aj+j^2-j+2s^2+2s-2sj}}{(q^2;q^2)_a(q^2;q^2)_j(q^2;q^2)_{2s}}$ and $\\hat Z_o(q)=\\sum_{a,j,s\\ge0}\\frac{q^{a^2-aj+j^2-j+2s^2+4s+1-(2s+1)j}}{(q^2;q^2)_a(q^2;q^2)_j(q^2;q^2)_{2s+1}}$, one should have $\\hat Z_e=3\\frac{J_3^3}{J_1J_2^2J_6}f(q^4,q^8)$ and $\\hat Z_o=3\\frac{J_3^3}{J_1J_2^2J_6}f(q^2,q^{10})$, where $f(a,b)=\\sum_{n\\in\\mathbb Z}a^{n(n+1)/2}b^{n(n-1)/2}$ is Ramanujan's theta function.",
+   "source_tex": "{CW25}}]\\label{conj:CW33}\nWe have\n\\begin{align}\n\\sum_{i,j,k,l \\geq 0}\n\\frac{\n  q^{2i^2 + j^2 + 2k^2 + l^2 - 2ik - 2il - jl + 2i - j - 2k}\n}{\n  (q^2; q^2)_i (q^2; q^2)_j (q^2; q^2)_k (q^2; q^2)_l\n}\n= 9 \\frac{J_3^3 J_6^2}{J_1 J_2^4}.\\label{CW33}\n\\end{align}",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2606.25866-02",
+   "label": "conj:LI",
+   "attribution": null,
+   "statement": "Notation: $|q|<1$ (or formal power series in $q$). $(a;q)_n=\\prod_{k=0}^{n-1}(1-aq^k)$, $(a;q)_\\infty=\\prod_{k\\ge0}(1-aq^k)$, $J_k:=(q^k;q^k)_\\infty$. Ramanujan's theta function is $f(a,b):=\\sum_{n\\in\\mathbb Z} a^{n(n+1)/2}b^{n(n-1)/2}=(-a;ab)_\\infty(-b;ab)_\\infty(ab;ab)_\\infty$ (standard convention, assumed; the paper's definitions section is not quoted).\n\nDefine\n$$\\hat Z_e(q):=\\sum_{a,j,s\\ge0}\\frac{q^{a^2-aj+j^2-j+2s^2+2s-2sj}}{(q^2;q^2)_a(q^2;q^2)_j(q^2;q^2)_{2s}},$$\n$$\\hat Z_o(q):=\\sum_{a,j,s\\ge0}\\frac{q^{a^2-aj+j^2-j+2s^2+4s+1-(2s+1)j}}{(q^2;q^2)_a(q^2;q^2)_j(q^2;q^2)_{2s+1}}.$$\nConjecture:\n$$\\hat Z_e(q)=3\\,\\frac{J_3^3}{J_1J_2^2J_6}\\,f(q^4,q^8),\\qquad \\hat Z_o(q)=3\\,\\frac{J_3^3}{J_1J_2^2J_6}\\,f(q^2,q^{10}).$$\n(The author shows that these two identities together imply Cao–Wang's Conjecture 3.3: $\\sum_{i,j,k,l\\ge0} q^{2i^2+j^2+2k^2+l^2-2ik-2il-jl+2i-j-2k}/((q^2;q^2)_i(q^2;q^2)_j(q^2;q^2)_k(q^2;q^2)_l)=9J_3^3J_6^2/(J_1J_2^4)$.) Note: exponents may be negative for individual terms (e.g. $j$ large, $a,s$ small); convergence as formal series should be checked, since the quadratic form in $(a,j,s)$ is positive definite only up to linear terms.",
+   "source_tex": "\\label{conj:LI}\nDefine\n\\begin{align}\n\\hZ_e(q):&=\\sum_{a, j, s\\geq 0}\\frac{q^{a^2-aj+j^2-j+2s^2+2s-2sj}}{(q^2; q^2)_a(q^2; q^2)_j(q^2; q^2)_{2s}},\\\\\n\\hZ_o(q):&=\\sum_{a, j, s\\geq 0}\\frac{q^{a^2-aj+j^2-j+2s^2+4s+1-(2s+1)j}}{(q^2; q^2)_a(q^2; q^2)_j(q^2; q^2)_{2s+1}},\n\\end{align}\nthen we have\n\\begin{align}\n\\hZ_e(q)&=3\\frac{J_3^3}{J_1J_2^2J_6}f(q^4, q^8),\\\\\n\\hZ_o(q)&=3\\frac{J_3^3}{J_1J_2^2J_6}f(q^2, q^{10}).\n\\end{align}",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2606.25866-03",
+   "label": "conj:SW14",
+   "attribution": null,
+   "statement": "Notation: for $|t|<1$ (or as formal power series in $t$), $(a;q)_n=\\prod_{m=0}^{n-1}(1-aq^m)$, $(a;q)_\\infty=\\prod_{m\\ge0}(1-aq^m)$, and $(a_1,a_2;q)_\\infty=(a_1;q)_\\infty(a_2;q)_\\infty$.\n\nConjecture (Shi–Wang, Conjecture 1.4 of [SW25], restated by H. Li). The following identity holds:\n$$\\sum_{a,b,d\\ge 0}\\frac{t^{4a^2+4ab+3b^2-2bd+d^2+4a+2b}}{(t^4;t^4)_a\\,(t^4;t^4)_b\\,(t^4;t^4)_d}=\\frac{(t^6;t^6)_\\infty\\,(t^8;t^8)_\\infty\\,(t^2,t^{10};t^{12})_\\infty}{(t^4;t^4)_\\infty^2\\,(t,t^{11};t^{12})_\\infty\\,(t^5,t^7;t^{12})_\\infty}.$$\nThe quadratic form $4a^2+4ab+3b^2-2bd+d^2$ is positive definite, so the left side is a well-defined power series in $t$ with nonnegative integer coefficients.\n\nContext: Li's paper links this identity to an identity labelled (thm21), apparently one of the Cao–Wang rank-four Nahm-sum identities proved there. The left side appears as a building block ($\\tilde Z_e,\\tilde Z_o$, obtained by splitting on parity) in the decomposition of $P\\cdot\\tilde T(t^4)$. The excerpt does not say whether the paper proves this conjecture or only relates it to (thm21). This must be checked against the full paper.",
+   "source_tex": "{SW25}}]\\label{conj:SW14}\nWe have\n\\begin{align}\\label{SW14}\n\\sum_{a, b, d \\geq 0}\n\\frac{\n  t^{4a^2 + 4ab + 3b^2 - 2bd + d^2 + 4a + 2b}\n}{\n  (t^4; t^4)_{a}(t^4; t^4)_{b}(t^4; t^4)_{d}\n}\n=\n\\frac{\n  (t^6; t^6)_\\infty (t^8; t^8)_\\infty (t^2, t^{10}; t^{12})_\\infty\n}{\n  (t^4; t^4)_\\infty^2 (t, t^{11}; t^{12})_\\infty (t^5, t^7; t^{12})_\\infty\n}.\n\\end{align}",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Partitions & q-Series"
+}

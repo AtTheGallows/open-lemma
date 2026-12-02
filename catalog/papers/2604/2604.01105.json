@@ -1,0 +1,27 @@
+{
+ "arxiv": "2604.01105",
+ "version": "v2",
+ "title": "On the Construction of Recursively Differentiable Quasigroups and an Example of a Recursive $[4,2,3]_{26}$-Code",
+ "authors": [
+  "Petr Klimov"
+ ],
+ "date": "2026-04-01",
+ "category": "cs.IT",
+ "area": "Computer Science",
+ "abstract": "In 1998, E. Couselo, S. González, V. T. Markov, and A. A. Nechaev introduced the notions of recursive codes and recursively differentiable quasigroups. They conjectured that recursive MDS codes of dimension $2$ and length $4$ exist over every finite alphabet of size $q \\not\\in \\{2, 6\\}$, and verified this conjecture in all cases except $q \\in \\{14, 18, 26, 42\\}$. In 2008, V. T. Markov, A. A. Nechaev, S. S. Skazhenik, and E. O. Tveritinov resolved the case $q=42$ by providing an explicit construction. The present paper settles the outstanding case $q=26$. The construction rests upon methods for producing recursively differentiable quasigroups and recursive MDS codes via perfect cyclic Mendelsohn designs. Moreover, we sharpen several known bounds concerning the existence of recursively $n$-differentiable quasigroups of small orders.",
+ "problems": [
+  {
+   "id": "2604.01105-01",
+   "label": "hyp",
+   "attribution": "Couselo-González-Markov-Nechaev",
+   "statement": "Let $\\Omega$ be a finite set with $|\\Omega|=q$. A binary operation $*$ on $\\Omega$ is a quasigroup if its Cayley table is a Latin square, i.e. for all $a,b$ the equations $a*x=b$ and $y*a=b$ have unique solutions. Define $a*_{-2}b=a$, $a*_{-1}b=b$, and $a*_n b=(a*_{n-2}b)*(a*_{n-1}b)$ for $n\\ge 0$. So $a*_0 b=a*b$ and $a*_1 b=b*(a*b)$. The quasigroup $(\\Omega,*)$ is recursively $n$-differentiable if $(\\Omega,*_k)$ is a quasigroup for every $0\\le k\\le n$. \"Recursively differentiable\" means recursively 1-differentiable.\n\nA full 2-recursive code of length 4 over $\\Omega$ given by $f:\\Omega^2\\to\\Omega$ is $C=\\{(u_1,u_2,u_3,u_4): u_1,u_2\\in\\Omega,\\ u_3=f(u_1,u_2),\\ u_4=f(u_2,u_3)\\}$. It is a $[4,2,3]_q$ MDS code if any two coordinates determine the codeword, i.e. its minimum Hamming distance is 3. By Couselo–González–Markov–Nechaev (Theorem 4), such a code is MDS iff $(\\Omega,f)$ is a recursively 1-differentiable quasigroup.\n\n**Conjecture (Couselo–González–Markov–Nechaev, 1998).** For every integer $q\\ge 1$ with $q\\notin\\{2,6\\}$ there is a full recursive $[4,2,3]_q$ code. Equivalently, there is a Latin square $*$ of order $q$ such that $(a,b)\\mapsto b*(a*b)$ is also a Latin square.\n\n**Status.** The 1998 paper proved this for all $q$ except $14,18,26,42$. The case $q=42$ was settled in 2008, and the present paper (Klimov, 2026) settles $q=26$. So the only remaining open cases are $q=14$ and $q=18$. Settling them requires exhibiting such a quasigroup of order 14 and one of order 18, or proving that none exists for one of them.",
+   "source_tex": "\\label{hyp}\nFor every $q \\not\\in \\{2, 6\\}$ there exists a full recursive $[4, 2, 3]_q$-code.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Information & Coding Theory"
+}

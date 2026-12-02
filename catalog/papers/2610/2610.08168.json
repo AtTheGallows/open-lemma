@@ -1,0 +1,39 @@
+{
+ "arxiv": "2610.08168",
+ "version": "v1",
+ "title": "A note on Kuperberg's quadrilateral conjecture",
+ "authors": [
+  "Viktor Vígh"
+ ],
+ "date": "2026-10-06",
+ "category": "math.MG",
+ "area": "Geometry & Topology",
+ "abstract": "Kuperberg conjectured in 1983 that every convex body $K$ in the plane is contained in a quadrilateral of area at most $\\frac{3}{\\sqrt5}\\,|K|$, the extremal bodies being the affine-regular pentagons. On the basis of numerical experiments we propose a stronger conjecture of a purely polygonal nature: every convex polygon $P$ is contained in a quadrilateral of area at most $\\frac{3}{\\sqrt5}\\,|P|$ whose sides are parallel to sides or diagonals of $P$. This \\emph{chord conjecture} implies the inequality conjectured by Kuperberg. For pentagons it is a theorem of Hong, Ismailescu, Kwak and Park, of which we give a short proof by area identities. We also show that the classical bound $\\sqrt2$ remains valid for quadrilaterals with sides parallel to chords; the proof is similar to Ismailescu's proof of this bound, but it starts from an inscribed quadrilateral of maximal area instead of a circumscribed quadrilateral of minimal area. We close with a discussion of the difficulties in reaching the constant $\\frac{3}{\\sqrt5}$.",
+ "problems": [
+  {
+   "id": "2610.08168-01",
+   "label": "conj:K",
+   "attribution": "Kuperberg",
+   "statement": "A convex body is a compact convex set $K\\subset\\mathbb R^2$ with non-empty interior; $|\\cdot|$ denotes area. Let $q(K)$ be the minimum area of a (convex) polygon with at most 4 sides containing $K$; the minimum is attained by compactness. Note that $q(K)/|K|$ is affine-invariant.\n\n**Conjecture (Kuperberg, 1983).** Every convex body $K$ in the plane satisfies\n$$q(K)\\le \\frac{3}{\\sqrt5}\\,|K| \\;(\\approx 1.3416\\,|K|),$$\nand equality holds only when $K$ is an affine-regular pentagon (the image of a regular pentagon under an invertible affine map).\n\nKnown results: $c_4:=\\sup_K q(K)/|K|$ satisfies $3/\\sqrt5\\le c_4\\le\\sqrt2$ (Chakerian–Lange). Kuperberg proved $c_4<\\sqrt2$ without an explicit bound, and Fodor–Grundbacher proved $c_4<(1-2.6\\cdot10^{-7})\\sqrt2$. The conjecture holds for pentagons (Hong–Ismailescu–Kwak–Park). Petty's theorem gives $q(K)\\le\\frac43|K|$ for centrally symmetric $K$. The paper also proposes a stronger \"chord conjecture\": every convex polygon $P$ lies in a quadrilateral of area $\\le\\frac3{\\sqrt5}|P|$ whose sides are parallel to sides or diagonals of $P$.",
+   "source_tex": "\\label{conj:K}\nEvery convex body $K$ satisfies $q(K)\\le\\frac{3}{\\sqrt5}\\,|K|$, and equality holds only for affine-regular pentagons.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2610.08168-02",
+   "label": "conj:chord",
+   "attribution": "chord conjecture",
+   "statement": "Let $P\\subset\\mathbb R^2$ be a convex polygon with area $|P|>0$ (the abstract says \"convex polygon\"; the conjecture itself says only \"polygon\", and convexity is clearly intended). A *chord* of $P$ is a segment joining two vertices of $P$, so the chords are the sides and the diagonals. A *chord quadrilateral* of $P$ is a convex polygon $Q$ with at most four sides such that $P\\subseteq Q$ and every side of $Q$ is parallel to some chord of $P$. Let $q_{\\mathrm{ch}}(P)$ be the minimum area of a chord quadrilateral of $P$. The minimum is attained, because we may assume every side of $Q$ lies on a support line of $P$ in one of the finitely many chord directions, so only finitely many candidates need checking. The ratio $q_{\\mathrm{ch}}(P)/|P|$ is affine invariant, and $q_{\\mathrm{ch}}(P)=|P|$ when $P$ has at most 4 vertices.\n\n**Conjecture (chord conjecture, Vígh 2026).** Every convex polygon $P$ satisfies\n$$q_{\\mathrm{ch}}(P)\\le \\frac{3}{\\sqrt5}\\,|P|,$$\nwith equality only when $P$ is an affine-regular pentagon.\n\nAmbiguities: (i) The source says \"polygon\" without the word convex. (ii) It does not say whether vertices must be strict corners (no three consecutive vertices collinear). This matters for the equality case and for which chord directions are available. Here we take vertices to be strict corners. (iii) The definition of chord quadrilateral does not state that $Q$ is convex. A polygon with at most 4 sides that contains $P$ can be replaced by its convex hull, but the sides of the hull might not be parallel to chords. Here we take $Q$ to be convex.\n\nKnown: the case of pentagons is a theorem of Hong, Ismailescu, Kwak and Park. The weaker bound $q_{\\mathrm{ch}}(P)\\le\\sqrt2\\,|P|$ is proved in the paper. The conjecture implies the inequality in Kuperberg's 1983 conjecture: $q(K)\\le\\frac{3}{\\sqrt5}|K|$ for every planar convex body $K$, where $q$ is the minimum area of an enclosing quadrilateral.",
+   "source_tex": "\\label{conj:chord}\nEvery polygon $P$ satisfies $\\qch(P)\\le\\frac3{\\sqrt5}\\,|P|$, and equality holds only for affine-regular pentagons.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Metric & Discrete Geometry"
+}

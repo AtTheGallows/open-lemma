@@ -1,0 +1,39 @@
+{
+ "arxiv": "2605.24571",
+ "version": "v1",
+ "title": "$t$-tone edge coloring of graphs",
+ "authors": [
+  "Hadeel Al Bazzal"
+ ],
+ "date": "2026-05-23",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "In this paper, we introduce the notion of $t$-tone edge coloring. A $t$-tone edge $k$-coloring of a graph $G$ assigns to each edge of $G$ a set of $t$ distinct colors from $\\{1,\\dots,k\\}$ such that any two edges at distance $d$ share fewer than $d$ common colors. The $t$-tone chromatic index of $G$, denoted by $τ'_t(G)$, is the minimum integer $k$ for which $G$ admits a $t$-tone edge $k$-coloring. We focus on the case $t=2$ and establish several upper bounds on $τ'_2$. In particular, for every graph $G$ with maximum degree $Δ(G)\\ge2$, we prove that $τ'_2(G)\\le 6Δ(G)-4$, improving the corresponding bound derived from the vertex analogue. We also show that every tree $T$ with $Δ(T)\\ge3$ satisfies $τ'_2(T)=2Δ(T)$. Furthermore, every planar graph $G$ satisfies $τ'_2(G)\\le \\max\\{41,3Δ(G)+5\\}$, while every outerplanar graph $G$ satisfies $τ'_2(G)\\le \\max\\{14,3Δ(G)\\}$. For subcubic graphs $G$, the vertex analogue yields $τ'_2(G)\\le12$. We improve this bound to $11$ for claw-free subcubic graphs and to $10$ for $2$-degenerate subcubic graphs. Finally, we propose two conjectures concerning optimal bounds for cubic and $K_4$-free cubic graphs, and establish them for series-parallel subcubic multigraphs and subcubic outerplanar graphs, respectively.",
+ "problems": [
+  {
+   "id": "2605.24571-01",
+   "label": "c1",
+   "attribution": null,
+   "statement": "Let $G$ be a finite simple graph. For edges $e,f\\in E(G)$ define their distance $d(e,f)$ as the distance between $e$ and $f$ in the line graph $L(G)$ (so distinct edges sharing an endpoint are at distance 1; equivalently $d(e,f)=1+\\min\\{d_G(x,y): x\\in e, y\\in f\\}$ for $e\\neq f$). A $2$-tone edge $k$-coloring of $G$ is a map $f$ assigning to each edge $e$ a 2-element subset $f(e)\\subseteq\\{1,\\dots,k\\}$ such that for any two distinct edges $e,e'$ at distance $d$, $|f(e)\\cap f(e')|<d$. Concretely: adjacent edges get disjoint label pairs, edges at distance 2 share at most one color, edges at distance $\\ge 3$ are unconstrained. (Equivalently, this is a 2-tone vertex coloring of $L(G)$.) The $2$-tone chromatic index $\\tau'_2(G)$ is the least $k$ for which such a coloring exists.\n\nConjecture: every cubic (3-regular) graph $G$ satisfies $\\tau'_2(G)\\le 9$. The bound is attained by $K_4$ ($\\tau'_2(K_4)=9$). (The paper says \"cubic graph\"; we read it as simple graphs, not necessarily connected — connectivity is irrelevant since components are colored independently. The paper's definition of edge distance is not shown in the excerpt; the line-graph distance is the natural reading and matches the vertex analogue.)",
+   "source_tex": "\\label{c1}\nIf $G$ is a cubic graph, then $\\tau'_2(G)\\le 9$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2605.24571-02",
+   "label": "c2",
+   "attribution": null,
+   "statement": "Let $G$ be a finite simple graph. For edges $e,f\\in E(G)$, let $d(e,f)$ be the distance between $e$ and $f$ in the line graph $L(G)$. (So $d(e,f)=1$ iff $e,f$ share an endpoint, and $d(e,f)=2$ iff they are disjoint but joined by an edge.) A $2$-tone edge $k$-coloring of $G$ is a map $f$ assigning to each edge $e$ a $2$-element subset $f(e)\\subseteq\\{1,\\dots,k\\}$ such that for all distinct edges $e,e'$ at distance $d=d(e,e')$, $|f(e)\\cap f(e')|<d$. Equivalently: adjacent (incident) edges receive disjoint sets, and edges at distance $2$ share at most one color; edges at distance $\\ge3$ are unconstrained. The $2$-tone chromatic index $\\tau'_2(G)$ is the least $k$ admitting such a coloring.\nConjecture: if $G$ is a cubic (3-regular) simple graph containing no subgraph isomorphic to $K_4$ (for a cubic graph this is equivalent to $G$ having no connected component equal to $K_4$), then $\\tau'_2(G)\\le 8$.\nRemarks: the source does not formally define edge distance in the excerpt; the line-graph reading is the one consistent with $\\tau'_2(K_4)=9$ and with the proof language (\"intermediate vertices\"). The bound is sharp: the paper states $\\tau'_2(K_4-e)=8$ (presumably meaning some cubic graph containing $K_4-e$ attains 8). It is unclear whether \"cubic graph\" allows disconnected graphs; this is immaterial since $\\tau'_2$ of a disjoint union is the max over components.",
+   "source_tex": "\\label{c2}\nIf $G$ is a cubic graph that does not contain $K_4$, then $\\tau'_2(G)\\le 8$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Graph Colouring"
+}

@@ -1,0 +1,52 @@
+{
+ "arxiv": "2610.19249",
+ "version": "v1",
+ "title": "Graph binomial coefficients and a positivity conjecture of Guo and Krattenthaler",
+ "authors": [
+  "Madjid Mirzavaziri",
+  "Daniel Yaqubi"
+ ],
+ "date": "2026-10-13",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "We investigate Conjecture 7.4 of Guo and Krattenthaler \\cite{GK}, which predicts that for every positive integer $n$, the polynomial \\[ P_n(q) = \\frac{(1-q)^2}{(1-q^{10n-1})(1-q^{15n-1})}\\qbin{30n}{5n} \\] has non-negative coefficients, except for $q^1$ and $q^{125n^2-25n+3}$, which equal $-1$. We study this problem through three main perspectives: First, by linking the boundary coefficients to the second differences of the partition function, we settle the first and last $25n+1$ coefficients via a novel partition injection. Second, by introducing a ``defect'' generalization of Andrews' classical lemma, we reduce the conjecture to an almost-unimodality property and employ a uniform saddle-point analysis to prove it analytically for all large $n \\ge 2\\cdot 10^{29}$. Finally, we connect these quotients to graph binomial coefficients, providing a natural orbit-counting interpretation via Burnside's lemma on directed cycles and paths.",
+ "problems": [
+  {
+   "id": "2610.19249-01",
+   "label": "conj:GK",
+   "attribution": null,
+   "statement": "For $N\\ge k\\ge 0$ let $\\begin{bmatrix}N\\\\k\\end{bmatrix}_q=\\prod_{i=1}^{k}\\frac{1-q^{N-k+i}}{1-q^{i}}$ be the Gaussian polynomial (q-binomial coefficient). For a positive integer $n$ define\n$$P_n(q)=\\frac{(1-q)^2}{(1-q^{10n-1})(1-q^{15n-1})}\\begin{bmatrix}30n\\\\5n\\end{bmatrix}_q .$$\nGuo and Krattenthaler (Theorem 3.1 of their paper) proved that $P_n(q)$ is a polynomial in $q$ with integer coefficients. It has degree $125n^2-25n+4$ and is palindromic.\n\n**Conjecture (Guo–Krattenthaler, Conjecture 7.4).** For every positive integer $n$ and every $0\\le k\\le 125n^2-25n+4$, the coefficient $[q^k]P_n(q)$ is non-negative, with two exceptions: $k=1$ and $k=125n^2-25n+3$, where the coefficient equals $-1$.\n\nStatus according to the source paper (Mirzavaziri–Yaqubi, 2026): the first and last $25n+1$ coefficients are settled for all $n$, and the full statement is proved analytically for $n\\ge 2\\cdot 10^{29}$. The case $n<2\\cdot10^{29}$, outside the boundary ranges, apparently remains open, apart from whatever small $n$ have been checked by computer.",
+   "source_tex": "{GK}}]\\label{conj:GK}\nFor all positive integers $n$ and all $0 \\le k \\le 125n^2 - 25n + 4$, the coefficient of $q^k$ in the polynomial\n\\[\nP_n(q) = \\frac{(1-q)^2}{(1-q^{10n-1})(1-q^{15n-1})} \\qbin{30n}{5n}\n\\]\nis non-negative, except for $k=1$ and $k=125n^2 - 25n + 3$, where the coefficient equals $-1$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2610.19249-02",
+   "label": "conj:general",
+   "attribution": null,
+   "statement": "For integers $N\\ge k\\ge 0$ let $\\left[{N\\atop k}\\right]_q=\\prod_{i=1}^{k}\\frac{1-q^{N-k+i}}{1-q^{i}}\\in\\mathbb{Z}[q]$ be the Gaussian (q-binomial) polynomial. For a positive integer $m$ define\n$$P^{(m)}(q)=\\frac{(1-q)^2}{(1-q^{2m-1})(1-q^{3m-1})}\\left[{6m\\atop m}\\right]_q .$$\n(The paper shows $P^{(m)}$ is a polynomial when $m\\not\\equiv 2,3 \\pmod 5$; it is reciprocal of degree $D_m=5m^2-5m+4$.)\n\nConjecture. Let $m$ be an integer with $m\\ge 9$ or $m=5$, and $m\\not\\equiv 2,3\\pmod 5$. Then every coefficient of $P^{(m)}(q)$ is non-negative, except the coefficients of $q^1$ and of $q^{5m^2-5m+3}$, which both equal $-1$.\n\nRemarks: for $m=5n$ this is Conjecture 7.4 of Guo and Krattenthaler. The exclusions $m=1,4,6$ are genuine (for $m=4,6$ there are four coefficients equal to $-1$; for $m=1$, $P^{(1)}=1+q^2+q^4$). The paper verifies the statement for all admissible $m\\le 300$ and proves it for $m\\ge 10^{30}$.",
+   "source_tex": "\\label{conj:general}\nLet $m\\ge 9$ (or $m=5$) with $m\\not\\equiv 2,3\\pmod 5$. Then the polynomial\n\\[\n\\frac{(1-q)^2}{(1-q^{2m-1})(1-q^{3m-1})}\\qbin{6m}{m}\n\\]\nhas non-negative coefficients, except for the coefficients of $q^1$ and $q^{5m^2-5m+3}$, which are equal to $-1$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2610.19249-03",
+   "label": "conj:almost",
+   "attribution": null,
+   "statement": "Notation: $[k]_q = (1-q^k)/(1-q) = 1+q+\\dots+q^{k-1}$, and the Gaussian polynomial is $\\begin{bmatrix} N\\\\ k\\end{bmatrix}_q = \\prod_{i=0}^{k-1}\\frac{1-q^{N-i}}{1-q^{i+1}}$. For $m\\ge 1$ let $G_m(q)=\\begin{bmatrix} 6m\\\\ m\\end{bmatrix}_q$ (degree $5m^2$, palindromic) and\n$$U_m(q) = \\frac{G_m(q)}{[2m-1]_q} = \\sum_{t\\ge 0} u_t q^t.$$\nThe paper shows that for $m\\not\\equiv 2,3 \\pmod 5$ this is a polynomial (with integer coefficients). It is reciprocal, of degree $D=5m^2-2m+2$, with $u_0=1$ and $u_1=0$.\n\n**Conjecture.** For every $m\\ge 9$, and also for $m=5$, with $m\\not\\equiv 2,3\\pmod 5$, the coefficients satisfy\n$$u_1\\le u_2\\le \\dots \\le u_{\\lfloor D/2\\rfloor}.$$\nIn words, the sequence is weakly increasing from the coefficient of $q^1$ up to the middle coefficient. By symmetry it is then weakly decreasing from the middle down to $q^{D-1}$. For odd $m$, $D$ is odd and there are two equal middle coefficients; \"middle\" is read as $\\lfloor D/2\\rfloor$.\n\nContext: according to the paper's Theorem (reduction via a 'defect' version of Andrews' lemma), this conjecture, together with $u_{3m}>u_{3m-1}$, implies the following. For these $m$, $\\frac{(1-q)^2}{(1-q^{2m-1})(1-q^{3m-1})}\\begin{bmatrix}6m\\\\ m\\end{bmatrix}_q$ has nonnegative coefficients except at $q^1$ and $q^{5m^2-5m+3}$, where they equal $-1$. That in turn yields Guo–Krattenthaler's Conjecture 7.4 by taking $m=5n$.\n\nStatus: verified computationally for $2\\le m\\le 300$, excluding $m\\in\\{4,6\\}$ where it fails. The general consequence (not this conjecture itself) is proved analytically for $m\\ge 10^{30}$.",
+   "source_tex": "\\label{conj:almost}\nFor every $m\\ge 9$ (or $m=5$) with $m\\not\\equiv 2,3\\pmod 5$, the polynomial $\\qbin{6m}{m}/[2m-1]_q$ is weakly increasing from its coefficient of $q^1$ up to its middle coefficient.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Partitions & q-Series"
+}

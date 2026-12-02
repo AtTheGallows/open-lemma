@@ -1,0 +1,29 @@
+{
+ "arxiv": "2604.21607",
+ "version": "v1",
+ "title": "On the hamiltonicity problem of bicirculants: a reduction to cyclic Haar graphs",
+ "authors": [
+  "Simona Bonvicini",
+  "Tomaž Pisanski",
+  "Arjana Žitnik"
+ ],
+ "date": "2026-04-23",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "A bicirculant is a regular graph that admits an automorphism having two vertex-orbits of the same size. A bicirculant can be described as follows. Given an integer $m \\ge 1$ and sets $R, S, T \\subseteq \\mathbb Z_m$ such that $R=-R$, $T=-T$, $0 \\not\\in R \\cup T$ and $0 \\in S$, the graph $B(m;R,S,T)$ has vertex set $V=\\{u_0,\\dots,u_{m-1},v_0,\\dots,v_m-1\\}$ and edge set $E=\\{u_iu_{i+j}| \\ i \\in\\mathbb Z_m, j \\in R\\} \\cup \\{v_iv_{i+j}| \\ i \\in\\mathbb Z_m, j \\in T\\} \\cup\\{u_iv_{i+j}| \\ i \\in\\mathbb Z_m, j \\in S\\}.$ Bicirculant graphs with $R=T=\\emptyset$ are known as cyclic Haar graphs. In 2025 we conjectured that the only non-hamiltonian graphs among regular connected bicirculants of degree more than one are the generalized Petersen graphs $G(m,2)$ with $m \\equiv 5 \\pmod 6$. Recently we have verified the conjecture for bicirculants with $|S|\\le 2$ and for bicirculants with $|R|=|T|$ odd. In this paper we show that the conjecture holds for all bicirculants with $|S| \\le 3$ and for all bicirculants with $|S| \\ge 4$ and $m/\\gcd(m, S)$ even. As a byproduct of our results, we prove that every connected bicirculant graph on $2m$ vertices with $|S| \\ge 4$ is hamiltonian for even $m< 9\\, 240$, and for odd $m< 3\\,465$. Finally, we show that the existence of a hamilton cycle in every connected cyclic Haar graph of valence at least $4$ implies that every connected bicirculant graph of valence at least $4$ is hamiltonian.",
+ "problems": [
+  {
+   "id": "2604.21607-01",
+   "label": "conject",
+   "attribution": null,
+   "statement": "**Definitions.** Let $m \\ge 1$ be an integer. Let $R, S, T \\subseteq \\mathbb{Z}_m$ satisfy $R=-R$, $T=-T$, $0 \\notin R \\cup T$ and $0 \\in S$. The last condition is a normalization and loses no generality. Define the simple graph $B(m;R,S,T)$ as follows.\n- Vertex set: $\\{u_0,\\dots,u_{m-1}, v_0,\\dots,v_{m-1}\\}$.\n- Edge set: $\\{u_iu_{i+j} : i\\in\\mathbb{Z}_m,\\ j\\in R\\} \\cup \\{v_iv_{i+j} : i\\in\\mathbb{Z}_m,\\ j\\in T\\} \\cup \\{u_iv_{i+j} : i\\in\\mathbb{Z}_m,\\ j\\in S\\}$.\n\nA *bicirculant* is a regular graph that has an automorphism with exactly two vertex orbits of equal size. Equivalently, it is a graph isomorphic to some $B(m;R,S,T)$ that is regular, which means $|R|=|T|$. Its valence is $|R|+|S|$.\n\nSpecial cases:\n- The generalized Petersen graph is $G(m,k)=B(m;\\{\\pm1\\},\\{0\\},\\{\\pm k\\})$.\n- The cyclic Haar graph is $H(m;S)=B(m;\\emptyset,S,\\emptyset)$.\n\n**Conjecture (Bonvicini–Pisanski–Žitnik).** Every connected bicirculant is hamiltonian, except for $K_2=B(1;\\emptyset,\\{0\\},\\emptyset)$ and the generalized Petersen graphs $G(m,2)$ with $m\\equiv 5 \\pmod 6$. The latter include the Petersen graph $G(5,2)$.\n\n**Known results (from this paper and earlier work).**\n- The conjecture holds when $|S|\\le 3$.\n- It holds when $|S|\\ge 4$ and $m/\\gcd(m,S)$ is even.\n- It holds when $|R|=|T|$ is odd.\n- It has been checked by computer for $|S|\\ge4$ with even $m<9240$ and with odd $m<3465$.\n- If every connected cyclic Haar graph of valence $\\ge4$ is hamiltonian, then every connected bicirculant of valence $\\ge4$ is hamiltonian.\n\n**Open case.** What remains is essentially $|S|\\ge 4$ with $m/\\gcd(m,S)$ odd and $m$ large. By the reduction above, it would be enough to prove that every connected cyclic Haar graph $H(m;S)$ with $|S|\\ge4$ is hamiltonian.",
+   "source_tex": "\\label{conject}\nEvery connected bicirculant, except for $K_2$ and the generalized Petersen graphs $G(m, 2)$ with $m\\equiv 5\\pmod 6$,  is hamiltonian.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Structural Graph Theory"
+}

@@ -1,0 +1,27 @@
+{
+ "arxiv": "2607.05739",
+ "version": "v1",
+ "title": "Integer values of $\\tan(\\arctan 1+\\arctan 2+\\cdots+\\arctan n)$ are rare",
+ "authors": [
+  "Ken Ono"
+ ],
+ "date": "2026-07-07",
+ "category": "math.NT",
+ "area": "Number Theory",
+ "abstract": "For $n\\ge1$, we let $$x_n:=\\tan\\bigl(\\sum_{k=1}^{n}\\arctan k\\bigr).$$ In 2008, Amdeberhan, Medina, and Moll conjectured that $x_n\\not \\in \\mathbb{Z}$ for every $n\\ge5$. This was known for a set of positive integers of density $\\tfrac{120}{817}\\approx0.1469$. We prove that an integer value $x_n=m$ satisfies $|m|\\ge e^{(1/2+o(1))\\,n\\log n}$, which we use to deduce that $$\\#\\{\\,1\\leq n\\le N:x_n\\in\\mathbb{Z}\\,\\}=O(\\log N). $$ In particular, the conjecture holds for a density-one set of $n$. The results in this note were formalized in Lean/Mathlib and produced autonomously by AxiomProver from natural-language statements.",
+ "problems": [
+  {
+   "id": "2607.05739-01",
+   "label": null,
+   "attribution": "Amdeberhan–Medina–Moll",
+   "statement": "For $n\\ge 1$ define $x_n := \\tan\\bigl(\\sum_{k=1}^{n}\\arctan k\\bigr)$. Equivalently, $x_1=1$ and $x_n = \\dfrac{x_{n-1}+n}{1-n\\,x_{n-1}}$, and if $Z_n:=\\prod_{k=1}^{n}(1+ik)=A_n+iB_n$ with $A_n,B_n\\in\\mathbb Z$, then $x_n=B_n/A_n$ whenever $A_n\\neq0$. The first values are $1,-3,0,4,-9/19,105/73,-308/331,36/43,\\dots$, so $x_1,\\dots,x_4\\in\\mathbb Z$.\n\n**Conjecture (Amdeberhan–Medina–Moll, 2008).** For every $n\\ge5$, $x_n\\notin\\mathbb Z$. Equivalently, for every $n\\ge5$, $A_n\\neq0$ does not divide $B_n$.\n\nConvention/ambiguity: if $A_n=0$ for some $n$, then $x_n$ is undefined ($\\tan$ is infinite). The source does not discuss this case. The natural reading is that such an $n$ is not a counterexample. Note that $A_n\\mid B_n$ forces $A_n^2\\mid A_n^2+B_n^2=\\prod_{k=1}^n(1+k^2)$.\n\nKnown results: the conjecture holds on a set of density $120/817$ (earlier work). The paper proves that any integer value $x_n=m$ satisfies $|m|\\ge e^{(1/2+o(1))n\\log n}$, and that $\\#\\{n\\le N: x_n\\in\\mathbb Z\\}=O(\\log N)$, so the conjecture holds for a density-one set of $n$. The full conjecture remains open.",
+   "source_tex": "If $n\\ge5$, then $x_n$ is not an integer.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Diophantine Problems"
+}

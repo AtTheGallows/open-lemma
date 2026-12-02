@@ -1,0 +1,35 @@
+{
+ "arxiv": "2611.28340",
+ "version": null,
+ "title": "Enumerative Chromatic Choosability of Complete Multipartite Graphs with Small Partite Sets",
+ "authors": [
+  "Sarah Allred",
+  "Joseph T. Brown",
+  "Devin Dickinson",
+  "H. C. Fritz",
+  "Aiden McCain",
+  "Jeffrey A. Mudrock",
+  "Daniel Smith",
+  "Morgan Taylor",
+  "Benjamin Whatley"
+ ],
+ "date": "2026-11-20",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "Chromatic choosability is a notion of fundamental importance in list coloring. A graph is chromatic-choosable when its chromatic number is equal to its list chromatic number. In their 1979 paper on list coloring, Erdős, Rubin, and Taylor showed that complete $m$-partite graphs with every partite set of size 2, denoted by $K_{2*m}$, are chromatic-choosable. In 1990, Kostochka and Sidorenko introduced the list color function of a graph $G$, denoted by $P_{\\ell}(G,m)$, which is the list analogue of the chromatic polynomial of $G$, $P(G,m)$. A graph $G$ is enumeratively chromatic-choosable when $P_{\\ell}(G,m) = P(G,m)$ whenever $m \\in \\mathbb{N}$. In this paper, we explore the question as to whether $K_{2*m}$ satisfies this stronger property. We establish a recursive lower bound on $P_{\\ell}(K_{2*m},m)$ and prove that $K_{2*3}$ and $K_{2*4}$ are weakly enumeratively chromatic-choosable, meaning that equality holds at the chromatic number. We also develop a general lower bound for the list color function of certain joins with complete graphs and use it to prove that $K_p\\vee K_{2*5}$ is weakly enumeratively chromatic-choosable whenever $p\\geq 15$, and that $K_p\\vee K_{2,2,3}$ is weakly enumeratively chromatic-choosable whenever $p\\geq 3$. These results provide progress toward a weaker form of a conjecture of Allred and Mudrock concerning the enumerative chromatic choosability of complete graph joins.",
+ "problems": [
+  {
+   "id": "2611.28340-01",
+   "label": "conj:join",
+   "attribution": null,
+   "statement": "All graphs are finite and simple. For a graph $G$ and $m\\in\\mathbb N$, $P(G,m)$ is the chromatic polynomial (the number of proper $m$-colorings of $G$). An $m$-assignment $L$ assigns to each vertex $v$ a list $L(v)$ of $m$ colors. $P(G,L)$ is the number of proper $L$-colorings, i.e. maps $c$ with $c(v)\\in L(v)$ and $c(u)\\neq c(v)$ for every edge $uv$. The list color function (Kostochka–Sidorenko) is $P_\\ell(G,m)=\\min\\{P(G,L): L \\text{ an } m\\text{-assignment of } G\\}$. It always satisfies $P_\\ell(G,m)\\le P(G,m)$. $G$ is called enumeratively chromatic-choosable if $P_\\ell(G,m)=P(G,m)$ for every $m\\in\\mathbb N$. $K_p\\vee G$ is the join: the disjoint union of $K_p$ and $G$, plus all edges between them.\n\n**Conjecture (Allred–Mudrock).** For every graph $G$ there is some $p\\in\\mathbb N$ such that $K_p\\vee G$ is enumeratively chromatic-choosable.\n\nRemarks: by known results, if $K_p\\vee G$ has the property then so does $K_{p'}\\vee G$ for all $p'\\ge p$. A weaker variant, studied in this paper, asks only for $P_\\ell(K_p\\vee G,\\chi(K_p\\vee G))=P(K_p\\vee G,\\chi(K_p\\vee G))$.",
+   "source_tex": "\\label{conj:join} \\cite{AM25}\nFor any graph $G$, there is a $p \\in \\N$ such that $K_p \\vee G$ is enumeratively chromatic-choosable.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Graph Colouring"
+}

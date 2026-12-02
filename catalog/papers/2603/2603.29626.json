@@ -1,0 +1,89 @@
+{
+ "arxiv": "2603.29626",
+ "version": "v1",
+ "title": "Seymour-tight orientations",
+ "authors": [
+  "Krystal Guo",
+  "Ross J. Kang",
+  "Gabriëlle Zwaneveld"
+ ],
+ "date": "2026-03-31",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "We investigate `almost counterexamples' to Seymour's second neighbourhood conjecture. In what we call Seymour-tight orientations, the size of the first neighbourhood of each vertex equals the size of its second neighbourhood. We give several examples and constructions. Specifically, we prove that the class of Seymour-tight orientations is closed under taking (generalized) lexicographic products. Moreover, the lexicographic product of a putative counterexample to Seymour's second neighbourhood conjecture and a Seymour-tight orientation is again a counterexample. Using lexicographic products, we show that if the conjecture is false, then there exist counterexamples that are close to regular tournaments, and moreover that any digraph occurs as an induced subgraph of a counterexample. We then use this same machinery to construct special putative counterexamples to Sullivan's conjecture. The inherent symmetry of these orientations give access to an algebraic perspective. Seymour-tight orientations that are also Cayley digraphs correspond to special pairs of critical sets in groups, which connects potentially to additive combinatorics. We use Kemperman's theorem to characterize those Seymour-tight orientations that are the Cayley digraph of an abelian group.",
+ "problems": [
+  {
+   "id": "2603.29626-01",
+   "label": "conj:Seymour",
+   "attribution": "Seymour",
+   "statement": "Let $G$ be a finite orientation, i.e. a finite simple directed graph with no loops, no multiple arcs and no directed 2-cycles (no pair $u,v$ with both $(u,v)$ and $(v,u)$ arcs). For $v\\in V(G)$, let $N^1(v)=\\{w : (v,w)\\in E(G)\\}$ be its out-neighbourhood and $N^2(v)=\\{w\\in V(G)\\setminus(N^1(v)\\cup\\{v\\}) : \\exists u\\in N^1(v),\\ (u,w)\\in E(G)\\}$ be its second out-neighbourhood (vertices at directed distance exactly 2 from $v$). Conjecture (Seymour, 1990): every finite orientation $G$ has a vertex $v$ with $|N^2(v)|\\ge |N^1(v)|$. (A vertex of out-degree 0 trivially satisfies this, so the content is for orientations with minimum out-degree at least 1.)",
+   "source_tex": "\\label{conj:Seymour}\n    Every orientation $G$ contains at least one vertex $v$ such that $|\\NGi{2}{G}{v}| \\geq |\\NGi{1}{G}{v}|$.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2603.29626-02",
+   "label": null,
+   "attribution": null,
+   "statement": "An oriented graph is a finite loopless digraph $G=(V,A)$ with no pair of opposite arcs (no digons) and no multiple arcs. For $v\\in V$, the first out-neighbourhood is $N^+_1(v)=\\{w : (v,w)\\in A\\}$, and the second out-neighbourhood is $N^+_2(v)=\\{w\\in V : \\operatorname{dist}_G(v,w)=2\\}$, i.e. the vertices that can be reached by a directed path of length 2 from $v$ but are neither $v$ nor in $N^+_1(v)$.\n\nConjecture. For every real $\\epsilon>0$ and every (finite) oriented graph $G$ there is a vertex $v\\in V(G)$ with $|N^+_2(v)|\\ge (1-\\epsilon)\\,|N^+_1(v)|$.\n\nRemarks. (i) A vertex with out-degree 0 satisfies this trivially. (ii) For a fixed finite $G$, the version where this holds for every $\\epsilon>0$ is equivalent to having a vertex with $|N^+_2(v)|\\ge |N^+_1(v)|$, because $V$ is finite and so some single vertex must work for arbitrarily small $\\epsilon$. This is exactly Seymour's Second Neighbourhood Conjecture (SSNC). The paper states the equivalence explicitly. Its Lemma (iterated lexicographic products) says something stronger: if SSNC is false, then there is a fixed $\\epsilon>0$ with strongly connected counterexamples of arbitrarily large minimum out-degree in which every vertex satisfies $|N^+_2(v)|\\le(1-\\epsilon)|N^+_1(v)|$.",
+   "source_tex": "Let $\\epsilon >0$ be arbitrary. Then every oriented graph $G$ has at least one vertex satisfying $|\\NGi{2}{G}{v}| \\geq (1-\\epsilon) |\\NGi{1}{G}{v}|$.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2603.29626-03",
+   "label": null,
+   "attribution": "Sullivan",
+   "statement": "Let $G$ be a finite oriented graph, i.e. a finite directed graph with no loops, no multiple arcs and no pair of opposite arcs (no digons). For $v\\in V(G)$ let $N^+_1(v)=\\{u: vu\\in E(G)\\}$ (out-neighbourhood), $N^-_1(v)=\\{u: uv\\in E(G)\\}$ (in-neighbourhood), and $N^+_2(v)$ the second out-neighbourhood: the set of vertices $w$ at directed distance exactly $2$ from $v$, i.e. $w\\ne v$, $w\\notin N^+_1(v)$, and there is $u$ with $v\\to u\\to w$.\n\nConjecture (Sullivan, 2006): every finite oriented graph $G$ (with $V(G)\\neq\\emptyset$) has a vertex $v$ with $|N^+_2(v)|\\ge |N^-_1(v)|$.\n\nRemarks: no connectivity or degree hypotheses are given in the source. A vertex of in-degree $0$ satisfies the inequality trivially, so only oriented graphs with minimum in-degree $\\ge1$ are relevant. Restricted to Eulerian orientations ($|N^+_1(v)|=|N^-_1(v)|$ for all $v$) this is exactly Seymour's second neighbourhood conjecture for those graphs. Known cases (cited in the paper): tournaments, graphs with few transitive triangles relative to the number of arcs, and almost all oriented graphs.",
+   "source_tex": "Every oriented graph contains at least one vertex such that  $|N^+_2(v)| \\geq |N^{-}_1(v)|$.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2603.29626-04",
+   "label": "conjecture cayley",
+   "attribution": null,
+   "statement": "**Definiciones.** Una *orientación* es un digrafo finito $D$ sin lazos, arcos múltiples ni 2-ciclos (dígonos). Para $v\\in V(D)$, $N^+(v)$ es la vecindad de salida y $N^{++}(v)$ es el conjunto de vértices a distancia dirigida exactamente 2 de $v$ (es decir, $N^{++}(v)=N^+(N^+(v))\\setminus(N^+(v)\\cup\\{v\\})$). $D$ es una *orientación Seymour (Seymour-tight)* si $|N^{++}(v)|=|N^+(v)|$ para todo $v\\in V(D)$.\n\nUna *orientación de Cayley* es un digrafo de Cayley $\\Gamma(G,S)$, donde $G$ es un grupo finito (no necesariamente abeliano), $S\\subseteq G\\setminus\\{1\\}$ cumple $S\\cap S^{-1}=\\emptyset$, y $g\\to gs$ para todo $g\\in G$, $s\\in S$. Con $A=S\\cup\\{1\\}$, $\\Gamma(G,S)$ es una orientación Seymour si y solo si $|A A|=2|A|-1$ (equivalentemente $|S\\cup S^2\\setminus\\{1\\}|=2|S|$).\n\n*Producto lexicográfico* $D_1[D_2]$: vértices $V(D_1)\\times V(D_2)$, con $(u,x)\\to(v,y)$ si $u\\to v$ en $D_1$, o bien $u=v$ y $x\\to y$ en $D_2$.\n\nBloques básicos: (i) grafos vacíos $\\overline{K_m}$, $m\\ge1$ (sin arcos); (ii) la $k$-ésima potencia del ciclo dirigido $\\vec C_n^{\\,k}$ en $\\mathbb Z_n$ con arcos $i\\to i+1,\\dots,i+k$, con $n\\ge 2k+1$; (iii) torneos regulares (de orden impar, todo vértice de grado de salida $(n-1)/2$).\n\n**Conjetura (Guo–Kang–Zwaneveld).** Toda orientación de Cayley Seymour es isomorfa a un digrafo obtenido a partir de los bloques (i)–(iii) mediante productos lexicográficos (posiblemente repetidos). (Las uniones disjuntas quedan cubiertas como $\\overline{K_m}[D]$.)\n\nLos autores prueban esto para grupos abelianos usando el teorema de Kemperman; la conjetura es el caso de grupos finitos arbitrarios (no abelianos). Pequeña ambigüedad: si en la definición de Cayley se usa multiplicación por la izquierda ($g\\to sg$) el digrafo es isomorfo, así que no afecta.",
+   "source_tex": "\\label{conjecture cayley}\n    Every Seymour Cayley orientation can be constructed by taking (possibly repeated) lexicographic products of empty graphs, the $k$-th power of a directed cycles, and regular tournaments.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2603.29626-05",
+   "label": null,
+   "attribution": null,
+   "statement": "Let $D=(V,A)$ be a finite digraph. For $u,v\\in V$ let $d(u,v)$ be the length of a shortest directed path from $u$ to $v$ ($\\infty$ if none). $D$ is an \\emph{orientation} if it has no loops and no digons (no pair of arcs $uv,vu$), i.e. its girth is at least 3. For $v\\in V$ let $N^+(v)=\\{w: d(v,w)=1\\}$ and $N^{++}(v)=\\{w: d(v,w)=2\\}$. $D$ is \\emph{Seymour-tight} if it is an orientation and $|N^{++}(v)|=|N^+(v)|$ for every $v\\in V$. $D$ is \\emph{distance transitive} (Lam) if for any two ordered pairs $(u,v),(u',v')$ with $d(u,v)=d(u',v')$ there is an automorphism $\\varphi$ of $D$ with $\\varphi(u)=u'$, $\\varphi(v)=v'$.\n\nConjecture (Guo–Kang–Zwaneveld): every distance transitive digraph is a Seymour-tight orientation.\n\nAmbiguities: (i) undirected graphs viewed as symmetric digraphs (girth 2) are distance transitive but not orientations, so the statement must be read as restricted to distance transitive digraphs without digons (girth $\\ge 3$), presumably strongly connected (or at least not of girth 2); (ii) the paper does not say whether disconnected digraphs or ones with infinite distances are allowed. The intended reading is: every finite, strongly connected distance transitive digraph of girth $\\ge 3$ satisfies $|N^{++}(v)|=|N^+(v)|$ for all $v$. Known examples (directed cycles, Paley tournaments, their lexicographic products with edgeless graphs) satisfy it; by Bannai–Cameron–Kahn these are all of odd girth, so the content is about even girth.",
+   "source_tex": "Every distance transitive digraph is a Seymour-tight orientation.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2603.29626-06",
+   "label": null,
+   "attribution": null,
+   "statement": "An \\emph{orientation} $O$ is a finite digraph obtained by orienting each edge of a finite simple graph: there are no loops, no parallel arcs and no 2-cycles (digons). For a vertex $v$, let $N^+_1(v)=\\{u: vu\\in A(O)\\}$ and $N^-_1(v)=\\{u: uv\\in A(O)\\}$. Let $N^+_2(v)$ be the second out-neighbourhood, i.e. the set of vertices $w$ whose directed distance from $v$ is exactly $2$ ($w\\notin N^+_1(v)\\cup\\{v\\}$ and there is $u$ with $vu,uw\\in A(O)$). Define $N^-_2(v)$ in the same way in the converse digraph: the vertices $w$ with directed distance from $w$ to $v$ exactly $2$. $O$ is called \\emph{Seymour-tight} if $|N^+_1(v)|=|N^+_2(v)|$ for every $v$.\n\n\\textbf{Conjecture (Guo–Kang–Zwaneveld).} Let $k\\ge 1$ and let $O$ be an orientation such that $|N^-_1(v)|=|N^+_1(v)|=|N^+_2(v)|=k$ for every vertex $v$ (so $O$ is $k$-diregular and Seymour-tight). Then $|N^-_2(v)|=k$ for every $v$, i.e. the converse of $O$ is also Seymour-tight.\n\nRemarks: the paper does not require connectivity. The conjecture is known for $k=1,2$, and it holds when $O$ is vertex-transitive. A double count shows $\\sum_v|N^-_2(v)|=\\sum_v|N^+_2(v)|=nk$, so a counterexample must have vertices with $|N^-_2(v)|>k$ and vertices with $|N^-_2(v)|<k$.",
+   "source_tex": "Let $O$ be an orientation such that $$|\\NGi[-]{1}{O}{v}|=|\\NGi[+]{1}{O}{v}|=|\\NGi[+]{2}{O}{v}|=k $$ for all $v \\in O$. Then it also holds that $|\\NGi[-]{2}{O}{v}|=k$ for all $v \\in O$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Directed Graphs"
+}

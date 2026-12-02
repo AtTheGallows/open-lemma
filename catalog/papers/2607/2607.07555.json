@@ -1,0 +1,29 @@
+{
+ "arxiv": "2607.07555",
+ "version": "v1",
+ "title": "Magnitude of module categories",
+ "authors": [
+  "Erlend D. Børve",
+  "Daniel Horiatakis",
+  "Martin Kalck"
+ ],
+ "date": "2026-07-08",
+ "category": "math.RT",
+ "area": "Algebra",
+ "abstract": "We define an invariant of the module category of a representation-finite algebra by the magnitude of its Auslander algebra. This invariant will be called the magnitude of the module category. For bound path algebras, it can be computed as the Euler characteristic of the Auslander--Reiten quiver, in a suitable sense. To aid the computation of our invariant, we define the Auslander--Reiten--Euler characteristic of a translation quiver. We build on classical results in Auslander--Reiten theory to determine the magnitude of module categories of biserial algebras, hereditary path algebras, radical square zero bound path algebras, and self-injective bound path algebras. In these cases, we express our invariant in terms of other known quantities, notably the rank of the Grothendieck group and Coxeter numbers of Dynkin quivers. Based on our calculations and results, we obtain a conjectural characterisation of representation-finite biserial algebras in terms of the magnitude of the module category and the rank of the Grothendieck group.",
+ "problems": [
+  {
+   "id": "2607.07555-01",
+   "label": "conjecture",
+   "attribution": null,
+   "statement": "Let $k$ be a field (the paper does not restrict $k$ further; specialising to algebraically closed $k$ is a choice of reading and must be flagged as such). Let $\\Lambda = kQ/I$ be a bound path algebra, i.e. $Q$ is a finite quiver and $I$ is an admissible ideal of the path algebra $kQ$. Assume $\\Lambda$ is representation-finite: there are only finitely many isomorphism classes $M_1,\\dots,M_N$ of indecomposable finitely generated left $\\Lambda$-modules. Let $n$ be the rank of $\\Lambda$, i.e. $n=\\operatorname{rank} K_0(\\mathrm{mod}\\,\\Lambda)$, which equals the number of isoclasses of indecomposable projective $\\Lambda$-modules and equals $|Q_0|$.\n\nLet $\\Gamma=\\operatorname{End}_\\Lambda\\big(\\bigoplus_{i=1}^N M_i\\big)^{op}$ be the Auslander algebra of $\\Lambda$. It has global dimension $\\le 2$. Define $\\chi(\\mathrm{mod}\\,\\Lambda)$ to be the magnitude of $\\Gamma$ (in the sense of Chuang–King–Leinster), as in the paper. When $\\operatorname{End}_\\Lambda(M_i)/\\operatorname{rad}\\operatorname{End}_\\Lambda(M_i)\\cong k$ for all $i$ (for example, when $k$ is algebraically closed), this is\n$$\\chi(\\mathrm{mod}\\,\\Lambda)=\\sum_{i,j}(C^{-1})_{ij},\\qquad C_{ij}=\\dim_k\\operatorname{Hom}_\\Lambda(M_i,M_j).$$\n\nRecall that $\\Lambda=kQ/I$ is special biserial if every vertex of $Q$ has at most two incoming and at most two outgoing arrows, and for every arrow $\\beta$ there is at most one arrow $\\alpha$ with $\\alpha\\beta\\notin I$ and at most one arrow $\\gamma$ with $\\beta\\gamma\\notin I$.\n\nConjecture. For every such $\\Lambda$:\n(1) $\\chi(\\mathrm{mod}\\,\\Lambda)\\ge n$;\n(2) $\\chi(\\mathrm{mod}\\,\\Lambda)=n$ if and only if $\\Lambda$ is special biserial.",
+   "source_tex": "\\label{conjecture}\n    Let $\\Lambda=kQ/I$ be a representation-finite bound path algebra of rank $n$.\n    \\begin{enumerate}\n        \\item We have $\\MagnitudeOfModuleCat{\\Lambda}\\geq n$.\n        \\item We have $\\MagnitudeOfModuleCat{\\Lambda} = n$ if and only if $\\Lambda$ is special biserial.\n    \\end{enumerate}",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Representation Theory"
+}

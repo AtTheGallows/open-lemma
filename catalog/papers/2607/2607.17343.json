@@ -1,0 +1,27 @@
+{
+ "arxiv": "2607.17343",
+ "version": "v2",
+ "title": "Parity families and signed spectra: kernel averaging, near-Ramanujan bounds, and exact circulant models",
+ "authors": [
+  "Vaibhav Suvagiya"
+ ],
+ "date": "2026-07-19",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "We develop an affine $\\mathbb F_2$ framework for structured signings of regular graphs. A family-averaging identity converts even spectral moments into parity-weighted closed-walk counts supported on the span of prescribed short even cycles, while a kernel-averaged Ihara identity gives the corresponding decomposition at the non-backtracking level. We give a finite-scale bounded-rank counting estimate and a conditioning corollary showing that, on bicycle-free graph sequences, any parity family of uniformly bounded codimension contains near-Ramanujan signings whenever the corresponding random-signing theorem applies. The latter is a transfer statement rather than a new concentration theorem. Finally, on $C_n(1,2)$ for even $n\\ge10$, the quadrilateral-unbalanced family has exactly four switching classes and its twisted classes attain $ρ_-(n)=2\\sqrt{\\cos^2(π/n)+\\cos^2(2π/n)}$; a period-$8$ signing has spectral radius $r_*=2.793604493334841\\ldots$ for every positive multiple of $8$. Thus for $n=8m\\ge32$ the constrained minimum is strictly larger than a value attained by an unrestricted signing, while equality of $r_*$ with the unrestricted minimum remains conjectural.",
+ "problems": [
+  {
+   "id": "2607.17343-01",
+   "label": "conj:period8",
+   "attribution": null,
+   "statement": "For $n\\ge 5$ let $C_n(1,2)$ be the simple 4-regular circulant graph with vertex set $\\mathbb Z_n$ and edges $\\{i,i+1\\}$ and $\\{i,i+2\\}$ for all $i\\in\\mathbb Z_n$ ($2n$ edges). A signing is any map $\\sigma:E(C_n(1,2))\\to\\{+1,-1\\}$; its signed adjacency matrix $A_\\sigma$ is the symmetric $n\\times n$ matrix with $(A_\\sigma)_{ij}=\\sigma(\\{i,j\\})$ if $\\{i,j\\}$ is an edge and $0$ otherwise. Let $\\rho(A_\\sigma)=\\max\\{|\\lambda|:\\lambda \\text{ an eigenvalue of } A_\\sigma\\}$ (the spectral radius, i.e. the largest absolute eigenvalue, counting both ends of the spectrum). Let $r_*\\approx 2.793604493334841$ be the largest real root of $x^4-2x^3-6x^2+12x-4$.\n\nConjecture: for every integer $m\\ge 4$ (so $n=8m\\ge 32$),\n$$\\min_{\\sigma}\\rho(A_\\sigma)=r_*\\quad\\text{on } C_{8m}(1,2),$$\nthe minimum taken over all $2^{2n}$ signings. The upper bound $\\le r_*$ is proved in the paper (an explicit signing of period 8 attains $r_*$ for every $n$ multiple of 8); the open part is the lower bound $\\rho(A_\\sigma)\\ge r_*$ for every signing $\\sigma$ of $C_{8m}(1,2)$, $m\\ge4$. Equivalently, the period-8 signing is a global minimizer of the spectral radius. (Switching $\\sigma$ at a vertex does not change the spectrum, so effectively the minimum is over $2^{2n-n+1}=2^{n+1}$ switching classes.)",
+   "source_tex": "\\label{conj:period8}\nFor every integer $m\\ge4$,\n\\[\n\\boxed{\\min_\\sigma\\rhomax(A_\\sigma)=r_*\n\\quad\\text{on }C_{8m}(1,2),}\n\\]\nwhere $r_*$ is the largest real root of\n\\[\nx^4-2x^3-6x^2+12x-4=0.\n\\]\nEquivalently, the period-$8$ signing from Theorem~\\ref{thm:counterexample}\nis a global spectral minimizer on every graph $C_{8m}(1,2)$ with $m\\ge4$.\nTheorem~\\ref{thm:counterexample} proves only the upper bound\n$\\min_\\sigma\\rhomax(A_\\sigma)\\le r_*$; the matching lower bound remains\nopen.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Spectral Graph Theory"
+}

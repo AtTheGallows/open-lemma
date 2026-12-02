@@ -1,0 +1,75 @@
+{
+ "arxiv": "2604.11922",
+ "version": "v2",
+ "title": "Spectral Structure in Finite Free Information Inequalities and $p$-Stam Phase Transitions",
+ "authors": [
+  "Baran Hashemi"
+ ],
+ "date": "2026-04-13",
+ "category": "math.PR",
+ "area": "Probability & Statistics",
+ "abstract": "Using FlowBoost, a closed-loop deep generative optimization framework for extremal structure discovery, we investigate $\\ell^p$-generalizations of the finite free Stam inequality for real-rooted polynomials under finite free additive convolution $\\boxplus_n$. At $p=2$, FlowBoost finds the Hermite pair as the unique equality case and reveals the spectral structure of the linearized convolution map at this extremal point. As a result, we conjecture that the singular values of the doubly stochastic coupling matrix $E_n$ on the mean-zero subspace are ${2^{-k/2}:k=1,\\ldots,n-1}$, independent of $n$. Conditional on this conjecture, we obtain a sharp local stability constant and the finite free CLT convergence rate, both uniform in $n$. We introduce a one-parameter family of $p$-Stam inequalities using $\\ell^p$-Fisher information and prove that the Hermite pair itself violates the inequality for every $p>2$, with the sign of the deficit governed by the $\\ell^p$-contraction ratio of $E_n$. Systematic computation via FlowBoost supports the conjecture that $p^*\\!=2$ is the sharp critical exponent. For $p<2$, the extremal configurations undergo a bifurcation, meaning that they become non-matching pairs with bimodal root structure, converging back to the Hermite diagonal only as $p\\to 2^-$. Our findings demonstrate that FlowBoost, can be an effective tool of mathematical discovery in infinite-dimensional extremal problems.",
+ "problems": [
+  {
+   "id": "2604.11922-01",
+   "label": "conj:spectrum",
+   "attribution": null,
+   "statement": "Fix $n\\ge 3$. For monic real-rooted polynomials $p(x)=\\prod_i(x-\\alpha_i)$, $q(x)=\\prod_i(x-\\beta_i)$ of degree $n$, the finite free additive convolution is $p\\boxplus_n q(x)=\\sum_{k=0}^n x^{n-k}(-1)^k\\sum_{i+j=k}\\frac{(n-i)!(n-j)!}{n!(n-k)!}a_i b_j$, where $p(x)=\\sum_k(-1)^k a_k x^{n-k}$ and similarly for $q$. It is again real-rooted. Let $\\Omega_{\\boxplus_n}(\\alpha,\\beta)=\\gamma\\in\\mathbb R^n$ be its sorted root vector. Let $h=h^{(n)}$ be the sorted root vector of the \"normalized\" degree-$n$ Hermite polynomial, i.e. a fixed rescaling of $He_n$. The paper does not specify the normalization, but the spectrum below does not depend on the scale. Define $E_n=\\partial_\\alpha\\Omega_{\\boxplus_n}(\\alpha,h)|_{\\alpha=h}\\in\\mathbb R^{n\\times n}$, the Jacobian of the unnormalized root map, with no rescaling of the output. $E_n$ is doubly stochastic, so $W=\\mathbf 1^\\perp$ is $E_n$-invariant. Conjecture: the singular values of $E_n|_W$ are exactly $\\{2^{-k/2}:k=1,\\dots,n-1\\}$, and $E_n$ has singular value $1$ on $\\mathrm{span}(\\mathbf 1)$. A separate remark conjectures that $E_n$ is symmetric. Caveat: if the root map were defined with an output renormalization, for example dividing by $\\sqrt2$ to keep the variance fixed, the spectrum would change by a factor. The stated version corresponds to the unnormalized map.",
+   "source_tex": "\\label{conj:spectrum}\n  Let $n \\ge 3$ and let $E_n$ be defined\n  by~\\eqref{eq:En}. The singular values of $E_n$ on\n  $W = \\one^\\perp$ are\n  \\begin{equation}\\label{eq:spectrum}\n    \\spec(E_n|_W)\n    \\;=\\;\n    \\big\\{2^{-k/2} : k = 1, \\ldots, n-1\\big\\},\n  \\end{equation}\n  independent of $n$, with singular value $1$ on\n  $\\mathrm{Span}(\\one)$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2604.11922-02",
+   "label": "conj:phase",
+   "attribution": null,
+   "statement": "Setting. For $n\\ge 3$, let $f,g$ be monic real-rooted polynomials of degree $n$ with simple roots $\\lambda_1<\\dots<\\lambda_n$ (resp. $\\mu_i$). Their finite free additive convolution is $(f\\boxplus_n g)(x)=\\sum_{k=0}^n x^{n-k}(-1)^k\\sum_{i+j=k}\\frac{(n-i)!(n-j)!}{n!(n-k)!}a_i b_j$, where $f(x)=\\sum_k(-1)^k a_k x^{n-k}$ and $g(x)=\\sum_k(-1)^k b_k x^{n-k}$, with $a_0=b_0=1$ (Marcus–Spielman–Srivastava). This convolution is again real-rooted. For a polynomial with roots $\\lambda_i$, define the score vector $V_i(f)=\\sum_{j\\ne i}\\frac{1}{\\lambda_i-\\lambda_j}$. The finite free Fisher information is $\\Phi_2(f)=\\sum_i V_i^2$. The finite free Stam inequality, $\\frac{1}{\\Phi_2(f\\boxplus_n g)}\\ge \\frac{1}{\\Phi_2(f)}+\\frac{1}{\\Phi_2(g)}$, is known to hold (GVS26), with equality for the Hermite pair. The $\\ell^p$ Fisher information is $\\Phi_p(f)=\\sum_i |V_i(f)|^p$, and the \"$p$-Stam inequality\" (eq. pstam of the paper) is an $\\ell^p$ analogue of the above, presumably of the form $\\Phi_p(f\\boxplus_n g)^{-2/p}\\ge \\Phi_p(f)^{-2/p}+\\Phi_p(g)^{-2/p}$ (or a similar normalization chosen so that the inequality is scale-homogeneous). **Ambiguity:** the exact definition of eq. (pstam), meaning its exponents and normalization, is NOT given in the provided excerpt, so the statement cannot be fixed without the paper.\n\nConjecture. For every $n\\ge3$, the $p$-Stam inequality holds for all pairs of monic real-rooted degree-$n$ polynomials if and only if $p\\in(1,2]$. In other words, the critical exponent is $p^*=2$, independent of $n$. The case $p=2$ is the known theorem. The paper proves failure for every $p>2$ (the Hermite pair violates it). So the genuinely open part is validity for $p\\in(1,2)$, stated separately as Conjecture pstam_holds.",
+   "source_tex": "\\label{conj:phase}\n  For all $n \\ge 3$, the $p$-Stam inequality~\\eqref{eq:pstam} holds for all monic real-rooted pairs if and only if $p \\in (1, 2]$. That is, the critical exponent is $p^* = 2$, independent of the degree $n$.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2604.11922-03",
+   "label": "conj:pstam_holds",
+   "attribution": null,
+   "statement": "Setting. For monic real-rooted polynomials $f,g$ of degree $n$, $f\\boxplus_n g$ denotes the finite free additive convolution (Marcus–Spielman–Srivastava): if $f(x)=\\sum_{k}(-1)^k a_k x^{n-k}$ and $g(x)=\\sum_k(-1)^k b_k x^{n-k}$, then $f\\boxplus_n g(x)=\\sum_k (-1)^k x^{n-k}\\sum_{i+j=k}\\frac{(n-i)!(n-j)!}{n!(n-k)!}a_i b_j$. This polynomial is again real-rooted. For a polynomial $h$ with simple real roots $\\lambda_1<\\dots<\\lambda_n$, write the score vector $V_i(h)=\\sum_{j\\ne i}\\frac{1}{\\lambda_i-\\lambda_j}$. The finite free Fisher information is $\\Phi_n(h)=\\sum_i V_i(h)^2$. The finite free Stam inequality (proved in [GVS26]) says $\\frac{1}{\\Phi_n(f\\boxplus_n g)}\\ge\\frac{1}{\\Phi_n(f)}+\\frac{1}{\\Phi_n(g)}$, with equality for the Hermite pair.\n\n$\\ell^p$ version. The paper defines an $\\ell^p$ Fisher information, presumably $\\Phi_{n,p}(h)=\\sum_i |V_i(h)|^p$ or $\\|V(h)\\|_p$ with some normalization. It also defines a \"$p$-Stam inequality\" (eq. pstam) with deficit $g_p(f,g)\\ge 0$. The exact form of (eq. pstam) is NOT given in the excerpt. It could be, for example, $\\Phi_{n,p}(f\\boxplus_n g)^{-2/p}\\ge \\Phi_{n,p}(f)^{-2/p}+\\Phi_{n,p}(g)^{-2/p}$, or some other normalization. It must reduce to the Stam inequality at $p=2$, and the paper claims the Hermite pair violates it for every $p>2$. Note that under the homogeneous normalization $\\Phi^{-2/p}$, a Hermite pair of equal variance gives exact equality for every $p$, so the paper's inequality must be different from that guess. The statement is therefore ambiguous until the source is checked.\n\nConjecture. For every $n\\ge 3$ and every $p\\in(1,2]$, the $p$-Stam inequality (eq. pstam) holds for all pairs $(f,g)$ of monic real-rooted polynomials of degree $n$ (with simple roots, so that the score vectors are defined).",
+   "source_tex": "\\label{conj:pstam_holds}\n  For all $n \\ge 3$ and $p \\in (1, 2]$,\n  the $p$-Stam inequality~\\eqref{eq:pstam} holds for all\n  monic real-rooted pairs $(f, g)$ of degree $n$.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2604.11922-04",
+   "label": "conj:extremizer_transition",
+   "attribution": null,
+   "statement": "Setting. For monic real-rooted polynomials $f,g$ of degree $n$, let $f\\boxplus_n g$ be their finite free additive convolution (Marcus–Spielman–Srivastava), which is again real-rooted. For a polynomial $f$ with simple real roots $\\lambda_1<\\dots<\\lambda_n$, define the score $V_i(f)=\\sum_{j\\ne i}\\frac{1}{\\lambda_i-\\lambda_j}$. The finite free Fisher information is $\\Phi_n(f)=\\sum_i V_i(f)^2$, and the finite free Stam inequality says $\\frac{1}{\\Phi_n(f\\boxplus_n g)}\\ge\\frac{1}{\\Phi_n(f)}+\\frac{1}{\\Phi_n(g)}$, with equality for the Hermite pair (suitably scaled $\\mathrm{He}_n$). The paper defines an $\\ell^p$-Fisher information $\\Phi_n^{(p)}(f)$, built from $\\sum_i|V_i(f)|^p$, and a corresponding \"$p$-Stam inequality\" (eq. (pstam)) together with its deficit. **The exact normalization and exponents of $\\Phi^{(p)}$ and of the $p$-Stam inequality are not given in the excerpt (ambiguity).** It is presumably something like $\\Phi^{(p)}(f\\boxplus_n g)^{-2/p}\\ge\\Phi^{(p)}(f)^{-2/p}+\\Phi^{(p)}(g)^{-2/p}$, and it reduces to the classical inequality at $p=2$. The \"extremizers\" are pairs $(f,g)$ that minimize the deficit after normalization (mean $0$, variance $1$). $d_{PQ}$ is a mismatch distance between the normalized root vectors of $f$ and $g$, and it is not defined precisely in the excerpt.\n\nConjecture (heuristic). For $n\\ge 3$, as $p$ decreases from $2$:\n(i) for $p\\in(1,2)$ the normalized extremizers satisfy $f\\not\\approx g$, with $d_{PQ}>0$ increasing as $p\\to1^+$;\n(ii) the root distribution of each polynomial is bimodal, meaning two clusters separated by a gap, and the bimodality intensifies as $p\\to1^+$;\n(iii) as $p\\to2^-$ the extremizers converge continuously to the matching Hermite pair $(\\mathrm{He}_n,\\mathrm{He}_n)$.\n\nThe statement is qualitative. \"$\\approx$\", \"bimodal\" and \"intensifies\" are not precisely defined, and it is not even established that minimizers exist or are unique: the authors admit that the deficits found are of the same order as the numerical error.",
+   "source_tex": "\\label{conj:extremizer_transition}\n  For $n \\ge 3$, the extremizers of the $p$-Stam inequality~\\eqref{eq:pstam} undergo a bifurcation as $p$ decreases from $2$:\n  \\begin{enumerate}[nosep, label=(\\roman*)]\n    \\item \\textbf{Non-matching:} for $p \\in (1, 2)$,\n      the normalized extremizers satisfy $f \\not\\approx g$, with mismatch\n      $d_{PQ} > 0$ that increases as $p \\to 1^+$.\n    \\item \\textbf{Bimodal:} each polynomial's root\n      distribution is bimodal, with roots clustering into\n      two groups separated by a gap. The bimodality intensifies as $p \\to 1^+$.\n    \\item \\textbf{Continuous transition:} as $p \\to 2^-$,\n      the bimodal structure merges, the mismatch vanishes,\n      and the extremizers converge continuously to the\n      matching Hermite pair\n      $(\\mathrm{He}_n, \\mathrm{He}_n)$.\n\n  \\end{enumerate}",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2604.11922-05",
+   "label": "conj:strict",
+   "attribution": null,
+   "statement": "Setting. For monic real-rooted polynomials $f,g$ of degree $n$, let $f\\boxplus_n g$ be the finite free additive convolution of Marcus–Spielman–Srivastava: if $f(x)=\\sum_{k}(-1)^k a_k x^{n-k}$ and $g(x)=\\sum_k(-1)^k b_k x^{n-k}$, then $f\\boxplus_n g(x)=\\sum_k (-1)^k x^{n-k}\\sum_{i+j=k}\\frac{(n-i)!(n-j)!}{n!(n-k)!}a_ib_j$. This polynomial is again real-rooted. For a polynomial $h$ with simple real roots $\\lambda_1,\\dots,\\lambda_n$, define the finite free score $V_i(h)=\\sum_{j\\ne i}\\frac{1}{\\lambda_i-\\lambda_j}$. The finite free Fisher information is $\\Phi_n(h)=\\sum_i V_i(h)^2$. Its $\\ell^p$ version is $\\Phi_{n,p}(h)=\\sum_i |V_i(h)|^p$, possibly with a normalization that the excerpt does not show. The $p$-Stam inequality (eq. (pstam) in the paper) says that a deficit $g_p(f,g)$ is nonnegative. This deficit generalizes the finite free Stam deficit at $p=2$, namely $\\frac{1}{\\Phi_n(f\\boxplus_n g)}-\\frac{1}{\\Phi_n(f)}-\\frac{1}{\\Phi_n(g)}\\ge 0$, whose equality case is the Hermite pair $(\\mathrm{He}_n,\\mathrm{He}_n)$ up to scaling and translation. The text suggests that $g_p$ is built from powers $\\Phi_{n,p}(\\cdot)^{-1/(p-1)}$ of (normalized) $\\ell^p$ Fisher informations.\n\nConjecture (strictness). For every $p\\in(1,2)$, every $n\\ge 3$, and every pair of monic real-rooted polynomials $f,g$ of degree $n$ (necessarily with simple roots, so that $\\Phi$ is finite), $g_p(f,g)>0$. In particular, the $p$-Stam inequality has no equality case for $p\\in(1,2)$.\n\nAMBIGUITY: the excerpt does not give the exact definition of $g_p$ (eq. (pstam)). It is unclear which exponent is used ($-1/(p-1)$ or $-2/p$), what normalization is applied (for example by variance or by $n$), and whether $g_p$ is a difference or a ratio. With an exponent that is not compatible with scaling, the sign of $g_p$ is not invariant under dilations $f(x)\\mapsto t^{-n}f(tx)$. The statement then only makes sense under some normalization, which has to be taken from the original paper. The roots must be simple for $\\Phi$ to be finite.",
+   "source_tex": "\\label{conj:strict}\n  For every $p \\in (1,2)$, every $n \\ge 3$, and every\n  pair of monic real-rooted polynomials $f, g$ of\n  degree $n$, $g_p(f,g) > 0.$ In particular, the $p$-Stam inequality admits no\n  equality case for $p \\in (1,2)$.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Probability"
+}

@@ -1,0 +1,27 @@
+{
+ "arxiv": "2607.08366",
+ "version": "v2",
+ "title": "Minimum modulus for the unique multiset-sum problem",
+ "authors": [
+  "José A. R. Fonollosa"
+ ],
+ "date": "2026-07-09",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "Fix n >= 2. A set A = {a_0 < a_1 < ... < a_{n-1}} of n residues in Z_N is \"valid mod N\" if the all-ones multiset is the only size-n multiset drawn from A whose sum is p := sum_i a_i (mod N). For the super-increasing set A = {2^k - 1 : 0 <= k <= n-1} we determine the least valid modulus exactly: N_min(n) = 2^n - 2^floor(log_2 n) for all n >= 2. Both directions of the proof are elementary, resting on a sharp minimal-digit-sum estimate for representations by binary coins, and the full theorem has been machine-checked in Lean 4/Mathlib for all n (https://github.com/jarfo/min-modulus). We conjecture that no size-n residue set admits a smaller valid modulus. This validity condition is exactly what makes the permanent of an n x n matrix equal to a single coefficient of a row-product polynomial modulo x^N - 1, extractable by a size-N discrete Fourier (or number-theoretic) transform; the theorem thus identifies the smallest transform, N ~ 2^n, for which this evaluation is exact. That application -- and the resulting common framework for the classical formulas of Ryser and Glynn and this transform -- is developed in a companion paper (arXiv:2607.09949).",
+ "problems": [
+  {
+   "id": "2607.08366-01",
+   "label": "conj:global",
+   "attribution": null,
+   "statement": "Fix $n\\ge 2$ and $N\\ge 1$. A set $A=\\{a_0,\\dots,a_{n-1}\\}\\subseteq \\mathbb{Z}_N$ of $n$ distinct residues is called \\emph{valid mod $N$} if, with $p:=\\sum_{i=0}^{n-1} a_i \\pmod N$, the only multiset of size exactly $n$ with elements from $A$ (i.e. the only vector $(c_0,\\dots,c_{n-1})\\in\\mathbb{Z}_{\\ge 0}^n$ with $\\sum_i c_i=n$) satisfying $\\sum_i c_i a_i\\equiv p \\pmod N$ is $c=(1,1,\\dots,1)$. It is known (main theorem of the paper) that the set $\\{2^k-1:0\\le k\\le n-1\\}$ is valid mod $N$ iff... more precisely its least valid modulus is $2^n-2^{\\lfloor\\log_2 n\\rfloor}$. \\textbf{Conjecture:} for every $n\\ge 2$ and every $N<2^n-2^{\\lfloor \\log_2 n\\rfloor}$, no $n$-element subset of $\\mathbb{Z}_N$ is valid mod $N$. (Equivalently, the minimum over all $n$-sets $A$ of the least modulus at which $A$ is valid equals $2^n-2^{\\lfloor\\log_2 n\\rfloor}$.) Remark: whether validity is monotone in $N$ is irrelevant here, since the claim is for all $N$ below the bound. Elementary observations: validity is invariant under translation $A\\mapsto A+t$ and dilation by units of $\\mathbb{Z}_N$; with $a_0=0$, validity requires the $2^{n-1}$ subset sums of $\\{a_1,\\dots,a_{n-1}\\}$ to be distinct mod $N$, so $N\\ge 2^{n-1}$ always.",
+   "source_tex": "\\label{conj:global}\nFor every $n \\ge 2$ and every $N < 2^{\\,n} - 2^{\\lfloor \\log_2 n \\rfloor}$, no\nset of $n$ residues is valid mod $N$; that is, the super-increasing set attains\nthe least valid modulus over all size-$n$ sets.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Additive Combinatorics"
+}

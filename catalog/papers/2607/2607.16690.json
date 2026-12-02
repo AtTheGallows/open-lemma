@@ -1,0 +1,28 @@
+{
+ "arxiv": "2607.16690",
+ "version": "v1",
+ "title": "Euler's partition theorem and lecture hall partition theorem",
+ "authors": [
+  "Andrew Y. Z. Wang",
+  "Lei Zhang"
+ ],
+ "date": "2026-07-18",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "Euler's partition theorem was an important step in the establishment of Integer Partitions as a field in its own right. It has attracted many great mathematicians' attention, including Sylvester, and has foreshadowed a number of further results. Another deep result in Partition Theory is the beautiful Lecture Hall Partition Theorem, which is a finite version of Euler's identity. In this work, we introduce the lecture hall length to partitions into distinct parts, and devise a bijection from partitions into odd parts to partitions into distinct parts, which unifies many results together. Various recent theorems regarding the minima excludant and block index become immediate consequences of this bijection. We also pose an interesting conjecture which may uncover a deep relation between Euler's partition theorem and lecture hall partition theorem.",
+ "problems": [
+  {
+   "id": "2607.16690-01",
+   "label": "conj",
+   "attribution": null,
+   "statement": "Let $\\mathcal{O}_n$ be the set of partitions of $n$ into odd parts and $\\mathcal{D}_n$ the set of partitions of $n$ into distinct parts. Wang and Zhang (2026) build a specific bijection $\\varphi:\\mathcal{O}_n\\to\\mathcal{D}_n$. It refines Euler's theorem and sends the block odd index / length statistics to the \"lecture hall length\" of distinct partitions. **The excerpt does not define $\\varphi$.** For a distinct partition $\\pi=(\\pi_1>\\pi_2>\\cdots>\\pi_l>0)$, with the convention $\\pi_{l+1}=0$, the paper singles out an index $j=j(\\pi)$, the part $\\pi_j$ that \"determines the lecture hall position\". This index comes from the paper's notion of lecture hall length, **which the excerpt also does not define**. Let $m_j=\\pi_j-\\pi_{j+1}$, and let $r_\\pi\\in\\{1,\\dots,m_j\\}$ be the unique integer with $r_\\pi\\equiv\\pi_j\\pmod{m_j}$.\n\n**Conjecture.** Let $\\lambda\\in\\mathcal{O}_n$ be a partition whose largest part occurs exactly $r$ times. If $\\pi=\\varphi(\\lambda)$, then $r=r_\\pi$.\n\nThe paper's examples are consistent with this. For instance, $\\varphi(9,7^2,5^7,3^2,1^8)=(32,22,13,\\underline{4},1)$ with $j=4$, $m_4=3$ and $r_\\pi=1$. Also $\\varphi(17^5,15^4,11^4,9^2,5^3)=(\\underline{77},68,34,28,9,6)$ with $j=1$, $m_1=9$ and $77\\equiv5\\pmod 9$.\n\nAmbiguity: the statement cannot be pinned down without the paper's exact definitions of $\\varphi$ and of the lecture hall position $j(\\pi)$.",
+   "source_tex": "\\label{conj}\nSuppose that $\\lambda$ is an odd partition where the largest part occurs exactly $r$ times. If $\\pi=\\varphi(\\lambda)$, then $r=r_\\pi$.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Partitions & q-Series"
+}

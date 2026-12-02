@@ -1,0 +1,113 @@
+{
+ "arxiv": "2608.18014",
+ "version": "v1",
+ "title": "Products of point counts of higher genus curves over finite fields",
+ "authors": [
+  "Alina Bucur",
+  "Kiran S. Kedlaya",
+  "Arshay Sheth"
+ ],
+ "date": "2026-08-18",
+ "category": "math.NT",
+ "area": "Number Theory",
+ "abstract": "Let $E/\\mathbb Q$ be an elliptic curve and for each prime $p$, let $N_p$ denote the number of points of $E$ modulo $p$. The original version of the conjecture of Birch and Swinnerton-Dyer asserts that $\\prod \\limits _{p \\leq x} \\frac{N_p}{p} \\sim C (\\log x) ^{\\text{rank}(E(\\mathbb Q))}$ as $x \\to \\infty$. In this paper, we formulate a similar conjectural asymptotic for smooth projective curves of genus at least 2, in which the contributions to the conjectured asymptotic come not only from the rank of the Jacobian but also from the Sato--Tate group of the curve. The key analytic input in formulating our conjecture is a conjecture due to Kurokawa (2012) on the convergence of Euler products of entire $L$-functions on the critical line. We also provide some numerical evidence for our conjecture in various cases.",
+ "problems": [
+  {
+   "id": "2608.18014-01",
+   "label": "OBSD",
+   "attribution": "Birch and Swinnerton-Dyer",
+   "statement": "Let $E/\\mathbb{Q}$ be an elliptic curve. For each prime $p$, let $N_p = \\#E_{\\mathrm{ns}}(\\mathbb{F}_p)$ denote the number of non-singular $\\mathbb{F}_p$-rational points on the reduction mod $p$ of a minimal Weierstrass model of $E$ at $p$. Let $\\mathrm{rk}(E)$ be the rank of the Mordell–Weil group $E(\\mathbb{Q})$. Conjecture (original Birch–Swinnerton-Dyer): there is a constant $C = C(E) > 0$ such that\n$$\\prod_{p \\le x} \\frac{N_p}{p} \\sim C\\,(\\log x)^{\\mathrm{rk}(E)} \\quad (x \\to \\infty).$$\n(Goldfeld showed that this implies $\\mathrm{ord}_{s=1}L(E,s) = \\mathrm{rk}(E)$ and the Riemann Hypothesis for $L(E,s)$, and that then necessarily $C = \\frac{r!}{L^{(r)}(E,1)}\\sqrt{2}\\,e^{r\\gamma}$ with $r = \\mathrm{rk}(E)$.)",
+   "source_tex": "\\label{OBSD}\nWe have that $$\\prod_{p \\leq x} \\frac{N_p}{p}  \\sim C (\\log x)^{\\rk (E) }$$ as $x \\to \\infty$ for some constant $C$ depending on $E$.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2608.18014-02",
+   "label": "ourconj",
+   "attribution": null,
+   "statement": "Let $X/\\mathbb{Q}$ be a smooth projective geometrically irreducible curve of genus $g\\ge 2$. For a prime $p$ of good reduction for $X$, fix a smooth proper $\\mathbb{Z}_p$-model of $X$ and let $N_p=\\#\\mathcal{X}_{\\mathbb{F}_p}(\\mathbb{F}_p)$ (independent of the model). Let $S_X$ be the finite set consisting of the primes of bad reduction of $X$ together with the primes $p$ for which $N_p=0$ (finite by the Hasse–Weil bound). Let $\\mathrm{rk}(\\mathrm{Jac}(X))$ be the Mordell–Weil rank of $\\mathrm{Jac}(X)(\\mathbb{Q})$ and $\\mathrm{rk}(\\mathrm{NS}(\\mathrm{Jac}(X)))$ the rank of the Néron–Severi group of $\\mathrm{Jac}(X)$ over $\\mathbb{Q}$ (equivalently, by Costa–Fité–Sutherland, the first $a_2$-moment of the Sato–Tate group $\\mathrm{ST}(X)$). Conjecture: there is a constant $C=C(X)$ (implicitly $C>0$) such that\n$$\\prod_{\\substack{p\\le x\\\\ p\\notin S_X}} \\frac{N_p}{p} \\sim C\\,(\\log x)^{\\mathrm{rk}(\\mathrm{Jac}(X))-\\mathrm{rk}(\\mathrm{NS}(\\mathrm{Jac}(X)))+1}\\qquad (x\\to\\infty).$$\n(For $g=1$ this recovers the original Birch–Swinnerton-Dyer asymptotic, since $\\mathrm{rk}\\,\\mathrm{NS}(E)=1$.) The paper derives it heuristically from Kurokawa's conjecture on convergence of Euler products of entire $L$-functions on the critical line, applied to $L(\\mathrm{Jac}(X),s)$ and the exterior-square $L$-function.",
+   "source_tex": "\\label{ourconj}\nLet $X$ be a smooth projective geometrically irreducible curve of genus $g \\geq 2$. We have that\n$$\\prod_ {\\substack{p \\leq x \\\\ p \\not \\in S_X}} \\frac{N_p}{p}  \\sim C (\\log x)^{\\rk (\\Jac(X)) -\\rk(\\NS(\\Jac(X)))+1}$$ as $x \\to \\infty$ for some constant $C$ depending on $X$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2608.18014-03",
+   "label": "AVconj",
+   "attribution": null,
+   "statement": "Let $A/\\mathbb{Q}$ be an abelian variety of dimension $g\\ge 1$. Let $S_A$ be the (finite) set of primes of bad reduction of $A$. For each prime $p\\notin S_A$, let $N_p=\\#\\tilde A(\\mathbb{F}_p)$ be the number of $\\mathbb{F}_p$-points of the reduction of $A$ modulo $p$ (equivalently $N_p=P_p(1)$, where $P_p(T)=\\det(1-\\mathrm{Frob}_p T\\mid H^1_{\\text{ét}})$ reversed, i.e. the characteristic polynomial of Frobenius evaluated at $1$). Let $\\mathrm{rk}(A)$ be the rank of the Mordell–Weil group $A(\\mathbb{Q})$. Conjecture: there is a constant $C=C(A)>0$ such that\n$$\\prod_{\\substack{p\\le x\\\\ p\\notin S_A}} \\frac{N_p}{p^g}\\;\\sim\\; C\\,(\\log x)^{\\mathrm{rk}(A)}\\qquad (x\\to\\infty).$$\nRemark: the product equals the reciprocal of the partial Euler product of $L(A,s)$ at the central point $s=1$ (good primes only), so the statement is an \"original Birch–Swinnerton-Dyer\" type asymptotic for $A$; it is known (Goldfeld, Kuo–Murty, Conrad) that such Euler-product asymptotics at the central point imply GRH for $L(A,s)$ and the order-of-vanishing part of BSD, so the conjecture is at least as strong as those. The constant $C$ is not specified.",
+   "source_tex": "\\label{AVconj}\nLet $A/\\Q$ be an abelian variety of dimension $g$, let $S_A$ denote the set containing the bad primes of $A$ and let $\\rk(A)$ denote the rank of the Mordell--Weil group $A(\\Q)$. We have that\n$$\n\\prod_{\\substack{p \\leq x \\\\ p \\not \\in S_A}} \\frac{N_p}{p^g} \\sim C (\\log x)^{\\rk(A)}\n$$\nas $x \\to \\infty$ for some constant $C$ depending on $A$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2608.18014-04",
+   "label": "modularity",
+   "attribution": null,
+   "statement": "Let $A/\\mathbb{Q}$ be an abelian variety of dimension $g$, let $S_A$ be its set of primes of bad reduction, and fix an auxiliary prime $\\ell$. For each prime $p$ and each $0\\le j\\le 2g$, define the local factor $L_{p,j}(A,T)=\\det\\big(1-T\\,\\mathrm{Frob}_p^{-1}\\mid H^j_{\\mathrm{et}}(A_{\\overline{\\mathbb{Q}}},\\mathbb{Q}_\\ell)^{I_p}\\big)$, where $I_p$ is an inertia subgroup at $p$ (for $p\\notin S_A$ the inertia invariants are the whole space). These factors do not depend on $\\ell$. The degree-$j$ $L$-function is $L(H^j(A),s)=\\prod_p L_{p,j}(A,p^{-s})^{-1}$, which converges absolutely for $\\Re(s)>j/2+1$. Since $H^j\\cong\\wedge^j H^1$, at good primes $L_{p,j}(A,T)=\\prod_{i_1<\\dots<i_j}(1-\\alpha_{i_1,p}\\cdots\\alpha_{i_j,p}T)$, where $\\alpha_{1,p},\\dots,\\alpha_{2g,p}$ are the Frobenius eigenvalues on $H^1$, all of absolute value $\\sqrt p$.\n\n**Conjecture (modularity).** For every abelian variety $A/\\mathbb{Q}$ and every $j$, $L(H^j(A),s)$ equals the $L$-function of an automorphic representation (of some $\\mathrm{GL}_n(\\mathbb{A}_\\mathbb{Q})$, with $n=\\binom{2g}{j}$, possibly isobaric, suitably normalized). In particular it has a meromorphic continuation to all of $\\mathbb{C}$ and satisfies a functional equation relating $s$ and $j+1-s$.\n\nKnown cases: $A$ with CM (all $j$) and $\\dim A=1$ (Wiles; Breuil–Conrad–Diamond–Taylor). The paper uses this as a standing hypothesis from Langlands' program. It does not pose it as its own new conjecture.",
+   "source_tex": "\\label{modularity}\nIf $A/\\Q$ is an abelian variety, then $L(H^j(A), s)$ coincides with the $L$-function of an automorphic representation. In particular, it admits a meromorphic continuation to the entire complex plane and satisfies a functional equation relating values at $s$ to values at $j+1-s$.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2608.18014-05",
+   "label": "bsd",
+   "attribution": null,
+   "statement": "Let $A/\\mathbb{Q}$ be an abelian variety, and let $L(A,s)=L(H^1(A),s)$ be its Hasse–Weil $L$-function, defined for $\\Re s>3/2$ by the Euler product over primes $p$ of $\\det(1-\\mathrm{Frob}_p^{-1}p^{-s}\\mid H^1_{\\text{ét}}(A_{\\overline{\\mathbb Q}},\\mathbb{Q}_\\ell)^{I_p})^{-1}$. Assume (as in the paper's Conjecture \"modularity\") that $L(A,s)$ extends meromorphically to all of $\\mathbb{C}$ (it is then expected to be entire), so that $\\operatorname{ord}_{s=1}L(A,s)$ makes sense. Let $\\mathrm{rk}(A)$ be the rank of the finitely generated Mordell–Weil group $A(\\mathbb{Q})$. Conjecture (Birch–Swinnerton-Dyer, as generalized by Tate): $\\operatorname{ord}_{s=1}L(A,s)=\\mathrm{rk}(A)$. Note: the statement depends on the analytic continuation, which in general is itself conjectural (it is known for $\\dim A=1$ and for CM abelian varieties, among other cases).",
+   "source_tex": "We have that\n\\begin{equation} \\label{bsd}\n\\ord_{s=1} L(A, s)= \\rk(A).\n\\end{equation}",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2608.18014-06",
+   "label": "DRH",
+   "attribution": "Kaneko–Koyama–Kurokawa",
+   "statement": "**Deep Riemann Hypothesis (DRH), isobaric form.** Let $\\pi=\\pi_1\\boxplus\\cdots\\boxplus\\pi_r$ be an isobaric automorphic representation of $\\mathrm{GL}_n(\\mathbb A_\\mathbb Q)$ with $n=\\sum n_i$. Each $\\pi_i$ is a unitary cuspidal automorphic representation of $\\mathrm{GL}_{n_i}(\\mathbb A_\\mathbb Q)$ whose standard $L$-function $L(s,\\pi_i)$ is entire; this excludes, for example, the trivial representation, which gives $\\zeta$. Write\n$$L(s,\\pi)=\\prod_{i}L(s,\\pi_i)=\\prod_p\\prod_{j=1}^n(1-\\beta_{j,p}p^{-s})^{-1}$$\nwith the analytic normalization, so that the central point is $s=1/2$. At unramified $p$, the $\\beta_{j,p}$ are the Satake parameters of $\\pi_p$. At ramified $p$, the local Euler factor is written in the same form, with some $\\beta_{j,p}$ possibly $0$.\n\nDefine the second-moment $L$-function $L_2(s,\\pi)=\\prod_p\\prod_{j=1}^n(1-\\beta_{j,p}^2p^{-s})^{-1}$. It continues meromorphically to an open set containing $\\{\\Re s\\ge 1\\}$. Set $\\nu(\\pi):=-\\operatorname{ord}_{s=1}L_2(s,\\pi)$, and let $m=\\operatorname{ord}_{s=1/2}L(s,\\pi)$. Let $\\gamma$ be the Euler–Mascheroni constant.\n\n**Conjecture:**\n$$\\lim_{x\\to\\infty}(\\log x)^m\\prod_{p\\le x}\\prod_{j=1}^n\\left(1-\\beta_{j,p}p^{-1/2}\\right)^{-1}=\\frac{\\sqrt2^{\\,\\nu(\\pi)}}{e^{m\\gamma}\\,m!}\\,L^{(m)}\\!\\left(\\tfrac12,\\pi\\right).$$\n\nIn particular:\n- If $m=0$, the partial Euler product at the central point converges to $\\sqrt2^{\\nu(\\pi)}L(1/2,\\pi)$.\n- If $m\\ge1$, the partial Euler product tends to $0$ like $(\\log x)^{-m}$.\n\nThe isobaric version reduces to the cuspidal one, because $P_\\pi=\\prod_i P_{\\pi_i}$, $m=\\sum m_i$ and $\\nu=\\sum\\nu_i$.\n\nThis is a known conjecture that the paper cites (Kurokawa 2012; Kaneko–Koyama–Kurokawa 2022). The paper uses it as a hypothesis and does not prove it. Known fact: DRH implies GRH for $L(s,\\pi)$.",
+   "source_tex": "\\label{DRH}\nLet $\\pi= \\pi_1 \\boxplus \\cdots \\boxplus \\pi_r$ be an isobaric automorphic representation of $\\GL_n(\\mathbb A_\\Q)$, where each $\\pi_i$ is a unitary cuspidal automorphic representation whose standard L-function $L(s, \\pi_i)$ is entire.  Let $m = \\ord_{s = 1/2} L(s, \\pi)$ and write $L(s, \\pi)$ as in \\eqref{aut}. Then\n\n\n\n\n\n\n\n\\begin{equation} \\label{limit2}\n\\lim_{x \\to \\infty} \\left((\\log x)^{m} \\prod_{p \\leq x} \\prod_{j=1}^n \\left(1-\\beta_{j, p} p^{-\\frac{1}{2}} \\right)^{-1} \\right)\n = \\frac{\\sqrt{2}^{ \\nu (\\pi) }}{e^{m \\gamma} m!} \\cdot L^{(m)} \\left(\\frac{1}{2}, \\pi \\right).\n\\end{equation}",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2608.18014-07",
+   "label": "conj:m1a2",
+   "attribution": null,
+   "statement": "Let $X/\\mathbb{Q}$ be a smooth projective, geometrically connected curve of genus $g\\ge 1$ (the paper's focus is $g\\ge 2$), with Jacobian $\\mathrm{Jac}(X)$. Let $\\mathrm{ST}(X)\\subset \\mathrm{USp}(2g)$ be its Sato–Tate group (a maximal compact subgroup of the $\\mathbb{C}$-points of $G^{1,\\mathrm{Zar}}_{\\ell}=G^{\\mathrm{Zar}}_\\ell\\cap \\mathrm{Sp}_{2g}$, where $G^{\\mathrm{Zar}}_\\ell$ is the Zariski closure of the image of the $\\ell$-adic Galois representation on $V_\\ell(\\mathrm{Jac}(X))$). Let $V$ be its natural $2g$-dimensional representation and set\n$$M_1[a_2]=\\int_{\\mathrm{ST}(X)}\\mathrm{tr}(\\wedge^2 h)\\,dh=\\dim_{\\mathbb{C}}(\\wedge^2V)^{\\mathrm{ST}(X)},$$\nwhich equals $\\mathrm{rk}\\,\\mathrm{NS}(\\mathrm{Jac}(X))$ (Costa–Fité–Sutherland, via Faltings). The motivic formalism predicts a decomposition $\\bigwedge^2 H^1(X)\\simeq \\mathbb{Q}(-1)^{\\oplus M_1[a_2]}\\oplus\\mathcal{M}$, hence $L(\\wedge^2X,s)=\\zeta(s-1)^{M_1[a_2]}L(\\mathcal{M},s)$ (up to finitely many Euler factors), where $L(\\wedge^2X,s)$ is the $L$-function of the Galois representation $\\wedge^2 H^1_{\\acute et}(X_{\\bar{\\mathbb Q}},\\mathbb{Q}_\\ell)$ (weight 2).\n\nConjecture: $L(\\mathcal{M},s)$ (assumed meromorphic everywhere, as the paper states) is holomorphic at $s=2$ and $L(\\mathcal{M},2)\\neq 0$. Equivalently (given the factorization), $\\mathrm{rk}\\,\\mathrm{NS}(\\mathrm{Jac}(X))=-\\mathrm{ord}_{s=2}L(\\wedge^2X,s)$.\n\nAmbiguity note: $s=2$ is the edge of the region of absolute convergence ($\\mathrm{Re}\\,s=1+w/2$ with $w=2$); meromorphic continuation of $L(\\mathcal{M},s)$ is not known in general, so the paper's statement that it is \"meromorphic everywhere\" is itself conjectural except in special (e.g. modular/potentially automorphic) cases. The treatment of bad Euler factors is not specified.",
+   "source_tex": "\\label{conj:m1a2} For the motive $\\mathcal{M}$ indicated in \\eqref{eq:curlyM}, the meromorphic function $L(\\mathcal{M},s)$ is holomorphic at $s=2$ and \\[L(\\mathcal{M},2) \\neq 0.\\]",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2608.18014-08",
+   "label": "tateconj",
+   "attribution": null,
+   "statement": "Let $X/\\mathbb{Q}$ be a smooth projective, geometrically irreducible curve of genus $g\\ge 2$ (the paper's setting; the statement also makes sense for $g=1$), with Jacobian $\\mathrm{Jac}(X)$. For each prime $p$ of good reduction let $\\alpha_{1,p},\\dots,\\alpha_{2g,p}$ be the Frobenius eigenvalues on $H^1(X)$ ($|\\alpha_{i,p}|=\\sqrt p$). Define the exterior-square $L$-function\n$$L(\\wedge^2 X,s)=\\prod_p \\det\\big(1-\\mathrm{Frob}_p\\,p^{-s}\\mid \\wedge^2 H^1_{\\mathrm{et}}(X_{\\overline{\\mathbb Q}},\\mathbb Q_\\ell)^{I_p}\\big)^{-1},$$\nwhich at good primes equals $\\prod_{i<j}(1-\\alpha_{i,p}\\alpha_{j,p}p^{-s})^{-1}$; it converges absolutely for $\\mathrm{Re}(s)>2$. Assuming (as the paper does, though it is not known in general) that $L(\\wedge^2X,s)$ extends meromorphically to a neighbourhood of $s=2$, the conjecture asserts\n$$\\operatorname{rk}\\NS(\\mathrm{Jac}(X)) = -\\operatorname{ord}_{s=2} L(\\wedge^2 X,s),$$\nwhere $\\NS(\\mathrm{Jac}(X))$ is the Néron–Severi group of $\\mathrm{Jac}(X)$ over $\\mathbb{Q}$ (i.e. divisor classes defined over $\\mathbb Q$ modulo algebraic equivalence; by Costa–Fité–Sutherland, its rank equals $M_1[a_2]=\\dim(\\wedge^2V)^{\\ST(X)}$, the multiplicity of the trivial representation in $\\wedge^2$ of the natural representation of the Sato–Tate group). Equivalently: writing $L(\\wedge^2X,s)=\\zeta(s-1)^{M_1[a_2]}L(\\mathcal M,s)$, $L(\\mathcal M,s)$ is holomorphic and nonvanishing at $s=2$. Ambiguity: the paper does not specify whether bad Euler factors are included; this does not affect the order at $s=2$. Also, the meromorphic continuation is implicitly assumed.",
+   "source_tex": "\\label{tateconj}\nWe have that\n$\n\\displaystyle{\\rk(\\NS(\\Jac(X))) = -\\ord_{s=2} L(\\wedge^2 X, s)}.\n$",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Arithmetic Geometry"
+}

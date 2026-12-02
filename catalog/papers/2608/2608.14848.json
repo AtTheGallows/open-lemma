@@ -1,0 +1,39 @@
+{
+ "arxiv": "2608.14848",
+ "version": "v1",
+ "title": "Mean distance between points inside and on the boundary of a convex body",
+ "authors": [
+  "A. S. Lotnikov"
+ ],
+ "date": "2026-08-14",
+ "category": "math.MG",
+ "area": "Geometry & Topology",
+ "abstract": "The Zaporozhets--Tarasov conjecture is considered, which states that the mean distance between two random points inside a convex body does not exceed the mean distance between two random points on its boundary. For centrally symmetric bodies the question is settled completely: the conjecture is proved for planar bodies and disproved in every dimension at least three, for all moments of the distance; an explicit family of counterexamples is constructed together with a dimension-lifting construction. It is also shown that for sufficiently high moments an analogous inequality holds for any planar convex body. For circumscribed bodies exact relations between the mean distances are obtained --- analogues of Kingman's formula derived via the projective distributions introduced here; moreover, the conjecture is proved for triangles in a stronger per-projection form.",
+ "problems": [
+  {
+   "id": "2608.14848-01",
+   "label": "hyp:projection",
+   "attribution": "Per-projection conjecture",
+   "statement": "Let $K\\subset\\mathbb{R}^2$ be a convex body (compact convex set with nonempty interior). Let $X,X'$ be independent random points uniformly distributed in $K$ (w.r.t. area), and $Y,Y'$ independent random points uniformly distributed on the boundary $\\partial K$ (w.r.t. arc length). For a direction $u\\in[0,\\pi)$ let $P_u(z)=\\langle z,(\\cos u,\\sin u)\\rangle$ be the orthogonal (scalar) projection onto the line with direction $u$. Conjecture: for every convex body $K$ and every direction $u$,\n$$\\mathbb{E}|P_u(X)-P_u(X')|\\le \\mathbb{E}|P_u(Y)-P_u(Y')|.$$\nEquivalently, if $F_u$ and $G_u$ are the distribution functions of $P_u(X)$ and $P_u(Y)$, then $\\int_{\\mathbb{R}}F_u(1-F_u)\\,dt\\le\\int_{\\mathbb{R}}G_u(1-G_u)\\,dt$. Integrating over $u$ (Cauchy–Crofton) this implies the Zaporozhets–Tarasov conjecture $\\mathbb{E}|XX'|\\le\\mathbb{E}|YY'|$ in the plane. Known: true for centrally symmetric planar bodies and for all triangles (proved in the source paper).",
+   "source_tex": "\\label{hyp:projection}\nFor any convex body $K \\subset \\R^2$ and any direction $u \\in [0, \\pi)$\n\\[\n    \\E |P_u(X) - P_u(X')| \\;\\leq\\; \\E |P_u(Y) - P_u(Y')|,\n\\]\nwhere $X, X'$ are independent uniform points inside $K$, $Y, Y'$ are independent uniform points on $\\partial K$, and $P_u$ is the orthogonal projection onto the direction $u$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2608.14848-04",
+   "label": "hyp:theta-bound",
+   "attribution": null,
+   "statement": "Let $K\\subset\\mathbb{R}^2$ be a convex body (compact convex set with nonempty interior), let $\\partial K$ be its boundary and $|\\partial K|$ its perimeter. Let $Y_1,Y_2$ be independent random points uniformly distributed on $\\partial K$ with respect to one-dimensional Hausdorff (arc-length) measure, and set $\\theta(K)=\\mathbb{E}|Y_1Y_2|$. Conjecture: for every planar convex body $K$,\n$$\\frac{\\theta(K)}{|\\partial K|}\\ \\ge\\ \\frac16 .$$\nRemarks. (i) The source says \"for any convex body $K$\" and writes $|\\sigma K|$ (surface area). In dimension $d\\ge3$ the ratio $\\theta(K)/|\\sigma K|$ is not scale-invariant (length over $(d-1)$-dimensional area), so the statement only makes sense for $d=2$. The surrounding text (the planar bound $7/60<\\Delta(K)/|\\sigma K|<1/6$ of Bonnet–Gusakova–Thäle–Zaporozhets) also points to the planar reading. (ii) The constant $1/6$ is approached by bodies collapsing to a segment: the boundary measure then becomes twice the uniform measure on the segment, which gives ratio $(L/3)/(2L)=1/6$. For the disc the ratio is $2/\\pi^2\\approx0.2026$, the maximum by Tokmachev. (iii) Together with $\\Delta(K)/|\\partial K|<1/6$, this would imply the planar Zaporozhets–Tarasov inequality $\\Delta(K)\\le\\theta(K)$.",
+   "source_tex": "\\label{hyp:theta-bound}\nFor any convex body $K$\n\\[\n\\cfrac{1}{6} \\leq \\cfrac{\\theta(K)}{|\\sigma K|}.\n\\]",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Metric & Discrete Geometry"
+}

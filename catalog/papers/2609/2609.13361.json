@@ -1,0 +1,67 @@
+{
+ "arxiv": "2609.13361",
+ "version": "v1",
+ "title": "Matroids with cycle systems are regular",
+ "authors": [
+  "Anton Dochtermann",
+  "Evan Huang",
+  "Kai Mawhinney",
+  "Suho Oh",
+  "Yuchen Xu"
+ ],
+ "date": "2026-09-11",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "A cycle system for a matroid $M$ is a collection of cycles (unions of circuits) whose intersection properties mimic the cut sets of a graph. Cycle systems were introduced by Corry, the first author, McClain, Perkinson, and Yi, who showed that the $h$-vector of any matroid that admits a cycle system is a pure $O$-sequence, confirming a conjecture of Stanley for this class. Those authors also conjectured that any matroid admitting a cycle system must be binary. Here we answer this conjecture in the affirmative, and prove the stronger result that any such matroid must in fact be regular (representable over any field). From this, we conclude that if $M$ is connected, every cycle system for $M$ is a basis for its circuit space of. We establish other properties of cycle systems along the way, which may be of independent interest.",
+ "problems": [
+  {
+   "id": "2609.13361-01",
+   "label": null,
+   "attribution": null,
+   "statement": "Let $M$ be a finite matroid on ground set $E$ with nullity (corank) $g = |E| - \\operatorname{rk}(M)$. A *cycle* of $M$ is a union of circuits. For a family of subsets $C_1,\\dots,C_g\\subseteq E$ and $S\\subseteq[g]$, the *unique union* $*\\{C_i : i\\in S\\}$ is the set of elements of $E$ that lie in exactly one $C_i$ with $i\\in S$.\n\nA *cycle system* for $M$ (Corry–Dochtermann–McClain–Perkinson–Yi) is a collection $\\mathcal C=\\{C_1,\\dots,C_g\\}$ of $g$ cycles of $M$ satisfying a dependence condition on unique unions. As far as can be reconstructed, the condition is: for every nonempty $S\\subseteq[g]$, the unique union $*\\{C_i : i\\in S\\}$ is dependent in $M$. This is meant to be the matroid analogue of the vertex cut sets of a graph. **Caveat:** the exact definition is not given in the excerpt and must be checked against the original Corry et al. paper. It might for example require each unique union to be a cycle rather than merely dependent, or impose extra conditions.\n\nKnown (this paper): every matroid with a cycle system is regular. If $M$ is connected, $\\mathcal C$ is a basis of the $\\mathbb F_2$ circuit space. So every circuit $D$ is the symmetric difference of a unique $S_0\\subseteq[g]$, and in fact $D = *\\{C_i : i\\in S_0\\}$.\n\n**Conjecture.** Let $M$ be a matroid with cycle system $\\mathcal C=\\{C_1,\\dots,C_g\\}$ and let $D$ be a circuit of $M$. Then there is a unique $S\\subseteq[g]$ with $D = *\\{C_i : i\\in S\\}$. That is, no $S\\neq S_0$ has unique union equal to $D$.\n\nNotes: (i) The source text writes \"circuit system\", which is evidently a typo for \"cycle system\". (ii) The text does not say whether $M$ must be connected; the existence part was proved under connectivity. (iii) The paper shows the conjecture follows from: if $*\\{C_i: i\\in[g]\\}$ is a circuit, then the set of elements lying in at least 3 of the $C_i$ is independent.",
+   "source_tex": "Suppose $M$ is a matroid with circuit system ${\\mathcal C}$, and let $D$ be a circuit of $M$. Then there exists a unique $S\\subseteq [g]$ such that $D = *\\{C_i: i \\in S\\}$.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2609.13361-02",
+   "label": null,
+   "attribution": null,
+   "statement": "Let $M$ be a matroid on a finite ground set $E$ with rank $r$ and corank $g=|E|-r$. A *cycle* is a union of circuits (a dependent set that is a union of circuits; we take nonempty). For a family of sets $C_1,\\dots,C_g\\subseteq E$ and $S\\subseteq[g]$, the *unique union* $\\mathcal{C}_S = *\\{C_i : i\\in S\\}$ is the set of elements of $E$ lying in exactly one $C_i$ with $i\\in S$.\n\nA *cycle system* for $M$ (Corry–Dochtermann–McClain–Perkinson–Yi) is a collection $\\mathcal{C}=\\{C_1,\\dots,C_g\\}$ of $g$ cycles of $M$ whose unique unions behave like the vertex cuts of a graph. The precise axioms are **not** reproduced in the supplied excerpt. Our reconstruction, which must be checked against the source, is: for every nonempty $S\\subseteq[g]$, the unique union $\\mathcal{C}_S$ is a nonempty cycle (in particular dependent), possibly together with a covering condition such as $\\bigcup_i C_i=E$. The paper proves that every matroid with a cycle system is regular, and that if $M$ is connected then $\\mathcal{C}$ is a basis of the $\\mathbb{F}_2$ circuit space.\n\nLet $\\mathcal{C}_{\\ge 3}\\subseteq E$ be the set of elements that belong to at least 3 distinct members of $\\mathcal{C}$.\n\n**Conjecture.** If $M$ has a cycle system $\\mathcal{C}$ such that $\\mathcal{C}_{[g]}$ (the elements in exactly one $C_i$) is a circuit of $M$, then $\\mathcal{C}_{\\ge 3}$ is an independent set of $M$.\n\n(The statement in the source says \"circuit system\"; this appears to be a typo for \"cycle system\". The paper proves that this conjecture implies the following one: for every circuit $D$ of $M$ there is a unique $S\\subseteq[g]$ with $D=\\mathcal{C}_S$.)",
+   "source_tex": "Let $M$ be a matroid with circuit system $\\mathcal{C}$, where $\\mathcal{C}_{[g]}$ is a circuit. Then $\\mathcal{C}_{\\ge 3}$ is independent.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2609.13361-04",
+   "label": "conj:unique",
+   "attribution": null,
+   "statement": "Let $M$ be a matroid on a finite ground set $E$, of genus (corank) $g=|E|-\\mathrm{rk}(M)$. A *cycle* is a union of circuits (the empty set is not a circuit). For a family $\\mathcal C=\\{C_1,\\dots,C_g\\}$ of subsets of $E$ and $S\\subseteq[g]$, define the *unique union*\n$$\\mathcal C_S=\\{e\\in E:\\ e\\text{ lies in exactly one } C_i \\text{ with } i\\in S\\}.$$\nFollowing Corry–Dochtermann–McClain–Perkinson–Yi, a *cycle system* for $M$ is a family $\\mathcal C=\\{C_1,\\dots,C_g\\}$ of cycles of $M$ such that (i) for every nonempty $S\\subseteq[g]$, $\\mathcal C_S$ is a nonempty cycle of $M$, and (ii) every circuit $D$ of $M$ satisfies $D=\\mathcal C_S$ for some $S\\subseteq[g]$. (Caveat: these axioms are reconstructed from the cited source, which is not quoted in the given excerpt; the exact definition should be checked against Corry et al. Note in particular that elements are allowed to lie in three or more of the $C_i$, since otherwise $\\mathcal C_S$ would equal the symmetric difference $\\triangle_{i\\in S}C_i$ and the statement would be trivial.) A *circuit system* is a cycle system in which every $C_i$ is a circuit. By the paper's main theorem, such an $M$ is regular, and (for connected $M$) the $C_i$ form a basis of the binary circuit space, so the map $S\\mapsto\\triangle_{i\\in S}C_i$ is injective.\n\n**Conjecture.** If $M$ has a circuit system $\\mathcal C$ and $D$ is a circuit of $M$, then there is a *unique* $S\\subseteq[g]$ with $D=\\mathcal C_S$. (Existence is part of the definition; the content is uniqueness, i.e. $|\\{S: \\mathcal C_S=D\\}|=1$.)\n\nRelated stronger conjecture (from the paper, which implies this one): if $\\mathcal C$ is a circuit system and $\\mathcal C_{[g]}$ is a circuit, then $\\mathcal C_{\\ge3}=\\{e: e \\text{ lies in at least three } C_i\\}$ is independent in $M$.",
+   "source_tex": "\\label{conj:unique}\nSuppose $M$ is a matroid with circuit system ${\\mathcal C}$, and let $D$ be a circuit of $M$. Then there exists a unique $S\\subseteq [g]$ such that $D = {\\mathcal C}_S$.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2609.13361-05",
+   "label": "conj:C>=3 ind",
+   "attribution": null,
+   "statement": "Let $M$ be a matroid on a finite ground set $E$ with nullity (corank) $g=|E|-\\mathrm{rk}(M)$. A *cycle* is a union of circuits (the empty set is allowed). For a family $\\mathcal C=\\{C_1,\\dots,C_g\\}$ of cycles and $S\\subseteq[g]$, write $\\mathcal C_S$ for the *unique union* $\\overset{*}{\\bigcup}_{i\\in S} C_i$, i.e. the set of elements of $E$ that lie in exactly one $C_i$ with $i\\in S$. Write $\\mathcal C_{\\ge 3}$ for the set of elements of $E$ that lie in at least three of the $C_i$ (our reading of the notation).\n\nA *cycle system* (Corry–Dochtermann–McClain–Perkinson–Yi) is such a family satisfying axioms modelled on vertex cuts of a graph. Our best reconstruction: for every nonempty $S\\subseteq[g]$, $\\mathcal C_S$ is a nonempty cycle of $M$, and every circuit $D$ of $M$ equals $\\mathcal C_S$ for some $S$. The exact axioms are **not** stated in the excerpt and have to be taken from the original papers. A *circuit system* is a cycle system in which every $C_i$ is a circuit. By the paper's main theorem such an $M$ is regular, and if $M$ is connected the $C_i$ form a basis of the circuit space.\n\n**Conjecture.** Let $M$ be a matroid with a circuit system $\\mathcal C=\\{C_1,\\dots,C_g\\}$ such that $\\mathcal C_{[g]}$ is a circuit of $M$. Then $\\mathcal C_{\\ge 3}$ is an independent set of $M$.\n\n(The paper shows this implies the conjecture that every circuit $D$ has a unique $S$ with $D=\\mathcal C_S$.)\n\n**Ambiguities:** (i) the precise cycle-system axioms; (ii) the meaning of $\\mathcal C_{\\ge 3}$, read here as the elements covered by $\\ge 3$ of the $C_i$.",
+   "source_tex": "\\label{conj:C>=3 ind}\n    Let $M$ be a matroid with circuit system $\\mathcal{C}$, where $\\mathcal{C}_{[g]}$ is a circuit. Then $\\mathcal{C}_{\\ge 3}$ is independent.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Matroids"
+}

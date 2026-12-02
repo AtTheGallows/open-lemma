@@ -1,0 +1,36 @@
+{
+ "arxiv": "2610.15132",
+ "version": "v1",
+ "title": "Cones of Theta Graphs are Enumeratively Chromatic-Choosable",
+ "authors": [
+  "Kingston Barnes",
+  "Vincent Fesenmeier",
+  "Braxton Gaither",
+  "Michael Guthrie",
+  "Leonardo Marciaga",
+  "Lucas Miller",
+  "Fennec Morrissette",
+  "Jeffrey A. Mudrock",
+  "Gavin Nguyen",
+  "Rose Zellner"
+ ],
+ "date": "2026-10-10",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "Chromatic choosability is a fundamental notion in list coloring. A graph $G$ is chromatic-choosable if its chromatic number $χ(G)$ equals its list chromatic number $χ_{\\ell}(G)$. In 1990, Kostochka and Sidorenko introduced the list color function of a graph $G$, denoted by $P_{\\ell}(G,m)$, which is the list-coloring analogue of its chromatic polynomial $P(G,m)$. A graph $G$ is enumeratively chromatic-choosable if $P_{\\ell}(G,m)=P(G,m)$ for every $m \\in \\mathbb{N}$. In 2002, Ohba proved that for every graph $G$, there exists an $N \\in \\mathbb{N}$ such that $K_p \\vee G$ is chromatic-choosable whenever $p \\geq N$. Allred and Mudrock recently conjectured that an analogous statement holds for enumerative chromatic choosability. In this paper, we prove that $K_1 \\vee G$ is enumeratively chromatic-choosable whenever $G$ is a theta graph. Our proof combines classical inequalities, the polynomial method, and ideas from DP (or correspondence) coloring.",
+ "problems": [
+  {
+   "id": "2610.15132-01",
+   "label": "conj:join",
+   "attribution": null,
+   "statement": "All graphs are finite and simple. For a graph $G$ and $m\\in\\mathbb{N}=\\{1,2,\\dots\\}$, $P(G,m)$ is the chromatic polynomial: the number of proper colorings $V(G)\\to\\{1,\\dots,m\\}$. An $m$-assignment is a function $L$ assigning to each vertex $v$ a set $L(v)$ of exactly $m$ colors; $P(G,L)$ is the number of proper $L$-colorings (maps $c$ with $c(v)\\in L(v)$ and $c(u)\\ne c(v)$ for every edge $uv$). The list color function is $P_\\ell(G,m)=\\min\\{P(G,L): L \\text{ an } m\\text{-assignment of } G\\}$. Always $P_\\ell(G,m)\\le P(G,m)$. A graph $G$ is enumeratively chromatic-choosable if $P_\\ell(G,m)=P(G,m)$ for every $m\\in\\mathbb{N}$. The join $K_p\\vee G$ is the disjoint union of the complete graph $K_p$ and $G$, plus all edges between $V(K_p)$ and $V(G)$.\n\nConjecture (Allred–Mudrock, 2025): for every graph $G$ there exists $p\\in\\mathbb{N}$ such that $K_p\\vee G$ is enumeratively chromatic-choosable.\n\n(Known: if $P_\\ell(G,m)=P(G,m)$ then $P_\\ell(K_1\\vee G,m+1)=P(K_1\\vee G,m+1)$, so the property is inherited by larger $p$ once it holds. Also $P_\\ell(G,m)=P(G,m)$ for $m\\ge |E(G)|-1$. This is the enumerative analogue of Ohba's 2002 theorem for chromatic choosability. The paper proves it, with $p=1$, only for theta graphs $G$.)",
+   "source_tex": "\\label{conj:join} \\cite{AM25}\nFor any graph $G$, there is a $p \\in \\N$ such that $K_p \\vee G$ is enumeratively chromatic-choosable.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Graph Colouring"
+}

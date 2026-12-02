@@ -1,0 +1,65 @@
+{
+ "arxiv": "2604.13606",
+ "version": "v1",
+ "title": "Equitable tree colouring of graphs",
+ "authors": [
+  "Yuping Gao",
+  "Allan Lo",
+  "Songling Shan"
+ ],
+ "date": "2026-04-15",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "Let $k \\in \\mathbb{N}$ and let $G$ be a simple graph with maximum degree $Δ$. A $k$-colouring $\\varphi$ of $G$ is an assignment of colours from $\\{1,2,\\ldots,k\\}$ to the vertices of $G$. We call $\\varphi$ proper if adjacent vertices receive distinct colours, and equitable if the sizes of any two colour classes differ by at most one. The celebrated Hajnal--Szemerédi theorem states that a proper equitable $k$-colouring exists whenever $k \\ge Δ+ 1$. In this paper, we study its tree colouring variant in which each colour class induces a forest. This is closely related to the vertex arboricity which was introduced by Chartrand, Kronk, and Wall. More precisely, we prove that if $n \\ge 3Δ^4$ and $k \\ge (Δ+2)/2$, then every $n$-vertex graph with maximum degree at most $Δ$ contains an equitable tree $k$-colouring. This confirms a conjecture of Wu, Zhang, and Li when $Δ$ is even and up to an additive constant of $1$ otherwise for large $n$. We also consider $d$-degenerate colouring in which each colour class induces a $d$-degenerate graph.",
+ "problems": [
+  {
+   "id": "2604.13606-01",
+   "label": "ECC",
+   "attribution": "Meyer",
+   "statement": "Let $G$ be a finite simple connected graph with maximum degree $\\Delta(G)$. A proper equitable $k$-colouring of $G$ is a map $\\varphi:V(G)\\to\\{1,\\dots,k\\}$ such that adjacent vertices get distinct colours and any two colour classes differ in size by at most one (empty classes are allowed, subject to this size condition). The equitable chromatic number $\\chi_{=}(G)$ is the least $k$ for which such a colouring exists. Conjecture (Meyer, 1973): if $G$ is connected and is neither a complete graph nor an odd cycle, then $\\chi_{=}(G)\\le \\Delta(G)$.",
+   "source_tex": "\\label{ECC} For any connected graph $G$, $\\chi_{=}(G)\\leq \\Delta (G)$, with the exception that $G$ is a complete graph or an odd cycle.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2604.13606-02",
+   "label": "EDeltaCC",
+   "attribution": "Chen, Lih, and Wu",
+   "statement": "All graphs are finite and simple. A proper equitable $k$-colouring of a graph $G$ is a map $\\varphi: V(G)\\to[k]$ such that adjacent vertices get distinct colours and any two colour classes (possibly empty ones included) differ in size by at most one. The equitable chromatic threshold $\\chi_{\\equiv}(G)$ is the least integer $k$ such that $G$ has a proper equitable $k'$-colouring for every $k'\\ge k$. Let $\\Delta(G)$ be the maximum degree.\n\nConjecture (Chen, Lih, Wu 1994; the $\\Delta$-Equitable Colouring Conjecture). Let $G$ be a connected graph that is not a complete graph, not an odd cycle, and not a complete bipartite graph $K_{2m+1,2m+1}$ for any $m\\ge 1$. Then $\\chi_{\\equiv}(G)\\le \\Delta(G)$, i.e. $G$ has a proper equitable $k$-colouring for every $k\\ge \\Delta(G)$.\n\nRemark: since the Hajnal–Szemerédi theorem already gives proper equitable $k$-colourings for every $k\\ge\\Delta+1$, the conjecture is equivalent to: every such $G$ has a proper equitable $\\Delta(G)$-colouring.",
+   "source_tex": "\\label{EDeltaCC} For any connected graph $G$, $\\chi_{\\equiv}(G)\\leq \\Delta(G)$, with the exception that $G$ is a complete graph, an odd cycle, or a\n\tcomplete bipartite graph $K_{2m+1,2m+1}$.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2604.13606-03",
+   "label": "EVAC",
+   "attribution": "Wu, Zhang, and Li",
+   "statement": "All graphs are finite and simple. For $k\\in\\mathbb{N}$, a $k$-colouring of a graph $G$ is a map $\\varphi:V(G)\\to\\{1,\\dots,k\\}$ (colour classes may be empty). It is a \\emph{tree $k$-colouring} if for every colour $i$ the induced subgraph $G[\\varphi^{-1}(i)]$ is a forest (acyclic). It is \\emph{equitable} if $\\big||\\varphi^{-1}(i)|-|\\varphi^{-1}(j)|\\big|\\le 1$ for all $i,j$, i.e. every class has size $\\lfloor n/k\\rfloor$ or $\\lceil n/k\\rceil$ where $n=|V(G)|$.\n\nConjecture (Wu, Zhang, Li 2013; Equitable Vertex Arboricity Conjecture). Let $\\Delta,k\\in\\mathbb{N}$ with $k\\ge (\\Delta+1)/2$. Then every graph $G$ with maximum degree at most $\\Delta$ (no connectivity assumption, any number of vertices $n$) has an equitable tree $k$-colouring.\n\nKnown: true for $\\Delta(G)\\ge |V(G)|/2$, for $d$-degenerate $G$ with $\\Delta\\ge 9.818d$, for all 5-degenerate graphs, for $\\Delta\\le 6$; and (this paper) for $n\\ge 3\\Delta^4$ and $k\\ge(\\Delta+2)/2$, which settles the even-$\\Delta$ case for large $n$. Open in particular: $\\Delta$ odd, $k=(\\Delta+1)/2$, and small $n<3\\Delta^4$.",
+   "source_tex": "\\label{EVAC}\nLet $\\Delta, k\\in \\mathbb{N}$ with $k \\ge (\\Delta+1)/{2}$.\nThen every graph with maximum degree at most $\\Delta$ has an equitable tree $k$-colouring.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2604.13606-04",
+   "label": "conj:EDC",
+   "attribution": "Zhang and Zhang",
+   "statement": "All graphs are finite and simple. For an integer $k\\ge 1$, a $k$-colouring of a graph $G$ is a map $\\varphi:V(G)\\to\\{1,\\dots,k\\}$; it is equitable if $\\big||\\varphi^{-1}(i)|-|\\varphi^{-1}(j)|\\big|\\le 1$ for all $i,j$ (empty classes are allowed, e.g. when $|V(G)|<k$). For an integer $d\\ge 0$, a graph is $d$-degenerate if every nonempty subgraph has a vertex of degree at most $d$. A $d$-degenerate $k$-colouring is a $k$-colouring in which every colour class induces a $d$-degenerate subgraph. For $d=0$ this is a proper colouring; for $d=1$ it is a tree colouring (each class induces a forest).\n\nConjecture (Zhang and Zhang, 2021). Let $\\Delta, d, k$ be integers with $\\Delta\\ge 0$, $d\\ge 0$, $k\\ge 1$ and $k\\ge (\\Delta+1)/(d+1)$. Then every graph with maximum degree at most $\\Delta$ has an equitable $d$-degenerate $k$-colouring.\n\nRemarks. The case $d=0$ is the Hajnal–Szemerédi theorem. The case $d=1$ is the still-open conjecture of Wu, Zhang and Li (2013). Disjoint unions of copies of $K_{\\Delta+1}$ show the bound is tight. The paper proves the statement only under the stronger hypothesis $k\\ge \\Delta/d+1$ (for $d\\ge1$), and, for $d=1$, under $k\\ge(\\Delta+2)/2$ when $n\\ge 3\\Delta^4$. The source writes $\\Delta,d,k\\in\\mathbb{Z}$; the lower bounds $\\Delta\\ge 0$ and $k\\ge1$ are the implicit natural reading.",
+   "source_tex": "\\label{conj:EDC}\n   Let $\\Delta, d, k\\in \\mathbb{Z}$ with $d \\ge 0$ and $k \\ge (\\Delta+1)/(d+1)$.\n    Then every graph with maximum degree at most $\\Delta$ has an equitable $d$-degenerate $k$-colouring.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Graph Colouring"
+}

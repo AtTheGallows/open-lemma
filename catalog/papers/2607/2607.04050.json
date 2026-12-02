@@ -1,0 +1,28 @@
+{
+ "arxiv": "2607.04050",
+ "version": "v1",
+ "title": "Bergeron's conjecture & a tale of two binomial coefficients",
+ "authors": [
+  "Tewodros Amdeberhan",
+  "Matthias Beck"
+ ],
+ "date": "2026-07-04",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "Bergeron's conjecture states that, if $1\\leq a<b<c<d$ are integers with $ad=bc$, then one has the coefficient-wise inequality ${\\binom{b+c}b}_q \\ge {\\binom{a+d}a}_q$ among two Gaussian polynomials. It originated in algebraic combinatorics and is wide open. The corresponding inequality for binomial coefficients (i.e., the case $q=1$) must be known to experts, but we could not find it in the literature. We give two proofs, each generalizing the statement in a separate direction. Binomial coefficients (and Gaussian polynomials) are fundamental combinatorial objects, and so one naturally hopes to see a combinatorial proof of this inequality. However, this seems hard to come by. We nevertheless give a combinatorial proof of a special case.",
+ "problems": [
+  {
+   "id": "2607.04050-01",
+   "label": null,
+   "attribution": null,
+   "statement": "For integers $m\\ge n\\ge 0$ let the Gaussian polynomial ($q$-binomial coefficient) be\n$$\\binom{m}{n}_q=\\prod_{i=1}^{n}\\frac{1-q^{m-n+i}}{1-q^{i}}\\in\\mathbb{Z}_{\\ge0}[q],$$\nequivalently $\\binom{m}{n}_q=\\sum_{k} p(n,m-n,k)\\,q^k$, where $p(n,m-n,k)$ is the number of integer partitions of $k$ with at most $n$ parts, each part at most $m-n$ (partitions fitting in an $n\\times(m-n)$ box).\n\nConjecture (Bergeron). Let $1\\le a<b<c<d$ be integers with $ad=bc$. Then\n$$\\binom{b+c}{b}_q-\\binom{a+d}{a}_q$$\nhas all coefficients nonnegative. Equivalently, for every $k\\ge0$, the number of partitions of $k$ fitting in a $b\\times c$ box is at least the number of partitions of $k$ fitting in an $a\\times d$ box. (Both polynomials have degree $bc=ad$ and are palindromic.)\n\nContext: this is the specialization at $(x_1,x_2)=(1,q)$ of Vessenes' conjecture that the plethysm difference $h_b\\circ h_c-h_a\\circ h_d$ is Schur-positive when $a\\le b<c\\le d$, $ad=bc$ (a generalization of Foulkes' conjecture). The $q=1$ case $\\binom{b+c}{b}\\ge\\binom{a+d}{a}$ is proved in the paper; the $q$-version is stated as wide open.",
+   "source_tex": "{\\it If $1\\leq a<b<c<d$ are integers with $ad=bc$, then\n$$\\gauss{b+c}b \\ \\geq \\ \\gauss{a+d}a \\, ,$$\nwhere the inequality is understood coefficient-wise.}",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Partitions & q-Series"
+}

@@ -1,0 +1,28 @@
+{
+ "arxiv": "2606.08709",
+ "version": "v1",
+ "title": "Large point-degrees in intersecting families of finite vector spaces",
+ "authors": [
+  "Jicheng Ma",
+  "Hao Li"
+ ],
+ "date": "2026-06-07",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "Let \\(V\\) be an \\(n\\)-dimensional vector space over the finite field \\(\\Fq\\), and let \\(\\Gr{V}{k}\\) denote the family of all \\(k\\)-dimensional subspaces of \\(V\\). A family \\(\\cF\\subseteq\\Gr{V}{k}\\) is called intersecting if \\(\\dim(F\\cap F')\\ge1\\) for all \\(F,F'\\in\\cF\\). For a point \\(P\\le V\\), let \\(d_P(\\cF)\\) denote the number of members of \\(\\cF\\) that contain \\(P\\), and order the point-degrees as \\(d_1(\\cF)\\ge d_2(\\cF)\\ge\\cdots\\ge d_{\\points{n}}(\\cF)\\), where \\(\\points{m}=(q^m-1)/(q-1)\\) is the number of points in an \\(m\\)-dimensional subspace. Recent work of Frankl and Wang~\\cite{FW2025} and of Huang and Rao~\\cite{HR2026} established that for \\(k\\)-uniform intersecting families \\(\\cF\\subseteq\\binom{[n]}{k}\\) with \\(n\\ge2k+1\\), the bound \\(\\binom{n-2}{k-2}\\) governs the order statistic \\(d_{2k+1}(\\cF)\\). We prove that every intersecting family \\(\\cF\\subseteq\\Gr{V}{k}\\) with \\(n\\ge2k+1\\) satisfies \\(d_{\\points{k}^{2}}(\\cF)\\le\\qbinom{n-2}{k-2}\\). The naive \\(q\\)-analog of the Huang--Rao \\((k+2)\\)-th degree theorem fails, as a vector-space Hilton--Milner construction has \\(\\points{k+1}\\) points of degree larger than \\(\\qbinom{n-2}{k-2}\\); we prove the corrected bound \\(d_{1+\\points{k+1}}(\\cF)\\le\\qbinom{n-2}{k-2}\\) for fixed \\(q\\), sufficiently large \\(k\\), and \\(n>3k\\), using a structural theorem of Ihringer and Kupavskii~\\cite{IK2026}. For larger degree indices \\(i\\), a saturated Frankl--Hilton--Milner family of Ihringer and Kupavskii identifies the conjectural sharp bound on \\(d_{\\points{i+1}}(\\cF)\\), and we prove two necessary conditions that any strict counterexample to this conjecture must satisfy.",
+ "problems": [
+  {
+   "id": "2606.08709-02",
+   "label": "conj:q-large-i-corrected",
+   "attribution": null,
+   "statement": "Let $q$ be a prime power and $V=\\mathbb F_q^n$. For $0\\le k\\le n$ let $\\mathrm{Gr}_k(V)$ be the set of $k$-dimensional subspaces of $V$, and let $\\left[{m\\atop j}\\right]_q$ denote the Gaussian binomial coefficient (number of $j$-subspaces of an $m$-dimensional space), with $\\left[{m\\atop 1}\\right]_q=(q^m-1)/(q-1)$. A family $\\mathcal F\\subseteq \\mathrm{Gr}_k(V)$ is intersecting if $\\dim(F\\cap F')\\ge 1$ for all $F,F'\\in\\mathcal F$. A point is a 1-dimensional subspace $P\\le V$; its degree is $d_P(\\mathcal F)=|\\{F\\in\\mathcal F: P\\le F\\}|$. Order the degrees of all $\\left[{n\\atop 1}\\right]_q$ points non-increasingly as $d_1(\\mathcal F)\\ge d_2(\\mathcal F)\\ge\\cdots$.\n\nConjecture (Ma–Li). Fix $q$ and $\\varepsilon>0$. There is a constant $C_{\\varepsilon,q}$ such that for all sufficiently large $k$ (threshold allowed to depend on $q,\\varepsilon$), all integers $i$ with $\\varepsilon k\\le i\\le k$, all $n>C_{\\varepsilon,q}k$, and every intersecting family $\\mathcal F\\subseteq\\mathrm{Gr}_k(V)$,\n$$ d_{\\left[{i+1\\atop 1}\\right]_q}(\\mathcal F)\\;\\le\\;\\left[{n-2\\atop k-2}\\right]_q+q^{k-1}\\left[{n-i-1\\atop k-i}\\right]_q. $$\nSharpness: for a point $X$ and an $i$-space $Y_i$ with $X\\cap Y_i=0$, the family $\\mathcal G_i=\\{F: X\\le F,\\ \\dim(F\\cap Y_i)\\ge1\\}\\cup\\{G: Y_i\\le G+X,\\ G\\cap X=0\\}$ is intersecting and every point $P\\le X+Y_i$, $P\\ne X$, has degree exactly the right-hand side, so the bound would be attained. (The statement is asymptotic in $k$ and $n$; the dependence of the thresholds on $q,\\varepsilon$ is unspecified.)",
+   "source_tex": "\\label{conj:q-large-i-corrected}\nFix \\(q\\) and \\(\\varepsilon>0\\). There exists a constant \\(C_{\\varepsilon,q}\\) such that the following holds.\nWhenever \\(k\\) is sufficiently large, \\(\\varepsilon k\\le i\\le k\\), \\(n>C_{\\varepsilon,q}\\,k\\), and \\(\\cF\\subseteq\\Gr{V}{k}\\) is intersecting, one has\n\\[\n  d_{\\points{i+1}}(\\cF)\n  \\le\n  \\qbinom{n-2}{k-2}\n  +\n  q^{k-1}\\qbinom{n-i-1}{k-i}.\n\\]",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Partitions & q-Series"
+}

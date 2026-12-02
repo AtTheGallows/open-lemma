@@ -1,0 +1,41 @@
+{
+ "arxiv": "2608.01442",
+ "version": "v2",
+ "title": "Binary X-rays of doubly stochastic matrices",
+ "authors": [
+  "Bangzheng Li",
+  "Yuewei Liu",
+  "Yuan Yao"
+ ],
+ "date": "2026-08-02",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "The X-ray of a permutation is a sequence of sums along each diagonal of the associated permutation matrix. They satisfy certain necessary constraints on distribution of the values, which are conjectured to be sufficient when the sequence is binary. By re-expressing the constraints in a form that allows for real-valued relaxations, we prove that these binary sequences are always X-rays of doubly stochastic matrices.",
+ "problems": [
+  {
+   "id": "2608.01442-01",
+   "label": "conj:binary",
+   "attribution": "Conjecture 4.2",
+   "statement": "Let $n\\ge 1$ and $S_n$ the symmetric group on $[n]=\\{1,\\dots,n\\}$. For $\\sigma\\in S_n$, its S-vector is $s(\\sigma)=(\\sigma(1)-1,\\sigma(2)-2,\\dots,\\sigma(n)-n)$ (the sign convention $i-\\sigma(i)$ gives an equivalent statement, by passing to $\\sigma^{-1}$). Its X-ray is $x(\\sigma)=(x_d)_{d=-n+1}^{n-1}\\in\\mathbb{N}^{2n-1}$ with $x_d=\\#\\{i\\in[n]: \\sigma(i)-i=d\\}$; equivalently, $x_d$ is the sum of the entries of the permutation matrix $A_\\sigma$ on the diagonal $\\{(i,j): i-j=d\\}$ (up to the orientation convention). So $x(\\sigma)$ is the frequency vector of $s(\\sigma)$.\nA score vector is a vector $s=(s_1,\\dots,s_n)\\in\\mathbb{Z}^n$ with $\\sum_{i=1}^n s_i=0$ and $\\left|\\sum_{i\\in I}s_i\\right|\\le |I|(n-|I|)$ for every $I\\subseteq[n]$ (the permutohedral constraints). These are exactly the score vectors (wins minus losses) of round-robin tournaments on $n$ players where draws are allowed. The frequency vector of $s$ is $f(s)=(f_d)_{d=-n+1}^{n-1}$ with $f_d=\\#\\{i: s_i=d\\}$.\nConjecture: if a score vector $s$ has pairwise distinct entries, so that $f(s)\\in\\{0,1\\}^{2n-1}$, then there is a permutation $\\sigma\\in S_n$ with $x(\\sigma)=f(s)$. Equivalently, there is a $\\sigma$ whose displacement multiset $\\{\\sigma(i)-i\\}$ equals the set $\\{s_1,\\dots,s_n\\}$.\n(The paper under triage proves the relaxation in which $\\sigma$ is replaced by a doubly stochastic matrix. The general, non-binary version is false, e.g. $(-2,-2,-2,2,2,2)$, and deciding it is NP-complete.)",
+   "source_tex": "\\label{conj:binary}\n    If a score vector contains no duplicate values, then its frequency vector can always be realized as the X-ray of a permutation.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2608.01442-02",
+   "label": "conj:ds-to-perm",
+   "attribution": "Conjecture 17",
+   "statement": "For an $n\\times n$ real matrix $A=(a_{i,j})_{1\\le i,j\\le n}$ define its X-ray as the vector $x=(x_{-n+1},\\dots,x_{n-1})\\in\\mathbb{R}^{2n-1}$ with $x_d=\\sum_{j-i=d} a_{i,j}$ (sums along the $2n-1$ diagonals; using anti-diagonals $i+j$ instead gives an equivalent statement, since reversing the column order preserves both permutation matrices and doubly stochastic matrices). A matrix is doubly stochastic if it has nonnegative real entries and every row and column sums to $1$. A vector is binary if every entry is in $\\{0,1\\}$.\n\nConjecture (Nordh 2017, Conj. 17): Let $n\\ge 1$ and let $x\\in\\{0,1\\}^{2n-1}$. If $x$ is the X-ray of some $n\\times n$ doubly stochastic matrix, then $x$ is the X-ray of some $n\\times n$ permutation matrix.\n\n(Context: by the paper's main theorem, binary $x$ with $\\sum_d x_d=n$ satisfying the known necessary linear conditions $D_k,U_k$, $1\\le k\\le n-1$, are exactly the X-rays of doubly stochastic matrices; hence this conjecture is equivalent to the conjecture of Bebeacua–Mansour–Postnikov–Severini that these necessary conditions are sufficient for a binary sequence to be the X-ray of a permutation.)",
+   "source_tex": "\\label{conj:ds-to-perm}\n    If a binary vector $x\\in \\mathbb{R}^{2n-1}$ can be realized as the X-ray of a doubly stochastic matrix, then it can be realized as the X-ray of a permutation matrix.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Permutations & Patterns"
+}

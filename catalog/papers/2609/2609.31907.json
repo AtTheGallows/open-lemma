@@ -1,0 +1,40 @@
+{
+ "arxiv": "2609.31907",
+ "version": "v1",
+ "title": "Dual reflection groups for three-dimensional Artin--Schelter regular algebras",
+ "authors": [
+  "Lucas Buzaglo",
+  "Daniel Rogalski"
+ ],
+ "date": "2026-09-25",
+ "category": "math.RA",
+ "area": "Algebra",
+ "abstract": "By definition, a dual reflection group is a finite group which grades an Artin--Schelter regular algebra $A$ such that the identity component $A_e$ is again regular. In this paper, we completely classify the nonabelian dual reflection groups for regular algebras of dimension $3$: we first classify all possible nonabelian gradings which refine the natural $\\mathbb{N}$-grading of the algebra, and then determine which of these gradings yield dual reflection groups. We show that none of the cubic algebras admit dual reflection groups, while for quadratic algebras, the dual reflection groups arise either from Ore extensions of two-dimensional regular algebras, or from the Sklyanin algebras $S_{q,0,1}$. In the Sklyanin case, the dual reflection groups form a new infinite family of groups $Δ_n$ of order $27n^3$, answering a question of Goetz, Kirkman, Moore, and Vashaw. We also extend the four-dimensional examples of the same authors to two new infinite families of dual reflection groups. Finally, we show that an AS regular algebra admitting a dual reflection group need not have binomial relations, answering another of their questions. However, we conjecture that the relations must be binomial when $A_e$ contains no elements of degree $1$, and we prove this for nonabelian gradings in dimension $3$.",
+ "problems": [
+  {
+   "id": "2609.31907-01",
+   "label": "conj:intro binomial",
+   "attribution": null,
+   "statement": "Let $\\Bbbk$ be a field (in the paper, algebraically closed of characteristic $0$). Let $A=\\bigoplus_{n\\ge0}A_n$ be a connected $\\mathbb{N}$-graded Artin–Schelter (AS) regular algebra generated in degree $1$, so that $A=\\Bbbk\\langle V\\rangle/(R)$ with $V=A_1$ finite-dimensional and $R$ a space of homogeneous relations. Let $G$ be a finite group and suppose $A=\\bigoplus_{g\\in G}A_g$ is a $G$-grading that refines the $\\mathbb{N}$-grading, i.e. $A_n=\\bigoplus_g (A_n\\cap A_g)$ for every $n$, and $A_gA_h\\subseteq A_{gh}$. The grading is faithful: $\\{g: A_g\\neq0\\}$ generates $G$, equivalently the dual Hopf algebra $\\Bbbk^G$ acts inner-faithfully. Suppose that the identity component $A_e$ is again AS regular. (This is the definition of $G$ being a dual reflection group for $A$.) Conjecture: if in addition $A_e\\cap A_1=0$, i.e. $A_e$ contains no nonzero elements of $\\mathbb{N}$-degree $1$, then $A$ has a presentation $A\\cong\\Bbbk\\langle x_1,\\dots,x_d\\rangle/(R)$ in which every defining relation is binomial, that is, a linear combination of at most two monomials. Interpretation note: the natural reading takes the generators $x_i$ to be a $G$-homogeneous basis of $A_1$, which is the setting where the relations are read off from the multiplication table of $G$. The text does not say explicitly whether an arbitrary basis of $A_1$ is allowed. It also does not say whether 'binomial' includes monomial relations, but 'at most two monomials' is the natural convention. The paper proves the conjecture for nonabelian $G$ when $\\operatorname{gldim}A=3$. Example ex:non-binomial shows that the hypothesis $A_e\\cap A_1=0$ cannot be dropped.",
+   "source_tex": "\\label{conj:intro binomial}\n    Let $A$ be an AS regular algebra generated in degree $1$ faithfully graded by a finite group $G$, refining its $\\NN$-grading, such that $A_e$ is AS regular. If $A_e$ contains no elements of degree $1$, then $A$ can be presented with binomial relations.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2609.31907-02",
+   "label": "conj:binomial",
+   "attribution": null,
+   "statement": "Let $\\Bbbk$ be a field (in the paper presumably algebraically closed of characteristic 0). Let $A$ be a connected $\\mathbb{N}$-graded Artin–Schelter regular algebra generated in degree 1 that is a domain. Let $G$ be a finite group and suppose $A=\\bigoplus_{g\\in G}A_g$ is a $G$-grading (so $A_gA_h\\subseteq A_{gh}$) that refines the $\\mathbb{N}$-grading, i.e. each $A_g$ is a graded subspace. The grading is assumed faithful, meaning every $g$ has $A_g\\neq 0$, as in the paper's standing assumptions. Assume $G$ is a dual reflection group for $A$: the identity component $A_e$ is again AS regular. For $g\\in G$ let $n_g=\\dim (A_g\\cap A_1)$.\n\nConjecture: if $n_e=0$, i.e. $A_e$ contains no nonzero element of degree 1, then $A$ has binomial relations. This means $A\\cong \\Bbbk\\langle y_1,\\dots,y_n\\rangle/(r_1,\\dots,r_m)$, where $y_1,\\dots,y_n$ is a basis of $A_1$ and each defining relation $r_j$ is a binomial, a linear combination of at most two noncommutative monomials in the $y_i$.\n\nAmbiguities. (i) The excerpt does not say whether the generators $y_i$ must be the $G$-homogeneous basis or any basis of $A_1$. The natural reading is a $G$-homogeneous basis, but this is not stated explicitly. (ii) The standing assumptions (a)–(c) referenced in the paper (AS regular domain, generated in degree 1, faithful grading refining the $\\mathbb{N}$-grading, dual reflection) are reconstructed here from context. (iii) The paper proves the statement when $G$ is nonabelian and $\\mathrm{gldim}\\,A=3$. It is open in general, including abelian gradings and dimension $\\geq 4$.",
+   "source_tex": "\\label{conj:binomial}\n    If $n_e = 0$, then $A$ has binomial relations.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Rings & Algebras"
+}

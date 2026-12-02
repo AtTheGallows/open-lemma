@@ -1,0 +1,28 @@
+{
+ "arxiv": "2608.17802",
+ "version": "v1",
+ "title": "Fourth-Moment Geometry of Rademacher Sums",
+ "authors": [
+  "Peigan Gao",
+  "Jian Qian"
+ ],
+ "date": "2026-08-18",
+ "category": "cs.LG",
+ "area": "Computer Science",
+ "abstract": "Let $\\varepsilon_1,\\ldots,\\varepsilon_n$ be independent Rademacher signs and let $a=(a_1,\\ldots,a_n)\\in\\R^n$ satisfy the normalization below. For the normalized Rademacher sum, we determine how its higher moments depend on the fourth-order mass. Combining a sharp fixed-q moment envelope with a separate argument below the convexity threshold gives the Gaussian stability inequality for the full range $p\\geq4$ of this linear-in-q bound. The same fourth-order framework determines the sharp finite dimensional $L_p/L_4$ Khintchine constant for $p\\geq5$, with the flat coefficient vector as the extremizer. These results settle the conjectures of Jakimiuk and of Barański, Murawski, Nayar, and Oleszkiewicz stated below. We also prove Jakimiuk's conjectured quadratic stability estimate at $p=3$. The resulting bounds retain information about sparsity and effective dimension, with applications to Rademacher random projections and randomly signed errors; those applications are not developed further here. Their Laplace-transform form also gives coefficient-sensitive tail bounds. The proofs are discovered with substantial assistance from ChatGPT 5.6 Sol.",
+ "problems": [
+  {
+   "id": "2608.17802-01",
+   "label": "conjecture",
+   "attribution": null,
+   "statement": "Let $\\varepsilon_1,\\dots,\\varepsilon_n$ be i.i.d. Rademacher signs ($\\pm1$ with probability $1/2$ each). For $n\\ge1$ let $\\overline S_n = n^{-1/2}\\sum_{i=1}^n \\varepsilon_i$ be the flat normalized sum. For $a\\in\\mathbb R^n$ with $\\sum_i a_i^2=1$, let $q(a)=\\sum_i a_i^4$ and\n$$\\Delta_n(a) = q(a)-\\tfrac1n = \\sum_{i=1}^n\\Bigl(a_i^2-\\tfrac1n\\Bigr)^2 .$$\nConjecture: for every $n\\ge1$ and every unit vector $a\\in\\mathbb R^n$,\n$$\\mathbb E\\Bigl|\\sum_{i=1}^n a_i\\varepsilon_i\\Bigr|^3 \\le \\mathbb E|\\overline S_n|^3-(5\\sqrt3-6\\sqrt2)\\,\\Delta_n(a).$$\nEquivalently, $C_3^{\\mathrm{opt}} = 5\\sqrt3-6\\sqrt2\\approx0.1749$, where $C_3^{\\mathrm{opt}}$ is the largest dimension-free constant $C$ with $\\mathbb E|\\sum a_i\\varepsilon_i|^3\\le \\mathbb E|\\overline S_n|^3 - C\\,\\Delta_n(a)$ for all $n$ and all unit $a$. Equality holds at $n=3$, $a=(1/\\sqrt2,1/\\sqrt2,0)$: there $\\mathbb E|\\overline S_3|^3=5\\sqrt3/6$, $\\mathbb E|\\cdot|^3=\\sqrt2$ and $\\Delta_3=1/6$. The paper proves $1/100\\le C_3^{\\mathrm{opt}}\\le 5\\sqrt3-6\\sqrt2$.\nAmbiguity note: the excerpt does not show the definition of $\\Delta_n(a)$. The reading $\\Delta_n(a)=q(a)-1/n$ is inferred from the proof shown (which bounds the deficit by a multiple of $q-1/n$ and invokes eq. simplex-distance) and from the exact equality at the $n=3$ candidate. If $\\Delta_n$ were instead some other distance to the flat vector, the constant would change.",
+   "source_tex": "\\label{conjecture}\nWe conjecture that, for every $n\\ge1$ and every $a\\in\\R^n$ with $\\sum_i a_i^2=1$,\n\\begin{equation}\\label{eq:conjecture}\n\\E\\abs{\\sum_{i=1}^n a_i\\eps_i}^3\n\\le \\E\\abs{\\overline S_n}^3\n-(5\\sqrt3-6\\sqrt2)\\,\\Delta_n(a).\n\\end{equation}",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Learning Theory"
+}

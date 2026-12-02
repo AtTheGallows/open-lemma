@@ -1,0 +1,30 @@
+{
+ "arxiv": "2606.22253",
+ "version": "v1",
+ "title": "On the number of perfect matchings in planar graphs",
+ "authors": [
+  "Jan Goedgebeur",
+  "Jorik Jooken",
+  "Tibo Van den Eede",
+  "Carol T. Zamfirescu"
+ ],
+ "date": "2026-06-20",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "We investigate the minimum non-zero number of perfect matchings in planar graphs. We prove that this is a constant for 2-connected planar graphs of minimum degree 3 and 3-connected planar graphs. In the former case, the constant is 4 and this is best possible. In the 3-connected case, we give several infinite families, including nearly 3-regular graphs and triangulations with a constant number of perfect matchings. In contrast, it was known that in the 4-connected case the minimum non-zero number of perfect matchings is at least linear. For 5-connected triangulations, it follows from a result of Alahmadi, Aldred, and Thomassen that there must be exponentially many perfect matchings. The families of planar graphs we investigate here are classified by connectivity. We conclude the article with an infinite family of counterexamples to a conjecture published by Zaks; these are not planar, but very much concern connectivity constraints.",
+ "problems": [
+  {
+   "id": "2606.22253-02",
+   "label": null,
+   "attribution": null,
+   "statement": "All graphs are finite and simple. A \\emph{planar triangulation} is a maximal planar graph on $n\\ge 4$ vertices, i.e. a planar graph in which every face of a plane embedding is a triangle. For a graph $G$, let $\\Phi(G)$ denote the number of perfect matchings of $G$. For $m\\ge 3$, the \\emph{double wheel} $DW_m$ is the graph on $m+2$ vertices obtained from the cycle $C_m$ by adding two non-adjacent vertices $a,b$ (the poles), each adjacent to all vertices of the cycle. It is a planar triangulation, and it is 4-connected for $m\\ge 4$. For even $n=m+2$ (so $m$ is even), a perfect matching of $DW_m$ consists of edges $au$ and $bv$ with $u\\ne v$ on the cycle such that $u,v$ are at odd distance on $C_m$, together with the unique perfect matching of the two paths of $C_m-\\{u,v\\}$. Since the poles are distinct, $(u,v)$ is an ordered pair, so $\\Phi(DW_m)=m\\cdot\\frac m2=\\frac{m^2}{2}=\\frac{(n-2)^2}{2}$. For example, $\\Phi(DW_4)=8$ for the octahedron.\n\n\\textbf{Conjecture.} There is $n_0$ such that for every even $n\\ge n_0$ and every 4-connected planar triangulation $G$ on $n$ vertices, $\\Phi(G)\\ge \\Phi(DW_{n-2})=\\frac{(n-2)^2}{2}$.\n\nRemarks on interpretation: (i) The comparison is among triangulations of the same order $n$. For odd $n$ every graph has $\\Phi=0$, so only even $n$ is meaningful. (ii) The source does not say whether the double wheel must be the unique minimizer. We use the weak version: no 4-connected triangulation of order $n$ has strictly fewer perfect matchings than $DW_{n-2}$. (iii) A counterexample would be a 4-connected planar triangulation $G$ of even order $n$ with $\\Phi(G)<(n-2)^2/2$, for infinitely many even $n$, since the claim is only for large $n$.",
+   "source_tex": "For large orders, the double wheels have the minimum number of perfect matchings among all planar $4$-connected triangulations.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Structural Graph Theory"
+}

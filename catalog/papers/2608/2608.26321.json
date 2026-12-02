@@ -1,0 +1,27 @@
+{
+ "arxiv": "2608.26321",
+ "version": "v1",
+ "title": "The Birthday Paradox for non-backtracking walks on regular graphs",
+ "authors": [
+  "Benjamin Dozier"
+ ],
+ "date": "2026-08-26",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "We show a birthday paradox for random non-backtracking walk on regular graphs of degree at least $3$: such a walk of length $k$ has high probability of self-intersecting when $k$ is significantly greater than $\\sqrt n$, where $n$ is the number of vertices of the graph. This resolves a conjecture of Noga Alon and Yuval Peres for the fixed degree case.",
+ "problems": [
+  {
+   "id": "2608.26321-01",
+   "label": null,
+   "attribution": "Alon-Peres",
+   "statement": "Graphs are finite, undirected and simple: no loops, no multiple edges. Connectivity is not assumed. An edge is always taken with an orientation, $e=(u\\to v)$, and its opposite is $\\bar e=(v\\to u)$. A non-backtracking walk (NBW) of length $k$ is a sequence of oriented edges $e_1,\\dots,e_k$ such that the head of $e_i$ is the tail of $e_{i+1}$ and $e_{i+1}\\neq \\bar e_i$. The random NBW starting with a given oriented edge $\\delta$ sets $e_1=\\delta$. At each later step it picks $e_{i+1}$ uniformly at random among the $\\deg(\\text{head}(e_i))-1$ oriented edges leaving $\\text{head}(e_i)$ other than $\\bar e_i$. A walk is simple if the vertices it visits (the tail of $e_1$ and the heads of $e_1,\\dots,e_k$) are pairwise distinct.\n\nConjecture (Alon–Peres). For every $\\epsilon>0$ there is a constant $C=C(\\epsilon)$ such that the following holds. Let $\\Gamma$ be any simple graph on $n$ vertices with minimum degree at least $3$, and let $k>C\\sqrt n$. Then for every oriented edge $\\delta$ of $\\Gamma$, the random NBW of length $k$ starting with $\\delta$ is simple with probability less than $\\epsilon$.\n\nThe constant $C$ must be independent of the degrees: degrees may be unbounded and non-uniform. The case of $d$-regular graphs with fixed $d\\ge 3$, where $C=C(d,\\epsilon)$, is proved by Dozier (2026). Minor conventions, such as the length counting edges, do not affect the statement.",
+   "source_tex": "For any $\\epsilon>0$, there exists a $C=C(\\epsilon)$ such that if $\\Gamma$ is a graph on $n$ vertices with all degrees at least $3$, and $k > C \\sqrt{n}$, then for any edge $\\delta$, the probability that a length $k$ random non-backtracking walk starting with $\\delta$ is simple is less than $\\epsilon$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Random & Probabilistic"
+}

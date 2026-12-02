@@ -1,0 +1,30 @@
+{
+ "arxiv": "2607.12506",
+ "version": "v1",
+ "title": "On multiplicativity of directed graphs",
+ "authors": [
+  "Soura Sena Das",
+  "Moritz Mühlenthaler",
+  "Sagnik Sen",
+  "Thomas Suzan"
+ ],
+ "date": "2026-07-14",
+ "category": "cs.DM",
+ "area": "Combinatorics",
+ "abstract": "A graph category is a category with a set of graphs or similar structures (such as, directed graphs, signed graphs, etc.) playing the role of objects, and an appropriate notion of homomorphism playing the role of morphisms. The characterization of multiplicative objects are important open problems in categories of undirected and directed graphs. While the recent disproving of the Hedetniemi's conjecture due to Shitov (Ann. Math. 2019), which claimed that all complete graphs are multiplicative, provided a breakthrough in the study of multiplicative undirected graphs, the characterization of multiplicative undirected graphs remains known only for cycles, circular cliques $K_{n/k}$ where ${n/k} \\in (2,4]$, complete graphs, and graphs whose each edge is part of at most one $4$-cycle. Similarly, whether a given directed graph is multiplicative or not is known only for some oriented paths, oriented cycles, and transitive tournaments. We study multiplicative graphs in the category of directed graphs where pushable homomorphism plays the role of morphism. We provide full multiplicativity characterization for directed bipartite graphs, oriented cycles, and transitive tournaments. As a consequence we find new (infinite) classes of non-multiplicative directed graphs in the usual directed graphs category. We also resolve an open question posed by Das \\textit{et al.} (CALDAM 2026) related to the existence of exponential directed graphs with respect to pushable homomorphisms, and use our solution as a tool for our proofs.",
+ "problems": [
+  {
+   "id": "2607.12506-02",
+   "label": null,
+   "attribution": null,
+   "statement": "Setting: finite directed graphs (digraphs). In the source, the conjecture is meant for oriented graphs: no loops, no digons, and the underlying graph is simple; this is not stated explicitly in the excerpt. To *push* a vertex $v$ of a digraph $\\vec G$ means to reverse the direction of every arc incident to $v$. For $S\\subseteq V(\\vec G)$, let $\\vec G^{S}$ denote the digraph obtained by pushing every vertex of $S$. A *pushable homomorphism* $\\vec G\\xrightarrow{p}\\vec H$ is a map $f:V(\\vec G)\\to V(\\vec H)$ such that, for some $S\\subseteq V(\\vec G)$, $f$ is an ordinary arc-preserving homomorphism $\\vec G^{S}\\to\\vec H$. With these maps as morphisms, digraphs form a category that has products; the paper fixes a specific product construction, denoted here $\\vec G_1\\times_p\\vec G_2$, which is not reproduced in the excerpt. A digraph $\\vec K$ is *pushably multiplicative* if, for all digraphs $\\vec G_1,\\vec G_2$, $\\vec G_1\\times_p\\vec G_2\\xrightarrow{p}\\vec K$ implies $\\vec G_1\\xrightarrow{p}\\vec K$ or $\\vec G_2\\xrightarrow{p}\\vec K$.\n\nConjecture (Das, Mühlenthaler, Sen, Suzan 2026): A digraph $\\vec K$ is pushably multiplicative if and only if it is *balanced*.\n\nAMBIGUITY: the excerpt does not define \"balanced\". Two readings are plausible:\n(a) The classical Hell–Nešetřil notion: every cycle of the underlying graph has as many forward arcs as backward arcs, equivalently $\\vec K$ maps homomorphically to a directed path.\n(b) A push-invariant notion analogous to balance in signed graphs, i.e. a parity condition on the forward arcs of cycles, matching the paper's results that \"balanced bipartite\" digraphs are multiplicative while \"unbalanced bipartite\" digraphs, odd oriented cycles and transitive tournaments $TT_n$ with $n\\ge3$ are not.\nBoth the definition of \"balanced\" and the exact product $\\times_p$ must be taken from the paper.",
+   "source_tex": "A directed graph $\\overrightarrow{G}$ is pushably multiplicative if and only if it is balanced.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Directed Graphs"
+}

@@ -1,0 +1,40 @@
+{
+ "arxiv": "2609.07481",
+ "version": "v1",
+ "title": "Clique Number of Tournaments II",
+ "authors": [
+  "Guillaume Aubian",
+  "Samuel Coulomb"
+ ],
+ "date": "2026-09-07",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "The directed clique number $\\vecω(T)$ of a tournament $T$ is the minimum, over all orderings of the vertices of $T$, of the clique number of the graph whose edges are the arcs that point backward with respect to the ordering. In this paper, we prove that, for every integer $k \\geq 3$, deciding whether $\\vecω(T) \\leq k$ is NP-complete. This answers a question of Nguyen, Scott, and Seymour, and contrasts with the classical undirected setting, where deciding whether $ω(G) \\leq k$ is polynomial-time solvable for every fixed integer $k$. On the other hand, we give a polynomial-time algorithm distinguishing tournaments with $\\vecω(T) \\leq 2$ from those with $\\vecω(T) > 100$. We also study the tournament analogue of the Gyárfás--Sumner conjecture. We construct new $\\vecχ$-bounding tournaments and thereby prove a conjecture of Aboulker, Aubian, Charbit, and Lopes stating that every class of tournaments with bounded twin-width is $\\vecχ$-bounded. We then exhibit new tournaments that are not $\\vecχ$-bounding, disproving another conjecture of Aboulker, Aubian, Charbit, and Lopes, as well as two conjectures of Kim. Finally, we present infinite families of 3-$\\vecω$-critical and 4-$\\vecω$-critical tournaments.",
+ "problems": [
+  {
+   "id": "2609.07481-01",
+   "label": "conj:GS",
+   "attribution": null,
+   "statement": "All graphs are finite and simple. For a graph $G$, $\\chi(G)$ is its chromatic number and $\\omega(G)$ its clique number. A class $\\mathcal{G}$ of graphs is \\emph{$\\chi$-bounded} if there is a function $f:\\mathbb{N}\\to\\mathbb{N}$ such that $\\chi(G)\\le f(\\omega(G))$ for every $G\\in\\mathcal{G}$. A graph $H$ is \\emph{$\\chi$-bounding} if the class of all graphs that do not contain $H$ as an induced subgraph is $\\chi$-bounded.\n\nConjecture (Gyárfás 1975; Sumner 1981). Every forest $H$ is $\\chi$-bounding, i.e. for every forest $H$ there exists $f_H$ such that every $H$-induced-free graph $G$ satisfies $\\chi(G)\\le f_H(\\omega(G))$. (Equivalently, it suffices to prove it for every tree $H$.)\n\nRemark: by Erdős' theorem on graphs of large girth and chromatic number, every $\\chi$-bounding graph is a forest, so the conjecture says the converse holds.",
+   "source_tex": "\\label{conj:GS}\n    Forests are $\\chi$-bounding.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2609.07481-02",
+   "label": "conj:GS2",
+   "attribution": null,
+   "statement": "Let $T$ be a tournament on vertex set $V$. For a linear ordering $\\sigma=(v_1,\\dots,v_n)$ of $V$, the \\emph{backedge graph} $B_\\sigma(T)$ is the undirected simple graph on $V$ whose edges are the pairs $\\{v_i,v_j\\}$ with $i<j$ and $v_j\\to v_i$ an arc of $T$ (arcs pointing backward). The \\emph{directed clique number} is $\\vec\\omega(T)=\\min_\\sigma \\omega(B_\\sigma(T))$. The \\emph{dichromatic number} $\\vec\\chi(T)$ is the least $k$ such that $V$ can be partitioned into $k$ sets each inducing an acyclic (transitive) subtournament. For a tournament $H$, let $\\mathrm{Forb}(H)$ be the class of tournaments with no subtournament isomorphic to $H$. $H$ is \\emph{$\\vec\\chi$-bounding} if there is a function $f$ with $\\vec\\chi(S)\\le f(\\vec\\omega(S))$ for all $S\\in\\mathrm{Forb}(H)$. A graph $G$ is \\emph{$\\chi$-bounding} if the class of graphs with no induced subgraph isomorphic to $G$ is $\\chi$-bounded, i.e. $\\chi(X)\\le g(\\omega(X))$ for some function $g$ (by Erdős, such $G$ must be a forest; the Gyárfás–Sumner conjecture asserts every forest is $\\chi$-bounding).\n\nConjecture: A tournament $H$ is $\\vec\\chi$-bounding if and only if there is an ordering $\\sigma$ of $V(H)$ such that $B_\\sigma(H)$ is $\\chi$-bounding.\n\n(The 'if' direction is proved in the paper; the 'only if' direction is the open content. Note the statement's meaning depends on which forests are $\\chi$-bounding, itself open in general — Gyárfás–Sumner.)",
+   "source_tex": "\\label{conj:GS2}\n    A tournament is $\\dic$-bounding if and only if it has a backedge graph which is $\\chr$-bounding.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Graph Theory"
+}

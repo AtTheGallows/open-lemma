@@ -1,0 +1,30 @@
+{
+ "arxiv": "2605.23828",
+ "version": "v1",
+ "title": "Strong majority colorings of graphs",
+ "authors": [
+  "Rafał Kalinowski",
+  "Mateusz Kamyczura",
+  "Monika Pilśniak",
+  "Mariusz Woźniak"
+ ],
+ "date": "2026-05-22",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "Motivated by majority vertex-colorings of graphs and digraphs and majority edge-colorings of graphs, we introduce two concepts of strong majority colorings. A strong majority vertex-coloring of a graph $G=(V,E)$ is a mapping $c:V\\rightarrow C$ such that for every vertex $v\\in V$ and every color $α\\in C$, at most half of the neighbors of $v$ have color $α$. The strong majority number of $G$, denoted Maj$(G)$, is the least number of colors in such a coloring. We show that Maj$(G)$ can be arbitrarily large and prove a tight upper bound Maj$(G)\\le 2Δ(G)+1$ for every graph $G$ without pendant vertices. A strong majority edge-coloring of a graph $G$ is a mapping $c:E\\rightarrow C$ such that for every edge $e\\in E$ and every color $α\\in C$, at most half of the edges adjacent to $e$ have color $α$. The strong majority index of $G$, denoted Maj'$(G)$, is the least number of colors in such a coloring. It is shown that there is an upper constant bound for Maj'$(G)$ of all admissible graphs $G$. We conjecture that this constant is as small as 4 and confirm this conjecture for numerous graph classes.",
+ "problems": [
+  {
+   "id": "2605.23828-01",
+   "label": "Maj'4",
+   "attribution": null,
+   "statement": "Let $G=(V,E)$ be a finite simple graph. Two distinct edges are adjacent if they share an endpoint; for $e=uv$ the number of edges adjacent to $e$ is $d(e)=\\deg u+\\deg v-2$. A strong majority edge-coloring of $G$ is a map $c:E\\to C$ such that for every edge $e\\in E$ and every color $\\alpha\\in C$, at most $d(e)/2$ of the edges adjacent to $e$ have color $\\alpha$. Equivalently, it is a strong majority vertex-coloring of the line graph $L(G)$: for each vertex of $L(G)$, no color appears on more than half of its neighbours. The strong majority index $\\mathrm{Maj}'(G)$ is the minimum $|C|$ over all such colorings.\n\nSuch a coloring exists iff no edge has exactly one adjacent edge, i.e. iff $L(G)$ has no vertex of degree 1. Equivalently, $G$ has no edge $uv$ with $\\deg u=1$ and $\\deg v=2$; in particular $G$ has no $P_3$ component. Edges with $d(e)=0$ (isolated $K_2$ components) satisfy the condition vacuously. Graphs with this property are called **admissible**. The excerpt does not quote the paper's exact definition of \"admissible\", so this reading is reconstructed from the definitions. Whether isolated edges are allowed does not affect the bound.\n\n**Conjecture.** For every admissible graph $G$, $\\mathrm{Maj}'(G)\\le 4$.\n\nThe paper proves $\\mathrm{Maj}'(G)\\le 8$. The bound 4 is attained by subdivisions of snarks.",
+   "source_tex": "\\label{Maj'4}\nIf $G$ is an admissible graph, then\n$${\\mathrm Maj'}(G)\\le 4.$$",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Graph Colouring"
+}

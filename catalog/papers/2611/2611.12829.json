@@ -1,0 +1,41 @@
+{
+ "arxiv": "2611.12829",
+ "version": "v1",
+ "title": "Permutations, Pattern Covers, Posets and Positivity, Part II: Regular Pattern Packings and Moment Sequences",
+ "authors": [
+  "Natasha Blitvić",
+  "Mohammed Slim Kammoun",
+  "Einar Steingrímsson"
+ ],
+ "date": "2026-11-09",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "We prove that broad families of regular pattern packings are enumerated by moments of probability measures on $[0,\\infty)$. A packing prescribes occurrences of a consecutive permutation pattern at equally spaced positions, with successive occurrences overlapping and together covering the permutation. This regularity underlies the structure theory for the associated pattern-packing posets that we developed in Part I (arXiv:2610.29846). We obtain moment representations for all two-level shifted-grid families of Part I and all overlap-one patterns whose first and last letters differ by one or two. For families whose posets are trees with a unique minimum or maximum and overlap at most half the pattern length, positivity instead holds after finitely many initial terms of the enumerating sequence have been discarded. Our proofs develop further enumeration formulas and combine probabilistic constructions with total nonnegativity and weighted paths, yielding explicit laws or continued fractions in several cases. Although a previously conjectured universal moment property fails, our results establish positivity for all packing sequences associated with patterns of length at most four and all but one of the distinct sequences arising from patterns of length five. Extensive numerical evidence suggests that the remaining sequence is also a moment sequence. These results lead us to formulate refined conjectures for all overlap-one patterns and for the shifted-grid families of Part I with arbitrarily many levels.",
+ "problems": [
+  {
+   "id": "2611.12829-01",
+   "label": "conj:canonical-grids",
+   "attribution": "Shifted grids",
+   "statement": "**Definiciones.** Sea $\\pi=\\pi_1\\cdots\\pi_K\\in S_K$ y sea $1\\le m<K$. El $m$-prefijo de $\\pi$ es $\\pi_1\\cdots\\pi_m$ y el $m$-sufijo es $\\pi_{K-m+1}\\cdots\\pi_K$. El solapamiento $m$ es *admisible* si el $m$-prefijo y el $m$-sufijo son orden-isomorfos (tienen la misma estandarización). Así, dos ocurrencias consecutivas de $\\pi$ pueden compartir exactamente $m$ letras.\n\nPara $r\\ge1$, sea $n_r=K+(r-1)(K-m)$. Se define $N_\\pi^m(r)$ como el número de permutaciones $\\sigma\\in S_{n_r}$ tales que, para cada $i=0,1,\\dots,r-1$, el factor consecutivo $\\sigma_{1+i(K-m)}\\,\\sigma_{2+i(K-m)}\\cdots\\sigma_{K+i(K-m)}$ es orden-isomorfo a $\\pi$. Es decir, $\\sigma$ es un empaquetamiento regular de $r$ ocurrencias de $\\pi$ que se solapan en $m$ posiciones y cubren $\\sigma$. Equivalentemente, $N_\\pi^m(r)$ es el número de extensiones lineales del poset de empaquetamiento asociado. Esta reformulación está tomada de la Parte I (arXiv:2610.29846). Las restricciones que imponen las ventanas son relaciones de orden entre posiciones.\n\nUna sucesión real $(a_r)_{r\\ge0}$ es una *sucesión de momentos de Stieltjes* si existe una medida de Borel positiva $\\mu$ sobre $[0,\\infty)$ con $a_r=\\int x^r\\,d\\mu(x)$ para todo $r\\ge0$. Equivalentemente, todas las matrices de Hankel $(a_{i+j})_{0\\le i,j\\le n}$ y $(a_{i+j+1})_{0\\le i,j\\le n}$ son semidefinidas positivas.\n\n**Conjetura.** Sea $\\pi\\in S_K$ con un solapamiento admisible $m$ tal que $2\\le m\\le K/2$. Sean $p_1<\\cdots<p_m$ los valores del $m$-prefijo ordenados y $s_1<\\cdots<s_m$ los del $m$-sufijo ordenados. Si\n$$1=p_1<s_1<p_2<s_2<\\cdots<p_m<s_m=K,$$\nentonces $(N_\\pi^m(r+1))_{r\\ge0}$ es una sucesión de momentos de Stieltjes. Esta condición define las familias de «rejillas desplazadas» de $m$ niveles de la Parte I.\n\nObservaciones:\n- El artículo demuestra el caso $m=2$ (rejillas de dos niveles) y el caso $\\pi=135246$, $m=3$.\n- La sucesión empieza en una ocurrencia ($r+1=1$). Se supone $N(1)=1$, el número de permutaciones de longitud $K$ que son ocurrencias de $\\pi$.\n- La definición exacta de $N_\\pi^m$ se reconstruye a partir del resumen y del contexto, no del texto literal de la Parte I.",
+   "source_tex": "\\label{conj:canonical-grids}\nLet $\\pi\\in S_K$ have an admissible overlap\n$2\\le m\\le K/2$, and let\n$p_1<\\cdots<p_m$ and $s_1<\\cdots<s_m$ be the sorted\nletters in its $m$-prefix and $m$-suffix, respectively.\nIf\n\\[\n1=p_1<s_1<p_2<s_2<\\cdots<p_m<s_m=K,\n\\]\nthen $(N_\\pi^m(r+1))_{r\\ge0}$ is a Stieltjes moment sequence.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2611.12829-02",
+   "label": "conj:overlap-one",
+   "attribution": "Overlap one",
+   "statement": "Let $K\\ge 2$ and $\\pi\\in S_K$. For $j\\ge1$ let $n_j = K + (j-1)(K-1)$. Define $N_\\pi^1(j)$ as the number of permutations $\\sigma\\in S_{n_j}$ such that for every $i=0,1,\\dots,j-1$ the consecutive window $\\sigma_{i(K-1)+1}\\sigma_{i(K-1)+2}\\cdots\\sigma_{i(K-1)+K}$ is order-isomorphic to $\\pi$ (so $j$ prescribed consecutive occurrences of $\\pi$, successive ones sharing exactly one position, together covering $\\sigma$). Equivalently, $N_\\pi^1(j)$ is the number of linear extensions of the poset on $n_j$ positions generated by the order relations imposed by $\\pi$ on each window. In particular $N_\\pi^1(1)=1$.\n\nConjecture: for every $K\\ge2$ and every $\\pi\\in S_K$, the sequence $(a_r)_{r\\ge0}=(N_\\pi^1(r+1))_{r\\ge0}$ is a Stieltjes moment sequence, i.e. there exists a positive Borel measure $\\mu$ on $[0,\\infty)$ with $a_r=\\int x^r\\,d\\mu(x)$ for all $r\\ge0$; equivalently, all Hankel matrices $(a_{i+j})_{0\\le i,j\\le n}$ and $(a_{i+j+1})_{0\\le i,j\\le n}$ are positive semidefinite for all $n$.\n\nRemarks on ambiguity: the definition of $N_\\pi^m(j)$ is reconstructed from the paper's description (\"a packing prescribes occurrences of a consecutive pattern at equally spaced positions, with successive occurrences overlapping and together covering the permutation\"); we assume additional occurrences of $\\pi$ at other positions are allowed (the count is of linear extensions of the packing poset), and that the index $j$ counts occurrences. The paper proves the conjecture when $|\\pi_1-\\pi_K|\\in\\{1,2\\}$ and for all $K\\le4$, and for all but one distinct sequence with $K=5$.",
+   "source_tex": "\\label{conj:overlap-one}\nFor every $K\\ge2$ and every $\\pi\\in S_K$, the sequence\n$(N_\\pi^1(r+1))_{r\\ge0}$ is a Stieltjes moment sequence.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Permutations & Patterns"
+}

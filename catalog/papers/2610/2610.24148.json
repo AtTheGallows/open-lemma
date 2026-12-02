@@ -1,0 +1,30 @@
+{
+ "arxiv": "2610.24148",
+ "version": "v1",
+ "title": "Strong $\\mathfrak{sl}_2$ Actions and Symmetric Chain Decompositions",
+ "authors": [
+  "Nate Harman",
+  "Rylan Rosas",
+  "Charles Troutman",
+  "Chris Wu"
+ ],
+ "date": "2026-10-16",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "We introduce a notion of a strong $\\mathfrak{sl}_2$-action on a poset, and conjecture the existence of such an action is equivalent to the existence of a symmetric chain decomposition of that poset. We explain the intuition behind the conjecture, go through a number of explicit examples, and prove some special cases and relaxations of the conjecture. Then we explain a computational experiment where we tested the conjecture on millions of randomly constructed rank-symmetric, rank-unimodal, and strongly Sperner posets.",
+ "problems": [
+  {
+   "id": "2610.24148-01",
+   "label": "theconjecture",
+   "attribution": null,
+   "statement": "Let $P$ be a finite ranked poset: there is a function $\\mathrm{rk}: P \\to \\mathbb{Z}_{\\ge 0}$ such that $y \\gtrdot x$ implies $\\mathrm{rk}(y)=\\mathrm{rk}(x)+1$, normalized so that $\\min_P \\mathrm{rk} = 0$. Let $n=\\max_P \\mathrm{rk}$. Minimal elements need not have rank $0$ and maximal elements need not have rank $n$; the rank function is part of the data. Define the renormalized rank $\\omega(x)=2\\,\\mathrm{rk}(x)-n$. Let $\\mathbb{C}P$ be the complex vector space with basis $P$.\n\nA strong $\\mathfrak{sl}_2$-action on $P$ consists of linear operators $E,F,H$ on $\\mathbb{C}P$ such that:\n(1) $Hx=\\omega(x)\\,x$ for all $x\\in P$;\n(2) $Ex=\\sum_{y\\gtrdot x} e_{x,y}\\,y$ for some $e_{x,y}\\in\\mathbb{C}$;\n(3) $Fx=\\sum_{y\\lessdot x} f_{x,y}\\,y$ for some $f_{x,y}\\in\\mathbb{C}$;\n(4) $EF-FE=H$, $HE-EH=2E$, $HF-FH=-2F$.\n\nA symmetric chain decomposition (SCD) of $P$ is a partition of $P$ into saturated chains $x_i\\lessdot x_{i+1}\\lessdot\\cdots\\lessdot x_{n-i}$ with $\\mathrm{rk}(x_j)=j$, i.e. each chain starts at rank $i$ and ends at the opposite rank $n-i$.\n\nConjecture. A (finite) ranked poset $P$ admits a strong $\\mathfrak{sl}_2$-action if and only if it admits a symmetric chain decomposition.",
+   "source_tex": "\\label{theconjecture}\n\nA ranked poset $P$ admits a strong $\\mathfrak{sl}_2$-action if and only if it admits a symmetric chain decomposition.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Coxeter & Lie Combinatorics"
+}

@@ -1,0 +1,41 @@
+{
+ "arxiv": "2609.28706",
+ "version": "v1",
+ "title": "Nonregular graphs of odd maximum degree with maximum spectral radius",
+ "authors": [
+  "Liangdong Fan",
+  "Liying Kang",
+  "Yaojun Chen"
+ ],
+ "date": "2026-09-23",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "Let $ρ(n,d)$ denote the maximum adjacency spectral radius among all connected nonregular graphs of order $n$ and maximum degree $d$. A graph attaining this maximum is called an extremal graph. Liu [J. Combin. Theory Ser. B, 2024] determined the extremal graphs for $d=3,4$ and formulated two conjectures for general $d$. For each fixed odd integer $d\\ge3$, the conjectures assert that: (1) $\\displaystyle\\lim_{n\\to\\infty}n^2\\bigl(d-ρ(n,d)\\bigr) =(d-1)π^2/4$. (2) For all sufficiently large $n$, the degree sequence of every extremal graph is $(d,\\ldots,d,d-1)$ for odd $n$ and $(d,\\ldots,d,1)$ for even $n$. We prove the first conjecture for every fixed odd $d\\ge3$ and, more precisely, obtain the asymptotic expansion \\[ ρ(n,d) =d-\\frac{(d-1)π^2}{4n^2} +\\frac{(d-1)^2π^2}{4n^3} +O_d(n^{-4}) \\qquad(n\\to\\infty). \\] We further prove the second conjecture for every fixed odd $d\\ge3$.",
+ "problems": [
+  {
+   "id": "2609.28706-03",
+   "label": "conj:asymptotic",
+   "attribution": "Liu",
+   "statement": "All graphs are finite, simple and undirected. For integers $n > d \\ge 2$, let $\\mathcal G(n,d)$ be the set of connected, non-regular graphs on $n$ vertices with maximum degree $d$. For a graph $G$, let $\\lambda_1(G)$ be the largest eigenvalue of its adjacency matrix (the spectral radius). Define $\\rho(n,d) := \\max\\{\\lambda_1(G) : G \\in \\mathcal G(n,d)\\}$. It is known that $d - \\rho(n,d) = \\Theta_d(n^{-2})$ (Liu–Shen–Wang). Define\n$$\\kappa_d := \\begin{cases} \\dfrac{(d-1)\\pi^2}{4}, & d \\text{ odd},\\\\[4pt] \\dfrac{(d-2)\\pi^2}{2}, & d \\text{ even}.\\end{cases}$$\nLiu (JCTB 2024) proved that $\\limsup_{n\\to\\infty} n^2\\,(d-\\rho(n,d)) \\le \\kappa_d$ for every $d \\ge 3$, with equality of the limit for $d \\in \\{3,4\\}$.\n\n**Conjecture (Liu).** For every fixed integer $d \\ge 3$,\n$$\\lim_{n\\to\\infty} n^2\\bigl(d-\\rho(n,d)\\bigr) = \\kappa_d.$$\n\nStatus: the source paper (Fan–Kang–Chen, 2026) proves this for every odd $d \\ge 3$, and in fact shows $\\rho(n,d) = d - \\frac{(d-1)\\pi^2}{4n^2} + \\frac{(d-1)^2\\pi^2}{4n^3} + O_d(n^{-4})$. Liu settled $d = 4$. What remains open is every even $d \\ge 6$: there the claim is that $\\lim_{n\\to\\infty} n^2(d-\\rho(n,d)) = (d-2)\\pi^2/2$, which amounts to the matching lower bound $\\liminf_{n\\to\\infty} n^2(d-\\rho(n,d)) \\ge (d-2)\\pi^2/2$.",
+   "source_tex": "\\label{conj:asymptotic}\nFor every fixed integer $d\\ge3$,\n\\[\n \\lim_{n\\to\\infty}\n \\Bigl[n^2\\bigl(d-\\rho(n,d)\\bigr)\\Bigr]=\\kappa_d.\n\\]",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2609.28706-04",
+   "label": "conj:degrees",
+   "attribution": "Liu",
+   "statement": "All graphs are finite, simple and undirected. For integers $n > d \\ge 3$, let $\\mathcal G(n,d)$ be the set of connected graphs on $n$ vertices with maximum degree $d$ that are not regular. Let $\\rho(G)$ be the largest eigenvalue of the adjacency matrix of $G$ (its spectral radius), and let $\\rho(n,d)=\\max\\{\\rho(G): G\\in\\mathcal G(n,d)\\}$. A graph $G\\in\\mathcal G(n,d)$ with $\\rho(G)=\\rho(n,d)$ is called extremal. Write $\\pi(G)$ for the degree sequence of $G$ in non-increasing order.\n\nConjecture (Liu, JCTB 2024). For every fixed integer $d\\ge 3$ there is $n_0(d)$ such that for every $n\\ge n_0(d)$, every extremal graph $G\\in\\mathcal G(n,d)$ satisfies\n$$\\pi(G)=\\begin{cases}(d,\\dots,d,d-1) & d \\text{ odd and } n \\text{ odd},\\\\ (d,\\dots,d,1) & d \\text{ odd and } n \\text{ even},\\\\ (d,\\dots,d,d-2) & d \\text{ even}.\\end{cases}$$\n\nStatus: Liu proved the cases $d\\in\\{3,4\\}$. The source paper (Fan–Kang–Chen, 2026) proves the conjecture for every odd $d\\ge 3$. So the part that is still open is the case of even $d\\ge 6$: for all sufficiently large $n$, every extremal graph has degree sequence $(d,\\dots,d,d-2)$. A companion conjecture, also open for even $d\\ge 6$, says that $n^2(d-\\rho(n,d))\\to (d-2)\\pi^2/2$.",
+   "source_tex": "\\label{conj:degrees}\nFor every fixed integer $d\\ge3$ and all sufficiently large $n$, every\nextremal graph $G\\in\\mathcal G(n,d)$ has degree sequence\n\\[\n \\pi(G)=\n \\begin{cases}\n (d,\\ldots,d,d-1),&\n d\\ \\textnormal{and }n\\ \\textnormal{are odd},\\\\\n (d,\\ldots,d,1),&\n d\\ \\textnormal{is odd and }n\\ \\textnormal{is even},\\\\\n (d,\\ldots,d,d-2),&\n d\\ \\textnormal{is even}.\n \\end{cases}\n\\]",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Spectral Graph Theory"
+}

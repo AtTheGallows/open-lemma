@@ -1,0 +1,27 @@
+{
+ "arxiv": "2608.18818",
+ "version": "v2",
+ "title": "Lonely Runners over Function Fields: Quantized Phase--Riesz product",
+ "authors": [
+  "Xiyu Hu"
+ ],
+ "date": "2026-08-19",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "Let $C_k(q)$ be the least cardinality of a family of nonzero polynomials over $\\mathbb F_q$ whose associated codimension-$k$ partial-circulant kernels cover the full coefficient space. Chow and Rimani'c conjectured that $C_k(q)=1+q+\\cdots+q^k$. We disprove the unrestricted conjecture by constructing thirteen monic polynomials over $\\mathbb F_2$ whose $k=3$ kernels cover $\\mathbb F_2^7$; in particular, $C_3(2)\\le 13<15$. For a general covering family of size $N=q^k+S$ and $\\mathbb F_q$-linear rank $d$, we prove $S\\gg d^{2/3}\\left(\\frac{\\log(2q)}{\\log(eNq^k/S)}\\right)^{2/3}$. Consequently, for every fixed $k\\ge 2$ and all sufficiently large $q$, $C_k(q)\\ge q^k+c_kq^{2/3}$. When $k=2$, an integer-multiplicity refinement of the second-moment covering argument yields $\\liminf_{q\\to\\infty}(C_2(q)-q^2)/q\\ge \\widetilde c_2$, where $\\widetilde c_2$ is an explicit one-variable variational constant with numerical value $\\widetilde c_2=0.5829944375\\ldots$. We also classify triples admitting two independent low-degree polynomial syzygies and prove a conditional packet-free lower bound of size $q^k+(1/2-o(1))q^{k-1}$.",
+ "problems": [
+  {
+   "id": "2608.18818-02",
+   "label": "conj:asymptotic-CR",
+   "attribution": null,
+   "statement": "Setting (reconstructed from the abstract and the surrounding text; the paper's formal definition is not in the excerpt). Let $q$ be a prime power and $k\\ge1$. For an integer $D\\ge0$, identify $V_{D+k}=\\mathbb F_q^{D+k}$ with the truncated Laurent tails $\\alpha=\\sum_{i=1}^{D+k}a_iT^{-i}$. For a nonzero polynomial $f\\in\\mathbb F_q[T]$ with $\\deg f\\le D$, let $K_f\\subseteq V_{D+k}$ be the kernel of the linear map $\\alpha\\mapsto$ (coefficients of $T^{-1},\\dots,T^{-k}$ in $f\\alpha$). This is the \"codimension-$k$ partial-circulant (Toeplitz) kernel\": its $k\\times(D+k)$ matrix has rows that are shifts of the coefficient vector of $f$, it has rank $k$, and so $|K_f|=q^{D}$. This is the function-field Lonely Runner condition $\\|f\\alpha\\|<q^{-k}$. A finite family $\\mathcal F$ of nonzero polynomials, with $D\\ge\\max_{f\\in\\mathcal F}\\deg f$, is a covering family if $\\bigcup_{f\\in\\mathcal F}K_f=V_{D+k}$. Define $C_k(q)$ as the least $|\\mathcal F|$ over all covering families, with $D$ also allowed to vary. Set $Q_k(q)=1+q+\\cdots+q^k$.\n\nConjecture. For every fixed $k\\ge1$ there is a $q_0(k)$ such that $C_k(q)=Q_k(q)$ for every prime power $q\\ge q_0(k)$.\n\nContext and caveats: the original unrestricted conjecture of Chow–Rimanić ($C_k(q)=Q_k(q)$ for all $q$) is false, since $C_3(2)\\le13<15$. The paper proves $C_k(q)\\ge q^k+c_kq^{2/3}$ for $k\\ge2$ and $q$ large, and for $k=2$ it proves $\\liminf_q (C_2(q)-q^2)/q\\ge0.5829\\ldots$. The exact convention for $D$ (fixed versus minimized over, and whether the degree is $\\le D$ or $<D$) is inferred from the example \"13 polynomials, $k=3$, covering $\\mathbb F_2^7$\" and from $|V_{D_q+k}|=q^{D_q+k}$. It should be checked against the paper.",
+   "source_tex": "\\label{conj:asymptotic-CR}\nFor every fixed $k\\ge1$, there is a $q_0(k)$ such that\n\\[\n C_k(q)=Q_k(q)\n\\]\nfor every prime power $q\\ge q_0(k)$.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Additive Combinatorics"
+}

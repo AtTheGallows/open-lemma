@@ -1,0 +1,99 @@
+{
+ "arxiv": "2611.03879",
+ "version": "v1",
+ "title": "Lemmas and Conjectures in Spectral Graph Theory",
+ "authors": [
+  "Tristan Cazenave"
+ ],
+ "date": "2026-11-02",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "The corpus of Elie Duhamel and Tristan Cazenave~\\cite{dc} contains $305{,}755$ automatically generated conjectures relating spectral and metric invariants of connected graphs. A pipeline generated with Claude Code (numerical refutation, proof by the SMT solver \\textsf{z3} from a library of lemmas, discovery of new lemmas, formalisation in \\lean~4/Mathlib) refuted $162{,}964$ conjectures and proved $117{,}390$ without any unproved hypothesis, of which $79{,}505$ are verified end to end in \\lean{} for every connected graph. This document collects, with proofs written for mathematicians, the most interesting lemmas that were discovered and proved, the ten most useful lemmas, the ten hardest theorems, simpler proofs of known results (Bollobás--Erdős, Yang--Lu), and the unrefuted conjectures that we find most interesting. All the proofs are gathered in an archive",
+ "problems": [
+  {
+   "id": "2611.03879-01",
+   "label": "conj:R",
+   "attribution": null,
+   "statement": "Let $G=(V,E)$ be a finite, simple, undirected, connected graph with $n\\ge 2$ vertices and $m$ edges, and let $d_v$ be the degree of $v$. The Randić index is $R(G)=\\sum_{uv\\in E} \\frac{1}{\\sqrt{d_u d_v}}$. Let $\\lambda_1\\ge\\lambda_2\\ge\\dots\\ge\\lambda_n$ be the eigenvalues of the adjacency matrix $A(G)$. Conjecture (#643 of the Duhamel–Cazenave corpus): $R(G)\\ge \\lambda_2(G)+1$.\n\nNotes: (i) The excerpt does not define $R$ or $\\lambda_2$ explicitly. From context (the Yang–Lu Randić/diameter argument that uses $\\sum 1/\\sqrt{d_xd_y}$, and the statement $\\lambda_1=\\lambda_2=\\sqrt k$ for adjacency-type spectra), $R$ is the Randić index and $\\lambda_i$ are the adjacency eigenvalues in nonincreasing order. These readings should be confirmed against the paper's notation section. (ii) The paper proves the statement for all connected bipartite graphs (in particular trees), so it is open only for non-bipartite connected graphs. (iii) The paper reports that it is asymptotically tight for two copies of $K_k$ joined by one edge ($R-\\lambda_2-1\\approx0.012$ at $k=80$), and that it has been checked on all connected graphs with $n\\le10$. Proposed stronger statements: $2m\\ge\\lambda_1^2+(\\lambda_2+1)^2 \\Rightarrow m\\ge\\lambda_1(\\lambda_2+1)\\Rightarrow R\\ge\\lambda_2+1$.",
+   "source_tex": "\\label{conj:R}\n$R\\ge\\lambda_2+1$.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2611.03879-02",
+   "label": null,
+   "attribution": null,
+   "statement": "Let $G$ be a finite, simple, undirected, connected graph on $n$ vertices. Let $A$ be its adjacency matrix with eigenvalues $\\lambda_1\\ge\\lambda_2\\ge\\dots\\ge\\lambda_n$. Let $L=D-A$ be its (combinatorial) Laplacian, where $D$ is the diagonal degree matrix, with eigenvalues $\\mu_1\\ge\\mu_2\\ge\\dots\\ge\\mu_n=0$. Conjecture (#20829 in the Duhamel–Cazenave corpus): $$\\lambda_2(A)\\le \\mu_1(L)-2.$$ Convention issues: the statement needs $n\\ge2$, so that $\\lambda_2$ exists. For $n=2$ ($K_2$) we get $\\lambda_2=-1$ and $\\mu_1=2$, so the inequality holds. The source is assumed to use the corpus's standard conventions (largest-first ordering, $\\mu_1$ the largest Laplacian eigenvalue); the snippet itself does not restate them. The paper says the bound is asymptotically tight on paths and that the known result only gives $\\lambda_2\\le\\mu_2-1\\le\\mu_1-1$.",
+   "source_tex": "$\\lambda_2\\le\\mu_1-2$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2611.03879-03",
+   "label": null,
+   "attribution": null,
+   "statement": "Let $G$ be a finite, simple, connected graph with $n\\ge 2$ vertices and $m$ edges, and let $A$ be its adjacency matrix. Let $\\lambda_1$ denote the largest eigenvalue of $A$ (spectral radius), $\\operatorname{rk}(A)$ its rank over $\\mathbb{R}$, and $R=R(G)=\\sum_{uv\\in E(G)} \\frac{1}{\\sqrt{d(u)d(v)}}$ its Randić index, where $d(\\cdot)$ is the vertex degree. Conjecture (#501193 from the Duhamel–Cazenave corpus): $$2R(G)\\le \\operatorname{rk}(A)\\,\\lambda_1(G).$$ Equality holds for every complete bipartite graph $K_{a,b}$ (rank $2$, $\\lambda_1=R=\\sqrt{ab}$). (Assumption: $R$ is the standard Randić index, exponent $-1/2$. The paper uses it this way, e.g. for Bollobás–Erdős $R^2\\ge n-1$, but does not repeat the definition in this excerpt.)",
+   "source_tex": "$2R\\le\\rk(A)\\cdot\\lambda_1$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2611.03879-04",
+   "label": null,
+   "attribution": null,
+   "statement": "Let $G$ be a finite, simple, connected graph with $n\\ge2$ vertices and $m$ edges. Let $\\lambda_1$ be the largest eigenvalue of the adjacency matrix $A$ (spectral radius). Let $R=\\sum_{uv\\in E}(d_ud_v)^{-1/2}$ be the Randić index, where $d_u$ is the degree of $u$. Let $\\mu_1\\ge\\mu_2\\ge\\dots\\ge\\mu_n=0$ be the eigenvalues of the Laplacian $L=D-A$ in non-increasing order, so $\\mu_2$ is the second largest Laplacian eigenvalue. Conjecture (#112951): $\\lambda_1\\le R+\\mu_2$.\n\nNotes on interpretation: the paper says the statement \"mixes three spectra: adjacency, Laplacian and Randić\", but elsewhere $R$ clearly means the Randić index (Bollobás–Erdős $R^2\\ge n-1$). The reading of $\\mu_2$ as the second largest Laplacian eigenvalue fits the paper's chain $\\mu_2-1\\le\\mu_1-1$ and the claimed equality for $K_2$ ($\\lambda_1=1$, $R=1$, $\\mu_2=0$). Under the other reading ($\\mu_2$ = algebraic connectivity) equality for $K_2$ would fail. So the reading above is the intended one, though the source does not state it explicitly.",
+   "source_tex": "$\\lambda_1\\le R+\\mu_2$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2611.03879-05",
+   "label": null,
+   "attribution": null,
+   "statement": "Let $G$ be a finite, simple, connected graph with $n\\ge 2$ vertices and $m$ edges. Let $A$ be its adjacency matrix and $\\operatorname{rk}(A)$ its rank over $\\mathbb{R}$. Let $L=D-A$ be the Laplacian, with eigenvalues $\\mu_1\\ge\\mu_2\\ge\\dots\\ge\\mu_n=0$, so $\\mu_2$ is the second largest Laplacian eigenvalue. Conjecture: $\\mu_2+\\operatorname{rk}(A)\\le 2m$.\n\nConvention note: the source does not define $\\mu_i$ in the excerpt. The reading \"$\\mu_2$ = second largest Laplacian eigenvalue\" fits the stated equality cases: $K_2$ gives $0+2=2$, $K_3$ gives $3+3=6$, and $P_4$ gives $2+4=6$. For a tree, $\\operatorname{rk}(A)=2\\nu$, where $\\nu$ is the matching number.",
+   "source_tex": "$\\mu_2+\\rk(A)\\le2m$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2611.03879-06",
+   "label": null,
+   "attribution": "unproved mined lemmas",
+   "statement": "Let $G$ be a finite, simple, connected graph with $n\\ge 2$ vertices and $m$ edges. Notation:\n- $A$ is the adjacency matrix, $\\operatorname{rk}(A)$ is its rank over $\\mathbb{R}$, and $\\lambda_1\\ge\\lambda_2\\ge\\dots\\ge\\lambda_n$ are its eigenvalues.\n- $L=D-A$ is the combinatorial Laplacian, with eigenvalues $\\mu_1\\ge\\mu_2\\ge\\dots\\ge\\mu_n=0$. This reading is confirmed by the stated equality for stars ($\\mu_2=1$, $\\lambda_2=0$) and by the path asymptotics ($\\mu_1\\to4$).\n- $R=\\sum_{uv\\in E}(d_ud_v)^{-1/2}$ is the Randić index.\n\nThe source lists four separate conjectural inequalities, called \"unproved mined lemmas\". Each is to hold for every such $G$:\n(i) $R^2\\ge \\frac{m+1}{2}$.\n(ii) $\\mu_2^2\\ge 4\\lambda_2+1$. Equality holds for stars $K_{1,n-1}$.\n(iii) $\\mu_1^2\\ge 4\\lambda_2+8$. This is asymptotically tight on paths.\n(iv) $R\\ge \\frac23\\sqrt m+\\frac13$ and $R\\ge \\frac32\\sqrt{\\operatorname{rk}(A)}+1-\\frac{3\\sqrt2}{2}$. Equality holds for $K_2$ in both.\n\nRemarks:\n- These are four independent statements. Refuting any one of them refutes that item only.\n- (i) does not imply the first part of (iv): at $m=2$, $\\sqrt{3/2}<\\frac23\\sqrt2+\\frac13$.\n- The text only says the related strengthenings were checked up to $n=10$. It does not state the search range for these items.",
+   "source_tex": "\\begin{enumerate}[label=(\\roman*),nosep]\n\\item $R^2\\ge\\dfrac{m+1}{2}$. It improves Bollobás--Erdős ($R^2\\ge n-1$) for dense graphs.\n\\item $\\mu_2^2\\ge4\\lambda_2+1$, with equality for stars.\n\\item $\\mu_1^2\\ge4\\lambda_2+8$, asymptotically tight on paths.\n\\item $R\\ge\\frac23\\sqrt m+\\frac13$ and $R\\ge\\frac32\\sqrt{\\rk(A)}+1-\\frac{3\\sqrt2}{2}$, with\n  equality for $K_2$.\n\\end{enumerate}",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2611.03879-07",
+   "label": "conj:CH",
+   "attribution": "Caporossi–Hansen form",
+   "statement": "Let $G=(V,E)$ be a finite, simple, undirected, connected graph on $n\\ge 2$ vertices (for $n=1$ the statement holds trivially, since $R=\\rad=0$ and $\\sqrt2-\\tfrac32<0$). Write $d(v)$ for the degree of $v$. The Randić index is\n$$R(G)=\\sum_{uv\\in E}\\frac{1}{\\sqrt{d(u)\\,d(v)}}.$$\nThe eccentricity of $v$ is $\\ecc(v)=\\max_{w\\in V}\\operatorname{dist}(v,w)$, and the radius is $\\rad(G)=\\min_{v\\in V}\\ecc(v)$.\n\nConjecture (Caporossi–Hansen, 2000): for every connected graph $G$,\n$$R(G)\\ \\ge\\ \\rad(G)+\\sqrt2-\\tfrac32 .$$\nEquality holds for paths of even order: $R(P_{2k})=k-\\tfrac32+\\sqrt2$ and $\\rad(P_{2k})=k$. The statement follows from the stronger Caporossi–Hansen conjecture $R(G)\\ge\\rad(G)$ for every connected $G$ other than an even path. It implies Fajtlowicz's (Graffiti) conjecture $R(G)\\ge\\rad(G)-1$. It is known for trees.",
+   "source_tex": "\\label{conj:CH}\n$R\\ge\\rad+\\sqrt2-\\frac32$.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Spectral Graph Theory"
+}

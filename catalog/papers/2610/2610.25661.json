@@ -1,0 +1,27 @@
+{
+ "arxiv": "2610.25661",
+ "version": "v1",
+ "title": "The factorial separation conjecture",
+ "authors": [
+  "Valmir Krasniqi"
+ ],
+ "date": "2026-10-19",
+ "category": "math.NT",
+ "area": "Number Theory",
+ "abstract": "We propose the Factorial Separation Conjecture (FSC), a strict strengthening of earlier factorial gap conjectures: \\[ |n!-m^k|>n \\] for all integers $n\\ge8$ and $m,k\\ge2$. The inequality excludes every displacement up to and including the factorial index. We prove the conjecture unconditionally for exponents divisible by three, for even exponents at least four, and for every exponent at least two when the largest prime divisor of the base is at most $n+2$. For exponents divisible by five, we prove the finite interval $8\\le n\\le1100$ and all sufficiently large indices, with an effective but uncomputed threshold. The conclusion for every $n\\ge8$ and every exponent divisible by five is proved under the Generalized Riemann Hypothesis (GRH) for a specified family of Dedekind zeta functions. Here GRH asserts that their nontrivial zeros have real part $1/2$. The arguments combine valuations, cyclotomic factorizations, cubic reciprocity, character estimates and explicit formulas. All finite comparisons are justified in the text. The general conjecture remains open.",
+ "problems": [
+  {
+   "id": "2610.25661-01",
+   "label": "conj:fsc",
+   "attribution": null,
+   "statement": "**Factorial Separation Conjecture (FSC).** For every integer $n\\ge 8$ and all integers $m\\ge 2$, $k\\ge 2$,\n$$|n! - m^k| > n.$$\nEquivalently, define $\\Delta(n)=\\min_{m,k\\ge 2}|n!-m^k|$ (the distance from $n!$ to the nearest nontrivial perfect power). Then $\\Delta(n)\\ge n+1$ for all $n\\ge 8$. Put another way: for every $n\\ge 8$ and every integer $a$ with $|a|\\le n$, $n!+a$ is not a perfect power $m^k$ with $m,k\\ge 2$.\n\nRemarks: the bound $n\\ge 8$ cannot be lowered, because $7!+1=71^2$. FSC implies the Brocard–Ramanujan conjecture ($n!+1=m^2$ has only the solutions $n=4,5,7$). According to the source paper, the following cases are already proved unconditionally: $3\\mid k$; $k$ even with $k\\ge 4$; any $k\\ge 2$ when the largest prime factor of $m$ satisfies $P^+(m)\\le n+2$; and, for $5\\mid k$, the range $8\\le n\\le 1100$ plus all sufficiently large $n$ (with an effective threshold that has not been computed). The full case $5\\mid k$ is proved under GRH. The remaining open cases are essentially $k=2$ (which contains Brocard's problem) and prime exponents $k\\ge 7$ (and $k=5$ unconditionally in the intermediate range).",
+   "source_tex": "\\label{conj:fsc}\nFor every integer $n\\ge8$ and all integers $m,k\\ge2$,\n\\begin{equation}\\label{eq:fsc}\n|n!-m^k|>n.\n\\end{equation}",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Diophantine Problems"
+}

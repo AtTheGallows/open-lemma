@@ -1,0 +1,76 @@
+{
+ "arxiv": "2610.31906",
+ "version": "v1",
+ "title": "The Pu inequality and the Viterbo conjecture with finite symmetry",
+ "authors": [
+  "Julian Chaidez",
+  "Shira Tanny"
+ ],
+ "date": "2026-10-22",
+ "category": "math.SG",
+ "area": "Geometry & Topology",
+ "abstract": "We study a construction for producing Finsler metrics on the sphere from convex bodies in $\\mathbb{R}^4$ using the quaternions. Among several applications, we prove the weak Viterbo conjecture for convex bodies in $\\mathbb{R}^4$ that are invariant under the natural action of the quaternion group $Q$. This is the first instance where Viterbo's systolic inequality is established for convex bodies with a finite group symmetry, addressing a question of Haim-Kislev-Ostrover. Moreover, a smooth $Q$-symmetric convex domain that achieves equality is symplectomorphic to the ball, without any assumption of strict or uniform convexity. Finally, we show that any link of minimal Reeb orbits on the boundary of a uniformly convex $Q$-symmetric convex body is transversely isotopic to a union of Hopf fibers, strengthening a result of Abbondandolo-Edtmair-Kang in the $Q$-symmetric setting.",
+ "problems": [
+  {
+   "id": "2610.31906-02",
+   "label": "conj:general_optimizers",
+   "attribution": "General Optimizers",
+   "statement": "Identify $\\mathbb{R}^4$ with the quaternions $\\mathbb{H}$, with its standard symplectic form $\\omega_0=\\sum_i dx_i\\wedge dy_i$. Let $Q=\\{\\pm1,\\pm i,\\pm j,\\pm k\\}$ be the quaternion group, acting on $\\mathbb{H}$ by (unit-quaternion) multiplication; these maps are linear symplectomorphisms. (The source says \"the natural action of $Q$\"; the side of multiplication, left or right, and the orientation/complex-structure conventions that make it symplectic come from the paper and are not restated in the excerpt.) A convex domain $X\\subset\\mathbb{H}$ (compact, convex, nonempty interior, not necessarily smooth or strictly convex) is $Q$-invariant if $gX=X$ for all $g\\in Q$. The Viterbo inequality says $c_{EHZ}(X)^2\\le 2\\,\\mathrm{vol}(X)$, where $c_{EHZ}$ is the Ekeland–Hofer–Zehnder capacity (equivalently, for convex bodies, the minimal action of a closed generalized characteristic on $\\partial X$). Equivalently, the systolic ratio $c_{EHZ}(X)^2/(2\\,\\mathrm{vol}(X))$ is at most $1$, with the round ball giving equality. The paper proves this inequality for all $Q$-invariant convex bodies.\n\nConjecture: a $Q$-invariant, possibly non-smooth convex domain $X\\subset\\mathbb{H}$ satisfies $c_{EHZ}(X)^2=2\\,\\mathrm{vol}(X)$ if and only if $\\mathrm{int}(X)$ is symplectomorphic to an open Euclidean ball (necessarily of the same volume).\n\nRemark: the \"if\" direction follows from the theorem in the paper. If $\\mathrm{int}(X)\\cong B^4(r)$, then $\\mathrm{vol}(X)=\\pi^2r^4/2$ and $c_{EHZ}(X)\\ge$ Gromov width $\\ge\\pi r^2$, so the ratio is at least $1$, and the proved inequality gives equality. The open content is the \"only if\" direction. The paper proves it for smooth $Q$-invariant domains.",
+   "source_tex": "\\label{conj:general_optimizers} A $Q$-invariant, possibly non-smooth, convex domain $X$ in $\\mathbb{H}$ achieves equality in the Viterbo inequality if and only if the interior of $X$ is symplectomorphic to a ball.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2610.31906-03",
+   "label": null,
+   "attribution": "Metric Approximation",
+   "statement": "Let $F$ be a reversible Finsler metric on $\\mathbb{RP}^2$ that is only Lipschitz, i.e. a continuous function $F:T\\mathbb{RP}^2\\to[0,\\infty)$, Lipschitz in the base point, such that for each $x$ the restriction $F_x$ is a norm on $T_x\\mathbb{RP}^2$ (reversible: $F(-v)=F(v)$). Let $\\mathrm{sys}(F)$ be the infimum of $F$-lengths of non-contractible closed curves in $\\mathbb{RP}^2$, and let $\\mathrm{vol}_{HT}(F)$ be the Holmes–Thompson area. A smooth reversible Finsler metric is \\emph{Zoll} if all its geodesics are closed with the same minimal length. All smooth reversible Zoll metrics on $\\mathbb{RP}^2$ have the same ratio $\\mathrm{vol}_{HT}/\\mathrm{sys}^2$ (with the standard normalization in which the round metric has area $2\\pi$ and systole $\\pi$, this ratio is $2/\\pi$, the equality value in the Finsler Pu inequality $\\mathrm{vol}_{HT}(F)\\ge \\tfrac{2}{\\pi}\\mathrm{sys}(F)^2$ of Ivanov). $F$ is called \\emph{systolically optimal} if its systole and volume agree with those of a Zoll metric, i.e. $\\mathrm{vol}_{HT}(F)=\\tfrac{2}{\\pi}\\,\\mathrm{sys}(F)^2$ (under the normalization above).\n\nConjecture (Metric Approximation; Chaidez–Tanny): every systolically optimal reversible Lipschitz Finsler metric $F$ on $\\mathbb{RP}^2$ is the $C^0$-limit (uniform convergence of $F$ on the unit sphere bundle w.r.t. some fixed background metric) of a sequence of smooth reversible Zoll Finsler metrics on $\\mathbb{RP}^2$.\n\nRemarks/ambiguities: the paper does not spell out the precise regularity class (\"Lipschitz Finsler metric\") nor the exact topology of $C^0$ convergence; the reading above is the natural one. The authors state this conjecture implies their 'General Optimizers' conjecture: a $Q$-invariant (quaternion group) convex domain in $\\mathbb{H}\\cong\\mathbb{R}^4$ attains equality in Viterbo's inequality iff its interior is symplectomorphic to a ball.",
+   "source_tex": "Let $F$ be a reversible Lipschitz Finsler metric on $\\mathbb{RP}^2$ that is systolically optimal. Then $F$ is the $C^0$-limit of a sequence of smooth Zoll reversible Finsler metrics on $\\mathbb{RP}^2$.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2610.31906-04",
+   "label": "qu:zoll_optimizers",
+   "attribution": "Zoll Optimizers",
+   "statement": "Identify $\\mathbb{R}^4$ with the quaternions $\\mathbb{H}$, equipped with the standard symplectic form $\\omega_0$. Let $Q=\\{\\pm1,\\pm i,\\pm j,\\pm k\\}$ be the quaternion group acting on $\\mathbb{H}$ by its natural (multiplicative, linear, symplectic) action; the precise side (left or right multiplication) is the paper's convention and is not fixed in the excerpt. A convex domain $X\\subset\\mathbb{H}$ (a compact convex set with nonempty interior, not necessarily smooth or strictly convex) is $Q$-invariant if $gX=X$ for all $g\\in Q$.\n\nViterbo inequality: for convex $X\\subset\\mathbb{R}^4$, $c_{EHZ}(X)^2\\le 2\\,\\mathrm{vol}(X)$. Here $c_{EHZ}$ is the Ekeland–Hofer–Zehnder capacity, which for convex bodies equals the minimal action of a (generalized) closed characteristic on $\\partial X$. Equality holds for the round ball. The paper proves this inequality for $Q$-invariant convex bodies.\n\nConjecture (Zoll optimizers): if a $Q$-invariant convex domain $X\\subset\\mathbb{H}$ satisfies $c_{EHZ}(X)^2=2\\,\\mathrm{vol}(X)$, then $X$ is generalized Zoll in the sense of Matijević (arXiv 2025, \"systolic\" paper). Roughly, this is a condition on the space of generalized systoles: the closed generalized characteristics on $\\partial X$ (generalized Reeb trajectories, i.e. solutions of the differential inclusion $\\dot\\gamma\\in J\\,N_{\\partial X}(\\gamma)$) of minimal action $c_{EHZ}(X)$. Two facts are known: bodies whose systole space is homotopy equivalent to $S^2$ are generalized Zoll, and bodies whose interior is symplectomorphic to a ball are generalized Zoll. The exact definition of \"generalized Zoll\" is not reproduced in the excerpt, so the statement depends on Matijević's paper. This is an ambiguity to flag.",
+   "source_tex": "\\label{qu:zoll_optimizers} Let $X$ be a $Q$-invariant convex domain in $\\mathbb{H}$ that achieves equality in the Viterbo inequality. Then $X$ is generalized Zoll in the sense of Matijevi\\'{c} \\cite{matijevic2025systolic}.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2610.31906-05",
+   "label": "qu:zoll_homotopy_type",
+   "attribution": "Systolic Homotopy Type",
+   "statement": "Let $F$ be a reversible Lipschitz Finsler metric on $\\mathbb{RP}^2$: a continuous function $F:T\\mathbb{RP}^2\\to[0,\\infty)$, Lipschitz in the base point, such that on each fiber $F$ is a norm (positively homogeneous, convex, $F(-v)=F(v)$, $F(v)>0$ for $v\\neq0$). Let $\\mathrm{sys}(F)$ be the infimum of $F$-lengths of non-contractible closed curves, and let $\\mathrm{vol}_{HT}(F)$ be the Holmes–Thompson area. By Ivanov's Finsler Pu inequality, $\\mathrm{vol}_{HT}(F)\\ge \\frac{2}{\\pi}\\,\\mathrm{sys}(F)^2$, with equality for Zoll metrics (e.g. the round metric: systole $\\pi$, area $2\\pi$). Call $F$ \\emph{systolically optimal} if its systole and volume agree with those of a Zoll metric on $\\mathbb{RP}^2$, i.e. (presumably) $\\mathrm{vol}_{HT}(F)=\\frac{2}{\\pi}\\mathrm{sys}(F)^2$. Let $\\mathrm{Sys}(F)$ be the space of shortest oriented non-contractible $C^1$ loops (closed curves of length $\\mathrm{sys}(F)$ in the nontrivial free homotopy class, considered up to reparametrization), with its natural topology.\n\nConjecture (Systolic Homotopy Type, Chaidez–Tanny): if $F$ is systolically optimal, then $\\mathrm{Sys}(F)$ is homotopy equivalent to $S^2$.\n\nAmbiguities: the source does not specify the exact topology on $\\mathrm{Sys}(F)$ (presumably $C^0$ or the topology from loop space modulo reparametrization), nor whether \"volume\" means Holmes–Thompson area (the macro $\\mathrm{vol}_{HT}$ suggests so). For Lipschitz metrics, the meaning of shortest $C^1$ loops also needs care.",
+   "source_tex": "\\label{qu:zoll_homotopy_type} Let $F$ be a reversible Lipschitz Finsler metric on $\\mathbb{RP}^2$ that is systolically optimal. Then the space $\\on{Sys}(F)$ is homotopy equivalent to $S^2$.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2610.31906-06",
+   "label": "conj:nonreversible_pu",
+   "attribution": "Non-Reversible Pu",
+   "statement": "Let $F$ be a Finsler metric on the real projective plane $\\mathbb{RP}^2$, not necessarily reversible: $F: T\\mathbb{RP}^2\\to[0,\\infty)$ is continuous, and on each tangent plane it is positively homogeneous ($F(\\lambda v)=\\lambda F(v)$ for $\\lambda\\ge 0$), convex, and positive away from $0$. We do not assume $F(-v)=F(v)$. The length of a piecewise $C^1$ oriented loop $\\gamma$ is $\\int F(\\dot\\gamma)\\,dt$. The systole $\\mathrm{sys}(\\mathbb{RP}^2,F)$ is the infimum of the lengths of non-contractible closed oriented loops. The Holmes–Thompson volume is $\\mathrm{vol}_{HT}(\\mathbb{RP}^2,F)=\\frac{1}{\\pi}\\,\\mathrm{vol}_{\\omega}(D^*_F\\mathbb{RP}^2)$, where $D^*_F\\mathbb{RP}^2=\\{(x,p)\\in T^*\\mathbb{RP}^2: F^*_x(p)\\le 1\\}$ is the unit co-disc bundle and $\\mathrm{vol}_\\omega$ is the symplectic (Liouville) volume $\\int \\omega^2/2$. With this normalization the round metric of curvature 1 has $\\mathrm{sys}=\\pi$ and $\\mathrm{vol}_{HT}=2\\pi$, so it gives equality.\n\nConjecture (Non-reversible Pu; Álvarez Paiva et al., see the survey by Alonso et al.): for every such $F$,\n$$\\mathrm{sys}(\\mathbb{RP}^2,F)^2\\le \\tfrac12\\,\\mathrm{vol}_{HT}(\\mathbb{RP}^2,F).$$\nMoreover, a smooth and strongly convex $F$ gives equality if and only if $F$ is Zoll, i.e. all its geodesics are closed with a common minimal period.\n\nKnown results: the reversible case is Ivanov's theorem. For general $F$, reversibilization gives only the constant $3/4$.",
+   "source_tex": "\\label{conj:nonreversible_pu} Let $F$ be a (non-reversible) Finsler metric on $\\mathbb{RP}^2$. Then\n\\[\n\\on{sys}(\\mathbb{RP}^2,F)^2 \\le \\frac{1}{2} \\cdot \\volHT(\\mathbb{RP}^2,F)\n\\]\nMoreover, a strongly convex and smooth Finsler metric $F$ achieves equality if and only if $F$ is Zoll.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Symplectic Geometry"
+}

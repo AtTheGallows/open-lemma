@@ -1,0 +1,63 @@
+{
+ "arxiv": "2611.12751",
+ "version": "v1",
+ "title": "Functorial Homological Mirror Symmetry for Acyclic Cluster Varieties",
+ "authors": [
+  "Josephine Hlavinka"
+ ],
+ "date": "2026-11-09",
+ "category": "math.AG",
+ "area": "Algebraic Geometry",
+ "abstract": "We introduce the formalism of cluster models, a class of log Calabi-Yau varieties obtained from smooth quasi-affine toric varieties by iterated affine blowups along non-toric codimension 2 centers determined by a really full rank quiver. Cluster models include the truncated cluster varieties of Gross, Hacking, and Keel with respect to really full rank quivers, all really full rank acyclic cluster varieties, and all open toric subvarieties of $\\mathbb{C}^n\\times(\\mathbb{C}^*)^m$. We then construct mirrors to cluster models via iterated Weinstein handle attachments to toric mirrors, so that the corresponding skeleta acquire compact pieces, and we prove homological mirror symmetry for all cluster models, compatibly with freezing, deleting, and contracting vertices of the quiver. This extends toric mirror symmetry and its naturalities beyond the cotangent bundle. In particular, we obtain homological mirror symmetry for all really full rank acyclic cluster varieties. We develop this package with a view towards conjectures of Marsh, Rietsch, and Williams about mirror symmetry for Grassmannians and closed positroid varieties. Motivated by these, we also conjecture that open positroid varieties are self-mirror. Assuming a natural ansatz, we prove this for a class of positroid varieties that includes nontrivial cells in every Grassmannian and all cells in finite-type Grassmannians. Towards this end we introduce a new combinatorial input, the notion of weak $k$-booleanness for permutations and braids.",
+ "problems": [
+  {
+   "id": "2611.12751-01",
+   "label": "MRW",
+   "attribution": "Marsh–Rietsch, Rietsch–Williams; the MRW conjecture",
+   "statement": "Let $Gr(k,n)$ be the complex Grassmannian. For a pair of permutations $u \\le w$ in Bruhat order (in the Knutson–Lam–Speyer indexing), let $\\Pi_{u,w}\\subset Gr(k,n)$ be the open positroid variety and $\\overline{\\Pi}_{u,w}$ its Zariski closure, a projective variety. $\\Pi_{u,w}$ is smooth, affine and log Calabi–Yau, and $(\\overline{\\Pi}_{u,w}, \\overline{\\Pi}_{u,w}\\setminus \\Pi_{u,w})$ is a log Calabi–Yau pair.\n\nConjecture (Marsh–Rietsch, Rietsch–Williams; as formulated informally in the paper): for every positroid variety $\\Pi_{u,w}$ there exist (i) a regular function (superpotential) $W:\\Pi_{u,w}\\to\\mathbb{C}$ and (ii) a small desingularization $\\widehat{\\overline{\\Pi}}_{u,w}\\to \\overline{\\Pi}_{u,w}$ such that\n$$\\mathrm{Fuk}(\\widehat{\\overline{\\Pi}}_{u,w}) \\simeq MF(\\Pi_{u,w},W) \\quad\\text{and}\\quad \\mathrm{Coh}(\\widehat{\\overline{\\Pi}}_{u,w}) \\simeq FS(\\Pi_{u,w},W),$$\nwhere $\\mathrm{Fuk}$ is the (compact) Fukaya category, $MF$ the matrix factorization category of the LG model, $\\mathrm{Coh}$ the (bounded derived) category of coherent sheaves and $FS$ the Fukaya–Seidel category of $(\\Pi_{u,w},W)$.\n\nAmbiguity: the paper itself says a precise statement for all $\\Pi_{u,w}$ has not appeared in print. It is left unspecified: which $W$ (presumably the Marsh–Rietsch/Rietsch–Williams cluster-type superpotential), what symplectic form / Novikov coefficients / bulk deformations on the Fukaya side, which enhancements (dg/A_\\infty, idempotent completions, $\\mathbb{Z}$ vs $\\mathbb{Z}/2$ gradings), and whether small desingularizations always exist.",
+   "source_tex": "\\label{MRW}\nGiven any positroid variety $\\Pi_{u,w}$, there exists a superpotential $W: \\Pi_{u,w} \\rightarrow \\mathbb{C}$ and a small desingularization $\\widehat{\\overline{\\Pi}}_{u,w}$ of the closed variety $\\overline{\\Pi}_{u,w}$ such that\n$$\\Fuk(\\widehat{\\overline{\\Pi}}_{u,w}) \\simeq MF(\\Pi_{u,w}, W)\\:\\:\\text{and}\\:\\:\\Coh(\\widehat{\\overline{\\Pi}}_{u,w}) \\simeq FS(\\Pi_{u,w}, W).$$",
+   "self_contained": false,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2611.12751-02",
+   "label": "Open MRW",
+   "attribution": "Open MRW's Conjecture",
+   "statement": "Let $k\\le n$ and let $\\Pi_{u,w}$ be an open positroid variety. Following Knutson–Lam–Speyer, it is indexed by permutations $u\\le w$ in Bruhat order on $S_n$, with $w$ a Grassmannian-type (k-)condition, and is realized as the projection to $\\mathrm{Gr}(k,n)$ of the open Richardson variety $R_{u,w}\\subset \\mathrm{Fl}_n$. Equivalently it can be indexed by a bounded affine permutation or a Grassmann necklace. It is a smooth affine complex variety of dimension $\\ell(w)-\\ell(u)$, and by Galashin–Lam it is a (log Calabi–Yau) cluster variety. Conjecture (homological mirror symmetry, self-mirror version): there is an equivalence of ($\\mathbb{C}$-linear, pretriangulated/idempotent-complete dg or $A_\\infty$) categories\n$$\\mathrm{Fuk}(\\Pi_{u,w}) \\simeq \\mathrm{Coh}(\\Pi_{u,w}),$$\nwhere the left side is the (wrapped) Fukaya category of $\\Pi_{u,w}$ with the Stein/Weinstein structure induced from its being a smooth affine variety, and the right side is the bounded derived dg category of coherent sheaves on $\\Pi_{u,w}$.\n\nAmbiguities not fixed by the text: (i) the paper does not say which Fukaya category is meant. Presumably it is the wrapped one, possibly with $\\mathbb{Z}$-grading coming from a holomorphic volume form, and the grading/coefficient conventions are not specified. (ii) \"any positroid variety\" presumably means the open positroid varieties of every Grassmannian $\\mathrm{Gr}(k,n)$, with no restriction to really full rank or acyclic. (iii) The paper proves it only for a subclass, and assuming an \"ansatz\".",
+   "source_tex": "\\label{Open MRW}\n    Let $\\Pi_{u,w}$ be any positroid variety. Then $\\Pi_{u,w}$ is self-mirror: i.e., $$\\Fuk(\\Pi_{u,w}) \\simeq \\Coh(\\Pi_{u,w})$$ \\noindent where $\\Pi_{u,w}$ carries the Stein structure arising from it being a smooth affine variety.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2611.12751-03",
+   "label": "leaf rec HMS",
+   "attribution": "Self-Mirrorness for Leaf-Recurrent Cluster Varieties",
+   "statement": "Let $Q$ be a quiver (exchange data with mutable and possibly frozen vertices) that is \\emph{really full rank} (RFR, in the sense of the paper: the relevant exchange matrix satisfies a strong full-rank condition guaranteeing that the cluster $\\mathcal{A}$-variety is smooth and well behaved, e.g. allowing the Gross–Hacking–Keel affine-blowup description) and \\emph{leaf-recurrent} (a combinatorial recurrence condition on $Q$ under iterated mutation/deletion at leaves/sinks, as defined in the literature on cluster structures of positroid and braid varieties; all quivers arising from open positroid varieties have this property). Let $\\mathcal{A}(Q)$ be the associated cluster $\\mathcal{A}$-variety, a smooth affine log Calabi–Yau variety over $\\mathbb{C}$.\nConjecture: $\\mathcal{A}(Q)$ is self-mirror, i.e. there is a Weinstein structure on $\\mathcal{A}(Q)$ (viewed as a complex manifold with a suitable Kähler/Weinstein form) such that its (partially) wrapped Fukaya category is equivalent to the derived category of coherent sheaves on $\\mathcal{A}(Q)$:\n$$\\mathrm{Fuk}(\\mathcal{A}(Q)) \\simeq \\mathrm{Coh}(\\mathcal{A}(Q))$$\n(as $\\mathbb{Z}$-graded, $\\mathbb{C}$-linear pretriangulated dg/$A_\\infty$ categories, idempotent completed).\nAmbiguities: the precise definitions of \"really full rank\" and \"leaf-recurrent\", the choice of Weinstein structure and grading data, and the exact category conventions (wrapped vs. partially wrapped, $\\mathrm{Coh}$ vs. $\\mathrm{IndCoh}$/$\\mathrm{Perf}$) are not fixed by the excerpt; the statement is a heuristic-level conjecture generalizing the Marsh–Rietsch–Williams type conjecture that open positroid varieties are self-mirror.",
+   "source_tex": "\\label{leaf rec HMS}\n    Let $\\mathcal{A}(Q)$ be the cluster variety of a really full rank, leaf-recurrent quiver $Q$. Then $\\mathcal{A}(Q)$ is self-mirror.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2611.12751-04",
+   "label": null,
+   "attribution": null,
+   "statement": "Let $S_n$ be the symmetric group with simple transpositions $s_i=(i\\ i+1)$, $1\\le i\\le n-1$. For an integer $k\\ge 1$, call $w\\in S_n$ \\emph{weak $k$-boolean} if $w$ admits at least one reduced word $w=s_{i_1}\\cdots s_{i_\\ell}$ ($\\ell=\\ell(w)$) in which every $s_i$ occurs at most $k$ times. (This definition is inferred from the excerpt: the proof in the text starts from \"a reduced word for $w$ which uses each elementary transposition at most $k$ times\", and it contrasts this with a \"strong\" $k$-boolean notion, presumably meaning that every reduced word, or equivalently some fixed word, has at most $k$ occurrences of each $s_i$. The exact formal definition is not in the excerpt.) For permutations $u\\in S_m$ and $w\\in S_n$, $w$ \\emph{contains the pattern} $u$ if there are indices $j_1<\\dots<j_m$ such that $w(j_1),\\dots,w(j_m)$ are in the same relative order as $u(1),\\dots,u(m)$.\nConjecture: for every $k\\ge1$, the class of weak $k$-boolean permutations (over all $n$) is closed under pattern containment. That is, if $w$ is weak $k$-boolean and $w$ contains $u$, then $u$ is weak $k$-boolean. Equivalently, the class is defined by avoiding a (possibly infinite) set of patterns. It suffices to check deletion of a single letter. The text proves the case $k=2$, since deleting a letter from a weak $k$-boolean permutation gives a weak $(2k-2)$-boolean one. It also proves partial results for $k=3$, so the open cases are $k\\ge3$.",
+   "source_tex": "Weak $k$-booleanness is a pattern avoidance condition.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Derived & Homological"
+}

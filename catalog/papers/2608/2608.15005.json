@@ -1,0 +1,27 @@
+{
+ "arxiv": "2608.15005",
+ "version": "v1",
+ "title": "Spanning Structures in Multipartite Graph Traversals",
+ "authors": [
+  "Isabel McGuigan"
+ ],
+ "date": "2026-08-15",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "Let $G$ be an $r$-partite graph such that the edge density between any two parts is at least $α$. We consider the problem of determining how large $α$ must be in order to guarantee that $G$ has a Hamiltonian traversal (an $r$-cycle subgraph containing exactly one vertex from each part), and show that this critical density tends to $\\frac 1 2$ as $r$ increases. This resolves a conjecture of Badakhshian, Falgas-Ravry, and Sharifzadeh. We also study the critical densities necessary to guarantee the existence of other spanning structures in traversals, particularly subgraph factors, and obtain asymptotically the critical densities for traversal $F$-factor subgraphs for several classes of graphs $F$. The proofs of our results involve the absorption method.",
+ "problems": [
+  {
+   "id": "2608.15005-01",
+   "label": null,
+   "attribution": null,
+   "statement": "**Setting.** Let $H$ be a graph on vertex set $[k]$. An *$H$-partite graph* is a graph $G$ together with a partition $V(G)=V_1\\sqcup\\dots\\sqcup V_k$ into nonempty finite parts, where edges of $G$ only join $V_i$ and $V_j$ when $ij\\in E(H)$. For $ij\\in E(H)$, the density is $d(V_i,V_j)=e_G(V_i,V_j)/(|V_i||V_j|)$. Write $d_H(G)=\\min_{ij\\in E(H)} d(V_i,V_j)$.\n\nA *traversal* (transversal) of $G$ is the induced subgraph $G[\\{v_1,\\dots,v_k\\}]$ for some choice of $v_i\\in V_i$, one vertex from each part.\n\nLet $\\mathcal T_{n}$ be a family of $n$-vertex graphs. From the context (Section \"bipcon\", and the arguments given for $r=2,3$, which build a path between neighbourhoods), $\\mathcal T_n$ seems to be the family of spanning trees on $n$ vertices. A traversal \"contains a member of $\\mathcal T_n$\" then means the traversal is connected. **This reading is inferred; the excerpt never defines $\\mathcal T_{2r}$ explicitly.**\n\nThe critical density is\n$$\\pi_H(\\mathcal T_k)=\\inf\\{\\alpha: \\text{every } H\\text{-partite } G \\text{ with } d_H(G)>\\alpha \\text{ has a traversal containing a member of } \\mathcal T_k\\}.$$\nFollowing Badakhshian–Falgas-Ravry–Sharifzadeh, parts may have arbitrary finite sizes. Some versions allow weighted vertices instead; the excerpt does not specify this.\n\n**Conjecture.** For every $r\\ge 1$, $\\pi_{K_{r,r}}(\\mathcal T_{2r})=\\tfrac12$. In other words, if $G$ is $K_{r,r}$-partite with parts $L_1,\\dots,L_r,R_1,\\dots,R_r$, where edges are allowed only between some $L_i$ and some $R_j$, and every pair $(L_i,R_j)$ has density $>1/2$, then $G$ has a connected traversal. Moreover, $1/2$ cannot be lowered.\n\nThe paper proves this for $r>7000$ and sketches proofs for $r=2,3$. The case $r=1$ is trivial in a degenerate way, since $K_{1,1}$-partite graphs with positive density already contain an edge. The open cases are $4\\le r\\le 7000$.",
+   "source_tex": "$\\pi_{K_{r,r}}(\\mathcal T_{2r}) = \\frac 1 2$ for all $r \\geq 1$.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Extremal Graph Theory"
+}

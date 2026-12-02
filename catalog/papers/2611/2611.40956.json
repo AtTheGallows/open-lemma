@@ -1,0 +1,29 @@
+{
+ "arxiv": "2611.40956",
+ "version": "v1",
+ "title": "Real-rootedness of dual Chow polynomials of paving matroids",
+ "authors": [
+  "Yanxin Liu",
+  "Lijie Wang",
+  "Qiqi Xiao"
+ ],
+ "date": "2026-11-30",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "We prove that the dual Chow polynomial and the dual right augmented Chow polynomial of every finite paving matroid have only negative real zeros. Moreover, the dual Chow polynomial interlaces the dual right augmented Chow polynomial. This confirms the conjectures of Caiolo, Ferroni, and Hoster for paving matroids.",
+ "problems": [
+  {
+   "id": "2611.40956-01",
+   "label": null,
+   "attribution": null,
+   "statement": "Let $M$ be a finite matroid of rank $r$ with lattice of flats $\\mathcal L(M)$, graded by rank. Loops do not affect $\\mathcal L(M)$ up to isomorphism, so one may take $M$ loopless. For an interval $[F,G]$ of $\\mathcal L(M)$ with $\\rho=\\rk G-\\rk F$, define its characteristic polynomial $\\chi_{FG}(x)=\\sum_{F\\le W\\le G}\\mu(F,W)\\,x^{\\rk G-\\rk W}$. Following Caiolo–Ferroni–Hoster (CFH26), define the sign-twisted reverse (dual) kernel $\\chi^*_{FG}(x)=(-x)^{\\rho}\\,\\chi_{FG}(1/x)$. For $F<G$, this polynomial is divisible by $(x-1)$; set $\\overline{\\chi^*}_{FG}(x)=\\chi^*_{FG}(x)/(x-1)$. The dual Chow polynomial is the Chow function, in the Ferroni–Matherne–Vecchi sense, of this kernel, evaluated on $[\\hat0,\\hat1]$. Concretely,\n$$H^*_M(x)=\\sum_{\\hat0=F_0<F_1<\\cdots<F_k=\\hat1}\\ \\prod_{i=1}^{k}\\overline{\\chi^*}_{F_{i-1}F_i}(x),$$\nwith the sum running over all chains of flats from $\\cl(\\emptyset)$ to $E$, and with $H^*_M=1$ when $r=0$. Sanity checks: $H^*=1$ in rank 1; $H^*_{U_{2,n}}=(n-1)(1+x)$. The constant term is $|\\mu(\\hat0,\\hat1)|$, and the polynomial is $\\gamma$-positive with center of symmetry $(r-1)/2$. The same chain formula with the ordinary kernel $\\chi$ gives the usual Chow polynomial.\n\nConjecture (CFH26, Conj. 7.3): for every matroid $M$, $H^*_M(x)$ is real-rooted and all of its zeros are nonpositive.\n\nCompanion conjectures from the same source: the dual right augmented Chow polynomial $F^*_M(x)$ is real-rooted with nonpositive zeros, and $H^*_M$ interlaces $F^*_M$. Known cases: uniform matroids (CFH) and paving matroids (this paper).\n\nCaveat: the explicit chain formula above is a reconstruction of the CFH/FMV definition, checked against the stated properties. The sign and normalization conventions should be verified against CFH26 before any computation is trusted.",
+   "source_tex": "{CFH26}}]\n\nFor every matroid $M$, the dual Chow polynomial $\\Hd_M(x)$\nhas only nonpositive real zeros.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Matroids"
+}

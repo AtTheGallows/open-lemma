@@ -1,0 +1,51 @@
+{
+ "arxiv": "2610.09102",
+ "version": "v1",
+ "title": "Asymptotic enumeration of minimally intersecting filling curve systems on closed surfaces",
+ "authors": [
+  "Sayantika Mondal"
+ ],
+ "date": "2026-10-06",
+ "category": "math.GT",
+ "area": "Geometry & Topology",
+ "abstract": "Let $S_g$ be the closed oriented surface of genus $g \\geq 2$, and let $Γ$ be a finite collection of closed curves on $S_g$ that fills, in the sense that its complement is a union of disks. The total number of double points of such a $Γ$ in minimal position is at least $2g-1$; we call $Γ$ minimally intersecting when equality holds. We prove that the number $N_g$ of mapping class group orbits of minimally intersecting filling curve systems satisfies $N_g \\sim 16^g (2g)!/(64π\\sqrt{2}\\, g^3)$ as $g \\to \\infty$. We also study the single-curve subproblem, in which $Γ$ consists of a single component. Every such curve is in particular a filling system, so the corresponding count $N_g^{(1)}$ satisfies $N_g^{(1)} \\leq N_g$, which improves the upper bound previously known for single filling curves. Finally, we compute $N_g$ and $N_g^{(1)}$ exactly for small genus and conjecture an asymptotic growth rate.",
+ "problems": [
+  {
+   "id": "2610.09102-01",
+   "label": "conjD",
+   "attribution": null,
+   "statement": "Let $S_g$ be the closed oriented surface of genus $g\\ge 2$ and $\\mathrm{MCG}(S_g)$ the group of isotopy classes of orientation-preserving homeomorphisms. A finite collection $\\Gamma$ of closed curves on $S_g$ in minimal position *fills* if $S_g\\setminus\\Gamma$ is a union of open disks; then $\\Gamma$ has at least $2g-1$ double points, and $\\Gamma$ is *minimally intersecting* if it has exactly $2g-1$. Let $\\mathcal N_g$ be the number of $\\mathrm{MCG}(S_g)$-orbits of minimally intersecting filling systems, and $\\mathcal N_g^{(1)}$ the number of orbits of those consisting of a single closed curve (a single filling closed curve with exactly $2g-1$ self-intersections).\n\nCombinatorial equivalent (Theorem A of the paper): put $N=8g-4$. Let $C_\\sigma\\subset S_N$ be the class of cycle type $4^{2g-1}$ and $C_\\alpha$ the class of fixed-point-free involutions $2^{4g-2}$. Then $\\mathcal N_g$ is the number of simultaneous-conjugacy classes of pairs $(\\sigma,\\alpha)\\in C_\\sigma\\times C_\\alpha$ with $\\sigma\\alpha$ an $N$-cycle, and $\\mathcal N_g^{(1)}$ is the number of those classes that additionally satisfy $\\sigma^2\\alpha$ having cycle type $(N/2)^2$ (two cycles of length $N/2$). The paper proves $\\mathcal N_g\\sim 16^g(2g)!/(64\\pi\\sqrt2\\,g^3)$.\n\nConjecture: as $g\\to\\infty$,\n$$\\mathcal N_g^{(1)}\\sim \\frac{16^g(2g)!}{256\\sqrt{2\\pi}\\,g^{7/2}},\\qquad\\text{equivalently}\\qquad \\frac{\\mathcal N_g^{(1)}}{\\mathcal N_g}\\sim \\frac14\\sqrt{\\frac{\\pi}{g}}.$$\n(The two forms are consistent given the proven asymptotic for $\\mathcal N_g$.)",
+   "source_tex": "\\label{conjD}\\textup{(Conjecture~\\ref{conj:single-curve})}\nAs $g \\to \\infty$,\n\\[\n\\mathcal{N}_g^{(1)} \\;\\sim\\; \\frac{16^g\\,(2g)!}{256\\,\\sqrt{2\\pi}\\,g^{7/2}}, \\qquad \\frac{\\mathcal{N}_g^{(1)}}{\\mathcal{N}_g} \\;\\sim\\; \\frac14\\sqrt{\\frac{\\pi}{g}} \\;=\\; \\sqrt{\\frac{\\pi}{16g}}.\n\\]",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2610.09102-02",
+   "label": "conj:decoupling",
+   "attribution": "Petrie independence",
+   "statement": "Setup (reconstructed from the paper's context). Let $g\\ge 2$ and $N=8g-4$ (the number of half-edges of a 4-valent graph with $2g-1$ vertices and $4g-2$ edges). Let $[N]=\\{1,\\dots,N\\}$ and fix a fixed-point-free involution $\\alpha_0\\in S_N$ (the edge matching). Let $C_\\sigma$ be the conjugacy class of permutations of cycle type $(4^{2g-1})$, i.e. products of $2g-1$ disjoint 4-cycles (vertex rotations), and let $\\sigma$ be uniformly random in $C_\\sigma$. Define\n- $\\varphi=\\sigma\\alpha_0$ (the face permutation). The event $\\varphi\\in C_N$ ($\\varphi$ is a single $N$-cycle) means the map has exactly one face, i.e. it is a minimally intersecting filling system on $S_g$ ($V-E+F=2-2g$ with $V=2g-1$, $E=4g-2$, $F=1$).\n- $\\beta=\\sigma^2$, a fixed-point-free involution pairing opposite half-edges at each vertex (\"going straight\"), and $\\tau=\\beta\\alpha_0=\\sigma^2\\alpha_0$ (the Petrie / straight-ahead permutation). Since $\\tau$ is a product of two fixed-point-free involutions, its cycle type is doubled, $\\lambda\\cup\\lambda$ with $\\lambda\\vdash N/2$; the cycles correspond to the curve components of the system. Let $\\mathcal D_N=\\{\\lambda\\cup\\lambda:\\lambda\\vdash N/2\\}$ and $C_\\theta$ the class of cycle type $\\theta$.\n\nPut $p_g=\\Pr[\\varphi\\in C_N]$, $q_g=\\Pr[\\tau\\in C_{(N/2)^2}]$ (single-curve event; the paper proves $q_g\\sim\\sqrt{\\pi/(2N)}$ and $p_g\\sim 2/N$), and $\\rho_U$ = the proportion, among the $(4g-2)!/(2g-1)!$ permutations $\\sigma\\in C_\\sigma$ with $\\sigma^2=\\beta_*$ for a fixed $\\beta_*$ such that $\\beta_*\\alpha_0\\in C_{(N/2)^2}$, of those for which $\\sigma\\alpha_0$ is an $N$-cycle (this is independent of the choice of $\\beta_*$). Let $R_g=\\rho_U/p_g$.\n\nConjecture (Petrie decoupling). As $g\\to\\infty$, for every \"fixed\" doubled cycle type $\\theta\\in\\mathcal D_N$,\n$$\\Pr[\\tau\\in C_\\theta\\mid \\varphi\\in C_N]=\\Pr[\\tau\\in C_\\theta]\\,(1+o(1)).$$\nIn particular (case $\\theta=(N/2)^2$) the paper states this as equivalent to $R_g\\to 1$, i.e. $\\rho_U\\sim p_g\\sim 2/N$, i.e. $N\\rho_U\\to 2$.\n\nAmbiguity: $\\theta$ ranges over $\\mathcal D_N$, which depends on $N$, so \"fixed $\\theta$\" is not literally meaningful; plausible readings are (a) $\\theta=\\mu\\cup\\mu\\cup(\\text{remaining one big part, doubled})$ with the small-part profile $\\mu$ fixed, (b) uniformly in $\\theta$, or (c) only the case $\\theta=(N/2)^2$. The 'Equivalently $R_g\\to1$' clause matches only reading (c); the general statement is stronger. It is also implicit (inferred from the lift count) that $\\sigma$ is uniform on $C_\\sigma$ with $\\alpha_0$ fixed.",
+   "source_tex": "\\label{conj:decoupling}\nAs $g\\to\\infty$ the face condition is asymptotically independent of the Petrie cycle type: for every fixed doubled cycle type $\\theta\\in\\mathcal D_N$,\n\\[\n\\Pr[\\tau\\in C_\\theta \\mid \\varphi\\in C_N] = \\Pr[\\tau\\in C_\\theta]\\,(1+o(1)).\n\\]\nEquivalently $R_g\\to1$, i.e. $\\rho_U \\sim p_g$.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2610.09102-03",
+   "label": "conj:single-curve",
+   "attribution": null,
+   "statement": "Let $S_g$ be the closed oriented surface of genus $g\\ge 2$. A finite collection $\\Gamma$ of closed curves on $S_g$, in minimal position, *fills* if $S_g\\setminus\\Gamma$ is a disjoint union of open disks. Every filling system has at least $2g-1$ double points. Call $\\Gamma$ *minimally intersecting* when it has exactly $2g-1$ double points. By Euler characteristic, the complement is then a single disk. Equivalently, $\\Gamma$ is a 4-valent map on $S_g$ with $2g-1$ vertices, $4g-2$ edges and one face, and its components are the straight-ahead closed walks. Let $\\mathcal N_g$ be the number of mapping-class-group orbits of minimally intersecting filling systems. Let $\\mathcal N_g^{(1)}$ be the number of such orbits in which $\\Gamma$ is a single closed curve. The paper proves $\\mathcal N_g\\sim 16^g(2g)!/(64\\pi\\sqrt2\\,g^3)$. Put $N=8g-4$, the number of half-edges (darts), so $1/N\\sim 1/(8g)$.\n\n**Conjecture.** As $g\\to\\infty$,\n$$\\frac{\\mathcal N_g^{(1)}}{\\mathcal N_g}\\sim\\frac14\\sqrt{\\frac{\\pi}{g}},\\qquad \\mathcal N_g^{(1)}\\sim\\frac{16^g(2g)!}{256\\sqrt{2\\pi}\\,g^{7/2}}.$$\nThe paper also states this as $P_g\\sim q_g\\sim\\sqrt{\\pi/(2N)}$. Here $q_g$ is the probability (with an explicit closed form) that, for a uniform $\\sigma$ in a fixed conjugacy class, $\\sigma^2\\alpha_0$ has cycle type $(N/2)^2$. $P_g$ is the corresponding probability of a single 'Petrie' cycle structure, $\\tau\\in C_{(N/2)^2}$, conditioned on the one-face condition $\\varphi\\in C_N$. The paper shows that this is equivalent to $N\\rho_U\\to2$, where $\\rho_U$ is defined as follows. Fix a fixed-point-free involution $\\beta_*$ of coset type $(n)$. A *lift* of $\\beta_*$ is a permutation $\\sigma$ in the relevant class with $\\sigma^2=\\beta_*$. Then $\\rho_U$ is the proportion of lifts $\\sigma$ for which $\\sigma\\alpha_0$ is an $N$-cycle.\n\nAmbiguities:\n- The excerpt does not fully define $\\alpha_0$, the class $C_\\sigma$, $\\mathcal D_N$ or $P_g$ (it cites Lemma N1-vs-Pg and Theorem gelfand-reduction).\n- It does not say whether orbits are counted with automorphism weights or under the orientation-preserving mapping class group. This should not affect the asymptotics.\n\nThe intrinsic statement is the one about $\\mathcal N_g^{(1)}/\\mathcal N_g$.",
+   "source_tex": "\\label{conj:single-curve}\nAs $g\\to\\infty$,\n\\[\nP_g \\sim q_g \\sim \\sqrt{\\frac{\\pi}{2N}},\n\\qquad\n\\frac{\\mathcal{N}_g^{(1)}}{\\mathcal{N}_g}\\sim\\frac14\\sqrt{\\frac{\\pi}{g}},\n\\qquad\n\\mathcal{N}_g^{(1)} \\sim \\frac{16^g(2g)!}{256\\,\\sqrt{2\\pi}\\,g^{7/2}}.\n\\]",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Geometric Topology"
+}

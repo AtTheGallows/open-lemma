@@ -1,0 +1,28 @@
+{
+ "arxiv": "2609.10987",
+ "version": "v1",
+ "title": "Erdős-Sós for digraphs",
+ "authors": [
+  "Dhruv Mubayi",
+  "Jacques Verstraete"
+ ],
+ "date": "2026-09-10",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "It is shown that every Eulerian digraph on $n$ vertices with more than $(t-1)n$ arcs contains every oriented tree with $t$ edges. The digraphs have no loops or repeated arcs, but opposite arcs are permitted. The bound is sharp for each fixed oriented tree, as witnessed by disjoint unions of complete bidirected graphs. Previously, such tight bounds were not known, even just for directed paths. This can be considered as a directed analog of the recently proved Erdős-Sós conjecture. The result was proved by GPT-6 Astra.",
+ "problems": [
+  {
+   "id": "2609.10987-02",
+   "label": "conj:path",
+   "attribution": null,
+   "statement": "Let $G$ be a finite oriented graph: a digraph with no loops, no repeated arcs and no pair of opposite arcs (no digons). $G$ is called Eulerian if $d^+(v)=d^-(v)$ for every vertex $v$; connectivity is not required (the paper's Eulerian digraphs include disjoint unions). Let $n=|V(G)|$ and $m=|A(G)|$. Let $\\overline d(G)=2m/n$ be the average degree of the underlying undirected simple graph. The paper's remark that a regular tournament on $2q+1$ vertices has $\\overline d = 2q$ confirms this normalization.\n\nConjecture: every Eulerian oriented graph $G$ contains a directed path (no repeated vertices) with at least $\\lceil 2m/n\\rceil$ arcs.\n\nRemarks: The constant 1 is sharp, as shown by regular tournaments. The statement is true when the underlying graph is regular, by Jackson's theorem. For a disconnected $G$, it suffices to look at a component of maximum average degree. The paper proves only about half the conjectured length, roughly $\\overline d(G)\\cdot\\log 2$ in its optimized form. Possible ambiguity: the restatement assumes $\\overline d$ means the underlying average degree $2m/n$, not the average outdegree $m/n$. The surrounding text supports this reading.",
+   "source_tex": "\\label{conj:path}\nEvery Eulerian oriented graph $G$ has a directed path of length at least $\\overline d(G)$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Directed Graphs"
+}

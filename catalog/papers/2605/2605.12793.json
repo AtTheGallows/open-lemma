@@ -1,0 +1,29 @@
+{
+ "arxiv": "2605.12793",
+ "version": "v1",
+ "title": "On groups with D-finite cogrowth series",
+ "authors": [
+  "Mudit Aggarwal",
+  "Murray Elder",
+  "Andrew Rechnitzer"
+ ],
+ "date": "2026-05-12",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "The cogrowth series of a group with respect to a finite generating set is an important combinatorial quantity that seems very difficult to compute exactly, as evidenced by the scarcity of known examples. In this paper, we give a particular infinite family of presentations for which the cogrowth series can be determined as the constant term of an algebraic function, which shows that it is D-finite and, with more work, not algebraic. Our proof exploits the fact that for a particular choice of subgroup, the corresponding Schreier graph has finite tree width, and by considering paths in the cosets and the Schreier graph separately, we are able to construct a system of generating functions which count paths. We find the asymptotics of this system to conclude that the groups have D-finite but non-algebraic cogrowth series. We also apply our method to some additional examples which have some similarities with the infinite family above, and again show they have D-finite but non-algebraic cogrowth series. These examples lend some support to the conjecture that if a group has an algebraic cogrowth series, then it must be virtually-free, and adds to the small collection of known examples of groups having D-finite cogrowth series for at least one finite generating set.",
+ "problems": [
+  {
+   "id": "2605.12793-01",
+   "label": "conj:algIFFvirtfree",
+   "attribution": "Folklore, mentioned in",
+   "statement": "Let $\\Gamma$ be a group with a finite generating set $S$ (presentation $\\langle S\\mid R\\rangle$, $|S|<\\infty$). Let $S^{-1}$ be a formal alphabet in bijection with $S$ via $s\\mapsto s^{-1}$, and let $W\\subseteq (S\\cup S^{-1})^*$ be the set of all words (not necessarily freely reduced) that evaluate to the identity of $\\Gamma$. Let $\\psi_n=|\\{w\\in W: |w|=n\\}|$ and define the cogrowth series $\\Psi_{\\Gamma,S}(z)=\\sum_{n\\ge0}\\psi_n z^n\\in\\mathbb{Z}[[z]]$. A power series is algebraic if it satisfies a nontrivial polynomial equation $P(z,\\Psi)=0$ with $P\\in\\mathbb{Q}[z,y]\\setminus\\{0\\}$. A group is virtually free if it has a free subgroup of finite index (finite groups count as virtually free).\n\nConjecture (folklore): $\\Psi_{\\Gamma,S}(z)$ is algebraic if and only if $\\Gamma$ is virtually free.\n\nThe direction \"virtually free $\\Rightarrow$ algebraic for every finite $S$\" is known (Muller–Schupp/Dunwoody: $W$ is an unambiguous context-free language; Chomsky–Schützenberger). The open direction is \"algebraic $\\Rightarrow$ virtually free\". Ambiguity: the source does not specify whether the hypothesis is algebraicity for one finite generating set $S$ or for all of them; the strongest (and usual) reading is: if $\\Psi_{\\Gamma,S}$ is algebraic for some finite generating set $S$, then $\\Gamma$ is virtually free.",
+   "source_tex": "{bishopDiagonal}}, {\\cite[page 1]{bodart24}}]\n\\label{conj:algIFFvirtfree}\nThe cogrowth series for a group with presentation $\\langle S\\mid R\\rangle $, $|S|$ finite, is algebraic if and only if the group is virtually-free.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Enumerative Combinatorics"
+}

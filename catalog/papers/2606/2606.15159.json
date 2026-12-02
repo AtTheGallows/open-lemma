@@ -1,0 +1,27 @@
+{
+ "arxiv": "2606.15159",
+ "version": "v2",
+ "title": "Every natural number is a sum of distinct semiprime unit fractions",
+ "authors": [
+  "Shisheng Li"
+ ],
+ "date": "2026-06-13",
+ "category": "math.NT",
+ "area": "Number Theory",
+ "abstract": "We prove that every natural number is a finite sum of distinct unit fractions whose denominators are semiprimes (products of two distinct primes). This is the $ω=2$ integer case of a problem of Erdős and Graham, stated only as a conjecture by Butler, Erdős and Graham (Integers 15 (2015), A51), who proved the $ω=3$ analogue. Counterintuitively the problem hardens as $ω$ decreases -- the induction's feed thins -- so $ω=2$ is the hard case; our proof adapts the Butler-Erdős-Graham induction to this thin-feed regime, where the entire content of the induction step reduces to an explicit onset inequality $Y_0(N)\\le\\min\\{β(N),β'(N)\\}$, proved for all $N\\ge10$ by Olson's addition theorem and elementary Chebyshev bounds above a finite, machine-checked base range. The same engine extends to the rationals: for every squarefree $b$, every $a/b$ above an explicit threshold $\\min\\{B_{N_b}/6,\\,1/5\\}$ is $ω=2$ representable, unconditionally. As an application we give the first complete proof of the rational $ω=3$ statement -- every $a/b$ with squarefree $b$ is a sum of distinct sphenic unit fractions -- that Butler, Erdős and Graham conjectured but left unpublished; a descent settles every $ω\\ge3$. What remains open is the $ω=2$ regime below this threshold, which we reduce to a single explicit conjecture -- that the gap-free floor of a semiprime subset-sum set tends to zero. This work is a human-AI collaboration: AI tools (notably Anthropic's Claude, used through Claude Code) contributed substantially to the Lean formalisation, the experiments, and the writing; correspondingly, every result is machine-checked in Lean 4 / Mathlib (no sorry; two cited classical axioms, plus the native_decide compiler-trust base for the finite computations), so its correctness is independent of the tools used.",
+ "problems": [
+  {
+   "id": "2606.15159-01",
+   "label": "conj:star",
+   "attribution": null,
+   "statement": "Let $p_1<p_2<\\dots$ be the primes and let $P_N=p_1p_2\\cdots p_N$ (primorial). Define the multiset of \"semiprime atoms\"\n$$D_2(N)=\\Big\\{\\tfrac{P_N}{p_ip_j}:1\\le i<j\\le N\\Big\\}\\subset\\mathbb Z_{>0}$$\n(these are $P_N$ times the unit fractions $1/(p_ip_j)$, whose denominators are semiprimes, i.e. products of two distinct primes, dividing $P_N$). Let $L^2(N)$ be the set of all subset sums of $D_2(N)$ (each atom used at most once, empty sum $=0$), and let $\\sigma^2(N)=\\sum_{i<j\\le N}P_N/(p_ip_j)$ be the total sum, so $\\sigma^2(N)=B_NP_N$ with $B_N=\\sum_{i<j\\le N}\\frac1{p_ip_j}\\to\\infty$. Define the gap-free floor\n$$\\gamma_N=\\inf\\Big\\{\\gamma\\ge 0:\\ [\\gamma P_N,\\ \\sigma^2(N)-\\gamma P_N]\\cap\\mathbb Z\\subseteq L^2(N)\\Big\\}.$$\nConjecture (GFF): $\\gamma_N\\to0$ as $N\\to\\infty$. Equivalently: for every $\\varepsilon>0$ there is $N_0$ such that for all $N\\ge N_0$, every integer $m$ with $\\varepsilon P_N\\le m\\le \\sigma^2(N)-\\varepsilon P_N$ is a sum of distinct elements of $D_2(N)$.\n\nCaveat: the excerpt does not restate the definitions of $P_N$, $D_2(N)$, $L^2(N)$, $\\sigma^2(N)$; the above is reconstructed from the paper's context (ω=2, squarefree $b\\mid P_N$, normalisation by $P_N$, $B_N=\\sigma^2(N)/P_N$) and should be checked against the paper's earlier sections (e.g. whether $P_N$ is the product of the first $N$ primes or starts elsewhere). Also note the infimum is over a set that is upward-closed in $\\gamma$ (up to $\\gamma\\le B_N/2$), and $\\gamma_N\\ge$ (smallest atom)$/P_N=1/(p_{N-1}p_N)$ trivially.",
+   "source_tex": "\\label{conj:star}\n$\\gamma_N\\to0$ as $N\\to\\infty$.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Additive & Combinatorial Number Theory"
+}

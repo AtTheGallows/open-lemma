@@ -1,0 +1,28 @@
+{
+ "arxiv": "2605.12215",
+ "version": "v1",
+ "title": "A Tighter Upper Bound for the Number of Distinct Squares in Circular Words",
+ "authors": [
+  "Shuo Li",
+  "Yuan Song"
+ ],
+ "date": "2026-05-12",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "A \\emph{square} is a word of the form $uu$, where $u$ is a nonempty finite word. Given a finite word $w$ of length $n$, let $[w]$ denote the corresponding \\emph{circular word}, i.e., the set of all cyclic rotations of $w$. We study the number of distinct square factors of the elements of $[w]$. Amit and Gawrychowski first showed that this number is upper bounded by $3.14n$. In a recent article, Charalampopoulos et al. improved this upper bound to $1.8n$ and conjectured that the sharp upper bound is $1.5n$. In this note, we improve this upper bound to $\\frac{5}{3}n$.",
+ "problems": [
+  {
+   "id": "2605.12215-01",
+   "label": "conj:sw",
+   "attribution": null,
+   "statement": "Let $A$ be an alphabet and $w\\in A^*$ a finite word of length $|w|=n$. Let $\\mathrm{Alph}(w)$ be the set of letters occurring in $w$. A square is a word $uu$; let $S(w)$ be the number of distinct square factors of $w$, where the convention (forced by the remark that a word with $|w|$ distinct letters has $S(w)=1$) is that the empty word $\\varepsilon=\\varepsilon\\varepsilon$ counts as a square. Conjecture: for every finite word $w$, $S(w)\\le |w|-|\\mathrm{Alph}(w)|+1$. Equivalently, the number of distinct nonempty squares in $w$ is at most $n-d$ with $d=|\\mathrm{Alph}(w)|$ (Deza–Franek–Jiang).\n\nNotes on the source: (i) the excerpt writes $w\\in A^\\infty$, but $|w|$ must be finite, so finite words are meant. (ii) The surrounding text (the identity for square factors, Brlek–Reutenauer, the bound $\\lfloor 11/6\\rfloor|w|$) does not match the stated paper (Li–Song, on circular words, bound $\\frac53 n$). It looks like an extraction mix-up, probably from an earlier Brlek–Li paper. The circular-word conjecture in the abstract (sharp bound $1.5n$) is a different statement.",
+   "source_tex": "\\label{conj:sw}\n For every word $w \\in A^\\infty$, one has $S(w) \\leq |w| - |\\Alphabet(w)| + 1$.",
+   "self_contained": false,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Permutations & Patterns"
+}

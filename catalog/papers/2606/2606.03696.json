@@ -1,0 +1,29 @@
+{
+ "arxiv": "2606.03696",
+ "version": "v1",
+ "title": "Longest cycles and Dirac-type results in highly connected graphs",
+ "authors": [
+  "Jie Ma",
+  "Bo Ning",
+  "Ziyuan Zhao"
+ ],
+ "date": "2026-06-02",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "A classical theorem of Nash-Williams states that if $G$ is a $2$-connected graph on $n$ vertices with minimum degree at least $(n+2)/3$, then for every longest cycle $C$ of $G$, the graph $G-V(C)$ is edgeless. Motivated by a higher-connectivity analogue, Bondy conjectured in 1980 that if $G$ is a $k$-connected graph on $n$ vertices with minimum degree at least $(n+k(k-1))/(k+1)$, then for every longest cycle $C$ of $G$, every path in $G-V(C)$ has at most $k-1$ vertices. This conjecture is known for $k\\le 3$ and remains open for all $k\\ge 4$. In this paper, we prove Bondy's conjecture for all sufficiently large graphs. The key ingredient is a new Dirac-type theorem that gives a lower bound on the length of a longest cycle in a $k$-connected graph, which also yields a partial solution to a conjecture of Jung from 1990. Along the way, we develop several new tools, including a DFS lemma and an average-degree analogue of the Bondy--Jackson theorem. We conclude with a discussion of related problems and a counterexample to a conjecture of Voss from 1991.",
+ "problems": [
+  {
+   "id": "2606.03696-01",
+   "label": "conj:bondy",
+   "attribution": "Bondy",
+   "statement": "All graphs are finite and simple. Let $k\\ge 1$ be an integer and let $G$ be a $k$-connected graph on $n$ vertices (i.e. $n\\ge k+1$ and $G-S$ is connected for every $S\\subseteq V(G)$ with $|S|<k$). Suppose that the minimum degree satisfies\n$$\\delta(G)\\ge \\frac{n+k(k-1)}{k+1}.$$\nThen for every longest cycle $C$ of $G$, every path in $G-V(C)$ has at most $k-1$ vertices (equivalently, $G-V(C)$ contains no path on $k$ vertices).\n\nRemarks: $k=1$ is Dirac's theorem and $k=2$ is Nash-Williams' theorem. The case $k=3$ is known. The statement is open for every $k\\ge 4$. Bondy's original 1980 formulation was a more general Ore-type (degree-sum) statement; this is the minimum-degree specialization used in the paper. The bound is sharp: take $k+1$ disjoint copies of $K_t$ ($t\\ge k$) and join every vertex of an additional $K_k$ to all their vertices; this graph has $\\delta=(n+k(k-1)-1)/(k+1)$. The paper (Ma–Ning–Zhao, 2026) proves the conjecture for all $n\\ge n_0(k)$, so what remains open is the case of small $n$ relative to $k$.",
+   "source_tex": "\\label{conj:bondy}\nLet $k\\geq 1$ be an integer, and let $G$ be a $k$-connected graph on $n$ vertices. If\n$\\delta(G)\\ge \\frac{n+k(k-1)}{k+1},$\nthen for every longest cycle $C$ of $G$, every path in $G-V(C)$ has at most $k-1$ vertices.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Structural Graph Theory"
+}

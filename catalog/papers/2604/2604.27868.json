@@ -1,0 +1,52 @@
+{
+ "arxiv": "2604.27868",
+ "version": "v1",
+ "title": "Irreducible Ferrers diagrams in the Etzion-Silberstein conjecture",
+ "authors": [
+  "Hugo Beeloo-Sauerbier Couvée",
+  "Alessandro Neri"
+ ],
+ "date": "2026-04-30",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "The Etzion-Silberstein conjecture asserts that, for any finite field $\\mathbb F$, Ferrers diagram $\\mathcal D$, and integer $d$, there exists a linear matrix code supported on $\\mathcal D$ with minimum rank distance $d$ that attains a natural upper bound on its dimension. Codes achieving this bound are called maximum Ferrers diagram (MFD) codes. While the conjecture has been established for several classes of diagrams (including rectangular, monotone, and MDS-constructible cases), it remains open in general. In this paper, we study the reducibility of Ferrers diagrams. For a fixed distance $d$, a diagram $\\mathcal D$ is said to reduce to $\\mathcal D'$ if an MFD code for $(\\mathcal D,d)$ can be obtained from one for $(\\mathcal D',d)$ via shortening or inclusion. Diagrams that are not reducible are called irreducible. We show that the conjecture holds for all diagrams if and only if it holds for irreducible ones, thereby reducing the problem to this fundamental class. Our main result provides a complete characterization of irreducible diagrams: for each $d$, they correspond exactly to the integer points of a polytope $\\mathfrak{P}_d \\subset \\mathbb{R}^{2d-3}$. We prove that these polytopes are integral, enabling the use of Ehrhart-theoretic tools to study their structure. Finally, we formulate a new conjecture on puncturing and inclusion of maximum rank distance codes, and show that it arises as a special case of the Etzion-Silberstein conjecture.",
+ "problems": [
+  {
+   "id": "2604.27868-01",
+   "label": "con: ES conjecture",
+   "attribution": "Etzion-Silberstein Conjecture",
+   "statement": "Let $m,n\\ge 1$. A \\emph{Ferrers diagram} $\\mathcal D\\subseteq [m]\\times[n]$ is a set of cells (dots) such that the dots are right-aligned, the number of dots in each row is at most the number in the row above, the first (top) row has $n$ dots and the rightmost column has $m$ dots. Equivalently: if $(i,j)\\in\\mathcal D$ then $(i',j')\\in\\mathcal D$ for all $i'\\le i$, $j'\\ge j$. Let $\\mathbb F$ be a finite field. A $[\\mathcal D,k,d]_{\\mathbb F}$ code is a $k$-dimensional $\\mathbb F$-linear subspace $\\mathcal C\\subseteq\\mathbb F^{m\\times n}$ such that every $M\\in\\mathcal C$ is supported on $\\mathcal D$ ($M_{ij}=0$ for $(i,j)\\notin\\mathcal D$), and $\\operatorname{rk}(M)\\ge d$ for every nonzero $M\\in\\mathcal C$ (minimum rank distance $d$). For $0\\le i\\le d-1$, let $\\nu_i(\\mathcal D,d)$ be the number of dots of $\\mathcal D$ lying neither in the top $i$ rows nor in the rightmost $d-1-i$ columns, and $\\nu_{\\min}(\\mathcal D,d)=\\min_{0\\le i\\le d-1}\\nu_i(\\mathcal D,d)$. (Etzion–Silberstein) every $[\\mathcal D,k,d]_{\\mathbb F}$ code satisfies $k\\le\\nu_{\\min}(\\mathcal D,d)$.\n\nConjecture (Etzion–Silberstein, 2009). For every Ferrers diagram $\\mathcal D$, every positive integer $d$ and every finite field $\\mathbb F$, there exists a $[\\mathcal D,\\nu_{\\min}(\\mathcal D,d),d]_{\\mathbb F}$ code (a maximum Ferrers diagram, MFD, code). (For $d>\\min(m,n)$ the bound is $0$ and the statement is trivial; the convention for $\\nu_i$ follows the standard Etzion–Silberstein definition.)",
+   "source_tex": "{etzion2009error}}]\\label{con: ES conjecture}\n    For every Ferrers diagram $\\mD$, every positive integer $d$ and every finite field $\\F$, there exists a $[\\mD,\\nu_{\\min}(\\mD,d),d]_{\\F}$ MFD code.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2604.27868-02",
+   "label": "conj: product triangles",
+   "attribution": null,
+   "statement": "Context: For a finite field $\\mathbb F$, a Ferrers diagram $\\mathcal D$ and an integer $d$, a maximum Ferrers diagram (MFD) code is a linear rank-metric code supported on $\\mathcal D$ with minimum rank distance $d$ that attains the Etzion–Silberstein dimension bound. For fixed $d$, a pair $(\\mathcal D,d)$ reduces to $(\\mathcal D',d)$ if an MFD code for $(\\mathcal D,d)$ can be obtained from one for $(\\mathcal D',d)$ by shortening or inclusion; non-reducible diagrams are called irreducible. The main theorem of Beeloo-Sauerbier Couvée–Neri states that, for each $d\\ge 3$, irreducible diagrams for distance $d$ correspond exactly to the integer points of a polytope $\\mathfrak P_d\\subset\\mathbb R^{2d-3}$. This polytope is defined by an explicit system of linear inequalities (equation (eq:lpoly_d) in the paper), and it is proved to be integral, with $\\dim\\mathfrak P_d = 2d-4$.\n\nConjecture: For every $d\\ge 3$, $\\mathfrak P_d$ is combinatorially equivalent to $\\Delta_2^{\\,d-2}$, the Cartesian product of $d-2$ triangles. In other words, the face lattice of $\\mathfrak P_d$ is isomorphic to the face lattice of $\\Delta_2^{d-2}$. In particular, its $f$-vector is the coefficient vector of $(3+3x+x^2)^{d-2}$.\n\nKnown evidence: the paper verifies the conjecture by computer for $d\\le 7$, with $f$-vectors (3,3,1), (9,18,15,6,1), (27,81,108,81,36,9,1), and so on.\n\nWARNING (not self-contained): the defining inequality system (eq:lpoly_d) of $\\mathfrak P_d$ is not reproduced in the given excerpt. The precise statement therefore depends on the paper, and the excerpt alone does not determine it.",
+   "source_tex": "\\label{conj: product triangles}\nFor all $d \\geq 3$, the polytope $\\poly_d$ is combinatorially equivalent to the Cartesian product of $d-2$ triangles.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2604.27868-03",
+   "label": "conj:punct_ext_MRD",
+   "attribution": null,
+   "statement": "Let $\\mathbb F=\\mathbb F_q$ be a finite field. For $a\\ge b$, an $[a\\times b,K,d]_{\\mathbb F}$ code is an $\\mathbb F$-linear subspace $\\mathcal C\\subseteq\\mathbb F^{a\\times b}$ of dimension $K$ whose nonzero elements all have rank $\\ge d$, and some nonzero element has rank exactly $d$. By the Singleton-like bound $K\\le a(b-d+1)$. The code is MRD if equality holds. Puncturing on one row means deleting a fixed row, say row $i$, from every matrix. This is the linear map $\\pi_i:\\mathbb F^{n\\times(n-1)}\\to\\mathbb F^{(n-1)\\times(n-1)}$.\n\nConjecture: let $n,d$ be integers with $1<d<n$ and let $\\mathbb F$ be any finite field. Then there exists an $[n\\times(n-1),\\,n(n-d),\\,d]_{\\mathbb F}$ MRD code $\\mathcal C$ and a row index $i$ with the following property: $\\pi_i(\\mathcal C)$ is contained in some $[(n-1)\\times(n-1),\\,(n-1)(n-d+1),\\,d-1]_{\\mathbb F}$ MRD code. Note that $\\pi_i(\\mathcal C)$ has dimension $n(n-d)$ and minimum distance exactly $d-1$, so we need to extend it by a $(d-1)$-dimensional subspace and keep minimum rank distance $d-1$.\n\nThe paper proves that this is equivalent to a special case of the Etzion–Silberstein conjecture. That case is the existence of MFD codes for the Ferrers diagram $\\mathcal E_{n-1,d,1}$ with distance $d$ and dimension $\\nu_{\\min}(\\mathcal E_{n-1,d,1},d)$. For $d=2$ the statement is trivial, because the target is the whole space $\\mathbb F^{(n-1)\\times(n-1)}$. The first nontrivial case is $n=4$, $d=3$.",
+   "source_tex": "\\label{conj:punct_ext_MRD}\n    Let $n,d \\in \\N$ with $1<d<n$, and let $\\F$ be a finite field. There exists an\n    $[n\\times (n-1),n(n-d),d]_\\F$ MRD code $\\C$ such that its puncturing on one row  is contained in an $[(n-1)\\times (n-1),(n-1)(n-d+1),d-1]_\\F$ MRD code.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Designs & Codes"
+}

@@ -1,0 +1,53 @@
+{
+ "arxiv": "2608.11578",
+ "version": "v1",
+ "title": "Sparse spanning $k$-strong oriented subdigraphs in split digraphs",
+ "authors": [
+  "Jia Zhou",
+  "Jørgen Bang-Jensen",
+  "Jin Yan"
+ ],
+ "date": "2026-08-12",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "Jackson and Thomassen conjectured that every $2k$-strong digraph admits a spanning $k$-strong oriented subdigraph [Ann. N. Y. Acad. Sci. 555 (1989) 402-412]. The conjecture holds for $k=1$ but other than some partial results that have been obtained for general $k$ in some special families of digraphs, including symmetric digraphs, the conjecture remains wide open in general. Even the existence of an integer $K$ such that every $K$-strong digraph has a 2-strong spanning oriented subdigraph is open. As a natural optimization counterpart, the minimum spanning $k$-strong subdigraph (MSSS$_k$) problem, is to find the minimum number of arcs in a spanning $k$-strong subdigraph of a $k$-strong digraph. This problem is NP-hard already for $k=1$ as it generalizes the hamiltonian cycle problem. In this paper, we address both problems simultaneously for the class of split digraphs, by constructing sparse spanning $k$-strong oriented subdigraphs. Specifically, we prove that every $k$-strong split digraph $D = (V_1, V_2; A)$ with minimum semi-degree {$δ^0(D)\\geq 26k+15$} contains a spanning $k$-strong oriented subdigraph with no more than $kn+k|V_1|+98k^2+38k+3$ arcs, where $kn + k|V_1|$ is tight and the $k^{2}$ term is tight up to a constant factor. For the class of $k$-strong tournaments with minimum semi-degree at least $26k+15$ our results improve the bound obtained by Kang in [Combin. Probab. Comput., 27:892-907, 2018].",
+ "problems": [
+  {
+   "id": "2608.11578-01",
+   "label": "conj1",
+   "attribution": null,
+   "statement": "Digraphs are finite, without loops or parallel arcs, but 2-cycles (pairs of opposite arcs $uv, vu$) are allowed. For an integer $k\\ge 1$, a digraph $D$ is \\emph{$k$-strong} (strongly $k$-connected) if $|V(D)|\\ge k+1$ and for every set $S\\subseteq V(D)$ with $|S|\\le k-1$, the digraph $D-S$ is strongly connected. An \\emph{oriented} digraph is one with no 2-cycles. A \\emph{spanning oriented subdigraph} of $D$ is a subdigraph $D'=(V(D),A')$ with $A'\\subseteq A(D)$ that contains no 2-cycle (equivalently, a subdigraph of an orientation of $D$, where an orientation deletes exactly one arc from each 2-cycle).\n\nConjecture (Jackson–Thomassen, 1989). For every integer $k\\ge 1$, every $2k$-strong digraph $D$ contains a spanning $k$-strong oriented subdigraph.\n\nRemarks: the case $k=1$ is true (Boesch–Tindell). The bound $2k$ would be best possible: the complete digraph $\\overleftrightarrow{K}_{2k}$ is $(2k-1)$-strong but has no spanning $k$-strong oriented subdigraph. Open already for $k=2$; it is not even known whether there is some finite $K$ such that every $K$-strong digraph has a spanning 2-strong oriented subdigraph.",
+   "source_tex": "\\label{conj1}\n\\emph{(Jackson and Thomassen \\cite{thomassen1989})} Every $2k$-strong digraph contains a spanning $k$-strong oriented subdigraph.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2608.11578-02",
+   "label": "conj2",
+   "attribution": null,
+   "statement": "Digraphs are finite, without loops or parallel arcs (2-cycles $xy, yx$ are allowed). A digraph $D$ on $n$ vertices is $k$-strong if $n\\ge k+1$ and $D-X$ is strongly connected for every $X\\subseteq V(D)$ with $|X|\\le k-1$. For a vertex $v$, let $d(v)=d^+(v)+d^-(v)$ be the number of out-neighbours plus the number of in-neighbours, and $\\delta(D)=\\min_v d(v)$ (so $\\delta(D)\\le 2(n-1)$). A spanning subdigraph has the same vertex set as $D$ and a subset of its arcs.\n\nConjecture (Kang, CPC 2018): There is an absolute constant $C>0$ such that for all integers $k,l,n\\ge 1$, every $k$-strong digraph $D$ of order $n$ with $\\delta(D)\\ge n-l$ contains a spanning $k$-strong subdigraph with at most $kn+kl+Ck^2$ arcs.\n\nRemarks: $C$ must be independent of $k,l,n$. The definition of $\\delta(D)$ is taken from the paper (sum of in- and out-degree); since $d(v)$ can reach $2(n-1)$, the hypothesis $\\delta(D)\\ge n-l$ is a fairly weak density condition when $l$ is small relative to $n$, but the statement is as given. The case of $k$-strong tournaments ($l=1$ up to constants) is known (Kang: $kn+800k^2$).",
+   "source_tex": "\\label{conj2} \\emph{\\cite{kang2018}} There is a constant $C > 0$ such that for integers $k, l, n \\ge 1$, every $k$-strong digraph $D$ of order $n$ with $\\delta(D) \\ge n-l$ contains a spanning $k$-strong subdigraph with at most $kn + kl + Ck^2$ arcs.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2608.11578-03",
+   "label": null,
+   "attribution": null,
+   "statement": "Conventions: a digraph $D=(V,A)$ is finite, without loops or parallel arcs. $D$ is \\emph{$k$-strong} if $|V|\\ge k+1$ and $D-X$ is strongly connected for every $X\\subseteq V$ with $|X|\\le k-1$. $D$ is \\emph{symmetric} if $uv\\in A \\iff vu\\in A$; a symmetric digraph is the same as a simple undirected graph $G$ with each edge replaced by a 2-cycle, and $D$ is $2k$-strong iff $G$ is $2k$-(vertex-)connected. $\\delta^0(D)=\\min_v\\min(d^+(v),d^-(v))$ is the minimum semi-degree (for symmetric $D$ this equals the minimum degree $\\delta(G)$). An \\emph{oriented graph} is a digraph with no 2-cycles. A spanning subdigraph contains all vertices of $D$.\n\nQuestion (posed as open problem): Does there exist a function $z:\\mathbb{N}\\to\\mathbb{N}$ such that for every $k\\ge 1$, every $2k$-strong symmetric digraph $D$ with $\\delta^0(D)\\ge z(k)$ contains a spanning $k$-strong oriented subdigraph?\n\nEquivalent form: Is there $z(k)$ such that every $2k$-connected simple graph $G$ with $\\delta(G)\\ge z(k)$ has a $k$-strong orientation? (Equivalent because any orientation of the remaining edges preserves $k$-strong connectivity.) Known: true for $k=1$ (Robbins) and $k=2$ (Thomassen: weakly 4-connected graphs have 2-strong orientations); every $320k^2$-connected graph has a $k$-strong orientation (Garamvölgyi et al.). The unrestricted version ($z\\equiv 0$) is the symmetric case of the Jackson–Thomassen conjecture. Open for $k\\ge 3$.",
+   "source_tex": "There exists a function $z(k)$ such that every $2k$-strong symmetric digraph $D$ with $\\delta^0(D)\\geq z(k)$ has a spanning $k$-strong oriented graph?",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Directed Graphs"
+}

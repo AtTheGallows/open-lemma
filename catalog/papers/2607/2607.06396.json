@@ -1,0 +1,64 @@
+{
+ "arxiv": "2607.06396",
+ "version": "v1",
+ "title": "Some new results on Sylvester colorings of cubic graphs",
+ "authors": [
+  "Luca Ferrarini",
+  "Vahan Mkrtchyan"
+ ],
+ "date": "2026-07-07",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "If $G$ and $H$ are two cubic multi-graphs, then an $H$-coloring of $G$ is a mapping $f: E(G)\\rightarrow E(H)$, such that for every $v\\in V(G)$ there is a vertex $x\\in V(H)$, such that $f(\\partial_G(v))=\\partial_H(x)$. If $G$ admits an $H$-coloring then it is common to write $H\\prec G$. The Petersen coloring conjecture predicts that for any bridgeless cubic graph $G$ one has $P_{10}\\prec G$. Here $P_{10}$ is the Petersen graph. Let $f: E(G)\\rightarrow E(H)$ be any mapping. Define: $V(f)=\\{v\\in V(G):\\exists x\\in V(H), f(\\partial_G(v))=\\partial_H(x)\\}$. Let $S_{10}$ be the smallest cubic multi-graph that has no perfect matching. It has ten vertices. Define $S_{12}$ as the cubic graph that is obtained from $S_{10}$, by replacing its unique vertex $z$ adjacent to three bridges with a triangle. In this paper we show that (1) for every cubic multi-graph $G$ with a perfect matching, there is a mapping $f:E(G)\\rightarrow E(S_{12})$, such that $|V(f)|\\geq \\frac{4}{5}\\cdot |V(G)|$, and (2) for every cubic multi-graph $G$, there is a mapping $f:E(G)\\rightarrow E(S_{10})$, such that $|V(f)|\\geq \\frac{5}{6}\\cdot |V(G)|$. Our second result improves the $\\frac{4}{5}$-bound by Hakobyan and the second author from 2018.",
+ "problems": [
+  {
+   "id": "2607.06396-01",
+   "label": "P10Conjecture",
+   "attribution": null,
+   "statement": "Let $G$ and $H$ be cubic graphs (loops are not allowed; whether parallel edges are allowed in $G$ does not affect the conjecture's difficulty, and the source states it for bridgeless cubic graphs). For a vertex $v$, $\\partial_G(v)$ denotes the set of edges of $G$ incident to $v$. An $H$-coloring of $G$ is a map $f:E(G)\\to E(H)$ such that for every $v\\in V(G)$ there is a vertex $y\\in V(H)$ with $f(\\partial_G(v))=\\partial_H(y)$. In particular, the three edges at $v$ go to three distinct edges forming the full star of some vertex of $H$. We write $H\\prec G$ if such an $f$ exists. Let $P_{10}$ denote the Petersen graph.\n\nConjecture (Jaeger's Petersen coloring conjecture): For every bridgeless cubic graph $G$, $P_{10}\\prec G$. Equivalently, the edges of $G$ can be colored with the edges of the Petersen graph so that adjacent edges of $G$ receive edges of $P_{10}$ that share a vertex, and the three edges at each vertex of $G$ receive the three edges of some star of $P_{10}$.",
+   "source_tex": "\\label{P10Conjecture} ($P_{10}$-conjecture) Let $G$ be a bridgeless cubic graph. Then $P_{10}\\prec G$.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2607.06396-02",
+   "label": "conj:BFConjecture",
+   "attribution": null,
+   "statement": "Berge–Fulkerson conjecture (Fulkerson 1971; Seymour 1979). Let $G$ be a bridgeless cubic graph: a finite, 3-regular graph with no edge whose removal increases the number of connected components. Then $G$ contains six perfect matchings $F_1,\\dots,F_6$, not necessarily distinct, such that every edge of $G$ belongs to exactly two of them. Equivalently, the multigraph $2G$, obtained by doubling every edge, is 6-edge-colourable.\n\nConvention: in the literature the statement is usually made for loopless cubic multigraphs, since a bridgeless cubic graph has no loops. The source says \"graph\" and does not settle whether parallel edges are allowed. This choice does not change the substance of the problem. A related fact: the weaker Berge conjecture says every bridgeless cubic graph has at most 5 perfect matchings that together cover $E(G)$. Mazzuoccolo (2011) showed that this weaker conjecture is equivalent to Berge–Fulkerson.",
+   "source_tex": "\\label{conj:BFConjecture} (Berge-Fulkerson, 1972 \\cite{Fulkerson,Seymour79}) Any bridgeless\ncubic graph $G$ contains six (not necessarily distinct) perfect matchings\n$F_1, \\ldots , F_6$ such that any edge of $G$ belongs to exactly two of them.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2607.06396-03",
+   "label": "conj:5CDC",
+   "attribution": null,
+   "statement": "Let $G$ be a finite bridgeless graph (loops and parallel edges allowed; $G$ need not be cubic or connected). An \\emph{even subgraph} of $G$ is a subgraph $C\\subseteq G$ (identified with its edge set, possibly empty) in which every vertex has even degree; equivalently, its edge set is an edge-disjoint union of cycles. A \\emph{bridge} is an edge whose removal increases the number of connected components.\n\nConjecture ((5,2)-even-subgraph-cover / 5-cycle double cover conjecture; Celmins 1984, Preissmann 1981): Every bridgeless graph $G$ has five even subgraphs $C_1,\\dots,C_5$ (not necessarily distinct, possibly empty) such that every edge of $G$ belongs to exactly two of them.\n\nRemarks: it is standard that a minimal counterexample would be a cyclically 4-edge-connected cubic graph of girth at least 5 and with chromatic index 4 (a snark), so it is enough to consider snarks. The paper only cites the conjecture as a consequence of Jaeger's Petersen coloring conjecture; it neither proves nor studies it directly.",
+   "source_tex": "\\label{conj:5CDC}\n((5, 2)-even-subgraph-cover conjecture, \\cite{Celmins1984,Preiss1981}) Any bridgeless\ngraph $G$ (not necessarily cubic) contains five even subgraphs such that any\nedge of $G$ belongs to exactly\ntwo of them.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2607.06396-04",
+   "label": "conj:7over5",
+   "attribution": null,
+   "statement": "Let $G=(V,E)$ be a finite bridgeless graph (loops/multiple edges allowed; not necessarily cubic). A \\emph{cycle cover} of $G$ is a finite list $C_1,\\dots,C_k$ of cycles (circuits, i.e. connected 2-regular subgraphs; in the standard formulation even subgraphs may be used equivalently, since each even subgraph decomposes into circuits with the same total length) such that every edge of $E$ lies in at least one $C_i$. Its length is $\\sum_i |E(C_i)|$. Conjecture (Alon–Tarsi 1985; Jaeger–Tarsi): every bridgeless graph $G$ has a cycle cover of total length at most $\\frac{7}{5}|E(G)|$. (The constant $7/5$ is attained by the Petersen graph. The best known general bound is $\\frac{5}{3}|E|$, by Alon–Tarsi and Bermond–Jackson–Jaeger.)",
+   "source_tex": "\\label{conj:7over5} (\\cite{AlonTarsi1985,JT1992,CQZhangBook1,CQZhangBook2}) Any bridgeless\ngraph $G$ (not necessarily cubic) contains a list of cycles, such that every edge of $G$ lies on at least one of them and the sum of the lengths of these cycles is at most $\\frac{7}{5}\\cdot |E|$.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Graph Colouring"
+}

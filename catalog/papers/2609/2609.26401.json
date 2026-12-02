@@ -1,0 +1,30 @@
+{
+ "arxiv": "2609.26401",
+ "version": "v1",
+ "title": "Minimising the harmonic sum of cycle lengths",
+ "authors": [
+  "Richard Montgomery",
+  "Aleksa Milojević",
+  "Alexey Pokrovskiy",
+  "Benny Sudakov"
+ ],
+ "date": "2026-09-22",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "A central theme in extremal graph theory is to understand the relationship between the density of a graph and the richness of its cycle length spectrum, which is the set of distinct cycle lengths occurring in the graph. In 1966, Erdős and Hajnal suggested studying $s(G):=\\sum_{\\ell\\in{C}(G)}1/\\ell$ as a measure of the richness of the cycle length spectrum ${C}(G)$ of a graph $G$. Through a series of increasingly strong conjectures, Erdős suggested that the complete bipartite graphs minimise $s(G)$ among all graphs $G$ with the same average degree. The sharpest such conjecture, from 1981, states that the graph $K_{k, n-k}$ minimises $s(G)$ among all $n$-vertex graphs with at least $k(n-k)$ edges (where $k\\leq n/2$). We prove this conjecture for all sufficiently large $k$, by showing the stronger statement that any $n$-vertex graph $G$ with $e(G)>(k-1)(n-k+1)$ and $n\\geq 2k$ satisfies $s(G)\\geq\\sum_{\\ell=2}^{k}1/(2\\ell)$. Moreover, we show that the complete bipartite graph $K_{k,n-k}$ is the unique graph with at least $k(n-k)$ edges that achieves equality here.",
+ "problems": [
+  {
+   "id": "2609.26401-01",
+   "label": "conj:main",
+   "attribution": "Erdős",
+   "statement": "Let $G$ be a finite simple graph (no loops or multiple edges, not necessarily connected). Let $\\mathcal C(G)\\subseteq\\{3,4,\\dots\\}$ be the set of lengths $\\ell$ such that $G$ contains a cycle of length $\\ell$, and let $s(G)=\\sum_{\\ell\\in\\mathcal C(G)}1/\\ell$ (this is $0$ if $G$ is a forest).\n\nConjecture (Erdős 1981). Let $k,n\\in\\mathbb N$ with $1\\le k\\le n/2$. Every $n$-vertex graph $G$ with $e(G)\\ge k(n-k)$ satisfies\n$$s(G)\\ \\ge\\ \\sum_{\\ell=2}^{k}\\frac{1}{2\\ell}\\;=\\;s(K_{k,n-k}),$$\ni.e. $K_{k,n-k}$ minimises $s$ among $n$-vertex graphs with at least $k(n-k)$ edges.\n\nStatus in the source: the paper (Montgomery–Milojević–Pokrovskiy–Sudakov, 2026) proves this for all sufficiently large $k$ (in the stronger form with $e(G)>(k-1)(n-k+1)$, $n\\ge 2k$, with $K_{k,n-k}$ the unique extremal graph among those with $\\ge k(n-k)$ edges). What remains open is the range of small/moderate $k$ below the (non-explicit) threshold of the paper's proof. The case $k=1$ is trivial (right-hand side $0$).",
+   "source_tex": "\\label{conj:main}\nLet $k,n\\in\\mathbb N$ satisfy $1\\leq k\\leq n/2$.  Among all graphs $G$ with\n$n$ vertices and at least $k(n-k)$ edges, the complete bipartite graph\n$K_{k,n-k}$ minimises $s(G)$.  Equivalently, every such graph satisfies\n\\begin{equation}\\label{eq:erdos-exact-conj}\n    \\sum_{\\ell\\in\\cC(G)}\\frac1\\ell\n       \\geq \\sum_{\\ell=2}^{k}\\frac1{2\\ell}.\n\\end{equation}",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Extremal Graph Theory"
+}

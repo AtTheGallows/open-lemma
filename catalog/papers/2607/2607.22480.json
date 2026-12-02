@@ -1,0 +1,29 @@
+{
+ "arxiv": "2607.22480",
+ "version": "v1",
+ "title": "Distinguishability threshold for random geometric graphs",
+ "authors": [
+  "Zach Hunter",
+  "Aleksa Milojević",
+  "Benny Sudakov"
+ ],
+ "date": "2026-07-24",
+ "category": "math.PR",
+ "area": "Probability & Statistics",
+ "abstract": "The spherical random geometric graph $G(n,d,p)$ is obtained by sampling $n$ independent points uniformly on the unit sphere $\\mathbb{S}^{d-1}\\subseteq\\mathbb{R}^d$ and joining pairs of points which are sufficiently close, where the threshold is chosen so that the edge probability is $p$. The central question related to this model, and to a broad class of other models, is the following: when does the underlying geometry affect the resulting graph in a way which makes it distinguishable from the Erdős--Rényi random graph $G(n,p)$, as measured in total variation distance? The precise answer to this question was conjectured by Bubeck, Ding, Eldan, and Rácz, who predicted that $G(n,d,p)$ and $G(n,p)$ are indistinguishable precisely when $d \\gg n^3p^3(\\log p^{-1})^3$, and provided a test for distinguishing these models in the low-dimensional regime. Although this conjecture attracted considerable attention from researchers in probability, theoretical computer science, and high-dimensional statistics, it was previously fully proved only in the constant-density case. In this paper, we resolve the distinguishability conjecture in the broad range $1/3 \\geq p \\geq n^{-1/5} \\text{polylog}(n)$. The key ingredient of our proof is a stronger statement which gives a precise asymptotic formula for the probability that $G(n,d,p)$ realizes a prescribed graph $H$: above the conjectured threshold, this probability is at most $(1+o(1))$ times the corresponding probability for $G(n,p)$, with the signed triangle count of $H$ appearing as the leading correction term.",
+ "problems": [
+  {
+   "id": "2607.22480-01",
+   "label": "conj:BDER",
+   "attribution": null,
+   "statement": "Let $n\\to\\infty$, and let $p=p(n)\\in(0,1)$ and $d=d(n)\\in\\mathbb{N}$ be parameters depending on $n$. The spherical random geometric graph $G(n,d,p)$ is the random simple graph on vertex set $[n]$ obtained as follows. Sample independent points $x_1,\\dots,x_n$ uniformly from the unit sphere $\\mathbb{S}^{d-1}\\subseteq\\mathbb{R}^d$. Join $i\\neq j$ by an edge iff $\\langle x_i,x_j\\rangle\\ge t_{p,d}$, where the threshold $t_{p,d}$ is chosen so that $\\Pr[\\langle x_i,x_j\\rangle\\ge t_{p,d}]=p$. $G(n,p)$ is the Erdős–Rényi random graph, in which each of the $\\binom n2$ edges is present independently with probability $p$. For distributions $\\mu,\\mu'$ on the finite set of labelled graphs on $[n]$, $\\mathrm{TV}(\\mu,\\mu')=\\tfrac12\\sum_x|\\mu(x)-\\mu'(x)|$. Notation: $a\\gg b$ means $a/b\\to\\infty$ as $n\\to\\infty$.\n\nConjecture (BDER 2016): if $d\\gg n^3p^3(\\log(1/p))^3$, then $\\mathrm{TV}(G(n,p),G(n,d,p))\\to0$ as $n\\to\\infty$.\n\nRemarks and ambiguities. (i) The range of $p$ is not specified in the quoted statement. Implicitly $p\\le 1/2$ (or $p$ bounded away from 1), because for $p\\to1$ the factor $\\log(1/p)\\to0$ and the statement would change meaning. The paper proves the case $1/3\\ge p\\ge n^{-1/5}\\mathrm{polylog}(n)$. (ii) The full conjecture also includes the converse (distinguishability when $d\\ll n^3p^3\\log^3(1/p)$), which BDER established via signed triangles at least for some ranges. The quoted statement only contains the indistinguishability direction. In the sparse regime $p=\\Theta(1/n)$, the exact form of the threshold has been revised in later literature (e.g. Liu–Mohanty–Schramm–Yang), so the statement remains open mainly for $p\\ll n^{-1/5}$.",
+   "source_tex": "\\label{conj:BDER}\nIf $d\\gg n^3p^3(\\log 1/p)^{3}$, then $\\TV(G(n,p), G(n,d,p))\\to 0$ as $n\\to\\infty$.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Probability"
+}

@@ -1,0 +1,41 @@
+{
+ "arxiv": "2608.12316",
+ "version": "v3",
+ "title": "Near optimal three-fold additive energy bound for points on convex curves",
+ "authors": [
+  "Adam Cushman",
+  "Ciprian Demeter",
+  "Shukun Wu"
+ ],
+ "date": "2026-08-12",
+ "category": "math.CA",
+ "area": "Analysis & Dynamics",
+ "abstract": "Let $X\\subset\\mathbb{R}$ be finite and let $γ(t)=(t,f(t))$, where $f$ is strictly convex. We show that \\[ J_3(γ(X)) =\\#\\{(x_1,\\ldots,x_6)\\in X^6:\\sum_{i=1}^3γ(x_i)=\\sum_{i=4}^6γ(x_i)\\} \\ll_ε|X|^{3+ε}. \\] When specialized to the parabola, our result implies near-optimal estimates for the number of solutions to the diameter-free quadratic Vinogradov system. As a second application, we settle a conjecture from Krishnapur-Kurlberg-Wigman and Bombieri-Bourgain concerning lattice points on dilates of the unit circle. As a third application, we prove that $|A-A|\\gg_ε|A|^{5/3-ε}$ and $|A+A|\\gg_ε|A|^{8/5-ε}$ for any finite convex sequence $A\\subset \\mathbb{R}$.",
+ "problems": [
+  {
+   "id": "2608.12316-01",
+   "label": "diameter-free-VMVT",
+   "attribution": null,
+   "statement": "Let $n,k\\ge 2$ be integers and let $\\Gamma(t)=(t,t^2,\\dots,t^n)$ be the moment curve. For a finite set $X\\subset\\mathbb{Z}$ with $|X|\\ge 2$, define\n$$J_k(\\Gamma(X))=\\#\\Big\\{(x_1,\\dots,x_{2k})\\in X^{2k}:\\ \\sum_{i=1}^k \\Gamma(x_i)=\\sum_{i=k+1}^{2k}\\Gamma(x_i)\\Big\\},$$\ni.e. the number of solutions in $X$ of the system $\\sum_{i=1}^k x_i^j=\\sum_{i=k+1}^{2k}x_i^j$ for $j=1,\\dots,n$.\n\nConjecture: for every $\\varepsilon>0$ there is a constant $C=C(n,k,\\varepsilon)$, depending only on $n,k,\\varepsilon$ and in particular not on $X$ or on $\\operatorname{diam}(X)=\\max_{x,y\\in X}|x-y|$, such that for every such $X$\n$$J_k(\\Gamma(X))\\le C\\left(|X|^{k+\\varepsilon}+|X|^{2k-\\frac{n(n+1)}{2}+\\varepsilon}\\right).$$\n\nRemarks: when $X=\\{1,\\dots,N\\}$ this is the Vinogradov mean value theorem (proved by Wooley and by Bourgain–Demeter–Guth). The known proofs give the bound with $\\operatorname{diam}(X)^{\\varepsilon}$ losses in place of $|X|^{\\varepsilon}$. The conjecture asks for the bound with $|X|^{\\varepsilon}$ losses, uniformly over arbitrary (possibly very sparse) finite sets of integers. The source paper proves the case $n=2$, $k=3$ (it gets $J_3\\ll_\\varepsilon|X|^{3+\\varepsilon}$ for any strictly convex curve). The general conjecture remains open.",
+   "source_tex": "\\label{diameter-free-VMVT}\nLet $n, k\\geq 2$ be integers.\nSuppose that $\\Gamma(t)$ is the moment curve $(t, t^2, \\ldots, t^n)$ and $X\\subset\\ZZ$ is finite with $|X|\\geq2$.\nThen\n\\begin{equation}\n\\label{diameter-free-esti}\n    J_k(\\Gamma(X))\n    \\ll_\\epsilon |X|^{k+\\e}+\n    |X|^{2k-\\frac{n(n+1)}{2}+\\epsilon}.\n\\end{equation}",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2608.12316-02",
+   "label": null,
+   "attribution": null,
+   "statement": "A finite set $A=\\{a_1<a_2<\\cdots<a_N\\}\\subset\\mathbb{R}$ with $N\\ge 2$ is called a \\emph{convex sequence} if $a_{k+1}-a_k>a_k-a_{k-1}$ for every integer $k\\in[2,N-1]$, i.e. consecutive gaps are strictly increasing. Write $A+A=\\{a+b:a,b\\in A\\}$ and $A-A=\\{a-b:a,b\\in A\\}$.\n\nConjecture (attributed to Erdős, first written down by Hegyvári 1986): for every $\\varepsilon>0$ there is a constant $c_\\varepsilon>0$ such that for every finite convex sequence $A\\subset\\mathbb{R}$,\n\\[ \\min\\{|A+A|,\\,|A-A|\\}\\ \\ge\\ c_\\varepsilon\\,|A|^{2-\\varepsilon}. \\]\nThis is an asymptotic statement. The $\\varepsilon$-loss is needed, since for example $A=\\{k^2\\}$ gives $|A+A|\\asymp N^2/\\sqrt{\\log N}$. The best known results, proved in the source paper, are $|A-A|\\gg_\\varepsilon |A|^{5/3-\\varepsilon}$ and $|A+A|\\gg_\\varepsilon |A|^{8/5-\\varepsilon}$.",
+   "source_tex": "Let \\(A \\subset \\mathbb{R}\\) be a finite convex sequence. Then\n    \\[\n    \\min\\{|A+A|, |A-A|\\} \\gg_{\\e} |A|^{2 - \\e}\n    .\\]",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Classical Analysis"
+}

@@ -1,0 +1,35 @@
+{
+ "arxiv": "2610.42038",
+ "version": "v2",
+ "title": "Berenstein-Zelevinsky polytopes for type $\\mathrm{G}_{2}$",
+ "authors": [
+  "Thomas Magnuson",
+  "Tyrrell McAllister"
+ ],
+ "date": "2026-10-30",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "In 2001, Berenstein and Zelevinsky presented a polyhedral model for the problem of computing tensor-product multiplicities for semisimple Lie algebras. We provide explicit linear equations and inequalities for Berenstein--Zelevinsky (BZ) polytopes of type-$\\mathrm{G}_{2}$ Lie algebras. We prove that the denominator of a type-$\\mathrm{G}_{2}$ BZ polytope divides $180$, and that this bound is sharp, while the quasi-period of the Ehrhart quasipolynomial of such a polytope is always a divisor of $6$. We also show that BZ~polytopes of type-$\\mathrm{G}_{2}$ Lie algebras can fail to satisfy Ehrhart positivity, in contrast to a conjectured property of BZ polytopes for all classical types.",
+ "problems": [
+  {
+   "id": "2610.42038-01",
+   "label": null,
+   "attribution": null,
+   "statement": "Let $\\mathfrak g$ be a complex simple Lie algebra of classical type $A_n$, $B_n$, $C_n$ or $D_n$. For dominant integral weights $\\lambda,\\mu,\\nu$, let $c_{\\lambda,\\nu}^{\\mu}$ be the tensor-product (Clebsch–Gordan / Littlewood–Richardson) multiplicity, i.e. the multiplicity of the irreducible module $V_\\mu$ in $V_\\lambda\\otimes V_\\nu$. By Berenstein–Zelevinsky, $c_{t\\lambda,t\\nu}^{t\\mu}$ equals the number of lattice points of the $t$-th dilate of a rational polytope (the BZ polytope $\\mathrm{BZ}_{\\lambda\\nu}^{\\mu}(\\mathfrak g)$). So, by Ehrhart's theorem, $t\\mapsto c_{t\\lambda,t\\nu}^{t\\mu}$ ($t\\in\\mathbb Z_{\\ge1}$) is a quasipolynomial: there are $p\\ge1$ and polynomials $f_1,\\dots,f_p\\in\\mathbb Q[x]$ with $c_{t\\lambda,t\\nu}^{t\\mu}=f_i(t)$ whenever $t\\equiv i \\pmod p$. Known: in type $A_n$ one can take $p=1$ (Derksen–Weyman), and in types $B_n,C_n,D_n$ one can take $p\\le 2$ (De Loera–McAllister).\n\nConjecture (King–Tollu–Toumazet for type $A$, extended by De Loera–McAllister 2006 to $B,C,D$): for every such $\\mathfrak g$ and all dominant $\\lambda,\\mu,\\nu$, every coefficient of every constituent polynomial $f_i$ of the minimal-period quasipolynomial $t\\mapsto c_{t\\lambda,t\\nu}^{t\\mu}$ is nonnegative.\n\nNotes on reading the statement: (i) \"coefficients of the quasipolynomial\" is read as the coefficients of each constituent polynomial $f_i$, which is the same as nonnegativity of the periodic coefficient functions. (ii) The case where the function is identically zero is trivially fine. (iii) The paper shows this fails for type $G_2$ (e.g. $\\lambda=\\omega_1$, $\\mu=\\nu=\\omega_2$ gives the constituent $\\tfrac16 t-\\tfrac16$), but the conjecture concerns only classical types.",
+   "source_tex": "\\label[conj]{conj: ehrhart positivity}\n    Let $\\g$ be of type $\\An$, $\\Bn$, $\\Cn$, or $\\Dn$, and let $\\lambda, \\mu, \\nu$ be dominant weights of $\\g$. Then all coefficients of the quasipolynomial $t \\mapsto c_{t \\lambda, t\\nu}^{t\\mu}$ are nonnegative.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "verified",
+   "formal": "double",
+   "novelty": "clear",
+   "kind": "disproved",
+   "outcome": "Disproved (type C₃)",
+   "result_url": "https://github.com/Javiops/conjeturas-resultados/tree/main/results/de-loera-mcallister-ehrhart-positivity",
+   "lean_url": "https://github.com/Javiops/conjeturas-resultados/tree/main/lean/Conjeturas/Arxiv26104203801",
+   "solver": "Javiops",
+   "agent": "Claude",
+   "authors": "notified"
+  }
+ ],
+ "subarea": "Polytopes & Discrete Geometry"
+}

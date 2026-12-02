@@ -1,0 +1,28 @@
+{
+ "arxiv": "2611.07290",
+ "version": "v1",
+ "title": "Rational Turán exponents of a single $k$-uniform hypergraph",
+ "authors": [
+  "Chang Liu",
+  "Jue Dai"
+ ],
+ "date": "2026-11-05",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "For a fixed $k$-uniform hypergraph $F$, let $\\mathrm{ex}_k(n,F)$ denote the maximum number of edges in an $F$-free $k$-uniform hypergraph on $n$ vertices. We prove that for every integer $k\\ge2$ and every rational $r\\in[0,1]$ there exists a $k$-uniform hypergraph $F_{k,r}$ such that \\begin{equation*} \\mathrm{ex}_k(n,F_{k,r})=Θ(n^{k-r}). \\end{equation*} The case $k=2$ is the rational exponents conjecture of Erdős and Simonovits \\cite{Erdos1988}, also known as Erdős problem \\#571 \\cite{BloomErdoswebsite}; a proof was announced in September 2026 and is expounded by Conlon et al.\\ \\cite{Conlon-Janzer-Jiang-Kim-Lee-Liu-Longbrake-Yepremyan}. For $k\\ge3$ the theorem extends their result to $k$-uniform hypergraphs. In the single-hypergraph setting, this strengthens Fitch's finite-family theorem \\cite{Fitch} by realizing each exponent with a single forbidden $k$-uniform hypergraph for $0\\le r\\le1$. We also show, via an explicit two-edge construction, that for $k\\ge4$ this strengthening fails for $\\lceil k/2\\rceil<r\\le k-1$: no single $k$-uniform hypergraph $F$ then satisfies $\\mathrm{ex}_k(n,F)=Θ(n^{k-r})$. The main result of this paper has been formalized in Lean 4, conditional on two explicitly stated axioms.",
+ "problems": [
+  {
+   "id": "2611.07290-01",
+   "label": "conj:single-hypergraph",
+   "attribution": null,
+   "statement": "A $k$-uniform hypergraph ($k$-graph) $F$ is a finite vertex set together with a set of $k$-element subsets (edges); no repeated edges. For a fixed $k$-graph $F$, $\\mathrm{ex}_k(n,F)$ denotes the maximum number of edges in a $k$-graph on $n$ vertices that contains no copy of $F$ (as a not necessarily induced subhypergraph). $\\Theta$ is taken as $n\\to\\infty$ with $k$ and $F$ fixed.\n\nConjecture (Liu–Dai). For every integer $k\\ge 3$ and every rational $r\\in[1,k/2]$ there is a single $k$-graph $F$ with\n$$\\mathrm{ex}_k(n,F)=\\Theta(n^{k-r}).$$\n\nContext: the same paper proves this for every rational $r\\in[0,1]$ (in particular for the endpoint $r=1$), conditional on the graph case $k=2$ (the Erdős–Simonovits rational exponents conjecture, whose proof was announced in 2026). It also shows that for $k\\ge4$ no single $F$ works for $\\lceil k/2\\rceil<r\\le k-1$, because any two edges meeting in $t$ vertices force $\\mathrm{ex}_k(n,F)=\\Omega(n^{\\lfloor k/2\\rfloor})$. So the open content is $1<r\\le k/2$. For odd $k$, the range $k/2<r\\le\\lceil k/2\\rceil$ is left undecided and is not part of the conjecture.",
+   "source_tex": "\\label{conj:single-hypergraph}\nFor every integer $k\\ge3$ and every rational $r\\in[1,k/2]$, there exists a $k$-uniform hypergraph $F$ such that\n\\[\n\\ex_k(n,F)=\\Theta(n^{k-r}).\n\\]",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Hypergraphs & Set Systems"
+}

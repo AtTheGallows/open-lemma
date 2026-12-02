@@ -1,0 +1,28 @@
+{
+ "arxiv": "2610.02548",
+ "version": "v1",
+ "title": "Homomesy of Tropical $T$-systems: Finite Type",
+ "authors": [
+  "Ariana Chin",
+  "Pavlo Pylyavskyy"
+ ],
+ "date": "2026-10-01",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "In 2007, Fomin and Zelevinsky introduced the bipartite belt, a sequence of bipartite cluster mutations whose exchange relations form a discrete dynamical system. For each Dynkin diagram, this system is periodic, as a special case of Zamolodchikov periodicity. In the associated tropical dynamics, every mutation along the belt can be naturally colored red or blue, according to which term attains the maximum in the tropical exchange relation. This gives a red-blue statistic on tropical orbits. We prove that this statistic is homomesic, i.e. that the average numbers of red and blue mutations are independent of the orbit. Moreover, the number of red mutations is given by the number of roots in the associated root system. This resolves a conjecture of the first author. In the process we introduce the Zamolodchikov fan, which is closely related to the positive tropical Grassmannian, and may be of independent interest.",
+ "problems": [
+  {
+   "id": "2610.02548-01",
+   "label": "conj",
+   "attribution": "Chin",
+   "statement": "Let $\\Gamma,\\Delta$ be Dynkin diagrams (simply-laced ADE in the basic setting; the source also allows Zamolodchikov-periodic skew-symmetrizable pairs, following Chin) with ranks $r,s$ and Coxeter numbers $h_\\Gamma,h_\\Delta$. Fix bipartitions of both; the tensor product $Q=\\Gamma\\otimes\\Delta$ has vertex set $V=V(\\Gamma)\\times V(\\Delta)$, $n=|V|=rs$, and a vertex $(a,b)$ is black or white according to the combined parity of $a$ and $b$. The tropical $T$-system on states $x\\in\\mathbb R^{V}$ is given by the tropical exchange relation at a vertex $v=(a,b)$:\n$$x'_v=\\max\\Big(\\sum_{a'\\sim_\\Gamma a}x_{(a',b)},\\ \\sum_{b'\\sim_\\Delta b}x_{(a,b')}\\Big)-x_v$$\n(the \"$\\Gamma$-direction\" and \"$\\Delta$-direction\" terms; with skew-symmetrizable data, use the corresponding weighted sums). Let $\\tau=\\mu_\\circ\\mu_\\bullet$: mutate all black vertices simultaneously, then all white ones. By Zamolodchikov periodicity (Keller), $T_v(t+2(h_\\Gamma+h_\\Delta))=T_v(t)$, so $\\tau$ has finite order and each vertex is mutated $h_\\Gamma+h_\\Delta$ times in one full period. Call a mutation red if the max is attained by the $\\Gamma$-term and blue if it is attained by the $\\Delta$-term.\n\nConjecture (Chin): for every initial state $x$, the total number of red mutations over one full period ($h_\\Gamma+h_\\Delta$ applications of $\\tau$, i.e. $n(h_\\Gamma+h_\\Delta)$ mutations) is exactly $h_\\Gamma\\cdot n$, and so the number of blue mutations is $h_\\Delta\\cdot n$. Equivalently, the statistic $f(x)=\\#\\{\\text{red mutations in the next application of }\\tau\\}$ is homomesic under $\\tau$.\n\nAmbiguities: (i) \"rank $n$\" is read as $n=|V(\\Gamma\\otimes\\Delta)|$. This is consistent with the case proved in the paper, $\\Delta=A_1$, where the count is $n h_\\Gamma=$ the number of roots of $\\Gamma$. (ii) Ties in the max are not addressed, so presumably the statement is for generic states (interiors of the cones of the Zamolodchikov fan). (iii) The period is the full period $2(h_\\Gamma+h_\\Delta)$ of the system, not the possibly smaller period of a particular orbit; the homomesy formulation makes this irrelevant.",
+   "source_tex": "\\label{conj}\n    \\textit{Let $(\\Gamma, \\Delta)$ be a Zamolodchikov periodic cluster algebra of rank $n$, and let $h_{\\Gamma}$ be the associated Coxeter number to $\\Gamma$.\n    In one period of the corresponding tropical $T$-system, the number of red mutations is $h_{\\Gamma}\\cdot n$.}",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Coxeter & Lie Combinatorics"
+}

@@ -1,0 +1,30 @@
+{
+ "arxiv": "2610.22142",
+ "version": "v1",
+ "title": "Wild number for spanning trees in complete and complete bipartite graphs",
+ "authors": [
+  "Aleyah Dawkins",
+  "Alexander Nappo",
+  "Jessie Tong",
+  "Christopher Zimbizi"
+ ],
+ "date": "2026-10-15",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "Given an edge-colored graph, the wild number measures how close the graph is to having a spanning tree in every color. We investigate this parameter for complete graphs and complete bipartite graphs, with particular emphasis on minimum proper colorings and equitable $2$-colorings. For complete graphs, we determine the full range of wild numbers attainable by equitable $2$-colorings and show that, although every value in this range occurs, the expected wild number of a uniformly random equitable $2$-coloring tends to $0$ as the order of the graph grows. For minimum proper colorings of $K_n$, we establish a general lower bound, determine the exact wild number for $3 \\le n \\le 12$, and conjecture that the lower bound is sharp for all $n$. We also develop structural conditions on ideal wild sets and use them to obtain upper bounds and analyze the performance of a natural greedy algorithm. For complete bipartite graphs, we prove a sharp upper bound for equitable $2$-colorings and determine the wild number exactly for minimum proper colorings. Finally, we apply these results to Cartesian products of complete graphs and complete bipartite graphs, obtaining lower bounds for the wild number under minimum proper and product colorings.",
+ "problems": [
+  {
+   "id": "2610.22142-01",
+   "label": "conj:proper-kn-exact",
+   "attribution": null,
+   "statement": "Let $G=(V,E)$ be a finite simple connected graph and $\\rho:E\\to\\{1,\\dots,k\\}$ an edge-coloring, with color classes $E_i=\\rho^{-1}(i)$. A set $W\\subseteq E$ is a *wild set* (color-connecting set) if for every color $i$ the spanning subgraph $(V, E_i\\cup W)$ is connected, i.e. when the edges of $W$ are treated as \"wild\" (usable as any color), every color contains a spanning tree. The *wild number* $\\mathrm{wld}_\\rho(G)$ is the minimum size of a wild set. (Convention taken from the cited paper \"WildNumber\"; it is assumed that $W$ is a subset of $E(G)$ and only colors actually used by $\\rho$ are required to be connected; the statement here does not restate the definition explicitly, so this should be checked against the source.)\nA *minimum proper coloring* of $K_n$ is a proper edge-coloring using $\\chi'(K_n)$ colors: $n-1$ colors (a 1-factorization) if $n$ is even, $n$ colors (each class a matching of size $(n-1)/2$ missing one vertex) if $n$ is odd.\n**Conjecture.** For every $n\\ge 3$ and every minimum proper coloring $\\rho$ of $K_n$,\n$$\\mathrm{wld}_\\rho(K_n)=\\left\\lfloor \\frac{4\\lceil n/2\\rceil}{3}\\right\\rfloor .$$\nThe paper proves that the right-hand side is a lower bound for all $n$ and that equality holds for $3\\le n\\le 12$.",
+   "source_tex": "\\label{conj:proper-kn-exact}\nFor every $n\\ge3$ and every minimum proper coloring $\\rho$ of $K_n$,\n$$\n    \\wld_\\rho(K_n)\n    =\n    \\left\\lfloor\n        \\frac{4\\lceil n/2\\rceil}{3}\n    \\right\\rfloor.\n$$",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Graph Colouring"
+}

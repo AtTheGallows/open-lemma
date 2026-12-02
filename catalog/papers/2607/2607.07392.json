@@ -1,0 +1,30 @@
+{
+ "arxiv": "2607.07392",
+ "version": "v1",
+ "title": "A Spectral Confirmation of the Erdős Matching Conjecture",
+ "authors": [
+  "Liying Kang",
+  "Yongchun Lu",
+  "Xiying Yuan",
+  "Junpeng Zhou"
+ ],
+ "date": "2026-07-08",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "The Erdős Matching Conjecture concerns the maximum number of hyperedges in an $r$-uniform hypergraph with bounded matching number. In this paper, we study a spectral counterpart of this conjecture. For sufficiently large $n$, we determine the maximum spectral radius over all $n$-vertex $r$-uniform hypergraphs whose matching number is less than $s$, and characterize the unique extremal hypergraph. To establish the main theorem, we first apply the shifting method to reduce the problem to shifted hypergraphs. We then derive several spectral upper bounds through hypergraph decomposition and related variational estimates for tensor spectral radii. With these estimates, we analyze the structural properties of shifted-saturated hypergraphs and prove the spectral extremal theorem for shifted hypergraphs with bounded matching numbers. Finally, we drop the shifted condition and extend our spectral bound to general $r$-uniform hypergraphs. Our main theorem states that for any $n$-vertex $r$-uniform hypergraph $H$ with matching number $ν(H)<s$, the inequality $ρ(H)\\leq ρ(\\mathcal{F}_{s-1}(n))$ holds whenever $n$ is sufficiently large. Here $\\mathcal{F}_{a}(n)$ denotes the family of all $r$-subsets of $[n]$ intersecting the vertex set $[a]$, and equality is attained if and only if $H$ is isomorphic to $\\mathcal{F}_{s-1}(n)$. As an immediate corollary, we derive a spectral counterpart of the classical Erdős-Ko-Rado theorem for intersecting hypergraph families.",
+ "problems": [
+  {
+   "id": "2607.07392-01",
+   "label": "con1",
+   "attribution": "Erdős Matching Conjecture",
+   "statement": "An $r$-uniform hypergraph ($r$-graph) on vertex set $[n]$ is a family $\\mathcal{H}\\subseteq\\binom{[n]}{r}$ of $r$-element subsets (no repeated edges). A matching of size $s$, $M_s^r$, is a set of $s$ pairwise disjoint edges. The matching number $\\nu(\\mathcal{H})$ is the maximum size of a matching in $\\mathcal{H}$. Let $\\mathrm{ex}_r(n,M_s^r)$ denote the maximum of $|\\mathcal{H}|$ over all $\\mathcal{H}\\subseteq\\binom{[n]}{r}$ with $\\nu(\\mathcal{H})<s$ (i.e. containing no $s$ pairwise disjoint edges).\n\nConjecture (Erdős, 1965). For all integers $s,r\\ge 2$ and $n\\ge sr-1$,\n$$\\mathrm{ex}_r(n,M_s^r)\\le \\max\\left\\{\\binom{sr-1}{r},\\ \\binom{n}{r}-\\binom{n-s+1}{r}\\right\\}.$$\nThe two terms are attained, respectively, by the clique $\\binom{[sr-1]}{r}$ (plus isolated vertices) and by the family of all $r$-subsets of $[n]$ meeting $[s-1]$, so the conjecture is that equality holds. (For $n<sr$ every $r$-graph trivially has $\\nu<s$ when $n<sr$; the range $n\\ge sr-1$ is as stated in the source.)\n\nKnown: true for $r=2$ (Erdős–Gallai), for $r=3$ (Frankl 2017; Łuczak–Mieczkowska for large $s$), for $n\\ge (2s-1)r-s+1$ roughly (Frankl 2013) and other large-$n$ ranges, for $r=4$, $s\\ge 6961$ (Hou–Hu–Liu). The paper under consideration does NOT prove this conjecture; it proves a spectral (tensor spectral radius) analogue for sufficiently large $n$.",
+   "source_tex": "\\label{con1}\nLet integers $s,r\\geq2$ and $n\\geq sr-1$. Then $$\\ex_r(n,M_{s}^r)\\leq \\max\\left\\{ \\binom{sr-1}{r}, \\binom{n}{r} - \\binom{n-s+1}{r} \\right\\}.$$",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Hypergraphs & Set Systems"
+}

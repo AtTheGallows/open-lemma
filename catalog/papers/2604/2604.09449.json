@@ -1,0 +1,41 @@
+{
+ "arxiv": "2604.09449",
+ "version": "v2",
+ "title": "Colour-balanced subgraphs",
+ "authors": [
+  "Emma Hogan",
+  "Alex Scott",
+  "Dmitry Tsarev"
+ ],
+ "date": "2026-04-10",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "A $k$-edge-coloured graph is colour-balanced if each colour appears equally often. Resolving a conjecture of Pardey and Rautenbach, we show that any colour-balanced $k$-edge-coloured complete graph $K_{2kt}$ contains a perfect matching that can be made colour-balanced by recolouring $O(k^2)$ edges. More generally, we obtain analogous bounds for arbitrary bounded-degree spanning subgraphs of edge-coloured complete graphs and for perfect matchings in edge-coloured $r$-uniform complete hypergraphs in a more general vector-label setting. The former result answers a question recently posed by Banerjee and Hollom, and significantly improves earlier bounds for all previously studied classes of subgraph. Our proofs reduce each of these problems to a setting in which we can apply a bound for perfect matchings in the complete bipartite graph, established via a linear relaxation and a necklace-splitting argument.",
+ "problems": [
+  {
+   "id": "2604.09449-02",
+   "label": null,
+   "attribution": null,
+   "statement": "Let $k,t\\ge 1$ be integers and let $c: E(K_{kt,kt})\\to[k]$ be an edge-colouring of the complete bipartite graph $K_{kt,kt}$ (simple graph, $(kt)^2$ edges). The colouring is \\emph{colour-balanced} if each colour $i\\in[k]$ is used on exactly $kt^2$ edges. For a perfect matching $M$ (which has $kt$ edges), let $m_i(M)=|\\{e\\in M: c(e)=i\\}|$; $M$ is colour-balanced if $m_i(M)=t$ for all $i$. Define the error $f_c(M)$ as the minimum number of edges of $M$ whose colours must be changed to make $M$ colour-balanced, i.e. $f_c(M)=\\sum_{i=1}^k \\max(0,m_i(M)-t)=\\tfrac12\\sum_{i=1}^k |m_i(M)-t|$.\n\nConjecture (Hogan–Scott–Tsarev): there is an absolute constant $C$ such that for all positive integers $k,t$ and every colour-balanced $k$-edge-colouring $c$ of $K_{kt,kt}$, there exists a perfect matching $M$ with $f_c(M)\\le C\\sqrt{k}$.\n\nContext: the paper proves an $O(k^2)$ upper bound (in a more general vector-label setting) and constructs colourings where every perfect matching has $f_c(M)\\ge\\sqrt{k/2}$, so the conjecture asserts that this lower bound is tight up to a constant factor.",
+   "source_tex": "For all positive integers $k$ and $t$, every colour-balanced $k$-edge-coloured $K_{kt,kt}$ admits a perfect matching $M$ satisfying $$f_c(M) = \\bigO(\\sqrt{k}).$$",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2604.09449-03",
+   "label": null,
+   "attribution": null,
+   "statement": "Let $k,t\\ge 1$ be integers and let $K_{2kt}$ be the complete (simple) graph on $2kt$ vertices. A $k$-edge-colouring $c:E(K_{2kt})\\to\\{1,\\dots,k\\}$ (not necessarily proper) is \\emph{colour-balanced} if every colour class has exactly $\\binom{2kt}{2}/k = t(2kt-1)$ edges. A perfect matching $M$ of $K_{2kt}$ has $kt$ edges; let $m_i(M)=|\\{e\\in M: c(e)=i\\}|$. Define $f_c(M)$ as the minimum number of edges of $M$ that must be recoloured so that $M$ becomes colour-balanced (each colour used exactly $t$ times), i.e. $f_c(M)=\\sum_{i=1}^k \\max(0, m_i(M)-t)=\\tfrac12\\sum_{i=1}^k |m_i(M)-t|$. (This formula for $f_c$ is our reading of the paper's recolouring-error definition, which is not reproduced in the excerpt.)\n\\textbf{Conjecture.} There is an absolute constant $C$ such that for all $k,t\\ge1$ and every colour-balanced $k$-edge-colouring $c$ of $K_{2kt}$, there is a perfect matching $M$ with $f_c(M)<C$.\nContext: the paper proves an $O(k^2)$ upper bound and a constant lower bound (there are colourings, e.g. for $k=3,4$, with no exactly balanced perfect matching, so $C\\ge 2$). For the bipartite analogue $K_{kt,kt}$ they show a lower bound of $\\sqrt{k/2}$.",
+   "source_tex": "There exists some absolute constant $C$ such that for all positive integers $k$ and $t$, every colour-balanced $k$-edge-colouring of $K_{2kt}$ admits a perfect matching $M$ satisfying $f_c(M) < C$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Extremal Graph Theory"
+}

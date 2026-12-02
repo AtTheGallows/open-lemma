@@ -1,0 +1,41 @@
+{
+ "arxiv": "2611.10883",
+ "version": "v1",
+ "title": "The Brualdi--Quinn conjecture on strong edge-coloring holds fractionally and asymptotically",
+ "authors": [
+  "Rong Luo",
+  "Gexin Yu",
+  "Xiangqian Zhou"
+ ],
+ "date": "2026-11-07",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "Let $G$ be a bipartite graph with parts $A$ and $B$, and let $Δ_A$ and $Δ_B$ be the maximum degrees of the vertices in $A$ and in $B$, respectively. Brualdi and Quinn conjectured that the strong chromatic index of $G$ is at most $Δ_AΔ_B$. We prove that the fractional strong chromatic index of $G$ is at most $Δ_AΔ_B$, and that the conjecture holds asymptotically: $χ_s'(G)\\le(1+o(1))Δ_AΔ_B$ as $\\max\\{Δ_A,Δ_B\\}\\to\\infty$. The error term is $12(\\lnΔ)^{1/2}Δ^{-1/4}$ with $Δ=\\max\\{Δ_A,Δ_B\\}$. Both results rest on a smart partition of edges and Lovász Local Lemma.",
+ "problems": [
+  {
+   "id": "2611.10883-01",
+   "label": "conj:FGST",
+   "attribution": "Faudree, Gyárfás, Schelp and Tuza",
+   "statement": "All graphs are finite and simple. A strong edge-coloring of a graph $G$ assigns colors to the edges so that every color class is an induced matching. Equivalently, two distinct edges get different colors whenever they share an endpoint or some edge of $G$ joins an endpoint of one to an endpoint of the other, i.e. whenever they are at distance at most 1 in the line graph $L(G)$. The strong chromatic index $\\chi'_s(G)$ is the minimum number of colors in such a coloring, which equals $\\chi(L(G)^2)$.\n\nConjecture (Faudree, Gyárfás, Schelp, Tuza, 1990): every bipartite graph $G$ with maximum degree $\\Delta(G)$ satisfies $\\chi'_s(G)\\le \\Delta(G)^2$.\n\nThe bound is tight for $K_{\\Delta,\\Delta}$. A stronger version is the Brualdi–Quinn conjecture: for bipartite $G$ with parts $A,B$, $\\chi'_s(G)\\le \\Delta_A\\Delta_B$, where $\\Delta_A=\\max_{x\\in A}d(x)$ and $\\Delta_B=\\max_{y\\in B}d(y)$. Known results:\n- FGST holds for $\\Delta\\le 3$ (Steger–Yu).\n- Brualdi–Quinn holds when $\\min(\\Delta_A,\\Delta_B)\\le 3$.\n- Asymptotically, $\\chi'_s\\le 1.6255\\,\\Delta^2$ for large $\\Delta$.\n- The source paper proves the fractional version and $\\chi'_s\\le (1+o(1))\\Delta_A\\Delta_B$.",
+   "source_tex": "\\label{conj:FGST}\nEvery bipartite graph $G$ with maximum degree $\\Delta(G)$ satisfies $\\cs(G)\\le\\Delta(G)^2$.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2611.10883-02",
+   "label": "conj:BQM",
+   "attribution": "Brualdi and Quinn",
+   "statement": "Let $G$ be a finite simple bipartite graph with a fixed bipartition $(A,B)$. Let $\\Delta_A=\\max_{a\\in A} d(a)$ and $\\Delta_B=\\max_{b\\in B} d(b)$. A strong edge-coloring of $G$ assigns colors to edges so that each color class is an induced matching, i.e. two distinct edges get different colors whenever they share an endpoint or some edge of $G$ joins an endpoint of one to an endpoint of the other. The strong chromatic index $\\chi'_s(G)$ is the minimum number of colors in a strong edge-coloring. Conjecture (Brualdi–Quinn): for every bipartite graph $G$ with parts $A,B$, $\\chi'_s(G)\\le \\Delta_A\\Delta_B$. (If $G$ is disconnected, the bipartition may be chosen arbitrarily; the statement must hold for every bipartition, which is equivalent to requiring it for each connected component. Tight for $K_{\\Delta_B,\\Delta_A}$.) Known: true when $\\min(\\Delta_A,\\Delta_B)\\le 3$; the fractional version and $\\chi'_s\\le(1+o(1))\\Delta_A\\Delta_B$ hold.",
+   "source_tex": "\\label{conj:BQM}\nEvery bipartite graph $G$ satisfies $\\cs(G)\\le\\Delta_A\\Delta_B$.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Graph Colouring"
+}

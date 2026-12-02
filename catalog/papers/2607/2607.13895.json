@@ -1,0 +1,51 @@
+{
+ "arxiv": "2607.13895",
+ "version": "v1",
+ "title": "Feedback vertex sets in oriented graphs",
+ "authors": [
+  "Simon Dreyer"
+ ],
+ "date": "2026-07-15",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "For an oriented graph $G$, denote by $fvs(G)$ the minimum number of vertices whose deletion from $G$ makes it acyclic. We show that an oriented graph $G$ on $n$ vertices and $m$ arcs satisfies $fvs(G) \\le \\frac{2n+m+h}{9}$ where $h$ denotes the number of connected components of $G$ that belong to a special class of oriented graphs. This result has three consequences. First, when $G$ is planar, we obtain that $fvs(G) \\le \\frac{2n+m}{9}$. In particular, this implies that $fvs(G) \\le \\frac{5n-6}{9}$ for any planar oriented graph $G$, improving the best known upper bound of $\\frac{3n}{5}$~[Borodin, Discrete Mathematics, 1979]. Then, applying this inequality to the planar digraphs without directed triangles, we get that $fvs(G) \\le \\frac{6n-8}{13}$, which improves the current best bound of $\\frac{n}{2}$~[Li and Mohar, SIAM Journal on Discrete Mathematics, 2017]. Finally, when $G$ has maximum degree 6, we have $fvs(G) \\le \\frac{4n}{7}$ and this bound is tight, answering a conjecture of Ai, Gutin, Liu, Yeo and Zhou~[arXiv:2512.01676, 2025].",
+ "problems": [
+  {
+   "id": "2607.13895-01",
+   "label": "conj:albertson-berman",
+   "attribution": "Albertson and Berman, 1976",
+   "statement": "Let $G=(V,E)$ be a finite simple undirected planar graph on $n$ vertices. A feedback vertex set is a set $S\\subseteq V$ such that the induced subgraph $G[V\\setminus S]$ contains no cycle (i.e. it is a forest). Let $fvs(G)$ be the minimum size of a feedback vertex set. Conjecture (Albertson–Berman, 1976): every such $G$ satisfies $fvs(G)\\le n/2$. Equivalently, every planar graph on $n$ vertices has an induced forest on at least $n/2$ vertices. No connectivity assumption is made. The bound is tight, e.g. for $K_4$ and disjoint unions of copies of $K_4$.",
+   "source_tex": "\\label{conj:albertson-berman}\n    Every simple undirected planar graph $G$ on $n$ vertices has $\\fv(G) \\le \\frac{n}{2}$.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2607.13895-02",
+   "label": "conj:NL",
+   "attribution": "Neumann-Lara, 1985",
+   "statement": "An oriented graph is a finite digraph with no loops, no parallel arcs and no digons (i.e. at most one of $uv$, $vu$ is an arc). It is planar if its underlying undirected graph is planar. A set $S\\subseteq V(G)$ is acyclic if the induced subdigraph $G[S]$ contains no directed cycle. Conjecture (Neumann-Lara, 1985): for every planar oriented graph $G$, there is a partition $V(G)=A\\cup B$ with $A$ and $B$ both acyclic; equivalently, the dichromatic number satisfies $\\vec\\chi(G)\\le 2$. (Consequence: $\\mathrm{fvs}(G)\\le n/2$ for every planar oriented graph on $n$ vertices.)",
+   "source_tex": "\\label{conj:NL}\n    Every planar oriented graph can be vertex-partitioned into two acyclic sets.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2607.13895-04",
+   "label": "conj:3g",
+   "attribution": null,
+   "statement": "Let $G$ be a finite oriented graph (a digraph with no loops, no multiple arcs and no pair of opposite arcs, i.e. an orientation of a simple graph) whose underlying graph is planar. Let $n=|V(G)|$, $m=|A(G)|$, and let the digirth $g$ of $G$ be the length of a shortest directed cycle in $G$; assume $G$ has at least one directed cycle, so $g\\ge 3$ is finite. Let $\\mathrm{fvs}(G)$ be the minimum size of a set $S\\subseteq V(G)$ such that $G-S$ has no directed cycle.\n\nConjecture: $\\mathrm{fvs}(G)\\le \\dfrac{2n+m}{3g}$.\n\nRemarks: $G$ need not be connected. Since the right-hand side decreases in $g$, the statement for \"digirth exactly $g$\" is equivalent to the statement for \"digirth at least $g$\". The case $g=3$ is proved in the paper (Corollary: $\\mathrm{fvs}(G)\\le (2n+m)/9$ for planar oriented graphs). So the open content is $g\\ge 4$. Equality holds for the directed cycle $C_g$ and for the families of Knauer–Valicov–Wenger and Dreyer–Pinlou–Valicov.",
+   "source_tex": "\\label{conj:3g}\n    Every planar oriented graph $G$ of digirth $g$ satisfies $\\fv(G) \\le \\frac{2n+m}{3g}$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Structural Graph Theory"
+}

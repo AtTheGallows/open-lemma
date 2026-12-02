@@ -1,0 +1,39 @@
+{
+ "arxiv": "2605.20422",
+ "version": "v2",
+ "title": "$p$-Adic Asymptotic Subalgebra Enumeration",
+ "authors": [
+  "Tomas Reunbrouck"
+ ],
+ "date": "2026-05-19",
+ "category": "math.RA",
+ "area": "Algebra",
+ "abstract": "We introduce the notion of $p$-adic asymptotics, or $p$-asymptotics, to the context of finite-index subgroup and subalgebra enumeration. For finitely generated groups and finite-dimensional algebras, we connect these asymptotics with the poles of their associated local zeta functions. Our two main results establish the smallest real pole for local zeta functions associated with residually nilpotent algebras, as well as its simplicity and residue whenever this algebra is graded. We thereby provide proof to parts of two conjectures raised by Rossmann and give a precise description of the $p$-asymptotic behaviour inside these algebras.",
+ "problems": [
+  {
+   "id": "2605.20422-01",
+   "label": "pole_exists_conjecture_Rossmann",
+   "attribution": "Rossmann (2014) , Conjecture II",
+   "statement": "Let $\\mathfrak{O}$ be a compact discrete valuation ring of characteristic zero (the ring of integers of a finite extension of $\\mathbb{Q}_p$), with residue field of size $q$. A finite-dimensional $\\mathfrak{O}$-algebra $A$ is a free $\\mathfrak{O}$-module of finite rank $n$ together with an $\\mathfrak{O}$-bilinear multiplication $A\\times A\\to A$. The multiplication need not be associative, Lie, or unital. A subalgebra of finite index is an $\\mathfrak{O}$-submodule $B\\subseteq A$ with $|A:B|<\\infty$ and $BB\\subseteq B$. An ideal is such a $B$ with $AB+BA\\subseteq B$. Let $a_{q^i}(A)$ and $a^{\\lhd}_{q^i}(A)$ be the numbers of subalgebras and ideals of index $q^i$. Define $\\zeta_A(t)=\\sum_{i\\ge0}a_{q^i}(A)t^i$ and $\\zeta^{\\lhd}_A(t)=\\sum_{i\\ge0}a^{\\lhd}_{q^i}(A)t^i$, where $t=q^{-s}$. These are known to be rational functions of $t$.\n\nConjecture (Rossmann 2014, Conjecture II): for every such $A$, both $\\zeta_A(t)$ and $\\zeta^{\\lhd}_A(t)$ have a pole at $t=1$. The paper notes that this is equivalent to $v_q(a^{*}_{q^i}(A))\\not\\to\\infty$ as $i\\to\\infty$, where $a^{*}$ denotes $a$ or $a^{\\lhd}$.\n\nNotes: the paper proves the conjecture for residually nilpotent $A$; there $a_{q^i}\\equiv a^{\\lhd}_{q^i}\\equiv1\\pmod q$. The general (non-residually-nilpotent) case remains open. The excerpt does not restate the precise definitions of 'algebra' and 'ideal' that Rossmann used. The reading above (arbitrary bilinear multiplication, two-sided ideals) is the standard one.",
+   "source_tex": "\\label{pole_exists_conjecture_Rossmann}\n    Let $A$ be a finite-dimensional $\\O$-algebra. Then $\\zeta_{A}(t)$ and $\\zeta^\\lhd_{A}(t)$ have a pole at $t=1$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2605.20422-02",
+   "label": "residue_conjecure_Rossmann",
+   "attribution": "Rossmann (2014) , Conjecture IV",
+   "statement": "Let $\\mathfrak{O}$ be a compact discrete valuation ring of characteristic 0 (a finite extension of $\\mathbb{Z}_p$), with residue field of cardinality $q$. Let $A$ be an $n$-dimensional $\\mathfrak{O}$-algebra, i.e. a free $\\mathfrak{O}$-module of rank $n$ with an $\\mathfrak{O}$-bilinear multiplication (not necessarily associative or Lie), and assume $A$ is nilpotent (some fixed length product of elements of $A$, under any bracketing, vanishes; equivalently the lower central series $A^1=A$, $A^{k+1}=\\sum_{i+j=k+1}A^iA^j$ reaches $0$). For $i\\ge 0$ let $a_{q^i}(A)$ (resp. $a^{\\lhd}_{q^i}(A)$) be the number of $\\mathfrak{O}$-subalgebras (resp. two-sided ideals) $B\\subseteq A$ of finite index $|A:B|=q^i$. Define the local zeta functions $\\zeta_A(t)=\\sum_{i\\ge0}a_{q^i}(A)t^i$ and $\\zeta^{\\lhd}_A(t)=\\sum_{i\\ge0}a^{\\lhd}_{q^i}(A)t^i$ (with $t=q^{-s}$); these are rational functions in $t$. Conjecture (Rossmann 2014, Conjecture IV): both $\\zeta_A(t)$ and $\\zeta^{\\lhd}_A(t)$ have a simple pole at $t=1$, with residue $\\lim_{t\\to1}(1-t)\\zeta(t)=\\binom{\\infty}{n-1}_q:=\\prod_{k=1}^{n-1}\\frac{1}{1-q^k}$ (the same as for the abelian algebra $\\mathfrak{O}^n$ with zero multiplication). Equivalently, $a_{q^i}(A)\\to\\binom{\\infty}{n-1}_q$ and $a^{\\lhd}_{q^i}(A)\\to\\binom{\\infty}{n-1}_q$ $p$-adically as $i\\to\\infty$. (Convention for the residue inferred from the paper's examples: $\\lim_{t\\to1}(1-t)\\zeta(t)$, possibly up to sign convention; $\\binom{\\infty}{n-1}_q$ interpreted as the $p$-adic limit of Gaussian binomials, which equals the product above.) The paper proves this for graded nilpotent algebras; the general (non-graded) nilpotent case remains open.",
+   "source_tex": "\\label{residue_conjecure_Rossmann}\n    Let $A$ be an $n$-dimensional nilpotent $\\O$-algebra. Then $\\zeta_{A}(t)$ and $\\zeta^\\lhd_{A}(t)$ have a simple pole at $t=1$ with residue $\\binom{\\infty}{n-1}_q$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Rings & Algebras"
+}

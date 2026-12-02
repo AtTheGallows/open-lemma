@@ -1,0 +1,68 @@
+{
+ "arxiv": "2606.14241",
+ "version": "v1",
+ "title": "An explicit formula for Koornwinder moments and Rains' positivity conjecture",
+ "authors": [
+  "Younggwang Cho",
+  "Donghyun Kim",
+  "Jang Soo Kim",
+  "Hojoon Lee",
+  "Jing Liu",
+  "Minho Song"
+ ],
+ "date": "2026-06-12",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "The asymmetric simple exclusion process (ASEP) is an important particle model with deep connections to orthogonal polynomials. Motivated by this connection, Corteel and Williams introduced the Koornwinder moments $M^{Z}_λ$ at $ t=q $, which generalize the moments of Askey--Wilson polynomials. They showed that the partition function of the two-species ASEP is equal to $M^{Z}_λ$ for a one-row partition $ λ$. In this paper, we investigate a conjecture of Rains on the positivity of the minimal numerator of the Koornwinder moment $M^{Z}_λ$. We derive the first explicit formula for this moment, thereby obtaining a precise formulation of the conjecture by determining the minimal denominator of $M^{Z}_λ$. We also propose a generalization of the conjecture for the more general Koornwinder moments $M^{Z}_{λ,μ}$ indexed by two partitions at special parameter values. We prove the generalized Rains' conjecture in two special cases: $(ξ,q)=(1,0)$ and $(ξ,q)=(1,1)$. For $(ξ,q)=(1,0)$, we construct a lattice path model and obtain a combinatorial formula for $M^{Z}_{λ,μ}$ in terms of non-intersecting lattice paths. For $(ξ,q)=(1,1)$, we establish an explicit product formula for $M^{Z}_{λ,μ}$ and give a combinatorial interpretation using lecture hall tableaux.",
+ "problems": [
+  {
+   "id": "2606.14241-01",
+   "label": null,
+   "attribution": "Rains' conjecture",
+   "statement": "Setting (following Corteel–Williams, \"Macdonald–Koornwinder moments and the two-species exclusion process\", Selecta 2018/2019, and Cho–Kim–Kim–Lee–Liu–Song 2026). Parameters: $\\xi,\\alpha,\\beta,\\gamma,\\delta,q$ are indeterminates.\n\nFor integers $N\\ge 0$ and $0\\le k\\le N$, let $Z_{N,k}=Z_{N,k}(\\xi;\\alpha,\\beta,\\gamma,\\delta;q)$ be the Koornwinder-moment entry of the paper. It is the (suitably normalized) partition function of the two-species open-boundary ASEP on $N$ sites and is tied to $k$. Equivalently, up to the normalization fixed in the paper, it is the weight generating function of rhombic staircase tableaux of the corresponding size, divided by a denominator. Lemma 3 of the paper states that $Z_{N,k}=\\widetilde Z_{N,k}/D_{N,k}$. Here $\\widetilde Z_{N,k}$ is the generating polynomial of rhombic staircase tableaux, with nonnegative integer coefficients, and $D_{N,k}$ is a product of factors $(\\alpha\\beta-q^i\\gamma\\delta)$ with $i\\in\\mathbb Z_{\\ge0}$. (The exact normalization of $Z_{N,k}$ and of the tableau weights must be taken from the paper or from Corteel–Williams. The excerpt does not reproduce it.)\n\nFor a partition $\\lambda=(\\lambda_1\\ge\\dots\\ge\\lambda_n\\ge0)\\in\\mathrm{Par}_n$ (at most $n$ parts), define the Koornwinder moment at $t=q$:\n$$M^Z_\\lambda=\\det\\big(Z_{\\lambda_i+n-i,\\;n-j}\\big)_{i,j=1}^n.$$\nEquivalently, it is the Corteel–Williams Koornwinder moment $K_\\lambda=\\det(Z_{\\lambda_i+2n-i-j})/\\det(Z_{2n-i-j})$, where $Z_m$ is the $m$-site two-species partition function.\n\nDefinitions:\n- A polynomial $g$ is a denominator of a rational function $f$ if $fg$ is a polynomial.\n- The minimal denominator of $M^Z_\\lambda$ is the lowest-degree polynomial of the form $D=\\prod_{i\\in I}(\\alpha\\beta-q^i\\gamma\\delta)$, with $I$ a multiset of nonnegative integers, such that $D\\,M^Z_\\lambda$ is a polynomial in $\\xi,\\alpha,\\beta,\\gamma,\\delta,q$. Such a $D$ exists because all denominators are of this form.\n- The minimal numerator is $D\\,M^Z_\\lambda$.\n\nConjecture (Rains; Corteel–Williams Conj. 4.4): for every $n$ and every $\\lambda\\in\\mathrm{Par}_n$, the minimal numerator of $M^Z_\\lambda(\\xi;\\alpha,\\beta,\\gamma,\\delta;q)$ is a polynomial in $\\xi,\\alpha,\\beta,\\gamma,\\delta,q$ with nonnegative integer coefficients.\n\nAmbiguity notes:\n1. The signs and normalizations of $D$ are fixed by the stated form $\\prod(\\alpha\\beta-q^i\\gamma\\delta)$. Positivity therefore depends on writing each factor as $\\alpha\\beta-q^i\\gamma\\delta$, not as its negative.\n2. The current paper gives an explicit formula for $M^Z_\\lambda$ and determines the minimal denominator. It proves a generalization for $M^Z_{\\lambda,\\mu}$ only at $(\\xi,q)=(1,0)$ and $(\\xi,q)=(1,1)$.",
+   "source_tex": "For a partition \\( \\lambda \\in \\Par_n \\), the minimal numerator of\n  \\( M^{Z}_{\\lambda}(\\xi; \\alpha, \\beta, \\gamma, \\delta; q) \\) is a polynomial\n  with nonnegative integer coefficients.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2606.14241-02",
+   "label": "con:gen_rains",
+   "attribution": "Generalized Rains' conjecture",
+   "statement": "Setting (definitions only partly given in the excerpt). Work in $\\mathbb{Q}(\\xi,\\alpha,\\beta,\\gamma,\\delta,q)$. For integers $m\\ge k\\ge 0$, let $Z_{m,k}\\in\\mathbb{Q}(\\xi,\\alpha,\\beta,\\gamma,\\delta,q)$ be the Corteel–Williams Koornwinder-moment entries at $t=q$ (generalized Askey–Wilson moments). They are defined in the source paper and in Corteel–Williams, **not in this excerpt**. For partitions $\\lambda,\\mu\\in\\mathrm{Par}_n$ (at most $n$ parts), $M^Z_{\\lambda,\\mu}$ is the two-partition Koornwinder moment. It is presumably $\\det\\big(Z_{\\lambda_i+n-i,\\,\\mu_j+n-j}\\big)_{i,j=1}^n$, which is consistent with $M^Z_{(1,1)}=M^Z_{(1,1),(0,0)}=Z_{2,1}Z_{1,0}-Z_{2,0}Z_{1,1}$. The exact definition must be taken from the paper.\n\nA $(0,1)$-substitution map is an operator $\\varphi$ that sets some (possibly none) of $\\xi,\\alpha,\\beta,\\gamma,\\delta,q$ to $0$ or $1$, such that $\\varphi(\\alpha\\beta-q^i\\gamma\\delta)$ is a non-constant polynomial for every integer $i\\ge0$. Let $D=\\prod_{i\\in I}(\\alpha\\beta-q^i\\gamma\\delta)$, with $I$ a multiset of nonnegative integers. The minimal denominator of $\\varphi(M^Z_{\\lambda,\\mu})$ is the lowest-degree $\\varphi(D)$ such that $\\varphi(D\\,M^Z_{\\lambda,\\mu})$ is a polynomial. The minimal numerator is $\\varphi(D\\,M^Z_{\\lambda,\\mu})$ for that $D$.\n\n**Conjecture.** Let $\\varphi$ be a $(0,1)$-substitution map with at least one of $\\varphi(q)=1$, $\\varphi(q)=0$, $\\varphi(\\alpha)=0$, $\\varphi(\\beta)=0$, $\\varphi(\\gamma)=0$, $\\varphi(\\delta)=0$. Then for all $n$ and all $\\lambda,\\mu\\in\\mathrm{Par}_n$, the minimal numerator of $\\varphi(M^Z_{\\lambda,\\mu})$ is a polynomial in $\\xi,\\alpha,\\beta,\\gamma,\\delta,q$ with nonnegative integer coefficients.\n\nNotes:\n- Without such a $\\varphi$ the statement fails, e.g. for $M^Z_{(3,2),(1,0)}$.\n- The paper proves only the cases $(\\xi,q)=(1,0)$ and $(\\xi,q)=(1,1)$.\n- Ambiguity: the definition of the substituted map's operation on the denominator when $\\varphi(\\alpha\\beta)=0$ is used as given.",
+   "source_tex": "\\label{con:gen_rains}\n  Let \\( \\varphi \\) be a \\( (0,1) \\)-substitution map such that\n  at least one of the following conditions holds:\n\\[\n\\varphi(q)=1,\\qquad\n\\varphi(q)=0,\\qquad\n\\varphi(\\alpha)=0,\\qquad\n\\varphi(\\beta)=0,\\qquad\n\\varphi(\\gamma)=0,\\qquad\n\\varphi(\\delta)=0.\n\\]\nFor partitions \\( \\lambda,\\mu\\in\\Par_n \\), the minimal numerator\nof \\( \\varphi(M^{Z}_{\\lambda,\\mu}) \\) is a polynomial with nonnegative\ninteger coefficients.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2606.14241-03",
+   "label": null,
+   "attribution": null,
+   "statement": "Setting (Corteel–Williams, at $t=q$). Let $P_\\lambda(x_1,\\dots,x_n;\\alpha,\\beta,\\gamma,\\delta;q,t)$ be the (symmetric) Koornwinder polynomials with $t=q$. Under Corteel–Williams' rescaling with an extra parameter $\\xi$ (the \"rescaled multivariate Askey–Wilson polynomials\"), the moments $M^Z_\\lambda=M^Z_\\lambda(\\xi;\\alpha,\\beta,\\gamma,\\delta;q)$ are rational functions in $\\xi,\\alpha,\\beta,\\gamma,\\delta,q$. The quantities $N^Z_\\lambda(\\xi;\\alpha,\\beta,\\gamma,\\delta;q)$ are coefficients that come from these rescaled polynomials; in Corteel–Williams' framework, they are the coefficients in the expansion that relates the monomial-type basis to the rescaled Koornwinder basis, with $M^Z_\\lambda$ obtained from them by inversion. **The excerpt does not give the precise definition of $N^Z_\\lambda$, so it has to be taken from the paper (or from Corteel–Williams).**\n\nMinimal denominator and minimal numerator. For a rational function $F$ in $\\xi,\\alpha,\\beta,\\gamma,\\delta,q$, take the lowest-degree polynomial $D=\\prod_{i\\in I}(\\alpha\\beta-q^i\\gamma\\delta)$, where $I$ is a multiset of nonnegative integers, such that $D\\cdot F$ is a polynomial. This $D$ is the minimal denominator, and $D\\cdot F$ is the minimal numerator. The paper defines this analogously for $\\varphi(M^Z_{\\lambda,\\mu})$. Here it is applied to $N^Z_\\lambda$ without any substitution, but this is implicit: the excerpt also does not prove that such a denominator exists for $N^Z_\\lambda$.\n\nConjecture. For every partition $\\lambda\\in\\mathrm{Par}_n$ (at most $n$ parts), the minimal numerator of $(-1)^{|\\lambda|}N^Z_\\lambda(\\xi;\\alpha,\\beta,\\gamma,\\delta;q)$ is a polynomial in $\\xi,\\alpha,\\beta,\\gamma,\\delta,q$ with nonnegative integer coefficients.",
+   "source_tex": "For a partition \\( \\lambda \\in \\Par_n \\), the minimal numerator of\n  \\( (-1)^{|\\lambda|}N^{Z}_{\\lambda}(\\xi; \\alpha, \\beta, \\gamma, \\delta; q) \\)\n  is a polynomial with nonnegative integer coefficients.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2606.14241-04",
+   "label": "con:N",
+   "attribution": null,
+   "statement": "Setting (following Cho–Kim–Kim–Lee–Liu–Song, \"An explicit formula for Koornwinder moments and Rains' positivity conjecture\", 2026). Let $\\alpha,\\beta,\\gamma,\\delta,q$ be indeterminates (the ASEP rates), and let $a,b,c,d$ be the Askey–Wilson parameters attached to them by the paper's Definition (def:alpha). In particular $abcd=\\gamma\\delta/(\\alpha\\beta)$, so $1-abcd\\,q^i=(\\alpha\\beta-q^i\\gamma\\delta)/(\\alpha\\beta)$. Let $Z_k(x)$ be the rescaled Askey–Wilson polynomials used in the paper. Write $\\sigma^Z_{n,k}$ for the coefficients in $x^n=\\sum_k \\sigma^Z_{n,k}Z_k(x)$, and $\\nu^Z_{n,k}$ for the dual coefficients in $Z_n(x)=\\sum_k \\nu^Z_{n,k}x^k$. For a partition $\\lambda\\in\\mathrm{Par}_n$ (at most $n$ parts), the Koornwinder moment $M^Z_\\lambda$ is the multivariate analogue built from $\\sigma^Z$ (Corteel–Williams, at $t=q$). $N^Z_\\lambda$ is its dual, built in the same way from the $\\nu^Z$, i.e. from the coefficient matrix inverse to $\\sigma^Z$. The paper proves that $M^Z_\\lambda\\prod_{(i,j)\\in\\lambda}(\\alpha\\beta-q^{2n-2-i+j}\\gamma\\delta)$ is a polynomial, and that this product is exactly the minimal denominator of $M^Z_\\lambda$.\n\n**Conjecture.** For $\\lambda\\in\\mathrm{Par}_n$, the minimal denominator of $N^Z_\\lambda$ is\n$$\\prod_{(i,j)\\in\\lambda}\\bigl(\\alpha\\beta-q^{\\lambda_i-\\lambda'_j+2n-2-i+j}\\gamma\\delta\\bigr),$$\nwhere $(i,j)$ ranges over the cells of the Young diagram of $\\lambda$ and $\\lambda'$ is the conjugate partition. Equivalently, multiplying $N^Z_\\lambda$ by this product gives a polynomial in $\\alpha,\\beta,\\gamma,\\delta,q$, and no proper divisor of the product does so.\n\nAmbiguities: the excerpt does not give the precise definition of $N^Z_\\lambda$ (determinantal / Cauchy-dual construction), the exact map $(\\alpha,\\beta,\\gamma,\\delta)\\mapsto(a,b,c,d)$, or the normalisation of $Z_k$. It also does not say in which ring the \"minimal denominator\" is taken (presumably $\\mathbb{Z}[\\alpha,\\beta,\\gamma,\\delta,q]$, up to units or monomials). All of these must be taken from the paper.",
+   "source_tex": "\\label{con:N}\n  For \\( \\lambda\\in\\Par_n \\), the minimal denominator of \\( N_\\lambda^Z \\) is given by\n  \\[\n    \\prod_{(i, j) \\in \\lambda} \\left(\\alpha \\beta - q^{\\lambda_i - \\lambda'_j+2n-2 - i+ j}\\gamma \\delta\\right).\n  \\]",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Algebraic Combinatorics"
+}

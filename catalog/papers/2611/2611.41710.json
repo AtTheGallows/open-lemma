@@ -1,0 +1,52 @@
+{
+ "arxiv": "2611.41710",
+ "version": "v1",
+ "title": "Small poles of local zeta functions of groups and algebras",
+ "authors": [
+  "Jan Moritz Petschick",
+  "Tomas Reunbrouck"
+ ],
+ "date": "2026-11-30",
+ "category": "math.GR",
+ "area": "Algebra",
+ "abstract": "We study the smallest real parts of poles of local subalgebra and ideal zeta functions associated with nilpotent and soluble $p$-adic algebras. By the application of methods developed by the second named author in [Reu26], we give a positive answer to a conjecture due to Rossmann, stated in [TR14]: The residue of the least real pole $s = 0$ of the local subalgebra zeta function of a nilpotent $p$-adic algebra agrees with the residue of the pole of the corresponding zeta function of the abelian algebra of the same rank. In fact, we provide a positive universal lower bound for the real part of a pole with positive real part for nilpotent algebras of fixed rank. Furthermore, we provide stronger lower bounds for specific classes of nilpotent algebras, as well as for soluble Lie algebras.",
+ "problems": [
+  {
+   "id": "2611.41710-01",
+   "label": "pole_exists_conjecture_Rossmann",
+   "attribution": "Conjecture II, see also",
+   "statement": "Let $\\mathfrak{O}$ be a compact discrete valuation ring of characteristic $0$ with residue field $\\mathbb{F}_q$ (e.g. a finite extension of $\\mathbb{Z}_p$). Let $A$ be an $\\mathfrak{O}$-algebra of finite rank, meaning a free $\\mathfrak{O}$-module $A\\cong\\mathfrak{O}^n$ with an $\\mathfrak{O}$-bilinear multiplication $A\\times A\\to A$. No associativity, Lie, nilpotency or unit condition is imposed. A subalgebra of finite index is an $\\mathfrak{O}$-submodule $\\Lambda\\subseteq A$ of finite index with $\\Lambda\\Lambda\\subseteq\\Lambda$. An ideal is a finite-index submodule with $A\\Lambda+\\Lambda A\\subseteq\\Lambda$. Let $a_{m}(A)$ and $a^{\\lhd}_{m}(A)$ be the number of subalgebras and ideals of index $m$, respectively, and set\n$$\\zeta_A(s)=\\sum_{\\Lambda\\le A}|A:\\Lambda|^{-s}=\\sum_{i\\ge0}a_{q^i}(A)\\,q^{-is},\\qquad \\zeta^{\\lhd}_A(s)=\\sum_{i\\ge0}a^{\\lhd}_{q^i}(A)\\,q^{-is}.$$\nBy Grunewald–Segal–Smith these are rational functions in $t=q^{-s}$, so they extend meromorphically to $\\mathbb{C}$.\n\n**Conjecture** (Rossmann, Conjecture II in [TR14]). For every such $A$, both $\\zeta_A(s)$ and $\\zeta^{\\lhd}_A(s)$ have a pole at $s=0$, i.e. the rational functions in $t$ have a pole at $t=1$.\n\nThe conjecture does not require the pole to be simple. For the abelian (zero-multiplication) algebra $\\mathfrak{O}^n$ we have $\\zeta_{\\mathfrak{O}^n}(s)=\\prod_{i=0}^{n-1}(1-q^{i-s})^{-1}$, which has a simple pole at $0$. Known cases: Reunbrouck [Reu26] proved the conjecture for residually nilpotent $\\mathfrak{O}$-algebras of finite rank. The general case, which includes non-nilpotent algebras such as semisimple, soluble and non-associative ones, remains open as far as this paper states.",
+   "source_tex": "\\label{pole_exists_conjecture_Rossmann}\n    Let $A$ be an $\\O$-algebra of finite rank. Then $\\zeta_{A}$ and $\\zeta^\\lhd_{A}$ have a pole at $0$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2611.41710-02",
+   "label": "con:rossmann IV",
+   "attribution": "Conjecture IV, see also",
+   "statement": "Let $\\mathfrak{O}$ be a compact discrete valuation ring of characteristic $0$ (a finite extension of $\\mathbb{Z}_p$) with residue field $\\mathbb{F}_q$. An $\\mathfrak{O}$-algebra of rank $n$ is a free $\\mathfrak{O}$-module $A\\cong\\mathfrak{O}^n$ with an $\\mathfrak{O}$-bilinear multiplication $A\\times A\\to A$. It need not be associative or Lie. $A$ is nilpotent if there is a $c$ such that every product of $c$ elements of $A$, under any bracketing, is $0$. (The source does not spell out which notion of nilpotency it uses for non-associative algebras; this is the standard one.)\n\nFor $k\\ge 0$, let $a_{q^k}(A)$ be the number of subalgebras $\\Lambda\\le A$ of index $q^k$, that is, $\\mathfrak{O}$-submodules closed under multiplication. Let $a^{\\lhd}_{q^k}(A)$ be the number of two-sided ideals of index $q^k$. Define\n$$\\zeta_A(s)=\\sum_{k\\ge0}a_{q^k}(A)\\,q^{-ks}\\quad\\text{and}\\quad\\zeta^{\\lhd}_A(s)=\\sum_{k\\ge0}a^{\\lhd}_{q^k}(A)\\,q^{-ks}.$$\nBoth are rational functions in $T=q^{-s}$. For the abelian algebra (zero multiplication) on $\\mathfrak{O}^n$,\n$$\\zeta_{\\mathfrak{O}^n}(s)=\\prod_{i=0}^{n-1}\\frac{1}{1-q^{i-s}}.$$\nThis function has a simple pole at $s=0$. Equivalently, the limit $\\lim_{s\\to0}(1-q^{-s})\\,\\zeta_{\\mathfrak{O}^n}(s)$ exists and equals $\\prod_{i=1}^{n-1}(1-q^{i})^{-1}$.\n\n**Conjecture (Rossmann, Conjecture IV).** If $A$ is a nilpotent $\\mathfrak{O}$-algebra of rank $n$, then $\\zeta_A(s)$ and $\\zeta^{\\lhd}_A(s)$ have a simple pole at $s=0$ with the same residue as $\\zeta_{\\mathfrak{O}^n}$. In terms of $T=q^{-s}$, this means\n$$(1-T)\\,\\zeta^{(\\lhd)}_A\\big|_{T=1}=\\prod_{i=1}^{n-1}\\frac{1}{1-q^{i}}.$$\n\n**Status.** The paper proves the statement for $\\zeta_A$ (subalgebras). The part about $\\zeta^{\\lhd}_A$ (ideals) is still open in general. It was previously known only for graded nilpotent algebras (Reunbrouck 2026).",
+   "source_tex": "\\label{con:rossmann IV}\n    Let $A$ be a nilpotent $\\O$-algebra of rank $n$. Then $\\zeta_{A}$ and $\\zeta^\\lhd_{A}$ have a simple pole at $0$ with the same residue as the simple pole at $0$ of $\\zeta_{\\O^n}$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2611.41710-03",
+   "label": null,
+   "attribution": null,
+   "statement": "Let $\\mathfrak O$ be the ring of integers of a finite extension $K$ of $\\mathbb Q_p$, with residue field of cardinality $q$. An $\\mathfrak O$-algebra of rank $n$ is a free $\\mathfrak O$-module $A\\cong\\mathfrak O^n$ with an $\\mathfrak O$-bilinear multiplication $A\\times A\\to A$ (not necessarily associative or Lie). $A$ is nilpotent if there is $c$ such that every product of $c+1$ elements of $A$, with any bracketing, is zero. For $A$ define\n$$\\zeta_A(s)=\\sum_{\\Lambda}|A:\\Lambda|^{-s},\\qquad \\zeta_A^{\\lhd}(s)=\\sum_{I}|A:I|^{-s},$$\nwhere $\\Lambda$ runs over the $\\mathfrak O$-subalgebras of finite index (sub-$\\mathfrak O$-modules closed under multiplication) and $I$ over the two-sided ideals of finite index. These are rational functions of $q^{-s}$ (Grunewald–Segal–Smith). Let $\\zeta_{\\mathfrak O^n}(s)=\\prod_{i=0}^{n-1}(1-q^{i-s})^{-1}$ be the zeta function counting all finite-index submodules of $\\mathfrak O^n$. Set $\\delta_A=\\zeta_A-\\zeta_{\\mathfrak O^n}$ and $\\delta_A^{\\lhd}=\\zeta_A^{\\lhd}-\\zeta_{\\mathfrak O^n}$, and let $\\omega_A$ (resp. $\\omega_A^{\\lhd}$) be the smallest real part of a pole of $\\delta_A$ (resp. $\\delta_A^{\\lhd}$) (by convention $+\\infty$ if there is no pole). Equivalently, $\\omega$ measures the rate $\\liminf_i \\nu_q(a_{q^i}(A)-a_{q^i}(\\mathfrak O^n))/i$.\n\nConjecture (2*): if $A$ is a nilpotent $\\mathfrak O$-algebra of finite rank $n$, then $\\omega_A>0$ and $\\omega_A^{\\lhd}>0$. This implies Rossmann's Conjecture IV: $\\zeta_A$ and $\\zeta_A^{\\lhd}$ have a simple pole at $s=0$ with the same residue as $\\zeta_{\\mathfrak O^n}$.\n\nStatus: the paper proves the subalgebra part ($\\omega_A\\ge (w(A)+1)^{-1}>0$, where $w(A)=\\sum_k (k-1)r_k$ and $r_k$ are the ranks of the upper annihilator series). The part about ideals ($\\omega_A^{\\lhd}>0$) is still open in general. Earlier work (Reu26) proved it for subalgebras of graded nilpotent algebras.",
+   "source_tex": "Let $A$ be a nilpotent $\\O$-algebra of rank $n$. Then $\\omega_A > 0$ and $\\omega_A^\\lhd > 0$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Group Theory"
+}

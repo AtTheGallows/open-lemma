@@ -1,0 +1,41 @@
+{
+ "arxiv": "2611.19371",
+ "version": "v1",
+ "title": "Bumpless pipe dreams for involutions and shifted plane partitions",
+ "authors": [
+  "Eric Marberg",
+  "Alejandro H. Morales",
+  "Tianyi Yu"
+ ],
+ "date": "2026-11-14",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "This article studies a triangular variant of bumpless pipe dreams for involutions in the symmetric group. We prove that a natural weight generating function for these objects recovers all involution Schubert polynomials. For vexillary involutions, we derive a $K$-theoretic extension of this result that gives a new formula for orthogonal Grothendieck polynomials. In the course of showing this formula, we compute a diagonal term order Gröbner basis for the defining ideals of symmetric matrix Schubert varieties associated to vexillary involutions. As applications, we prove a conjectured product formula for principal specializations of involution Schubert polynomials. We go on to derive a shifted analogue of the Fomin--Kirillov formula counting bounded plane partitions. This analogue proves the straight-shape case of a conjecture of Ferroni, Morales, and Panova on the Ehrhart positivity for the order polytopes of shifted partitions. We also conjecture a bumpless pipe dream formula for involution Grothendieck polynomials and discuss connections with diagonally symmetric alternating sign matrices and asymptotics of principal specializations.",
+ "problems": [
+  {
+   "id": "2611.19371-01",
+   "label": null,
+   "attribution": null,
+   "statement": "Setting (from Marberg–Morales–Yu). Let I_n be the set of involutions z in S_n (z=z^{-1}). Let \\circ denote the Demazure product on S_n. Let \\beta be a formal parameter and \\fkG_w(x;0) the (single) Grothendieck polynomial of w in S_n in variables x_1,x_2,... with deformation parameter \\beta (x\\oplus y = x+y+\\beta xy). Let \\ellinv(z) = (\\ell(z)+\\mathrm{cyc}'(z))/2 where \\ell is the Coxeter length and the quantity is the involution length (the minimal length of w with w^{-1}\\circ w = z in the Demazure sense; equivalently the number of Bruhat-covering steps of the involution length function; the paper's \\ellinv(z) = (\\ell(z)+\\#\\{i<z(i)\\})/2). The involution Grothendieck polynomial is\n \\hat G_z = \\sum_{w in S_n, w^{-1}\\circ w = z} \\beta^{\\ell(w)-\\ellinv(z)} \\fkG_w(x;0).\n Let InvBPD(z) and KInvBPD(z) be, respectively, the sets of triangular (lower-triangular, including the diagonal) bumpless pipe dreams for z and their K-theoretic (non-reduced) extension, as defined in the paper (tile types including blank, JTILE and JDIAG tiles; blank(D) is the set of blank positions (i,j) with i>=j in the lower triangle, upturn(D) is the set of lower-triangular positions (k,l) with D_{kl} in {JTILE, JDIAG}). The exact tile definitions are in the paper and are NOT reproduced here (the statement is not fully self-contained).\nConjecture (tested for n<=8): for every z in I_n,\n \\hat G_z = \\sum_{D in KInvBPD(z)} \\beta^{|blank(D)|-\\ellinv(z)} \\prod_{(i,j) in blank(D)} x_{i\\oplus j} \\prod_{(k,l) in upturn(D)} (1+\\beta x_{k\\oplus l}),\n where x_{i\\oplus j} := x_i if i=j and x_i\\oplus x_j = x_i+x_j+\\beta x_i x_j if i\\neq j.",
+   "source_tex": "If $z \\in \\Invol$ is any involution then \\[\n  \\iG_z = \\sum_{D \\in \\kInvBPD(z)} \\beta^{|\\blank(D)| -\\ellinv(z)}\\prod_{(i,j) \\in \\blank(D)}\n  x_{i\\oplus j}\n \\prod_{(k,l) \\in \\upturn(D)}\n (1+\\beta x_{k\\oplus l})\n\\]\nwhere $x_{i\\oplus j}$ is defined to be $x_i $ when $i=j$\nand to be $x_i \\oplus x_j = x_i + x_j + \\beta x_ix_j$ when $i\\neq j$.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2611.19371-02",
+   "label": "iG-conj",
+   "attribution": null,
+   "statement": "Setting (as in Marberg–Morales–Yu, \"Bumpless pipe dreams for involutions and shifted plane partitions\"; several definitions are NOT given in the excerpt and must be taken from the paper). Let $I_n=\\{z\\in S_n: z=z^{-1}\\}$ be the set of involutions in the symmetric group $S_n$. For $z\\in I_n$, $\\hat{\\mathfrak G}_z$ (written \\iG_z) is the involution (orthogonal) Grothendieck polynomial in $x_1,x_2,\\dots$ with deformation parameter $\\beta$, and $\\ell_{\\rm inv}(z)=(\\ell(z)+\\mathrm{cyc}(z))/2$ is the involution length (the usual formula, to be confirmed from the paper), where $\\ell$ is the Coxeter length and $\\mathrm{cyc}(z)$ the number of 2-cycles plus fixed points... (the exact definition must be checked in the paper). The set $\\widehat{\\mathrm{InvBPD}}(z)$ consists of triangular bumpless pipe dreams $D$ (tilings of the lower-triangular part of the $n\\times n$ grid by blank, pipe-crossing, elbow, and upturn tiles, with diagonal labels given by the convention defining $\\hat\\pi$) such that $\\hat\\pi(D)\\circ\\hat\\pi(D)^{-1}=z$ in the paper's Demazure-type product, where $\\hat\\pi(D)$ is the permutation read off from the pipe labels (it need not equal the usual $\\pi(D)$). Weight: $\\widehat{\\mathrm{wt}}(D)=\\prod_{(i,j)\\in \\mathrm{blank}(D)} x_{i\\oplus j}\\prod_{(i,j)\\in \\mathrm{upturn}(D)}(1+\\beta x_{i\\oplus j})$, where $x_{i\\oplus j}=x_i$ if $i=j$ and $x_{i\\oplus j}=x_i\\oplus x_j=x_i+x_j+\\beta x_ix_j$ if $i\\ne j$ (so $1+\\beta x_{i\\oplus j}=(1+\\beta x_i)(1+\\beta x_j)$ for $i\\neq j$).\n\nConjecture: for every $n$ and every $z\\in I_n$,\n$$\\hat{\\mathfrak G}_z=\\sum_{D\\in\\widehat{\\mathrm{InvBPD}}(z)}\\beta^{|\\mathrm{blank}(D)|-\\ell_{\\rm inv}(z)}\\,\\widehat{\\mathrm{wt}}(D).$$\nAmbiguities: exact definitions of $\\hat\\pi$, the tile types, the sign/β convention of $\\hat{\\mathfrak G}_z$ and $\\ell_{\\rm inv}$ are not in the excerpt. The paper proves the vexillary case; the general case is open.",
+   "source_tex": "\\label{iG-conj}\nFor each $z \\in \\Invol $ it holds that\n$\n\\iG_z = \\sum_{D \\in \\kInvBPD(z)} \\beta^{ |\\blank(D)|-\\ellinv(z)}\\cdot \\hatkweight(D).\n$",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Symmetric Functions"
+}

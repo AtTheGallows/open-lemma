@@ -1,0 +1,28 @@
+{
+ "arxiv": "2611.37793",
+ "version": null,
+ "title": "Arithmetic normality and pseudorandomness of $p$-adic scaling maps",
+ "authors": [
+  "Sage Bothwell",
+  "Clayton Petsche"
+ ],
+ "date": "2026-11-27",
+ "category": "math.NT",
+ "area": "Number Theory",
+ "abstract": "We consider the class of $p$-adic scaling maps $f:\\mathbb{Z}_p\\to\\mathbb{Z}_p$. Given such a map $f$ and a seed $α\\in\\mathbb{Z}_p$, we consider the $p$-ary itinerary sequence associated to the forward $f$-orbit of $α$ through the partition of $\\mathbb{Z}_p$ into its $p$ distinct congruence classes modulo $p$. We conjecture that these itinerary sequences are normal in the arithmetic case of a $p$-adic scaling polynomial $f(x)\\in\\mathbb{Q}[x]$ with rational coefficients and a non-preperiodic rational seed $α\\in\\mathbb{Q}\\cap\\mathbb{Z}_p$, and we investigate numerically the plausibility of this conjecture in $2$-adic examples. We also prove a weak normality result for arbitrary $p$-scaling maps. We consider the itineraries of $2$-adic scaling maps as pseudorandom number generators, and we use using empirical statistical tests to assess their viability.",
+ "problems": [
+  {
+   "id": "2611.37793-01",
+   "label": "ScalingArithNormalConjIntro",
+   "attribution": null,
+   "statement": "Definitions. A $p$-adic scaling map is a map $f:\\mathbb{Z}_p\\to\\mathbb{Z}_p$ as defined in the paper (the precise definition is NOT given in the supplied text; it is such that, by the paper's conjugacy theorem, $\\alpha\\mapsto(\\overline{f^n(\\alpha)})_{n\\ge0}$ is a topological conjugacy (homeomorphism) from $(\\mathbb{Z}_p,f)$ to the full one-sided shift $(\\Sigma_p^{\\mathbb{N}},\\sigma)$, where $\\Sigma_p=\\{0,\\dots,p-1\\}$ and $\\bar{x}$ denotes $x \\bmod p$; it is also measure-preserving for Haar measure, and so on). The itinerary of $\\alpha$ is $(\\overline{f^n(\\alpha)})_{n\\ge 0}\\in\\Sigma_p^{\\mathbb{N}}$. A sequence $\\mathbf{k}\\in\\Sigma_p^{\\mathbb{N}}$ is normal if every finite word $w$ of length $r$ over $\\Sigma_p$ occurs in $\\mathbf{k}$ with asymptotic frequency $1/p^r$ (the paper's §NormalSeedsSect gives the precise definition, presumably frequency of occurrences at positions $n<N$ as $N\\to\\infty$). A point $\\alpha$ is a normal seed for $f$ if its itinerary is normal. A point is $f$-preperiodic if its forward orbit is finite.\n\nConjecture. Let $f:\\mathbb{Z}_p\\to\\mathbb{Z}_p$ be a $p$-adic scaling map defined by a polynomial $f(x)\\in\\mathbb{Q}[x]$ (so $f$ maps $\\mathbb{Z}_p$ to $\\mathbb{Z}_p$), and let $\\alpha\\in\\mathbb{Q}\\cap\\mathbb{Z}_p$. If $\\alpha$ is not $f$-preperiodic, then $\\alpha$ is a normal seed for $f$.\n\nNote: there are only finitely many rational preperiodic points for such $f$ (of degree at least 2) by Northcott. Ambiguity: the exact definition of \"scaling map\" and the exact notion of frequency are in the paper and are not reproduced in the given text.",
+   "source_tex": "\\label{ScalingArithNormalConjIntro}\nLet $f:\\ZZ_p\\to\\ZZ_p$ be a $p$-adic scaling map defined by a polynomial $f(x)\\in\\QQ[x]$, and let $\\alpha\\in\\QQ\\cap\\ZZ_p$.  If $\\alpha$ is not $f$-preperiodic, then $\\alpha$ is a normal seed for $f$.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Arithmetic Geometry"
+}

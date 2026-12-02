@@ -1,0 +1,28 @@
+{
+ "arxiv": "2610.16394",
+ "version": "v1",
+ "title": "Dynamical generalizations of the two-point Chowla conjecture",
+ "authors": [
+  "Biao Wang",
+  "Shaoyun Yi"
+ ],
+ "date": "2026-10-12",
+ "category": "math.NT",
+ "area": "Number Theory",
+ "abstract": "In 1965, Chowla conjectured that the values of the Liouville function become asymptotically uncorrelated at consecutive natural numbers. Recently, the two-point case is resolved by OpenAI. In 2026, Charamaras and Richter conjectured a generalization of the Chowla conjecture to the asymptotic independence of the consecutive prime Omega functions. In this article, we prove the two-point case of their conjecture. As a consequence, we obtain a dynamical generalization of the two-point Chowla conjecture.",
+ "problems": [
+  {
+   "id": "2610.16394-01",
+   "label": "conj_functional_chowla_str",
+   "attribution": null,
+   "statement": "Let $\\Omega(n)$ denote the number of prime factors of $n\\ge1$ counted with multiplicity, with $\\Omega(1)=0$, and let $\\mathbb N=\\{0,1,2,\\dots\\}$.\n\n**Conjecture (Charamaras–Richter, Conjecture 1.10).** For every integer $k\\ge1$ and every bounded function $a:\\mathbb N^k\\to\\mathbb C$,\n$$\\frac1N\\sum_{n=1}^N a\\big(\\Omega(n),\\Omega(n+1),\\dots,\\Omega(n+k-1)\\big)=\\frac1{N^k}\\sum_{1\\le n_1,\\dots,n_k\\le N} a\\big(\\Omega(n_1),\\dots,\\Omega(n_k)\\big)+o_{N\\to\\infty}(1).$$\nIn other words, the values of $\\Omega$ at $k$ consecutive integers are asymptotically independent in distribution, uniformly with respect to bounded test functions $a$. (Read literally, the $o(1)$ term may depend on $a$; the paper's $k=2$ theorem is uniform with error $O(\\|a\\|_\\infty(\\log\\log\\log N)^{5/2}/\\sqrt{\\log\\log N})$.)\n\nStatus: $k=1$ is trivial. In the source paper, $k=2$ is proved (Wang–Yi), even for general pairs of linear forms $a_1n+b_1$, $a_2n+b_2$ with $a_1b_2-a_2b_1\\ne0$. The case $k\\ge3$ remains open. Taking $a(x_1,\\dots,x_k)=\\prod_i(-1)^{x_i}$ shows that the conjecture implies the $k$-point Chowla conjecture $\\frac1N\\sum_{n\\le N}\\lambda(n)\\lambda(n+1)\\cdots\\lambda(n+k-1)=o(1)$, where $\\lambda=(-1)^{\\Omega}$.",
+   "source_tex": "{CharamarasRichter2025}}]\n\\label{conj_functional_chowla_str}\nFor any positive $k\\in\\N$ and any bounded $a\\colon\\N^k\\to\\C$, we have\n$$\n\\frac1N\\sum_{n=1}^N a\\big(\\Omega(n),\\Omega(n+1),\\dots,\\Omega(n+k-1)\\big)\n= \\frac{1}{N^{k}} \\sum_{1\\leq n_1,\\dots, n_k\\leq N}  a\\big(\\Omega(n_1),\\dots,\\Omega(n_k)\\big) + \\oh_{N\\to\\infty}(1).\n$$",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Analytic Number Theory"
+}

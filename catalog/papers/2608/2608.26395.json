@@ -1,0 +1,63 @@
+{
+ "arxiv": "2608.26395",
+ "version": "v1",
+ "title": "Isoperimetric problems related to extremal diameter graphs in 3D: theoretical and numerical aspects",
+ "authors": [
+  "Beniamin Bogosel"
+ ],
+ "date": "2026-08-26",
+ "category": "math.OC",
+ "area": "Computer Science",
+ "abstract": "We study optimization problems for separable functionals of the Euclidean or spherical lengths of dual edge pairs in finite extremal unit-diameter configurations in three dimensions. For a fixed diameter graph, these problems lead to nonconvex constrained optimization of the vertex coordinates. We first prove that a convergent sequence of extremal configurations retains an extremal geometric core after coincident points are merged and vertices incident to at most one diameter are removed. A spherical Crofton argument then gives a sharp lower bound for additive concave functionals, attained by the regular tetrahedron. We also analyze the effect of inserting or deleting dangling vertices. For the sum of products of spherical dual-edge lengths, we obtain an exact supremal reformulation of the three-dimensional Blaschke--Lebesgue area problem. The numerical study uses all 10,644 available extremal configurations with at most 16 vertices. We combine direct evaluation with gradient-based local optimization on each fixed graph and reconstruct the intrinsic diameter graph and its dual pairs after vertex collisions. For every supplied graph, the selected verified endpoint contains a regular tetrahedron. These computations do not certify the global maximum for any fixed graph, but they motivate structural conjectures connecting tetrahedral containment with the Blaschke--Lebesgue problem.",
+ "problems": [
+  {
+   "id": "2608.26395-01",
+   "label": "conj:meissner",
+   "attribution": null,
+   "statement": "A convex body $K\\subset\\mathbb{R}^3$ (compact, convex, with nonempty interior) has constant width $w>0$ if for every unit vector $u\\in S^2$ the distance between the two supporting planes of $K$ orthogonal to $u$ is $w$, i.e. $h_K(u)+h_K(-u)=w$, where $h_K$ is the support function. Let $T$ be a regular tetrahedron with edge length $w$ and vertices $p_1,\\dots,p_4$. The Reuleaux tetrahedron is $\\bigcap_{i=1}^4 B(p_i,w)$; it does not have constant width. A Meissner tetrahedron is obtained from it by choosing three edges of $T$ that share a vertex or that form a triangle, and replacing the curved part of the Reuleaux tetrahedron near each chosen edge with the surface of revolution (a spindle-type surface) obtained by rotating the circular arc that joins the two endpoints of the edge, centred at a point of the opposite (dual) edge, about the chosen edge. This gives two non-congruent bodies of constant width $w$ (the \"vertex\" and \"face\" types). They have equal volume and equal surface area.\n\n**Conjecture (Bonnesen–Fenchel, often called Meissner's conjecture).** Among all convex bodies of constant width $w$ in $\\mathbb{R}^3$, the Meissner tetrahedra minimise the volume. Since Blaschke's relation $V(K)=\\tfrac{w}{2}S(K)-\\tfrac{\\pi}{3}w^3$ holds for every body of constant width $w$ in $\\mathbb{R}^3$, minimising the volume is equivalent to minimising the surface area $S(K)$. With $w=1$, the conjectured minimum volume is $V=\\left(\\tfrac{2}{3}-\\tfrac{\\sqrt3}{4}\\arccos\\tfrac13\\right)\\pi\\approx0.4198$.\n\nWeaker partial versions discussed in the source: (a) every Meissner polyhedron (a constant-width body built from a finite extremal unit-diameter set in $\\mathbb{R}^3$ by the analogous spindle-replacement construction along dual edge pairs) has surface area at least that of the Meissner tetrahedron. Equivalently, using the source's formula $|\\partial M| = 2\\pi - 2\\sum_{i=1}^{m-1} f(\\theta(e_i),\\theta(e_i'))$, where $f(x,y)=y\\cos\\frac y2\\arcsin\\!\\left(\\frac{\\sin(x/2)}{\\cos(y/2)}\\right)$ and $\\theta$ denotes spherical lengths of dual edges, $\\sum_i f(\\theta(e_i),\\theta(e_i'))$ is maximised by the regular tetrahedron. This partial version is not the conjecture itself.",
+   "source_tex": "\\label{conj:meissner}\n  The Meissner tetrahedron minimizes the volume, or equivalently the area, among all three-dimensional bodies of fixed constant width.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2608.26395-02",
+   "label": "conj:partition-realization",
+   "attribution": "partition realization",
+   "statement": "Setting. A finite set $X=\\{x_1,\\dots,x_m\\}\\subset\\mathbb R^3$ of diameter $1$ is extremal if it realizes the Vázsonyi maximum of $2m-2$ unit-distance (diameter) pairs; its diameter graph is $D$. Bogosel (earlier work, Prop. 3.3 of the Meissner paper) associates to every nondegenerate extremal set a \"nondegenerate linked two-coloured partition\" of the unit sphere $S^2$. It consists of antipodal pairs of spherical polygons labelled by the vertices $1,\\dots,m$, and of $m-1$ antipodal pairs of spherical rectangles. Each rectangle has cyclic corners $u_{ki},u_{kj},u_{\\ell j},u_{\\ell i}\\in S^2$, where $u_{ab}$ is the unit vector attached to the oriented edge $ab\\in E(D)$. The partition is non-overlapping and complete (it covers $S^2$). Every boundary arc has spherical length $\\le\\pi/3$. After antipodal pairs are identified, the incidences give a quadrangular cell decomposition of $\\mathbb{RP}^2$ whose 1-skeleton is the graph $D$ on $m$ vertices with $2m-2$ edges. **The precise axioms (\"linked\", \"two-coloured\", \"nondegenerate\") are not given in the excerpt and must be taken from the source paper and arXiv work of Bogosel on Meissner polyhedra. The statement is therefore not fully pinned down here.**\n\nProven fact (Prop. in the paper). Such a partition determines points $x_1,\\dots,x_m\\in\\mathbb R^3$, unique up to translation, with $x_j-x_i=u_{ij}$ for every $ij\\in E(D)$, so $|x_j-x_i|=1$ on $D$. If $ij$ labels a rectangle side of spherical length $\\alpha_{ij}$, then $|x_i-x_j|=2\\sin(\\alpha_{ij}/2)\\le 1$.\n\nConjecture. The reconstructed points $x_1,\\dots,x_m$ are pairwise distinct and satisfy $|x_i-x_j|\\le 1$ for all $1\\le i<j\\le m$. Equivalently, non-overlap and completeness of the spherical partition, together with the bound $\\alpha\\le\\pi/3$ on its boundary arcs, force the global diameter bound also for pairs that are neither prescribed diameters nor rectangle sides. Together with Vázsonyi's theorem, this would make nondegenerate extremal unit-diameter sets modulo rigid motions equivalent to such partitions modulo $O(3)$.",
+   "source_tex": "\\label{conj:partition-realization}\nThe points reconstructed from a nondegenerate linked two-coloured partition\nare distinct and satisfy\n\\begin{equation}\\label{eq:partition-global-diameter}\n |x_i-x_j|\\leq1\\qquad(1\\leq i<j\\leq m).\n\\end{equation}\nEquivalently, the non-overlap and completeness of the spherical partition,\ntogether with the bound $\\alpha\\leq\\pi/3$ on its boundary arcs, force the\nglobal diameter bound for pairs which are neither prescribed diameters nor\nrectangle sides.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2608.26395-03",
+   "label": "conj:product-decoration",
+   "attribution": null,
+   "statement": "Setting. A finite set $X\\subset\\mathbb R^3$ with $\\operatorname{diam}X=1$ has diameter graph $\\mathcal D(X)$: vertices are the points of $X$, and $pq$ is an edge iff $|p-q|=1$. By the Grünbaum–Heppes–Straszewicz theorem, $|E(\\mathcal D)|\\le 2|X|-2$. $X$ is called *extremal* if equality holds. For extremal $X$, the ball polyhedron $B(X)=\\bigcap_{p\\in X}B(p,1)$ has a combinatorial structure dual to the diameter graph (Kupitz–Martini–Perles). Each diameter $pq$ is paired with a dual edge $p'q'$, giving a set $\\mathcal E$ of dual edge pairs. For each pair one takes the spherical (geodesic) lengths of the corresponding circular arcs on the unit spheres centred at the endpoints. The functional $J^{\\theta}_{\\rm prod}(X)$ is a sum, over the dual pairs, of products of these spherical dual-edge lengths. It depends on a parameter $\\theta$ (presumably a normalisation or weight), which the excerpt does not define. The paper shows that its supremum, taken over all extremal sets, gives an exact reformulation of the 3D Blaschke–Lebesgue (minimal-volume constant-width) problem.\n\nConjecture. For every $m\\ge4$,\n$$\\sup\\{J^{\\theta}_{\\rm prod}(X): X \\text{ extremal},\\ |X|\\le m\\}=\\sup\\{J^{\\theta}_{\\rm prod}(X): X\\text{ extremal},\\ |X|\\le m,\\ K_4\\subseteq\\mathcal D(X)\\},$$\nwhere $K_4\\subseteq\\mathcal D(X)$ means that $X$ contains four points that form a regular unit tetrahedron.\n\nAmbiguities. The excerpt does not give the exact definition of $J^{\\theta}_{\\rm prod}$: neither the role of $\\theta$, nor which arcs are measured, nor how the \"intrinsic\" diameter graph is reconstructed after points collide. These have to be taken from the article.",
+   "source_tex": "\\label{conj:product-decoration}\nFor each $m\\geq4$, the supremum of $J_{\\rm prod}^{\\theta}$ over extremal\nsets with at most $m$ vertices equals its supremum over extremal sets whose\ndiameter graph contains $K_4$.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2608.26395-04",
+   "label": "conj:graphwise-product-decoration",
+   "attribution": null,
+   "statement": "Setting (reconstructed; the excerpt does not define every object). A finite set $X\\subset\\mathbb R^3$ with $\\operatorname{diam} X=1$ is *extremal* if its diameter graph (vertices $X$, edges = pairs at distance exactly $1$) has the maximum possible number $2|X|-2$ of edges (Grünbaum–Heppes–Straszewicz). For extremal sets, the ball polyhedron $B(X)=\\bigcap_{x\\in X}B(x,1)$ has a self-dual edge structure (Kupitz–Martini–Perles): each diameter $e=\\{x,y\\}$ is paired with a dual edge $e^*$ of $B(X)$, which is a circular arc. Let $\\theta(e)$ and $\\theta(e^*)$ be the spherical (angular) lengths of the two members of the dual pair. The functional is (as we read it) $J^{\\theta}_{\\rm prod}(X)=\\sum_{\\text{dual pairs }(e,e^*)}\\theta(e)\\,\\theta(e^*)$. The paper calls it \"intrinsic\": after points collide, it is evaluated on the reconstructed diameter graph and its dual pairs.\n\nFix the combinatorial data $(\\mathcal D,\\mathcal E)$ (diameter graph and dual-edge pairing) of some extremal unit-diameter set. $\\mathcal A_{\\rm geo}(\\mathcal D,\\mathcal E)$ is the set of configurations $X$ that realize these data geometrically: the edges in $\\mathcal E$ have length $1$, all other pairs have distance $\\le1$, and the duality is the prescribed one. The exact definition, including how degenerate or boundary configurations are handled, is in the paper and is not reproduced here. For a finite set $Z$, $\\operatorname{core}(Z)$ is obtained by merging coincident points and then removing, iteratively, the vertices incident to at most one diameter. The paper proves that the core of a limit of extremal configurations is again extremal.\n\nConjecture. For every such $(\\mathcal D,\\mathcal E)$ there is a maximizing sequence $X^n\\in\\mathcal A_{\\rm geo}(\\mathcal D,\\mathcal E)$ for $J^{\\theta}_{\\rm prod}$ with the following property. After rigid motions and passing to a subsequence, $X^n\\to Z$, a finite set, such that the diameter graph of $\\operatorname{core}(Z)$ contains $K_4$ (a unit regular tetrahedron), and\n$$J^{\\theta}_{\\rm prod}(\\operatorname{core}(Z))=\\sup_{X\\in\\mathcal A_{\\rm geo}(\\mathcal D,\\mathcal E)}J^{\\theta}_{\\rm prod}(X).$$\n\nAmbiguities: the exact definitions of $J^{\\theta}_{\\rm prod}$ (normalization, possible weights), of $\\mathcal A_{\\rm geo}$, and of the intrinsic evaluation after collisions are only partly fixed by the excerpt.",
+   "source_tex": "\\label{conj:graphwise-product-decoration}\nLet $(\\mathcal D,\\mathcal E)$ arise from an extremal unit-diameter set.  There\nis a maximizing sequence $X^n\\in\n\\mathcal A_{\\rm geo}(\\mathcal D,\\mathcal E)$ for the intrinsic functional\n$J_{\\rm prod}^{\\theta}$ which converges, after rigid motions and passage to a\nsubsequence, to a finite set $Z$ such that\n$\\operatorname{core}(Z)$ contains $K_4$ and\n\\[\n J_{\\rm prod}^{\\theta}(\\operatorname{core}(Z))\n =\\sup_{X\\in\\mathcal A_{\\rm geo}(\\mathcal D,\\mathcal E)}\n   J_{\\rm prod}^{\\theta}(X).\n\\]",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Optimization"
+}

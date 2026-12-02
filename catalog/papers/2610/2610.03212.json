@@ -1,0 +1,40 @@
+{
+ "arxiv": "2610.03212",
+ "version": "v2",
+ "title": "The quality plane of $abc$-triples and the decomposition into gains",
+ "authors": [
+  "R. Laniewski",
+  "K. Müller"
+ ],
+ "date": "2026-10-02",
+ "category": "math.NT",
+ "area": "Number Theory",
+ "abstract": "To a coprime triple $a+b=c$ we attach two coordinates, the quality $X$ and the logarithmic mass $Y$, whose ratio $λ$ measures the balance of the triple and lies asymptotically between $2$ and $3$. In these coordinates the $abc$ conjecture and Szpiro's conjecture for Frey curves become asymptotic bounds with thresholds $X=1$ and $Y=3$, and the direct implications between them follow from the range of $λ$. We then place the approximation and power gains of Müller, Taktikos and de Weger in the same plane. Relative to a chosen presentation of the triple, one exponent factor $f$ relates the gains to the coordinates, and Szpiro's conjecture for this family is equivalent to the asymptotic bound $f\\le 3$ uniformly over all presentations. Under the two separate asymptotic gain bounds for a fixed choice of presentations, we obtain $\\limsup X\\le 9/2$ and $\\limsup Y\\le 27/2$ as the radical tends to infinity. Stronger conclusions depend on the presentation or on a joint bound for the gains. We close with numerical data and two research objectives.",
+ "problems": [
+  {
+   "id": "2610.03212-01",
+   "label": "conj:abc",
+   "attribution": null,
+   "statement": "A triple is a triple $(a,b,c)$ of positive integers with $a+b=c$ and $\\gcd(a,b)=1$ (the paper apparently orders them so that $a<b$; the order does not affect the statement). Let $N=\\operatorname{rad}(abc)$ be the product of the distinct primes dividing $abc$. The quality of the triple is $X=\\log c/\\log N$. (The paper also defines the mass $Y=\\log(abc)/\\log N$ and the balance $\\lambda=Y/X=\\log(abc)/\\log c$; these play no role in the statement.) Conjecture (the $abc$ conjecture of Masser–Oesterlé): for every $\\varepsilon>0$ there are only finitely many triples with $X>1+\\varepsilon$. Equivalently, $\\limsup_{N\\to\\infty} X\\le 1$.",
+   "source_tex": "\\label{conj:abc}\nFor every $\\varepsilon>0$, there are only finitely many triples with $X>1+\\varepsilon$.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2610.03212-02",
+   "label": "conj:szpiro",
+   "attribution": "Szpiro, for Frey curves",
+   "statement": "A *triple* is a triple of positive integers $(a,b,c)$ with $a+b=c$ and $\\gcd(a,b)=1$ (the paper's convention appears to be $a<b$, so that $c/2<b<c$; the ordering does not affect the statement, since swapping $a,b$ gives an isomorphic curve up to twist by $-1$, and in any case only finiteness matters). To a triple attach the Frey curve\n$$E_{a,b,c}:\\ y^2=x(x-a)(x+b).$$\nLet $\\Delta_E$ be its minimal discriminant and $N_E$ its conductor. One has $|\\Delta_E|=2^s(abc)^2$ and $N_E=2^t\\,\\mathrm{rad}(abc)$ with $s\\in\\{4,-8\\}$ and $-1\\le t\\le 7$, where $\\mathrm{rad}(n)$ is the product of the distinct primes dividing $n$. Define the Szpiro ratio $\\sigma(E)=\\log|\\Delta_E|/\\log N_E$.\n\n**Conjecture (Szpiro for Frey curves).** For every $\\varepsilon>0$ there are only finitely many triples $(a,b,c)$ with $\\sigma(E_{a,b,c})>6+\\varepsilon$.\n\nEquivalently (Lemma in the paper): with $Y=\\log(abc)/\\log\\mathrm{rad}(abc)$, for every $\\varepsilon>0$ only finitely many triples have $Y>3+\\varepsilon$; i.e. $\\limsup_{\\mathrm{rad}(abc)\\to\\infty} Y\\le 3$.",
+   "source_tex": "\\label{conj:szpiro}\nFor every $\\varepsilon>0$, there are only finitely many triples with $\\sigma(E_{a,b,c})>6+\\varepsilon$.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Diophantine Problems"
+}

@@ -1,0 +1,52 @@
+{
+ "arxiv": "2607.29511",
+ "version": "v1",
+ "title": "On some perfect matching conjectures in infinite, cubic, bridgeless graphs",
+ "authors": [
+  "Paulo Magalhães Júnior",
+  "Antonio Kelson Silva"
+ ],
+ "date": "2026-07-31",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "The Berge-Fulkerson Conjecture states that every bridgeless cubic graph has six perfect matchings such that each edge belongs to exactly two of them. This conjecture has remained open since 1971, and several of its weakenings have been proposed over the years. Two of the most prominent are the Fan-Raspaud Conjecture and the Máčajová-Škoviera Conjecture. It is well known that the Berge-Fulkerson Conjecture implies the Fan-Raspaud Conjecture, which in turn implies the Máčajová-Škoviera Conjecture. These problems have been studied for years in the context of finite graphs, and many equivalences between them and other results have been established. However, little to nothing is known about them in the context of infinite graphs. In this paper, we investigate whether these conjectures remain valid in the infinite setting, establish their implications in analogy to the finite case, and prove that their finite versions are equivalent to their respective infinite versions.",
+ "problems": [
+  {
+   "id": "2607.29511-01",
+   "label": "conjecture1",
+   "attribution": "Berge-Fulkerson",
+   "statement": "Let $G$ be a finite cubic (3-regular) graph that is bridgeless, i.e. 2-edge-connected in each component (no edge whose removal increases the number of components). Following the standard convention for this conjecture, $G$ may have parallel edges but no loops. A perfect matching is a set $M\\subseteq E(G)$ such that every vertex is incident with exactly one edge of $M$. Conjecture (Berge–Fulkerson, 1971): there exist six perfect matchings $M_1,\\dots,M_6$ of $G$ (not necessarily distinct) such that every edge $e\\in E(G)$ lies in exactly two of them, i.e. $\\sum_{i=1}^6 \\mathbf 1_{M_i}=2\\cdot\\mathbf 1_{E(G)}$. Equivalently, the multigraph $2G$ obtained by doubling every edge is 6-edge-colourable. Notes: the source states it for 'bridgeless cubic graphs' without specifying simplicity or finiteness; in the original (finite) conjecture multigraphs are allowed, and the paper studies an infinite analogue separately (it proves the finite and infinite versions equivalent), but the conjecture as stated here is the classical finite one. 3-edge-colourable graphs satisfy it trivially, so only snarks (cyclically 4-edge-connected, girth $\\ge5$ non-3-edge-colourable cubic graphs) matter.",
+   "source_tex": "\\label{conjecture1}\nEvery bridgeless cubic graph $G$ has six perfect matchings such that each edge of $G$ is covered by exactly two of them.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2607.29511-02",
+   "label": "conjecture2",
+   "attribution": "Fan-Raspaud",
+   "statement": "Conjecture (Fan–Raspaud, 1994). Let $G$ be a bridgeless cubic graph, i.e. every vertex has degree exactly $3$ and no edge is a bridge (an edge whose removal increases the number of connected components). Then $G$ has three perfect matchings $M_1, M_2, M_3$ such that $M_1 \\cap M_2 \\cap M_3 = \\emptyset$, i.e. no edge of $G$ lies in all three.\n\nConventions: as is standard for this conjecture, $G$ may have parallel edges (loops are excluded, since a vertex with a loop in a cubic graph forces a bridge). Classically $G$ is finite. Ambiguity: the source paper studies infinite graphs too and asserts its results \"regardless of the cardinality of the graph\"; the stated conjecture does not say whether $G$ is finite or of arbitrary cardinality. According to the abstract, the paper proves that the finite and infinite versions are equivalent (presumably via a compactness argument for locally finite graphs), so both readings are open and have the same status. It suffices to check the conjecture for 3-edge-connected snarks (non-3-edge-colourable graphs), because it holds trivially for 3-edge-colourable graphs.",
+   "source_tex": "\\label{conjecture2}\nEvery bridgeless cubic graph $G$ contains three perfect matchings $M_1 ,M_2, M_3$ such that no edge is covered by all of them.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2607.29511-03",
+   "label": "conjecture3",
+   "attribution": null,
+   "statement": "Let $G=(V,E)$ be a bridgeless cubic graph: every vertex has degree 3, and no edge is a bridge. In the standard finite version, $G$ is finite and may have parallel edges (multigraph). Loops cannot occur, since a loop would force a bridge. A perfect matching is a set $M\\subseteq E$ such that every vertex is incident with exactly one edge of $M$. For $X\\subseteq V$, the edge-cut $\\delta(X)$ is the set of edges with exactly one end in $X$. It is an odd edge-cut if $|\\delta(X)|$ is odd.\n\n**Conjecture (Máčajová–Škoviera, 2005).** Every bridgeless cubic graph $G$ has two perfect matchings $M_1, M_2$ such that $M_1\\cap M_2$ contains no odd edge-cut. That is, there is no $X\\subseteq V$ with $|\\delta(X)|$ odd and $\\delta(X)\\subseteq M_1\\cap M_2$.\n\nNote: the paper also considers an infinite version, in which $G$ may be infinite (presumably locally finite, since $G$ is cubic). The paper proves that the finite and infinite versions are equivalent. The statement as given does not say which version is meant; the classical conjecture is the finite one.",
+   "source_tex": "\\label{conjecture3}\nEvery bridgeless cubic graph has two perfect matchings $M_1, M_2$ so that $M_1\\cap M_2 $ does not contain an odd edge-cut.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Structural Graph Theory"
+}

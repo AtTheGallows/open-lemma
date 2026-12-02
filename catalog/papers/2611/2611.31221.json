@@ -1,0 +1,31 @@
+{
+ "arxiv": "2611.31221",
+ "version": null,
+ "title": "A proof of the chemical recurrence conjecture in two dimensions",
+ "authors": [
+  "Andrea Agazzi",
+  "David F. Anderson",
+  "Daniele Cappelletti",
+  "Lucie Laurence",
+  "Jonathan C. Mattingly"
+ ],
+ "date": "2026-11-23",
+ "category": "math.PR",
+ "area": "Probability & Statistics",
+ "abstract": "At the microscopic level, the dynamics of a network of chemical reactions can be modeled, in the well-mixed case, as a continuous-time Markov chain. This process counts the number of particles in each of the $d$ species as a function of time, and its state-dependent, polynomial jump rates are determined by the structure of the underlying reaction graph. Networks of chemical reactions whose reaction graphs are the union of strongly connected components are called \\emph{weakly reversible}. The long-standing \\emph{chemical recurrence conjecture} states that if a network is weakly reversible, then the associated Markov chain is positive recurrent. We prove this conjecture for $d=2$.",
+ "problems": [
+  {
+   "id": "2611.31221-01",
+   "label": "c:main",
+   "attribution": null,
+   "statement": "A reaction network is a triple $(\\mathcal S,\\mathcal C,\\mathcal R)$: $\\mathcal S=\\{S_1,\\dots,S_d\\}$ is a finite set of species; $\\mathcal C\\subset\\mathbb Z_{\\ge0}^d$ is a finite set of complexes; $\\mathcal R\\subset\\mathcal C\\times\\mathcal C$ is a finite set of reactions $y\\to y'$ with $y\\neq y'$, every complex appearing in some reaction. The network is weakly reversible if every connected component of the directed graph $(\\mathcal C,\\mathcal R)$ is strongly connected (equivalently, for each reaction $y\\to y'$ there is a directed path from $y'$ back to $y$).\n\nStochastic mass-action model: given rate constants $\\kappa_{y\\to y'}>0$, define the continuous-time Markov chain $X(t)$ on $\\mathbb Z_{\\ge0}^d$ with transitions $x\\mapsto x+y'-y$ at rate\n$$\\lambda_{y\\to y'}(x)=\\kappa_{y\\to y'}\\prod_{i=1}^d \\frac{x_i!}{(x_i-y_i)!}\\,\\mathbf 1_{\\{x\\ge y\\}}.$$\n\n**Conjecture (chemical recurrence conjecture).** If the network is weakly reversible, then for every choice of positive rate constants the associated Markov chain is positive recurrent. More precisely, every state $x\\in\\mathbb Z_{\\ge0}^d$ lies in a closed communicating class, and the chain restricted to each such class is positive recurrent, i.e. non-explosive with finite expected return times, so each class has a unique stationary distribution.\n\n(Remark: the source states it informally as \"the associated CTMC is positive recurrent\". Since the chain is in general reducible, because of conservation laws and the lattice of reachable states, the precise reading is positive recurrence on each irreducible component. For weak reversibility it is known that there are no transient states in the usual sense. The cited paper proves the case $d=2$. The case $d\\ge3$ remains open.)",
+   "source_tex": "\\label{c:main}\n\tIf a \\abbr{chemical reaction network} is weakly reversible, then the associated continuous-time Markov chain is positive recurrent.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Probability"
+}

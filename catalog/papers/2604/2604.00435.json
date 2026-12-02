@@ -1,0 +1,27 @@
+{
+ "arxiv": "2604.00435",
+ "version": "v1",
+ "title": "The $\\infty$-Oreo$^{^\\circledR}$",
+ "authors": [
+  "Vicente Bosca"
+ ],
+ "date": "2026-04-01",
+ "category": "math.HO",
+ "area": "Logic",
+ "abstract": "What happens when a food product contains a version of itself? The Oreo Loaded -- a cookie whose filling contains real Oreo cookie crumbs -- can be viewed as the result of mixing a Mega Stuf Oreo into a Mega Stuf Oreo. Iterating this process yields a sequence of increasingly self-referential cookies; taking the limit gives the $\\infty$-Oreo. We model the iteration as an affine recurrence on the creme fraction of the filling, prove convergence, and compute the limit exactly: the stuf of the $\\infty$-Oreo is approximately $95.8\\%$~creme and $4.2\\%$~wafer. We then extend the framework to pairs of foods that reference each other, deriving a coupled recursion whose fixed point defines a \\emph{bi-$\\infty$ food}, and illustrate the construction with M\\&M Cookies and Crunchy Cookie M\\&M's. Finally, we classify $\\infty$-foods by the number of foods in the recursion and introduce \\emph{homological foods}, whose recursive structure is governed by cycles in a directed graph of commercially available products. We close with a conjecture. All products used in this paper can be purchased at a supermarket.",
+ "problems": [
+  {
+   "id": "2604.00435-01",
+   "label": "conj:quiver-topology",
+   "attribution": null,
+   "statement": "Setting (informal, from a humorous paper): a \"food quiver\" is a directed graph whose vertices are foods. There is an arrow $A\\to B$ whenever the product $A\\ast B$ (food $A$ incorporated into food $B$) is commercially available. An \"$\\infty$-food\" is the fixed point of an affine recurrence on the compositions (mass fractions of ingredients) of foods that recursively contain one another along cycles of the quiver. Examples are a self-loop (the $\\infty$-Oreo) and a 2-cycle (the bi-$\\infty$ M&M Cookie). A \"homological food\" is an $\\infty$-food whose recursive structure is determined by a food quiver.\n\nConjecture (as stated): \"The topology of the food quiver determines the convergence properties and limit compositions of its $\\infty$-foods. In particular, the presence of additional cycles passing through a vertex alters the limit compositions in a predictable way.\"\n\nAMBIGUITY: the statement is not mathematically well-posed. \"Topology\", \"determines\" and \"predictable way\" are undefined. The limit compositions depend on numerical mixing parameters (the mass fractions of each product), not only on the graph. One possible formalisation: for a coupled affine system $x \\mapsto Mx + b$ with $M$ supported on the arrows of the quiver and with $\\rho(M)<1$, the fixed point $(I-M)^{-1}b$ is a sum over walks, so cycles contribute through Neumann-series terms. Under that reading the claim is either trivial or false, depending on how \"determines\" is interpreted.",
+   "source_tex": "\\label{conj:quiver-topology}\nThe topology of the food quiver determines the convergence properties and\nlimit compositions of its $\\infty$-foods.  In particular, the presence\nof additional cycles passing through a vertex alters the limit\ncompositions in a predictable way.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "History & Overview"
+}

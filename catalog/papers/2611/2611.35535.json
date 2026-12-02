@@ -1,0 +1,27 @@
+{
+ "arxiv": "2611.35535",
+ "version": null,
+ "title": "A heuristic derivation of Cardy's formula for the high-temperature Ising model",
+ "authors": [
+  "Yu Feng"
+ ],
+ "date": "2026-11-26",
+ "category": "math.PR",
+ "area": "Probability & Statistics",
+ "abstract": "The spin clusters of the Ising model on the triangular lattice at high temperature are expected to have the same large-scale behavior as the clusters of critical percolation, and in particular to satisfy Cardy's formula. This conjecture is natural, since, by the Edwards-Sokal coupling, the spin configuration is critical percolation on the clusters of its Fortuin-Kasteleyn representation, which are typically small. We explain, in intuitive terms, a heuristic strategy to derive Cardy's formula, and we postpone a detailed proof to a forthcoming paper. There is no exact color-switching lemma for Smirnov's observable, but, if the probabilities that define it are computed conditionally on the Fortuin-Kasteleyn clusters, it satisfies Smirnov's relations exactly on the graph obtained by contracting every cluster to a point. Placing every cluster at its barycenter rotates, dilates, and shears the faces of the lattice. By Green's formula, the holomorphicity of the scaling limit of the observable reduces to a property of a single random interface, namely, that the expected contour integrals of test functions along it vanish. We derive this property by homogenization along the interfaces, using the key symmetry of the triangular lattice under the rotation $z\\mapsto e^{2πi/3}z$.",
+ "problems": [
+  {
+   "id": "2611.35535-01",
+   "label": "conj:cardy",
+   "attribution": null,
+   "statement": "Let $\\delta\\mathcal H$ be the hexagonal lattice of mesh related to the triangular lattice $\\delta\\mathcal T$ of mesh $\\delta$ (spins $\\sigma_z\\in\\{\\pm1\\}$ live on the sites $z$ of the triangular lattice; neighboring sites of the dual hexagonal lattice are at distance $\\varepsilon=\\delta/\\sqrt3$). Let $\\mathbf P_{\\Omega_\\delta,\\beta}$ be the Ising measure on the sites of $\\Omega_\\delta$ at inverse temperature $\\beta$ (ferromagnetic nearest-neighbor interaction on the triangular lattice; boundary condition as specified in the paper's setup, not reproduced in the quoted text, which is a possible ambiguity: free/plus/other is not stated). Let $\\beta_c$ be the critical inverse temperature of the triangular-lattice Ising model. Let $\\Omega$ be a Jordan domain with boundary points $x_1,b,x_2,x_3$ in counterclockwise order, $\\tau=e^{2\\pi i/3}$, $w_k=\\tau^k$, $\\Delta$ the triangle with vertices $w_1,w_2,w_3$, and $\\Phi_\\Omega$ the conformal map from $\\Omega$ onto $\\mathrm{int}\\,\\Delta$ with $\\Phi_\\Omega(x_k)=w_k$. Let $\\Omega_\\delta$ be discrete domains with marked boundary sites $x_1^\\delta,b^\\delta,x_2^\\delta,x_3^\\delta$ (counterclockwise) approximating $(\\Omega;x_1,b,x_2,x_3)$ (boundary converges uniformly as parametrized curve, marked points converge). Conjecture: for every $\\beta\\in(0,\\beta_c)$,\n$$\\lim_{\\delta\\to0}\\mathbf P_{\\Omega_\\delta,\\beta}\\big([x_1^\\delta,b^\\delta]\\xleftrightarrow{+}[x_2^\\delta,x_3^\\delta]\\big)=\\frac{|\\Phi_\\Omega(b)-w_1|}{|w_2-w_1|},$$\nwhere $[x,y]$ is the counterclockwise boundary arc from $x$ to $y$, and the event is that a path of plus-spin sites in $\\Omega_\\delta$ joins the two arcs. (Cardy–Smirnov formula, independent of $\\beta$.)",
+   "source_tex": "\\label{conj:cardy}\nFor every $\\beta\\in(0,\\beta_c)$,\n\\begin{equation}\\label{eq:cardy}\n\\lim_{\\delta\\to0}\\Pb_{\\Omega_\\delta,\\beta}\\bigl([x^\\delta_1,b^\\delta]\\pc[x^\\delta_2,x^\\delta_3]\\bigr)\n=\\frac{|\\Phi_\\Omega(b)-w_1|}{|w_2-w_1|},\n\\end{equation}\nwhere $[x^\\delta_1,b^\\delta]\\pc[x^\\delta_2,x^\\delta_3]$ denotes the event that a path of plus spins\nin $\\Omega_\\delta$ joins $[x^\\delta_1,b^\\delta]$ to $[x^\\delta_2,x^\\delta_3]$.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Probability"
+}

@@ -1,0 +1,27 @@
+{
+ "arxiv": "2608.22829",
+ "version": "v3",
+ "title": "Sign Propagation of Principal Minors in Fully Semimonotone Matrices and Stone's Conjecture",
+ "authors": [
+  "Sajal Ghosh"
+ ],
+ "date": "2026-08-24",
+ "category": "math.RA",
+ "area": "Algebra",
+ "abstract": "Stone conjectured in 1981 that every fully semimonotone $\\mathbf{Q}_0$-matrix is a $\\mathbf{P}_0$-matrix; Murthy and Parthasarathy (1995) proved this for orders up to $4$ and for several special classes. We study the principal minors of fully semimonotone matrices $A\\in\\Ezerof$ without using $\\Qzero$. Let $\\G(A)$ be the graph whose vertices are the index sets $α$ with $\\det A_{αα}\\neq 0$ (including $α=\\emptyset$), two vertices being adjacent when they differ in exactly one index. We prove that the sign of the principal minor is constant on every connected component of $\\G(A)$, and positive on the component of $\\emptyset$. Consequences: an $\\Ezerof$-matrix with no vanishing principal minor is a $\\mathbf{P}$-matrix, and any $\\Ezerof$-matrix satisfying a simple ``descending'' condition on its nonvanishing minors is a $\\mathbf{P}_0$-matrix. We show that a sign change across two steps through vanishing minors forces strictly positive coupling in the corresponding principal pivotal transform, and that a principal submatrix of minimal order with negative determinant is an almost-$\\mathbf{P}_0$ matrix whose inverse lies in $\\Ezerof\\cap\\Nzero$ and has zero diagonal. Explicit examples show that the component structure can contain negative components, that $\\det A>0$ does not force $A\\in\\Pzero$ in $\\Ezerof$, that $\\Ezerof$ is not invariant under $A\\mapsto A+\\varepsilon I$, and that $\\Ezerof\\cap\\Pzero$ contains matrices with $\\det A>0$ outside $\\Qzero$. Stone's conjecture itself remains open.",
+ "problems": [
+  {
+   "id": "2608.22829-01",
+   "label": "conj:stone",
+   "attribution": "Stone",
+   "statement": "Let $A\\in\\mathbb{R}^{n\\times n}$. For $q\\in\\mathbb{R}^n$ let $F(q,A)=\\{z\\ge 0: Az+q\\ge 0\\}$ and $S(q,A)=\\{z\\in F(q,A): z^T(Az+q)=0\\}$ (the solution set of the linear complementarity problem LCP$(q,A)$).\n- $A\\in\\mathbf{Q}_0$ if $S(q,A)\\neq\\emptyset$ for every $q$ with $F(q,A)\\neq\\emptyset$.\n- $A\\in\\mathbf{P}_0$ if every principal minor $\\det A_{\\alpha\\alpha}$, $\\emptyset\\neq\\alpha\\subseteq\\{1,\\dots,n\\}$, is $\\ge 0$.\n- $A\\in\\mathbf{E}_0$ (semimonotone) if for every $x\\ge 0$, $x\\neq 0$, there is an index $i$ with $x_i>0$ and $(Ax)_i\\ge 0$.\n- For $\\alpha\\subseteq\\{1,\\dots,n\\}$ with $A_{\\alpha\\alpha}$ nonsingular, the principal pivotal transform $\\wp_\\alpha(A)=M$, with $\\bar\\alpha$ the complement of $\\alpha$, is given by $M_{\\alpha\\alpha}=A_{\\alpha\\alpha}^{-1}$, $M_{\\alpha\\bar\\alpha}=-A_{\\alpha\\alpha}^{-1}A_{\\alpha\\bar\\alpha}$, $M_{\\bar\\alpha\\alpha}=A_{\\bar\\alpha\\alpha}A_{\\alpha\\alpha}^{-1}$, $M_{\\bar\\alpha\\bar\\alpha}=A_{\\bar\\alpha\\bar\\alpha}-A_{\\bar\\alpha\\alpha}A_{\\alpha\\alpha}^{-1}A_{\\alpha\\bar\\alpha}$ (and $\\wp_\\emptyset(A)=A$).\n- $A\\in\\mathbf{E}_0^f$ (fully semimonotone) if $\\wp_\\alpha(A)\\in\\mathbf{E}_0$ for every $\\alpha$ such that $A_{\\alpha\\alpha}$ is nonsingular.\n\nConjecture (Stone, 1981): for every $n\\ge 1$, $\\mathbf{E}_0^f\\cap\\mathbf{Q}_0\\subseteq\\mathbf{P}_0$. That is, every fully semimonotone $\\mathbf{Q}_0$-matrix has all principal minors nonnegative.\n\nKnown results: it holds for $n\\le 4$, for $5\\times5$ matrices with positive diagonal, for $6\\times 6$ matrices under extra assumptions, and for several special classes (Murthy–Parthasarathy 1995).",
+   "source_tex": "\\label{conj:stone}\n  $\\Ezerof \\cap \\Qzero \\subseteq \\Pzero$.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Rings & Algebras"
+}

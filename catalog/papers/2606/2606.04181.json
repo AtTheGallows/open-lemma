@@ -1,0 +1,27 @@
+{
+ "arxiv": "2606.04181",
+ "version": "v3",
+ "title": "Monochromatic Paths and a Topological Approach to Norine's Conjecture",
+ "authors": [
+  "Adam Džavoronok"
+ ],
+ "date": "2026-06-02",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "Motivated by Norine's conjecture, this paper investigates monochromatic antipodal paths in $2$-edge-coloured hypercubes and simplicial complexes. Our main method relies on a topological criterion applied to triangulated $2$-skeleta. We show that any antipodal colouring of a centrally symmetric, simply connected $2$-complex yields a monochromatic path linking an antipodal pair of vertices. By symmetrically triangulating opposite square faces in certain classes of colourings, we obtain a topological verification of Norine's conjecture for these classes. We also establish quantitative bounds for cases in which only a limited number of square faces present structural obstructions.",
+ "problems": [
+  {
+   "id": "2606.04181-01",
+   "label": "NorineConj",
+   "attribution": null,
+   "statement": "Let $Q_n$ be the hypercube graph with vertex set $\\{0,1\\}^n$, two vertices adjacent iff they differ in exactly one coordinate. Let $\\tau(u_1,\\dots,u_n)=(1-u_1,\\dots,1-u_n)$ be the antipodal map; $\\tau(v)$ is the antipode of $v$. A 2-edge-colouring is a map $c:E(Q_n)\\to\\{\\text{red},\\text{blue}\\}$; it is antipodal if $c(uv)\\neq c(\\tau(u)\\tau(v))$ for every edge $uv$. A geodesic is a shortest path (in $Q_n$, a path from $v$ to $\\tau(v)$ is a geodesic iff it has length $n$, i.e. flips each coordinate exactly once). A colour switch along a path is a pair of consecutive edges with different colours. The paper considers the following family of conjectures, for every $n\\ge 1$:\n(1) (Norine) Every antipodal 2-edge-colouring of $Q_n$ contains a monochromatic path from some vertex $v$ to $\\tau(v)$.\n(2) Every antipodal 2-edge-colouring of $Q_n$ contains a monochromatic geodesic from some vertex $v$ to $\\tau(v)$.\n(3) (Feder–Subi) Every (not necessarily antipodal) 2-edge-colouring of $Q_n$ contains a path from some $v$ to $\\tau(v)$ with at most one colour switch.\n(4) (Leader–Long) Every 2-edge-colouring of $Q_n$ contains a geodesic from some $v$ to $\\tau(v)$ with at most one colour switch.\n(Implications: (4)⇒(2)⇒(1) and (4)⇒(3)⇒(1).) All are known for $n\\le 8$ (SAT-based for $n=7,8$). The paper does not prove these in general; it proves them only for special classes of colourings via a topological criterion.",
+   "source_tex": "\\label{NorineConj}\n    Let \\(Q_n\\) be an \\(n\\)-dimensional hypercube. Then:\n    \\begin{enumerate}\n        \\item (Norine~\\cite{Norine}) In any antipodal \\(2\\)-edge-colouring, there exists a monochromatic path connecting some vertex to its antipode.\n        \\item In any antipodal \\(2\\)-edge-colouring, there exists a monochromatic geodesic connecting some vertex to its antipode.\n        \\item (Feder--Subi~\\cite{FederSubi}) In any \\(2\\)-edge-colouring, there exists a path connecting some vertex to its antipode with at most one colour switch.\n        \\item (Leader--Long~\\cite{LeaderLong}) In any \\(2\\)-edge-colouring, there exists a geodesic connecting some vertex to its antipode with at most one colour switch.\n     \\end{enumerate}",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Graph Colouring"
+}

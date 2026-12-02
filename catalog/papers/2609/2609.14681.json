@@ -1,0 +1,39 @@
+{
+ "arxiv": "2609.14681",
+ "version": "v1",
+ "title": "A dimension-free comparison between expectation thresholds and fractional expectation thresholds",
+ "authors": [
+  "Jinyoung Park"
+ ],
+ "date": "2026-09-13",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "We prove a dimension-free comparison between the expectation threshold $q(\\mathcal F)$ and the fractional expectation threshold $q_f(\\mathcal F)$ for any nontrivial increasing family $\\mathcal F$ on a finite ground set. Specifically, we show that there is a universal constant $K>0$ such that \\[ q_f(\\mathcal F)\\le Kq(\\mathcal F)\\max\\{1,\\log\\log(1/q(\\mathcal F))\\}. \\] Combining this comparison with a recent result of Li [arXiv:2609.08967] on the fractional version of Talagrand's discrete Convexity Conjecture, we obtain a dimension-independent bound toward the conjecture.",
+ "problems": [
+  {
+   "id": "2609.14681-01",
+   "label": "LT",
+   "attribution": null,
+   "statement": "Let $V$ be a finite set and $\\mathcal F\\subseteq 2^V$ an increasing family (if $A\\in\\mathcal F$ and $B\\supseteq A$ then $B\\in\\mathcal F$) that is nontrivial, i.e. $\\mathcal F\\notin\\{\\emptyset,2^V\\}$. For $\\mathcal G\\subseteq 2^V$ let $\\langle\\mathcal G\\rangle=\\{B\\subseteq V:\\exists A\\in\\mathcal G,\\ B\\supseteq A\\}$.\n\n- $\\mathcal F$ is *$p$-small* if there is $\\mathcal G\\subseteq 2^V$ with $\\langle\\mathcal G\\rangle\\supseteq\\mathcal F$ and $\\sum_{S\\in\\mathcal G}p^{|S|}\\le 1/2$. The *expectation threshold* is $q(\\mathcal F)=\\max\\{p: \\mathcal F \\text{ is } p\\text{-small}\\}$.\n- $\\mathcal F$ is *weakly $p$-small* if there is $\\lambda:2^V\\to[0,\\infty)$ with $\\sum_{S\\subseteq I}\\lambda_S\\ge 1$ for every $I\\in\\mathcal F$ and $\\sum_{S}\\lambda_S p^{|S|}\\le 1/2$. The *fractional expectation threshold* is $q_f(\\mathcal F)=\\max\\{p:\\mathcal F\\text{ is weakly }p\\text{-small}\\}$.\n\nTrivially $q(\\mathcal F)\\le q_f(\\mathcal F)$.\n\n**Conjecture (Talagrand 2010, Conjecture 6.3).** There is a universal constant $L>0$ such that for every finite set $V$ and every nontrivial increasing family $\\mathcal F\\subseteq 2^V$,\n$$q_f(\\mathcal F)\\le L\\,q(\\mathcal F).$$\nEquivalently: if $\\mathcal F$ is weakly $p$-small, then it is $(p/L)$-small.\n\n(The paper proves the weaker bound $q_f\\le K q\\max\\{1,\\log\\log(1/q)\\}$.)",
+   "source_tex": "\\label{LT}\n    There is a universal $L>0$ such that for every finite set $V$ and increasing family $\\cF \\sub 2^V$,\n    \\[q_f(\\mathcal F) \\le Lq(\\mathcal F).\\]",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2609.14681-02",
+   "label": "conj:DCC",
+   "attribution": "Talagrand",
+   "statement": "Let $V$ be a finite set and $p\\in(0,1)$. Let $\\mu_p$ be the product measure on $2^V$: $\\mu_p(\\{A\\})=p^{|A|}(1-p)^{|V\\setminus A|}$, and $\\mu_p(\\mathcal A)=\\sum_{A\\in\\mathcal A}\\mu_p(\\{A\\})$ for $\\mathcal A\\subseteq 2^V$. For $\\mathcal A\\subseteq 2^V$ and a positive integer $k$, set\n$$\\mathcal A_{(k)}=\\{S\\subseteq V:\\ S\\subseteq A_1\\cup\\cdots\\cup A_k \\text{ for some } A_1,\\dots,A_k\\in\\mathcal A\\},\\qquad \\mathcal A^{(k)}=2^V\\setminus\\mathcal A_{(k)},$$\nso $\\mathcal A^{(k)}$ is the increasing family of sets not contained in any union of $k$ members of $\\mathcal A$.\n\nSmallness (the standard Kahn–Kalai/Talagrand convention, used by Park–Pham; it is not defined in the excerpt): an increasing family $\\mathcal F\\subseteq 2^V$ is $q$-small if there is a family $\\mathcal G\\subseteq 2^V$ such that every $F\\in\\mathcal F$ contains some $G\\in\\mathcal G$ (i.e. $\\mathcal F\\subseteq\\langle\\mathcal G\\rangle$, the up-closure of $\\mathcal G$) and $\\sum_{G\\in\\mathcal G} q^{|G|}\\le 1/2$.\n\nConjecture (Talagrand, discrete Convexity Conjecture): there exist a positive integer $k$ and a universal constant $L\\ge 1$ such that for every $p\\in(0,1)$, every finite set $V$ and every family $\\mathcal A\\subseteq 2^V$ with $\\mu_p(\\mathcal A)\\ge 1-1/(2k)$, the family $\\mathcal A^{(k)}$ is $(p/L)$-small.\n\n(Note: the constant $1/2$ in the definition of $q$-small is the usual convention. Changing it only changes $L$ by a constant factor, so the conjecture does not depend on it.)",
+   "source_tex": "\\label{conj:DCC}\n    There exist a positive integer $k$ and a universal constant $L\\ge 1$ such that, for every $p \\in (0,1)$, finite set $V$, and  family $\\cA \\sub 2^V$, if $\\mu_p(\\cA) \\ge 1-1/(2k)$ then $\\cA^{(k)}$ is $(p/L)$-small.",
+   "self_contained": false,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Random & Probabilistic"
+}

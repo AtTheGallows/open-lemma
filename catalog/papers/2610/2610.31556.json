@@ -1,0 +1,28 @@
+{
+ "arxiv": "2610.31556",
+ "version": "v1",
+ "title": "The generic splitting type of the logarithmic bundle of an arrangement of at most sixteen lines is combinatorial",
+ "authors": [
+  "Cristian Anghel",
+  "Rares Stan"
+ ],
+ "date": "2026-10-22",
+ "category": "math.AG",
+ "area": "Algebraic Geometry",
+ "abstract": "Let $\\mathcal{A}$ be an arrangement of $d$ lines in $\\mathbb{P}^2_\\mathbb{C}$ and let $\\mathcal{T}\\langle\\mathcal{A}\\rangle$ be its bundle of logarithmic vector fields. On a general line, $\\mathcal{T}\\langle\\mathcal{A}\\rangle$ splits as $\\mathcal{O}(-k)\\oplus\\mathcal{O}(k+1-d)$ with $k=\\min\\{\\mathrm{mdr}(\\mathcal{A}),\\lfloor\\frac{d-1}{2}\\rfloor\\}$, where $\\mathrm{mdr}$ is the minimal degree of a Jacobian syzygy. We prove that $k$ is determined by the intersection lattice whenever $d\\le16$, answering in this range a question of Cook, Harbourne, Migliore and Nagel. Since freeness can be read off from $k$ and $c_2(\\mathcal{T}\\langle\\mathcal{A}\\rangle)$, this strengthens Terao's freeness conjecture in this range; in particular we obtain a proof of Terao's conjecture for $14$ lines that uses it only for $13$ lines. For any number $d$ of lines, it follows that $\\mathrm{mdr}$ is determined by the lattice whenever $\\mathrm{mdr}\\le6$ and $2\\mathrm{mdr}\\le d-3$, and that Terao's conjecture holds for every free arrangement whose smaller exponent is at most $7$. The proof reduces the question to critical arrangements: $2s+3$ lines, each containing at most $s+1$ intersection points, with $\\mathrm{mdr}=s$. For these, the inflection polynomial of the minimal derivation factors as $Q_\\mathcal{A} R$ with $R\\in H^0(\\mathcal{I}_Z^2(s-3))$, where $Z$ is the zero scheme of the derivation, of length $ν=c_2(\\mathcal{T}\\langle\\mathcal{A}\\rangle)-s(s+2)$. For $s\\le5$ this forces $ν\\le1$, and Chern class arguments then reduce everything to Terao's conjecture for $13$ lines. For $s=6$ we show $ν\\le3$, using a Riccati equation along multiple components of $R$, Ziegler's multirestriction, and local computations verified by computer algebra; an exhaustive enumeration of the 26,265,318 candidate lattices with $ν\\in\\{2,3\\}$ that satisfy Bojanowski's inequality completes the proof.",
+ "problems": [
+  {
+   "id": "2610.31556-01",
+   "label": "conj:gst",
+   "attribution": "GST",
+   "statement": "Let $\\mathcal{A}=\\{H_1,\\dots,H_d\\}$ be an arrangement of $d$ distinct lines in $\\mathbb{P}^2_{\\mathbb{C}}$, $H_i=\\{\\alpha_i=0\\}$ with $\\alpha_i\\in S=\\mathbb{C}[x,y,z]$ linear forms, and $Q_{\\mathcal{A}}=\\prod_i\\alpha_i$. Let $D(\\mathcal{A})=\\{\\theta\\in\\operatorname{Der}_{\\mathbb{C}}S:\\ \\theta(\\alpha_i)\\in\\alpha_i S\\ \\forall i\\}$ be the module of logarithmic derivations; it splits as $D(\\mathcal{A})=S\\,E\\oplus D_0(\\mathcal{A})$, where $E=x\\partial_x+y\\partial_y+z\\partial_z$ is the Euler derivation and $D_0(\\mathcal{A})=\\{\\theta:\\theta(Q_{\\mathcal{A}})=0\\}$ is the graded module of Jacobian syzygies of $Q_{\\mathcal{A}}$. Let $\\operatorname{mdr}(\\mathcal{A})$ be the smallest degree $r$ such that $D_0(\\mathcal{A})$ has a nonzero element whose coefficients are homogeneous polynomials of degree $r$. Define the generic splitting index\n$$k(\\mathcal{A})=\\min\\Bigl\\{\\operatorname{mdr}(\\mathcal{A}),\\ \\Bigl\\lfloor\\tfrac{d-1}{2}\\Bigr\\rfloor\\Bigr\\}.$$\nEquivalently, if $\\mathcal{T}\\langle\\mathcal{A}\\rangle$ is the rank-2 logarithmic bundle (sheafification of $D_0(\\mathcal{A})$), then on a general line $\\ell\\subset\\mathbb{P}^2$ one has $\\mathcal{T}\\langle\\mathcal{A}\\rangle|_\\ell\\cong\\mathcal{O}_\\ell(-k)\\oplus\\mathcal{O}_\\ell(k+1-d)$ with $k=k(\\mathcal{A})$.\n\nThe intersection lattice $L(\\mathcal{A})$ is the poset of all intersections of subsets of lines (equivalently, for line arrangements, the incidence structure between the $d$ lines and their intersection points), ordered by reverse inclusion.\n\nConjecture (GST; Cook–Harbourne–Migliore–Nagel Question 7.12, Dimca Conj. 3.9): if $\\mathcal{A},\\mathcal{B}$ are line arrangements in $\\mathbb{P}^2_{\\mathbb{C}}$ with $L(\\mathcal{A})\\cong L(\\mathcal{B})$, then $k(\\mathcal{A})=k(\\mathcal{B})$.\n\nRemarks: since $\\mathcal{A}$ is free iff $c_2(\\mathcal{T}\\langle\\mathcal{A}\\rangle)=k(d-1-k)$ with $c_2=\\binom{d-1}{2}-\\sum_p\\binom{m_p-1}{2}$ (combinatorial), GST implies Terao's freeness conjecture for line arrangements. The paper proves GST for $d\\le16$; it remains open for $d\\ge17$. Note $\\operatorname{mdr}$ itself is not combinatorial (Ziegler's pair of 9 lines), only the truncation $k$ is conjectured to be.",
+   "source_tex": "\\label{conj:gst}\nIf $L(\\cA)\\cong L(\\cB)$, then $k(\\cA)=k(\\cB)$; i.e.\\ the generic splitting type of the logarithmic bundle is combinatorial.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "General Algebraic Geometry"
+}

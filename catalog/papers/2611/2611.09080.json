@@ -1,0 +1,40 @@
+{
+ "arxiv": "2611.09080",
+ "version": "v1",
+ "title": "Cuspidal sections for varieties of arbitrary dimension",
+ "authors": [
+  "Magnus Carlson",
+  "David Corwin"
+ ],
+ "date": "2026-11-06",
+ "category": "math.AG",
+ "area": "Algebraic Geometry",
+ "abstract": "We define cuspidal sections for varieties of arbitrary dimension over fields of characteristic zero, extending the definition for curves by Grothendieck. Our notion of cuspidal sections is defined relative to a normal crossings compactification. We prove that the closure of the resulting set is independent of the choice of a compactification. For varieties iteratively constructed from fibrations, we compare our definition to an inductive notion of cuspidal sections, and discuss connections to the section conjecture of Grothendieck.",
+ "problems": [
+  {
+   "id": "2611.09080-01",
+   "label": "c:gro1",
+   "attribution": "Grothendieck",
+   "statement": "Let $k$ be a number field, fix a separable closure $k^s$, and let $G_k = \\mathrm{Gal}(k^s/k)$. Let $X/k$ be a smooth, proper, geometrically connected curve of genus $g \\ge 2$, and let $X^s = X \\times_k k^s$. For a geometric point $\\bar x$ of $X^s$ there is the fundamental exact sequence of étale fundamental groups\n$$1 \\to \\pi_1(X^s,\\bar x) \\to \\pi_1(X,\\bar x) \\to G_k \\to 1.$$\nLet $\\mathscr{S}_{\\pi_1(X/k)}$ be the set of continuous group-theoretic sections $s: G_k \\to \\pi_1(X,\\bar x)$ of this surjection, modulo conjugation by $\\pi_1(X^s,\\bar x)$ (this set does not depend on $\\bar x$ up to canonical bijection). Each rational point $P \\in X(k)$ gives, by functoriality of $\\pi_1$ applied to $P:\\mathrm{Spec}\\,k \\to X$, a well-defined element $\\kappa(P) \\in \\mathscr{S}_{\\pi_1(X/k)}$; this is the profinite Kummer map $\\kappa_{X/k}: X(k) \\to \\mathscr{S}_{\\pi_1(X/k)}$.\n\nConjecture (Grothendieck, 1983 letter to Faltings): $\\kappa_{X/k}$ is a bijection.\n\nRemarks: injectivity is known (by Kummer theory on the Jacobian and Mordell–Weil); the open part is surjectivity, i.e. every Galois section comes from a rational point. The statement is a restatement of a classical open conjecture in the paper's background section; the paper does not prove it. (The paper mentions that OpenAI has claimed a proof of the $p$-adic local field analogue, which is not this statement.)",
+   "source_tex": "\\label{c:gro1} Let $k$ be a number field\nand $X/k$  a smooth proper curve of genus at least $2$. Then the Kummer map $X(k) \\to \\seck{X}$ is a bijection.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2611.09080-02",
+   "label": "c:gro2",
+   "attribution": "Grothendieck",
+   "statement": "Let $k$ be a number field, $\\bar k$ an algebraic closure, $G_k=\\mathrm{Gal}(\\bar k/k)$. Let $U$ be a smooth, geometrically connected curve over $k$ with smooth compactification $X$ and boundary $Y=X\\setminus U$ (a reduced 0-dimensional scheme). Assume $U$ is hyperbolic, i.e. $\\chi(U_{\\bar k})=2-2g-\\#Y(\\bar k)<0$, equivalently the geometric étale fundamental group $\\pi_1(U_{\\bar k})$ is non-abelian. For a geometric point $\\bar x$ there is the fundamental exact sequence $1\\to\\pi_1(U_{\\bar k},\\bar x)\\to\\pi_1(U,\\bar x)\\to G_k\\to 1$. Let $\\mathscr S_{\\pi_1(U/k)}$ be the set of continuous group-theoretic sections $s:G_k\\to\\pi_1(U,\\bar x)$ of this surjection, modulo conjugation by $\\pi_1(U_{\\bar k},\\bar x)$ (independent of $\\bar x$ up to canonical bijection). The Kummer map $\\kappa_{U/k}:U(k)\\to\\mathscr S_{\\pi_1(U/k)}$ sends a rational point $u$ (viewed as $\\operatorname{Spec}k\\to U$) to the induced section class. For $y\\in Y(k)$, let $X_{(y)}$ be the Henselization of $X$ at $y$ and $U_{(y)}=X_{(y)}\\times_X U$ (the scheme of nearby points, a punctured Henselian disc); the packet of cuspidal sections at $y$ is $C_y=\\mathrm{Im}(\\mathscr S_{\\pi_1(U_{(y)}/k)}\\to\\mathscr S_{\\pi_1(U/k)})$, and the set of cuspidal sections is $C_U=\\bigcup_{y\\in Y(k)}C_y$. Conjecture (Grothendieck, 1983): every $s\\in\\mathscr S_{\\pi_1(U/k)}$ lies in $\\kappa_{U/k}(U(k))\\cup C_U$. (The source does not explicitly state that $U$ is geometrically connected; this is implicit in the definition of $\\mathscr S$.)",
+   "source_tex": "\\label{c:gro2} Let $k$ be a number field\nand suppose that $U$ is hyperbolic. Then every section $s \\in \\seck{U}$ is either in the image of $\\kappa_{U/k}$, or is cuspidal.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Arithmetic"
+}

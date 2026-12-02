@@ -1,0 +1,41 @@
+{
+ "arxiv": "2606.20311",
+ "version": "v1",
+ "title": "Dice Relabeling Using Square-Sided Dice",
+ "authors": [
+  "Evelyn Fiore",
+  "George D. Nasr",
+  "Cooper Stone"
+ ],
+ "date": "2026-06-18",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "We continue recent work of Chao, Gabel, Larson, and Nasr in using cyclotomic polynomials for dice relabeling. In their work, one idea they expand on is finding pairs of dice with different number of sides which maintain the sum frequency of two normal dice. We continue this idea in this paper by studying pairs of dice where the number of sides of each is a different perfect square (which we call \"square-sided\" dice). We additionally provide conjectures offering ideas for future exploration.",
+ "problems": [
+  {
+   "id": "2606.20311-01",
+   "label": "con:q01",
+   "attribution": null,
+   "statement": "Let $\\Phi_n(x)$ denote the $n$-th cyclotomic polynomial. Let $p$ and $q$ be distinct primes (assumption: the excerpt does not restate the hypotheses on $p,q$; in the paper's setting of square-sided dice with $p^2$ and $q^2$ sides, they appear to be distinct primes, and the identities used, $\\Phi_{4q}(x)=\\Phi_{2q}(x^2)=\\Phi_q(-x^2)$, require $q$ to be an odd prime when $p=2$). Define\n$$Q_{01}(x) = x\\,\\Phi_q(x)^2\\,\\Phi_{p^2q}(x).$$\nConjecture: $Q_{01}$ has all coefficients nonnegative if and only if $p=2$ and $q\\equiv 1 \\pmod 4$.\n\nThe paper proves the case $p=2$: for $p=2$, $Q_{01}$ is nonnegative iff $q\\equiv1\\pmod4$. The open part is therefore: for every odd prime $p$ and every prime $q\\neq p$, the polynomial $\\Phi_q(x)^2\\,\\Phi_{p^2q}(x)=\\Phi_q(x)^2\\,\\Phi_{pq}(x^p)$ has at least one negative coefficient.",
+   "source_tex": "\\label{con:q01}\n$Q_{01}$ has nonnegative coefficients if and only if $p=2$ and $q\\equiv 1 \\mod 4$.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2606.20311-02",
+   "label": "con:pqr",
+   "attribution": null,
+   "statement": "Notation. $\\phi_d(x)$ is the $d$-th cyclotomic polynomial. A die with $s$ faces labeled by positive integers is encoded by its generating function $D(x)=\\sum_i c_i x^i$ with $c_i\\in\\mathbb Z_{\\ge 0}$, $D(0)=0$ and $D(1)=s$. Two standard $n$-sided dice have sum generating function $\\big(x\\prod_{d\\mid n,\\,d>1}\\phi_d(x)\\big)^2$.\n\nSetting. Let $p,q,r$ be distinct primes and $n=pqr$. We look for a pair of dice with $(pq)^2$ and $r^2$ faces (both perfect squares, and $(pq)^2r^2=n^2$) whose sum distribution equals that of two standard $n$-sided dice. Since $\\phi_p(1)=p$, $\\phi_q(1)=q$, $\\phi_r(1)=r$ and $\\phi_m(1)=1$ when $m$ is not a prime power, the candidate generating functions are, for $(a,b,c,d)\\in\\{0,1,2\\}^4$:\n$$A_{abcd}(x)=x\\,\\phi_p^2\\phi_q^2\\,\\phi_{pq}^{a}\\phi_{pr}^{b}\\phi_{qr}^{c}\\phi_{pqr}^{d},\\qquad B_{2-a,2-b,2-c,2-d}(x)=x\\,\\phi_r^2\\,\\phi_{pq}^{2-a}\\phi_{pr}^{2-b}\\phi_{qr}^{2-c}\\phi_{pqr}^{2-d}.$$\nThe pair gives valid dice exactly when both polynomials have all coefficients nonnegative. (This assignment of the exponents to $\\phi_{pq},\\phi_{pr},\\phi_{qr},\\phi_{pqr}$ is inferred from the example $p=2,q=3,r=5$: $A_{1111}=x\\phi_2^2\\phi_3^2\\phi_6\\phi_{10}\\phi_{15}\\phi_{30}$, $B_{1111}=x\\phi_5^2\\phi_{10}\\phi_{15}\\phi_{30}$.) There are $3^4=81$ exponent vectors.\n\nConjecture (Fiore–Nasr–Stone). The paper proves, in tables not reproduced in this excerpt, that 48 of the 81 pairs consist of two polynomials with nonnegative coefficients (in some cases only under conditions on the primes). One such case is $(1,1,1,1)$, which works when $p=2$ and $q<r$, or symmetrically when $q=2$. The conjecture states that for each of the remaining 33 pairs, and also for $(1,1,1,1)$ when $p,q>2$, at least one of $A_{abcd}$ and $B_{2-a,2-b,2-c,2-d}$ has a negative coefficient, for every choice of distinct primes $p,q,r$.\n\nAMBIGUITY: the excerpt does not list which 33 exponent vectors are meant, and it does not fully pin down the convention on the order of $p,q,r$ (for example, whether $p<q$ is assumed, and how $r$ compares with $p$ and $q$). A computable reformulation consistent with the text: for every triple of distinct primes, the only vectors $(a,b,c,d)$ for which both polynomials have nonnegative coefficients are those in the paper's tables, with their stated conditions on the primes.",
+   "source_tex": "\\label{con:pqr}\nIn the remaining 33 pairs of the polynomials $A_{abcd}$ and $B_{2-a,2-b,2-c,2-d}$ (including the case where $p\\neq 2$ for when $a=b=c=d=1$), one of the two polynomials will have a negative coefficient.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Structural Graph Theory"
+}

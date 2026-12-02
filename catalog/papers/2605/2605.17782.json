@@ -1,0 +1,27 @@
+{
+ "arxiv": "2605.17782",
+ "version": "v1",
+ "title": "On the Failure of the Upper Bound in the Refined BMV Conjecture and a Pinching Correction",
+ "authors": [
+  "Trung Hoa Dinh"
+ ],
+ "date": "2026-05-18",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "We analyze why the refined Bessis--Moussa--Villani conjecture fails. The refined conjecture proposed that the normalized trace average over all words with prescribed numbers of letters \\(A\\) and \\(B\\) should be bounded above by the clustered word \\(\\Tr(A^nB^m)\\). Recent counterexamples of Cha show that this upper bound is false already for \\(3\\times3\\) positive semidefinite matrices when \\(n=m=5\\). We explain the failure from the viewpoint of commutative common parts. The term \\(\\Tr(A^nB^m)\\) is not the canonical common part of the pair \\((A,B)\\); it is only one clustered word. After pinching \\(B\\) relative to \\(A\\), the natural commuting contribution is \\(\\A_{n,m}(A,\\EA(B))\\). The off-diagonal complement \\(B-\\EA(B)\\) creates spectral bridges, and mixed words can distribute the powers of \\(A\\) along closed cycles more efficiently than the clustered word. This gives a mechanism for finding counterexamples. Motivated by this mechanism, we propose a corrected pinching refinement \\[ \\A_{n,m}(A,B)\\ge \\A_{n,m}(A,\\EA(B)). \\] We prove this corrected conjecture in the case of two letters \\(B\\), obtaining a sandwich refinement \\[ \\A_{n,2}(A,\\EA(B)) \\le \\A_{n,2}(A,B) \\le \\Tr(A^nB^2). \\] Thus, even where the old clustered upper bound remains true, the pinching viewpoint gives a sharper structural decomposition.",
+ "problems": [
+  {
+   "id": "2605.17782-01",
+   "label": "conj:pinching",
+   "attribution": "Pinching refinement",
+   "statement": "Let $A,B$ be $d\\times d$ complex positive semidefinite matrices (any $d\\ge1$). For integers $n,m\\ge0$ let $\\mathcal W_{n,m}$ be the set of all $\\binom{n+m}{n}$ words in two letters with exactly $n$ letters $A$ and $m$ letters $B$, and define the normalized word average\n$$\\mathcal A_{n,m}(A,B)=\\binom{n+m}{n}^{-1}\\sum_{W\\in\\mathcal W_{n,m}}\\operatorname{Tr}W(A,B),$$\nso that $\\binom{n+m}{n}\\mathcal A_{n,m}(A,B)$ is the coefficient of $t^m$ in $\\operatorname{Tr}(A+tB)^{n+m}$. Let $A=\\sum_k \\lambda_k P_k$ be the spectral decomposition of $A$ (distinct eigenvalues $\\lambda_k$, spectral projections $P_k$) and define the pinching $E_A(B)=\\sum_k P_kBP_k$ (when $A$ has simple spectrum, this is the diagonal part of $B$ in an eigenbasis of $A$). Conjecture: for all $n,m\\ge0$,\n$$\\mathcal A_{n,m}(A,B)\\ \\ge\\ \\mathcal A_{n,m}(A,E_A(B))=\\operatorname{Tr}\\big(A^nE_A(B)^m\\big).$$\nEquivalently: every coefficient of the polynomial $t\\mapsto \\operatorname{Tr}(A+tB)^{p}-\\operatorname{Tr}(A+tE_A(B))^{p}$ is nonnegative, for every $p\\ge0$. (Remarks: the inequality evaluated at each fixed $t\\ge0$ holds by the pinching/convexity inequality; the conjecture is the coefficientwise strengthening. The paper proves the cases $m\\le2$; $m=0,1$ are trivial and $n=0$ and $n=1$ follow from pinching/Jensen. The paper does not specify the convention for $E_A$ when $A$ has repeated eigenvalues; the natural block pinching by spectral projections is assumed.)",
+   "source_tex": "\\label{conj:pinching}\nLet \\(A,B\\ge0\\).  Then, for all \\(n,m\\ge0\\),\n\\begin{equation}\\label{eq:pinching-refinement}\n        \\A_{n,m}(A,B)\n        \\ge\n        \\A_{n,m}(A,\\EA(B)).\n\\end{equation}\nEquivalently,\n\\begin{equation}\\label{eq:pinching-refinement-equivalent}\n        \\A_{n,m}(A,B)\n        \\ge\n        \\Tr\\bigl(A^n\\EA(B)^m\\bigr).\n\\end{equation}",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Other Combinatorics"
+}

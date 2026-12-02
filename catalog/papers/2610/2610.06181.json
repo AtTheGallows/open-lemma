@@ -1,0 +1,63 @@
+{
+ "arxiv": "2610.06181",
+ "version": "v2",
+ "title": "Refinements on the Restriction and Kakeya problems range in $\\mathbb{R}^4$",
+ "authors": [
+  "Tiago Moreira"
+ ],
+ "date": "2026-10-05",
+ "category": "math.CA",
+ "area": "Analysis & Dynamics",
+ "abstract": "We obtain improved Fourier restriction and Kakeya maximal estimates in $\\mathbb R^4$. More precisely, by proving the two-ends incidence estimates $\\mathbf{TE}\\left(\\frac{269}{89},\\frac{179}{89},\\frac{493}{534}\\right)$ and $\\mathbf{TE}(3.06\\ldots,3.06\\ldots,0.94\\ldots)$, we extend the restriction range to $p>2+ \\frac{356}{447}$ and the Kakeya maximal estimate up to dimension $3.06056$. The implications to the known lower-bounds for the Hausdorff dimension of Kakeya sets in $\\mathbb{R}^4$ and the Bochner--Riesz conjecture are also studied.",
+ "problems": [
+  {
+   "id": "2610.06181-01",
+   "label": "conj:restriction",
+   "attribution": "Restriction conjecture",
+   "statement": "Let $n\\ge 2$ and let $S=\\{(\\xi,h(\\xi)):\\xi\\in B^{n-1}(0,1)\\}\\subset\\mathbb{R}^n$ be a (compact piece of a) $C^2$ hypersurface given as a graph, whose second fundamental form is positive definite (i.e. the Hessian of $h$ is positive definite on the closed unit ball). Define the Fourier extension operator\n$$E_Sf(x,t)=\\int_{B^{n-1}(0,1)} e^{2\\pi i (x\\cdot\\xi+t h(\\xi))} f(\\xi)\\,d\\xi,\\qquad (x,t)\\in\\mathbb{R}^{n-1}\\times\\mathbb{R}.$$\nConjecture (Stein): for every $p>\\frac{2n}{n-1}$,\n$$\\|E_Sf\\|_{L^p(\\mathbb{R}^n)}\\le C_{p,S}\\,\\|f\\|_{L^p(B^{n-1}(0,1))}$$\nfor all $f\\in L^p(B^{n-1}(0,1))$. (Remarks: the paper states the hypothesis as \"compact $C^2$ hypersurface with positive definite second fundamental form\" but defines $E_S$ only for graphs over the unit ball; the graph reading is used here. Since $B^{n-1}$ has finite measure, this $L^p\\to L^p$ form implies the $L^\\infty\\to L^p$ form and lies inside the conjectured $L^q\\to L^p$ range $p\\ge \\frac{n+1}{n-1}q'$, $p>\\frac{2n}{n-1}$.) Known for $n=2$ (Fefferman); open for all $n\\ge3$. The paper concerns $n=4$, where it proves the estimate for $p>2+\\frac{356}{447}$, while the conjecture asks for $p>8/3$.",
+   "source_tex": "\\label{conj:restriction}\nLet $S\\subset\\mathbb{R}^n$ be a compact $C^2$ hypersurface with positive\ndefinite second fundamental form.  If\n    $p>\\frac{2n}{n-1}$,\nthen\n\\begin{equation}\\label{eq:restriction}\n    \\|E_Sf\\|_{L^p(\\mathbb{R}^n)}\n    \\lesssim_p\n    \\|f\\|_{L^p(B^{n-1}(0,1))} .\n\\end{equation}",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2610.06181-02",
+   "label": null,
+   "attribution": "Bochner–Riesz conjecture",
+   "statement": "For $\\delta\\ge 0$, define the Bochner--Riesz operator on $\\mathbb R^4$ by $\\widehat{B_\\delta f}(\\xi)=m_\\delta(\\xi)\\widehat f(\\xi)$, i.e. $B_\\delta f(x)=\\int_{\\mathbb R^4} e^{ix\\cdot\\xi}(1-|\\xi|^2)_+^{\\delta}\\,\\widehat f(\\xi)\\,d\\xi$, initially for Schwartz $f$. Conjecture (Bochner--Riesz conjecture, $n=4$): for every $1<p<\\infty$, if $\\delta>\\max\\{4|\\tfrac12-\\tfrac1p|-\\tfrac12,\\,0\\}$, then $\\|B_\\delta f\\|_{L^p(\\mathbb R^4)}\\le C_{p,\\delta}\\|f\\|_{L^p(\\mathbb R^4)}$ for all Schwartz $f$, so $B_\\delta$ extends to a bounded operator on $L^p(\\mathbb R^4)$. (This is the general conjecture $\\delta>\\max\\{n|1/2-1/p|-1/2,0\\}$ specialised to $n=4$. By duality it suffices to treat $p\\ge 2$. Known: true for $\\max\\{p,p'\\}>14/5$ (Guo et al.), extended to $\\max\\{p,p'\\}\\ge 2+200/251$ (Borges et al.) and, by this paper, to $\\max\\{p,p'\\}\\ge 2+356/447$. The remaining range $2<\\max\\{p,p'\\}<2+356/447$ is open.)",
+   "source_tex": "Let $p'$ denote the Hölder conjugate of $p$. Then, for every $1<p<\\infty$, $B_\\delta$ is bounded on $L^p(\\mathbb R^4)$ whenever the parameter $\\delta$ satisfies\n$\\delta>\n\\max\\left\\{4\\left|\\frac12-\\frac1p\\right|-\\frac12,0\\right\\}$.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2610.06181-03",
+   "label": "conj:kakeya",
+   "attribution": "Kakeya conjecture",
+   "statement": "Let $n\\ge 2$. A Kakeya (Besicovitch) set is a set $K\\subset\\mathbb{R}^n$ that contains a unit line segment in every direction, i.e. for every $e\\in S^{n-1}$ there is $a\\in\\mathbb{R}^n$ with $\\{a+te: 0\\le t\\le 1\\}\\subset K$. (Usually $K$ is also assumed to be compact or Borel; that does not affect the conjecture's substance.) Conjecture: every Kakeya set $K\\subset\\mathbb{R}^n$ has Hausdorff dimension $\\dim_{\\mathcal H}K=n$. Known: true for $n=2$ (Davies 1971) and $n=3$ (Wang–Zahl 2025); open for $n\\ge4$. The paper's context is $n=4$, where the best known lower bounds are slightly above 3.",
+   "source_tex": "\\label{conj:kakeya}\nIf $K\\subset\\mathbb{R}^n$ is a Kakeya set, then\n    $\\dim_{\\mathbb H}K=n$.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2610.06181-04",
+   "label": null,
+   "attribution": null,
+   "statement": "Kakeya maximal conjecture (stated in the paper for general n; the paper itself focuses on $n=4$).\n\nSetting: let $0<\\delta<1$. A $\\delta$-tube in $\\mathbb{R}^n$ is the $\\delta$-neighbourhood of a unit line segment, i.e. a cylinder of length $1$ and radius $\\delta$; its direction is the direction of the segment's axis, a point of $S^{n-1}$. A family $\\mathbb{T}$ of $\\delta$-tubes \"points in $\\delta$-separated directions\" if the directions of any two distinct tubes are at distance $\\ge \\delta$ on $S^{n-1}$ (so $\\#\\mathbb{T}\\lesssim \\delta^{1-n}$).\n\nConjecture: for every $d$ with $1<d\\le n$ and every $\\varepsilon>0$ there is a constant $C_{\\varepsilon}=C(n,d,\\varepsilon)$, independent of $\\delta$ and $\\mathbb{T}$, such that for every such family\n$$\\Big\\|\\sum_{T\\in\\mathbb{T}}\\mathbf 1_T\\Big\\|_{L^{d/(d-1)}(\\mathbb{R}^n)}\\le C_\\varepsilon\\,\\delta^{-(\\frac nd-1+\\varepsilon)}.$$\n\nRemarks: the estimate at dimension $d$ implies that Kakeya sets in $\\mathbb{R}^n$ have Hausdorff dimension $\\ge d$; the estimates at $d$ follow from the endpoint case $d=n$ (the full conjecture is the case $d=n$), so \"for each $d\\le n$\" is equivalent to the case $d=n$. In $\\mathbb{R}^4$ the known range (this paper) is $d\\le 3.06056$; the open problem is $d$ up to $4$. The source writes the exponent as $(1/\\delta)^{n/d-1+\\varepsilon}$, which is the same thing.",
+   "source_tex": "Let $\\mathbb{T}$ be a set of $\\delta$-tubes in $\\mathbb{R}^n$ that point in\n$\\delta$-separated directions. Then, for each $d \\leq n$ and $\\varepsilon > 0$,\nthere exists a constant $C_\\varepsilon > 0$ such that\n\\begin{equation}\n\\left\\|\n\\sum_{T \\in \\mathbb{T}} \\mathds{1}_T\n\\right\\|_{L^\\frac{d}{d-1}(\\mathbb{R}^n)}\n\\leq\nC_\\varepsilon\n\\left(\\frac{1}{\\delta}\\right)^{\\frac{n}{d}-1+\\varepsilon}.\n\\end{equation}",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Classical Analysis"
+}

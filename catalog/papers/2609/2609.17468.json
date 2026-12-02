@@ -1,0 +1,53 @@
+{
+ "arxiv": "2609.17468",
+ "version": "v1",
+ "title": "On Counting Independent Sets in Regular Hypergraphs",
+ "authors": [
+  "Michail Sarantis",
+  "Prasad Tetali",
+  "Zeyu Zheng"
+ ],
+ "date": "2026-09-15",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "Balogh, Bollobás and Narayanan conjectured that among all finite simple $r$-uniform $d$-regular hypergraphs, the number of weak independent sets is maximized by a natural quasi-bipartite construction $H_{r,d}$. We give three types of evidence for this conjecture. For every fixed $r$, we prove the conjectured asymptotic exponential rate whenever the twin quotient has maximum pair codegree $o(d)$. The proof uses the hypergraph container method. For hypergraphs with no cross-edges, the occupancy method gives the sharper error bound $O_r(\\log d/d)$. We show that a stronger version of the conjecture in terms of the so-called occupancy fraction is not true, by providing a counterexample for every $r\\ge 3$. We also prove exact cases of the conjecture when the hypergraph is $2$-regular. Using an entropy decomposition in the dual edge-cover problem, we settle every odd $r$ and the case $(r,d)=(4,2)$.",
+ "problems": [
+  {
+   "id": "2609.17468-01",
+   "label": "conj:bbn",
+   "attribution": "Balogh–Bollobás–Narayanan",
+   "statement": "All hypergraphs are finite and simple (no repeated edges; each edge is a set of vertices). A hypergraph $G=(V,E)$ is $r$-uniform if every edge has exactly $r$ vertices, and $d$-regular if every vertex lies in exactly $d$ edges. A set $I\\subseteq V$ is a weak independent set if it contains no edge entirely. Let $i_r(G)$ be the number of weak independent sets, counting the empty set.\n\nFor integers $r\\ge 2$ and $d\\ge 1$, define $H_{r,d}$ as follows. Take $rd$ vertices and mark $d$ of them, $m_1,\\dots,m_d$. Partition the remaining $(r-1)d$ vertices into $d$ parts $P_1,\\dots,P_d$, each of size $r-1$. The edges are all sets $\\{m_i\\}\\cup P_j$ for $1\\le i,j\\le d$. So $H_{r,d}$ is $K_{d,d}$ with one side blown up into $(r-1)$-sets. It is $r$-uniform and $d$-regular, and a direct count gives\n$$i_r(H_{r,d})=2^{(r-1)d}+(2^d-1)(2^{r-1}-1)^d.$$\n\n**Conjecture (Balogh–Bollobás–Narayanan).** For every $r$-uniform, $d$-regular hypergraph $G$ on $n$ vertices,\n$$i_r(G)\\le i_r(H_{r,d})^{n/(rd)},\\qquad\\text{equivalently}\\qquad \\frac{\\log i_r(G)}{n}\\le \\frac{\\log i_r(H_{r,d})}{rd}.$$\n\nNotes:\n- For $r=2$ this is the Kahn–Zhao theorem for $d$-regular graphs.\n- $G$ need not be connected.\n- According to the paper, the following cases are already proved: $d=1$ (trivial); the quasi-bipartite class (BBN); $d=2$ with $r$ odd; and $(r,d)=(4,2)$.",
+   "source_tex": "\\label{conj:bbn}\nIf \\(G\\) is any \\(r\\)-uniform, \\(d\\)-regular hypergraph on \\(n\\) vertices, then\n\\[\n    i_r(G)\\leq i_r(H_{r,d})^{n/(rd)},\n\\]\nor equivalently,\n\\[\n    \\frac{\\log i_r(G)}{n}\\leq \\frac{\\log i_r(H_{r,d})}{rd}.\n\\]",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2609.17468-02",
+   "label": "conj:bbn_general",
+   "attribution": null,
+   "statement": "Let $r\\ge 2$, $d\\ge 1$. A hypergraph $G=(V,E)$ is $r$-uniform if every edge is an $r$-subset of $V$, simple if there are no repeated edges, and $d$-regular if every vertex lies in exactly $d$ edges; $n=|V|$. A set $I\\subseteq V$ is a weak independent set if it contains no edge entirely. Let $\\mathcal I(G)$ be the family of weak independent sets (including $\\emptyset$), $i_r(G)=|\\mathcal I(G)|$, $Z_G(\\lambda)=\\sum_{I\\in\\mathcal I(G)}\\lambda^{|I|}$, and occupancy fraction $\\alpha_G(\\lambda)=\\lambda Z_G'(\\lambda)/(n Z_G(\\lambda))$.\n\nDefine $H_{r,d}$: take $rd$ vertices, mark $d$ of them, partition the remaining $(r-1)d$ vertices into $d$ parts of size $r-1$, and let the edges be all $d^2$ sets {one marked vertex} $\\cup$ {one part}. It is $r$-uniform, $d$-regular, on $rd$ vertices.\n\nConjecture. For every finite simple $r$-uniform $d$-regular hypergraph $G$ on $n$ vertices:\n(i) $\\alpha_G(\\lambda)\\le\\alpha_{H_{r,d}}(\\lambda)$ for all $\\lambda\\ge0$;\n(ii) $\\frac{\\log Z_G(\\lambda)}{n}\\le\\frac{\\log Z_{H_{r,d}}(\\lambda)}{rd}$ for all $\\lambda\\ge0$;\n(iii) (Balogh–Bollobás–Narayanan) $\\frac{\\log i_r(G)}{n}\\le\\frac{\\log i_r(H_{r,d})}{rd}$, i.e. $i_r(G)\\le i_r(H_{r,d})^{n/(rd)}$.\n\nStatus per the paper: (i) is DISPROVED in the same paper for every $r\\ge3$ (taking $G=H_{r,d}$ minus a perfect matching, compared with $H_{r,d-1}$, at $\\lambda=1$, for $d$ large). So the open content is (ii) and (iii). (iii) is known for quasi-bipartite hypergraphs (BBN), asymptotically under a codegree condition (this paper), and for $d=2$ with $r$ odd or $(r,d)=(4,2)$. For $r=2$ it is the Kahn–Zhao theorem. (Whether $G$ must be connected doesn't matter, since the per-vertex quantity is multiplicative over components.)",
+   "source_tex": "\\label{conj:bbn_general}\n    If \\(G\\) is any \\(r\\)-uniform, \\(d\\)-regular hypergraph on \\(n\\) vertices, then\n    \\begin{enumerate}[(i)]\n        \\item $\\alpha_G(\\lam)\\leq \\alpha_{H_{r,d}}(\\lam)$ for all $\\lam\\geq0$.\n        \\item $\\frac{\\log Z_G(\\lam)}{n}\\leq \\frac{\\log Z_{H_{r,d}}(\\lam)}{rd}$ for all $\\lam\\geq0$.\n        \\item $\\frac{\\log i_r(G)}{n}\\leq \\frac{\\log i_r(H_{r,d})}{rd}.$\n    \\end{enumerate}",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2609.17468-03",
+   "label": "conj:coef",
+   "attribution": null,
+   "statement": "Let $r\\ge 2$ and $d\\ge 1$. An $r$-uniform hypergraph $G=(V,E)$ is a finite set $V$ together with a set $E$ of distinct $r$-element subsets of $V$; there are no repeated edges, so $G$ is simple. $G$ is $d$-regular if every vertex lies in exactly $d$ edges. A (weak) independent set is a set $I\\subseteq V$ that contains no edge entirely. Let $i_r^{(k)}(G)$ be the number of independent sets of size exactly $k$.\n\n**Extremal construction $H_{r,d}$.** This is the quasi-bipartite hypergraph of Balogh–Bollobás–Narayanan. The source text does not define it explicitly; the following is reconstructed from the BBN paper and is consistent with the paper's bound $Z_{H_{r,d}}(\\lambda)\\ge P_r(\\lambda)^d$, where $P_r(\\lambda)=(1+\\lambda)((1+\\lambda)^{r-1}-\\lambda^{r-1})$, and with its remark that twins have codegree $d$. The vertex set is $A\\cup B_1\\cup\\dots\\cup B_d$, with $|A|=d$, $|B_j|=r-1$, and all these sets pairwise disjoint, giving $rd$ vertices in total. The edges are all sets $\\{a\\}\\cup B_j$ with $a\\in A$ and $1\\le j\\le d$. So $H_{r,d}$ is $r$-uniform and $d$-regular, with $d^2$ edges. For $r=2$ it is $K_{d,d}$.\n\n**Conjecture.** Let $G$ be an $r$-uniform, $d$-regular hypergraph on $n$ vertices with $rd\\mid n$, and let $H^n_{r,d}$ be the disjoint union of $n/(rd)$ copies of $H_{r,d}$. Then for every $k\\ge 0$,\n$$i_r^{(k)}(G)\\le i_r^{(k)}(H^n_{r,d}).$$\n\nRemarks.\n- For $k\\le r$ the two sides are always equal, because the number of edges is $nd/r$.\n- For $r=2$ this is Kahn's coefficient-wise conjecture, which is proved only for sufficiently large graphs.\n- It is unclear whether $G$ must be connected. As stated, $G$ is arbitrary, and the condition $rd\\mid n$ is imposed only so that the comparison graph exists.",
+   "source_tex": "\\label{conj:coef}\n    Let \\(G\\) be an \\(r\\)-uniform, \\(d\\)-regular hypergraph on \\(n\\) vertices, where \\(rd\\mid n\\). We write \\(i_r^{(k)}(G)\\) for the number of independent sets of \\(G\\) of size \\(k\\). Then\n    \\[\n        i_r^{(k)}(G)\\leq i_r^{(k)}(H_{r,d}^n),\n    \\]\n    where \\(H_{r,d}^n\\) is the disjoint union of \\(n/(rd)\\) copies of \\(H_{r,d}\\).",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Hypergraphs & Set Systems"
+}

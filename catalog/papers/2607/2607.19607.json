@@ -1,0 +1,41 @@
+{
+ "arxiv": "2607.19607",
+ "version": "v1",
+ "title": "Rational exponents near 3/2",
+ "authors": [
+  "Tao Jiang",
+  "Sean Longbrake",
+  "Liana Yepremyan"
+ ],
+ "date": "2026-07-21",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "Given a graph $H$, the extremal number $ex(n,H)$ is the maximum number of edges in an $n$-vertex graph not containing $H$ as a subgraph. The well-known rational exponents conjecture of Erdős and Simonovits states that for any rational $γ\\in (1,2)$ there exists a single bipartite graph $H$ satisfying $ex(n,H)=Θ(n^γ)$. Among other results, the conjecture has been verified for all $γ=1+a/b$, where $b>a^2$, by Jiang and Qiu and for all $γ=2-a/b$, where $b>\\max\\{a, (a-1)^2\\}$, by Conlon and Janzer. In this paper, we establish the rational exponents conjecture for many $γ$ near the center of the interval, namely, for all $γ=1+\\frac{rt-1}{2rt+2r}$, where $r,t$ are natural numbers satisfying $t\\geq 2$, $r\\geq 2t+3$.",
+ "problems": [
+  {
+   "id": "2607.19607-01",
+   "label": "conj:ES",
+   "attribution": "Rational exponents conjecture",
+   "statement": "For a (finite, simple) graph $H$, let $\\mathrm{ex}(n,H)$ be the maximum number of edges in a simple graph on $n$ vertices that contains no subgraph isomorphic to $H$ (not necessarily induced). Conjecture (Erdős–Simonovits): for every rational $\\gamma\\in[1,2]$ there is a single finite graph $H$ with $\\mathrm{ex}(n,H)=\\Theta(n^\\gamma)$ as $n\\to\\infty$, i.e. there are constants $0<c\\le C$ with $c n^\\gamma\\le \\mathrm{ex}(n,H)\\le C n^\\gamma$ for all sufficiently large $n$.\n\nRemarks: the paper writes the closed interval $[1,2]$. The endpoints are easy: a tree with at least two edges gives $\\gamma=1$, and $K_3$ gives $\\gamma=2$ by Turán's theorem. The real content is $\\gamma\\in(1,2)$, where $H$ must be bipartite, as in the paper's abstract. Bukh–Conlon proved the version for finite families $\\mathcal H$. The single-graph version is known for many $\\gamma$: $1+a/b$ with $b>a^2$ (Jiang–Qiu), $2-a/b$ with $b>\\max\\{a,(a-1)^2\\}$ (Conlon–Janzer), and, in this paper, $1+\\frac{rt-1}{2rt+2r}$ with $t\\ge2$, $r\\ge 2t+3$. It remains open in general.",
+   "source_tex": "\\label{conj:ES}\nFor every rational number $\\gamma\\in [1,2]$, there exists a graph $H$ with $\\ex(n,H)=\\Theta(n^\\gamma)$.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2607.19607-02",
+   "label": "conj:BC",
+   "attribution": "Bukh-Conlon Conjecture",
+   "statement": "All graphs are finite and simple. For a graph $H$, $\\mathrm{ex}(n,H)$ is the maximum number of edges in an $n$-vertex graph containing no (not necessarily induced) subgraph isomorphic to $H$.\n\nA rooted tree is a pair $(T,R)$ where $T$ is a finite tree and $R\\subsetneq V(T)$ is a proper subset of vertices, the root set. For nonempty $S\\subseteq V(T)$, let $e_S$ be the number of edges of $T$ with at least one endpoint in $S$, and let $\\rho_T(S)=e_S/|S|$. Set $\\rho(T)=\\rho_T(V(T)\\setminus R)$. The rooted tree $(T,R)$ is balanced if $\\rho_T(S)\\ge\\rho(T)$ for every nonempty $S\\subseteq V(T)\\setminus R$.\n\nFor $\\ell\\in\\mathbb N$, the $\\ell$-th power $T^\\ell_R$ is the graph made of $\\ell$ copies $T_1,\\dots,T_\\ell$ of $T$. All copies share the same vertex for each $v\\in R$, and they are pairwise vertex-disjoint outside the common image of $R$.\n\nConjecture (Bukh–Conlon). For every balanced rooted tree $(T,R)$ with $\\rho(T)>0$ and every $\\ell\\in\\mathbb N$,\n$$\\mathrm{ex}(n,T^\\ell_R)=O_\\ell\\big(n^{2-1/\\rho(T)}\\big).$$\n\nNotes. (i) The excerpt does not state whether $R$ must be an independent set or a set of leaves. The original Bukh–Conlon formulation should be checked on this point. (ii) The exponent lies in $(1,2)$ when $\\rho(T)>1$. Together with the Bukh–Conlon lower bound $\\Omega(n^{2-1/\\rho(T)})$ for large $\\ell$, the conjecture would imply the Erdős–Simonovits rational exponents conjecture.",
+   "source_tex": "\\label{conj:BC}\nFor any balanced rooted tree $(T,R)$ and any natural number $\\ell$, we have\n\\[\\ex(n, T^\\ell_R)=O_\\ell(n^{2-\\frac{1}{\\rho(T)}}).\\]",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Extremal Graph Theory"
+}

@@ -1,0 +1,43 @@
+{
+ "arxiv": "2608.27404",
+ "version": "v2",
+ "title": "The Erdős-Gallai bound for consecutive even cycle lengths",
+ "authors": [
+  "Yaobin Chen",
+  "Hong Liu",
+  "Xia Wang",
+  "Xin Wei",
+  "Fan Yang"
+ ],
+ "date": "2026-08-27",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "Erdős and Gallai in 1959 proved the seminal result that every $n$-vertex graph with no cycle of length at least $2t+2$ has at most $\\tfrac{2t+1}{2}(n-1)$ edges. We prove the extension that, for every sufficiently large $t$, the same quantity is also the sharp extremal bound for graphs with no $t$ consecutive even cycle lengths, resolving a conjecture of Verstraëte. Thus, at the Erdős-Gallai threshold, forcing an entire interval of even cycle lengths costs no more than forcing its longest member. More precisely, every $n$-vertex graph $G$ with $e(G)\\ge \\tfrac{(2t+1)(n-1)}2$ $\\bullet$ either contains $t$ consecutive even cycle lengths, $\\bullet$ or equality holds and $G$ is connected with every block isomorphic to $K_{2t+1}$. As consequences, for every sufficiently large even $k$ we determine the sharp edge thresholds forcing a cycle of length $0\\pmod k$ or $2\\pmod k$, answering questions of Bai, Grzesik, Li, and Prorok and of Gao, Li, Ma and Xie, respectively, for sufficiently large even $k$. The proof develops a stability-enhanced sublinear expander method. Its main new ingredient is a dense-case decomposition that recovers the lengths lost in the expander extraction by combining a flexible dense core with rooted cycle families in the vertices outside the core.",
+ "problems": [
+  {
+   "id": "2608.27404-01",
+   "label": "conj:verstraete",
+   "attribution": null,
+   "statement": "All graphs are finite and simple. A graph $G$ contains $t$ consecutive even cycle lengths if there is an integer $\\ell\\ge 2$ such that $G$ contains a cycle of length $2m$ for every $m\\in\\{\\ell,\\ell+1,\\dots,\\ell+t-1\\}$. Here cycles have length at least 3, so a single edge is not counted as a cycle. (The paper's main theorem uses a stronger convention in which an edge counts as a 2-cycle and asks for $t+1$ lengths; that is not the conjecture.)\n\nConjecture (Verstraëte). Let $t\\ge1$ be an integer. If an $n$-vertex graph $G$ does not contain $t$ consecutive even cycle lengths, then\n$$e(G)\\le \\frac{(2t+1)(n-1)}{2}.$$\nThe bound is sharp: equality holds for connected graphs in which every block is $K_{2t+1}$. Such graphs exist when $2t\\mid n-1$.\n\nStatus: the case $t=1$ is classical, and $t=2$ was proved by Gao, Li, Ma and Xie. The source paper (Chen, Liu, Wang, Wei, Yang, 2026) proves the conjecture for all sufficiently large $t$, with an ineffective threshold. What remains open is the finite but unspecified range $3\\le t<t_0$.",
+   "source_tex": "\\label{conj:verstraete}\nLet $t$ be a positive integer. If an $n$-vertex graph $G$ does not contain\n$t$ consecutive even cycle lengths, then\n\\[\n  e(G)\\le \\tfrac{(2t+1)(n-1)}2.\n\\]\nEquality is attained by connected graphs whose blocks are copies of\n$K_{2t+1}$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2608.27404-02",
+   "label": "conj:k-div",
+   "attribution": null,
+   "statement": "All graphs are finite and simple (no loops, no multiple edges). For a graph $G$ let $n=|V(G)|$ and $e(G)=|E(G)|$. A cycle of length $\\ell$ means a cycle subgraph $C_\\ell$ with $\\ell\\ge 3$ (edges are NOT counted as cycles here).\n\nConjecture (Bai, Grzesik, Li, Prorok). Let $k\\ge 6$ be an even integer and let $G$ be an $n$-vertex graph with $n\\ge k-1$. If\n$$e(G)>\\tfrac{k-1}{2}(n-1),$$\nthen $G$ contains a cycle whose length is divisible by $k$ (i.e. a cycle of length in $\\{k,2k,3k,\\dots\\}$). Moreover, when $(k-2)\\mid(n-1)$, the extremal graphs (the $n$-vertex graphs with exactly $\\tfrac{k-1}{2}(n-1)$ edges and no cycle of length $\\equiv 0 \\pmod k$) are exactly the connected graphs every block of which is isomorphic to $K_{k-1}$.\n\nStatus: The source paper (Chen, Liu, Wang, Wei, Yang, 2026) proves this for all sufficiently large even $k$ (Corollary cor:c0even, as a consequence of its main theorem with $t=(k-2)/2$), with no explicit threshold. The statement therefore remains open for the finitely many (but unspecified) small even values of $k$, starting with $k=6,8,10,\\dots$. Note: the uniqueness clause is stated only when $(k-2)\\mid(n-1)$; for other $n$ the bound may not be tight and the conjecture says nothing about extremal graphs.",
+   "source_tex": "\\label{conj:k-div}\nLet $k\\ge6$ be even and $n\\ge k-1$. If\n\\[\n  e(G)>\\tfrac{k-1}{2}(n-1),\n\\]\nthen $G$ contains a cycle whose length is divisible by $k$. Moreover, when\n$k-2$ divides $n-1$, the connected graphs whose blocks are copies of\n$K_{k-1}$ are the unique extremal graphs.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Extremal Graph Theory"
+}

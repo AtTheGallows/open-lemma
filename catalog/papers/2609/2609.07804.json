@@ -1,0 +1,40 @@
+{
+ "arxiv": "2609.07804",
+ "version": "v1",
+ "title": "$F$-nilpotence and Hodge filtrations beyond isolated singularities",
+ "authors": [
+  "Bradley Dirks",
+  "Jakub Witaszek"
+ ],
+ "date": "2026-09-07",
+ "category": "math.AG",
+ "area": "Algebraic Geometry",
+ "abstract": "We give Hodge-theoretic characterizations of characteristic-zero varieties of open $F$-nilpotent and open weakly $F$-nilpotent type, extending a result of Srinivas and Takagi beyond isolated singularities. We prove one direction unconditionally and the converse assuming the weak ordinarity conjecture.",
+ "problems": [
+  {
+   "id": "2609.07804-01",
+   "label": "conj:mainintro",
+   "attribution": null,
+   "statement": "Setting. Let $(R,\\mathfrak m)$ be a local, $d$-equidimensional, Noetherian, reduced ring of characteristic $p>0$ with Frobenius $F$. $R$ is \\emph{weakly $F$-nilpotent} if every local cohomology module $H^i_{\\mathfrak m}(R)$ with $i<d$ is Frobenius-nilpotent: for every $\\alpha$ there is $e>0$ with $F^e(\\alpha)=0$. $R$ is \\emph{$F$-nilpotent} if it is weakly $F$-nilpotent and, in addition, every Frobenius-stable $R$-submodule of $H^d_{\\mathfrak m}(R)$ that is proper modulo every minimal prime is Frobenius-nilpotent. The paper's Proposition \"EquivFNilpDef\" gives the precise formulation. A scheme is (weakly) $F$-nilpotent if all of its local rings are.\n\nLet $X$ be an equidimensional variety of finite type over a field $k$ of characteristic $0$. $X$ is of \\emph{open $F$-nilpotent type} (resp. \\emph{open weakly $F$-nilpotent type}) if there exist a finitely generated $\\mathbb Z$-subalgebra $A\\subseteq k$, a flat model $X_A$ of $X$ over $A$, and a Zariski-open (dense) set $S$ of closed points of $\\operatorname{Spec}A$ such that the reduction $X_s$ is $F$-nilpotent (resp. weakly $F$-nilpotent) for every $s\\in S$.\n\nLet $\\underline\\Omega^0_X$ be the $0$-th Du Bois complex of $X$, an object of $D^b_{coh}(X)$. Let $f\\colon Y\\to X$ be a resolution of singularities. Define $f^*\\colon \\underline\\Omega^0_X\\to Rf_*\\underline\\Omega^0_Y\\cong Rf_*\\mathcal O_Y$ via functoriality of $\\underline\\Omega^0$.\n\nConjecture.\n(1) $X$ is of open $F$-nilpotent type if and only if $f^*\\colon\\underline\\Omega^0_X\\to Rf_*\\mathcal O_Y$ is an isomorphism in the derived category.\n(2) $X$ is of open weakly $F$-nilpotent type if and only if $\\underline\\Omega^0_X$ is Cohen–Macaulay.\n\nStatus. The paper proves the direction \"Hodge-theoretic condition $\\Rightarrow$ open (weakly) $F$-nilpotent type\" unconditionally. It proves the converse assuming the weak ordinarity conjecture of Mustaţă–Srinivas. What remains open is the unconditional converse. For normal isolated singularities this is the Srinivas–Takagi conjecture.",
+   "source_tex": "\\label{conj:mainintro}\nLet $X$ be an equidimensional variety defined over a field of characteristic zero and let $f \\colon Y \\to X$ be a resolution of singularities. Then the following statements hold.\n\n{\\setlength{\\leftmargini}{2em} \\begin{enumerate}\n\\setlength\\itemsep{0.1em}\n\\item $X$ is of open $F$-nilpotent type if and only if $f^* \\colon \\DDB^0_X \\to Rf_*\\cO_Y$ is an isomorphism.\n\\item $X$ is of open weakly $F$-nilpotent type if and only if $\\DDB^0_X$ is Cohen--Macaulay.\n\\end{enumerate}}",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2609.07804-02",
+   "label": "conj:weakordinarity",
+   "attribution": "Weak ordinarity conjecture",
+   "statement": "Weak ordinarity conjecture (Mustață–Srinivas 2011, Conj. 1.1; Bhatt–Schwede–Takagi, Conj. 1.1). Let $k$ be a field of characteristic $0$ and $Y$ a smooth projective variety over $k$ of dimension $d$. Let $A \\subseteq k$ be a finitely generated $\\mathbf{Z}$-subalgebra and $\\mathcal{Y} \\to \\operatorname{Spec} A$ a model of $Y$, i.e. a scheme over $A$ with $\\mathcal{Y} \\times_{\\operatorname{Spec} A} \\operatorname{Spec} k \\cong Y$. One may shrink $\\operatorname{Spec} A$ so that $\\mathcal{Y}$ is smooth and projective over $A$. For a closed point $s \\in \\operatorname{Spec} A$, which has finite residue field $\\kappa(s)$ of characteristic $p>0$, write $Y_s$ for the fibre. Conjecture: there is a Zariski-dense set $S$ of closed points of $\\operatorname{Spec} A$ such that for every $s \\in S$ the absolute Frobenius $F^*\\colon H^d(Y_s,\\mathcal{O}_{Y_s}) \\to H^d(Y_s,\\mathcal{O}_{Y_s})$ is bijective. The map is $p$-linear and the space is finite-dimensional, so this is the same as saying it is injective. Known equivalences: the conjecture holding for all $Y$ is equivalent to \"Du Bois singularities are of $F$-injective type\" (BST, MS11) and to Mustață–Srinivas's statement relating multiplier ideals and test ideals. Srinivas–Takagi use a slightly weaker form in fixed dimension, which is equivalent once all dimensions are allowed.",
+   "source_tex": "\\label{conj:weakordinarity}\nLet $Y$ be a $d$-dimensional smooth projective variety over a characteristic zero field $k$. Given a model of $Y$ over a finitely generated $\\Z$-subalgebra $A$ of $k$, there exists a Zariski-dense set of closed points $S \\subseteq {\\rm Spec}(A)$ such that Frobenius acts bijectively on $H^d(Y_s, \\cO_{Y_s})$ for every $s \\in S$.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Singularities & Birational"
+}

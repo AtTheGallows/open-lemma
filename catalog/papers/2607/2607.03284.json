@@ -1,0 +1,52 @@
+{
+ "arxiv": "2607.03284",
+ "version": "v1",
+ "title": "Permutation module decomposition of the cohomology of Hessenberg varieties associated with lollipop graphs",
+ "authors": [
+  "Soojin Cho",
+  "Seonjeong Park"
+ ],
+ "date": "2026-07-03",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "We study the cohomology of regular semisimple Hessenberg varieties associated with lollipop graphs as a module under the dot action. Using the natural basis introduced by Cho, Hong, and Lee, which we call the CHL basis, we establish structural properties of the dot action, including a result for classes satisfying \\(i\\)-decomposability. We also obtain an explicit elementary symmetric function expansion of the chromatic quasisymmetric functions of lollipop graphs in terms of \\(h\\)-admissible permutations and their associated partitions. Combining these geometric and combinatorial results, we construct a permutation module decomposition of the cohomology of the corresponding Hessenberg varieties, thereby proving a conjecture of Cho, Hong, and Lee for lollipop graphs.",
+ "problems": [
+  {
+   "id": "2607.03284-01",
+   "label": "conj:refinedSS",
+   "attribution": "Refined Stanley–Stembridge Conjecture",
+   "statement": "Let $k\\ge 1$ and $[k]=\\{1,\\dots,k\\}$. A Hessenberg function is a nondecreasing map $h:[k]\\to[k]$ with $h(i)\\ge i$ for all $i$. Its graph $G_h$ is the simple graph on vertex set $[k]$ with edge set $\\{\\{i,j\\}: i<j\\le h(i)\\}$ (these are exactly the incomparability graphs of natural unit interval orders). For a graph $G$ on $[k]$, the chromatic quasisymmetric function of Shareshian–Wachs is\n$$X_G(\\mathbf x;q)=\\sum_{\\kappa} q^{\\operatorname{asc}(\\kappa)}\\,x_{\\kappa(1)}\\cdots x_{\\kappa(k)},$$\nsummed over all proper colorings $\\kappa:[k]\\to\\mathbb{Z}_{>0}$ (adjacent vertices get distinct colors), where $\\operatorname{asc}(\\kappa)=\\#\\{(i,j): i<j,\\ \\{i,j\\}\\in E(G),\\ \\kappa(i)<\\kappa(j)\\}$. For $G=G_h$ it is known that $X_{G_h}(\\mathbf x;q)$ is a symmetric function with coefficients in $\\mathbb{Z}[q]$, so it expands uniquely as $X_{G_h}(\\mathbf x;q)=\\sum_{\\lambda\\vdash k} c_\\lambda(q)\\,e_\\lambda(\\mathbf x)$ in the elementary symmetric basis, with $c_\\lambda(q)\\in\\mathbb{Z}[q]$.\n\nConjecture (Shareshian–Wachs, refined Stanley–Stembridge): for every $k$ and every Hessenberg function $h$ on $[k]$, every coefficient $c_\\lambda(q)$ is a polynomial in $q$ with nonnegative integer coefficients.\n\n(The specialization $q=1$, i.e. the Stanley–Stembridge conjecture, was proved by Hikita; the graded statement is described as open in the source. Equivalently, via the Brosnan–Chow / Guay-Paquet theorem, $\\omega X_{G_h}(\\mathbf x;q)=\\sum_d \\operatorname{ch}H^{2d}(\\mathrm{Hess}(S,h))\\,q^d$, so the conjecture says each graded piece of the cohomology of a regular semisimple Hessenberg variety under Tymoczko's dot action is a nonnegative combination of characters of permutation modules $\\operatorname{Ind}_{\\mathfrak S_\\lambda}^{\\mathfrak S_k}\\mathbf 1$.)",
+   "source_tex": "\\label{conj:refinedSS}  Let $h\\colon [k] \\rightarrow [k]$ be a Hessenberg function, and let $G_h$ be the graph associated with $h$. Then  the chromatic quasisymmetric function $X_{G_h}({\\bf x};q)$ of $G_h$\nis $e$-positive; that is,\n$$X_{G_h}({\\bf x}; q)=\\sum_{\\lambda\\vdash k} c_\\lambda(q) e_\\lambda({\\bf x})\\,,$$\nwhere $c_\\lambda(q)$ is a polynomial in $q$ with nonnegative coefficients for each $\\lambda$.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2607.03284-02",
+   "label": "conj:refinedSS'",
+   "attribution": null,
+   "statement": "Let $k\\ge 1$ and let $h\\colon[k]\\to[k]$ be a Hessenberg function, i.e. $h$ is weakly increasing and $h(i)\\ge i$ for all $i$. Let $S$ be a regular semisimple linear operator on $\\mathbb{C}^k$ (diagonalizable with distinct eigenvalues). The regular semisimple Hessenberg variety is $\\mathrm{Hess}(S,h)=\\{V_\\bullet\\in \\mathcal{F}\\ell(\\mathbb{C}^k): S V_i\\subseteq V_{h(i)}\\ \\forall i\\}$. Its cohomology $H^{2d}(\\mathrm{Hess}(S,h);\\mathbb{C})$ carries Tymoczko's dot action of $\\mathfrak{S}_k$. For a partition $\\lambda\\vdash k$ let $M^\\lambda=\\mathrm{Ind}_{\\mathfrak{S}_\\lambda}^{\\mathfrak{S}_k}\\mathbf 1$ be the permutation module of the Young subgroup $\\mathfrak{S}_\\lambda$.\n\nConjecture: for every $d$, $H^{2d}(\\mathrm{Hess}(S,h))$ is isomorphic, as a $\\mathbb{C}\\mathfrak{S}_k$-module, to a direct sum of permutation modules $M^\\lambda$.\n\nEquivalent formulation (via Brosnan–Chow / Guay-Paquet and Shareshian–Wachs): let $G_h$ be the graph on $[k]$ with edges $\\{i,j\\}$, $i<j\\le h(i)$, and let $X_{G_h}(\\mathbf x;q)=\\sum_{\\kappa}q^{\\mathrm{asc}(\\kappa)}\\mathbf x^\\kappa$ be its chromatic quasisymmetric function (sum over proper colorings $\\kappa$, $\\mathrm{asc}(\\kappa)=\\#\\{\\{i<j\\}\\in E: \\kappa(i)<\\kappa(j)\\}$). Then $X_{G_h}(\\mathbf x;q)=\\sum_{\\lambda\\vdash k}c_\\lambda(q)e_\\lambda$ with each $c_\\lambda(q)\\in\\mathbb{Z}_{\\ge0}[q]$. (Since complex representations are determined by their characters, $h$-positivity of the Frobenius characteristic of each graded piece is exactly equivalent to the module statement.)",
+   "source_tex": "\\label{conj:refinedSS'}  Let $h\\colon [k] \\rightarrow [k]$ be a Hessenberg function. Then for each $d$, the $\\mathbb{C}\\Sn{k}$-module $H^{2d}(\\Hess(S, h))$ is a direct sum of permutation modules $M^\\lambda$.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2607.03284-03",
+   "label": "conj:CHL",
+   "attribution": "Conjecture 1.3 in",
+   "statement": "Let $k\\ge1$ and let $h:[k]\\to[k]$ be a Hessenberg function, i.e. $h$ is weakly increasing and $h(i)\\ge i$ for all $i$. Let $S$ be a regular semisimple $k\\times k$ matrix, and let $\\mathrm{Hess}(S,h)=\\{V_\\bullet\\in \\mathcal{F}\\ell(\\mathbb{C}^k): S V_i\\subseteq V_{h(i)}\\ \\forall i\\}$ be the regular semisimple Hessenberg variety. Each cohomology group $H^{2d}(\\mathrm{Hess}(S,h);\\mathbb{C})$ is a $\\mathbb{C}\\mathfrak{S}_k$-module via Tymoczko's dot action, defined through GKM theory with respect to the torus action.\n\nFor $w\\in\\mathfrak{S}_k$ define the $h$-length $\\ell_h(w)=|\\{(i,j): i<j\\le h(i),\\ w(i)>w(j)\\}|$. Cho, Hong and Lee (CHL1, CHL2) constructed a basis $\\{\\sigma_{w,h}: w\\in\\mathfrak{S}_k\\}$ of $H^*(\\mathrm{Hess}(S,h))$, with $\\sigma_{w,h}\\in H^{2\\ell_h(w)}$. In equivariant cohomology these are certain classes supported on the $h$-analogues of Schubert cells $\\Omega_{w,h}$. The definition is in CHL1/CHL2 and is not reproduced in the source excerpt. Let\n$$\\mathcal{G}_h^d=\\{w\\in\\mathfrak{S}_k:\\ \\ell_h(w)=d,\\ w^{-1}(w(j)+1)\\le h(j)\\text{ for all } j \\text{ with } w(j)\\in[k-1]\\}.$$\n\n**Conjecture (CHL2, Conj. 1.3).** For every $d$ and every $w\\in\\mathcal{G}_h^d$ there is an element $\\widehat\\sigma_{w,h}\\in\\mathbb{C}\\mathfrak{S}_k\\cdot\\sigma_{w,h}$ such that the cyclic module $\\mathbb{C}\\mathfrak{S}_k\\,\\widehat\\sigma_{w,h}$ is isomorphic to a permutation module $M^\\lambda=\\mathrm{Ind}_{\\mathfrak{S}_\\lambda}^{\\mathfrak{S}_k}\\mathbf{1}$ for some partition $\\lambda\\vdash k$, and\n$$H^{2d}(\\mathrm{Hess}(S,h))=\\bigoplus_{w\\in\\mathcal{G}_h^d}\\mathbb{C}\\mathfrak{S}_k\\,\\widehat\\sigma_{w,h}.$$\n\nThis statement implies the Shareshian–Wachs refined (graded) Stanley–Stembridge conjecture: each $H^{2d}$ is a direct sum of permutation modules, equivalently $\\omega X_{G_h}(\\mathbf{x};q)$ is $h$-positive coefficientwise in $q$. The precise definition of $\\sigma_{w,h}$ must be taken from CHL1/CHL2. The paper proves the conjecture for the lollipop Hessenberg functions $h_{m,n}$, and it was previously known for the permutohedral variety and for $d=1$ with all $h$. It remains open in general.",
+   "source_tex": "\\label{conj:CHL}\nFor each $w\\in  \\Gh^d$, there exists $\\widehat{\\sigma}_{w,h}\\in \\mathbb C\\Sn{k}(\\sigma_{w,h})$ such that $\\mathbb C\\Sn{k}(\\widehat{\\sigma}_{w,h})$ is a permutation module and\n$$ H^{2d}(\\Hess(S, h))=\\bigoplus_{w\\in \\Gh^d } \\mathbb C\\Sn{k}(\\widehat{\\sigma}_{w,h})\\,.$$",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Polytopes & Discrete Geometry"
+}

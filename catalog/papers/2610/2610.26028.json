@@ -1,0 +1,39 @@
+{
+ "arxiv": "2610.26028",
+ "version": "v1",
+ "title": "Twisted logarithmic de Rham complexes and the rational hit conjecture",
+ "authors": [
+  "Vladimir Dotsenko"
+ ],
+ "date": "2026-10-19",
+ "category": "math.RT",
+ "area": "Algebra",
+ "abstract": "We study the top degree concentration property for the cohomology of twisted logarithmic de Rham complexes of multiarrangements of hyperplanes. Our main tool is a short exact sequence of twisted logarithmic de Rham complexes based on the deletion-restriction exact sequences for logarithmic differential forms found recently by Abe and Denham. We prove a number of general results that can be used to establish the top degree cohomology concentration property, and also establish that property for some families of multiarrangements. As a consequence of our results, we prove the rational hit conjecture of R.~M.~W.~Wood about the coinvariants of the rational Steenrod algebra acting on the polynomial ring. We also make progress on the deformed version of that conjecture proposed by Hivert and Thiéry, prove generalizations of the rational hit conjecture for all complex reflection groups $G(m,p,n)$, thus answering questions of Bergeron, Borie and Thiéry, and generalize the rational hit conjecture to all standard subalgebras of the rational Steenrod algebra.",
+ "problems": [
+  {
+   "id": "2610.26028-02",
+   "label": "conj:HTq",
+   "attribution": null,
+   "statement": "Fix $n\\ge 1$ and $\\alpha\\in\\mathbb{C}$. On $R=\\mathbb{C}[z_1,\\dots,z_n]$, for each integer $k\\ge 1$ define the linear operator\n$$D_{\\alpha,k}(f)=\\Big(\\sum_{i=1}^n z_i^k\\Big) f+\\alpha\\sum_{i=1}^n z_i^{k+1}\\frac{\\partial f}{\\partial z_i}.$$\nEach $D_{\\alpha,k}$ is homogeneous of degree $k$ and commutes with the permutation action of $S_n$. Let $I_\\alpha=\\sum_{k\\ge1}D_{\\alpha,k}(R)$ be the joint image. This is a graded $S_n$-stable subspace, but in general it is not an ideal. Let $Q_\\alpha=R/I_\\alpha$ be the graded $S_n$-module quotient.\n\nConjecture (Hivert–Thiéry): for every $\\alpha\\in\\mathbb{C}$ that is not of the form $-r/s$ with $r\\in\\{1,\\dots,n\\}$, $s$ a positive integer and $r\\le s$, there is an isomorphism of graded $S_n$-modules $Q_\\alpha\\cong \\mathbb{C}[z_1,\\dots,z_n]/(e_1,\\dots,e_n)$, the classical coinvariant ring of $S_n$. In particular $Q_\\alpha$ has dimension $n!$ and Hilbert series $\\prod_{i=1}^n(1+q+\\dots+q^{i-1})$.\n\nRemarks:\n- The source only says \"$s\\in\\mathbb{N}$\". This is harmless here because $1\\le r\\le s$ forces $s\\ge1$.\n- In Dotsenko's paper (arXiv 2026) this is stated as a conjecture from the literature. The paper proves only a \"slight weakening\" of it. The exact gap is not visible from the excerpt, for example whether it is a smaller set of allowed $\\alpha$ or a weaker conclusion. So the residual open part cannot be fixed precisely from this text alone.",
+   "source_tex": "{MR2066460}}]\\label{conj:HTq}\nConsider the quotient of the vector space of polynomials $\\mathbb{C}[z_1,\\ldots,z_n]$ by the joint image of the differential operators  \\[\nD_{\\alpha,k}:=\\sum_{i=1}^nz_i^k +\\alpha\\sum_{i=1}^nz_i^{k+1}\\partial_i , \\quad k\\ge 1.\n \\]\nFor all $\\alpha\\in\\mathbb{C}$ not of the form $-r/s$, where $r\\in\\{1,\\ldots,n\\}$ and  $s\\in\\mathbb{N}$, $r\\le s$, this vector space is isomorphic to the coinvariant ring of $S_n$ as a graded $S_n$-module.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2610.26028-03",
+   "label": "conj:HTmu",
+   "attribution": null,
+   "statement": "Fix $n\\ge 1$ and $\\mu\\in\\mathbb{C}\\setminus\\{0\\}$. For $k\\ge 1$ define the differential operator on $\\mathbb{C}[z_1,\\ldots,z_n]$\n\\[ D_k^\\mu := \\sum_{i=1}^n \\bigl(z_i^{k+1}\\partial_{z_i} + \\mu z_i^k\\bigr). \\]\nEach $D_k^\\mu$ is homogeneous of degree $k$ and commutes with the permutation action of $S_n$. So the joint image $J_\\mu := \\sum_{k\\ge1} D_k^\\mu\\bigl(\\mathbb{C}[z_1,\\ldots,z_n]\\bigr)$ is a graded $S_n$-stable subspace, and $Q_\\mu := \\mathbb{C}[z_1,\\ldots,z_n]/J_\\mu$ is a graded $S_n$-module.\n\nConjecture (Hivert–Thiéry, as reformulated by Dotsenko): Suppose $\\mu\\neq -s/r$ for every $r\\in\\{1,\\ldots,n\\}$ and every $s\\in\\mathbb{N}$ with $r\\le s$; equivalently, $\\mu\\notin\\{-s/r : 1\\le r\\le n,\\ s\\ge r\\}$. Then $Q_\\mu$ is isomorphic, as a graded $S_n$-module, to the coinvariant ring $\\mathbb{C}[z_1,\\ldots,z_n]/(e_1,\\ldots,e_n)$ of $S_n$. In particular, $Q_\\mu$ has dimension $n!$ and Hilbert series $\\prod_{i=1}^n (1+q+\\cdots+q^{i-1})$.\n\nNote: the paper proves that $\\dim Q_\\mu = n!$ under the stronger hypothesis $r\\mu\\notin\\mathbb{Z}_{\\le 0}$ for all $1\\le r\\le n$. This excludes all $\\mu=-s/r$ with $s\\ge1$, including $0<s<r$. What remains open is (a) the graded $S_n$-module structure, and (b) the values $\\mu=-s/r$ with $1\\le s<r\\le n$, e.g. $\\mu=-1/2$ for $n\\ge2$. These are allowed by the conjecture but not covered by the theorem.",
+   "source_tex": "\\label{conj:HTmu}\nConsider the quotient of the vector space of polynomials $\\mathbb{C}[z_1,\\ldots,z_n]$ by the joint image of the differential operators  \\[\nD_{k}^\\mu:=\\sum_{i=1}^n(z_i^{k+1}\\partial_i +\\mu z_i^k) , \\quad k\\ge 1.\n \\]\nFor all $\\mu\\in\\mathbb{C}\\setminus\\{0\\}$ not of the form $-s/r$, where $r\\in\\{1,\\ldots,n\\}$ and  $s\\in\\mathbb{N}$, $r\\le s$, this vector space is isomorphic to the coinvariant ring of $S_n$ as a graded $S_n$-module.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Representation Theory"
+}

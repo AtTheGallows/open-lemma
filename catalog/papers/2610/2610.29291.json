@@ -1,0 +1,68 @@
+{
+ "arxiv": "2610.29291",
+ "version": "v1",
+ "title": "Counting and constructing Latin tableaux",
+ "authors": [
+  "Spencer Daugherty",
+  "Michaela Fahnesock",
+  "Shawn Huxtable",
+  "Michael Larson",
+  "Nourah Al Munayes",
+  "Storey Peacock"
+ ],
+ "date": "2026-10-21",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "Latin tableaux generalize Latin squares to Young diagrams and have interesting connections to linear algebra and Rota's basis conjecture. Conjecturally, a partition admits Latin tableaux if and only if it belongs to a special class called wide partitions. We prove that various classes of wide partitions admit Latin tableaux. We extend these classes further by showing that the number of Latin tableaux is weakly increasing over certain operations on wide partitions. Additionally, we establish an explicit formula for the number of Latin tableaux using (0,1)-matrices and matrix permanents.",
+ "problems": [
+  {
+   "id": "2610.29291-01",
+   "label": "conj:wpcfm",
+   "attribution": "WPC on free matroids",
+   "statement": "Let $\\lambda=(\\lambda_1\\ge\\lambda_2\\ge\\dots\\ge\\lambda_\\ell>0)$ be an integer partition, identified with its Young diagram (English convention), and let $\\lambda'$ denote its conjugate partition.\n\n**Latin tableau.** A Latin tableau of shape $\\lambda$ is a filling of the cells of the Young diagram of $\\lambda$ with positive integers such that, for every $i$, row $i$ contains each of the integers $1,2,\\dots,\\lambda_i$ exactly once, and no integer appears twice in the same column. Automatically the symbol $j$ then occurs $\\lambda'_j$ times, so the content is $\\lambda'$. $\\lambda$ is called *Latin* if it has at least one Latin tableau. Equivalently: let $G(\\lambda)$ be the bipartite graph with one vertex per row and one per column of $\\lambda$, and an edge $(i,j)$ for each cell. Then $\\lambda$ is Latin iff $G(\\lambda)$ has a proper edge-colouring in which edge $(i,j)$ receives a colour from the list $\\{1,\\dots,\\lambda_i\\}$.\n\n**Wide.** A subpartition of $\\lambda$ is a partition $\\mu$ whose multiset of parts is a sub-multiset of the parts of $\\lambda$ (i.e. it is obtained by deleting some rows of $\\lambda$). $\\lambda$ is *wide* if every nonempty subpartition $\\mu$ dominates its conjugate: $\\mu_1+\\dots+\\mu_k\\ge\\mu'_1+\\dots+\\mu'_k$ for all $k$.\n\n**Conjecture (WPC for free matroids).** A partition $\\lambda$ is Latin if and only if it is wide.\n\n(Latin $\\Rightarrow$ wide is the easy direction, known since Chow–Fan–Goemans–Vondrák 2003. The open part is wide $\\Rightarrow$ Latin. For rectangular $\\lambda$ this is the Dinitz problem, proved by Galvin.)",
+   "source_tex": "\\label{conj:wpcfm}\nA partition $\\lambda$ is Latin if and only if it is wide.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2610.29291-02",
+   "label": "conj:rota",
+   "attribution": "Rota's Basis Conjecture",
+   "statement": "Rota's Basis Conjecture (Rota, 1989). Vector-space form: let $\\mathbb{F}$ be any field, $n\\ge 1$, and let $B_1,\\dots,B_n$ be bases of $\\mathbb{F}^n$ (each $B_i$ a set of $n$ linearly independent vectors; the $B_i$ need not be disjoint, so $B_1\\cup\\cdots\\cup B_n$ is taken as a multiset of $n^2$ vectors). Then the multiset $B_1\\uplus\\cdots\\uplus B_n$ can be partitioned into $n$ bases $A_1,\\dots,A_n$ of $\\mathbb{F}^n$ such that each $A_j$ is a transversal of $(B_1,\\dots,B_n)$, i.e. $|A_j\\cap B_i|=1$ for all $i,j$ (counted with multiplicity). Equivalently, arranging the $n^2$ vectors in an $n\\times n$ grid whose $i$-th row is $B_i$, one can permute the entries within each row so that every column is also a basis. Matroid form: if $M$ is a matroid of rank $n$ and $B_1,\\dots,B_n$ are pairwise disjoint bases of $M$, then there exist $n$ pairwise disjoint transversals $A_1,\\dots,A_n$ of $(B_1,\\dots,B_n)$, each of which is a basis of $M$. (The matroid form for arbitrary matroids is strictly more general than the vector-space form.)",
+   "source_tex": "\\label{conj:rota}\n    Let $\\mathbb{F}$ be a field and let $B_1, \\ldots, B_n \\subseteq \\mathbb{F}^n$ be bases of the vector space $\\mathbb{F}^n$. Then the multiset $B_1 \\cup \\cdots \\cup B_n$ can be partitioned into $n$ bases of $\\mathbb{F}^n$, which are transversal with respect to the original bases $B_1, \\ldots, B_n$. Equivalently, given $n$ disjoint bases $B_1, \\ldots, B_n$ in a rank $n$ matroid $M$, there exist $n$ disjoint transversals $A_1, \\ldots, A_n$ of $B_1, \\ldots, B_n$ that are all bases of $M$.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2610.29291-04",
+   "label": null,
+   "attribution": null,
+   "statement": "Let $\\mu=(\\mu_1\\ge\\mu_2\\ge\\dots\\ge\\mu_\\ell>0)$ be an integer partition, identified with its Young diagram (English notation), and let $\\mu'$ be its conjugate, so $\\mu'_1=\\ell(\\mu)$ is the number of rows. A \\emph{Latin tableau} of shape $\\lambda$ (and type $\\lambda'$) is a filling of the cells of the Young diagram of $\\lambda$ with positive integers such that (i) no row contains a repeated entry, (ii) no column contains a repeated entry, and (iii) for every $i\\ge1$ the value $i$ occurs exactly $\\lambda'_i$ times. Let $LT(\\lambda)$ denote the number of Latin tableaux of shape $\\lambda$. (A partition is \\emph{wide} if for every partition $\\nu$ formed by a sub-multiset of the parts of $\\lambda$, $\\nu$ dominates $\\nu'$; it is known (Chow–Fan–Goemans–Vondrák) that $LT(\\lambda)>0$ implies $\\lambda$ wide, and conjectured that the converse holds.)\nFor $k\\ge \\ell(\\mu)$, define $\\lambda=(1)^k+\\mu$ as the partition with $\\lambda_j=\\mu_j+1$ for $1\\le j\\le k$ (with $\\mu_j=0$ for $j>\\ell(\\mu)$), i.e. a new column of length $k$ is added on the left of the diagram of $\\mu$.\nConjecture: if $\\mu'_1\\le k\\le \\mu'_1+1$ (i.e. $k=\\ell(\\mu)$ or $k=\\ell(\\mu)+1$), then $LT(\\lambda)\\ge LT(\\mu)$.\nRemarks: the source does not explicitly say whether $\\mu$ (or $\\lambda$) is assumed wide; if $\\mu$ is not wide then $LT(\\mu)=0$ and the inequality is trivial, so this is harmless. The definition of Latin tableau above (type $\\lambda'$) is the standard one of Chow et al. and matches the paper's example; it is not restated in the excerpt. Verified by the authors for $|\\lambda|\\le 22$.",
+   "source_tex": "If $\\lambda = (1)^k + \\mu$ with $\\mu_1' \\leq k \\leq \\mu_1'+1$, then $LT(\\lambda)\\geq LT(\\mu)$.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2610.29291-05",
+   "label": null,
+   "attribution": null,
+   "statement": "Let $\\lambda=(\\lambda_1\\ge\\lambda_2\\ge\\dots\\ge\\lambda_\\ell>0)$ be an integer partition, identified with its Young diagram in English notation (row $i$ has $\\lambda_i$ left-justified cells), and let $\\lambda'$ be its conjugate, so $\\lambda'_j$ is the length of column $j$. A **Latin tableau of shape $\\lambda$ and type $\\lambda'$** is a filling of the cells of $\\lambda$ with positive integers such that (i) the entries in each row are pairwise distinct, (ii) the entries in each column are pairwise distinct, and (iii) for every $j\\ge 1$ the value $j$ occurs exactly $\\lambda'_j$ times. (Equivalently, the values used are $1,\\dots,\\lambda_1$.) Let $LT(\\lambda)$ denote the number of such fillings. (Context: $\\lambda$ is called *wide* if for every partition $\\mu$ formed by a sub-multiset of the parts of $\\lambda$, $\\mu$ dominates $\\mu'$; it is conjectured that $LT(\\lambda)>0$ iff $\\lambda$ is wide.)\n\n**Conjecture.** For every integer $k\\ge 5$, let $\\lambda^{(k)}=(k,k-1,\\dots,5,4,3,3)$, i.e. the parts $k,k-1,\\dots,4$ (each once) followed by two parts equal to $3$; so $\\lambda^{(5)}=(5,4,3,3)$, $\\lambda^{(6)}=(6,5,4,3,3)$, $\\lambda^{(7)}=(7,6,5,4,3,3)$. Then\n$$LT(\\lambda^{(k)})=9\\cdot 4^{k-3}.$$\n(E.g. $LT((6,5,4,3,3))=576$, as reported in the paper.) Note: the reading of $(k,\\dots,5,4,3,3)$ for $k=5$ as $(5,4,3,3)$ is the natural one; the paper does not state $k=5$ separately.",
+   "source_tex": "If $\\lambda = (k,k-1, \\ldots, 5,4,3,3)$ with $k\\geq 5$, then $LT(\\lambda)=9\\cdot4^{k-3}$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Symmetric Functions"
+}

@@ -1,0 +1,41 @@
+{
+ "arxiv": "2607.17983",
+ "version": "v1",
+ "title": "Frustration index of a signed planar graph and the feedback vertex set",
+ "authors": [
+  "Sirui Chen",
+  "Jiaao Li",
+  "Zhouningxin Wang"
+ ],
+ "date": "2026-07-20",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "A feedback vertex set of a graph is a set of vertices whose deletion leaves a forest. In 2016, Dross, Montassier, and Pinlou conjectured that every planar graph $G$ of girth at least $g$ admits a feedback vertex set of size at most $e(G)/g$. In this note, we confirm this conjecture by connecting this problem with signed graphs. The frustration index of a signed graph $(G,Σ)$ is defined as the minimum number of negative edges among all signatures on $G$ that are switching-equivalent to $Σ$. Equivalently, it is the minimum number of edges whose deletion results in a balanced subgraph of $(G,Σ)$. We show that the minimum size of a feedback vertex set of a planar graph is bounded above by the maximum frustration index over all signatures of the graph, and thereby provide a tight upper bound on the size of the minimum feedback vertex set, which resolves the conjecture of Dross, Montassier, and Pinlou (2016).",
+ "problems": [
+  {
+   "id": "2607.17983-01",
+   "label": "conj:planar",
+   "attribution": "Albertson and Berman",
+   "statement": "Let $G$ be a finite planar graph (simple graphs suffice; adding loops or multiple edges does not change the substance, since a loop forces its vertex into every feedback vertex set and parallel edges create 2-cycles. The standard formulation is for simple graphs). A feedback vertex set of $G$ is a set $S\\subseteq V(G)$ such that $G-S$ is a forest (acyclic). Let $\\mathrm{fvs}(G)$ be the minimum size of such a set. Conjecture (Albertson–Berman, 1979): every planar graph $G$ satisfies $\\mathrm{fvs}(G)\\le v(G)/2$, where $v(G)=|V(G)|$. Equivalently, every planar graph on $n$ vertices has an induced forest on at least $n/2$ vertices. The bound is tight for $K_4$.",
+   "source_tex": "\\label{conj:planar}\nEvery planar graph $G$ satisfies $\\mathrm{fvs}(G)\\leq \\frac{v(G)}{2}$.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2607.17983-02",
+   "label": "conj:bipartite",
+   "attribution": "Akiyama and Watanabe, and Albertson and Hass",
+   "statement": "Let $G$ be a finite simple graph. A \\emph{feedback vertex set} of $G$ is a set $S\\subseteq V(G)$ such that $G-S$ is a forest (acyclic), and $\\mathrm{fvs}(G)=\\min\\{|S| : S \\text{ is a feedback vertex set of } G\\}$. Let $v(G)=|V(G)|$.\n\nConjecture (Akiyama–Watanabe 1987; Albertson–Haas 1998). Every bipartite planar graph $G$ satisfies $\\mathrm{fvs}(G)\\le \\tfrac{3}{8}\\,v(G)$.\n\nEquivalently, every bipartite planar graph on $n$ vertices contains an induced forest with at least $5n/8$ vertices. The bound would be tight, e.g. for the 3-cube $Q_3$ ($n=8$, $\\mathrm{fvs}=3$) and disjoint unions of copies of it. No connectivity assumption is made; since $\\mathrm{fvs}$ and $v$ are additive over components, the connected case suffices. Simple graphs can be assumed, because parallel edges between two vertices would form a 2-cycle and change the problem. Best known bound cited: $\\mathrm{fvs}(G)\\le (3v(G)-3)/7$ (Wang–Xie–Yu 2017).",
+   "source_tex": "\\label{conj:bipartite}\nEvery bipartite planar graph $G$ satisfies that $\\mathrm{fvs}(G)\\leq \\frac{3v(G)}{8}$.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Structural Graph Theory"
+}

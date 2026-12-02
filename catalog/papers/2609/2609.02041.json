@@ -1,0 +1,27 @@
+{
+ "arxiv": "2609.02041",
+ "version": "v1",
+ "title": "Sparse $k$-AP Covering Sets and the Arithmetic Kakeya Conjecture",
+ "authors": [
+  "Pitchayut Saengrungkongka"
+ ],
+ "date": "2026-09-02",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "A subset $A\\subseteq \\mathbb N_0$ is $k$-AP covering if there exists a constant $n_0$ such that for every integer $x>n_0$, there exists $d\\in\\mathbb N_0$ such that $x-d, x-2d,\\dots,x-(k-1)d$ are all in $A$. Disproving a conjecture of Kiss, Sándor, and Yang, we prove that for every integer $k\\geq 6$, there exists a constant $\\varepsilon=\\varepsilon_k>0$ and a $k$-AP covering set $A$ such that $|A\\cap \\{0,1,\\dots,n\\}| < n^{\\frac{k-2}{k-1}-\\varepsilon}$ for all sufficiently large $n$. We also relate this problem to the Arithmetic Kakeya Conjecture by Katz and Tao.",
+ "problems": [
+  {
+   "id": "2609.02041-02",
+   "label": "conj:arithmetic_kakeya",
+   "attribution": "Arithmetic Kakeya Conjecture",
+   "statement": "For a finite set $B\\subseteq\\mathbb Z^2$ and $r\\in\\mathbb Q\\cup\\{\\infty\\}$, define the projection $\\pi_r(B)=\\{x+ry:(x,y)\\in B\\}\\subseteq\\mathbb Q$ if $r\\neq\\infty$, and $\\pi_\\infty(B)=\\{y:(x,y)\\in B\\}$. In particular $\\pi_{-1}(B)=\\{x-y:(x,y)\\in B\\}$.\n\nArithmetic Kakeya Conjecture (Katz–Tao; Green–Ruzsa, Conj. 3): For every $\\varepsilon>0$ there exist a positive integer $\\ell$ and slopes $r_1,\\dots,r_\\ell\\in\\mathbb Q\\cup\\{\\infty\\}$, all different from $-1$, such that for every finite set $B\\subseteq\\mathbb Z^2$,\n$$|\\pi_{-1}(B)|\\le \\max_{1\\le i\\le \\ell}|\\pi_{r_i}(B)|^{1+\\varepsilon}.$$\n(Green and Ruzsa show this is equivalent to several other formulations, e.g.: for every $\\varepsilon>0$ there is $k_0$ such that for every $k>k_0$ there is $c_k>0$ with the following property: if $S\\subseteq\\mathbb Z$ contains, for each $d\\in\\{1,\\dots,n\\}$, an arithmetic progression of length $k$ with common difference $d$, then $|S|>c_k n^{1-\\varepsilon}$.)",
+   "source_tex": "\\label{conj:arithmetic_kakeya}\nFor any $\\eps>0$, there exists a positive integer $\\ell$ and\n$r_1,\\dots,r_\\ell\\in\\QQ\\cup\\{\\infty\\}$, none equal to $-1$,\nsuch that\n$$|\\pi_{-1}(B)| \\leq \\max_{i=1}^\\ell |\\pi_{r_i}(B)|^{1+\\eps}$$\nfor all finite subsets $B\\subseteq \\ZZ^2$.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Additive Combinatorics"
+}

@@ -1,0 +1,51 @@
+{
+ "arxiv": "2610.01216",
+ "version": "v1",
+ "title": "Morley Simplices in Higher Dimensions: Regularity, Reflections, and Counterexamples",
+ "authors": [
+  "Quang Hung Tran"
+ ],
+ "date": "2026-10-01",
+ "category": "math.MG",
+ "area": "Geometry & Topology",
+ "abstract": "Trisecting the dihedral angles of an $n$-simplex defines its Morley simplex. We study the original simplices for which this simplex is regular. A criterion in terms of the Gram matrix of the facet normals reduces the problem to a matrix equation. The derivative of the Morley map at the regular simplex has two explicit eigenvalues, both nonzero for $n\\ge3$; thus the regular simplex is an isolated solution. We conjecture that in dimensions four and five a regular Morley simplex forces two hyperplane reflections interchanging disjoint pairs of vertices. We prove that this conclusion fails in every dimension $6\\le n\\le200$ and in every dimension $n=\\binom k2-1$ with $k\\ge9$: in these dimensions there are simplices with regular Morley simplex and no hyperplane reflection symmetry. The examples for $8\\le n\\le200$ have dihedral symmetry of order $2(n+1)$, while the infinite family is based on the Johnson scheme. In dimension four we give exact constructions of two nonregular examples, defined by irreducible polynomials of degrees $18$ and $8$ with Galois groups $S_{18}$ and $S_8$. Neither example is expressible by radicals. The computer assisted existence proofs use exact rational arithmetic and intervals with outward rounding.",
+ "problems": [
+  {
+   "id": "2610.01216-01",
+   "label": "ld:two-reflections",
+   "attribution": "Two reflections in dimensions four and five",
+   "statement": "Let $n\\in\\{4,5\\}$ and let $\\Delta\\subset\\mathbb{R}^n$ be a nondegenerate $n$-simplex with vertices $v_0,\\dots,v_n$ and facets $F_0,\\dots,F_n$ ($F_i$ opposite $v_i$). For $i\\ne j$, the facets $F_i$ and $F_j$ meet in the ridge $F_i\\cap F_j$ with interior dihedral angle $\\theta_{ij}\\in(0,\\pi)$. **Morley simplex (generalization of Morley's trisector construction, following the paper and its companion paper on tetrahedra):** for each ordered pair $(i,j)$, $i\\ne j$, let $T_{ij}$ be the hyperplane containing the ridge $F_i\\cap F_j$ that makes angle $\\theta_{ij}/3$ with $F_i$ and lies inside the dihedral wedge, i.e. the angle trisector adjacent to $F_i$. For each $i$, the $n$ hyperplanes $T_{ij}$ ($j\\ne i$) meet in one point $M_i$. The Morley simplex of $\\Delta$ is $\\operatorname{conv}(M_0,\\dots,M_n)$. For $n=2$ this is the classical Morley triangle. (Ambiguity note: the excerpt only says \"trisecting the dihedral angles defines its Morley simplex\" and gives an equivalent criterion in terms of the Gram matrix of the facet normals. The precise construction is taken from the companion paper [TranTetra] and is reconstructed here as the natural analogue of Morley's construction. It should be checked against the source.) A *hyperplane reflection symmetry* of $\\Delta$ is an orthogonal reflection of $\\mathbb{R}^n$ in a hyperplane that maps the vertex set of $\\Delta$ to itself.\n\n**Conjecture.** For $n\\in\\{4,5\\}$: if the Morley simplex of $\\Delta$ is a regular simplex, then $\\Delta$ has two hyperplane reflection symmetries $\\sigma_1,\\sigma_2$ such that $\\sigma_1$ swaps $v_a\\leftrightarrow v_b$, $\\sigma_2$ swaps $v_c\\leftrightarrow v_d$, and $\\{a,b\\}\\cap\\{c,d\\}=\\emptyset$. Each such reflection then fixes all other vertices, and the two mirrors are perpendicular.\n\nKnown context from the paper:\n- The regular simplex is an isolated solution.\n- In dimension 4 there are two exact nonregular solutions, defined by irreducible polynomials of degrees 18 and 8. Presumably they satisfy the conjecture.\n- The analogous statement fails for $6\\le n\\le 200$ and for $n=\\binom{k}{2}-1$, $k\\ge 9$.\n- The case $n=3$ is the main conjecture of [TranTetra] and is still open.",
+   "source_tex": "\\label{ld:two-reflections}\nLet $n\\in\\{4,5\\}$. If the Morley simplex of an $n$-simplex $\\Delta$ is regular, then $\\Delta$ has two hyperplane reflection symmetries that interchange disjoint pairs of vertices.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2610.01216-02",
+   "label": "hd:all-dimensions",
+   "attribution": "No reflections from dimension six on",
+   "statement": "Let $\\Delta=A_0A_1\\cdots A_n\\subset\\mathbb R^n$ be a nondegenerate $n$-simplex with facets $F_i$ (opposite $A_i$) and interior dihedral angles $\\theta_{ij}\\in(0,\\pi)$ between $F_i$ and $F_j$. The Morley simplex $\\mathcal M(\\Delta)$ is obtained by trisecting the dihedral angles. Probable convention, generalizing the triangle case: for each $i$ and each $j\\ne i$, let $H_{ij}$ be the hyperplane through the ridge $F_i\\cap F_j$ that lies inside the dihedral wedge and makes angle $\\theta_{ij}/3$ with $F_i$. The $n$ hyperplanes $H_{ij}$ ($j\\ne i$) meet in a point $M_i$, and $\\mathcal M(\\Delta)=M_0\\cdots M_n$. (The paper defines this precisely and also gives an equivalent criterion via the Gram matrix of the unit facet normals. The excerpt does not give the exact definition, so the convention above is a reconstruction.) A hyperplane reflection symmetry of $\\Delta$ is a reflection $\\sigma$ of $\\mathbb R^n$ in a hyperplane with $\\sigma(\\{A_0,\\dots,A_n\\})=\\{A_0,\\dots,A_n\\}$.\n\nConjecture: for every integer $n\\ge 6$ there is a nondegenerate $n$-simplex $\\Delta$ with no hyperplane reflection symmetry such that $\\mathcal M(\\Delta)$ is a regular simplex.\n\nKnown (Theorem B of the paper): this is true for $6\\le n\\le 200$ and for all $n=\\binom k2-1$ with $k\\ge 9$. The open part is the remaining dimensions $n>200$ with $n\\ne\\binom k2-1$. The paper suggests a general proof through a dihedral family with symmetry group of order $2(n+1)$ (its Conjecture dh:conj).",
+   "source_tex": "\\label{hd:all-dimensions}\nFor every $n\\ge6$ there is an $n$-simplex with no hyperplane reflection symmetry whose Morley simplex is regular.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2610.01216-03",
+   "label": "dh:conj",
+   "attribution": null,
+   "statement": "Context: for an $n$-simplex in $\\mathbb R^n$ with $N=n+1$ vertices, trisecting its dihedral angles defines its Morley simplex. The paper reduces \"the Morley simplex is regular\" to a matrix equation in the Gram data of the facet normals. In the dihedral ansatz, the relevant symmetric $N\\times N$ matrix $K$ is circulant: its off-diagonal entry for vertices $i,j$ is $c_m$, where $m=\\min(|i-j|,N-|i-j|)$ is the cyclic distance, $1\\le m\\le M=\\lfloor N/2\\rfloor$. A scalar function $\\varphi$ (defined in the paper from the angle trisection) and a parameter $T>0$ also enter. The system (dh:eq) consists of the $M$ equations obtained from the circulant structure. Formally, its continuum limit is $4\\tau\\bigl(\\int_0^1\\gamma(y)\\gamma(y-x)\\,dy-(\\int_0^1\\gamma)^2\\bigr)=\\varphi(\\gamma(x))$. The positivity conditions (dh:pos) require certain quantities $h_k>0$, apparently the circulant eigenvalues, which ensure that a genuine nondegenerate simplex exists.\n\nConjecture: for every integer $N\\ge 9$, the system (dh:eq) has a solution $(c_1,\\dots,c_M,T)$ with $1<c_1<c_2<\\dots<c_M<2$ and $T>0$ that also satisfies (dh:pos).\n\nConsequence: such a solution gives an $(N-1)$-simplex whose Morley simplex is regular, which has dihedral symmetry of order $2N$ and no hyperplane reflection symmetry.\n\nAMBIGUITY / MISSING DATA: the excerpt does not give the explicit equations (dh:eq), the conditions (dh:pos), the function $\\varphi$, or the exact definition of $h_k$ and $T$. These must be taken from the paper (arXiv 2610.xxxxx, Tran, \"Morley Simplices in Higher Dimensions\"). The paper proves the statement by computer for $9\\le N\\le 201$.",
+   "source_tex": "\\label{dh:conj}\nFor every $N\\ge9$ the system \\eqref{dh:eq} has a solution with $1<c_1<c_2<\\dots<c_M<2$ and $T>0$ which satisfies \\eqref{dh:pos}.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Metric & Discrete Geometry"
+}

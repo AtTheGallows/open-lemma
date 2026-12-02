@@ -1,0 +1,39 @@
+{
+ "arxiv": "2610.17589",
+ "version": "v1",
+ "title": "Roth's theorem on weighted projective lines",
+ "authors": [
+  "Sajad Salami"
+ ],
+ "date": "2026-10-13",
+ "category": "math.NT",
+ "area": "Number Theory",
+ "abstract": "Let ${\\mathbb P}^1_{\\mathfrak q}$ be the weighted projective line with coprime weights ${\\mathfrak q}=(q_0,q_1)$ and $L=q_0q_1$. The weighted Veronese map $Φ\\colon {\\mathbb P}^1_{\\mathfrak q}\\to {\\mathbb P}^1$ satisfies $h\\circΦ=L\\,{\\mathfrak s}$. Pulling back Roth's theorem gives the optimal exponent $2L$ for the full rational orbit set. For points represented by coprime integral coordinates, counting suggests the smaller exponent $q_0+q_1$. We formulate this as a conjecture and prove an $S$-adic radical form under the $abc$ conjecture. For ${\\mathfrak q}=(2,3)$ the resulting inequality at the target $[1:1]$ is the coprime Hall-type inequality, and Danilov--Elkies examples show that the exponent $5$ is sharp. We also prove the expected exponent unconditionally over characteristic-zero function fields for constant targets and polynomial approximants, and for almost every real target. A weighted $abc$ formulation is introduced; in signature $(3,2)$ finitely many coefficient pairs are equivalent to $abc$, and weighted Belyi maps transfer this input to arbitrary algebraic targets. Applications include a pullback form of Schmidt's subspace theorem, weighted Thue inequalities, and a counterexample to a naive weighted rescaling of Roth's index construction.",
+ "problems": [
+  {
+   "id": "2610.17589-01",
+   "label": "conj:integral",
+   "attribution": null,
+   "statement": "Let $\\mathfrak q=(q_0,q_1)$ be coprime positive integers and $L=q_0q_1$. The weighted projective line $\\mathbb P^1_{\\mathfrak q}$ is the quotient of $\\mathbb A^2\\setminus\\{0\\}$ by $\\lambda*(x_0,x_1)=(\\lambda^{q_0}x_0,\\lambda^{q_1}x_1)$. The weighted Veronese map is $\\Phi([x_0:x_1]_{\\mathfrak q})=[x_0^{q_1}:x_1^{q_0}]\\in\\mathbb P^1$. An integral point $P\\in\\mathbb P^1_{\\mathfrak q}(\\mathbb Z)$ is a point represented by a coprime pair $\\mathbf x=(x_0,x_1)\\in\\mathbb Z^2$. For such points the weighted height is $\\mathfrak s(P)=\\log|\\mathbf x|_{\\mathfrak q}$, where (as inferred from the context; the excerpt does not state it) $|\\mathbf x|_{\\mathfrak q}=\\max(|x_0|^{1/q_0},|x_1|^{1/q_1})$. Then $h(\\Phi(P))=L\\,\\mathfrak s(P)+O(1)$. Let $\\delta_\\infty(P,\\alpha)$ be the archimedean chordal distance between $\\Phi(P)$ and $\\Phi(\\alpha)$ in $\\mathbb P^1$. Write $\\Phi(\\alpha)=[y_0:y_1]$ and put $F_\\alpha(\\mathbf x)=y_1x_0^{q_1}-y_0x_1^{q_0}$; this definition is also inferred.\n\nConjecture. Let $\\alpha\\in\\mathbb P^1_{\\mathfrak q}(\\overline{\\mathbb Q})$ with $\\Phi(\\alpha)\\notin\\{[0:1],[1:0]\\}$, and let $\\epsilon>0$. Then\n$$-\\log\\delta_\\infty(P,\\alpha)\\le (q_0+q_1+\\epsilon)\\,\\mathfrak s(P)+O(1)$$\nfor every $P\\in\\mathbb P^1_{\\mathfrak q}(\\mathbb Z)$ with $\\Phi(P)\\ne\\Phi(\\alpha)$. Equivalently, there is $C=C(\\alpha,\\epsilon)>0$ with $|F_\\alpha(\\mathbf x)|\\ge C|\\mathbf x|_{\\mathfrak q}^{L-q_0-q_1-\\epsilon}$ for all coprime $\\mathbf x\\in\\mathbb Z^2$ with $F_\\alpha(\\mathbf x)\\neq0$.\n\nSpecial cases: for $\\mathfrak q=(1,1)$ this is Roth's theorem. For $\\mathfrak q=(2,3)$ and $\\Phi(\\alpha)=[1:1]$ it states $|x_0^3-x_1^2|\\gg_\\epsilon \\max(|x_0|^{1/2},|x_1|^{1/3})^{1-\\epsilon}$ for coprime $x_0,x_1$, which is the coprime form of Hall's conjecture.",
+   "source_tex": "\\label{conj:integral}\n\t\tLet $\\alpha\\in\\P^1_{\\w}(\\bQ)$ with $\\Phi(\\alpha)\\notin\\{[0:1],[1:0]\\}$ and $\\epsilon>0$. Then\n\t\t\\[\n\t\t-\\log\\delta_\\infty(P,\\alpha)\\le(q_0+q_1+\\epsilon)\\,\\lwh(P)+O(1)\n\t\t\\]\n\t\tfor all $P\\in\\P^1_{\\w}(\\Z)$ with $\\Phi(P)\\neq\\Phi(\\alpha)$. Equivalently, $|F_\\alpha(\\x)|\\ge C\\,|\\x|_{\\w}^{L-q_0-q_1-\\epsilon}$ for all coprime $\\x\\in\\Z^2$ with $F_\\alpha(\\x)\\neq0$.",
+   "self_contained": false,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2610.17589-02",
+   "label": "conj:radical",
+   "attribution": "Radical form",
+   "statement": "Fix coprime positive integers $\\mathfrak q=(q_0,q_1)$ and set $L=q_0q_1$. For $\\mathbf x=(x_0,x_1)\\in\\mathbb Z^2$ define the weighted size $|\\mathbf x|_{\\mathfrak q}=\\max\\{|x_0|^{1/q_0},|x_1|^{1/q_1}\\}$ (this is the normalization for which the weighted Veronese map $[x_0:x_1]\\mapsto[x_0^{q_1}:x_1^{q_0}]$ has height $|\\mathbf x|_{\\mathfrak q}^{L}$ on coprime integral points; the source does not restate the definition in the excerpt, so this normalization is inferred from $h\\circ\\Phi=L\\,\\mathfrak s$). For a nonzero integer $n$, $\\mathrm{rad}(n)$ is the product of the distinct primes dividing $n$.\n\nConjecture. Let $G\\in\\mathbb Z[U,V]$ be a squarefree binary form of degree $d\\ge1$ with $G(0,1)G(1,0)\\neq0$, and let $\\epsilon>0$. Then there is a constant $C=C(\\mathfrak q,G,\\epsilon)>0$ such that\n$$\\mathrm{rad}\\bigl(G(x_0^{q_1},x_1^{q_0})\\bigr)\\ \\ge\\ C\\,|\\mathbf x|_{\\mathfrak q}^{\\,dL-q_0-q_1-\\epsilon}$$\nfor all coprime $(x_0,x_1)\\in\\mathbb Z^2$ with $x_0x_1\\,G(x_0^{q_1},x_1^{q_0})\\neq0$.\n\nRemarks: for $\\mathfrak q=(1,1)$ this is the radical form of Thue–Siegel–Roth (a consequence of abc). For $\\mathfrak q=(2,3)$, $G=U-V$ it reads $\\mathrm{rad}(x_0^3-x_1^2)\\gg_\\epsilon |\\mathbf x|_{\\mathfrak q}^{1-\\epsilon}$, a coprime Hall-type radical inequality; the exponent is sharp by Danilov–Elkies examples. The paper indicates that an ($S$-adic) form follows from the abc conjecture.",
+   "source_tex": "\\label{conj:radical}\n\t\tLet $G\\in\\Z[U,V]$ be a squarefree binary form of degree $d\\ge1$ with $G(0,1)G(1,0)\\neq0$, and let $\\epsilon>0$. There is $C=C(\\w,G,\\epsilon)>0$ such that\n\t\t\\[\n\t\t\\rad\\bigl(G(x_0^{q_1},x_1^{q_0})\\bigr)\\ge C\\,|\\x|_{\\w}^{dL-q_0-q_1-\\epsilon}\n\t\t\\]\n\t\tfor all coprime $\\x\\in\\Z^2$ with $x_0x_1\\,G(x_0^{q_1},x_1^{q_0})\\neq0$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Arithmetic Geometry"
+}

@@ -1,0 +1,27 @@
+{
+ "arxiv": "2610.13291",
+ "version": "v1",
+ "title": "Geometry of some determinantal arrangements",
+ "authors": [
+  "Marek Janasz"
+ ],
+ "date": "2026-10-09",
+ "category": "math.AG",
+ "area": "Algebraic Geometry",
+ "abstract": "Let $D_{m,n}\\subset\\C^{m\\times n}$ be the union of the zero loci of the maximal minors of a generic $m\\times n$ matrix, and let $U_{m,n}$ be its complement. We show that $U_{m,n}\\cong\\GL_m(\\C)\\times\\Gr(m,n)^\\circ$, where $\\Gr(m,n)^\\circ$ is the open stratum of the Grassmannian on which all Plücker coordinates are nonzero. For $m\\in\\{2,n-2\\}$ this gives closed formulas for the topology of $U_{m,n}$ and recovers results of Yim. Our main result, which is computer-assisted, is that $D_{3,5}$ is \\emph{not} a free divisor. This answers a question of Yim. We determine $\\Der(-\\log D_{3,5})$ explicitly. It has projective dimension one, and it fails to be free exactly on the matrices of rank at most two. There the failure comes from a non-free transversal arrangement: the ten planes spanned by pairs of five general vectors in $\\C^3$. Computations in further cases support the conjecture that $D_{m,n}$ is free only for $m\\le 2$ or $n=m+1$.",
+ "problems": [
+  {
+   "id": "2610.13291-01",
+   "label": "conj",
+   "attribution": null,
+   "statement": "Let $1\\le m<n$ and let $R=\\mathbb{C}[x_{ij}:1\\le i\\le m,1\\le j\\le n]$ be the coordinate ring of the space $\\mathbb{C}^{m\\times n}$ of $m\\times n$ complex matrices $M=(x_{ij})$. For each $m$-subset $I\\subset\\{1,\\dots,n\\}$ let $\\Delta_I\\in R$ be the maximal minor of $M$ on the columns $I$, and let $f_{m,n}=\\prod_{|I|=m}\\Delta_I$ (reduced, of degree $m\\binom nm$). Let $D_{m,n}=V(f_{m,n})\\subset\\mathbb{C}^{m\\times n}$. The module of logarithmic derivations is $\\Der(-\\log D_{m,n})=\\{\\theta\\in\\bigoplus_{i,j}R\\,\\partial_{x_{ij}}:\\theta(f_{m,n})\\in(f_{m,n})\\}$. $D_{m,n}$ is called a free divisor (in Saito's sense) if $\\Der(-\\log D_{m,n})$ is a free $R$-module (necessarily of rank $mn$); it is free at a point $p$ if the stalk of the corresponding sheaf at $p$ is free over $\\mathcal{O}_p$. The non-free locus is the set of points where it is not free (a closed subset).\n\nConjecture. (i) $D_{m,n}$ is free if and only if $m\\le 2$ or $n=m+1$. (ii) For $3\\le m\\le n-2$, the non-free locus contains every matrix of rank $\\le m-1$. (iii) For $m=n-2$ (with $n\\ge5$), the non-free locus is exactly $\\{M:\\operatorname{rk}M\\le n-3\\}$.\n\nKnown (per the paper): free for $m=1$, for $n=m+1$ (Buchweitz–Mond), for $m=2$ (Yim); non-free for $(m,n)=(3,5),(3,6),(4,6),(5,7)$ by exact computer algebra; for $m=n-2$ freeness at full-rank matrices is proved. Note: the statement says $3\\le m\\le n-2$, which for (i) leaves the cases $m\\ge n-1$; $m=n-1$ is covered by Buchweitz–Mond.",
+   "source_tex": "\\label{conj}\nFor $1\\le m<n$, the divisor $D_{m,n}$ is free if and only if $m\\le2$ or $n=m+1$. Moreover, for $3\\le m\\le n-2$ the non-free locus contains all matrices of rank at most $m-1$; for $m=n-2$ it is exactly $\\{\\rk M\\le n-3\\}$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "General Algebraic Geometry"
+}

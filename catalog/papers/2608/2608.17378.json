@@ -1,0 +1,42 @@
+{
+ "arxiv": "2608.17378",
+ "version": "v1",
+ "title": "Non-vanishing of Single, Double, and Triple Schubert Structure Constants",
+ "authors": [
+  "Yiming Chen",
+  "Neil J. Y. Fan",
+  "Rui Xiong",
+  "Ming Yao"
+ ],
+ "date": "2026-08-18",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "The Schubert vanishing problem asks whether the single Schubert coefficients $c_{u,v}^w$ are zero. In this paper, we consider the non-vanishing problems of double Schubert coefficients $c_{u,v}^w(t)$ and triple Schubert coefficients $c_{u,v}^w(t;y)$. We show that the non-vanishing of $c_{u,v}^w(t;y)$ is completely determined by the non-vanishing of single Schubert coefficients. As a byproduct, we obtain the saturation property of the triple Littlewood--Richardson coefficients $c_{λ,μ}^ν(t;y)$. Moreover, we pose a conjecture asserting that the non-vanishing of $c_{u,v}^w(t)$ is also determined by the non-vanishing of single or triple Schubert coefficients. We prove a one-side inclusion of the conjecture. For the reverse inclusion, we show that the conjecture holds for the following three cases: the Pieri case, the separated descents case, and the inverse Grassmannian case.",
+ "problems": [
+  {
+   "id": "2608.17378-01",
+   "label": "conj:123conj",
+   "attribution": null,
+   "statement": "Let $S_\\infty=\\bigcup_n S_n$ be the group of permutations of $\\{1,2,\\dots\\}$ fixing all but finitely many points, with Coxeter length $\\ell$. For $w\\in S_\\infty$, let $\\mathfrak S_w(x)\\in\\mathbb Z[x_1,x_2,\\dots]$ be the Lascoux–Schützenberger Schubert polynomial. Let $\\mathfrak S_w(x;t)\\in\\mathbb Z[x_1,x_2,\\dots;t_1,t_2,\\dots]$ be the double Schubert polynomial, defined by $\\mathfrak S_{w_0}(x;t)=\\prod_{i+j\\le n}(x_i-t_j)$ for the longest element $w_0\\in S_n$ and by the divided differences $\\partial_i$ in the $x$-variables (sign conventions as in the source; they do not affect which coefficients vanish). Define the single Schubert coefficients $c_{u,v}^w\\in\\mathbb Z_{\\ge0}$ and the double (equivariant) Schubert coefficients $c_{u,v}^w(t)\\in\\mathbb Z[t]$ by\n$$\\mathfrak S_u(x)\\mathfrak S_v(x)=\\sum_w c_{u,v}^w\\,\\mathfrak S_w(x),\\qquad \\mathfrak S_u(x;t)\\mathfrak S_v(x;t)=\\sum_w c_{u,v}^w(t)\\,\\mathfrak S_w(x;t).$$\nLet $\\mathrm{Supp}^1(u,v)=\\{w: c_{u,v}^w\\neq0\\}$ and $\\mathrm{Supp}^2(u,v)=\\{w: c_{u,v}^w(t)\\neq0\\}$.\nA factorization $u=u_1u_2$ is reduced if $\\ell(u)=\\ell(u_1)+\\ell(u_2)$.\n\nConjecture: for all $u,v\\in S_\\infty$,\n$$\\mathrm{Supp}^2(u,v)=\\bigcup_{\\substack{u=u_1u_2\\ \\text{reduced}\\\\ v=v_1v_2\\ \\text{reduced}}}\\mathrm{Supp}^1(u,v_2)\\cap\\mathrm{Supp}^1(u_2,v).$$\nThe paper proves the inclusion $\\subseteq$ in general. The open part is $\\supseteq$: if $c_{u,v_2}^w\\neq0$ and $c_{u_2,v}^w\\neq0$ for some reduced factorizations $u=u_1u_2$ and $v=v_1v_2$, then $c_{u,v}^w(t)\\neq0$. The paper proves this in the Pieri, separated-descents and inverse-Grassmannian cases.",
+   "source_tex": "\\label{conj:123conj}\nFor any $u,v\\in S_\\infty$,\n\\begin{align}\\label{eq:1->2}\n\\supp^2(u,v)=\\bigcup_{\\scriptstyle\\text{reduced }u=u_1\\cdot u_2\n\\atop \\scriptstyle\\text{reduced }v=v_1\\cdot v_2}\n\\supp^1(u,v_2)\\cap \\supp^1(u_2,v).\n\\end{align}",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2608.17378-02",
+   "label": "conjb",
+   "attribution": null,
+   "statement": "Let $S_\\infty=\\bigcup_n S_n$, and let $\\mathfrak S_w(x;y)$ be the double Schubert polynomial of Lascoux–Schützenberger, defined by $\\mathfrak S_{w_0}(x;y)=\\prod_{i+j\\le n}(x_i-y_j)$ for the longest element $w_0\\in S_n$, together with divided differences in the $x$ variables: $\\mathfrak S_{ws_i}=\\partial_i\\mathfrak S_w$ when $\\ell(ws_i)<\\ell(w)$. This family is stable under $S_n\\hookrightarrow S_{n+1}$. Let $t=(t_1,t_2,\\dots)$ and $y=(y_1,y_2,\\dots)$ be two independent sets of secondary variables.\n\n- **Single coefficients:** $c_{u,v}^w\\in\\mathbb Z_{\\ge0}$ are defined by $\\mathfrak S_u(x)\\mathfrak S_v(x)=\\sum_w c_{u,v}^w\\mathfrak S_w(x)$, where $\\mathfrak S_w(x)=\\mathfrak S_w(x;0)$.\n- **Double (equivariant) coefficients:** $c_{u,v}^w(t)\\in\\mathbb Z[t]$ are defined by $\\mathfrak S_u(x;t)\\mathfrak S_v(x;t)=\\sum_w c_{u,v}^w(t)\\mathfrak S_w(x;t)$.\n- **Triple coefficients:** $c_{u,v}^w(t;y)\\in\\mathbb Z[t,y]$ are defined by $\\mathfrak S_u(x;y)\\mathfrak S_v(x;t)=\\sum_w c_{u,v}^w(t;y)\\mathfrak S_w(x;t)$. These are not symmetric in $u,v$.\n\nFor $k=1,2,3$, define the support $\\mathcal Supp^k(u,v)$ as the set of $w\\in S_\\infty$ whose corresponding coefficient (single, double or triple, respectively) is a nonzero element of its ring.\n\n**Conjecture.** For all $u,v\\in S_\\infty$,\n$$\\mathcal Supp^2(u,v)=\\mathcal Supp^3(u,v)\\cap\\mathcal Supp^3(v,u).$$\n\nThe paper shows that this conjecture is equivalent to\n$$\\mathcal Supp^2(u,v)=\\bigcup_{\\text{reduced } u=u_1u_2,\\ v=v_1v_2}\\mathcal Supp^1(u,v_2)\\cap\\mathcal Supp^1(u_2,v),$$\nwhere \"reduced\" means $\\ell(u)=\\ell(u_1)+\\ell(u_2)$, and likewise for $v$. The paper also proves the inclusion $\\subseteq$. The open part is $\\supseteq$: if $c_{u,v}^w(t;y)\\ne0$ and $c_{v,u}^w(t;y)\\ne0$, then $c_{u,v}^w(t)\\ne0$.\n\nThe paper proves this in three cases: the Pieri case, the separated-descents case, and the case where $u,v$ are inverse Grassmannian. The excerpt does not restate the precise normalization of the double Schubert polynomials; the standard one is assumed here. Supports do not change under the usual sign conventions.",
+   "source_tex": "\\label{conjb}\nFor any $u,v\\in S_\\infty$,\n\\begin{align}\\label{eq:3->2}\n\\supp^2(u,v)=\\supp^3(u,v)\\cap \\supp^3(v,u).\n\\end{align}",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Symmetric Functions"
+}

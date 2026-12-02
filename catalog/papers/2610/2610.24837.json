@@ -1,0 +1,27 @@
+{
+ "arxiv": "2610.24837",
+ "version": "v1",
+ "title": "Double shuffle and naive duality for multiple Dirichlet series",
+ "authors": [
+  "Adam Keilthy"
+ ],
+ "date": "2026-10-17",
+ "category": "math.NT",
+ "area": "Number Theory",
+ "abstract": "Multiple zeta values admit both iterated-sum and iterated-integral representations, giving rise to the stuffle, shuffle and duality relations. Although these relations are satisfied by many families of complex numbers, we show that multiple zeta values are essentially uniquely determined by the double shuffle relations within a natural class of geometric multiple Dirichlet series. We then study geometric multiple Dirichlet series satisfying the shuffle relations and a duality relation. Under suitable analytic assumptions, we show that such dualities arise from differentiable involutions. We also use this framework to derive linear functional relations among multiple polylogarithms. Finally, we consider a more naive notion of multiple Dirichlet series and discuss the restrictions imposed by the stuffle relations, together with a conjecture on the uniqueness of multiple zeta values in this setting.",
+ "problems": [
+  {
+   "id": "2610.24837-01",
+   "label": null,
+   "attribution": null,
+   "statement": "Let $\\mathbf a=(a_n)_{n\\ge1}$ be a sequence of complex numbers. For an index $\\mathbf k=(k_1,\\dots,k_r)$ of positive integers with $k_r\\ge2$ (admissible, so that the series converges absolutely when $a_n$ is bounded), define the harmonic multiple Dirichlet series\n\\[\\zeta_{\\mathbf a}(k_1,\\dots,k_r)=\\sum_{0<n_1<\\cdots<n_r}\\frac{a_{n_1}\\cdots a_{n_r}}{n_1^{k_1}\\cdots n_r^{k_r}}.\\]\n(The paper writes the definition with variables $s_i$ but uses exponents $k_i$; for stuffle it is used at complex/large arguments.)\n**Stuffle (harmonic product) relations**: $\\zeta_{\\mathbf a}$ is multiplicative with respect to the quasi-shuffle product $*$ on indices, e.g. $\\zeta_{\\mathbf a}(s)\\zeta_{\\mathbf a}(t)=\\zeta_{\\mathbf a}(s,t)+\\zeta_{\\mathbf a}(t,s)+\\zeta_{\\mathbf a}(s+t)$. The paper proves these hold iff $a_n\\in\\{0,1\\}$ for all $n$, i.e. iff $\\zeta_{\\mathbf a}=\\zeta_A$ is the sum restricted to $n_i\\in A$ for some set $A\\subseteq\\mathbb Z_{>0}$.\n**Shuffle relations**: encode $\\mathbf k$ as the word $y x^{k_1-1}\\cdots y x^{k_r-1}$ (or the equivalent iterated-integral convention adapted to the ordering $n_1<\\dots<n_r$) and require $\\zeta_{\\mathbf a}(u)\\zeta_{\\mathbf a}(v)=\\zeta_{\\mathbf a}(u\\,\\sqcup\\!\\sqcup\\,v)$ for all admissible words $u,v$, extended linearly; e.g. in depth 1: $\\zeta_{\\mathbf a}(a)\\zeta_{\\mathbf a}(b)=\\sum_{j}\\big[\\binom{j-1}{a-1}+\\binom{j-1}{b-1}\\big]\\zeta_{\\mathbf a}(a+b-j,j)$, these being exactly the shuffle relations satisfied by the classical MZVs $\\zeta(\\mathbf k)$ (with $a_n\\equiv1$).\n**Conjecture (Keilthy).** If the family $\\{\\zeta_{\\mathbf a}(\\mathbf k)\\}$ satisfies both the stuffle and the shuffle relations, then there is a positive integer $n$ such that for all admissible $\\mathbf k$,\n\\[\\zeta_{\\mathbf a}(k_1,\\dots,k_r)=n^{-k_1-\\cdots-k_r}\\,\\zeta(k_1,\\dots,k_r),\\]\nequivalently $\\{m: a_m=1\\}=n\\mathbb Z_{>0}$.\n**Ambiguities**: (i) the trivial sequence $a\\equiv0$ satisfies both families of relations and is not of the stated form, so it must be implicitly excluded (or the empty-depth convention $\\zeta(\\varnothing)=1$ plus shuffle must be used to exclude it); (ii) the exact word convention for shuffle is not restated in this section and must be taken from the earlier part of the paper; (iii) whether shuffle is required only at admissible integer indices (as is natural) is implicit.",
+   "source_tex": "If a set of harmonic multiple Dirichlet series satisfy both the shuffle and stuffle relations, then there exists a positive integer $n$ such that\n\\[\\zeta_{\\mathbf{a}}(k_1,\\ldots,k_r)= n^{-k_1-\\cdots-k_r}\\zeta(k_1,\\ldots,k_r)\\]",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Multiple Zeta Values & Periods"
+}

@@ -1,0 +1,28 @@
+{
+ "arxiv": "2604.17424",
+ "version": "v1",
+ "title": "Elementary symmetric polynomials and a potentially injective family of maps on partitions",
+ "authors": [
+  "Aman Devnani",
+  "Pramod Eyyunni"
+ ],
+ "date": "2026-04-19",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "In this article, we provide an infinite family of examples to disprove a recent conjecture due to Ballantine and her collaborators on the injectivity of a class of maps, namely pre_k, defined on integer partitions. These maps arise from applying the sequence of elementary symmetric polynomials to integer partitions, where pre_k is associated with the kth polynomial. Subsequently, we state a modified version of their conjecture. Throwing fresh light on these class of maps, we study the inter-relationships between them, deviating from the approaches so far, which study these maps one at a time. Though one case of the conjecture (k=2) has now been settled independently by the work of Ballantine and collaborators, and Li, we provide alternate proofs of three subcases corresponding to this settled case. We also discuss lower bounds for the number of partitions of n which are in the image of the map pre_2.",
+ "problems": [
+  {
+   "id": "2604.17424-03",
+   "label": "conj13new",
+   "attribution": null,
+   "statement": "For an integer partition $\\lambda=(\\lambda_1\\ge\\lambda_2\\ge\\dots\\ge\\lambda_\\ell)$ (positive integer parts) and an integer $k\\ge1$, define $pre_k(\\lambda)$ as the partition whose multiset of parts is $\\{\\lambda_{i_1}\\lambda_{i_2}\\cdots\\lambda_{i_k} : 1\\le i_1<\\dots<i_k\\le\\ell\\}$ (all $\\binom{\\ell}{k}$ products of $k$ parts at distinct positions, counted with multiplicity) if $\\ell\\ge k$, and $\\emptyset$ if $\\ell<k$. Let $\\mathcal P(n,j)$ be the set of partitions of $n$ with exactly $j$ parts.\n\nConjecture (modified version of Ballantine–Beck–Merca, Conj. 13): For every $k\\ge3$, every $j\\ge k+1$ and every $n\\ge1$, the map $pre_k$ is injective on $\\mathcal P(n,j)$, i.e. if $\\lambda,\\mu\\in\\mathcal P(n,j)$ and $pre_k(\\lambda)=pre_k(\\mu)$ as multisets, then $\\lambda=\\mu$.\n\nRemarks (not part of the conjecture): the case $j=k$ fails (e.g. $(8,3,3)$ and $(6,6,2)$, same sum 14 and same product 72, so $pre_3$ gives $(72)$ for both). The case $j=k+1$ is trivially true. By the paper's duality theorem ($pre_k$ injective on $\\mathcal P(n,j)$ implies $pre_{j-k}$ injective on $\\mathcal P(n,j)$), the case $j=k+2$ is equivalent to injectivity of $pre_2$ on $\\mathcal P(n,k+2)$. The paper proves this only for $5$ and $6$ parts, which settles $(k,j)=(3,5)$ and $(4,6)$. For $k\\ge5$, the case $j=k+2$ depends on the injectivity of $pre_2$ on partitions with at least $7$ parts (BBM24 Conj. 12), which is not established in the source. Among the cases not settled by the paper's results, the first with $k=3$ is $j=6$.",
+   "source_tex": "\\label{conj13new}\nFor $k \\geq 3$, $pre_k$ is injective on partitions of $n$ with $j$ parts for each $j \\geq k+1$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Partitions & q-Series"
+}

@@ -1,0 +1,31 @@
+{
+ "arxiv": "2608.27669",
+ "version": "v2",
+ "title": "Majority C-coloring in Cartesian products",
+ "authors": [
+  "Csilla Bujtás",
+  "Magda Dettlaff",
+  "Hanna Furmańczyk",
+  "Aleksandra Laskowska",
+  "Zsolt Tuza"
+ ],
+ "date": "2026-08-27",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "A majority C-coloring of a graph $G$ assigns colors to the vertices such that every vertex shares its color with at least half of its neighbors. The maximum number of colors that can be used in such a coloring of $G$ is denoted by $\\overlineχ_{\\geqslant}(G)$. In this paper, the focus is on the majority C-coloring in Cartesian product graphs. It is shown that $\\overlineχ_{\\geqslant}(G \\square H) \\ge \\overlineχ_{\\geqslant}(G) \\overlineχ_{\\geqslant}(H)$ gives a sharp lower bound, but the difference also can be arbitrarily large. For two-dimensional Hamming graphs, the exact value $\\overlineχ_{\\geqslant}(K_m \\square K_n) = \\min\\{m,n\\}$ is established. Balanced Hamming graphs of higher dimension, that is the $k$th powers of complete graphs with respect to the Cartesian product, are also studied. It is proved that $\\overlineχ_{\\geqslant}(K_n^{\\square, k})= n^{k/2}$ holds for every even integer $k$. If $k$ is odd and the Hamming graph is the $k$-dimensional hypercube, then $\\overlineχ_{\\geqslant}(K_2^{\\square, k})= 2^{\\lfloor k/2\\rfloor}$. On the other hand, a majority C-coloring of $K_n^{\\square, k}$ with at least $3 n^{\\lfloor k/2\\rfloor}/2 $ colors is presented for every $n \\ge 7$ and odd $k \\ge 3$. For Cartesian grids, the main result shows that $\\overlineχ_{\\geqslant}(P_m \\square P_n) = 1 + \\lfloor m/2\\rfloor \\lfloor n/2\\rfloor$ if at least one of $m$ and $n$ is odd, while $\\overlineχ_{\\geqslant}(P_m \\square P_n)=mn/4$ holds if both parameters are even and $m \\ge n \\ge 4$. The paper concludes with a conjecture and several open problems.",
+ "problems": [
+  {
+   "id": "2608.27669-01",
+   "label": null,
+   "attribution": null,
+   "statement": "All graphs are finite and simple. A \\emph{majority C-coloring} of a graph $G$ is an assignment of colors to $V(G)$ such that every vertex $v$ has at least $\\deg(v)/2$ neighbors with the same color as $v$. Equivalently, it is a partition of $V(G)$ into color classes $V_1,\\dots,V_k$ such that every $v\\in V_i$ has at least $\\lceil \\deg_G(v)/2\\rceil$ neighbors in $V_i$. Let $\\overline{\\chi}_{\\geqslant}(G)$ be the maximum number $k$ of (nonempty) color classes in such a coloring. $G\\,\\square\\,H$ is the Cartesian product, $C_m$ is the cycle and $P_n$ is the path on $n$ vertices.\n\nConjecture: Let $m,n$ be integers with $m\\ge 6$, $n\\ge 6$, and at least one of $m,n$ odd. Then\n$$\\overline{\\chi}_{\\geqslant}(C_m\\,\\square\\,P_n)=\\overline{\\chi}_{\\geqslant}(C_m\\,\\square\\,C_n)=1+\\Big\\lfloor\\tfrac m2\\Big\\rfloor\\Big\\lfloor\\tfrac n2\\Big\\rfloor .$$\n(On the torus every vertex has degree 4 and needs $\\ge 2$ neighbors in its own class. On the cylinder the vertices in the two boundary copies of $C_m$ have degree 3 and also need $\\ge 2$.) The lower bound is known: use $\\lfloor m/2\\rfloor\\lfloor n/2\\rfloor$ classes forming $2\\times 2$ squares plus one large class made of one or two layers. So the content is the upper bound. The paper reports the formula as already proved for $C_m\\square P_n$ when $m$ is even and $n$ is odd. Its sentence says ``cylinder $C_m\\square C_n$'' there, which is probably a typo for $C_m\\square P_n$.\n\nNotes on the source: in the LaTeX source the paragraph containing this conjecture appears under a marker ``DELETED FROM THE CONCLUDING SECTION''. So it is unclear whether the conjecture is kept in the final version of the paper. The abstract does say the paper ends with a conjecture.",
+   "source_tex": "If $m$ and $n$ are positive integers such that at least one of them is odd, and $m \\ge 6$, $n \\ge 6$, then\n     $$ \\mc(C_m \\cp P_n) = \\mc (C_m \\cp C_n)=  1 + \\Bigl\\lfloor\\frac{m}{2}\\Bigr\\rfloor\\Bigl\\lfloor\\frac{n}{2}\\Bigr\\rfloor.$$",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Partitions & q-Series"
+}

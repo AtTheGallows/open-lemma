@@ -1,0 +1,31 @@
+{
+ "arxiv": "2610.16358",
+ "version": "v2",
+ "title": "NP-hardness of additive approximation for generalized Turán problems",
+ "authors": [
+  "Yihan Chen",
+  "Jialin He",
+  "Xihe Li",
+  "Jie Ma",
+  "Tianying Xie"
+ ],
+ "date": "2026-10-12",
+ "category": "cs.CC",
+ "area": "Computer Science",
+ "abstract": "Given a graph $T$ and a nonempty family $\\mathcal{F}$ of graphs, let $\\operatorname{ex}(G, T, \\mathcal{F})$ denote the maximum number of copies of $T$ in an $\\mathcal{F}$-free subgraph of a host graph $G$. Alon and Shikhelman [Algorithmica, 2022] conjectured that if $e(T)> 0$ and no member of $\\mathcal{F}$ is a subgraph of a blow-up of $T$, then for every $\\varepsilon>0$, approximating $\\operatorname{ex}(G, T, \\mathcal{F})$ within an additive error of $n^{v(T)-\\varepsilon}$ is NP-hard for an input graph $G$ on $n$ vertices. Previous advances toward this conjecture include the resolution of the canonical case $T=K_2$ by Alon, Shapira, and Sudakov [Ann. of Math., 2009], as well as the case of $\\operatorname{ex}(G,K_m,K_k)$ by Alon and Shikhelman. In this paper, we confirm this conjecture for every bipartite graph $T$ and every clique $T$. Our proof reductions combine several techniques, including iterative leaf additions, symmetric rooted extensions, and random transversals. Together, they encode the optimal value of the NP-hard Max $r$-Colorable Subgraph problem into the objectives $\\operatorname{ex}(G, T, \\mathcal{F})$ for a suitably constructed graph $G$.",
+ "problems": [
+  {
+   "id": "2610.16358-01",
+   "label": "conj:AlSh22",
+   "attribution": null,
+   "statement": "All graphs are finite and simple. For graphs $T$, $H$, a copy of $T$ in $H$ is a subgraph of $H$ isomorphic to $T$. For a nonempty family $\\mathcal{F}$ of graphs, a graph is $\\mathcal{F}$-free if it contains no member of $\\mathcal{F}$ as a subgraph (not necessarily induced). For a host graph $G$, $\\operatorname{ex}(G,T,\\mathcal{F})$ is the maximum number of copies of $T$ in an $\\mathcal{F}$-free subgraph of $G$. (The paper also uses the variant $\\operatorname{ex}'(G,T,\\mathcal{F})$, where the maximum is over $\\mathcal{F}$-free spanning subgraphs of $G$. The two differ by $O_{T,\\mathcal{F}}(1)$ for finite $\\mathcal{F}$ and are equal when no member of $\\mathcal{F}$ has isolated vertices. The conjecture as stated by Alon–Shikhelman uses $\\operatorname{ex}$.) A blow-up of $T$ is obtained by replacing each vertex of $T$ with an independent set and each edge with the complete bipartite graph between the corresponding sets.\n\nConjecture (Alon–Shikhelman, Algorithmica 2022). Let $T$ be a fixed graph with $e(T)>0$, and let $\\mathcal{F}$ be a fixed nonempty family of graphs (possibly infinite) such that no $F\\in\\mathcal{F}$ is a subgraph of any blow-up of $T$. Then for every fixed $\\varepsilon>0$, the following problem is NP-hard: given an $n$-vertex graph $G$, compute a number within additive error $n^{v(T)-\\varepsilon}$ of $\\operatorname{ex}(G,T,\\mathcal{F})$.\n\nKnown cases: $T=K_2$ (Alon–Shapira–Sudakov 2009), $T=K_m$ with $\\mathcal{F}=\\{K_k\\}$, $k>m$ (Alon–Shikhelman). The present paper proves it for every bipartite $T$ and every clique $T$. It remains open for general $T$, for example non-bipartite, non-complete $T$ such as odd cycles $C_{2\\ell+1}$ with $\\ell\\ge 2$. Caveat: the meaning of \"NP-hard\" for a possibly non-recursive infinite family $\\mathcal{F}$ is left informal in the source.",
+   "source_tex": "\\label{conj:AlSh22}\nLet $T$ be a graph with $e(T)> 0$, and $\\mathcal{F}$ be a nonempty family such that no $F\\in \\mathcal{F}$ is a subgraph of a blow-up of $T$.\nThen for every $\\varepsilon>0$, approximating $\\ex(G, T, \\mathcal{F})$ within an additive error of $n^{v(T)-\\varepsilon}$ is NP-hard for an input graph $G$ on $n$ vertices.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Complexity"
+}

@@ -1,0 +1,44 @@
+{
+ "arxiv": "2609.00280",
+ "version": "v1",
+ "title": "List coloring $C_3$-free planar graphs with a sparse matching of restricted lists",
+ "authors": [
+  "Stephen G. Hartke",
+  "Yupei Li",
+  "Joseph Pappe",
+  "Fares Soufan",
+  "Lin Tian",
+  "Zimu Xiang"
+ ],
+ "date": "2026-08-31",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "A graph $G$ is $k$-choosable if it has a proper coloring for every $k$-list assignment. While every $C_3$-free planar graph is $4$-choosable, some of them are not $3$-choosable, as constructed by Voigt. Hu and Zhu conjectured that if $G$ is a $C_3$-free planar graph and $X \\subseteq V(G)$ induces a bipartite subgraph, then $G$ has a proper $L$-coloring whenever $|L(x)| = 3$ for $x \\in X$ and $|L(v)| = 4$ for $v \\in V(G) \\setminus X$. As evidence, they proved the conjecture when $X$ is an independent set. We provide further evidence by proving the conjecture when the induced subgraph $G[X]$ is an induced sparse matching. This is the first result supporting the conjecture in which the set $X$ receiving smaller lists may induce a subgraph with edges.",
+ "problems": [
+  {
+   "id": "2609.00280-01",
+   "label": "conj:huzhu",
+   "attribution": null,
+   "statement": "All graphs are finite and simple. Let $G$ be a planar graph containing no cycle of length 3 ($C_3$-free, i.e. triangle-free). Let $X\\subseteq V(G)$ be any vertex subset such that the induced subgraph $G[X]$ is bipartite. Let $L:V(G)\\to 2^{\\mathbb N}$ be a list assignment with $|L(x)|=3$ for every $x\\in X$ and $|L(v)|=4$ for every $v\\in V(G)\\setminus X$. Conjecture (Hu–Zhu): $G$ admits a proper $L$-coloring, i.e. a map $f:V(G)\\to\\mathbb N$ with $f(v)\\in L(v)$ for all $v$ and $f(u)\\neq f(v)$ for every edge $uv$.\n\nKnown: true when $X$ is independent (Hu–Zhu, revised arXiv:1910.12480) and, by this paper, when $G[X]$ is an induced 'sparse' matching (components $K_1$ or $K_2$ with distance conditions between non-trivial components). Also true when $X=V(G)$ (then $G$ is bipartite planar, hence 3-choosable by Alon–Tarsi). The statement is otherwise unambiguous.",
+   "source_tex": "\\label{conj:huzhu}\n       Suppose that for a $C_3$-free planar graph  $G$, $X$ is a vertex subset such that $G[X]$ is bipartite. Let $L$ be a list assignment such that $|L(x)|=3$ for every $x\\in X$ while $|L(v)|=4$ for every $v\\in V(G)\\setminus X$.\n        Then $G$ has a proper $L$-coloring.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2609.00280-02",
+   "label": null,
+   "attribution": null,
+   "statement": "All graphs are finite and simple. Let $G$ be a graph and $f:V(G)\\to\\mathbb{Z}_{\\ge 0}$. Define two operations on the pair $(G,f)$:\n- $\\mathrm{Delete}(v)$: remove $v$ from $G$, and set $f(w)\\leftarrow f(w)-1$ for every neighbour $w$ of $v$ in the current graph.\n- $\\mathrm{DelSave}(v,u)$, where $u$ is a neighbour of $v$ in the current graph: remove $v$ from $G$, and set $f(w)\\leftarrow f(w)-1$ for every neighbour $w\\neq u$ of $v$ in the current graph ($f(u)$ is left unchanged). This operation is only allowed if $f(v)>f(u)$ at that moment.\nAn operation is legal if all updated values of $f$ remain non-negative (and, for DelSave, $f(v)>f(u)$ also holds). $G$ is weakly $f$-degenerate if a sequence of legal operations removes every vertex of $G$. (This follows Bernshteyn–Lee. The paper calls its definition \"rough\"; the standard definition is the one given here.)\n\n**Conjecture.** Let $G$ be a planar graph with no triangle (no $C_3$ subgraph), and let $X\\subseteq V(G)$ be an independent set. Define $f(x)=2$ for $x\\in X$ and $f(v)=3$ for $v\\in V(G)\\setminus X$. Then $G$ is weakly $f$-degenerate.\n\n(This would strengthen to weak degeneracy the theorem of Hu–Zhu: with $|L(x)|=3$ on an independent $X$ and $|L(v)|=4$ elsewhere, $G$ is $L$-colourable. It would also imply the DP-colouring analogue of that theorem.)",
+   "source_tex": "Suppose that for a $C_3$-free planar graph  $G$, $X$ is a vertex subset such that $G[X]$ is independent. Let $f:V(G) \\to \\mathbb{N}$ be a function such that $f(x)=2$ for every $x\\in X$ while $f(v)=3$ for every $v\\in V(G)\\setminus X$.\n    Then $G$ is weakly $f$-degenerate.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Graph Colouring"
+}

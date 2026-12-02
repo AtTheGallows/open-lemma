@@ -1,0 +1,53 @@
+{
+ "arxiv": "2607.20157",
+ "version": "v2",
+ "title": "Matchings and Near-Optimal 2-Factor Packings in Percolated Vertex-Transitive Graphs",
+ "authors": [
+  "Mengyu Cao",
+  "Mei Lu",
+  "Xiamiao Zhao"
+ ],
+ "date": "2026-07-22",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "Let $G$ be a connected simple vertex-transitive graph on $n$ vertices with degree $d$, and let $G_p$ be the random spanning subgraph obtained by retaining each edge of $G$ independently with probability $p$. Put $q:=1-p$. Motivated by a conjecture of Bedert, Draganić, Müyesser, and Pavez-Signé on Hamilton cycles in percolated Cayley graphs, we establish the corresponding matching and $2$-factor statements uniformly over the larger class of all connected vertex-transitive host graphs. For every $A>0$, if $q^d\\le n^{-(5A+250)},$ then, with probability at least $1-n^{-A}$, the graph $G_p$ has a perfect matching when $n$ is even and is factor-critical when $n$ is odd. Separately, if $0<ε<1$ and $ ε^2pd\\ge64(A+6)\\log(2n), $ then, with probability at least $1-n^{-A}$, the graph $G_p$ contains at least \\[ \\left\\lfloor\\frac{(1-ε)pd}{2}\\right\\rfloor \\] pairwise edge-disjoint spanning $2$-factors. Moreover, if $pd/\\log n\\to\\infty$, then \\[ ν_2(G_p)=(1+o(1))\\frac{pd}{2} \\] with high probability, which is asymptotically optimal, where $ν_2(G)$ is the maximum number of pairwise edge-disjoint spanning 2-factors in $G$. Thus logarithmic-order percolation already forces these two factor-theoretic consequences of Hamiltonicity beyond the Cayley setting.",
+ "problems": [
+  {
+   "id": "2607.20157-01",
+   "label": "conj:lovasz",
+   "attribution": "Lovász",
+   "statement": "Let $G$ be a finite, simple, connected graph that is vertex-transitive, i.e. for every $u,v\\in V(G)$ there is an automorphism $\\varphi$ of $G$ with $\\varphi(u)=v$. Conjecture (Lovász, 1969): $G$ has a Hamilton path, i.e. a path that visits every vertex of $G$ exactly once. (Only Hamilton paths are asked for, not cycles. Five connected vertex-transitive graphs on at least 3 vertices with no Hamilton cycle are known: the Petersen graph, the Coxeter graph, and the graphs obtained from these two by truncation, i.e. replacing each vertex with a triangle. All five have Hamilton paths.)",
+   "source_tex": "\\label{conj:lovasz}\nEvery connected vertex-transitive graph has a Hamilton path.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2607.20157-02",
+   "label": null,
+   "attribution": "Rapaport-Strasser",
+   "statement": "Let $\\Gamma$ be a finite group with $|\\Gamma|\\ge 3$, and let $S\\subseteq \\Gamma\\setminus\\{1\\}$ satisfy $S=S^{-1}$ and generate $\\Gamma$. The Cayley graph $\\mathrm{Cay}(\\Gamma,S)$ is the simple undirected graph with vertex set $\\Gamma$ and edges $\\{g,gs\\}$ for $g\\in\\Gamma$, $s\\in S$. Because $S$ generates $\\Gamma$, the graph is connected. Conjecture (Rapaport-Strasser, also known as the Cayley-graph case of the Lovász/Thomassen question): every such $\\mathrm{Cay}(\\Gamma,S)$ contains a Hamilton cycle, i.e. a cycle through all $|\\Gamma|$ vertices. The hypothesis $|\\Gamma|\\ge 3$ excludes the trivial case $K_2$. The paper also quotes the random analogue of Bedert-Draganić-Müyesser-Pavez-Signé: there is an absolute constant $C$ such that, for every connected Cayley graph $G$ of order $n$ and degree $d$, if $p\\ge C\\log n/d$, then $G_p$ is Hamiltonian w.h.p. That analogue is not the statement extracted here.",
+   "source_tex": "Every connected Cayley graph on a finite group with at least three elements\nhas a Hamilton cycle.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2607.20157-03",
+   "label": "conj:random-hamilton",
+   "attribution": null,
+   "statement": "Let $\\Gamma$ be a finite group and $S\\subseteq \\Gamma\\setminus\\{1\\}$ with $S=S^{-1}$. The Cayley graph $G=\\mathrm{Cay}(\\Gamma,S)$ is the simple graph with vertex set $\\Gamma$ and edges $\\{g,gs\\}$ for $g\\in\\Gamma$, $s\\in S$. It is $d$-regular with $d=|S|$, has order $n=|\\Gamma|$, and is connected iff $S$ generates $\\Gamma$. For $p\\in[0,1]$, let $G_p$ be the random spanning subgraph of $G$ obtained by keeping each edge independently with probability $p$.\n\nConjecture (Bedert, Draganić, Müyesser, Pavez-Signé). There is an absolute constant $C>0$ such that the following holds. For every sequence of connected Cayley graphs $G$ of order $n\\to\\infty$ and degree $d=d(n)$, and every $p=p(n)$ with $p\\ge C\\,\\frac{\\log n}{d}$, we have $\\Pr[G_p \\text{ has a Hamilton cycle}]\\to 1$ as $n\\to\\infty$.\n\nConvention: ``with high probability'' means with probability tending to $1$ as $n\\to\\infty$, uniformly over all connected Cayley graphs of order $n$ (the constant $C$ does not depend on the group, the generating set, or $d$). Implicitly $n\\ge 3$ and $C\\log n/d\\le 1$, i.e. $d\\ge C\\log n$. Since $G_1=G$, the conjecture contains the Rapaport-Strasser conjecture that every connected Cayley graph on at least three vertices is Hamiltonian, at least for $d\\ge C\\log n$ and large $n$.",
+   "source_tex": "\\label{conj:random-hamilton}\nThere is an absolute constant $C$ such that, for every connected Cayley\ngraph $G$ of order $n$ and degree $d$, the condition\n\\[\n        p\\ge C\\frac{\\log n}{d}\n\\]\nimplies that $G_p$ has a Hamilton cycle with high probability.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Structural Graph Theory"
+}

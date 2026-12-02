@@ -1,0 +1,66 @@
+{
+ "arxiv": "2609.27046",
+ "version": "v1",
+ "title": "The switching conjecture for main eigenvalues is asymptotically true",
+ "authors": [
+  "Saieed Akbari",
+  "Hitesh Kumar",
+  "Bojan Mohar",
+  "Shivaramakrishna Pragada"
+ ],
+ "date": "2026-09-22",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "An eigenvalue of a signed graph is called \\emph{main} if there exists a corresponding eigenvector non-orthogonal to the all-ones vector. An important result of O'Rourke and Touri (2016) states that almost all (unsigned) graphs have all main eigenvalues. Akbari, França, Ghasemian, Javarsineh, and de Lima (2021) considered main eigenvalues of signed graphs and conjectured that for any unsigned connected graph $G \\notin\\{ K_2, K_4 - e\\}$, there is a switching $\\mathbf{s}$ such that all eigenvalues of the signed graph $G^{\\mathbf{s}}$ are main. We prove two incomparable asymptotic versions of this conjecture. We show that for any graph $G$ of order $n$, there exists a switching $\\mathbf{s}\\in\\{\\pm1\\}^n$ such that $G^{\\mathbf{s}}$ has $n - O\\!\\left(\\frac{n}{(\\log n)^{1/4}}\\right)$ main eigenvalues counted with multiplicity. Using a similar proof strategy, we also show that if $G$ has $d$ distinct eigenvalues, then there exists a switching $\\mathbf{s}\\in\\{\\pm1\\}^n$ such that $G^{\\mathbf{s}}$ has $d - O\\!\\left(\\frac{d}{(\\log d)^{1/4}}\\right)$ main eigenvalues.",
+ "problems": [
+  {
+   "id": "2609.27046-01",
+   "label": "conj:switching_n_main_eigenvalues",
+   "attribution": "Switching conjecture for main eigenvalues",
+   "statement": "Let $G$ be a finite simple (unsigned, loopless, no multiple edges) connected graph on vertex set $[n]$ with adjacency matrix $A$. For a switching vector $\\mathbf{s}\\in\\{\\pm1\\}^n$, let $D_{\\mathbf s}=\\mathrm{diag}(\\mathbf s)$; the switched signed graph $G^{\\mathbf s}$ has signed adjacency matrix $A^{\\mathbf s}=D_{\\mathbf s}AD_{\\mathbf s}$ (edge $uv$ gets sign $s_us_v$). An eigenvalue $\\lambda$ of a real symmetric matrix $M$ is called \\emph{main} if its eigenspace $E_\\lambda(M)$ is not orthogonal to the all-ones vector $\\mathbf 1$, i.e. there is a $\\lambda$-eigenvector $x$ with $\\langle x,\\mathbf 1\\rangle\\neq0$.\n\nConjecture (Akbari, França, Ghasemian, Javarsineh, de Lima 2021). For every connected simple graph $G\\notin\\{K_2,\\;K_4-e\\}$ there exists $\\mathbf s\\in\\{\\pm1\\}^n$ such that every distinct eigenvalue of $A^{\\mathbf s}$ is main.\n\nEquivalent formulations: (i) since $E_\\lambda(A^{\\mathbf s})=D_{\\mathbf s}E_\\lambda(A)$, the condition is that $\\mathbf s$ has nonzero orthogonal projection onto every eigenspace $E_\\lambda(A)$ of the original adjacency matrix $A$; (ii) the number of distinct main eigenvalues of $A^{\\mathbf s}$ equals $\\operatorname{rank}[\\mathbf 1, A^{\\mathbf s}\\mathbf 1,\\dots,(A^{\\mathbf s})^{n-1}\\mathbf 1]$, so the condition is that this walk-matrix rank equals the degree of the minimal polynomial of $A$; (iii) (per the paper) equivalently $A^{\\mathbf s}$ has an orthonormal eigenbasis of main eigenvectors. Eigenvalues with multiplicity >1 are allowed; only distinct eigenvalues need be main. Note that the conjecture states only K_2 and K_4−e as exceptions; the trivial graph K_1 (whose single eigenvalue is main) is presumably also not an exception.",
+   "source_tex": "\\label{conj:switching_n_main_eigenvalues}\nFor any unsigned connected graph $G \\notin\\{ K_2, K_4 - e\\}$, there is a switching $\\s$ such that all (distinct) eigenvalues of $G^{\\s}$ are main.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2609.27046-02",
+   "label": "conj:switching_n_main_eigenvectors",
+   "attribution": null,
+   "statement": "Let $G$ be a finite simple (unsigned) connected graph on vertex set $[n]$ with adjacency matrix $A$. A switching is a vector $\\mathbf{s}\\in\\{\\pm1\\}^n$; the switched signed graph $G^{\\mathbf{s}}$ has signed adjacency matrix $A_{\\mathbf{s}}=D_{\\mathbf{s}}AD_{\\mathbf{s}}$, where $D_{\\mathbf{s}}=\\mathrm{diag}(\\mathbf{s})$ (edge $uv$ gets sign $s_us_v$). An eigenvalue $\\lambda$ of $A_{\\mathbf{s}}$ is called main if its eigenspace $E_\\lambda(A_{\\mathbf{s}})$ is not contained in $\\mathbf{1}^\\perp$, where $\\mathbf{1}$ is the all-ones vector.\n\nConjecture (Akbari–França–Ghasemian–Javarsineh–de Lima, 2021). For every connected graph $G\\notin\\{K_2,K_4-e\\}$ there is a switching $\\mathbf{s}$ such that every distinct eigenvalue of $A_{\\mathbf{s}}$ is main. Equivalently, $G^{\\mathbf{s}}$ has an orthonormal eigenbasis made up of eigenvectors that are not orthogonal to $\\mathbf{1}$.\n\nAnother equivalent form: since $A_{\\mathbf{s}}$ is similar to $A$ and $E_\\lambda(A_{\\mathbf{s}})=D_{\\mathbf{s}}E_\\lambda(A)$, the condition says that some $\\mathbf{s}\\in\\{\\pm1\\}^n$ has a nonzero orthogonal projection onto every eigenspace of $A$. That is the same as asking that the Krylov matrix $[\\mathbf{s},A\\mathbf{s},\\dots,A^{n-1}\\mathbf{s}]$ have rank equal to the number $d$ of distinct eigenvalues of $A$.",
+   "source_tex": "\\label{conj:switching_n_main_eigenvectors}\nFor any unsigned connected graph $G \\notin\\{ K_2, K_4 - e\\}$ of order $n$, there is a  switching $\\s$ such that $G^{\\s}$ has an orthonormal eigenbasis consisting of main eigenvectors.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2609.27046-03",
+   "label": "conj:signature",
+   "attribution": "Signature conjecture for main eigenvalues",
+   "statement": "Let $G=(V,E)$ be a finite simple undirected connected graph with $n=|V|\\ge 3$ vertices. A signature is a map $\\sigma:E\\to\\{+1,-1\\}$; the signed graph $(G,\\sigma)$ has the symmetric adjacency matrix $A_\\sigma$ with $(A_\\sigma)_{uv}=\\sigma(uv)$ if $uv\\in E$ and $0$ otherwise. An eigenvalue $\\lambda$ of $A_\\sigma$ is called main if its eigenspace $E_\\lambda$ is not contained in $\\mathbf{1}^\\perp$, i.e. some $\\lambda$-eigenvector $x$ satisfies $\\langle x,\\mathbf{1}\\rangle\\neq 0$, where $\\mathbf{1}$ is the all-ones vector. Equivalently, the orthogonal projection of $\\mathbf{1}$ onto $E_\\lambda$ is nonzero. Also equivalently, the rank of the walk matrix $W=[\\mathbf{1},A_\\sigma\\mathbf{1},\\dots,A_\\sigma^{n-1}\\mathbf{1}]$ equals the number of distinct eigenvalues of $A_\\sigma$ (the degree of its minimal polynomial).\n\nConjecture (signature conjecture, Akbari–Kumar–Mohar–Pragada 2026): for every connected simple graph $G$ of order $n\\ge 3$ there is a signature $\\sigma$ such that every eigenvalue of $A_\\sigma$ is main.\n\nThis relaxes the switching conjecture of Akbari–França–Ghasemian–Javarsineh–de Lima (2021). That conjecture allows only the switching signatures $\\sigma(uv)=s_us_v$ with $s\\in\\{\\pm1\\}^n$, and it excludes $K_2$ and $K_4-e$. For trees every signature is a switching, so on trees the two conjectures coincide. Remark: in the source, \"all eigenvalues are main\" means that every distinct eigenvalue is main. This is equivalent to $\\mathbb{R}^n$ having an orthonormal eigenbasis of $A_\\sigma$ in which no vector is orthogonal to $\\mathbf{1}$.",
+   "source_tex": "\\label{conj:signature}\nFor any unsigned connected graph $G$ of order $n\\ge 3$, there exists a signature $\\sigma$ such that all eigenvalues of the signed graph $(G,\\sigma)$ are main.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2609.27046-04",
+   "label": null,
+   "attribution": null,
+   "statement": "Let $G$ be a finite simple undirected connected graph on vertex set $[n]$ with adjacency matrix $A$. For a switching vector $\\mathbf{s}\\in\\{\\pm1\\}^n$, let $D_{\\mathbf{s}}=\\mathrm{diag}(\\mathbf{s})$. The switched signed graph $G^{\\mathbf{s}}$ has signed adjacency matrix $A^{\\mathbf{s}}=D_{\\mathbf{s}}AD_{\\mathbf{s}}$, so edge $uv$ gets sign $s_us_v$. Its spectrum equals that of $A$, and the eigenspace of $\\lambda$ in $G^{\\mathbf{s}}$ is $D_{\\mathbf{s}}E_\\lambda$, where $E_\\lambda$ is the eigenspace of $A$. An eigenvalue $\\lambda$ of a real symmetric matrix is called main with respect to a vector $\\mathbf{b}$ if its eigenspace is not contained in $\\mathbf{b}^\\perp$. The classical notion uses $\\mathbf{b}=\\mathbf{1}$.\n\n**Conjecture.** Fix any $\\mathbf{b}\\in\\{\\pm1\\}^n$. For every connected graph $G$ of order $n$ with $G\\notin\\{K_2,K_4-e\\}$, there is a switching $\\mathbf{s}\\in\\{\\pm1\\}^n$ such that $G^{\\mathbf{s}}$ has an orthonormal eigenbasis whose vectors are all non-orthogonal to $\\mathbf{b}$.\n\nThis is equivalent to the following: for every eigenvalue $\\lambda$ of $A$, the orthogonal projection of $\\mathbf{s}\\circ\\mathbf{b}$ onto $E_\\lambda$ is nonzero. Here $\\circ$ is the entrywise product. Because $\\mathbf{s}\\circ\\mathbf{b}$ ranges over all of $\\{\\pm1\\}^n$, the statement is equivalent to the original switching conjecture of Akbari–França–Ghasemian–Javarsineh–de Lima (2021): there exists $\\mathbf{t}\\in\\{\\pm1\\}^n$ with $P_\\lambda\\mathbf{t}\\neq0$ for every $\\lambda\\in\\mathrm{spec}(A)$.\n\nImplicit convention: $n\\ge 2$. For $n=1$ the statement holds trivially. For $n=2$, $G=K_2$ is excluded.",
+   "source_tex": "Fix a Rademacher vector $\\b\\in \\{\\pm 1\\}^n$. For any unsigned connected graph $G \\notin\\{ K_2, K_4 - e\\}$ of order $n$, there is a  switching $\\s$ such that $G^{\\s}$ has an orthonormal eigenbasis consisting of eigenvectors which are all non-orthogonal to $\\b$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Spectral Graph Theory"
+}

@@ -1,0 +1,41 @@
+{
+ "arxiv": "2610.27591",
+ "version": "v1",
+ "title": "Small values of the Riemann zeta-function near the critical line",
+ "authors": [
+  "Hung M. Bui",
+  "Alexandra Florea",
+  "André Heycock"
+ ],
+ "date": "2026-10-20",
+ "category": "math.NT",
+ "area": "Number Theory",
+ "abstract": "Assuming the Riemann Hypothesis, we study negative moments and small values of the Riemann zeta-function to the right of the critical line. For every fixed $0<k<1/2$, we establish the conjecturally sharp bound $$ \\frac1T\\int_T^{2T} \\Big|ζ(\\tfrac12+α+it)\\Big|^{-2k}\\,dt \\ll α^{-k^2}, $$ for $α=o(1)$ and $α\\gg 1/\\log T$. We also obtain almost sharp upper bounds slightly to the left of $1/\\log T$. This improves the upper bounds of the first two authors for shifts as small as $1/\\log T$, confirming a conjecture of Gonek in this range. A separate bound for the moment at $k=1/2$ yields an improved bound for cancellation in the Möbius function. Namely, we show that $$ \\sum_{n\\leq x}μ(n) \\ll \\sqrt{x}\\exp \\bigg(C\\sqrt{\\frac{\\log x}{\\log\\log x}}\\bigg) $$ for some $C>0$, improving on previous results of Soundararajan, Balazard and de Roton, and of the first two authors. For $t$ chosen uniformly from $[T,2T]$, we also prove that \\[ \\min_{|h|\\leq1} \\Big|ζ\\Big(\\tfrac12+α+i(t+h)\\Big)\\Big| =α^{1+o(1)} \\] in probability, provided that $α\\ll (\\log T)^{-c}$ for some fixed $c >0$, and $α\\log T/\\log\\log T\\to\\infty$. This agrees with the leading order predicted by a minimum analogue of the Fyodorov--Hiary--Keating Conjecture. Further results include bounds for minima on intervals of logarithmically growing length, for negative moments in almost all short intervals, and an extension of the range of sharp negative-moment bounds for $k>1/2$. A main ingredient in the proof of some of these results is a Gaussian large-deviation upper bound for $\\log|ζ(1/2+α+it)|^{-1}$, obtained by building on work of Arguin, Bailey, and Roberts.",
+ "problems": [
+  {
+   "id": "2610.27591-01",
+   "label": "conj_specialcase",
+   "attribution": null,
+   "statement": "Let $\\zeta$ be the Riemann zeta-function. For $T$ large, let $t$ be chosen uniformly at random from $[T,2T]$ and let $\\mathbb P$ denote the corresponding probability. Let $\\alpha=\\alpha(T)>0$ satisfy $\\alpha=o(1)$ and $\\alpha\\log T\\gg 1$ (i.e. $\\alpha\\log T\\ge c_0>0$ for some fixed $c_0$) as $T\\to\\infty$. Define\n$$M_\\alpha(t):=\\min_{|h|\\le 1}\\Big|\\zeta\\big(\\tfrac12+\\alpha+i(t+h)\\big)\\Big| .$$\n(Ambiguity: the excerpt does not define $M_\\alpha(t)$ explicitly. The definition above is inferred from the abstract, where $\\min_{|h|\\le1}|\\zeta(\\tfrac12+\\alpha+i(t+h))|$ appears, and from the FHK heuristic on unit-length windows. The excerpt also does not say whether RH is assumed. The heuristic does not need it.)\n\nConjecture: for every $\\varepsilon>0$ there exists $C=C(\\varepsilon)>0$ such that for all sufficiently large $T$,\n$$\\mathbb P\\Big(\\Big|\\log M_\\alpha(t)+\\log\\tfrac1\\alpha-\\tfrac34\\log\\log\\tfrac1\\alpha\\Big|\\le C\\Big)\\ge 1-\\varepsilon .$$\nEquivalently, $M_\\alpha(t)=\\alpha\\,(\\log\\tfrac1\\alpha)^{3/4}\\,e^{O_{\\mathbb P}(1)}$.",
+   "source_tex": "\\label{conj_specialcase}\nSuppose that\n  $$\n\\alpha=o(1),\\qquad \\alpha\\log T\\gg1.\n$$\nFor every $\\varepsilon>0$, there exists $C=C(\\varepsilon)>0$\nsuch that for all sufficiently large $T$, we have\n\\[\n\\mathbb P \\bigg(\n\\Big|\n\\log M_{\\alpha}(t)\n+\\log\\frac1\\alpha\n-\\frac34\\log\\log\\frac1\\alpha\n\\Big|\\leq C\n\\bigg)\\geq1-\\varepsilon.\n\\]",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2610.27591-02",
+   "label": "min_conj",
+   "attribution": null,
+   "statement": "Let $T\\to\\infty$, and let $\\alpha=\\alpha(T)>0$ satisfy $\\alpha=o(1)$ and $\\alpha\\log T\\gg 1$. For $\\gamma\\ge 0$ and $t\\in[T,2T]$ define\n$$M_{\\alpha,\\gamma}(t):=\\min_{|h|\\le(\\log T)^{\\gamma}}\\Big|\\zeta\\big(\\tfrac12+\\alpha+i(t+h)\\big)\\Big|,\\qquad k_\\gamma:=\\sqrt{1+\\frac{\\gamma\\log\\log T}{\\log(1/\\alpha)}}.$$\nLet $\\mathbb P$ denote the probability for $t$ drawn uniformly from $[T,2T]$ (implicit in the source; the conjecture is stated without explicitly assuming RH, although the surrounding results assume RH). Fix $\\gamma\\ge0$; if $\\gamma>0$ assume additionally $\\alpha\\le(\\log T)^{-c}$ for some fixed $0<c<1$.\nConjecture: for every $\\varepsilon>0$ there is $C>0$ such that for all sufficiently large $T$:\n(1) if $\\gamma=0$: $\\mathbb P\\big(\\big|\\log M_{\\alpha,0}(t)+\\log\\frac1\\alpha-\\frac34\\log\\log\\frac1\\alpha\\big|\\le C\\big)\\ge1-\\varepsilon$;\n(2) if $\\gamma>0$: $\\mathbb P\\big(\\big|\\log M_{\\alpha,\\gamma}(t)+k_\\gamma\\log\\frac1\\alpha-\\frac1{4k_\\gamma}\\log\\log\\frac1\\alpha\\big|\\le C\\big)\\ge1-\\varepsilon$.\nThat is, $M_{\\alpha,0}(t)=\\alpha(\\log 1/\\alpha)^{3/4}e^{O(1)}$ and $M_{\\alpha,\\gamma}(t)=\\alpha^{k_\\gamma}(\\log1/\\alpha)^{1/(4k_\\gamma)}e^{O(1)}$ with probability $\\ge1-\\varepsilon$ (tightness of the recentred log-minimum). Note: the hypothesis range ($\\alpha\\log T\\gg1$) is wider than the range where the paper proves the leading order ($\\alpha\\log T/\\log\\log T\\to\\infty$); the statement is as given in the source.",
+   "source_tex": "\\label{min_conj}\n Suppose that\n$$\n\\alpha=o(1),\\qquad \\alpha\\log T\\gg1.\n$$ Fix $\\gamma\\geq0$. When $\\gamma>0$, assume additionally that $\\alpha\\leq(\\log T)^{-c}$ for some fixed $0<c<1$. For every $\\varepsilon>0$, there exists $C>0$ such that for all sufficiently large $T$, the following holds.\n\\begin{enumerate}\n\\item If $\\gamma=0$, then\n\\[\n\\P\\bigg(\n\\Big|\n\\log M_{\\alpha,0}(t)+\\log\\frac1\\alpha\n-\\frac34\\log\\log\\frac1\\alpha\n\\Big|\\leq C\n\\bigg)\\geq1-\\varepsilon.\n\\]\n\\item If $\\gamma>0$,\nthen\n\\[\n\\P\\bigg(\n\\Big|\n\\log M_{\\alpha,\\gamma}(t)+k_\\gamma\\log\\frac1\\alpha\n-\\frac{1}{4k_\\gamma}\\log\\log\\frac1\\alpha\n\\Big|\\leq C\n\\bigg)\\geq1-\\varepsilon.\n\\]\n\\end{enumerate}",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Analytic Number Theory"
+}

@@ -1,0 +1,51 @@
+{
+ "arxiv": "2609.16392",
+ "version": "v1",
+ "title": "Twisted Rational Zeros and Local-Global Principles for Linear Recurrence Sequences",
+ "authors": [
+  "Piotr Bacik"
+ ],
+ "date": "2026-09-14",
+ "category": "math.NT",
+ "area": "Number Theory",
+ "abstract": "The Skolem Problem asks whether a given linear recurrence sequence (LRS) has a zero term, and is equivalent to proving an effective version of the Skolem-Mahler-Lech theorem, which states that a non-degenerate LRS has finitely many zeros. Decidability of the Skolem Problem however, has remained open for many decades. Bilu et al. (2022) showed that the Skolem Problem for simple LRS is decidable subject to the weak $p$-adic Schanuel Conjecture and the Skolem Conjecture (also known as the exponential local-global principle), the latter of which states that an LRS has an integer zero if and only if it has a zero modulo every integer $m$. This paper works towards understanding the Skolem Conjecture. We provide an example showing that a natural strengthening of the Skolem Conjecture, where we restrict $m$ to be a prime power, is false. This failure is accounted for by the relationship between $p$-adic zeros of LRS (which arise naturally in the proof of the Skolem--Mahler--Lech theorem and have been studied algorithmically by Bacik et al. (2026)) and twisted rational zeros (introduced by Bilu et al. (2025)). By studying this relationship further, we are able to prove the main result of this paper: a local-global principle for simultaneous zeros of two coprime LRS, subject to the $p$-adic Schanuel Conjecture. A fundamental step in proving this result is characterising when twisted rational zeros are (or are not) $p$-adic zeros for infinitely many primes $p$, which we do unconditionally. This also answers two open questions of Bilu et al. (2025). Finally, we conjecture that the existence of twisted rational zeros is the only way that the aforementioned strengthened Skolem Conjecture may fail, which is supported by a heuristic argument.",
+ "problems": [
+  {
+   "id": "2609.16392-01",
+   "label": "conj:skolem-conj",
+   "attribution": "Skolem Conjecture",
+   "statement": "A linear recurrence sequence (LRS) indexed by $\\mathbb{Z}$ is a sequence $\\langle u_n\\rangle_{n\\in\\mathbb{Z}}$ of algebraic numbers admitting an exponential-polynomial representation $u_n=\\sum_{i=1}^{s}P_i(n)\\lambda_i^n$, where the $\\lambda_i$ are pairwise distinct nonzero algebraic numbers and the $P_i$ are nonzero polynomials with algebraic coefficients. $u$ is called *simple* if $\\deg P_i=0$ for all $i$, i.e. $u_n=\\sum_{i=1}^s c_i\\lambda_i^n$ with constants $c_i\\neq 0$.\n\n**Conjecture (Skolem; exponential local-global principle).** Let $u$ be a simple LRS and suppose there is an integer $b\\ge 1$ with $u_n\\in\\mathbb{Z}[1/b]$ for all $n\\in\\mathbb{Z}$. Then $u_n\\neq 0$ for all $n\\in\\mathbb{Z}$ if and only if there exists an integer $m\\ge 1$ with $\\gcd(m,b)=1$ such that $u_n\\not\\equiv 0 \\pmod m$ for every $n\\in\\mathbb{Z}$.\n\n(Here congruence mod $m$ is taken in $\\mathbb{Z}[1/b]$, where $\\mathbb{Z}[1/b]/m\\mathbb{Z}[1/b]\\cong\\mathbb{Z}/m\\mathbb{Z}$ since $\\gcd(m,b)=1$. The direction \"a modular obstruction implies no zero\" is trivial; the content is the converse. Note that the sequence is two-sided, $n\\in\\mathbb{Z}$. Skolem's original 1937 statement was imprecise; this is the version made precise by Schinzel and Bartolome–Bilu–Luca.)",
+   "source_tex": "\\label{conj:skolem-conj}\nSuppose that $u$ is a simple LRS such that for some integer $b \\geq 1$, $u_n \\in \\ZZ[1/b]$ for all $n \\in \\ZZ$. Then $u$ has no integer zero if and only if there exists an integer $m \\geq 1$ with $\\gcd(m,b) = 1$ such that $u_n \\not\\equiv 0 \\bmod m$ for all $n \\in \\ZZ$.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2609.16392-03",
+   "label": "conj:conj-1",
+   "attribution": "Exponential Local-Global Principle for TRZs",
+   "statement": "Let $\\mathbb{K}$ be a number field, $S$ a finite set of places of $\\mathbb{K}$ (containing the archimedean ones), and $\\mathcal{O}_S$ the ring of $S$-integers. Let\n$$u_n=\\sum_{i=1}^d \\alpha_i\\lambda_i^n\\qquad(n\\in\\mathbb{Z})$$\nbe a simple linear recurrence sequence (LRS) with $\\alpha_i,\\lambda_i,\\lambda_i^{-1}\\in\\mathcal{O}_S$ (the $\\lambda_i$ pairwise distinct, $\\alpha_i\\neq 0$). Note that the conjecture as stated does not explicitly require $u$ to be non-degenerate.\n\n**Twisted rational zero (TRZ), following Bilu–Luca–Nieuwveld–Ouaknine–Worrell (2025).** This definition is NOT given in the source excerpt and is reconstructed here, so treat it as uncertain. A TRZ of $u$ is a rational number $r=a/b$ (with $\\gcd(a,b)=1$, $b\\ge1$) together with a choice of $b$-th roots $\\beta_i\\in\\overline{\\mathbb{Q}}$, $\\beta_i^b=\\lambda_i$, that is compatible with every multiplicative relation among the $\\lambda_i$. Compatibility means: whenever $\\prod\\lambda_i^{k_i}=1$ with $k\\in\\mathbb{Z}^d$, also $\\prod\\beta_i^{k_i}=1$. In addition, $\\sum_i\\alpha_i\\beta_i^{a}=0$ must hold. Integer zeros count as the case $b=1$, but they may be excluded in the original. The exact conventions should be checked against Bilu et al. (2025).\n\n**Conjecture.** Suppose that for every non-zero prime ideal $\\mathfrak{p}\\subseteq\\mathcal{O}_S$ there is some $n\\in\\mathbb{Z}$ with $u_n\\equiv0\\pmod{\\mathfrak{p}}$. Then $u$ has a TRZ.\n\n(A weaker variant replaces $\\mathfrak{p}$ with all powers $\\mathfrak{p}^k$. That variant is equivalent to: if $u$ has a $\\mathfrak{p}$-adic zero for every $\\mathfrak{p}$, then $u$ has a TRZ.)",
+   "source_tex": "\\label{conj:conj-1}\nSuppose that for every non-zero prime ideal $\\pp \\subseteq \\O_S$ there exists $n \\in \\ZZ$ with $u_n \\equiv 0 \\bmod \\pp$. Then $u$ has a TRZ.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2609.16392-04",
+   "label": "conj:conj-2",
+   "attribution": "Exponential Local-Global Principle for TRZs",
+   "statement": "Let $\\mathbb{K}$ be a number field, $S$ a finite set of places of $\\mathbb{K}$ (containing the archimedean ones), and $\\mathcal{O}_S$ the ring of $S$-integers. Let\n$$u_n=\\sum_{i=1}^d \\alpha_i\\lambda_i^n\\qquad (n\\in\\mathbb{Z})$$\nbe a simple linear recurrence sequence (characteristic roots $\\lambda_i$ pairwise distinct, coefficients $\\alpha_i$ constant and nonzero) with $\\alpha_1,\\dots,\\alpha_d,\\lambda_1,\\dots,\\lambda_d,\\lambda_1^{-1},\\dots,\\lambda_d^{-1}\\in\\mathcal{O}_S$.\n\nConjecture (Bacik, prime-power version). Suppose that for every nonzero prime ideal $\\mathfrak{p}\\subseteq\\mathcal{O}_S$ and every integer $k\\ge 1$ there is $n\\in\\mathbb{Z}$ with $u_n\\equiv 0 \\pmod{\\mathfrak{p}^k}$. Equivalently (by compactness), $u$ has a $\\mathfrak{p}$-adic zero for every $\\mathfrak{p}$, i.e. the $\\mathfrak{p}$-adic analytic interpolation of $u$ on residue classes vanishes at some $x\\in\\mathbb{Z}_p$. Then $u$ has a twisted rational zero (TRZ).\n\nDefinition of TRZ: this comes from Bilu–Luca–Nieuwveld–Ouaknine–Worrell (2025) and is NOT given in the excerpt. Roughly, a TRZ is a rational exponent $a/b$ together with a Galois twist $\\sigma$ such that $\\sum_i \\alpha_i\\,\\mu_i=0$, where the $\\mu_i$ are a compatible choice of $b$-th roots of $\\lambda_i^a$ (determined by $\\sigma$ acting on a Kummer extension). Integer zeros are the special case $b=1$, $\\sigma=\\mathrm{id}$. The exact form of the definition (normalisation of the roots, which Galois group, whether $b$ ranges over all positive integers) has to be taken from Bilu et al. (2025). It is ambiguous from this text alone.",
+   "source_tex": "\\label{conj:conj-2}\nSuppose that for every non-zero prime ideal $\\pp \\subseteq \\O_S$ and every integer $k \\geq 1$ there exists $n \\in \\ZZ$ with $u_n \\equiv 0 \\bmod \\pp^k$. Then $u$ has a TRZ.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Diophantine Problems"
+}

@@ -1,0 +1,27 @@
+{
+ "arxiv": "2611.08203",
+ "version": "v2",
+ "title": "Common zeros of homogeneous polynomials and the weight hierarchy of projective Reed-Muller codes",
+ "authors": [
+  "Rodrigo San-José"
+ ],
+ "date": "2026-11-05",
+ "category": "cs.IT",
+ "area": "Computer Science",
+ "abstract": "We determine the maximum number of common zeros in projective space of any set of linearly independent homogeneous polynomials of the same degree, when the degree is smaller than the cardinality of the finite field. This proves the conjecture of Beelen, Datta, and Ghorpade, resolving a longstanding problem on common zeros and determining the complete weight hierarchy of the corresponding projective Reed-Muller codes. The proof uses Green's hyperplane restriction bound, combined with a footprint argument that reduces the problem to the affine case solved by Heijnen and Pellikaan. Wei duality then determines the hierarchy in sufficiently large degrees, recovering the complete hierarchy in every degree for the projective plane. Finally, we prove an upper bound valid in every degree, and conjecture that it is always sharp.",
+ "problems": [
+  {
+   "id": "2611.08203-01",
+   "label": "conj:general",
+   "attribution": null,
+   "statement": "Let $q$ be a prime power, $m\\ge1$, $d\\ge1$, and let $\\mathbb P^m(\\mathbb F_q)$ have $p_m=(q^{m+1}-1)/(q-1)$ rational points (with the convention $p_{-1}=0$). Let $S_d\\subset\\mathbb F_q[X_0,\\dots,X_m]$ be the space of homogeneous forms of degree $d$. The projective Reed–Muller code $\\mathrm{PRM}_q(d,m)$ is the image of the evaluation map $\\mathrm{ev}:S_d\\to\\mathbb F_q^{p_m}$ at fixed representatives of the points of $\\mathbb P^m(\\mathbb F_q)$. Its dimension is denoted $k_d(m)$. For $1\\le r\\le k_d(m)$, the $r$-th generalized Hamming weight $d_r(\\mathrm{PRM}_q(d,m))$ is the minimum support size of an $r$-dimensional subcode. Equivalently, $d_r=p_m-e_r(d,m)$, where $e_r(d,m)$ is the maximum number of common rational zeros of $r$ forms of degree $d$ whose evaluation vectors are linearly independent.\n\nThe paper defines an explicit upper bound $\\mathcal B_r(q,d,m)$ that holds in every degree. From the context, it is (presumably) $\\mathcal B_r(q,d,m)=p_m-\\max\\{n: h_d(n)\\le k_d(m)-r\\}$, where $h_d(n)$ is the minimum, or a canonical value, of the Hilbert function in degree $d$ of a set of $n$ rational points of $\\mathbb P^m(\\mathbb F_q)$, built from a canonical decomposition of $n$ via $p_s$ and digits in base $q$. The exact definition (equations \"canonicalprofile\" and \"canonicaldigits\") is NOT in the excerpt. For $d<q$ it is known to coincide with the formula of Beelen–Datta–Ghorpade (Conj. 2.4 of BDG22, proved in this paper).\n\nConjecture: for all $q$, $m,d\\ge1$ and $1\\le r\\le k_d(m)$, $d_r(\\mathrm{PRM}_q(d,m))=\\mathcal B_r(q,d,m)$. The paper proves this for $d<q$, for sufficiently large degrees (via Wei duality), and for every degree when $m=2$. The open cases are therefore $m\\ge3$ with $q\\le d$ in the intermediate range.",
+   "source_tex": "\\label{conj:general}\nFor every $m,d\\ge1$ and $1\\le r\\le k_d(m)$,\n\\[\n d_r(\\PRM_q(d,m))=\\mathcal B_r(q,d,m).\n\\]",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Information & Coding Theory"
+}

@@ -1,0 +1,29 @@
+{
+ "arxiv": "2607.03573",
+ "version": "v1",
+ "title": "Improved bounds for the chromatic index of $k$-uniform hypergraphs",
+ "authors": [
+  "Sarah Frederickson",
+  "Yanli Hao",
+  "Tom Kelly"
+ ],
+ "date": "2026-07-03",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "In 1997, Alon and Kim conjectured that if $H$ is a $k$-uniform $t$-simple hypergraph with maximum degree $D$ sufficiently large, then the chromatic index $χ'(H)$ is upper bounded by $(t-1+1/t+\\varepsilon)D$. Using probabilistic techniques and a nibble coloring method, we prove a general coloring theorem stating that a $k$-uniform $t$-simple hypergraph $H$ with large maximum degree $D$ satisfies $$χ'(H) \\le (b+\\varepsilon)kD,$$ where $b$ is a particular parameter derived from local structural information about $H$. We use structural techniques to prove sharp upper bounds on $b$ in the 3-uniform 2-simple, and 3-uniform 3-simple cases. In particular, we deduce as a corollary that for sufficiently large $D$, every 3-uniform 2-simple and 3-simple hypergraph of maximum degree at most $D$ has chromatic index at most $2.3581D$ and $2.6791D$, respectively.",
+ "problems": [
+  {
+   "id": "2607.03573-01",
+   "label": "Alon Kim",
+   "attribution": "Alon and Kim",
+   "statement": "A (multi)hypergraph $\\mathcal H$ consists of a finite vertex set $V(\\mathcal H)$ and a (multi)set $E(\\mathcal H)$ of edges $e\\subseteq V(\\mathcal H)$. $\\mathcal H$ is $k$-uniform if $|e|=k$ for every edge, and $t$-simple if any two distinct edges (distinct as elements of the multiset, so parallel copies count as distinct) satisfy $|e\\cap f|\\le t$. In particular, for $t<k$ there are no repeated edges, while for $t=k$ multiple edges are allowed. The degree of a vertex is the number of edges containing it, and $D$ bounds the maximum degree. The chromatic index $\\chi'(\\mathcal H)$ is the least number of colours in an edge colouring in which any two intersecting edges get different colours.\n\nConjecture (Alon–Kim, 1997). For all integers $k\\ge t\\ge 1$ and every $\\varepsilon>0$ there is $D_0=D_0(k,t,\\varepsilon)$ such that for every $D\\ge D_0$, every $k$-uniform $t$-simple hypergraph $\\mathcal H$ with maximum degree at most $D$ satisfies\n$$\\chi'(\\mathcal H)\\le \\left(t-1+\\tfrac1t+\\varepsilon\\right)D.$$\n\nKnown cases: $k=2$ (Vizing for $t=1$, Shannon for $t=2$) and $t=1$ with arbitrary $k$ (Pippenger–Spencer). The bound would be asymptotically tight whenever a projective plane of order $t-1$ exists. The statement is asymptotic in $D$. The paper does not prove it; it proves only weaker bounds, e.g. $2.3581D$ for $(k,t)=(3,2)$ and $2.6791D$ for $(k,t)=(3,3)$, where the conjecture predicts $1.5D$ and $2.333\\ldots D$.",
+   "source_tex": "\\label{Alon Kim}\n    For every $k\\ge t\\ge 1$ and $\\eps>0$, there exists $D_0$ such that the following holds. For every $D\\ge D_0$, if $\\mathcal{H}$ is a $k$-uniform, $t$-simple hypergraph with maximum degree at most $D$, then $$   \\chi'(\\mathcal{H})\\le (t-1+1/t + \\eps)D.$$",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Graph Colouring"
+}

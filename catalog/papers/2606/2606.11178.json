@@ -1,0 +1,52 @@
+{
+ "arxiv": "2606.11178",
+ "version": "v1",
+ "title": "A Proof of Nash-Williams' Conjecture",
+ "authors": [
+  "Michelle Delcourt",
+  "Luke Postle"
+ ],
+ "date": "2026-06-09",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "A central open question in extremal design theory is Nash-Williams' Conjecture from 1970 that every triangle-divisible graph on $n$ vertices (for $n$ large enough) with minimum degree at least $0.75 n$ has a triangle decomposition. In this paper, we prove this conjecture in full. In 2016, Barber, Kühn, Lo, and Osthus proved that if the fractional relaxation of Nash-Williams' Conjecture holds for minimum degree $cn$ for some constant $c\\ge 0.75$, then Nash-Williams' Conjecture holds for any constant $c' > c$. The previously best-known bound on the fractional relaxation was due to Delcourt and Postle from 2021 with $c= \\frac{7+\\sqrt{21}}{14} \\approx 0.82733$. This bound on the fractional relaxation has grown in importance over the years as it has been directly tied to bounds for a number of other problems in extremal design theory. This paper consists of three parts. In Part I, our first main result is a proof of the Fractional Nash-Williams' Conjecture: if $G$ is a graph on $n$ vertices with minimum degree at least $\\frac{3n}{4}$, then $G$ has a fractional triangle decomposition. In Part II, our second main result is a Fractional Stability Theorem for Nash-Williams' Conjecture: if a graph $G$ on $n$ vertices has minimum degree close to $\\frac{3n}{4}$ but no fractional $K_3$-decomposition, then $G$ is close (in edit distance) to the join of two $\\frac{n}{4}$-regular graphs each on $\\frac{n}{2}$ vertices. We use this to prove that if a triangle-divisible graph $G$ on $n$ vertices has minimum degree close to $\\frac{3n}{4}$ but no $K_3$-decomposition, then $G$ is close (in edit distance) to the join of two $\\frac{n}{4}$-regular graphs each on $\\frac{n}{2}$ vertices. In Part III, our final main result is a proof of Nash-Williams' Conjecture in full.",
+ "problems": [
+  {
+   "id": "2606.11178-03",
+   "label": "conj:E-NW",
+   "attribution": "“Erdős meets Nash-Williams”",
+   "statement": "Let $G$ be a finite simple graph on $n$ vertices. $G$ is \\emph{$K_3$-divisible} if $3 \\mid e(G)$ and every vertex has even degree. A \\emph{$K_3$-decomposition} of $G$ is a set $\\mathcal{T}$ of triangles in $G$ such that every edge of $G$ lies in exactly one triangle of $\\mathcal{T}$. For $i \\ge 2$, an \\emph{$(i+2,i)$-configuration} in $\\mathcal{T}$ is a set of $i$ triangles of $\\mathcal{T}$ whose union spans at most $i+2$ vertices. The \\emph{girth} of $\\mathcal{T}$ is the smallest $g \\ge 2$ such that $\\mathcal{T}$ contains a $(g+2,g)$-configuration, or $\\infty$ if there is none. (Convention: the source writes \"the smallest integer $g$ such that $g$ triangles span at most $g+2$ vertices\". Read literally, this would make every girth equal to $1$, since a single triangle spans $3 = 1+2$ vertices. The standard reading in this literature, used here, starts at $g \\ge 2$. Two edge-disjoint triangles can never span only 4 vertices, so the first nontrivial condition is $g = 3$.)\n\nConjecture (Glock–Kühn–Osthus 2021, \"Erdős meets Nash-Williams\"): For every integer $g \\ge 3$ there is $n_0 = n_0(g)$ such that every $K_3$-divisible graph $G$ on $n \\ge n_0$ vertices with $\\delta(G) \\ge \\frac{3n}{4}$ has a $K_3$-decomposition of girth at least $g$.\n\nContext: Delcourt–Postle (this paper) prove Nash-Williams' conjecture (the case without the girth condition) and the fractional version at exactly $3n/4$. Together with Delcourt–Henderson–Lesgourgues–Postle, this gives the statement under the weaker hypothesis $\\delta(G) \\ge (3/4+\\varepsilon)n$ for every fixed $\\varepsilon>0$. What remains open is the exact threshold $3n/4$, with no $\\varepsilon$.",
+   "source_tex": "\\label{conj:E-NW}\n    For every integer $g$, any sufficiently large $K_3$-divisible graph $G$ on $n$ vertices with minimum degree $\\delta(G)\\geq \\frac{3n}{4}$ admits a $K_3$-decomposition with girth at least $g$.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2606.11178-04",
+   "label": "conj:ApproxOberwolfachNW",
+   "attribution": null,
+   "statement": "All graphs are finite and simple. A graph $F$ is 2-regular if every vertex has degree exactly 2, i.e. $F$ is a vertex-disjoint union of cycles, each of length at least 3. A graph $G$ decomposes into edge-disjoint copies of $F$ if $E(G)$ can be partitioned into sets $E_1,\\dots,E_k$ such that each subgraph $(V(G),E_i)$ is isomorphic to $F$. Here $|V(F)|=|V(G)|=n$, so each copy is a spanning 2-factor of $G$ and $k=d/2$.\n\nConjecture (Glock, Joos, Kim, Kühn, Osthus). For every $\\varepsilon>0$ there is $n_0$ such that for all $n\\ge n_0$ the following holds. Let $G$ be a $d$-regular graph on $n$ vertices with $d$ even and $d\\ge (3/4+\\varepsilon)n$, and let $F$ be any 2-regular graph on $n$ vertices. Then $G$ decomposes into edge-disjoint copies of $F$.\n\nRemarks: the constant $3/4$ would be tight when $F$ is a triangle factor, because of the extremal examples for Nash-Williams' conjecture. When $F$ is a Hamilton cycle, $1/2$ suffices. Condon–Kim–Kühn–Osthus (2019) proved the version in which $e(F)\\le(1-\\varepsilon)e(G)$ is required, under $d\\ge(\\max\\{\\delta^*_{K_3},3/4\\}+\\varepsilon)n$, i.e. a packing that covers almost all edges. The source cites the result above as \"the previously best known progress\", which suggests the paper improves on it, possibly by plugging in $\\delta^*_{K_3}=3/4$. From the given excerpt it is not clear whether the paper proves the full conjecture or only that consequence.",
+   "source_tex": "\\label{conj:ApproxOberwolfachNW}\nFor all $\\varepsilon > 0$, the following holds for sufficiently large $n$: If $G$ be a $d$-regular graph on $n$ vertices with even $d \\geq \\left(\\frac{3}{4}+\\varepsilon \\right)\\cdot n$ and $F$ is a 2-regular graph on $n$ vertices, then $G$ decomposes into edge-disjoint copies of $F$.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2606.11178-05",
+   "label": "conj:ResolvableNW",
+   "attribution": "Resolvable Nash-Williams' Conjecture",
+   "statement": "All graphs are finite, simple and undirected. A \\emph{triangle factor} of a graph $G$ on $n$ vertices (with $3\\mid n$) is a spanning subgraph consisting of $n/3$ vertex-disjoint triangles. A \\emph{resolvable triangle decomposition} of $G$ is a partition of $E(G)$ into triangle factors; equivalently, a triangle decomposition of $G$ whose triangles can be grouped into classes, each class covering every vertex exactly once. If $G$ is $d$-regular, such a decomposition consists of exactly $d/2$ triangle factors, so $d$ must be even.\n\n\\textbf{Conjecture (Resolvable Nash-Williams).} There exists $n_0$ such that the following holds for every $n\\ge n_0$ with $3\\mid n$: if $G$ is a $d$-regular graph on $n$ vertices with $d$ even and $d\\ge \\tfrac34 n$, then $G$ has a resolvable triangle decomposition.\n\nRemarks: the case $G=K_n$ ($n\\equiv 3 \\pmod 6$) is Kirkman's schoolgirl problem (Ray-Chaudhuri–Wilson). The statement is the exact (non-approximate) version, for $F$ a triangle factor, of the Approximate Oberwolfach Nash-Williams Conjecture of Glock–Joos–Kim–Kühn–Osthus. The constant $3/4$ is tight because of the extremal examples for Nash-Williams' conjecture. The statement is asymptotic (\"$n$ sufficiently large\"), so no finite graph can refute it.",
+   "source_tex": "\\label{conj:ResolvableNW}\nLet  $G$ be $d$-regular graph on $n$ vertices where $d\\ge \\frac{3}{4}n$ is even. If $n$ is sufficiently large and $3~|~n$, then $G$ admits a resolvable triangle-decomposition.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Designs & Codes"
+}

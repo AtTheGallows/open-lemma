@@ -1,0 +1,29 @@
+{
+ "arxiv": "2609.34616",
+ "version": "v1",
+ "title": "A Turán-type extremal problem for the number of spanning trees in $C_4$-free graphs",
+ "authors": [
+  "Shaohan Xu",
+  "Fengming Dong",
+  "Kexiang Xu"
+ ],
+ "date": "2026-09-28",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "For a graph \\(F\\), the Turán number \\(\\ex(n,F)\\) is the maximum number of edges in an \\(F\\)-free graph on \\(n\\) vertices. Let \\(q\\ge 2\\) be an integer and set \\(n=q^{2}+q+1\\). Brown and Erdős, Rényi and Sós independently proved that $\\ex(n,C_{4})\\ge \\frac12 q(q+1)^{2}$ for every prime power \\(q\\), and Füredi subsequently established the upper bound $\\frac12 q(q+1)^{2}$ for $\\ex(n,C_{4})$ whenever \\(q\\notin\\{1, 7,9,11,13\\}\\). In this article, we prove that every \\(C_{4}\\)-free graph \\(G\\) on \\(n\\) vertices with at most \\(\\frac12 q(q+1)^{2}\\) edges satisfies $τ(G)\\le n^{(n-3)/2}$, where \\(τ(G)\\) denotes the number of spanning trees of \\(G\\). In particular, for every prime power $q\\notin\\{7,9,11,13\\}$, the above upper bound on $τ(G)$ is attained precisely by the orthogonal polarity graphs, thereby proving London's conjecture for all such $q$.",
+ "problems": [
+  {
+   "id": "2609.34616-01",
+   "label": "conj:London",
+   "attribution": null,
+   "statement": "All graphs are finite and simple. For a graph $G$, $\\tau(G)$ denotes its number of spanning trees ($\\tau(G)=0$ if $G$ is disconnected; equivalently $\\tau(G)=\\frac1n\\prod_{i=2}^n\\mu_i$, where $\\mu_i$ are the nonzero Laplacian eigenvalues). Define $\\mathrm{st}(n,C_4)=\\max\\{\\tau(G): G \\text{ a } C_4\\text{-free graph on } n \\text{ vertices}\\}$, where $C_4$-free means no (not necessarily induced) subgraph isomorphic to the 4-cycle.\nA polarity of a projective plane $(\\mathcal P,\\mathcal L)$ of order $q$ is an incidence-preserving involutive bijection $\\varphi$ sending points to lines and lines to points; a point $x$ is absolute if $x\\in\\varphi(x)$. The polarity graph $G(\\varphi)$ has vertex set $\\mathcal P$ and, for distinct $x,y$, $xy\\in E \\iff x\\in\\varphi(y)$ (no loops). $\\varphi$ is orthogonal if it has exactly $q+1$ absolute points; then $G(\\varphi)$ is an orthogonal polarity graph (e.g. the Erdős–Rényi graph $ER_q$ on $\\mathrm{PG}(2,q)$, with $x\\sim y \\iff x_0y_0+x_1y_1+x_2y_2=0$).\n\nConjecture (London). Let $q$ be a prime power and $n=q^2+q+1$. Then $\\mathrm{st}(n,C_4)=n^{(n-3)/2}$, and the $C_4$-free graphs on $n$ vertices attaining it are exactly the orthogonal polarity graphs.\n\nStatus note: the lower bound follows from $\\tau(ER_q)=n^{(n-3)/2}$. The source paper proves $\\tau(G)\\le n^{(n-3)/2}$ for every $C_4$-free $G$ on $n$ vertices with $e(G)\\le\\frac12 q(q+1)^2$, and combined with Füredi's bound $\\mathrm{ex}(n,C_4)\\le\\frac12 q(q+1)^2$ (as cited, valid for $q\\notin\\{1,7,9,11,13\\}$) this settles the conjecture for every prime power $q\\notin\\{7,9,11,13\\}$. So what remains open is $q\\in\\{7,9,11,13\\}$ ($n=57,91,133,183$), and only for $C_4$-free graphs with more than $\\frac12 q(q+1)^2$ edges, if any exist.",
+   "source_tex": "\\label{conj:London}\nLet $q$ be a prime power and let $n=q^2+q+1$. Then\n\\[\\st(n,C_4)=n^{(n-3)/2},\\]\nand the maximizers are precisely the orthogonal polarity graphs.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Spectral Graph Theory"
+}

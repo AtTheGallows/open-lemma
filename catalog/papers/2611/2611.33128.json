@@ -1,0 +1,29 @@
+{
+ "arxiv": "2611.33128",
+ "version": "v1",
+ "title": "Classical algorithms for sparse random Hamiltonians via free probability",
+ "authors": [
+  "Matthew Ding",
+  "Robbie King",
+  "Thomas Schuster"
+ ],
+ "date": "2026-11-24",
+ "category": "quant-ph",
+ "area": "Mathematical Physics",
+ "abstract": "The search for quantum advantage in average-case problems is a pressing open question in physics and computer science. The widest conjectured example of such an advantage is in simulation of quantum many-body systems, where sign problems and entanglement growth cause the breakdown of many classical methods. Nonetheless, theoretical evidence for or against such an advantage remains scarce. Here, we investigate this in sparse random non-local Hamiltonians. We design a classical algorithm for such Hamiltonians that enables accurate computation of spectral fluctuations, thermal values, and time-ordered and out-of-time-order correlation functions. For any subexponential precision $\\varepsilon$, our algorithm runs in time $(1/\\varepsilon)^{2+o(1)}$, nearly identical to a quantum simulation. Crucially, this applies even at late evolution times, low temperatures, and near critical points, where existing classical methods require exponential time. Rather than directly simulating a quantum state or operator, our algorithm first computes the model's mean behavior and then a short hierarchy of instance-dependent corrections. These corrections predict long-time behavior based on short-time data using free probability theory.",
+ "problems": [
+  {
+   "id": "2611.33128-01",
+   "label": "conjecture:combinatorial-linear",
+   "attribution": null,
+   "statement": "Let $q\\ge 2$ and $[2q]=\\{1,\\dots,2q\\}$. An even partition of $[2q]$ is a set partition $\\pi=\\{V_1,\\dots,V_b\\}$ in which every block has even size. Let $Z_{q,b}$ be the set of even partitions of $[2q]$ with exactly $b$ blocks such that (i) every block has size $\\ge 4$, and (ii) for all $i\\ne j$ the crossing number $\\operatorname{cr}(V_i,V_j)$ is even, i.e. the \"odd-intersection graph\" on the blocks has no edges.\n\nConjecture: there is an absolute constant $C>0$ such that for all $q\\ge 2$ and $1\\le b\\le\\lfloor q/2\\rfloor$,\n$$|Z_{q,b}|\\le C^q\\,\\frac{q!}{b!}.$$\n(The paper proves the weaker bound $|Z_{q,b}|\\le C^q\\, b!\\, q^{2q-4b}$.)\n\nAmbiguity: the excerpt does not define $\\operatorname{cr}(V_i,V_j)$; the definition is given earlier in the paper. The setting is Pauli/Majorana moments, where the sign comes from reordering anticommuting operators, so the most plausible reading is $\\operatorname{cr}(V_i,V_j)=\\#\\{(x,y)\\in V_i\\times V_j : x<y\\}$, counted mod 2. Because the blocks have even size, this has the same parity as the count with $x>y$. Another possible reading counts interleaved 4-tuples $a<c<b<d$ with $a,b\\in V_i$ and $c,d\\in V_j$. This must be checked against the source.",
+   "source_tex": "\\label{conjecture:combinatorial-linear}\n    There exists an absolute constant $C>0$ such that for all $q\\geq 2$ and $1\\leq b \\leq \\lfloor q/2\\rfloor$,\n    \\begin{equation}\n        |Z_{q,b}| \\leq C^q \\frac{q!}{b!}.\n    \\end{equation}",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Quantum Information"
+}

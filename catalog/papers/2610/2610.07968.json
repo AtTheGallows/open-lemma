@@ -1,0 +1,27 @@
+{
+ "arxiv": "2610.07968",
+ "version": "v1",
+ "title": "An independent computer-assisted proof of the Chen-Raspaud conjecture for k=4",
+ "authors": [
+  "Marysia Nazarczuk"
+ ],
+ "date": "2026-10-06",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "We give an independent computer-assisted proof of the k=4 case of the Chen-Raspaud conjecture. We prove that every graph G with odd-girth(G) >= 9 and mad(G) < 9/4 admits a homomorphism to the Kneser graph K(9,4). The proof combines a minimal-counterexample argument with a rooted star replacement, exact finite computations in K(9,4), and a final charging argument. After all reducible local types are removed, the unique positive local type is (3,3,4). Its unit excess is transferred through its 4-thread to a relative with sufficient negative capacity. The computer-assisted statements used in the proof are certified by exact C++ bitset verifiers, and a separate Python implementation provides an independent cross-check; the complete source code and raw certificates accompany the manuscript.",
+ "problems": [
+  {
+   "id": "2610.07968-01",
+   "label": "conj:CR",
+   "attribution": "Chen–Raspaud",
+   "statement": "All graphs are finite and simple (no loops, no multiple edges); they need not be connected. For integers $n\\ge 2k$, the Kneser graph $K(n,k)$ has as vertices the $k$-element subsets of $\\{1,\\dots,n\\}$, with two subsets adjacent iff they are disjoint. $K(2k+1,k)$ is the odd graph $O_{k+1}$; e.g. $K(5,2)$ is the Petersen graph. A homomorphism $G\\to H$ is a map $f:V(G)\\to V(H)$ such that $uv\\in E(G)$ implies $f(u)f(v)\\in E(H)$. Equivalently, $G\\to K(2k+1,k)$ means $G$ has a $(2k+1{:}k)$-coloring: each vertex gets a $k$-subset of $2k+1$ colors, and adjacent vertices get disjoint subsets. The odd girth $\\operatorname{odd\\text{-}girth}(G)$ is the length of a shortest odd cycle in $G$ ($+\\infty$ if $G$ is bipartite). The maximum average degree is $\\operatorname{mad}(G)=\\max_{\\emptyset\\ne H\\subseteq G} 2|E(H)|/|V(H)|$.\n\n**Conjecture (Chen–Raspaud, 2010).** Let $k\\ge 2$ be an integer and $G$ a graph with $\\operatorname{odd\\text{-}girth}(G)\\ge 2k+1$ and $\\operatorname{mad}(G)<\\frac{2k+1}{k}$. Then $G\\to K(2k+1,k)$.\n\nStatus: proved for $k=2$ (Chen–Raspaud), $k=3$ (Łyczek–Nazarczuk–Rzążewski 2024) and $k=4$ (Choi 2026; independently in this paper). It remains open for every $k\\ge 5$. The paper does not prove the general statement.",
+   "source_tex": "\\label{conj:CR}\nLet $k\\ge 2$ and let $G$ be a graph such that\n\\[\n\\operatorname{odd\\mbox{-}girth}(G)\\ge 2k+1\n\\qquad\\text{and}\\qquad\n\\operatorname{mad}(G)<\\frac{2k+1}{k}.\n\\]\nThen $G$ admits a homomorphism to $K(2k+1,k)$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Graph Colouring"
+}

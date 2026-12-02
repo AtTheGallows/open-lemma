@@ -1,0 +1,28 @@
+{
+ "arxiv": "2611.37797",
+ "version": null,
+ "title": "On the inverse Galois problem for domination polynomials",
+ "authors": [
+  "José Luis Cosme-Álvarez",
+  "Adrian Zenteno"
+ ],
+ "date": "2026-11-27",
+ "category": "math.NT",
+ "area": "Number Theory",
+ "abstract": "The classical inverse Galois problem asks whether every finite group occurs as the Galois group of a polynomial over $\\mathbb{Q}$. A more restrictive problem arise when the defining polynomial is required to come from a prescribed combinatorial construction. In this paper we investigate this problem for domination polynomials of graphs. We show that complete graphs realize the groups $(\\mathbb{Z}/n\\mathbb{Z})^\\times$, while stars realize $S_n$ for $n\\not\\equiv5\\pmod6$ and $\\mathbb{Z}/2\\mathbb{Z}\\times S_{n-2}$ for $n\\equiv5\\pmod6$. Oboudi's factorization of sunlike graphs then propagates these realizations to infinitely many trees. We place this construction in a more general framework based on irrelevant edges between domination-covered vertices, which provides connected realizations of products and yields, among other examples, $(\\mathbb{Z}/2\\mathbb{Z})^4$ and $D_5\\times\\mathbb{Z}/2\\mathbb{Z}$. Then, we relate the inverse Galois problem to Oboudi's conjecture on domination polynomials with real roots: using the fact that a polynomial with Galois group of odd order has only real roots, we prove that Oboudi's conjecture would rule out the realization of any nontrivial finite group of odd order as the Galois group of a domination polynomial. In particular, realizing $\\mathbb{Z}/3 \\mathbb{Z}$, or indeed any nontrivial finite group of odd order, would disprove the conjecture. Finally, for comparison, we prove that the elementary abelian $3$-groups $(\\mathbb{Z}/3\\mathbb{Z})^m$ occur as Galois groups of chromatic polynomials for every $m\\geq0$. More generally, we prove that every chromatically realizable group $Γ$ gives connected realizations of $Γ\\times (\\mathbb{Z}/2\\mathbb{Z})^n\\times (\\mathbb{Z}/3\\mathbb{Z})^m$ for all $n,m\\geq0$.",
+ "problems": [
+  {
+   "id": "2611.37797-01",
+   "label": "conj:oboudi",
+   "attribution": "Oboudi",
+   "statement": "All graphs are finite and simple. For a graph $H$, a set $S\\subseteq V(H)$ is dominating if every vertex not in $S$ has a neighbour in $S$. The domination polynomial is $D(H,x)=\\sum_{S \\text{ dominating}} x^{|S|}$. Given a graph $G$ with vertex set $\\{v_1,\\dots,v_r\\}$ and integers $m_i\\ge 1$, the sunlike graph $G(v_1^{m_1},\\dots,v_r^{m_r})$ is obtained from $G$ by attaching $m_i$ new pendant vertices to each $v_i$. Every vertex of $G$ gets at least one pendant; this is the reading under which the factorization $D(G(v_1^{m_1},\\dots,v_r^{m_r}),x)=\\prod_i D(K_{1,m_i},x)$ holds. $tK_1$ denotes $t$ isolated vertices.\n\n**Conjecture (Oboudi 2016, Conj. 1).** If every root of $D(H,x)$ is real, then $H\\cong G(v_1^{m_1},\\dots,v_r^{m_r})\\sqcup tK_1$ for some graph $G$, some $t\\ge 0$, and $m_i\\in\\{1,2\\}$ for every $i$. The converse holds because $D(K_{1,1},x)=x(x+2)$ and $D(K_{1,2},x)=x(x^2+3x+1)$.\n\nNote: the excerpt does not explicitly define $G(v_1^{m_1},\\dots)$ and says the definition comes from Oboudi. The reading above, with pendants on every vertex of $G$, is the one consistent with the stated factorization. The conclusion should be checked against Oboudi's original definition.",
+   "source_tex": "\\label{conj:oboudi}\nIf all roots of $D(H,x)$ are real, then\n\\[\n H=G(v_1^{m_1},\\ldots,v_r^{m_r})\\sqcup tK_1\n\\]\nfor some finite simple graph $G$, some $t\\ge0$, and $m_i\\in{1,2}$ for every $i$.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Algebraic Number Theory"
+}

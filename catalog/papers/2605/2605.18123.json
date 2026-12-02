@@ -1,0 +1,88 @@
+{
+ "arxiv": "2605.18123",
+ "version": "v1",
+ "title": "Fractional Helly property and combinatorics of forking in NTP$_2$ theories",
+ "authors": [
+  "Artem Chernikov",
+  "Chuyin Jiang"
+ ],
+ "date": "2026-05-18",
+ "category": "math.LO",
+ "area": "Logic",
+ "abstract": "We investigate the class of FHP theories, i.e. theories of structures in which all definable families of sets satisfy the Fractional Helly Property (and its variants) from combinatorics. FHP theories generalize NIP and form a new subclass of low NTP$_2$ theories. We give many new examples (including ultraproducts of finite fields and of the $p$-adics) and establish some results about forking and $f$-generics for amenable groups definable in FHP theories. We make several conjectures about finitary combinatorial properties of forking in NTP$_2$ theories and establish some partial results, as well as investigate related two-cardinal type counting functions addressing a question of Adler.",
+ "problems": [
+  {
+   "id": "2605.18123-01",
+   "label": "conj: Dickson",
+   "attribution": null,
+   "statement": "Dickson's conjecture (1904). Let $k \\ge 1$ and let $f_i(x) = a_i x + b_i$ for $i < k$, with $a_i, b_i$ non-negative integers and $a_i \\ge 1$. Assume there is no integer $n \\ge 2$ (equivalently, no prime $p$) that divides $\\prod_{i<k} f_i(s)$ for every non-negative integer $s$, i.e. the tuple has no fixed prime divisor. Then there are infinitely many natural numbers $m$ such that $f_i(m)$ is prime for every $i < k$.\n\nNote on the source: the paper writes \"integer $n \\ge 1$\". Read literally this makes the hypothesis impossible, since $n = 1$ divides everything, and the statement would be vacuous. The intended and standard reading is $n \\ge 2$ (no prime $p$ divides the product for all $s$), and that is the reading used here.",
+   "source_tex": "(Dickson, 1904 \\cite{dickson1904new})\\label{conj: Dickson}\n\tLet $k \\in \\mathbb{N}_{\\geq 1}$ and $\\bar{f} = (f_i : i < k)$ where $f_i(x) = a_i x + b_i$ with $a_i, b_i$ non-negative integers and $a_i \\geq 1$ for all $i<k$. Assume that there does not exist any integer $n \\geq 1$ simultaneously dividing all of the products $\\prod_{i < k} f_i(s)$ for every non-negative integer $s$. Then there exist infinitely many natural numbers $m$ such that $f_i(m)$ is prime for all $i<k$.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2605.18123-02",
+   "label": "conj: FHP in ultra p-adics",
+   "attribution": null,
+   "statement": "**Fractional Helly property.** Let $\\mathcal F$ be a family of subsets of a set $X$ and let $k\\ge 1$. We say $\\mathcal F$ satisfies $\\mathrm{FHP}_k$ if for every $\\alpha>0$ there is a $\\beta>0$ with the following property. For every $N$ and every sequence $F_1,\\dots,F_N\\in\\mathcal F$, if at least $\\alpha\\binom{N}{k}$ of the $k$-element index sets $I\\subseteq[N]$ satisfy $\\bigcap_{i\\in I}F_i\\neq\\emptyset$, then some $J\\subseteq[N]$ with $|J|\\ge\\beta N$ satisfies $\\bigcap_{i\\in J}F_i\\neq\\emptyset$. (Whether repetitions are allowed follows the paper's convention, which the excerpt does not state.) A partitioned formula $\\varphi(x,y)$ in a structure $M$ satisfies $\\mathrm{FHP}_k$ if the family $\\{\\varphi(M,b): b\\in M^{|y|}\\}$ does.\n\n**Setting.** Let $p_i$ be primes, $\\mathcal U$ a non-principal ultrafilter on $\\mathbb N$, and let $K$ be either $\\prod_i\\mathbb Q_{p_i}/\\mathcal U$ or $\\prod_i\\mathbb F_{p_i}((t))/\\mathcal U$. Take $M=(K,\\mathrm{RV},\\mathrm{rv})$, the valued field in the RV-sort language $L$. Its residue field is pseudo-finite, it has burden $1$, and $\\varphi$ ranges over all partitioned $L$-formulas. The paper proves (Cor. \"FHP in ultraprod Qp\") that every $\\varphi(x,y)\\in L$ with $|x|\\le d$ satisfies $\\mathrm{FHP}_{2^d}$.\n\n**Conjecture.** In this structure $M$, every partitioned formula $\\varphi(x,y)\\in L$ with $|x|\\le d$ satisfies $\\mathrm{FHP}_{d+1}$.\n\nAmbiguities: the excerpt does not fix the exact language (it may be multi-sorted, with $x$ possibly ranging over the field sort or over other sorts), nor the multiset/set convention in the definition of FHP.",
+   "source_tex": "\\label{conj: FHP in ultra p-adics}\n\tThe bound $2^d$ in Corollary \\ref{cor: FHP in ultraprod Qp} can be improved to $d+1$.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2605.18123-03",
+   "label": "conj: NTP2 implies ULCFS",
+   "attribution": null,
+   "statement": "Setting: $T$ is a complete first-order theory with monster model $\\mathbb{M}$; $\\varphi(x,y)$ is a partitioned formula. $\\varphi$ has TP$_2$ if there are an array $(a_{i,j})_{i,j<\\omega}$ and $k<\\omega$ such that each row $\\{\\varphi(x,a_{i,j}):j<\\omega\\}$ is $k$-inconsistent, and every vertical path $\\{\\varphi(x,a_{i,f(i)}):i<\\omega\\}$ is consistent; $\\varphi$ is NTP$_2$ otherwise, and $T$ is NTP$_2$ if every formula is. $\\varphi$ is *resilient* if there are no indiscernible sequence $(b_i)_{i\\in\\mathbb{Z}}$ with $\\{\\varphi(x,b_i)\\}$ consistent and $(b_i)_{i\\neq 0}$-indiscernible sequence $(b'_i)_{i<\\omega}$ with $b'_0=b_0$ and $\\{\\varphi(x,b'_i)\\}$ $k$-inconsistent for some $k$. For a finite set of formulas $\\Delta$, $n,k<\\omega$ and $C$, a formula $\\varphi(x,b)$ is $(\\Delta,n,k)$-dividing over $C$ if (roughly) there is a sequence starting with $b$ that is $\\Delta$-indiscernible over $C$ of length $n{+}1$ (or appropriate length) with the corresponding $\\varphi$-instances $k$-inconsistent; a $\\varphi$-type $p\\in S_\\varphi(A)$ is $(\\varphi,\\Delta,n,k)$-dividing over $C$ if it contains such a formula.\n\nConjecture: (1) If $\\varphi(x,y)$ is NTP$_2$ (or at least $T$ is NTP$_2$), then $\\varphi$ satisfies ULCFS. (2) If $\\varphi(x,y)$ is resilient (or $T$ is resilient), then $\\varphi$ satisfies strong ULCFS.\n\nWARNING: the excerpt does not define ULCFS or strong ULCFS, nor the exact notion of $(\\varphi,\\Delta,n,k)$-dividing. From context, they are presumably of the form: for every $k$ there are a finite $\\Delta$ and $n$ such that for every finite $A$ and every $p\\in S_\\varphi(A)$ there is some $C\\subseteq A$ with $|C|\\le n$ over which $p$ does not $(\\varphi,\\Delta,n,k)$-divide (in the strong version, possibly \"internally\" or uniformly for all such $C$). This is an inference, and the exact definitions must be taken from the paper.",
+   "source_tex": "\\label{conj: NTP2 implies ULCFS}\n\tIf $\\varphi(x,y)$ is $\\NTP_2$ (or even $T$ is $\\NTP_2$), then $\\varphi(x,y)$ satisfies ULCFS. If $\\varphi(x,y)$ is resilient (or even $T$ is resilient), then $\\varphi(x,y)$ satisfies strong ULCFS.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2605.18123-04",
+   "label": "conj: NTP2 iff counting types",
+   "attribution": null,
+   "statement": "Setting: $T$ is a complete first-order theory with monster model $\\mathbb{M}$, and $\\varphi(x,y)$ is a partitioned formula. For $t\\in\\omega$, $\\bigwedge_t\\varphi(x;y_1,\\dots,y_t):=\\bigwedge_{i\\le t}\\varphi(x,y_i)$.\n\n$\\varphi(x,y)$ has TP$_2$ if there are $(a_{i,j})_{i,j\\in\\omega}$ and $k\\in\\omega$ such that each row $\\{\\varphi(x,a_{i,j}):j\\in\\omega\\}$ is $k$-inconsistent and for every $f:\\omega\\to\\omega$ the path $\\{\\varphi(x,a_{i,f(i)}):i\\in\\omega\\}$ is consistent. NTP$_2$ means not TP$_2$.\n\nCounting function (reconstructed from the surrounding text; the paper's exact definition is not given in the excerpt): for a finite $A\\subseteq\\mathbb{M}^{y}$, $S_{\\varphi,k}(A)$ is the set of consistent partial types $p(x)=\\{\\varphi(x,a_t):t<k\\}$ with $a_t\\in A$, i.e. $k$ positive instances of $\\varphi$. Two such types are 1-inconsistent if $p\\cup q$ is inconsistent. Then $f_\\varphi(k,l)$ is the maximum size of a family $S\\subseteq S_{\\varphi,k}(A)$ of pairwise 1-inconsistent types, taken over all $A$ with $|A|=l$. \"Polynomially bounded\" means: for each $k$ there are $C_k$ and $d$ such that $f_\\varphi(k,l)\\le C_k l^{d}$ for all $l$. The excerpt does not settle whether $d$ may depend on $k$; the proof shown gives $K(k)\\,l^{2d}$ with $d$ independent of $k$.\n\nConjecture: (1) $\\bigwedge_t\\varphi$ is NTP$_2$ for every $t$ if and only if (2) $f_{\\bigwedge_t\\varphi}(k,l)$ is polynomially bounded for every $t$. Weaker version: in every NTP$_2$ theory $T$, $f_\\varphi(k,l)$ is polynomially bounded for every formula $\\varphi(x,y)$.\n\nAmbiguity: the precise definitions of $S_{\\varphi,k}$, of 1-inconsistency and of $f'_\\varphi$ have been reconstructed from the context and are not taken verbatim from the paper.",
+   "source_tex": "\\label{conj: NTP2 iff counting types}\n\tThe following are equivalent for a partitioned formula $\\varphi(x,y)$:\n\t\\begin{enumerate}\n\t\t\\item $\\bigwedge_t \\varphi$ is $\\NTP_2$ for all $t \\in \\omega$;\n\t\t\\item $f_{\\bigwedge_t \\varphi}(k,l)$ is polynomially bounded for all $t \\in \\omega$.\n\t\\end{enumerate}\n\tOr at least: $f_{\\varphi}(k,l)$ is polynomially bounded for every formula $\\varphi(x,y)$ in an $\\NTP_2$ theory $T$.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2605.18123-05",
+   "label": null,
+   "attribution": null,
+   "statement": "Let $T$ be a complete countable first-order theory. For infinite cardinals $\\aleph_0\\le\\kappa\\le\\lambda$ and $n\\in\\omega$, let $f^n_T(\\kappa,\\lambda)$ be the supremum of $|P|$, where $P$ ranges over families of pairwise inconsistent partial $n$-types. Each type in $P$ has at most $\\kappa$ formulas, and all of them are over one fixed parameter set $A$ (in the monster model) with $|A|=\\lambda$. Let $f_T(\\kappa,\\lambda)=\\sup_n f^n_T(\\kappa,\\lambda)$.\n\nConjecture (as I read it from a draft): as a function of $(\\kappa,\\lambda)$, $f_T$ can take only finitely many \"forms\". The list of forms is a sketch, and some of its entries are already known:\n- $T$ is $\\omega$-stable iff $f_T(\\kappa,\\lambda)=\\lambda$ for all $\\lambda\\ge\\kappa\\ge\\aleph_0$.\n- If $T$ is superstable but not $\\omega$-stable, then $f_T(\\kappa,\\lambda)=\\lambda+2^{\\aleph_0}$.\n- If $T$ is stable but not superstable (\"not strong\" in the draft), then $f_T(\\kappa,\\lambda)=\\lambda^{\\aleph_0}$.\n- If $T$ is supersimple, then $f_T\\le\\lambda+2^{\\kappa+\\aleph_0}$.\n- If $T$ is not simple, then $f_T\\ge\\lambda^{\\kappa,\\mathrm{tr}}$, where $\\lambda^{\\kappa,\\mathrm{tr}}$ is the supremum of the number of branches of length $\\kappa$ in trees with $\\lambda$ nodes.\n- If $T$ has IP and is not simple, then $f_T=\\lambda^{\\kappa}$.\n- If $T$ is not simple and NIP, the draft notes speculate about the form $\\lambda^\\kappa$ versus a value tied to $\\mathrm{ded}\\,\\kappa$.\n\nAmbiguities:\n1. The source text sits inside a LaTeX \\begin{comment} environment. It is an unfinished author's note, not a formally posed conjecture.\n2. \"Only finitely many possible values\" must mean finitely many functions of $(\\kappa,\\lambda)$, determined up to cardinal arithmetic, that are realized as $T$ varies. The precise list is incomplete. For example, the simple-unstable and the NIP-unstable cases are not settled.\n3. The draft's \"not strong\" label most likely means \"not superstable\".",
+   "source_tex": "Let $T$ be countable. Then there are only finitely many possible\nvalues of $f_{T}\\left(\\kappa,\\lambda\\right)$. Specifically, the only\npossible values are:\n\n$\\omega$-stable theories $\\Leftrightarrow$ $=\\lambda$ for all $\\lambda\\geq\\kappa\\geq\\aleph_{0}$.\n\nnot $\\omega$-stable $\\Rightarrow$ $\\geq\\lambda+2^{\\aleph_{0}}$\n(just take the tree witnessing failure of $\\omega$-stability, of\nthe form $2^{<\\omega}$, it shows that $f_{T}\\left(\\aleph_{0},\\aleph_{0}\\right)\\geq2^{\\aleph_{0}}$,\nso $f_{T}\\left(\\kappa,\\lambda\\right)\\geq\\lambda+2^{\\aleph_{0}}$).\n\nsuperstable, not $\\omega$-stable $\\Rightarrow$ $f_{T}\\left(\\kappa,\\lambda\\right)=\\lambda+2^{\\aleph_{0}}$.\n\n\\textup{$\\lambda+2^{\\aleph_{0}}$ (superstable, not $\\omega$-stable)}\n\n\\textup{$\\lambda^{\\kappa}$ (IP+not simple)}\n\nnot strong $\\Rightarrow$ $\\geq\\lambda^{\\aleph_{0}}$ for any $\\lambda$\n(as we have an array of size $\\lambda\\times\\aleph_{0}=\\lambda$, over\nwhich we have $\\lambda^{\\aleph_{0}}$ types).\n\n$T$ is stable $\\Leftrightarrow$ $\\leq\\lambda^{\\aleph_{0}}$ for\nall $\\lambda\\geq\\kappa\\geq\\aleph_{0}$.\n\n$T$ is stable, not strong $\\Leftrightarrow$ $=\\lambda^{\\aleph_{0}}$.\n\nsupersimple $\\Leftrightarrow$ $\\leq\\lambda+2^{\\kappa+\\aleph_{0}}$\n\nnot supersimple $\\Rightarrow$ $\\geq\\lambda^{\\aleph_{0}}$ for all\n$\\lambda\\geq\\kappa\\geq\\aleph_{0}$.\n\nnot simple $\\Rightarrow$ $\\geq\\lambda^{\\kappa,\\tr}$.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2605.18123-07",
+   "label": "conj: numb types NIP",
+   "attribution": null,
+   "statement": "Let $T$ be a complete first-order theory in a countable language and let $\\aleph_0 \\le \\kappa \\le \\lambda$ be cardinals. Define $f_T(\\kappa,\\lambda)$ as the supremum of the cardinalities $|\\mathcal{P}|$ of families $\\mathcal{P}$ of pairwise inconsistent partial types (in finitely many variables), each of size $\\kappa$, all over a common parameter set $A$ in a model of $T$ with $|A|\\le\\lambda$ (Keisler/Adler two-cardinal counting function; $f^1_T$ is the same with types in a single variable). The tree exponent $\\lambda^{\\kappa,\\mathrm{tr}}$ is the supremum of the number of branches of length $\\kappa$ in trees with at most $\\lambda$ nodes (so that $\\kappa^{\\kappa,\\mathrm{tr}} = \\mathrm{ded}\\,\\kappa$, and $\\lambda^{\\kappa,\\mathrm{tr}} \\le \\lambda^\\kappa$; the exact convention, e.g. height $\\kappa$ and well-founded vs. arbitrary trees, is fixed in the source paper and not reproduced in the excerpt). \"Multi-order\" is a property of theories defined in the source paper (roughly: an NIP-type configuration of infinitely many independent orders, witnessing multi-$\\mathrm{TP}_1$ by formulas $(\\varphi_i(x,y_i))_{i<\\omega}$ with $|x|=1$); its precise definition is not in the excerpt.\n\nConjecture. (1) If $T$ is NIP, then $f_T(\\kappa,\\lambda) \\le (\\lambda^{\\kappa,\\mathrm{tr}})^{\\aleph_0}$. (2) If $T$ is not multi-order, then $f_T(\\kappa,\\lambda) \\le \\lambda^{\\kappa,\\mathrm{tr}}$.\n(It suffices to consider $\\lambda^\\kappa \\le 2^\\kappa$; the statement holds trivially otherwise, and holds under GCH.)",
+   "source_tex": "\\label{conj: numb types NIP}\nLet $T$ be a countable theory and $\\aleph_0 \\leq \\kappa \\leq \\lambda$.\n\\begin{enumerate}\n\t\\item  If $T$ is NIP, then $f_{T}(\\kappa, \\lambda) \\leq \\left( \\lambda^{\\kappa, \\tr} \\right)^{\\aleph_0}$.\n\t\\item If $T$ is not multi-order, then $f_{T}(\\kappa, \\lambda) \\leq  \\lambda^{\\kappa, \\tr}$.\n\\end{enumerate}\n\t(Without loss of generality we may restrict to the case $\\lambda^{\\kappa} \\leq 2^{\\kappa}$ --- as for $\\lambda^{\\kappa} > 2^{\\kappa}$ this holds trivially by Proposition \\ref{prop:tree exponent lemma}.)",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Logic & Model Theory"
+}

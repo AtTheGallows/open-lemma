@@ -1,0 +1,27 @@
+{
+ "arxiv": "2611.03763",
+ "version": "v2",
+ "title": "Circular flows and bisections of random regular graphs",
+ "authors": [
+  "Amir Jafari"
+ ],
+ "date": "2026-11-02",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "For every fixed odd $d\\ge5$, we prove that the circular flow number of a uniformly random simple $d$-regular graph is asymptotically almost surely less than $2+4/(d-1)-\\varepsilon_d$ for an explicit constant $\\varepsilon_d>0$. At degree five the upper bound is $3-1/24006$. At degree seven it is $21/8$, answering a question of Li and Li. For every fixed $p\\ge1$, we also obtain a strongly connected Jaeger orientation at degree $4p+1$, with outdegrees in $\\{p,3p+1\\}$. At large degrees we count dense bisections together with sets that violate their cut inequalities. This gives flow intervals of length $O(d^{-2})$ above the maximum-bisection lower bound of Li and Li. The finite-degree estimates, together with the large-degree transfer, also prove the conjecture of Greenhill, Isaev and Lewis that the threshold for orientations with outdegrees in $\\{p,d-p\\}$ exceeds the corresponding bisection threshold by at most one.",
+ "problems": [
+  {
+   "id": "2611.03763-01",
+   "label": "conj:flow-limit",
+   "attribution": null,
+   "statement": "Let $G$ be a finite graph. A nowhere-zero circular $r$-flow ($r\\ge 2$ real) is an orientation $D$ of $G$ together with $f:E(G)\\to\\mathbb R$ satisfying Kirchhoff's conservation law at every vertex (the sum of $f$ over out-edges equals the sum over in-edges) and $1\\le |f(e)|\\le r-1$ for every edge $e$. (Equivalently, one may require $1\\le f(e)\\le r-1$ after reversing edges.) The circular flow number is $\\phi(G)=\\inf\\{r: G \\text{ has a nowhere-zero circular } r\\text{-flow}\\}$; this infimum is attained and is rational when it is finite, and $\\phi(G)=\\infty$ iff $G$ has a bridge. For integers $d\\ge3$ and $n>d$ with $nd$ even, let $G_{n,d}$ be a uniformly random simple $d$-regular graph on $n$ labelled vertices.\nConjecture: for every fixed $d\\ge3$ there is a finite constant $f_d$ such that $\\phi(G_{n,d})\\to f_d$ in probability, i.e. for every $\\varepsilon>0$, $\\Pr(|\\phi(G_{n,d})-f_d|>\\varepsilon)\\to0$ as $n\\to\\infty$ (over $n$ with $nd$ even).\nKnown: for even $d$, $f_d=2$ (Eulerian orientation); for $d=3$, $f_3=4$ (Hamiltonicity plus non-bipartiteness a.a.s.). So the open content is odd $d\\ge5$. For $d=5$ the paper shows $14/5\\le\\phi(G_{n,5})<3-1/24006$ a.a.s.; for odd $d\\ge5$ it shows $\\phi<2+4/(d-1)-\\varepsilon_d$ a.a.s., and at large $d$ the a.a.s. value lies in an interval of length $O(d^{-2})$ above a maximum-bisection lower bound.",
+   "source_tex": "\\label{conj:flow-limit}\nFor every fixed integer $d\\ge3$ there exists a finite constant $f_d$ such that, for every $\\varepsilon>0$,\n\\[\n \\Pr\\bigl(\\lvert\\phi(G_{n,d})-f_d\\rvert>\\varepsilon\\bigr)\n \\longrightarrow 0\n \\qquad(n\\longrightarrow\\infty),\n\\]\nwhere $n>d$ and $nd$ is even.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Random & Probabilistic"
+}

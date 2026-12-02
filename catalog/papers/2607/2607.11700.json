@@ -1,0 +1,51 @@
+{
+ "arxiv": "2607.11700",
+ "version": "v1",
+ "title": "From roots to paths: graphs simultaneously irregular with respect to rooted and ordinary paths",
+ "authors": [
+  "Tatiana Dovzhenok"
+ ],
+ "date": "2026-07-13",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "Let $P_n$ denote a path on $n$ vertices. A simple finite graph $G$ is called $P_n$-irregular if any two distinct vertices of $G$ belong to a different number of subgraphs of $G$ isomorphic to $P_n$. Alternatively, for a fixed vertex $r$ of $P_n$ (the root), $G$ is called $(P_n)_r$-irregular if any two distinct vertices of $G$ act as the root $r$ in a different number of subgraphs of $G$ isomorphic to $P_n$. This paper proves that for each integer $k \\geq 4$, there exists an infinite family of graphs that are simultaneously $P_n$-irregular and $(P_n)_r$-irregular for every integer $n$ satisfying $4 \\leq n \\leq k$ and every root $r$ of $P_n$. For the path $P_3$, we observe that no nontrivial $(P_3)_r$-irregular graphs exist if $r$ is the central vertex. In contrast, if $r$ is an end-vertex of $P_3$, an infinite collection of graphs is constructed that are both $P_3$-irregular and $(P_3)_r$-irregular. In particular, these results confirm the Strong Conjecture about $F$-irregular graphs for the case where $F$ is a path $P_n$.",
+ "problems": [
+  {
+   "id": "2607.11700-01",
+   "label": "con1",
+   "attribution": "1987",
+   "statement": "All graphs are finite, simple and undirected. For graphs $F$ and $G$ and a vertex $v\\in V(G)$, the $F$-degree $F\\text{-}\\deg_G(v)$ is the number of subgraphs of $G$ (not necessarily induced) isomorphic to $F$ that contain $v$. A graph $G$ is $F$-irregular if $F\\text{-}\\deg_G(u)\\neq F\\text{-}\\deg_G(v)$ for all distinct $u,v\\in V(G)$. $G$ is nontrivial if $|V(G)|\\ge 2$.\n\nConjecture (Chartrand, Holbert, Oellermann, Swart, 1987): For every connected graph $F$ with $|V(F)|\\ge 3$, there exists a nontrivial $F$-irregular graph $G$.\n\n(The source does not say whether $G$ must be connected; the original conjecture does not require it. The related \"Strong Conjecture\" (Dovzhenok–Filuta–Chuhai, 2024) asks for infinitely many such $G$.) Known cases: stars, complete graphs, paths, 2-connected $F$ with $\\delta(F)=2$, and all $F$ of diameter 2.",
+   "source_tex": "\\label{con1}\n\tFor every connected graph $F$ of order at least $3$, there exists a nontrivial $F$-irregular graph.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2607.11700-02",
+   "label": "con2",
+   "attribution": null,
+   "statement": "All graphs are finite and simple. For graphs $F$ and $G$ and a vertex $v\\in V(G)$, the $F$-degree $F\\text{-}\\deg_G(v)$ is the number of subgraphs $H\\subseteq G$ (not necessarily induced; a subgraph is a pair $(V(H),E(H))$ with $V(H)\\subseteq V(G)$, $E(H)\\subseteq E(G)$) such that $H\\cong F$ and $v\\in V(H)$. A graph $G$ is $F$-irregular if $F\\text{-}\\deg_G(u)\\neq F\\text{-}\\deg_G(v)$ for all distinct $u,v\\in V(G)$.\n\n**Conjecture (Strong Conjecture, Dovzhenok–Filuta–Chuhai 2024).** For every connected graph $F$ with $|V(F)|\\ge 3$, there are infinitely many pairwise non-isomorphic $F$-irregular graphs.\n\nNotes and ambiguities: (i) The source does not say whether the $F$-irregular graphs $G$ must be connected. The original 1987 conjecture of Chartrand–Holbert–Oellermann–Swart asks only for one *nontrivial* $F$-irregular graph, i.e. one of order at least 2. The most natural reading of the strong version is \"infinitely many non-isomorphic graphs $G$\", with no connectivity requirement. A connected reading would be stronger. (ii) Known cases: stars and complete graphs (1987), $2$-connected $F$ with $\\delta(F)=2$ (2024), all $F$ of diameter 2, and all paths $P_n$ with $n\\ge 3$ (proved in this paper). The general conjecture remains open.",
+   "source_tex": "\\label{con2}\n\tFor each connected graph~$F$ of order $|F| \\geq 3$, there exist infinitely many $F$-irregular graphs.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2607.11700-03",
+   "label": "con3",
+   "attribution": null,
+   "statement": "All graphs are finite and simple. Let $F$ be a connected graph and $r\\in V(F)$ a fixed vertex (the root). For a graph $G$ and a vertex $v\\in V(G)$, the rooted $F$-degree $(F)_r\\text{-}\\deg_G(v)$ is the number of subgraphs $H\\subseteq G$ (not necessarily induced) such that $H\\cong F$ via some isomorphism $\\varphi:F\\to H$ with $\\varphi(r)=v$; that is, the number of copies of $F$ in $G$ in which $v$ can play the role of $r$. (Copies are counted as subgraphs, not as labelled embeddings; this is the natural reading of the source, which talks about \"subgraphs isomorphic to $F$\".) $G$ is called $(F)_r$-irregular if $(F)_r\\text{-}\\deg_G(u)\\neq (F)_r\\text{-}\\deg_G(v)$ for all distinct $u,v\\in V(G)$. A graph is nontrivial if it has at least 2 vertices.\n\nConjecture (Strong Conjecture for $(F)_r$-irregular graphs). For every connected graph $F$ with $|V(F)|\\ge 3$ and every $r\\in V(F)$, except when $F=K_{1,n-1}$ ($n\\ge 3$) and $r$ is its center, there are infinitely many (pairwise non-isomorphic) $(F)_r$-irregular graphs.\n\nNotes and ambiguities: (i) The source does not say whether $G$ must be connected. In the related literature on $F$-irregular graphs (Chartrand–Holbert–Oellermann–Swart 1987) $G$ is usually taken to be connected; allowing disconnected $G$ makes little difference, since at most one vertex can have rooted degree $0$. (ii) If $F$ is vertex-transitive (for example $K_n$ or $C_n$), the rooted $F$-degree equals the ordinary $F$-degree, i.e. the number of copies of $F$ containing $v$. So the conjecture contains the original Strong Conjecture on $F$-irregular graphs for every vertex-transitive $F$. (iii) The paper proves the conjecture for $F=P_n$ ($n\\ge 3$, every root), and it follows from earlier work for cycles $C_n$.",
+   "source_tex": "\\label{con3}\n\tFor every connected graph $F$ of order $|F| \\ge 3$ and each root $r$ of $F$, unless $F= K_{1,n-1}$ and $r$ is the center of $K_{1,n-1}$, there exist infinitely many $(F)_r$-irregular graphs.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Graph Theory"
+}

@@ -1,0 +1,63 @@
+{
+ "arxiv": "2604.25051",
+ "version": "v10",
+ "title": "Families of Eliahou semigroups linked to Farey intervals",
+ "authors": [
+  "Axel Bacher"
+ ],
+ "date": "2026-04-27",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "We describe new classes of numerical semigroups with a Farey interval as a crucial parameter. We compute their Eliahou number and show many cases in which it is negative, encompassing families described by Delgado, Eliahou and Fromentin, and Bras-Amorós. We show that all these semigroups satisfy Wilf's conjecture. This work is based on an experimental search that found all Eliahou-negative semigroups with conductor up to 200 (and conjecturally up to 400) thanks to a new way of representing the semigroup and pruning off unwanted branches. This proves that Wilf's conjecture holds for conductor up to 200.",
+ "problems": [
+  {
+   "id": "2604.25051-01",
+   "label": "conj1",
+   "attribution": null,
+   "statement": "Let $S\\subseteq\\mathbb N$ be a numerical semigroup with multiplicity $m$ and conductor $c$ (so $c-1\\notin S$ and $[c,\\infty)\\subseteq S$). Write $c = qm-\\rho$ with $q=\\lceil c/m\\rceil$, $0\\le\\rho<m$. Let $L=S\\cap[0,c)$ (left elements, $k=|L|$, $0$ included), $P$ the set of minimal generators, $\\ell=|P\\cap L|$ (left generators, including $m$), $r=|P\\cap[c,c+m)|$ (right generators), and $D_q=(S\\cap[c,c+m))\\setminus P$. The Eliahou number is $E(S)=\\ell k - q|D_q| + \\rho = \\ell k - q(m-r)+\\rho$.\n\nNotation $\\langle m,\\Gamma\\rangle_c$: the semigroup $(\\langle m,\\Gamma\\rangle\\cap[0,c))\\cup[c,\\infty)$, where $\\Gamma=\\{\\gamma_1<\\dots<\\gamma_{\\ell-1}\\}$ are the left generators other than $m$ (so $m<\\gamma_1$, $\\gamma_{\\ell-1}<c$, and $c-1\\notin\\langle m,\\Gamma\\rangle$).\n\nConjecture. Let $S=\\langle m,\\Gamma\\rangle_c$ and $S'=\\langle m,\\Gamma,\\gamma_\\ell,\\dots,\\gamma_{\\ell'-1}\\rangle_c$ with $\\ell'>\\ell$, $\\gamma_{\\ell-1}<\\gamma_\\ell<\\dots<\\gamma_{\\ell'-1}<c$, where the same conductor $c$ is kept (so $c-1\\notin S'$) and the $\\gamma_i$ are minimal generators of $S'$. If $\\gamma_\\ell\\ge c+m-2\\gamma_1$ and $E(S)\\ge0$, then $E(S')\\ge0$.\n\n(Remark: the notation $k,\\ell,r$ and the Eliahou-number formula are reconstructed from the surrounding text and the standard definition (Eliahou 2018); the paper's exact conventions, e.g. whether $\\ell$ counts $m$, are not displayed in the excerpt. The paper notes that $E'\\ge E$ fails in general, e.g. $\\langle23,39,40,42\\rangle_{77}$ with $E=15$ and adding $54$ gives $E'=14$.)",
+   "source_tex": "\\label{conj1}\nIf~$\\gamma_{\\ell}\\ge c + m - 2\\gamma_1$ and~$E\\ge0$, then~$E'\\ge0$.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2604.25051-02",
+   "label": "conj2",
+   "attribution": null,
+   "statement": "Let $S\\subseteq\\mathbb N$ be a numerical semigroup (a submonoid of $(\\mathbb N,+)$ with finite complement) with multiplicity $m=\\min(S\\setminus\\{0\\})$ and conductor $c$ (the least integer with $c+\\mathbb N\\subseteq S$). Write $q=\\lceil c/m\\rceil$ and $\\rho=qm-c$. Define:\n- $k=|S\\cap[0,c)|$, the number of \"left elements\" (including $0$);\n- $\\ell=|P\\cap[0,c)|$, the number of minimal generators (primitives) of $S$ smaller than $c$, including $m$. In the paper's notation $S=\\langle m,\\gamma_1,\\dots,\\gamma_{\\ell-1}\\rangle_c$, where $m<\\gamma_1<\\dots<\\gamma_{\\ell-1}<c$ are the left generators and the subscript $c$ means that $[c,\\infty)$ is adjoined;\n- $r=|P\\cap[c,c+m)|$, the number of minimal generators in $[c,c+m)$ (\"right generators\"). Equivalently $m-r=|D|$, where $D=\\{x\\in[c,c+m): x\\text{ is decomposable}\\}$.\n\nThe Eliahou number is $E(S)=\\ell k-q|D|+\\rho=\\ell k-c+qr$.\n\nConjecture (Bacher, Conj. 2): if $r<\\ell$, then $E(S)\\ge 0$.\n\nCaveat: the excerpt does not restate the definitions of $k,\\ell,r$. They are inferred from the update rules (adding a left generator gives $k\\to k+1$, $\\ell\\to\\ell+1$, $r\\to r-1$) and from Lemma \"if $(k+1)(\\ell+1)\\ge c$ then $E'\\ge0$\", which match $E=\\ell k-c+qr$ with $\\ell$ counting $m$. It is also assumed that $c$ is the true conductor of $S$, not an arbitrary upper bound.",
+   "source_tex": "\\label{conj2}\nIf~$r < \\ell$, then~$E\\ge0$.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2604.25051-03",
+   "label": "conj3",
+   "attribution": null,
+   "statement": "Let $S\\subseteq\\mathbb N$ be a numerical semigroup with multiplicity $m=\\min(S\\setminus\\{0\\})$ and conductor $c$ (least integer with $[c,\\infty)\\subseteq S$). In the paper's notation $S=\\langle m,\\Gamma\\rangle_c$ means the smallest semigroup containing $m$, the set $\\Gamma$ and every integer $\\ge c$; the left generators (primitive elements $<c$) are $m<\\gamma_1<\\gamma_2<\\dots<\\gamma_{\\ell-1}$, so $\\gamma_1$ is the smallest minimal generator larger than $m$, and $\\ell$ is the number of left primitive elements, including $m$. Let $L=S\\cap[0,c)$ be the left elements, with $k=|L|$. Write $c=qm-\\rho$ with $0\\le\\rho<m$. Let $D_q$ be the set of decomposable elements of $S$ (sums of two nonzero elements) in $[c,c+m)$. The Eliahou number is\n$$E(S)=\\ell\\,k-q\\,|D_q|+\\rho.$$\nEquivalently, if $r$ is the number of primitive elements in $[c,c+m)$, then $|D_q|=m-r$.\n\n**Conjecture.** If $\\gamma_1\\le m+6$, then $E(S)\\ge 0$.\n\n(If $S$ has no left generator besides $m$, then $\\gamma_1$ is undefined; those cases are trivial. This statement uses the standard Eliahou definition. The excerpt does not restate the paper's exact formula, so its conventions for $k$, $\\ell$ and $r$ have to be checked against the paper.)",
+   "source_tex": "\\label{conj3}\nIf~$\\gamma_1\\le m + 6$, then~$E\\ge0$.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2604.25051-04",
+   "label": "conj4",
+   "attribution": null,
+   "statement": "Let $S\\subseteq\\mathbb N$ be a numerical semigroup (contains 0, closed under addition, finite complement). Let $m=\\min(S\\setminus\\{0\\})$ be its multiplicity and $c$ its conductor (least integer with $[c,\\infty)\\subseteq S$). Write $q=\\lceil c/m\\rceil$ and $\\rho=qm-c\\in[0,m)$. Let $L=S\\cap[0,c)$ be the set of left elements, with $k=|L|$. Let $P$ be the set of minimal generators (primitives) of $S$. Let $\\ell=|P\\cap L|$ be the number of left primitives (including $m$), and write them $m=\\gamma_0<\\gamma_1<\\dots<\\gamma_{\\ell-1}$, so that $S=\\langle m,\\gamma_1,\\dots,\\gamma_{\\ell-1}\\rangle\\cup[c,\\infty)$ (in the paper's notation, $S=\\langle m,\\Gamma\\rangle_c$). Let $r=|P\\cap[c,c+m)|$ be the number of right primitives (all elements of $P$ that are $\\ge c$ lie in $[c,c+m)$). Let $D_q=(S\\setminus P)\\cap[c,c+m)$ be the decomposable elements in $[c,c+m)$, so $|D_q|=m-r$. The Eliahou number is\n$$E(S)=\\ell\\,k-q\\,|D_q|+\\rho = \\ell k - q(m-r)+\\rho .$$\nConjecture: if $c\\le 4m-\\binom{\\ell}{3}$, then $E(S)\\ge 0$.\n\nNote: the excerpt does not define $k,\\ell,r,E$ explicitly. The definitions above are reconstructed from Eliahou's standard definition $E=|P\\cap L|\\,|L|-q|D_q|+\\rho$ and from how the paper's procedures and lemmas use these symbols (for example, the pruning lemma \"$(k+1)(\\ell+1)\\ge c\\Rightarrow E'\\ge0$\"). They should be checked against the paper's definitions.",
+   "source_tex": "\\label{conj4}\nIf~$c \\le 4m - \\binom{\\ell}{3}$, then~$E\\ge0$.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Additive Combinatorics"
+}

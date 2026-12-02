@@ -1,0 +1,41 @@
+{
+ "arxiv": "2607.02270",
+ "version": "v1",
+ "title": "Towards the Overfull Conjecture II",
+ "authors": [
+  "Guantao Chen",
+  "Jessica McDonald",
+  "Songling Shan"
+ ],
+ "date": "2026-07-02",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "Let $G$ be a simple graph with maximum degree $Δ(G)$. A subgraph $H\\subseteq G$ is $Δ(G)$-overfull if $|E(H)|>Δ(G)\\left\\lfloor |V(H)|/2\\right\\rfloor$. In any edge coloring of $G$, each color class restricted to $H$ is a matching of size at most $\\left\\lfloor |V(H)|/2\\right\\rfloor$. Thus, if $G$ contains a $Δ(G)$-overfull subgraph, then $G$ cannot be edge-colored with only $Δ(G)$ colors. By Vizing's Theorem, $χ'(G)\\le Δ(G)+1$, and hence $G$ is class $2$. In 1986, Chetwynd and Hilton conjectured that whenever $Δ(G)>|V(G)|/3$, the converse also holds: every class $2$ graph $G$ contains a $Δ(G)$-overfull subgraph. This statement, commonly known as the Overfull Conjecture, is one of the most influential conjectures in graph edge coloring. It would imply a polynomial-time algorithm for determining the chromatic index of graphs $G$ with $Δ(G)>|V(G)|/3$, and would also imply several other longstanding conjectures in the area, including the Just-overfull Conjecture and the Vertex-splitting Conjecture. In previous work, the third author verified the conjecture for large graphs $G$ with maximum degree at least $13|V(G)|/14$. In this paper, we confirm the conjecture for robust expanders satisfying certain density constraints. As a consequence, for every $0<\\varepsilon<1$, the conjecture holds for all sufficiently large graphs $G$ with maximum degree at least $(1+\\varepsilon)|V(G)|/2$.",
+ "problems": [
+  {
+   "id": "2607.02270-01",
+   "label": "overfull-con",
+   "attribution": "Overfull Conjecture",
+   "statement": "Let $G$ be a finite simple graph (no loops, no multiple edges; not necessarily connected) with maximum degree $\\Delta(G)$. An edge $k$-coloring is a map $\\varphi: E(G)\\to\\{1,\\dots,k\\}$ such that adjacent edges get different colors; the chromatic index $\\chi'(G)$ is the least such $k$. By Vizing's theorem, $\\chi'(G)\\in\\{\\Delta(G),\\Delta(G)+1\\}$. A subgraph $H\\subseteq G$ is called $\\Delta(G)$-overfull if $|E(H)|>\\Delta(G)\\lfloor |V(H)|/2\\rfloor$. Here $\\Delta(G)$ is the maximum degree of $G$, not of $H$. Such an $H$ necessarily has odd order. It can be taken to be induced without loss of generality.\n\n**Conjecture (Chetwynd–Hilton, 1986).** If $\\Delta(G)>\\tfrac13|V(G)|$, then $\\chi'(G)=\\Delta(G)$ if and only if $G$ contains no $\\Delta(G)$-overfull subgraph.\n\n(The direction \"overfull subgraph $\\Rightarrow$ class 2\" is trivial. The content is: every class-2 graph with $\\Delta(G)>|V(G)|/3$ contains a $\\Delta(G)$-overfull subgraph. The bound is sharp because of $P^*$, the Petersen graph minus one vertex.)",
+   "source_tex": "\\label{overfull-con}\n\t \tLet $G$ be a graph with $\\Delta(G)>\\frac{1}{3}|V(G)|$. Then\n\t \t$\\chi'(G)=\\Delta(G)$ if and only if $G$ contains no $\\Delta(G)$-overfull\n\t \tsubgraph.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2607.02270-02",
+   "label": "con:1-factorization",
+   "attribution": "1-Factorization Conjecture",
+   "statement": "Let $G$ be a finite simple graph (no loops, no multiple edges; not necessarily connected) on $n=|V(G)|$ vertices, with $n$ even. Suppose $G$ is $k$-regular for some integer $k \\ge 2\\lceil n/4\\rceil - 1$. Then $G$ is 1-factorable, i.e. $E(G)$ can be partitioned into $k$ perfect matchings; equivalently, the chromatic index satisfies $\\chi'(G)=\\Delta(G)=k$. (The bound is sharp: for smaller $k$ there are disconnected $k$-regular examples, e.g. two disjoint odd cliques, that are not 1-factorable. The conjecture is known for all sufficiently large $n$ (Csaba–Kühn–Lo–Osthus–Treglown, 2016); what remains open is the full statement for every even $n$, in particular for small and moderate $n$ below the threshold of that proof.)",
+   "source_tex": "\\label{con:1-factorization}\n\t \tLet $G$ be a graph of even order. If $G$ is $k$-regular for some\n\t \t$k\\ge 2\\lceil |V(G)|/4\\rceil-1$, then $G$ is 1-factorable; equivalently,\n\t \t$\\chi'(G)=\\Delta(G)$.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Graph Colouring"
+}

@@ -1,0 +1,27 @@
+{
+ "arxiv": "2609.33703",
+ "version": "v1",
+ "title": "Cyclotomic factors and irreducibility of the denominators of $q$-deformed rational numbers",
+ "authors": [
+  "Kengo Miyamoto"
+ ],
+ "date": "2026-09-27",
+ "category": "math.NT",
+ "area": "Number Theory",
+ "abstract": "For $d\\ge2$ the $q$-deformed modular group specialized at a primitive $d$-th root of unity is the triangle group of type $(2,3,d)$. Using this we determine the fractions $r/s$ for which the $d$-th cyclotomic polynomial divides the denominator $S_{r/s}(q)$ of the $q$-deformed rational number $[r/s]_q$. They form the orbit of $\\infty$ under the normal closure of the translation $z\\mapsto z+d$ in $\\mathrm{PSL}(2,\\mathbb{Z})$. This proves a conjecture of Byakuno, Ren and Yanagawa, and shows that the congruences $s\\equiv0$ and $r\\equiv\\pm1$ modulo $d$ characterize the divisibility exactly for $d\\le5$. For $a\\in\\{2,3,4,6\\}$ and $n>5a^2$ prime to $a$ we show that $S_{a/n}(q)$ is irreducible up to cyclotomic factors. Together with a computer check for small primes, this confirms a conjecture of Kogiso, Ren, Wakui, Yanagawa and the author for every prime $p$ and every $r$ prime to $p$ with $r\\equiv\\pm a$ or $ar\\equiv\\pm1\\pmod p$.",
+ "problems": [
+  {
+   "id": "2609.33703-02",
+   "label": "conj:KMRWY",
+   "attribution": null,
+   "statement": "**Racionales q-deformados (Morier-Genoud–Ovsienko).** Para un entero $c$ sea $[c]_q=\\frac{1-q^c}{1-q}$ (así $[c]_q=1+q+\\dots+q^{c-1}$ si $c\\ge1$). Sea $x=r/s>1$ una fracción irreducible con $s>0$ y desarrollo en fracción continua de Hirzebruch–Jung $r/s=[\\![c_1,\\dots,c_k]\\!]=c_1-\\cfrac{1}{c_2-\\cfrac{1}{\\ddots-\\cfrac1{c_k}}}$, con $c_i\\ge2$ para $i\\ge2$. Se define\n$$M_q(c_1,\\dots,c_k)=\\prod_{i=1}^{k}\\begin{pmatrix}[c_i]_q & -q^{c_i-1}\\\\ 1&0\\end{pmatrix},$$\ny $[r/s]_q=\\mathcal R_{r/s}(q)/\\mathcal S_{r/s}(q)$, donde $(\\mathcal R_{r/s},\\mathcal S_{r/s})^{\\mathsf T}$ es la primera columna de $M_q(c_1,\\dots,c_k)$. Así, $\\mathcal R_{r/s},\\mathcal S_{r/s}\\in\\mathbb Z[q]$ son coprimos, tienen coeficientes no negativos y cumplen $\\mathcal R_{r/s}(1)=r$, $\\mathcal S_{r/s}(1)=s$. Se tiene $[x+1]_q=q[x]_q+1$, de modo que $\\mathcal S_{x+1}=\\mathcal S_x$; por tanto $\\mathcal S_{r/s}$ solo depende de $r \\bmod s$, y para un $r$ arbitrario coprimo con $s$ (incluido $r\\le 0$ o $r<s$) se define como $\\mathcal S_{r'/s}$ con $r'\\equiv r\\pmod s$, $r'>s$ (convención estándar; salvo potencias de $q$, que no afectan a la irreducibilidad salvo un posible factor $q$, que no aparece ya que $\\mathcal S(0)\\neq0$).\n\n**Conjetura (Kogiso–Miyamoto–Ren–Wakui–Yanagawa 2025, Conj. 7.9).** Sea $p$ un primo y $a$ un entero primo con $p$. Entonces $\\mathcal S_{a/p}(q)$ es irreducible sobre $\\mathbb Q$.\n\n(Comprobada para $p\\le739$ en KMRWY25. El artículo actual la demuestra para todo $p$ y todo $r$ con $r\\equiv\\pm a$ o $ar\\equiv\\pm1\\pmod p$ para $a\\in\\{2,3,4,6\\}$; el caso general sigue abierto. Nota: la definición exacta de la normalización viene del artículo de origen y no se da en el fragmento; la arriba indicada es la estándar.)",
+   "source_tex": "{KMRWY25}}]\\label{conj:KMRWY}\nLet $p$ be a prime and let $a$ be an integer prime to $p$.\nThen $\\Sq_{a/p}(q)$ is irreducible over $\\Q$.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Arithmetic Geometry"
+}

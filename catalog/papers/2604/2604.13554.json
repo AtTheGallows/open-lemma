@@ -1,0 +1,39 @@
+{
+ "arxiv": "2604.13554",
+ "version": "v1",
+ "title": "Quantum Query Complexity of the Hyperoctahedral Group",
+ "authors": [
+  "Ji Ho Bae"
+ ],
+ "date": "2026-04-15",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "We determine the quantum query complexity of oracle identification on the hyperoctahedral group $B_N = \\{\\pm 1\\}^N \\rtimes S_N$ with respect to the natural representation: $Q_{LV}(B_N) = 2(N-1)$ for all $N \\ge 2$. This is twice the symmetric-group value $Q_{LV}(S_N) = N-1$; the doubling arises from an $\\varepsilon$-parity obstruction that restricts the bottleneck representation $\\operatorname{sgn}(σ)$ to even tensor powers. The proof combines a reduction to $S_N$ Kronecker products via Rademacher moment polynomials with the bipartition distance formula $d_T(((N),\\varnothing),(α,β)) = 2(N-α_1)-|β|$ in the tensor product graph. A closed-form generating function yields the first-appearance multiplicity $(2N-3)!!$. We also show $Q_{\\mathrm{decomp}}(\\varphi) \\le 2\\,Q_{\\mathrm{signed}}(\\varphi)$, with equality on $B_2$, and conjecture a link between the adversary bound and the graph eccentricity.",
+ "problems": [
+  {
+   "id": "2604.13554-01",
+   "label": "conj:bridge-detail",
+   "attribution": null,
+   "statement": "Let $B_N=\\{\\pm1\\}^N\\rtimes S_N$ with irreducible representations $V_{(\\alpha,\\beta)}$ indexed by bipartitions $(\\alpha,\\beta)$, $|\\alpha|+|\\beta|=N$. Let $V=V_{((N-1),(1))}$ be the natural $N$-dimensional signed-permutation representation, and for $g\\in B_N$ let $U_g$ be the action of $g$ on $V$. Let $I(V)$ be the set of irreps occurring in $V$, and let $T(B_N,V)$ be the tensor product graph on $\\widehat{B_N}$ where $\\pi\\sim\\rho$ iff $\\rho$ occurs in $\\pi\\otimes V$. The paper proves that $\\mathrm{ecc}_{T(B_N,V)}(I(V)) = 2N-3$ (the farthest irrep being $\\operatorname{sgn}(\\sigma)=V_{((1^N),\\varnothing)}$) and that the Las Vegas query complexity of oracle identification is $Q_{LV}(B_N)=2(N-1)$.\nDefine the oracle difference matrix $\\Delta_V$ as the block matrix with $(g,h)$-block $I-U_g^\\dagger U_h$, and $\\widetilde\\Delta_V=\\Delta_V/|B_N|$.\n\nConjecture (part (iv)): a \"filtered $\\gamma_2$ adversary quantity\" $\\gamma_{\\mathrm{adv}}$ associated (in the framework of Lee–Mittal–Reichardt–Špalek–Szegedy) with the filter $\\widetilde\\Delta_V$ for oracle identification on $B_N$, normalised so that $Q_{LV}(B_N)\\ge \\gamma_{\\mathrm{adv}}+1$, satisfies $\\gamma_{\\mathrm{adv}}=\\gamma_{\\mathrm{graph}}=2N-3$ for all $N\\ge2$.\n\nAMBIGUITY: the paper explicitly does not define $\\gamma_{\\mathrm{adv}}$ (\"we leave the precise semidefinite-program formulation to future work\"), so the objective, constraints and normalisation of the SDP are unspecified. Parts (i)–(iii) are stated as proven in the paper.",
+   "source_tex": "\\label{conj:bridge-detail}\nLet $V=V_{((N-1),(1))}$ be the natural representation of\\/ $B_N$.\nThen:\n\\begin{enumerate}\n\\item[\\textup{(i)}] \\textbf{\\textup{[Proven]}}\n  The cumulative spectral reach satisfies\n  \\[\n    R_{\\le t}(V)\n    = \\bigl\\{(\\alpha,\\beta)\\vdash N :\n       d_{T(B_N,V)}\\bigl((\\alpha,\\beta),\\,I(V)\\bigr)\\le t-1\\bigr\\}.\n  \\]\n\\item[\\textup{(ii)}] \\textbf{\\textup{[Proven]}}\n  The tensor product graph $T(B_N,V)$ is bipartite with respect to\n  $\\varepsilon$-parity: irreps split into $\\varepsilon$-even\n  \\textup{(}$|\\beta|$ even\\textup{)} and $\\varepsilon$-odd\n  \\textup{(}$|\\beta|$ odd\\textup{)} classes, and tensoring with~$V$\n  maps each class to the other.\n\\item[\\textup{(iii)}] \\textbf{\\textup{[Proven for all $N\\ge 2$]}}\n  A bottleneck irrep is $V_{((1^N),\\varnothing)}=\\operatorname{sgn}(\\sigma)$\n  \\textup{(}unique for $N\\ge 3$; one of four co-bottlenecks for\n  $N=2$\\textup{)}, and\n  \\[\n    \\gamma_{\\mathrm{graph}} \\;:=\\;\n    \\ecc_{T(B_N,V)}\\bigl(I(V)\\bigr) \\;=\\; 2N-3.\n  \\]\n\\item[\\textup{(iv)}] \\textbf{\\textup{[Conjectured]}}\n  The adversary quantity is tight:\n  \\[\n    \\gamma_{\\mathrm{adv}}\n    \\;=\\; \\gamma_{\\mathrm{graph}}\n    \\;=\\; 2N-3,\n  \\]\n  which, combined with the proven formula\n  $Q_{LV}(B_N)=\\gamma_{\\mathrm{graph}}+1=2(N{-}1)$, gives\n  $Q_{LV}(B_N)=\\gamma_{\\mathrm{adv}}+1$.\n\\end{enumerate}",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2604.13554-02",
+   "label": "conj:bridge",
+   "attribution": null,
+   "statement": "Let $B_N=\\{\\pm1\\}^N\\rtimes S_N$ ($N\\ge2$), the group of signed permutation matrices, and let $V=V_{((N-1),(1))}$ be its natural $N$-dimensional representation. Irreducible representations of $B_N$ are indexed by bipartitions $(\\alpha,\\beta)$ with $|\\alpha|+|\\beta|=N$. An irrep is $\\varepsilon$-even or $\\varepsilon$-odd according to how the sign subgroup $\\{\\pm1\\}^N$ acts (parity of $|\\beta|$). The tensor product graph $T(B_N,V)$ has the irreps of $B_N$ as vertices, with $\\rho\\sim\\rho'$ iff $\\rho'$ occurs in $\\rho\\otimes V$. $I(V)$ is the vertex of $V$ itself, $\\mathrm{ecc}$ is the graph eccentricity, and $Q_{LV}(B_N)$ is the Las Vegas quantum query complexity of oracle identification on $B_N$ with respect to $V$. The paper proves $Q_{LV}(B_N)=2(N-1)$ and $d_T(((N),\\varnothing),(\\alpha,\\beta))=2(N-\\alpha_1)-|\\beta|$.\n\nConjecture: (i) $T(B_N,V)$ is bipartite, with every edge joining an $\\varepsilon$-even irrep to an $\\varepsilon$-odd one. (ii) The irrep $V_{((1^N),\\varnothing)}=\\mathrm{sgn}(\\sigma)$ is a bottleneck: it is unique for $N\\ge3$ and one of four co-bottlenecks for $N=2$. Moreover, $\\gamma_{\\mathrm{graph}}:=\\mathrm{ecc}_{T(B_N,V)}(I(V))=2N-3$. (iii) Assuming the \"adversary tightness conjecture\", $\\gamma_{\\mathrm{adv}}=\\gamma_{\\mathrm{graph}}=Q_{LV}(B_N)-1=2N-3$.\n\nRemarks: the paper says (i) and (ii) follow from its results, so only (iii) is open. The given text does not define $\\gamma_{\\mathrm{adv}}$ (presumably a $\\gamma_2$-norm or adversary-type quantity attached to the character) or the \"adversary tightness conjecture\". Part (iii) is therefore not precisely stated and may even be close to tautological under that assumption.",
+   "source_tex": "\\label{conj:bridge}\nLet $V=V_{((N-1),(1))}$ be the natural representation of $\\BN$.\nThen:\n\\begin{enumerate}[label=\\textup{(\\roman*)}]\n\\item The tensor product graph $T(\\BN,V)$ has a bipartite\n  $\\varepsilon$-parity structure: all edges cross between the\n  $\\varepsilon$-even and $\\varepsilon$-odd classes.\n\\item A bottleneck irreducible representation is\n  $V_{((1^N),\\varnothing)}=\\sgn(\\sigma)$\n  (unique for $N\\ge 3$; one of four co-bottlenecks for $N=2$),\n  with\n  $\\gamma_{\\mathrm{graph}}:=\\ecc_{T(\\BN,V)}(I(V))=2N-3$.\n\\item Under the adversary tightness conjecture,\n  \\[\n    \\gamma_{\\mathrm{adv}}\n    =\\gamma_{\\mathrm{graph}}\n    =\\QLV(\\BN)-1=2N-3.\n  \\]\n\\end{enumerate}",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Algebraic Combinatorics"
+}

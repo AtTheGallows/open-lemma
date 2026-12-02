@@ -1,0 +1,28 @@
+{
+ "arxiv": "2610.13798",
+ "version": "v2",
+ "title": "On the failure of additivity of inversion numbers for dijoins",
+ "authors": [
+  "Natalie Behague",
+  "Jack Cromwell"
+ ],
+ "date": "2026-10-09",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "Let $D$ be an oriented graph. For $X \\subseteq V(D)$, the inversion of $X$ in $D$ is the oriented graph that is obtained via changing the direction of all edges which have both endpoints in $X$. The inversion number of $D$, $\\operatorname{inv}(D)$, is the minimum number of inversions necessary in order to remove all cycles from $D$. A dijoin $D_1 \\to D_2$ is the oriented graph obtained by taking disjoint copies of $D_1,D_2$ and adding edges from all $v \\in V(D_1)$ to each $u \\in V(D_2)$. It was conjectured by Bang-Jensen, da Silva and Havet that $\\operatorname{inv}(D_1 \\to D_2) = \\operatorname{inv}(D_1) + \\operatorname{inv}(D_2)$ for all $D_1, D_2$. This was disproved by simultaneous constructions of various $D_1$, $D_2$ with $\\operatorname{inv}(D_1 \\to D_2) = \\operatorname{inv}(D_1)+\\operatorname{inv}(D_2)-1$. However, no known constructions achieved more than this gain of 1. Moreover, all of the constructions exploit a gap of 1 between $\\operatorname{inv}(D)$ and the minimum rank of a family of related matrices, a gap that can never be more than 1, suggesting that perhaps something close to the original conjecture might be true. We prove that in fact additivity fails badly. In particular, for all $\\varepsilon>0$ we show that there exist tournaments $D_1$, $D_2$ with arbitrarily large inversion numbers such that $\\operatorname{inv}(D_1 \\to D_2) \\leq \\left(\\frac{1}{2} +\\varepsilon\\right)(\\operatorname{inv}(D_1)+\\operatorname{inv}(D_2))$.",
+ "problems": [
+  {
+   "id": "2610.13798-02",
+   "label": "conj",
+   "attribution": null,
+   "statement": "Let $D$ be an oriented graph (a loopless digraph with no pair of opposite arcs and no parallel arcs). For $X \\subseteq V(D)$, the inversion of $X$ in $D$ is the oriented graph obtained from $D$ by reversing every arc with both endpoints in $X$. Inversions are applied one after another; after inverting $X_1,\\dots,X_k$, an arc $uv$ is reversed iff $|\\{i : u,v \\in X_i\\}|$ is odd. The inversion number $\\operatorname{inv}(D)$ is the minimum $k$ such that some sequence of $k$ inversions produces an acyclic digraph (so $\\operatorname{inv}(D)=0$ iff $D$ is acyclic). A tournament is an orientation of a complete graph. For oriented graphs $D_1, D_2$, the dijoin $D_1 \\to D_2$ is obtained from vertex-disjoint copies of $D_1$ and $D_2$ by adding every arc $v\\to u$ with $v \\in V(D_1)$ and $u \\in V(D_2)$. If $D_1, D_2$ are tournaments, then $D_1\\to D_2$ is also a tournament.\n\nConjecture (Wang, Yang and Lu): for all tournaments $D_1, D_2$,\n$$\\operatorname{inv}(D_1 \\to D_2) = \\operatorname{inv}(D_2 \\to D_1).$$\n\nEquivalent form: let $\\overline{D}$ be the converse of $D$ (every arc reversed). Then $\\operatorname{inv}(\\overline D)=\\operatorname{inv}(D)$ and $\\overline{D_2\\to D_1} = \\overline{D_1}\\to\\overline{D_2}$. So the conjecture says $\\operatorname{inv}(D_1\\to D_2)=\\operatorname{inv}(\\overline{D_1}\\to\\overline{D_2})$. It is known that $|\\operatorname{inv}(D_1\\to D_2)-\\operatorname{inv}(D_2\\to D_1)|\\le 2$.",
+   "source_tex": "{Wang}}]\\label{conj}\n    For all tournaments $D_1,D_2$ we have\n     \\begin{equation*}\n         \\inv(D_1 \\to D_2) = \\inv(D_2 \\to D_1).\n     \\end{equation*}",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Directed Graphs"
+}

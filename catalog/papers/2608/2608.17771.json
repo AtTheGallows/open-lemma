@@ -1,0 +1,75 @@
+{
+ "arxiv": "2608.17771",
+ "version": "v2",
+ "title": "A $k$-Dimensional Version of the Largest Intersection Problem",
+ "authors": [
+  "Yuxin Lin"
+ ],
+ "date": "2026-08-18",
+ "category": "math.AG",
+ "area": "Algebraic Geometry",
+ "abstract": "Suppose we have $r$ linearly independent hypersurfaces of degree $d$ in $\\mathbb{P}^m$ (or $\\mathbb{A}^m$) defined over a finite field $\\mathbb{F}_q$, whose intersection is at most $k$-dimensional. What is the largest possible number of $\\mathbb{F}_q$-rational points in the intersection? We conjecture an exact formula for this problem in both the projective and affine settings, assuming $q\\geq d+1$. The case $k=m-1$ recovers the Beelen-Datta-Ghorpade conjecture [2] and the case $k=0$ recovers the zero-dimensional conjecture in [15]. Another interesting special case of the conjecture is $k=m-r$, which corresponds to the complete intersection of $r$ degree $d$ polynomials. The case $r=1$, $k=m-1$ was proven by Serre in [16] who showed that if $F$ is a degree $d$ homogeneous polynomial, then $|V(F)(\\mathbb{F}_q)|\\leq dq^{m-1}+π_{m-2}(q)$. We prove the case $r=2$ and $k=m-2$, that is, if $F_1, F_2$ are coprime, degree $d$ homogeneous polynomials, then $|V(F_1,F_2)(\\mathbb{F}_q)|\\leq d^2q^{m-2}+π_{m-3}(q)$.",
+ "problems": [
+  {
+   "id": "2608.17771-02",
+   "label": "Conj: complete GDC",
+   "attribution": "Beelen-Datta-Ghorpade Conjecture",
+   "statement": "Let $q$ be a prime power, $m,d\\ge 1$ integers, and $S_d(m,\\mathbb F_q)$ the $\\mathbb F_q$-vector space of homogeneous polynomials of degree $d$ in $\\mathbb F_q[x_0,\\dots,x_m]$ (together with $0$), of dimension $\\binom{m+d}{d}$. For a subspace $W\\subseteq S_d(m,\\mathbb F_q)$ let $V(W)(\\mathbb F_q)$ be the set of points of $\\mathbb P^m(\\mathbb F_q)$ where every element of $W$ vanishes. For $1\\le r\\le \\binom{m+d}{d}$ define\n$$e^{\\mathbb P}_r(d,m;q):=\\max\\{|V(W)(\\mathbb F_q)| : W\\subseteq S_d(m,\\mathbb F_q),\\ \\dim W=r\\}.$$\n(Equivalently, $\\pi_m(q)-e^{\\mathbb P}_r(d,m;q)$ is the $r$-th generalized Hamming weight of the projective Reed–Muller code $\\mathrm{PRM}_q(d,m)$.)\n\nLet $\\Omega(d,m)=\\{(\\beta_1,\\dots,\\beta_{m+1})\\in\\mathbb N^{m+1}: \\sum_i\\beta_i=d\\}$, and let $w_r(d,m)=(\\beta_1,\\dots,\\beta_{m+1})$ be the $r$-th largest element of $\\Omega(d,m)$ in lexicographic order (so $w_1=(d,0,\\dots,0)$). Set $H_r(d,m;q)=\\sum_{i=1}^{m}\\beta_i q^{m-i}$ (note that $\\beta_{m+1}$ is not used). Let $\\pi_n(q)=(q^{n+1}-1)/(q-1)=|\\mathbb P^n(\\mathbb F_q)|$ for $n\\ge 0$ and $\\pi_n(q)=0$ for $n<0$. Let $l\\in\\{1,\\dots,m+1\\}$ be the smallest index with $\\beta_l\\ne 0$. Equivalently, $l$ is the unique index with $\\binom{m+d}{d}-\\binom{m+d+1-l}{d}<r\\le\\binom{m+d}{d}-\\binom{m+d-l}{d}$.\n\nConjecture (Beelen–Datta–Ghorpade): for all $m,d\\ge1$, all $1\\le r\\le\\binom{m+d}{d}$ and all prime powers $q\\ge d+1$,\n$$e^{\\mathbb P}_r(d,m;q)=H_r(d,m;q)+\\pi_{m-l-1}(q).$$\n(For $r=1$ this gives Serre's bound $dq^{m-1}+\\pi_{m-2}(q)$.) Known cases: $r\\le\\binom{m+2}{2}$; $d\\le 2$; $m\\le 2$; $l\\in\\{m,m+1\\}$; and, by Singhal et al., large $q$ relative to $m,d$ (according to the text that follows). The general case is open.",
+   "source_tex": "\\label{Conj: complete GDC}\\cite{beelen2022combinatorial} \\cite[Proposition 1.2]{lin2026largest}\\\\\nGiven $m,d\\geq 1$, $1 \\leq r \\leq \\binom{m+d}{d}$. Pick the unique $1\\leq l\\leq m+1$, for which\n$$\\tbinom{m+d}{d}-\\tbinom{m+d+1-l}{d} <r \\leq \\tbinom{m+d}{d}-\\tbinom{m+d-l}{d}.$$\nEquivalently, write $w_r(d,m)=(\\beta_1, \\dots, \\beta_{m+1})$, then $l$ is the smallest index for which $\\beta_l \\neq 0$.\n\nThen for $q\\geq d+1$ we have\n\n\n\n\\begin{equation}\\label{Equation:projective}\ne_r^\\PP(d,m;q)=H_r(d,m;q)+\\pi_{m-l-1}(q).\n\\end{equation}",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2608.17771-03",
+   "label": "conj:affine conj 1",
+   "attribution": "Affine conjecture",
+   "statement": "Let $q$ be a prime power, $d,m\\ge 1$, $0\\le k\\le m-1$, and assume $q\\ge d+1$. Let $A_{\\le d}(m,\\mathbb F_q)$ be the $\\mathbb F_q$-vector space of polynomials in $\\mathbb F_q[x_1,\\dots,x_m]$ of total degree $\\le d$ (dimension $\\binom{m+d}{d}$). For a subspace $W$, let $Z(W)\\subseteq\\mathbb A^m$ be its common zero locus; $\\dim Z(W)$ denotes the dimension of $Z(W)$ as a variety over $\\overline{\\mathbb F}_q$ (with $\\dim\\emptyset=-1$; this reading is the natural one but is not stated explicitly in the source), and $|Z(W)(\\mathbb F_q)|$ is its number of $\\mathbb F_q$-rational points. For $m-k\\le r\\le\\binom{m+d}{d}$ define\n$$e^{\\mathbb A}_r(d,m,k;q)=\\max\\{|Z(W)(\\mathbb F_q)| : W\\subseteq A_{\\le d}(m,\\mathbb F_q),\\ \\dim W=r,\\ \\dim Z(W)\\le k\\}.$$\nLet $\\mathcal B(d,m,k;q)=\\{(\\alpha_1,\\dots,\\alpha_m)\\in\\mathbb N^m : 0\\le\\alpha_i\\le d-1\\ (1\\le i\\le m-k),\\ 0\\le\\alpha_j\\le q-1\\ (m-k<j\\le m)\\}$, $\\deg(\\alpha)=\\sum\\alpha_j$, and $\\Omega'(d,m,k;q)=\\{w\\in\\mathcal B : \\deg w\\le d\\}$ (so $|\\Omega'|=\\binom{m+d}{d}-(m-k)$). For $m-k<r\\le\\binom{m+d}{d}$ let $w'_{r-(m-k)}=(\\alpha_1,\\dots,\\alpha_m)$ be the $(r-(m-k))$-th largest element of $\\Omega'$ in lexicographic order, and set\n$$f^{\\mathbb A}_r(d,m,k;q)=\\sum_{j=1}^{m-k-1}\\alpha_j d^{m-k-j}q^k+\\sum_{j=m-k}^{m}\\alpha_j q^{m-j};$$\nfor $r=m-k$ set $f^{\\mathbb A}_{m-k}(d,m,k;q)=d^{m-k}q^k$ (formally $w'_0=(d,0,\\dots,0)$).\nConjecture: for all such $d,m,k,r,q$, $e^{\\mathbb A}_r(d,m,k;q)=f^{\\mathbb A}_r(d,m,k;q)$.\n(Special cases: $k=m-1$ is the affine Beelen–Datta–Ghorpade statement, known as a theorem; $k=0$ is Lin's earlier zero-dimensional conjecture.)",
+   "source_tex": "\\label{conj:affine conj 1}\nGiven $d,m\\geq 1$, $0\\leq k\\leq m-1$, $m-k\\leq r\\leq \\binom{m+d}{d}$ and $q\\geq d+1$,\n\nwe have\n\\[\n  \\eA = \\fA.\n\\]",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2608.17771-04",
+   "label": "conj:projective-geometric",
+   "attribution": "Projective conjecture",
+   "statement": "**Setup.** Let $q$ be a prime power, and let $d,m\\ge 1$ and $0\\le k\\le m-1$ be integers, with $q\\ge d+1$. Let $S_d(m,\\mathbb F_q)$ be the $\\mathbb F_q$-vector space of homogeneous polynomials of degree $d$ in $x_0,\\dots,x_m$; it has dimension $\\binom{m+d}{d}$. For a subspace $W\\subseteq S_d(m,\\mathbb F_q)$, let $V(W)\\subseteq\\mathbb P^m$ be its common zero locus. Here $\\dim V(W)$ is the dimension of this variety over $\\overline{\\mathbb F}_q$, with $\\dim\\emptyset=-1$, and $|V(W)(\\mathbb F_q)|$ is the number of its $\\mathbb F_q$-rational points. For $m-k\\le r\\le\\binom{m+d}{d}$, define\n$$e^{\\mathbb P}_r(d,m,k;q)=\\max\\{|V(W)(\\mathbb F_q)| : W\\subseteq S_d(m,\\mathbb F_q),\\ \\dim_{\\mathbb F_q}W=r,\\ \\dim V(W)\\le k\\}.$$\n\n**Combinatorial data.** Let $\\Omega(d,m)=\\{(\\alpha_1,\\dots,\\alpha_m)\\in\\mathbb N^m : \\sum_j\\alpha_j\\le d\\}$, which has $\\binom{m+d}{d}$ elements. Let\n$$\\Omega'(d,m,k;q)=\\Big\\{\\alpha\\in\\mathbb N^m : 0\\le\\alpha_i\\le d-1\\ (1\\le i\\le m-k),\\ 0\\le\\alpha_j\\le q-1\\ (m-k<j\\le m),\\ \\textstyle\\sum_j\\alpha_j\\le d\\Big\\}.$$\nSince $q\\ge d+1$, this equals $\\Omega(d,m)$ minus the $m-k$ vectors $d e_1,\\dots,d e_{m-k}$, so it has $\\binom{m+d}{d}-(m-k)$ elements.\n\nOrder $\\Omega'$ lexicographically, with $\\alpha_1$ most significant. For $r>m-k$, let $w'_{r-(m-k)}=(\\alpha_1,\\dots,\\alpha_m)$ be the $(r-(m-k))$-th largest element of $\\Omega'$ (counting from 1). For $r=m-k$, set $w'_0=(d,0,\\dots,0)$. For $r=\\binom{m+d}{d}$, one gets $w'=(0,\\dots,0)$.\n\nDefine\n$$f^{\\mathbb A}_r(d,m,k;q)=\\sum_{j=1}^{m-k-1}\\alpha_j\\,d^{m-k-j}q^k+\\sum_{j=m-k}^{m}\\alpha_j\\,q^{m-j}.$$\nFor $r=m-k$, set $f^{\\mathbb A}_{m-k}=d^{m-k}q^k$. Let $l$ be the smallest index with $\\alpha_l\\ne0$, with $l=m+1$ if $w'=0$. Let $s=\\min(m-l-1,\\,k-1)$, and let $\\pi_s(q)=q^s+q^{s-1}+\\dots+1=|\\mathbb P^s(\\mathbb F_q)|$, with $\\pi_s(q)=0$ for $s<0$. The convention $\\pi_s=0$ for $s<0$ is implicit in the source; it is needed for $k=0$ and for $r=\\binom{m+d}{d}$.\n\n**Conjecture (projective $k$-dimensional conjecture).** For all $d,m\\ge1$, $0\\le k\\le m-1$, $m-k\\le r\\le\\binom{m+d}{d}$ and $q\\ge d+1$:\n$$e^{\\mathbb P}_r(d,m,k;q)=f^{\\mathbb A}_r(d,m,k;q)+\\pi_s(q).$$\n\n**Known special cases.**\n- $k=m-1$ is the Beelen–Datta–Ghorpade conjecture.\n- $k=0$ is Conjecture 1.6 of Lin (2026).\n- $r=1$, $k=m-1$ is Serre's bound.\n- The paper proves $r=2$, $k=m-2$.",
+   "source_tex": "\\label{conj:projective-geometric}\nGiven $d,m\\geq 1$, $0\\leq k\\leq m-1$, $m-k\\leq r\\leq \\binom{m+d}{d}$ and $q\\geq d+1$, write $w'_{r-(m-k)}(d,m,k;q)=(\\al_1, \\dots, \\al_m)$. Let $l$ be the smallest index such that $\\al_l \\neq 0$.\n\nLet $s = \\min(m-l-1,k-1)$.\nThen we have\n\\[\n\\eP = \\fA+\\pi_{s}(q).\n\\]",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2608.17771-05",
+   "label": "conj: affine conjecture 2",
+   "attribution": "Affine Algebraic Conjecture",
+   "statement": "Let $q$ be a prime power, $\\Bbbk=\\overline{\\mathbb{F}}_q$, and let $m,d,r,k$ be integers with $m\\ge 1$, $d\\ge 1$, $0\\le k\\le m-1$, $m-k\\le r\\le \\binom{m+d}{d}$ and $q\\ge d+1$. Let $R=\\Bbbk[x_1,\\dots,x_m]$ with the standard grading. Consider standard graded Artinian algebras $A=R/I$ with $I$ a homogeneous ideal that contains a regular sequence of homogeneous forms of degrees $(\\underbrace{d,\\dots,d}_{m-k},\\underbrace{q,\\dots,q}_{k})$. Write $A_{\\le d}=\\bigoplus_{i=0}^d A_i$. Conjecture:\n$$\\max\\Big\\{\\dim_\\Bbbk A \\;:\\; \\dim_\\Bbbk A_{\\le d}\\le \\tbinom{m+d}{d}-r\\Big\\} = f^{\\mathbb{A}}_r(d,m,k;q),$$\nwhere $f^{\\mathbb{A}}_r(d,m,k;q)$ is the explicit formula the paper conjectures for $e^{\\mathbb{A}}_r(d,m,k;q)$, the maximum number of $\\mathbb{F}_q$-rational points of the intersection of $r$ linearly independent polynomials of degree $\\le d$ in $\\mathbb{A}^m$ whose common zero set has dimension $\\le k$.\nWARNING: the excerpt does not define $f^{\\mathbb{A}}_r(d,m,k;q)$. (Known special cases: for $r=m-k$ it should equal $d^{m-k}q^k$; for $k=0$ and $k=m-1$ it should reduce to formulas in earlier work by Lin and by Beelen–Datta–Ghorpade.) Without that formula the statement cannot be pinned down. The paper also shows that this conjecture follows from the Eisenbud–Green–Harris (EGH) conjecture.",
+   "source_tex": "\\label{conj: affine conjecture 2}\nLet $\\kk=\\fqb$. Let $A= \\kk[x_1,\\ldots,x_m]/I$ be a standard graded Artinian algebra, where $I$ contains a regular sequence of degree $(\\underbrace{d,\\ldots,d}_{m-k\\text{ times}}, \\underbrace{q,\\ldots,q}_{k\\text{ times}})$. Write $A_{\\le d} := \\bigoplus_{i=0}^d A_i$ to be the degree $\\leq d$ graded part of~$A$. Then\n\\[\n\\max\\{ \\dim_{\\kk} A \\mid\n\\dim_{\\kk} A_{\\le d}\n\\le\n\\tbinom{m+d}{d}-r \\}\n=\\fA.\n\\]",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2608.17771-06",
+   "label": "conj:EGH",
+   "attribution": "Eisenbud-Green-Harris",
+   "statement": "Let $\\Bbbk$ be a field and $S=\\Bbbk[x_1,\\dots,x_m]$ the standard graded polynomial ring. For a homogeneous ideal $I\\subseteq S$, let $h_{S/I}(t)=\\dim_\\Bbbk (S/I)_t$ be the Hilbert function. A monomial ideal $J\\subseteq S$ is a lex ideal if, for each degree $t$, whenever a monomial $u\\in J_t$ and $v$ is a degree-$t$ monomial with $v>_{\\mathrm{lex}}u$ (lex order with $x_1>x_2>\\dots>x_m$), then $v\\in J$. A lex-plus-powers ideal with degree sequence $\\mathbf a=(a_1,\\dots,a_m)$ is an ideal of the form $L=(x_1^{a_1},\\dots,x_m^{a_m})+J$ with $J$ a lex ideal.\n\nConjecture (Eisenbud–Green–Harris, as stated in Güntürkün–Hochster's survey, Conj. 3.4): Suppose $I\\subseteq S$ is a homogeneous ideal containing a regular sequence $f_1,\\dots,f_m$ of homogeneous forms with $\\deg f_i=a_i$ and $2\\le a_1\\le\\dots\\le a_m$. Then there exists a lex-plus-powers ideal $L=(x_1^{a_1},\\dots,x_m^{a_m})+J$ such that $h_{S/I}(t)=h_{S/L}(t)$ for all $t\\ge 0$.\n\nRemarks: the field is not restricted in the quoted text (standard formulations sometimes assume $\\Bbbk$ infinite or algebraically closed / characteristic 0; the paper does not specify). The regular sequence has full length $m$ (equal to the number of variables), so $S/I$ is Artinian; this is equivalent to the more general formulation with a regular sequence of length $\\le m$ by standard reductions over infinite fields.",
+   "source_tex": "\\cite[Conjecture 3.4]{gunturkun2021survey}\\label{conj:EGH} \\\\\n\n\n\n\nSuppose $I \\subseteq S$ is a homogeneous ideal containing a regular sequence $(f_1, \\dots, f_m)$ with $\\deg(f_i)=a_i$ and $2 \\leq a_1\\leq \\dots \\leq a_m$.\nThen there exists a lex-plus-powers ideal $\nL=(x_1^{a_1},\\dots,x_m^{a_m})+J$\nsuch that\n\\[\nh_{S/I}(t)=h_{S/L}(t)\n\\qquad\\text{for all }t\\ge 0.\n\\]",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "General Algebraic Geometry"
+}

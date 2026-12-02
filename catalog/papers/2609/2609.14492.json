@@ -1,0 +1,52 @@
+{
+ "arxiv": "2609.14492",
+ "version": "v2",
+ "title": "Averaged dynamical generalizations of Chowla's conjecture",
+ "authors": [
+  "Biao Wang",
+  "Shaoyun Yi"
+ ],
+ "date": "2026-09-13",
+ "category": "math.NT",
+ "area": "Number Theory",
+ "abstract": "In 1965, Chowla conjectured that the signs of the Liouville function become asymptotically uncorrelated at any fixed collection of distinct shifts. In 2015, Matomäki, Radziwiłłand Tao proved an averaged form of Chowla's conjecture. In 2022, Lichtman proved a variant of this conjecture over primes on average. In the same year, Lichtman and Teräväinen proved the Hardy-Littlewood-Chowla conjecture on average. In this article, motivated by the recent work of Bergelson and Richter on the dynamical generalizations of the prime number theorem, we will first establish the analogous dynamical generalizations of these three results related to Chowla's conjecture. In the proofs, we follow an approach of Qi and Zheng who established a variant of Bergelson and Richter's theorem over irreducible binary cubic forms. In 2016, Tao proved that the two-point logarithmic Chowla's conjecture holds. Recently, Charamaras and Richter generalized Tao's theorem to bounded arithmetic functions and proposed a conjecture that generalizes Chowla's conjecture to bounded multi-variable arithmetic functions. Building on their work, we will also prove a dynamical generalization of Tao's theorem and some variants for the composition of the sum-of-digits function with the prime Omega function.",
+ "problems": [
+  {
+   "id": "2609.14492-01",
+   "label": "conj_functional_chowla_str",
+   "attribution": null,
+   "statement": "Let $\\Omega(n)$ denote the number of prime factors of $n\\in\\mathbb N=\\{1,2,\\dots\\}$ counted with multiplicity. Conjecture (Charamaras–Richter 2025, Conj. 1.10): for every $k\\in\\mathbb N$ and every bounded function $a\\colon\\mathbb N_0^k\\to\\mathbb C$ (fixed, independent of $N$; the source writes $\\mathbb N^k$, but $\\Omega(1)=0$, so the domain must contain $0$),\n$$\\frac1N\\sum_{n=1}^N a\\big(\\Omega(n),\\Omega(n+1),\\dots,\\Omega(n+k-1)\\big)=\\frac1{N^k}\\sum_{1\\le n_1,\\dots,n_k\\le N} a\\big(\\Omega(n_1),\\dots,\\Omega(n_k)\\big)+o(1)\\quad (N\\to\\infty).$$\nIn other words, the joint distribution of $(\\Omega(n),\\dots,\\Omega(n+k-1))$ for $n\\le N$ is asymptotically, in total variation, the product of its marginals. Taking $a(x_1,\\dots,x_k)=(-1)^{x_1+\\cdots+x_k}$ recovers Chowla's conjecture for the shifts $0,1,\\dots,k-1$. It is not stated whether the $o(1)$ is uniform in $a$ for a fixed bound $\\|a\\|_\\infty$. For fixed $k$, requiring the statement for every bounded $a$ is equivalent to the uniform version, by taking $a$ to be the sign of the difference of the two distributions.",
+   "source_tex": "{CharamarasRichter2025}}]\n\\label{conj_functional_chowla_str}\nFor any $k\\in\\N$ and any bounded $a\\colon\\N^k\\to\\C$, we have\n$$\n\\frac1N\\sum_{n=1}^N a\\big(\\Omega(n),\\Omega(n+1),\\dots,\\Omega(n+k-1)\\big)\n= \\frac{1}{N^{k}} \\sum_{1\\leq n_1,\\dots, n_k\\leq N}  a\\big(\\Omega(n_1),\\dots,\\Omega(n_k)\\big) + \\oh_{N\\to\\infty}(1).\n$$",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2609.14492-02",
+   "label": "conj_multi_poly",
+   "attribution": null,
+   "statement": "Let $\\Omega(m)$ denote the number of prime factors of a positive integer $m$ counted with multiplicity ($\\Omega(1)=0$). A topological dynamical system $(X,T)$ (compact metric space $X$, continuous $T:X\\to X$) is uniquely ergodic if it has exactly one $T$-invariant Borel probability measure $\\nu$.\n\nConjecture. Let $k\\ge 1$ and let $P\\in\\mathbb Z[Y_1,\\dots,Y_k]$ be a polynomial whose coefficients are coprime (gcd $=1$), such that there is no integer $d\\ge 2$ for which $|P(n_1,\\dots,n_k)|$ is a perfect $d$-th power for almost all $(n_1,\\dots,n_k)\\in\\mathbb N^k$ (e.g. $|P|=Q^d$ with $d\\ge2$ is excluded). Then for every uniquely ergodic system $(X,\\nu,T)$, every $x\\in X$ and every $f\\in C(X)$,\n$$\\lim_{N\\to\\infty}\\frac1{N^k}\\sum_{1\\le n_1,\\dots,n_k\\le N} f\\big(T^{\\Omega(|P(n_1,\\dots,n_k)|)}x\\big)=\\int_X f\\,d\\nu .$$\n\nAmbiguities in the source: (i) $\\Omega(0)$ is undefined, so the treatment of the tuples with $P(n_1,\\dots,n_k)=0$ is not specified. For nonzero $P$ these tuples have density zero, so they presumably do not matter. (ii) \"Almost all\" is not defined precisely; density 1 in $[1,N]^k$ is the presumable reading. (iii) It is not said whether non-constant $P$ is required; constants $\\pm1$ satisfy the hypotheses but make the statement false for nontrivial systems, so $P$ should be assumed non-constant.",
+   "source_tex": "\\label{conj_multi_poly}\nLet $k\\ge1$ be an integer.  Let $P(Y_1,\\dots,Y_k)\\in \\Z[Y_1,\\dots,Y_k]$ be a polynomial with coprime coefficients such that there is no integer $d\\ge2$ such that the values of $|P(Y_1,\\dots,Y_k)|$ at almost all positive integers are $d$th powers. For example, $|P(Y_1,\\dots,Y_k)|=Q(Y_1,\\dots,Y_k)^d$ for some $d\\ge2$ is excluded from consideration. Let $(X,\\nu, T)$ be uniquely ergodic, then\n\t\\begin{equation}\\label{conj_multi_poly_eqn}\n\t\t\\lim_{N\\to\\infty} \\frac1{N^k}\\sum_{1\\leq n_1,\\dots, n_k\\leq N} f(T^{\\Omega(|P(n_1,\\dots,n_k)|)}x) = \\int_X f\\,d\\nu\n\t\\end{equation}\nholds for any $x\\in X$ and $f\\in C(X)$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2609.14492-03",
+   "label": null,
+   "attribution": null,
+   "statement": "Let $p(n)$ denote the unrestricted partition function (the number of partitions of the positive integer $n$), and for an integer $m\\ge1$ let $\\Omega(m)$ be the number of prime factors of $m$ counted with multiplicity ($\\Omega(1)=0$). Conjecture: the parity of $\\Omega(p(n))$ is asymptotically equidistributed, i.e.\n\\[\n\\lim_{N\\to\\infty}\\frac1N\\#\\{n\\le N:\\ 2\\mid \\Omega(p(n))\\}=\\frac12\\quad\\text{and}\\quad \\lim_{N\\to\\infty}\\frac1N\\#\\{n\\le N:\\ 2\\nmid \\Omega(p(n))\\}=\\frac12 .\n\\]\nEquivalently, with $\\lambda$ the Liouville function, $\\frac1N\\sum_{n\\le N}\\lambda(p(n))\\to0$. (The two limits are equivalent; both are stated in the source. This is posed by analogy with the Parkin–Shanks conjecture on the parity of $p(n)$ itself.)",
+   "source_tex": "We have\n\\[\n\\lim_{N\\to\\infty}\\frac1N\\#\\set{n\\leq N: 2\\mid \\Omega(p(n))}=\\frac12 \\quad\\text{  and }\\quad \\lim_{N\\to\\infty}\\frac1N\\#\\set{n\\leq N: 2\\nmid \\Omega(p(n))}=\\frac12.\n\\]",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Analytic Number Theory"
+}

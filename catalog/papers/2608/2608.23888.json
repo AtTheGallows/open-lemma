@@ -1,0 +1,28 @@
+{
+ "arxiv": "2608.23888",
+ "version": "v2",
+ "title": "Resolving a conjecture on quadratic APN functions and a new quadratic $(n,n)$-function associated to crooked functions",
+ "authors": [
+  "Claude Carlet",
+  "Darrion Thornburgh"
+ ],
+ "date": "2026-08-24",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "We say an $(n,n)$-function $F \\colon \\mathbb{F}_2^n \\to \\mathbb{F}_2^n$ is a crooked function if for any nonzero $a \\in \\mathbb{F}_2^n$, the image of $D_aF(x)=F(x)+F(x+a)$ is an affine hyperplane. The only known examples of crooked functions are all quadratic almost perfect nonlinear (APN), or equivalently, for every known crooked function, $D_aF$ is affine for all $a \\in \\mathbb{F}_2^n$. The ortho-derivative $π_F \\colon\\mathbb{F}_2^n \\to \\mathbb{F}_2^n$ of a crooked function $F$ is the function such that $π_F(0)=0$, and for any nonzero $a$, the set $\\{0,π_F(a)\\}^\\perp$ is the underlying vector space of $\\mathrm{Im}(D_aF)$. We prove that for $n \\geq 4$ and a crooked function $F$, if $k$ is a non-negative integer such that $F$ has $2^k-1$ quadratic component functions, $π_F$ has at least $2^n-2^{n-k}$ component functions of algebraic degree $n-2$. In particular, we resolve Gorodilova's conjecture that every component function of $π_F$ has algebraic degree $n-2$ when $F$ is quadratic APN. As a second main result, for $n \\geq 4$, we associate to a crooked function $F$ a quadratic function $\\varepsilon_F \\colon \\mathbb{F}_2^n \\to \\mathbb{F}_2^n$ that satisfies a strong geometric-combinatorial condition regarding the sums of $F$ over $2$-dimensional linear subspaces. As a corollary to both of our main results, we prove that for any even $n \\geq 4$, any quadratic APN $(n,n)$-function has at least $n$ semi-bent components. Furthermore, we obtain a congruence result on a problem on $m$-sequences introduced by Johansen, Helleseth, and Kholosha, and we determine the exact algebraic degrees of some Boolean functions associated to the bent and near-bent components of particular classes of plateaued vectorial functions.",
+ "problems": [
+  {
+   "id": "2608.23888-02",
+   "label": "conj:mseq-general",
+   "attribution": null,
+   "statement": "Let $n\\ge 1$ and let $\\mathrm{Tr}:\\mathbb{F}_{2^n}\\to\\mathbb{F}_2$ be the absolute trace, $\\mathrm{Tr}(x)=\\sum_{j=0}^{n-1}x^{2^j}$. For a positive integer $i$, define\n$$G^{(i)}_n=\\sum_{x\\in\\mathbb{F}_{2^n}^{*}}(-1)^{\\mathrm{Tr}\\left(x^{2^i+1}+x^{-1}\\right)}\\in\\mathbb{Z}.$$\nConjecture (Johansen, Helleseth, Kholosha, 2009): for all positive integers $n$ and $i$, $G^{(i)}_n=G^{(\\gcd(i,n))}_n$. In particular, if $\\gcd(i,n)=1$ then $G^{(i)}_n=G^{(1)}_n=\\sum_{x\\in\\mathbb{F}_{2^n}^*}(-1)^{\\mathrm{Tr}(x^3+x^{-1})}$.\nKnown partial results: it holds for $n$ odd and $i=2$ (JHK); for $i=3$ and $n\\not\\equiv 0\\pmod 3$ (Liu–Harrison–Luo); and the present paper proves $G^{(i)}_n\\equiv G^{(1)}_n\\pmod{16}$ for $n\\ge4$ and $\\gcd(i,n)=1$. Note: the value only depends on $i \\bmod n$ (since $x^{2^n}=x$), so for each $n$ only finitely many $i$ need checking; the text does not specify whether the original 2009 conjecture covered only $\\gcd(i,n)=1$ or general $\\gcd$, as restated here it is the general form.",
+   "source_tex": "\\label{conj:mseq-general}\n    For any positive integer $i$,\n    $G^{(i)}_n = G^{(\\gcd(i,n))}_n$,\n    i.e. $G^{(i)}_n$ only depends on $\\gcd(i,n)$.\n    In particular, when $\\gcd(i,n)=1$ then\n    \\[\n    G^{(i)}_n = \\sum_{x \\in \\F_{2^n}^\\ast}(-1)^{\\Tr(x^3 + x^{-1})}.\n    \\]",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Designs & Codes"
+}

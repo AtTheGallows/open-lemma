@@ -1,0 +1,30 @@
+{
+ "arxiv": "2610.14829",
+ "version": "v1",
+ "title": "New bounds for off-diagonal hypergraph Ramsey numbers",
+ "authors": [
+  "David Conlon",
+  "Xiaoyu He",
+  "Jiaxi Nie",
+  "Logan Post"
+ ],
+ "date": "2026-10-10",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "We study a conjecture of Conlon, Fox, Gunby, He, Mubayi, Suk, Verstraëte, and Yu, which characterizes the $3$-graphs $H$ for which the off-diagonal Ramsey number $r(H,n)$ is polynomial. We prove the conjecture for $3$-graphs with at most five tight components. Additionally, we show that the full conjecture is equivalent to its specialization to linear $3$-graphs. We prove quasipolynomial upper bounds for a class of `forward-doubleable' $3$-graphs, which includes the Fano plane. Finally, we give an exponential lower bound for `non-forward-laminar' $3$-graphs and use this to completely classify the Ramsey growth of a natural family of 3-graphs called chains.",
+ "problems": [
+  {
+   "id": "2610.14829-01",
+   "label": "conj:iteratedtripartite",
+   "attribution": null,
+   "statement": "All hypergraphs are finite, simple 3-uniform hypergraphs (3-graphs): a vertex set together with a set of 3-element subsets of it, called edges. For a fixed 3-graph $H$ and an integer $n\\ge 1$, the off-diagonal Ramsey number $r(H,n)$ is the least $N$ such that every 3-graph on $N$ vertices contains either a copy of $H$ (as a not necessarily induced subgraph) or an independent set of size $n$, i.e. $n$ vertices spanning no edge.\n\n**Iterated tripartite 3-graphs.** A 3-graph $G$ is an *iterated blow-up of an edge* if it is built recursively as follows. Take a complete tripartite 3-graph with nonempty parts $V_1,V_2,V_3$, meaning all triples with exactly one vertex in each part. Then, inside one or more of the parts $V_i$, place a 3-graph on $V_i$ that is itself an iterated blow-up of an edge. A 3-graph $H$ is *iterated tripartite* (IT) if it is a subgraph of some iterated blow-up of an edge. The following recursive characterization is equivalent (this is our reading of the paper's informal definition): $H$ is IT if and only if either $H$ has no edges, or $V(H)$ can be partitioned into three nonempty parts $V_1,V_2,V_3$ such that every edge of $H$ either meets all three parts or lies entirely inside one part, and each induced sub-3-graph $H[V_i]$ is IT. In particular, no edge may have exactly two vertices in one part.\n\n**Conjecture** (Conlon–Fox–Gunby–He–Mubayi–Suk–Verstraëte–Yu, 2025; first asked by Conlon in 2015). For every 3-graph $H$ the following are equivalent:\n(a) there is a constant $c=c(H)$ such that $r(H,n)\\le n^{c}$ for all $n$;\n(b) $H$ is iterated tripartite.\n\nThe direction (b)⇒(a) is a classical result of Erdős–Hajnal. The open content is (a)⇒(b): every 3-graph that is not iterated tripartite has superpolynomial $r(H,n)$. Known cases include $H$ with at most five tight components (proved in this paper). The paper also shows the conjecture is equivalent to its restriction to linear 3-graphs.",
+   "source_tex": "{CFGHMSVY}}]\\label{conj:iteratedtripartite}\nFor a 3-graph $H$, there exists a constant $c$ depending only on $H$ such that $r(H, n) \\leq n^c$ for all $n$ if and only if $H$ is a subgraph of an iterated blow-up of an edge.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Ramsey Theory"
+}

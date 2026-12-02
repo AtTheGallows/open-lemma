@@ -1,0 +1,54 @@
+{
+ "arxiv": "2609.13483",
+ "version": "v1",
+ "title": "On Donkin's Tilting Module Conjecture IV: New Frontiers",
+ "authors": [
+  "Christopher P. Bendel",
+  "Daniel K. Nakano",
+  "Cornelius Pillen",
+  "Paul Sobaje"
+ ],
+ "date": "2026-09-11",
+ "category": "math.RT",
+ "area": "Algebra",
+ "abstract": "Let $G$ be a simple, simply connected algebraic group scheme defined over $\\mathbb{F}_{p}$, and let $G_{r}$ be the $r$th Frobenius kernel. Donkin's famous Tilting Module Conjecture purports that a given indecomposable injective $G_{r}$-module can be realized as the restriction of a specific tilting module. The conjecture was first stated in 1990 and withstood proof for nearly 30 years. The authors discovered a counterexample in 2019. This paper provides some indication about the rich mathematics surrounding the Tilting Module Conjecture that also discusses an older conjecture by Humphreys and Verma. New versions of the Tilting Module Conjectures are formulated given multiple families of new counterexamples. Finally, through a new calculation, the authors present further evidence that the Tilting Module Conjecture should hold for reductive algebraic groups with an underlying root system of Type $\\mathrm{A}_{n}$ for all fields of characteristic $p > 0$.",
+ "problems": [
+  {
+   "id": "2609.13483-02",
+   "label": null,
+   "attribution": null,
+   "statement": "Let $p$ be a prime, $k$ an algebraically closed field of characteristic $p$, and $G$ a simple, simply connected algebraic group scheme defined and split over $\\mathbb{F}_p$ (base-changed to $k$), with maximal torus $T$, weight lattice $X(T)$ and dominant weights $X(T)_+$. For $r\\ge 1$ let $F^r$ be the $r$-th Frobenius morphism and $G_r=\\ker F^r$ the $r$-th Frobenius kernel, a finite (infinitesimal) group scheme. Let $X_r=\\{\\lambda\\in X(T)_+ : 0\\le\\langle\\lambda,\\alpha^\\vee\\rangle<p^r \\text{ for all simple roots }\\alpha\\}$ be the $p^r$-restricted weights. For $\\lambda\\in X_r$, the simple $G$-module $L(\\lambda)$ stays simple on restriction to $G_r$ (Curtis/Steinberg), and these exhaust the simple $G_r$-modules; let $Q_r(\\lambda)$ be the injective hull (= projective cover) of $L(\\lambda)|_{G_r}$ in the category of $G_r$-modules.\n\n**Conjecture (Humphreys–Verma, 1973).** For every $p$, every such $G$, every $r\\ge1$ and every $\\lambda\\in X_r$, there exists a finite-dimensional rational $G$-module $M(\\lambda)$ with $M(\\lambda)|_{G_r}\\cong Q_r(\\lambda)$.\n\n(Known context: true for $p\\ge 2h-2$, $h$ the Coxeter number (Jantzen, Ballard); it is implied by Donkin's Tilting Module Conjecture $T((p^r-1)\\rho+w_0\\lambda)|_{G_r}\\cong Q_r((p^r-1)\\rho+\\lambda)$... which is false in general (counterexample BNPS 2019, $G_2$, $p=2$); HVC verified for all rank 2 root systems by Donkin–Geranios. It is equivalent to require $M(\\lambda)$ to be $G$-structure on $Q_r(\\lambda)$ extending the $G_r$-structure; no further ambiguity.)",
+   "source_tex": "Let $G$ be a simple simply connected algebraic group scheme defined over ${\\mathbb F}_{p}$.  For each $\\la \\in X_r$, there exists a finite-dimensional $G$-module $M(\\lambda)$ such that $M(\\lambda)|_{G_{r}}\\cong Q_{r}(\\lambda)$.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2609.13483-03",
+   "label": null,
+   "attribution": null,
+   "statement": "Let $G$ be a simple, simply connected algebraic group scheme defined over $\\mathbb{F}_p$ (split, over an algebraically closed field $k$ of characteristic $p$), with root system $\\Phi$, maximal torus $T$, dominant weights $X^+$, Weyl vector $\\rho$ and longest Weyl group element $w_0$. For $r\\ge 1$ let $G_r$ be the $r$-th Frobenius kernel, $X_r=\\{\\lambda\\in X^+ : \\langle\\lambda,\\alpha^\\vee\\rangle < p^r \\text{ for all simple } \\alpha\\}$ the $p^r$-restricted weights, $Q_r(\\lambda)$ the injective hull (= projective cover) of the simple $G_r$-module $L(\\lambda)$, and $T(\\mu)$ the indecomposable tilting $G$-module of highest weight $\\mu$.\n\nDonkin's Tilting Module Conjecture (TMC) for $(G,p)$: for all $r\\ge1$ and all $\\lambda\\in X_r$,\n$$T\\big(2(p^r-1)\\rho + w_0\\lambda\\big)\\big|_{G_r} \\cong Q_r(\\lambda).$$\n(It is known that it suffices to treat $r=1$ for all $\\lambda\\in X_1$.) Say \"TMC holds for all $p$\" for $\\Phi$ if the TMC holds for the group of type $\\Phi$ at every prime $p$.\n\nConjecture (Bendel–Nakano–Pillen–Sobaje): The TMC holds for all primes $p$ if and only if $\\Phi = \\mathrm{A}_n$ (some $n\\ge1$) or $\\Phi=\\mathrm{B}_2$.\n\nRemarks: per the paper, TMC is known for $\\mathrm{B}_2$ at all $p$, and counterexamples are known (at small $p$) for the other types (e.g. $\\mathrm{G}_2$, $p=2$, $\\lambda=0$, plus new families in this paper), so the open content is: the TMC holds for type $\\mathrm{A}_n$ (i.e. $SL_{n+1}$) for every $n$ and every prime $p$. It is known for $p\\ge 2h-4$ ($h$ the Coxeter number) and for various small ranks; the paper gives an equivalent formulation via Schur functors / Schur algebras $S(n,d)$. Whether every non-A, non-$\\mathrm{B}_2$ type indeed has a counterexample at some $p$ is asserted by the paper's context but not reproduced in the given text.",
+   "source_tex": "Let $G$ be a simple simply connected algebraic group scheme defined over ${\\mathbb F}_{p}$, and $\\Phi$ be its associated root system. Then\nthe Tilting Module Conjecture holds for all $p$ if and only if\n\\begin{itemize}\n\\item[(a)] $\\Phi=\\rm{A}_{n}$;\n\\item[(b)] $\\Phi=\\rm{B}_{2}$.\n\\end{itemize}",
+   "self_contained": false,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2609.13483-04",
+   "label": null,
+   "attribution": null,
+   "statement": "Let $G$ be a simple, simply connected algebraic group scheme defined over $\\mathbb{F}_p$ (base-changed to an algebraically closed field $k$ of characteristic $p>0$), with maximal torus $T$, weight lattice $X(T)$, dominant weights $X^+$, Weyl vector $\\rho$, longest Weyl group element $w_0$ and Coxeter number $h$. For $r\\ge1$ let $G_r$ be the $r$-th Frobenius kernel and $X_r=\\{\\lambda\\in X^+ : \\langle\\lambda,\\alpha^\\vee\\rangle<p^r \\ \\forall \\alpha\\in\\Delta\\}$ the $p^r$-restricted weights. For $\\lambda\\in X_r$ let $Q_r(\\lambda)$ be the injective hull (= projective cover) of the simple $G_r$-module $L(\\lambda)$, and for $\\mu\\in X^+$ let $T(\\mu)$ be the indecomposable tilting $G$-module of highest weight $\\mu$. Donkin's Tilting Module Conjecture (TMC) for $G$ states: for every $r\\ge1$ and every $\\lambda\\in X_r$, $T(2(p^r-1)\\rho+w_0\\lambda)|_{G_r}\\cong Q_r(\\lambda)$ (it suffices to check $r=1$). Conjecture: if $p\\ge h$, the TMC holds for $G$. (Known: TMC holds for $p\\ge 2h-4$; all known counterexamples have $p<h$.)",
+   "source_tex": "Let $G$ be a simple simply connected algebraic group scheme defined over ${\\mathbb F}_{p}$. Then\nthe Tilting Module Conjecture holds for $p\\geq h$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Representation Theory"
+}

@@ -1,0 +1,65 @@
+{
+ "arxiv": "2611.27781",
+ "version": null,
+ "title": "On the factorization of Dirac hypergraphs",
+ "authors": [
+  "Yangyang Cheng",
+  "Stefan Glock",
+  "Andrew Lane"
+ ],
+ "date": "2026-11-20",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "A celebrated result from the 70s due to Baranyai states that the complete $k$-uniform hypergraph on $n$ vertices decomposes into perfect matchings if $k\\mid n$. We prove a minimum degree version of this result. Note that a necessary condition for a $k$-uniform hypergraph $G$ on $n$ vertices to admit a decomposition into perfect matchings is that $G$ is vertex-regular and $k\\mid n$. We show that, if this is satisfied and, in addition, $G$ has minimum $(k-1)$-degree at least $(\\frac{1}{2}+o(1))n$, then it indeed decomposes into perfect matchings. The constant $1/2$ is optimal, as below this threshold, $G$ might not even contain a single perfect matching. This settles a conjecture of Glock, Kühn and Osthus from 2021.",
+ "problems": [
+  {
+   "id": "2611.27781-01",
+   "label": "conj:hamilton",
+   "attribution": null,
+   "statement": "A $k$-graph $G$ is a $k$-uniform hypergraph: a finite vertex set $V(G)$ and an edge set $E(G)\\subseteq\\binom{V(G)}{k}$ (simple, no repeated edges). For $S\\subseteq V(G)$, $d_G(S)$ is the number of edges containing $S$, and $\\delta_{k-1}(G)=\\min\\{d_G(S): S\\in\\binom{V(G)}{k-1}\\}$. $G$ is $r$-regular if every vertex lies in exactly $r$ edges. A (tight) cycle is a $k$-graph whose vertices admit a cyclic ordering such that its edges are exactly the sets of $k$ cyclically consecutive vertices. A Hamilton cycle of $G$ is a tight-cycle subgraph covering all of $V(G)$ (so it has $n$ edges and every vertex lies in exactly $k$ of them). A decomposition into Hamilton cycles is a partition of $E(G)$ into edge sets of Hamilton cycles.\n\nConjecture (Cheng–Glock–Lane). For every integer $k\\ge 2$ and every $\\delta>0$ there exists $n_0$ such that the following holds for all $n\\ge n_0$: if $G$ is an $r$-regular $k$-graph on $n$ vertices with $k\\mid r$ and $\\delta_{k-1}(G)\\ge(\\tfrac12+\\delta)n$, then $E(G)$ can be partitioned into $r/k$ Hamilton cycles.\n\nRemarks: no divisibility $k\\mid n$ is assumed. For $k=2$ this is the known theorem of Csaba, Kühn, Lo, Osthus and Treglown (Hamilton decomposition of regular graphs with even degree and minimum degree at least $n/2$). The reading of the quantifiers ($n_0$ depends on $k$ and $\\delta$) is the standard one and is implicit in \"n large\".",
+   "source_tex": "\\label{conj:hamilton}\n    Given $k\\ge 2$, $\\delta>0$, $n$ large, and an $n$-vertex $r$-regular $k$-graph $G$ with $\\delta_{k-1}(G) \\ge (\\frac12+\\delta)n$, where $k \\mid r$, $G$ admits a decomposition into Hamilton cycles.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2611.27781-02",
+   "label": null,
+   "attribution": "Bailey, Stevens",
+   "statement": "Let $k\\ge 2$ and $n\\ge k+2$ be integers such that $n$ divides $\\binom{n}{k}$. Let $K_n^{(k)}$ be the complete $k$-uniform hypergraph on vertex set $[n]$, whose edge set is $\\binom{[n]}{k}$. A $k$-graph $C$ on $[n]$ is a (tight) Hamilton cycle if there is a cyclic ordering $(v_1,\\dots,v_n)$ of $[n]$ such that $E(C)=\\{\\{v_i,v_{i+1},\\dots,v_{i+k-1}\\}: i\\in[n]\\}$, with indices taken mod $n$. Such a cycle has exactly $n$ edges. Conjecture (Bailey–Stevens 2010): the edge set of $K_n^{(k)}$ can be partitioned into $\\binom{n}{k}/n$ edge-disjoint tight Hamilton cycles. Note: $n\\ge k+2$ ensures that the $n$ edges of a tight cycle are distinct. The excluded case $n=k+1$ is trivially fine or degenerate. For $k=2$ this is Walecki's theorem.",
+   "source_tex": "Let $k \\ge 2$ and $n \\ge k+2$ such that $n \\mid \\binom{n}{k}$.\n    Then $K_n^{(k)}$ admits a decomposition into Hamilton cycles.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2611.27781-03",
+   "label": null,
+   "attribution": null,
+   "statement": "Let $k\\ge 2$. A $k$-graph $G$ is a $k$-uniform hypergraph (simple: a set of $k$-element subsets of $V(G)$). $G$ is \\emph{$k$-partite} with parts $V_1,\\dots,V_k$ if these partition $V(G)$ and $|e\\cap V_i|=1$ for every edge $e$ and every $i\\in[k]$. For a set $S\\subseteq V(G)$, $d_G(S)$ is the number of edges containing $S$. Define $\\delta'_{k-1}(G)=\\min d_G(S)$, where the minimum runs over all $(k-1)$-sets $S$ with $|S\\cap V_i|\\le 1$ for all $i$ (i.e. over $(k-1)$-sets that meet $k-1$ distinct parts). $G$ is \\emph{regular} if every vertex lies in the same number $r$ of edges. A $1$-factorization of $G$ is a partition of $E(G)$ into perfect matchings (sets of $n$ pairwise disjoint edges covering $V(G)$).\n\\\\[2pt]\n\\textbf{Conjecture.} For every $k\\ge 2$ and $\\delta>0$ there is $n_0$ such that for all $n\\ge n_0$: every regular $k$-partite $k$-graph $G$ with all parts of size $n$ and $\\delta'_{k-1}(G)\\ge(\\tfrac12+\\delta)n$ admits a $1$-factorization.\n\\\\[2pt]\nRemarks: for $k=2$ this is König's theorem (every regular bipartite graph is $1$-factorizable), so the content is $k\\ge 3$. \"Regular\" is understood as vertex-regular, which is necessary. The statement is asymptotic (for each fixed $\\delta$, all sufficiently large $n$).",
+   "source_tex": "Given $k\\ge 2$, $\\delta > 0$, $n$ large, and a regular $k$-partite $k$-graph $G$ with parts of size $n$, if $\\delta'_{k-1}(G) \\ge (\\frac12+\\delta)n$, then $G$ admits a $1$-factorization.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2611.27781-04",
+   "label": null,
+   "attribution": null,
+   "statement": "A $k$-graph is a $k$-uniform hypergraph $G=(V,E)$ with $E\\subseteq\\binom{V}{k}$ (simple, no repeated edges). For $S\\subseteq V$, $d_G(S)$ is the number of edges containing $S$; $\\delta_{k-1}(G)=\\min_{S\\in\\binom{V}{k-1}} d_G(S)$. $G$ is $r$-regular if every vertex lies in exactly $r$ edges. A perfect matching is a set of disjoint edges covering $V$; a $1$-factorization of $G$ is a partition of $E(G)$ into perfect matchings (so it consists of exactly $r$ perfect matchings). Two 1-factorizations are distinct as (unordered, presumably) sets of perfect matchings; the paper does not specify ordered vs. unordered, but the difference is a factor $r!$, which is $(r)^{O(r)}=e^{o(rn/k)\\cdot\\log r}$-negligible inside the $(1+o(1))^{rn/k}$ error since $r\\le\\binom{n-1}{k-1}$ and $n\\to\\infty$ (this should be checked; we flag it).\n\nConjecture (Cheng–Glock–Lane, 2026). For every $k\\ge 2$ and $\\delta>0$ the following holds. Let $n$ be sufficiently large with $k\\mid n$, and let $G$ be an $n$-vertex $r$-regular $k$-graph with $\\delta_{k-1}(G)\\ge(\\tfrac12+\\delta)n$. Then the number of distinct $1$-factorizations of $G$ equals $\\left((1+o(1))\\,\\frac{r}{e^{k}}\\right)^{rn/k}$, where $o(1)\\to 0$ as $n\\to\\infty$ (uniformly over all such $G$, with $k,\\delta$ fixed).\n\nRemarks: the upper bound $\\le((1+o(1))r/e^k)^{rn/k}$ is stated in the paper to follow from the entropy method; the open part is the matching lower bound. Existence of at least one 1-factorization under these hypotheses is the main theorem of the paper. For $k=2$ the statement is the theorem of Ferber–Jain–Sudakov (2020).",
+   "source_tex": "Given $k\\ge 2$, $\\delta>0$, $n$ large with $k \\mid n$, and an $r$-regular $k$-graph $G$ with $\\delta_{k-1}(G) \\ge (\\frac12+\\delta)n$, $G$ admits $\\left((1+o(1))\\frac{r}{e^k}\\right)^{rn/k}$ distinct $1$-factorizations.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Hypergraphs & Set Systems"
+}

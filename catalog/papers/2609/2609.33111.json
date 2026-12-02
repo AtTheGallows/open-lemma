@@ -1,0 +1,75 @@
+{
+ "arxiv": "2609.33111",
+ "version": "v1",
+ "title": "Dynamics of multiples of zeta by exponential functions",
+ "authors": [
+  "Barry Brent"
+ ],
+ "date": "2026-09-27",
+ "category": "math.NT",
+ "area": "Number Theory",
+ "abstract": "We study the family of functions $V_z:s \\mapsto ζ(s) \\exp (zs)$ with numerical experiments. For selected sequences $z_n=x_nu$ on rays, our experiments suggest that suitable fixed points of $V_{z_n}$ approach nontrivial zeros of $ζ$ in a nearly logarithmic pattern. We formulate this behavior as conjectures with explicit restrictions on the ray. We prove a conditional result identifying finite limits as zeros, and give sufficient hypotheses for the convergence of refinement diagnostics. Substantive AI assistance in the preparation of this draft is disclosed in Section 5.",
+ "problems": [
+  {
+   "id": "2609.33111-01",
+   "label": null,
+   "attribution": null,
+   "statement": "For $z\\in\\mathbb C$ let $V_z(s)=\\zeta(s)e^{zs}$ (a meromorphic function on $\\mathbb C$ with a single pole, at $s=1$), and let $\\Phi_z=\\{s\\in\\mathbb C\\setminus\\{1\\}: \\zeta(s)e^{zs}=s\\}$ be its set of fixed points. The fixed points of $\\zeta$ itself, the set $\\Phi_0$, are called \"zeta fixed points\".\n\nConjecture.\n(1) For every $z\\in\\mathbb C$, the set $\\{\\Im\\phi:\\phi\\in\\Phi_z\\}$ is nonempty and unbounded. (The source writes only \"Let $\\Phi_z$ be the set of fixed points\". The quantification \"for every $z$\" is implicit and is our reading. Note that real fixed points do exist, e.g. near the trivial zeros when $z$ is real, but these do not help, because the claim is about unboundedness of imaginary parts.)\n(2) For every nontrivial zero $\\rho$ of $\\zeta$ there is a unique $\\psi_\\rho\\in\\Phi_0$ such that $|\\psi_\\rho-\\rho|<|\\psi_1-\\rho|$ for every $\\psi_1\\in\\Phi_0$ with $\\psi_1\\neq\\psi_\\rho$. In other words, the minimum distance from $\\rho$ to the zeta fixed points is attained, and it is attained by exactly one point (no ties).\n\nAmbiguity: the source does not say whether part (1) is meant for all $z\\in\\mathbb C$ or only for the $z$ on the rays considered later (the paper says \"Conjecture 1 has no ray restriction\", which suggests all $z$).",
+   "source_tex": "\\rm\nLet $\\Phi_z$ be the set of fixed points of $V_z$.\n\\newline\n(1) The  set of imaginary parts\n$\\{\\Im \\phi: \\phi \\in \\Phi_{z} \\}$\nis unbounded\nand nonempty.\n\\newline\n(2) Given a Riemann zero\n$\\rho$, there is a unique zeta fixed point\n$\\psi_{\\rho}$ such that,\ngiven any zeta fixed point $\\psi_1\\ne\\psi_{\\rho}$,\n$|\\psi_{\\rho} - \\rho| <|\\psi_1 - \\rho|$.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2609.33111-02",
+   "label": "conj:sequences",
+   "attribution": null,
+   "statement": "For $z\\in\\mathbb C$ let $V_z(s)=\\zeta(s)e^{zs}$ and let $\\Phi_z=\\{\\phi\\in\\mathbb C\\setminus\\{1\\}: V_z(\\phi)=\\phi\\}$ be its set of fixed points. Given $|u|=1$ and a progression $X=(x_n)_{n\\ge0}=(0,d,2d,\\dots)$ with $d>0$, let $\\vec\\Phi_{X,u}$ be the set of sequences $(\\phi_n)_{n\\ge0}$ with $\\phi_n\\in\\Phi_{x_nu}$ for each $n$. A pair $(u,\\rho)$, where $\\rho$ is a nontrivial zero of $\\zeta$, is called admissible if $|u|=1$, $u\\neq-1$, ($u=1$ or $\\Im\\rho\\,\\Im u<0$), $\\Re(u\\rho)>0$ and $\\Im(u\\rho)\\neq0$.\n\nConjecture: for every admissible pair $(u,\\rho)$ and every $d>0$ there is a sequence $(\\phi_n)\\in\\vec\\Phi_{X,u}$ with $\\phi_n\\to\\rho$ that is \"nearly logarithmic\" and \"nearly uniformly distributed with respect to $\\rho$\", using the \"discrete argument convention\".\n\nAMBIGUITY: the notions \"nearly logarithmic\", \"nearly uniformly distributed\" and \"discrete argument convention\" are defined in Section 1.1 of the paper, and that section is not reproduced here, so the statement is not fully determined. Heuristically, $\\zeta(\\phi)=\\phi e^{-xu\\phi}$ near a simple zero gives $\\phi_n-\\rho\\approx(\\rho/\\zeta'(\\rho))e^{-x_nu\\rho}$, i.e. modulus $\\sim Ce^{-nd\\Re(u\\rho)}$ and argument $\\sim\\text{const}-nd\\,\\Im(u\\rho)$. If \"uniformly distributed\" refers to the arguments modulo $2\\pi$, the conclusion could fail when $d\\,\\Im(u\\rho)\\in 2\\pi\\mathbb Q$, for example when $d=2\\pi/|\\Im(u\\rho)|$.",
+   "source_tex": "\\label{conj:sequences}\\rm\nFor every admissible pair $(u,\\rho)$ and every progression\n$X=(0,d,2d,\\ldots)$, $d>0$, there is a sequence\n$\\vec\\phi\\in\\vec\\Phi_{X,u}$ converging to $\\rho$ that is nearly\nlogarithmic and nearly uniformly distributed with respect to $\\rho$,\nusing the discrete argument convention.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2609.33111-03",
+   "label": "conj:curve",
+   "attribution": null,
+   "statement": "For $z\\in\\mathbb C$ let $V_z(s)=\\zeta(s)e^{zs}$ and let $\\Phi_z=\\{s\\in\\mathbb C\\setminus\\{1\\}: V_z(s)=s\\}$ be its set of fixed points. For a nontrivial zero $\\rho$ of $\\zeta$, let $\\psi_\\rho$ be the fixed point of $\\zeta$ itself ($z=0$) that is strictly closest to $\\rho$. The paper's Conjecture 1(2) asserts that such a point exists and is unique; this statement assumes it. A pair $(u,\\rho)$ is called admissible if $|u|=1$, $u\\neq-1$, ($u=1$ or $\\Im\\rho\\,\\Im u<0$), $\\Re(u\\rho)>0$ and $\\Im(u\\rho)\\neq0$. Let $\\vec R_u=\\{tu:t\\ge0\\}$ be the closed ray in direction $u$. Let $\\mathbb C^{cut}$ be a cut plane containing all such rays; presumably $\\mathbb C\\setminus(-\\infty,0)$, but the source does not define it in this excerpt. For a sequence $X=(x_n)$ with $x_0=0$ and $x_n\\to\\infty$ (the definition of the class of admissible $X$, e.g. arithmetic progressions $(0,d,2d,\\dots)$, is not reproduced), $\\vec\\Phi_{X,u}$ is the set of sequences $(\\phi_n)$ with $\\phi_n\\in\\Phi_{x_nu}$.\n\nConjecture. For each nontrivial zero $\\rho$ there is a continuous $f^{cut}:\\mathbb C^{cut}\\to\\mathbb C$ such that, for every admissible $(u,\\rho)$, its restriction $f$ to $\\vec R_u$ satisfies:\n(1) $f$ is continuous and injective on $\\vec R_u$;\n(2) $f(z)\\in\\Phi_z$ for all $z\\in\\vec R_u$;\n(3) $f(0)=\\psi_\\rho$;\n(4) $f(tu)\\to\\rho$ as $t\\to\\infty$;\n(5) $f(\\vec R_u)$ is a \"nearly logarithmic spiral with center $\\rho$\" in the geometric sense of Section 1.1 of the paper. That definition is NOT given in the excerpt, so this item is not pinned down;\n(6) for every $X$, $\\phi_n=f(x_nu)$ gives a sequence in $\\vec\\Phi_{X,u}$ that starts at $\\psi_\\rho$ and converges to $\\rho$.\n\nAmbiguities: $\\mathbb C^{cut}$, \"nearly logarithmic spiral\", and the admissible class of $X$ are defined outside the excerpt. Also, $f^{cut}$ is only constrained on rays $\\vec R_u$ with $(u,\\rho)$ admissible, which is a sector depending on $\\rho$, yet it is required to be continuous on all of $\\mathbb C^{cut}$.",
+   "source_tex": "\\label{conj:curve}\\rm\nFor each nontrivial zero $\\rho$ there is a continuous function\n$f^{cut}:\\mathbb C^{cut}\\to\\mathbb C$ such that, for every admissible\npair $(u,\\rho)$, its restriction $f$ to $\\vec R_u$ satisfies:\n\\begin{enumerate}\n\\item $f:\\vec R_u\\to\\mathbb C$ is continuous and one-to-one;\n\\item $f(z)\\in\\Phi_z$ for every $z\\in\\vec R_u$;\n\\item $f(0)=\\psi_\\rho$;\n\\item $f(tu)\\to\\rho$ as $t\\to\\infty$;\n\\item $S_{u,\\rho}=f(\\vec R_u)$ is a nearly logarithmic spiral\nwith center $\\rho$, using the geometric definition in Section 1.1;\n\\item for every $X=(x_n)$, the values $\\phi_n=f(x_nu)$ give a\nsequence $\\vec\\phi_{u,\\rho}\\in\\vec\\Phi_{X,u}$ starting at\n$\\psi_\\rho$ and converging to $\\rho$.\n\\end{enumerate}\nThe curve and $f^{cut}$ are independent of $X$. The simultaneous\nextension $f^{cut}$ across rays is an additional conjectural assertion;\nexperiments on a single ray do not establish it.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2609.33111-04",
+   "label": "conj:inverse",
+   "attribution": null,
+   "statement": "Setting. For $z\\in\\mathbb C$ let $V_z(s)=\\zeta(s)e^{zs}$ and let $\\Phi_z=\\{s: V_z(s)=s\\}$ be its set of fixed points. A \"zeta fixed point\" is an element of $\\Phi_0$ (a fixed point of $\\zeta$). For a nontrivial zero $\\rho$ of $\\zeta$, $\\psi_\\rho$ denotes the zeta fixed point closest to $\\rho$; its existence and uniqueness are themselves conjectured (Conjecture 1(2) of the paper). Fix a unit complex number $u$ and the ray $\\vec R_u=\\{tu:t\\ge 0\\}$. Let $X=(x_n)_{n\\ge0}$, $x_n=nd$ with $d>0$. $\\vec\\Phi_{X,u}$ is the set of sequences $(\\phi_n)$ with $\\phi_n\\in\\Phi_{x_nu}$. A pair $(u,\\rho)$ is called \"admissible\" if it satisfies the paper's ray restrictions. Only part of these is visible in the excerpt: a sign condition, the requirement $\\Re(u\\rho)<0$, and an extra condition excluding \"nonrotating leading behavior\". The full definition is in Section 1 of the paper and is not reproduced here.\n\nAssumed input (Conjecture \"curve\" of the paper, itself open). For each nontrivial zero $\\rho$ and each admissible $(u,\\rho)$ there is a continuous injective $f:\\vec R_u\\to\\mathbb C$ with $f(z)\\in\\Phi_z$, $f(0)=\\psi_\\rho$ and $f(tu)\\to\\rho$ as $t\\to\\infty$. Its image $S_{u,\\rho}=f(\\vec R_u)$ is a \"nearly logarithmic spiral\" centered at $\\rho$ in the geometric sense of Section 1.1 of the paper (not reproduced). Set $\\phi_n=f(x_nu)$.\n\nConjecture. For each $X$ and $u$ there is a (many-to-one) function $G=G_{X,u}:\\mathbb C\\to\\mathbb C$, independent of $\\rho$, such that for every admissible $(u,\\rho)$:\n(1) $G(\\phi_n)=\\phi_{n-1}$ for all $n\\ge1$;\n(2) $G(\\rho)=\\rho$, the complex derivative $G'(\\rho)$ exists, and $|G'(\\rho)|>1$;\n(3) there are an open connected set $U_\\rho\\supseteq S_{u,\\rho}\\cup\\{\\rho\\}$ and a map $F_\\rho:U_\\rho\\to U_\\rho$ with $G\\circ F_\\rho=\\mathrm{id}_{U_\\rho}$, $F_\\rho(\\rho)=\\rho$, $F_\\rho(\\phi_n)=\\phi_{n+1}$ and $F_\\rho(S_{u,\\rho})\\subset S_{u,\\rho}$. The set $U_\\rho$ and the map $F_\\rho$ may depend on $X,u,\\rho$.\n\nAmbiguities. The statement does not require $G$ or $F_\\rho$ to be continuous or holomorphic beyond complex differentiability of $G$ at $\\rho$. Under this literal reading the content is nearly set-theoretic: one would only need the ratio $(\\phi_{n-1}-\\rho)/(\\phi_n-\\rho)$ to behave well, and the sequences for different $\\rho$ to be compatible. The intended reading (probably $G$ holomorphic or at least regular) is not specified. The statement also depends on undefined notions (admissibility, \"nearly logarithmic\") and on other open conjectures.",
+   "source_tex": "\\label{conj:inverse}\\rm\nFor each $X$ and $u$ there is a many-to-one function\n$G=G_{X,u}$ on $\\mathbb C$, independent of $\\rho$, with the following\nproperties for every admissible $(u,\\rho)$ and the values in\nConjecture \\ref{conj:curve}:\n\\begin{enumerate}\n\\item $G(\\phi_n)=\\phi_{n-1}$ for $n\\geq1$;\n\\item $G(\\rho)=\\rho$, the complex derivative $G'(\\rho)$ exists,\nand $|G'(\\rho)|>1$;\n\\item there is an open connected set $U_\\rho$ containing\n$S_{u,\\rho}\\cup\\{\\rho\\}$ and a map\n$F_\\rho:U_\\rho\\to U_\\rho$ such that\n\\[\n G\\circ F_\\rho=\\operatorname{id}_{U_\\rho},\\qquad\n F_\\rho(\\rho)=\\rho,\\qquad\n F_\\rho(\\phi_n)=\\phi_{n+1},\\qquad\n F_\\rho(S_{u,\\rho})\\subset S_{u,\\rho}.\n\\]\n\\end{enumerate}\nThus $F_\\rho$ is injective and\n$F_\\rho\\circ G=\\operatorname{id}$ on $F_\\rho(U_\\rho)$ only.\nThe domain and map may depend on $X,u,\\rho$.\nExistence of this inverse map on a neighborhood of the whole spiral\nis part of the conjecture.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2609.33111-05",
+   "label": null,
+   "attribution": null,
+   "statement": "Setting (only partially recoverable from the excerpt). For $z\\in\\mathbb C$ let $V_z(s)=\\zeta(s)e^{zs}$. Fix a direction $u\\in\\mathbb C$, $|u|=1$, and an arithmetic progression $X=(x_n)_{n\\ge0}\\subset\\mathbb R$ with common difference $d>0$. Set $z_n=x_n u$. The paper considers sequences $\\vec\\phi=(\\phi_n)\\in\\vec\\Phi_{X,u}$, where $\\phi_n=f(x_nu)$ is a suitably chosen fixed point of $V_{z_n}$ lying on a curve $S_{u,\\rho}$ (Conjecture 3). Conjecture 3 says such sequences start at a zeta fixed point $\\psi_\\rho$ and converge to a nontrivial zero $\\rho$ of $\\zeta$. Conjecture 4 (the \"inverse\" conjecture) posits a holomorphic function $G=G_{X,u}$, an analogue of $\\zeta$, defined near each admissible $\\rho$ and satisfying $G(\\phi_{n})=\\phi_{n-1}$. Its local inverse $F_\\rho$ then satisfies $F_\\rho^{\\circ n}(\\psi_\\rho)=\\phi_n\\to\\rho$. The excerpt does not give the precise definitions of $G$, of 'admissible $\\rho$', or of the restrictions on $u$.\n\nConjecture (as stated). Suppose $X'$ is a refinement of $X$: $X$ and $X'$ are arithmetic progressions with common differences $d$ and $d'$, and $d=Kd'$ for some $K\\in\\mathbb N$. Then\n$$G_{X,u}(s)=G_{X',u}^{\\circ K}(s)$$\non the common domain where the finite compositions are defined, in particular near each admissible $\\rho$. Here $f^{\\circ K}$ denotes $K$-fold iteration.\n\nAmbiguity: $G_{X,u}$ is not defined explicitly. Its existence and uniqueness are themselves conjectural (Conjecture 4), and the paper says the zeta-analogue $G$ is 'unknown'. The statement also implicitly needs $X'\\supseteq X$ (aligned progressions), which is not stated.",
+   "source_tex": "\\rm\nHere, it will be\nconvenient to indicate the\ndependence of $G$ upon\n$X$ and $u$\nby writing $G = G_{X, u}$.\nSuppose that\n$X'$ is a refinement of\n$X$ in the sense that\nthe common difference\nbetween consecutive elements of  $X$\nand between  consecutive elements of\n$X'$ are  $d, d'$ respectively\nand  $d=Kd'$ for some\nnatural number $K$. Then\n$G_{X,u}(s)=G_{X',u}^{\\circ K}(s)$ on their common domain of\nfinite, defined compositions (in particular, near each admissible\n$\\rho$).",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Analytic Number Theory"
+}

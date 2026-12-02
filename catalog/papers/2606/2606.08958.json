@@ -1,0 +1,39 @@
+{
+ "arxiv": "2606.08958",
+ "version": "v1",
+ "title": "A spectral correlation inequality for increasing Boolean functions",
+ "authors": [
+  "Fan Chang"
+ ],
+ "date": "2026-06-08",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "Talagrand's correlation inequality provides a quantitative strengthening of the Harris--Kleitman inequality for increasing Boolean functions. Motivated by a Fourier-analytic conjecture of Friedgut, Kahn, Kalai, and Keller, we prove that $$ \\mathrm{Cov}(f,g)\\ge 2\\sum_{S\\neq\\emptyset}|S|\\hat f(S)^2\\hat g(S)^2 $$ holds for all increasing Boolean functions $f,g:\\{0,1\\}^n\\to\\{0,1\\}$. The proof combines the reverse Bonami--Beckner inequality with Young's convolution inequality. We also establish a sharp pointwise inequality: for every $n\\ge1$, every $0\\leρ\\le1$, and every $f,g:\\{0,1\\}^n\\to[0,1]$, the optimal constant $c_{ρ,n}$ for which $$ \\left\\langle f,T_ρg \\right\\rangle\\ge c_{ρ,n}\\|f*g\\|_2^2 $$ holds for all such $f,g$ is $1$ for $0\\leρ\\le1/2$, $(2(1-ρ))^n$ for $1/2<ρ<1$, and $0$ for $ρ=1$. Integrating this pointwise inequality yields, for $n\\ge1$, the slightly improved bound $$ \\mathrm{Cov}(f,g)\\ge 4\\cdot\\frac{n+1}{2n}\\sum_{S\\neq\\emptyset}|S|\\hat f(S)^2\\hat g(S)^2. $$",
+ "problems": [
+  {
+   "id": "2606.08958-02",
+   "label": "conj:semigroup-convolution",
+   "attribution": null,
+   "statement": "Notation. For $m\\ge 0$ equip $\\{0,1\\}^m$ with the uniform probability measure; $\\langle u,v\\rangle=\\mathbb E_x[u(x)v(x)]$, $\\|u\\|_2^2=\\mathbb E_x[u(x)^2]$. For $0\\le\\rho\\le1$ the noise operator is $T_\\rho u(x)=\\mathbb E[u(y)]$, where independently for each coordinate $y_j=x_j$ with probability $\\rho$ and otherwise $y_j$ is uniform in $\\{0,1\\}$. Equivalently, in the Walsh basis $\\chi_S(x)=(-1)^{\\sum_{j\\in S}x_j}$, $T_\\rho u=\\sum_S\\rho^{|S|}\\hat u(S)\\chi_S$. The normalized convolution on $\\mathbb F_2^m$ is $(u*v)(z)=\\mathbb E_x[u(x)v(x\\oplus z)]$, so $\\widehat{u*v}(S)=\\hat u(S)\\hat v(S)$. A function $f:\\{0,1\\}^n\\to\\{0,1\\}$ is increasing if $x\\le y$ coordinatewise implies $f(x)\\le f(y)$. For $i\\in[n]$ and $x\\in\\{0,1\\}^{[n]\\setminus\\{i\\}}$ define $\\partial_i h(x)=h(x^{(i\\to1)})-h(x^{(i\\to0)})$, where $x^{(i\\to b)}$ inserts $b$ in coordinate $i$. So $\\partial_i h$ is a function on the $(n-1)$-cube $\\{0,1\\}^{[n]\\setminus\\{i\\}}$, and it is $\\{0,1\\}$-valued when $h$ is increasing and Boolean.\n\nConjecture (Chang; equivalent to the spectral conjecture of Friedgut–Kahn–Kalai–Keller, $\\mathrm{Cov}(f,g)\\ge 4\\sum_{S\\ne\\emptyset}|S|\\hat f(S)^2\\hat g(S)^2$ with the paper's Fourier normalization). For every $n\\ge1$ and all increasing $f,g:\\{0,1\\}^n\\to\\{0,1\\}$,\n$$\\sum_{i=1}^n\\int_0^1\\langle\\partial_i f,T_\\rho\\partial_i g\\rangle\\,d\\rho\\;\\ge\\;\\sum_{i=1}^n\\|\\partial_i f*\\partial_i g\\|_2^2,$$\nwhere all inner products, norms and convolutions are taken on $\\{0,1\\}^{[n]\\setminus\\{i\\}}$ with the uniform measure. In Fourier form, writing $a_i=\\partial_i f$ and $b_i=\\partial_i g$, this reads $\\sum_i\\sum_{S}\\frac{\\hat a_i(S)\\hat b_i(S)}{|S|+1}\\ge\\sum_i\\sum_S\\hat a_i(S)^2\\hat b_i(S)^2$. Both sides are rational for each fixed pair.\n\n(Known in the paper: the inequality holds with the right-hand side multiplied by $1/2$, and also by $(n+1)/(2n)$. Chang–Chen proved it when $f,g$ are both submodular or both supermodular. Equality holds for $n=1$, $f=g=x_1$.)",
+   "source_tex": "\\label{conj:semigroup-convolution}\nFor any increasing Boolean functions $f,g:\\cube^n\\to\\cube$,\n\\begin{equation}\\label{eq:semigroup-convolution-conj}\n\\sum_{i=1}^n\\int_0^1\\tup{\\partial_i f,T_\\rho\\partial_i g}\\,d\\rho\n\\ge\n\\sum_{i=1}^n\\|\\partial_i f*\\partial_i g\\|_2^2,\n\\end{equation}\nwhere\n\\[\n\\partial_i h(x):=h\\left(x^{(i\\to1)}\\right)-h\\left(x^{(i\\to0)}\\right),\n\\quad x\\in\\cube^{[n]\\setminus\\{i\\}},\n\\]\nand $x^{(i\\to b)}$ denotes the vector obtained from $x\\in\\cube^{[n]\\setminus\\{i\\}}$ by inserting $b\\in\\{0,1\\}$ in the $i$-th coordinate.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2606.08958-03",
+   "label": "conj:FKKK-antipodal",
+   "attribution": "Friedgut–Kahn–Kalai–Keller",
+   "statement": "Let $\\{0,1\\}^n$ carry the uniform probability measure. A function $h:\\{0,1\\}^n\\to\\{0,1\\}$ is increasing if $x\\le y$ coordinatewise implies $h(x)\\le h(y)$. For $f,g$ define $\\mathrm{Cov}(f,g)=\\mathbb E[fg]-\\mathbb E[f]\\,\\mathbb E[g]$, and the influence of coordinate $i$ on $f$ as $\\mathrm{Inf}_i[f]=\\Pr_x[f(x)\\ne f(x\\oplus e_i)]$ (the probability that flipping coordinate $i$ changes $f$). Call $g$ antipodal if $g(x)=1-g(\\mathbf 1-x)$ for all $x\\in\\{0,1\\}^n$.\n\nConjecture (Friedgut–Kahn–Kalai–Keller, 2018; shown by them to be equivalent to Chvátal's conjecture that every decreasing family $\\mathcal F\\subseteq 2^{[n]}$ has a largest intersecting subfamily that is a star $\\{A\\in\\mathcal F: i\\in A\\}$): for every $n\\ge1$ and all increasing $f,g:\\{0,1\\}^n\\to\\{0,1\\}$ with $g$ antipodal,\n$$\\mathrm{Cov}(f,g)\\ \\ge\\ \\tfrac14\\min_{i\\in[n]}\\mathrm{Inf}_i[f].$$\n\nNote: the paper does not spell out the normalization of $\\mathrm{Inf}_i$; the probability normalization above is the standard one and makes the inequality tight, e.g. for $f=x_1x_2$, $g=x_1$ ($\\mathrm{Cov}=1/8=\\tfrac14\\cdot\\tfrac12$).",
+   "source_tex": "\\label{conj:FKKK-antipodal}\nFor every increasing $f,g:\\{0,1\\}^n\\to\\{0,1\\}$, if $g$ is antipodal, i.e., $g(x)=1-g(1-x)$ for any $x\\in\\cube^n$, then\n\\begin{equation}\\label{ineq:FKKKineq}\n\\Cov(f,g)\\ge \\frac14 \\min_{i\\in[n]} \\Inf_i[f].\n\\end{equation}",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Other Combinatorics"
+}

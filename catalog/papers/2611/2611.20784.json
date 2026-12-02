@@ -1,0 +1,39 @@
+{
+ "arxiv": "2611.20784",
+ "version": "v1",
+ "title": "On homogeneous hypertournaments",
+ "authors": [
+  "Matěj Konečný"
+ ],
+ "date": "2026-11-16",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "Sullivan recently constructed continuum many countable homogeneous $n$-hypertournaments for every $n\\ge3$ by forbidding configurations he calls pair-cancelling. We show that, for every family $\\mathcal F$ of pair-cancelling $n$-hypertournaments, the class of all linearly ordered finite $\\mathcal F$-free $n$-hypertournaments is Ramsey and has the ordering property. In particular, freely ordered $\\mathbf{H}_4$-free $3$-hypertournaments are Ramsey, answering a question of Cherlin, Hubička, Nešetřil, and the author from 2021. For every odd $n\\ge3$, we give a simple Ramsey expansion with the expansion property for even $n$-hypertournaments by naming an $(n-1)$-hypertournament and a free linear order. We also show that, for $n\\ge6$, no unbounded hereditary strong amalgamation class of finite $n$-hypertournaments has EPPA. Moreover, we prove the failure of EPPA for all Sullivan's classes with $n\\ge4$, and for the even $5$-hypertournaments. We conjecture that even hypertournaments and classes omitting a family of pair-cancelling hypertournaments, together with the homogeneous cyclic order in arity three, are the only countably infinite homogeneous $n$-hypertournaments for $n\\ge3$. We give some supporting evidence.",
+ "problems": [
+  {
+   "id": "2611.20784-01",
+   "label": "conj:all-homogeneous",
+   "attribution": null,
+   "statement": "Conventions (as in the source; some are not given in the text provided and must be taken from the paper): an $n$-hypertournament is a structure with a single $n$-ary relation $R$ on a set $V$ such that for every $n$-subset $S\\subseteq V$, exactly one orientation (equivalently, exactly one of the two classes of orderings of $S$ modulo even permutations) of $S$ is in $R$, so that $R$ is invariant under even permutations of arguments and odd permutations of arguments take $R$ to its complement. Hypertournaments are required to have $|V|\\ge n$ in the usual sense. Homogeneous means every isomorphism between finite induced substructures extends to an automorphism. \"Pair-cancelling\" (Definition in the paper, Sullivan's notion) and \"even $n$-hypertournament\" (for odd $n$: the class obtained from the generic $(n-1)$-hypertournament by a parity condition on $n$-subsets; Cherlin) are NOT defined in the provided text, so the statement is not fully self-contained.\n\nConjecture. Let $n\\ge3$ and let $\\mathbf M$ be a countably infinite homogeneous $n$-hypertournament. Then exactly one of the following holds:\n(i) $\\mathrm{Age}(\\mathbf M)=\\mathrm{Forb}(\\mathcal F)$ for a family $\\mathcal F$ of finite pair-cancelling $n$-hypertournaments;\n(ii) $n$ is odd and $\\mathrm{Age}(\\mathbf M)$ is the class of even $n$-hypertournaments;\n(iii) $n=3$ and $\\mathbf M$ is the countable homogeneous cyclic order.",
+   "source_tex": "\\label{conj:all-homogeneous}\nLet $n\\ge3$ and let $\\str{M}$ be a countably infinite homogeneous\n$n$-hypertournament. Then exactly one of the following holds:\n\\begin{enumerate}[label=(\\roman*),leftmargin=*,itemsep=1pt]\n\\item $\\operatorname{Age}(\\str{M})=\\Forb(\\F)$ for a family $\\F$ of finite\npair-cancelling $n$-hypertournaments;\n\\item $n$ is odd and $\\operatorname{Age}(\\str{M})$ is the class of even\n$n$-hypertournaments;\n\\item $n=3$ and $\\str{M}$ is the countable homogeneous cyclic order.\n\\end{enumerate}",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2611.20784-02",
+   "label": "conj:eppa",
+   "attribution": null,
+   "statement": "Definitions. An $n$-hypertournament ($n\\ge 2$) is a structure $\\mathbf A=(A,\\omega)$ where $\\omega$ assigns to each injective $n$-tuple of $A$ a value in $\\{0,1\\}$ (orientation), such that for every injective tuple $(x_1,\\dots,x_n)$ and every permutation $\\sigma\\in S_n$, $\\omega(x_{\\sigma(1)},\\dots,x_{\\sigma(n)})=\\omega(x_1,\\dots,x_n)$ if $\\sigma$ is even and $=1-\\omega(x_1,\\dots,x_n)$ if $\\sigma$ is odd (so exactly one of the two orientation classes of each $n$-subset is chosen). Embeddings are injective maps preserving $\\omega$. A countable structure is homogeneous if every isomorphism between finite substructures extends to an automorphism; its age is the class of finite structures embeddable in it. A class $\\mathcal K$ of finite structures has EPPA (extension property for partial automorphisms) if for every $\\mathbf A\\in\\mathcal K$ there is $\\mathbf B\\in\\mathcal K$ containing $\\mathbf A$ as a substructure such that every partial automorphism of $\\mathbf A$ (isomorphism between substructures of $\\mathbf A$) extends to an automorphism of $\\mathbf B$. (The paper's convention for the $n=3$ cyclic order: the cyclic order is a 3-hypertournament.)\n\nConjecture: For every $n\\ge 3$, the age of no countably infinite homogeneous $n$-hypertournament has EPPA.\n\nKnown context from the paper: the classes of finite even $n$-hypertournaments, Sullivan's pair-cancelling-free classes, and the cyclic order are believed to be (essentially) all the homogeneous ones; the paper proves failure of EPPA for the cyclic order, for Sullivan's classes with $n\\ge4$, for even $5$-hypertournaments, and for every unbounded hereditary strong amalgamation class with $n\\ge6$. Open remaining cases include $n=3$ (e.g. EPPA for all 3-hypertournaments would imply EPPA for tournaments, open) and $n=4$ even, and in general the conjecture quantifies over all homogeneous ones (which are not even classified).",
+   "source_tex": "\\label{conj:eppa}\nFor every $n\\ge3$, the age of no countably infinite homogeneous\n$n$-hypertournament has EPPA.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Other Combinatorics"
+}

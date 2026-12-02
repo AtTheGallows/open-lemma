@@ -1,0 +1,30 @@
+{
+ "arxiv": "2608.27718",
+ "version": "v1",
+ "title": "Zero-free columns in character tables of symmetric groups",
+ "authors": [
+  "Colin Defant",
+  "Sidharth Hariharan",
+  "Kenny Lau",
+  "Ken Ono"
+ ],
+ "date": "2026-08-27",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "The rows and columns of the character table of the symmetric group $S_n$ are both naturally indexed by partitions of $n$. Let $D(n)$ denote the number of conjugacy classes of $S_n$ whose column contains no zero entry. The identity column is always zero-free, so $D(n)\\geq 1$. It is known that $D(n)\\ll n^2$. We prove that $D(n)\\ll n^{3/4}$. Second, we prove for almost all positive integers $n$ that $D(n)\\ll_B n^{1/2}(\\log n)^B$ for every $B>5/6$, with a quantitative bound for the exceptional set, using work of Matomäki and Radziwill. Finally, we offer a heuristic supporting our conjecture that $D(n)\\ll_{\\varepsilon} n^{\\varepsilon}$. AxiomProver formalized the results in this paper in Lean assuming preexisting literature.",
+ "problems": [
+  {
+   "id": "2608.27718-01",
+   "label": null,
+   "attribution": null,
+   "statement": "For a positive integer $n$, the irreducible complex characters $\\chi^{\\lambda}$ of the symmetric group $S_n$ and its conjugacy classes are both indexed by partitions of $n$ ($\\lambda\\vdash n$ for characters, $\\mu\\vdash n$ for cycle types). Call the column of the character table indexed by $\\mu$ zero-free if $\\chi^{\\lambda}(\\mu)\\neq 0$ for every $\\lambda\\vdash n$. Let $D(n)$ be the number of partitions $\\mu\\vdash n$ whose column is zero-free. The identity class $\\mu=(1^n)$ is always zero-free, so $D(n)\\ge 1$. It is known that $D(n)\\ll n^{2}$, and the paper proves $D(n)\\ll n^{3/4}$. The paper also shows that any zero-free column other than the identity must have the form $\\mu=(3^a,2^b,1^c)$ with $b$ even, $a\\le s_3(n)$ and $b\\le s_2(n)$, where $s_t(n)=\\min_{\\lambda\\vdash n}\\mathrm{wt}_t(\\lambda)$ is the minimal $t$-weight.\n\nConjecture: for every $\\varepsilon>0$ there is a constant $c(\\varepsilon)>0$ such that $D(n)\\le c(\\varepsilon)\\,n^{\\varepsilon}$ for all $n\\ge 1$.\n\n(Stronger possibilities mentioned in the paper, not part of the conjecture: $D(n)=1$ for infinitely many $n$, or for almost all $n$.)",
+   "source_tex": "For all $\\varepsilon>0$, there exists a constant $c(\\varepsilon)>0$\nsuch that $D(n)\\leq c(\\varepsilon)n^{\\varepsilon}$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Partitions & q-Series"
+}

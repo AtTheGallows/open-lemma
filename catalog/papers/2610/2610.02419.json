@@ -1,0 +1,27 @@
+{
+ "arxiv": "2610.02419",
+ "version": "v2",
+ "title": "Shimura Reciprocity for Real Quadratic Fields",
+ "authors": [
+  "Joseph DiCapua"
+ ],
+ "date": "2026-10-01",
+ "category": "math.NT",
+ "area": "Number Theory",
+ "abstract": "The purpose of this note is to give conditional explicit formulas for the Galois action on real multiplication values of the Shintani--Faddeev modular cocycle. We assume the order 1 abelian Stark conjecture for real quadratic fields. We conclude this note by presenting our own conjecture about the Galois action. Numerical evidence for this conjecture is provided by the algorithm described in \\hyperref[sec4]{Section 4} and the attached code.",
+ "problems": [
+  {
+   "id": "2610.02419-01",
+   "label": null,
+   "attribution": null,
+   "statement": "Setting (following DiCapua, \"Shimura Reciprocity for Real Quadratic Fields\", building on Appleby–Flammia–Kopp). Fix a dimension $d\\ge 4$ and let $\\bar d = d$ if $d$ is odd and $\\bar d = 2d$ if $d$ is even. Let $K=\\mathbb{Q}(\\sqrt{(d+1)(d-3)})$ be the real quadratic field and $\\mathcal{O}_f\\subset K$ the order of conductor $f$ that appears in an admissible tuple $(d,K,\\mathcal{O}_f,\\dots)$ in the sense of Appleby–Flammia–Kopp. Let $\\mathrm{Cl}_{\\bar d\\infty_2}(\\mathcal{O}_f)$ be the ray class group of $\\mathcal{O}_f$ of modulus $\\bar d\\,\\infty_2$. Under the order-1 abelian Stark conjecture for real quadratic fields, the values $\\phi_{\\mathbf p}(t)\\,\\mathrm{shin}_A^{d^{-1}\\mathbf p}(\\rho_t)$ generate (a subfield of) the ray class field $H_{\\bar d\\infty_2}(\\mathcal{O}_f)$. Here $\\mathrm{shin}_A^{\\mathbf r}(\\tau)$ is the real-multiplication value of the Shintani–Faddeev modular cocycle at the fixed point $\\tau=\\rho$ of a hyperbolic matrix $A\\in SL_2(\\mathbb Z)$ with shift vector $\\mathbf r\\in\\mathbb Q^2$; $\\phi_{\\mathbf p}(t)$ is an explicit root-of-unity normalisation; $\\rho_t$, $\\rho^{(i)}$, $\\rho^{(j)}$ are reduced quadratic irrationals representing classes in $\\mathrm{Cl}(\\mathcal O_f)$; and for $h\\in\\mathrm{Gal}(H_{\\bar d\\infty_2}/K)\\cong \\mathrm{Cl}_{\\bar d\\infty_2}(\\mathcal{O}_f)$:\n - if $h$ corresponds to a principal ideal class, $M_b\\in SL_2(\\mathbb Z/\\bar d)$-type matrix associated with a generator $b$ (paper's notation) and the paper proves (conditionally on Stark) $h(\\phi_{\\mathbf p}(t)\\mathrm{shin}_A^{d^{-1}\\mathbf p}(\\rho_t))=\\pm\\phi_{M_b\\mathbf p}(t)\\mathrm{shin}_A^{d^{-1}M_b\\mathbf p}(\\rho_t)$;\n - if $h$ corresponds to a non-principal class, with $\\mathbf u\\in\\mathbb Q^2$ defined by $(r_2\\rho^{(i_t)}-r_1)(s_2\\rho^{(i)}-s_1)=u_2\\rho^{(j)}-u_1$ as constructed in the paper, it proves $h(\\phi_{\\mathbf p}(t)\\mathrm{shin}_A^{d^{-1}\\mathbf p}(\\rho_t))=\\pm\\phi_{d\\mathbf u}(t)\\mathrm{shin}_A^{\\mathbf u}(\\rho^{(j)})$.\n\nConjecture. In both cases the sign $\\pm$ equals $h(\\sqrt{d+1})/\\sqrt{d+1}\\in\\{\\pm1\\}$ (note $\\sqrt{d+1}\\in H_{\\bar d\\infty_2}$), i.e.\n$$h(\\phi_{\\mathbf p}(t)\\mathrm{shin}_A^{d^{-1}\\mathbf p}(\\rho_t))=\\frac{h(\\sqrt{d+1})}{\\sqrt{d+1}}\\,\\phi_{M_b\\mathbf p}(t)\\,\\mathrm{shin}_A^{d^{-1}M_b\\mathbf p}(\\rho_t)\\quad(h\\text{ principal}),$$\n$$h(\\phi_{\\mathbf p}(t)\\mathrm{shin}_A^{d^{-1}\\mathbf p}(\\rho_t))=\\frac{h(\\sqrt{d+1})}{\\sqrt{d+1}}\\,\\phi_{d\\mathbf u}(t)\\,\\mathrm{shin}_A^{\\mathbf u}(\\rho^{(j)})\\quad(h\\text{ non-principal}).$$\nAmbiguity: the precise definitions of $\\phi_{\\mathbf p}(t)$, $M_b$, $A$, $\\rho_t$, $\\mathbf p$, the choice of admissible tuple and the normalisation of $\\mathrm{shin}$ are only given in earlier sections of the paper / in Appleby–Flammia–Kopp and are not reproduced in the excerpt; the statement is not fully fixed by the given text. The author reports numerical verification for $d=9,15$ and $21\\le d\\le 70$.",
+   "source_tex": "We conjecture that the sign in both cases discussed in this note is equal to $h(\\sqrt{d+1})/\\sqrt{d+1}$ so that using the notation defined above we have\n\\[\nh(\\phi_\\mathbf{p}(t)\\shin_A^{d^{-1}\\mathbf{p}}(\\rho_t)) = \\frac{h(\\sqrt{d+1})}{\\sqrt{d+1}}\\phi_{M_b\\mathbf{p}}(t)\\shin_A^{d^{-1}M_b\\mathbf{p}}(\\rho_t)\n\\]\nwhenever $h$ corresponds to a principal ideal and\n\\[\nh(\\phi_\\mathbf{p}(t)\\shin_A^{d^{-1}\\mathbf{p}}(\\rho_t)) = \\frac{h(\\sqrt{d+1})}{\\sqrt{d+1}} \\phi_{d\\mathbf{u}}(t)\\shin_A^\\mathbf{u}(\\rho^{(j)})\n\\]\nwhenever $h$ corresponds to a non-principal ideal.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Algebraic Number Theory"
+}

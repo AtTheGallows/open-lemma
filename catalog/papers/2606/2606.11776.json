@@ -1,0 +1,40 @@
+{
+ "arxiv": "2606.11776",
+ "version": "v1",
+ "title": "Special Matchings, Brenti's Conjecture, and the Combinatorial Invariance Conjecture",
+ "authors": [
+  "Fabrizio Caselli",
+  "Mario Marietti"
+ ],
+ "date": "2026-06-10",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "In this work, we settle a problem that dates back to the early 2000s. We provide a complete characterization of special matchings of arbitrary Bruhat intervals in Coxeter groups of type $A$ and apply this result to prove a conjecture of Brenti from 2003 concerning the computation of Kazhdan-Lusztig $R$-polynomials via special matchings. This yields new evidence in support of the Combinatorial Invariance Conjecture.",
+ "problems": [
+  {
+   "id": "2606.11776-01",
+   "label": "comb-inv-con",
+   "attribution": null,
+   "statement": "Let $(W,S)$ be a Coxeter system, with length function $\\ell$ and Bruhat order $\\le$. For $u\\le v$ in $W$, the Bruhat interval is $[u,v]=\\{w\\in W: u\\le w\\le v\\}$, viewed as a poset under the restriction of Bruhat order. The Kazhdan–Lusztig polynomials $P_{u,v}(q)\\in\\mathbb Z[q]$ are the unique polynomials satisfying $P_{u,v}=0$ unless $u\\le v$, $P_{v,v}=1$, $\\deg P_{u,v}\\le (\\ell(v)-\\ell(u)-1)/2$ for $u<v$, and $q^{\\ell(v)-\\ell(u)}\\,\\overline{P_{u,v}}=\\sum_{u\\le w\\le v} R_{u,w}(q)\\,P_{w,v}(q)$, where $\\overline{f}(q)=f(q^{-1})$ and $R_{u,w}$ are the Kazhdan–Lusztig $R$-polynomials, defined by $R_{u,v}=R_{su,sv}$ if $s\\in S$ with $sv<v$ and $su<u$, and $R_{u,v}=(q-1)R_{su,v}+qR_{su,sv}$ if $sv<v$ and $su>u$, with $R_{u,u}=1$.\n\nConjecture (Combinatorial Invariance; Lusztig, Dyer, 1980s). If $(W,S)$, $(W',S')$ are Coxeter systems and $u\\le v$ in $W$, $u'\\le v'$ in $W'$ are such that the intervals $[u,v]$ and $[u',v']$ are isomorphic as posets, then $P_{u,v}(q)=P_{u',v'}(q)$. (Equivalently, $R_{u,v}=R_{u',v'}$.)\n\nAmbiguity note: the source states the conjecture for a single implicit setting; the common version allows the two intervals to lie in arbitrary (possibly different) Coxeter groups; a weaker frequently studied version restricts to the symmetric groups $S_n$ (type $A$). The source paper does not prove it; it proves Brenti's 2003 conjecture (computation of $R$-polynomials via special matchings in type $A$) as evidence.",
+   "source_tex": "\\label{comb-inv-con}\nThe Kazhdan--Lusztig polynomial $P_{u,v}(q)$ depends only on the isomorphism type of the interval $[u,v]$ as a partially ordered set under Bruhat order.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2606.11776-03",
+   "label": "newconj",
+   "attribution": null,
+   "statement": "Setting. $W(A_r)=S_{r+1}$ with simple reflections $s_i=(i,i+1)$, length $\\ell$, Bruhat order $\\le$. For $u\\le v$, $[u,v]$ is the Bruhat interval viewed as an abstract graded poset; its rank is $\\ell(v)-\\ell(u)$. $R_{u,v}(q)\\in\\mathbb Z[q]$ are the Kazhdan–Lusztig $R$-polynomials, determined by $R_{u,v}=0$ if $u\\not\\le v$, $R_{u,u}=1$, and for $s\\in D_L(v)$ (left descent): $R_{u,v}=R_{su,sv}$ if $s\\in D_L(u)$, $R_{u,v}=(q-1)R_{u,sv}+qR_{su,sv}$ otherwise.\n\nA special matching of a poset $P$ with Hasse diagram $H$ is an involution $M:P\\to P$ such that $x\\lhd M(x)$ or $M(x)\\lhd x$ for all $x$ (cover relations), and $x\\lhd y\\Rightarrow M(x)\\le M(y)$ or $M(x)=y$. (Known theorem, used here: if $M$ is a special matching of $[u,v]$ then $R_{u,v}=(q-1)R_{u,M(v)}+qR_{M(u),M(v)}$.)\n\nRank and height of an abstract interval $I$ (as used in the paper): any Bruhat interval of rank $r$ in any $S_n$ is isomorphic to an interval in $W(A_r)$; the height $h=\\mathrm{ht}(I)$ is the minimum of $\\ell(u)$ over all intervals $[u,v]\\subseteq W(A_r)$ isomorphic to $I$.\n\nPartial special matching (definition not fully reproduced in the excerpt; reconstructed from the proof of Lemma `lempartial` and Fig. \"a partial special matching and its extension\"): a matching $M$ defined on a proper filter (upper set) $F\\subsetneq I$ containing $v$, satisfying the special-matching axioms on $F$; $I^M$ denotes the poset obtained by extending $I$ to a larger poset on which $M$ extends to a full special matching (in the model case $F=\\{x\\in[u,v]: sx\\in[u,v]\\}$, $s\\in D_L(v)$, $M=$ left multiplication by $s$, one has $I^M\\cong[su,v]$ and $[M(u),M(v)]\\cong[su,sv]$). The precise general definition of $I^M$ is in the paper and is not given here — this is an ambiguity.\n\nAlgorithm. Input $I=[u,v]$ of rank $r$, height $h$. (i) If $I$ has a special matching $M$, set $R_{u,v}=(q-1)R_{u,M(v)}+qR_{M(u),M(v)}$ (recursively). (ii) Otherwise choose a partial special matching $M$ of $I$, $u',v'\\in W(A_r)$ with $\\ell(u')=h-1$, and a poset isomorphism $\\varphi:I^M\\to[u',v']$, and set $R_{u,v}=R_{\\varphi(M(u)),\\varphi(M(v))}$ (recursively).\n\nConjecture (Caselli–Marietti). This algorithm, which uses only the poset isomorphism type of the interval, always outputs the true $R_{u,v}$, independently of all choices made. The paper proves this is equivalent to the Combinatorial Invariance Conjecture (Lusztig, Dyer) restricted to type $A$.",
+   "source_tex": "\\label{newconj}\nThe algorithm computes the $R$-polynomials.",
+   "self_contained": false,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Coxeter & Lie Combinatorics"
+}

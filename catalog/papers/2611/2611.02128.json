@@ -1,0 +1,41 @@
+{
+ "arxiv": "2611.02128",
+ "version": "v1",
+ "title": "A hitting-time version of Kotzig's conjecture in random graphs",
+ "authors": [
+  "Stefan Glock",
+  "Lyuben Lichev",
+  "Amedeo Sgueglia"
+ ],
+ "date": "2026-11-01",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "A family of perfect matchings on the same vertex set is said to have the Kotzig property if the union of any pair of matchings forms a Hamilton cycle. Kotzig famously conjectured that, when $n$ is even, the complete graph on $n$ vertices can be decomposed into $n-1$ perfect matchings with the Kotzig property. A closely related conjecture of Wormald states that, for fixed $d \\ge 3$, whp a random $d$-regular graph contains $d$ perfect matchings with the Kotzig property. Recently, the first and third authors considered a version of these problems for the binomial random graph $G(n,p)$ and proved that, for every fixed $k$, there is $C=C(k)$ such that whp $G(n,C\\log n/n)$ contains $k$ perfect matchings with the Kotzig property. We strengthen this result by showing a hitting time version: for every fixed $k$, whp the hitting time in the random graph process for finding $k$ edge-disjoint perfect matchings with the Kotzig property is the same as the hitting time for a graph with minimum degree $k$. This is a generalisation of the celebrated result of Bollobás and Frieze for even $n$ establishing the hitting time for $k$ edge-disjoint Hamilton cycles. The proof uses several ideas. We first design a coupling, via a randomised algorithm, of the random graph at the hitting time with $k$ almost-independent perfect matchings and a set of random reservoir edges, which may be of independent interest. We then prove various statistical properties of these matchings, in particular concerning the cycle structure of the $2$-factors formed by pairs of matchings. This includes a novel concept of ``shuffledness'', which we establish through a careful exposure argument and a concentration inequality for random permutations. Finally, we show that the initial $2$-factors can be merged into Hamilton cycles, using the random reservoir edges, by analysing certain Pósa-type rotations via branching processes.",
+ "problems": [
+  {
+   "id": "2611.02128-01",
+   "label": "conj:kotzig",
+   "attribution": null,
+   "statement": "Let $n\\ge 4$ be even and let $K_n$ be the complete simple graph on $n$ vertices. A \\emph{1-factorisation} of $K_n$ is a partition of $E(K_n)$ into $n-1$ perfect matchings $M_1,\\dots,M_{n-1}$. A family of perfect matchings on the same vertex set has the \\emph{Kotzig property} if for every $i\\ne j$ the union $M_i\\cup M_j$ (a 2-regular spanning subgraph, i.e. a union of even cycles) is a single Hamilton cycle on all $n$ vertices. A 1-factorisation with the Kotzig property is called \\emph{perfect} (a P1F).\n\nConjecture (Kotzig, 1963; perfect 1-factorisation conjecture): for every even integer $n\\ge 4$, $K_n$ admits a perfect 1-factorisation.\n\nKnown: true when $n-1$ is prime (Kotzig, family $GK_n$), when $n/2$ is prime (Anderson, $GA_n$), for all even $n\\le 62$ and some sporadic further values; asymptotically, $K_n$ has a 1-factorisation in which $n-o(n)$ of the matchings pairwise have the Kotzig property (Cheng–Sgueglia). The paper only cites this conjecture as motivation; it does not prove it.",
+   "source_tex": "\\label{conj:kotzig}\nFor every even integer $n \\ge 4$, $K_n$ has a perfect $1$-factorisation.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2611.02128-02",
+   "label": "conj:wormald",
+   "attribution": null,
+   "statement": "Let $d\\ge 3$ be a fixed integer. For even $n$ (taking $n$ even is needed for perfect matchings to exist), let $G_{n,d}$ be a uniformly random simple $d$-regular graph on vertex set $[n]$. A \\emph{1-factorisation} of a $d$-regular graph $G$ is a partition of $E(G)$ into $d$ perfect matchings $M_1,\\dots,M_d$. It is \\emph{perfect} (has the \\emph{Kotzig property}) if for every $i\\ne j$ the union $M_i\\cup M_j$ is a Hamilton cycle of $G$, i.e. a single cycle through all $n$ vertices. Conjecture (Wormald, 1999): for every fixed $d\\ge 3$, $\\Pr[G_{n,d}\\text{ has a perfect 1-factorisation}]\\to 1$ as $n\\to\\infty$ over even $n$. (The source writes \"whp\" without saying more, and leaves implicit both the uniform model and the restriction to even $n$.)",
+   "source_tex": "\\label{conj:wormald}\n    For fixed $d \\ge 3$, a random $d$-regular graph whp~has a perfect $1$-factorisation.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Designs & Codes"
+}

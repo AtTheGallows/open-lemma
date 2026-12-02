@@ -1,0 +1,40 @@
+{
+ "arxiv": "2608.27908",
+ "version": "v2",
+ "title": "A Two-regime Khintchine Inequality and an Improved Bound on the Degree-1 Fourier Weight for Linear Threshold Functions",
+ "authors": [
+  "Xuan Fang",
+  "Tianyu Wang"
+ ],
+ "date": "2026-08-28",
+ "category": "math.PR",
+ "area": "Probability & Statistics",
+ "abstract": "The Khintchine inequality provides a lower bound on the expected absolute value of a weighted sum of independent Rademacher random variables. In the classical setting, when the coefficient vector has unit Euclidean norm, this lower bound is a constant, with equality attained only by a simple family of extremal configurations. A refinement due to De, Diakonikolas, and Servedio, referred to as the \\emph{linear Khintchine inequality} in this work, strengthens this estimate by establishing a lower bound that depends linearly on the distance of the coefficient vector from the extremal set. In this paper, we present a refined analysis of this dependence on the weight vector. Our results reveal a phase transition in the rate of improvement: when the dimension exceeds six, the lower bound undergoes an abrupt change as the weight vector deviates from the minimizer. Additionally, we improve the slope constant in linear Khintchine inequality. As a consequence, we establish an improved lower bound on the degree-1 Fourier weight for linear threshold functions $\\mathbf W^{\\leq1}[f]\\geq0.55100929$, marking progress towards a conjecture of Benjamini, Kalai, and Schramm.",
+ "problems": [
+  {
+   "id": "2608.27908-02",
+   "label": "conj:six",
+   "attribution": null,
+   "statement": "Let $\\epsilon_1,\\dots,\\epsilon_n$ be i.i.d. Rademacher signs and, for $\\omega\\in\\mathbb{R}^n$, let $K_n(\\omega)=\\mathbb{E}\\,\\big|\\sum_{i=1}^n\\omega_i\\epsilon_i\\big|$. Put $\\omega^*=(1/\\sqrt2,1/\\sqrt2,0,\\dots,0)$. A unit vector is called *proper* if $\\omega_1\\ge\\omega_2\\ge\\dots\\ge\\omega_n\\ge0$ (every unit vector reduces to a proper one by sign changes and permutations, which leave $K_n$ unchanged). For $\\tau\\ge0$ let $\\mathcal C_n(\\tau)=\\{\\omega\\in\\mathbb{R}^n \\text{ proper},\\ \\|\\omega\\|_2=1,\\ \\|\\omega-\\omega^*\\|_2=\\tau\\}$. (Assumption: the excerpt does not define $\\mathcal C_n(\\tau)$ explicitly; this is the reading consistent with the paper's \"proper chamber\" and with $\\tau(\\omega)$ being the distance to the extremal set.) Note that on the unit sphere $\\|\\omega-\\omega^*\\|_2^2=2-\\sqrt2(\\omega_1+\\omega_2)$. Let $d_{\\max}(4)=\\sqrt{2-\\sqrt2}$ and $d_{\\max}(6)=\\sqrt{2-2/\\sqrt3}$ (the largest possible $\\tau$ for proper unit vectors in dimensions $4$ and $6$).\n\n**Conjecture.** Let $n\\ge6$ and $d_{\\max}(4)<\\tau\\le d_{\\max}(6)$. Then the minimizer of $K_n$ on $\\mathcal C_n(\\tau)$ has the form $(r,r,s,s,t,t,0,\\dots,0)$. More precisely, with\n$$r=\\frac{2-\\tau^2}{2\\sqrt2},\\qquad s=\\sqrt{\\tfrac12-2r^2},\\qquad t=\\tfrac12\\sqrt{1-2r^2},$$\nthe minimizer is $(r,r,r,r,s,s,0,\\dots,0)$ for $d_{\\max}(4)\\le\\tau\\le\\sqrt{2-46/\\sqrt{1107}}$, and $(r,r,t,t,t,t,0,\\dots,0)$ for $\\sqrt{2-46/\\sqrt{1107}}\\le\\tau\\le d_{\\max}(6)$.\n\n(Ambiguities: \"the minimizer\" suggests uniqueness, presumably except at the switching value of $\\tau$, where both candidates should tie. The general form $(r,r,s,s,t,t)$ and the explicit description use the letters $r,s,t$ with different meanings.)",
+   "source_tex": "\\label{conj:six}\n\t\tLet $n\\geq6$. For $d_{\\max}(4)<\\tau\\leq d_{\\max}(6)$, the minimizer of $K_n(\\omega)$ on $\\mathcal{C}_n(\\tau)$ has the form\n\t\t\\[\n\t\t\\omega=(r,r,s,s,t,t,0,0,\\ldots).\n\t\t\\]\n\t\tMore explicitly, the minimizer is conjectured to be\n\t\t\\[\n\t\t(r,r,r,r,s,s,0,\\ldots,0),\n\t\t\\qquad\n\t\td_{\\max}(4)\\leq\\tau\\leq\\sqrt{2-\\frac{46}{\\sqrt{1107}}},\n\t\t\\]\n\t\tand\n\t\t\\[\n\t\t(r,r,t,t,t,t,0,\\ldots,0),\n\t\t\\qquad\n\t\t\\sqrt{2-\\frac{46}{\\sqrt{1107}}}\\leq\\tau\\leq d_{\\max}(6),\n\t\t\\]\n\t\twhere\n\t\t\\[\n\t\tr=\\frac{2-\\tau^2}{2\\sqrt2},\n\t\t\\qquad\n\t\ts=\\sqrt{\\frac12-2r^2},\n\t\t\\qquad\n\t\tt=\\frac12\\sqrt{1-2r^2}.\n\t\t\\]",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2608.27908-03",
+   "label": "W1-conj",
+   "attribution": "Benjamini–Kalai–Schramm",
+   "statement": "Let $n\\ge 1$ and equip $\\{-1,1\\}^n$ with the uniform probability measure. For $h:\\{-1,1\\}^n\\to\\mathbb{R}$ and $S\\subseteq[n]$, put $x_S=\\prod_{i\\in S}x_i$ and $\\hat h(S)=\\mathbb{E}_x[h(x)x_S]$. A function $h:\\{-1,1\\}^n\\to\\{-1,1\\}$ is a linear threshold function (LTF) if $h(x)=\\operatorname{sgn}(\\omega_0+\\omega_1x_1+\\cdots+\\omega_nx_n)$ for some real $\\omega_0,\\dots,\\omega_n$, with the convention $\\operatorname{sgn}(t)=1$ for $t\\ge 0$ and $-1$ for $t<0$. Define the degree-$\\le 1$ Fourier weight $\\mathbf W^{\\le 1}(h)=\\sum_{|S|\\le 1}\\hat h(S)^2=\\hat h(\\emptyset)^2+\\sum_{i=1}^n\\hat h(\\{i\\})^2$.\n\nConjecture (Benjamini–Kalai–Schramm 1999, Remark 3.7; O'Donnell, Analysis of Boolean Functions, Conjecture 5.3): for every $n\\ge1$ and every LTF $h:\\{-1,1\\}^n\\to\\{-1,1\\}$, $\\mathbf W^{\\le 1}(h)\\ge 2/\\pi$.\n\nRemarks: the constant $2/\\pi$ would be sharp only as an infimum: majority on $n$ (odd) variables has $\\mathbf W^{\\le1}\\to 2/\\pi$ from above as $n\\to\\infty$. The known unconditional bounds are $1/2$ (classical), $1/2+\\epsilon$ (De–Diakonikolas–Servedio), and $0.55100929$ (this paper).",
+   "source_tex": "\\label{W1-conj}\n\t\tLet $h:\\{-1,1\\}^n\\to\\{-1,1\\}$ be an LTF. Then $\\W^{\\leq 1}(h)\\geq\\frac{2}{\\pi}$.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Probability"
+}

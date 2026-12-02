@@ -1,0 +1,27 @@
+{
+ "arxiv": "2607.21037",
+ "version": "v1",
+ "title": "An Isodiametric Theorem and Lattice Diameter-Perfect Codes in $A_3$",
+ "authors": [
+  "Mladen Kovačević"
+ ],
+ "date": "2026-07-23",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "The root lattice $A_n$, equipped with its graph distance (equivalently, one half of the ambient $\\ell_1$ metric), is isometric to $\\mathbb{Z}^n$ with the asymmetric Manhattan metric. We study two extremal problems in this space -- the isodiametric problem, i.e., determining the maximum anticode cardinality, and the (non)existence of linear diameter-perfect codes, i.e., lattice tilings by optimal anticodes -- and solve them in dimension $3$. We show that, for every integer $D\\ge 0$, the largest cardinality of a diameter-$D$ subset of $A_3$ is $\\binom{D+3}{3}+(D+1)\\lfloor D^2/4\\rfloor$, and this value is attained by the balanced difference of two discrete simplices. We then prove an integrality-refined simplex-packing obstruction: a sublattice of $\\mathbb{Z}^n$ of asymmetric Manhattan distance greater than $D$ induces a lattice packing by $(D+1)Δ_n$ in $\\mathbb{R}^n$. Combining this observation with the exact lattice-packing density of the tetrahedron yields a complete classification in dimension $3$: lattice diameter-perfect codes in $A_3$ exist precisely for $D=1$ and $D=2$. We also give the equivalent statement for perfect $B_h$ sets of cardinality four. Finally, we formulate a conjecture regarding optimal anticodes in arbitrary dimension, and restate it as an intersection problem for uniform multisets.",
+ "problems": [
+  {
+   "id": "2607.21037-01",
+   "label": "conj:general-anticode",
+   "attribution": null,
+   "statement": "**Setting.** For $x\\in\\mathbb Z^n$ write $x^+=\\sum_i\\max(x_i,0)$ and $x^-=\\sum_i\\max(-x_i,0)$. The asymmetric Manhattan distance on $\\mathbb Z^n$ is\n$$d_a(x,y)=\\max\\big((x-y)^+,(x-y)^-\\big).$$\nThrough $x\\mapsto (x_1,\\dots,x_n,-\\sum_i x_i)$ this space is isometric to the root lattice $A_n=\\{z\\in\\mathbb Z^{n+1}:\\sum z_i=0\\}$ with half the $\\ell_1$ distance, which is also the graph distance of $A_n$. For $\\mathcal F\\subseteq\\mathbb Z^n$ let $\\operatorname{diam}_{d_a}(\\mathcal F)=\\max_{x,y\\in\\mathcal F}d_a(x,y)$, and define\n$$A_n(D)=\\max\\{|\\mathcal F|:\\ \\mathcal F\\subseteq\\mathbb Z^n,\\ \\operatorname{diam}_{d_a}(\\mathcal F)\\le D\\}.$$\n\n**Candidate extremal set.** Put $P_D=\\lfloor D/2\\rfloor$ and $Q_D=\\lceil D/2\\rceil$. These definitions are reconstructed: the excerpt does not define them. Swapping $P_D$ and $Q_D$ replaces $S_{n,D}$ by $-S_{n,D}$, so the cardinality is unchanged. Let\n$$S_{n,D}=\\{x\\in\\mathbb Z^n:\\ x^-\\le P_D,\\ x^+\\le Q_D\\}=(Q_D\\Delta_n\\cap\\mathbb Z^n)-(P_D\\Delta_n\\cap\\mathbb Z^n),$$\nthe balanced difference of two discrete simplices, where $\\Delta_n=\\operatorname{conv}(0,e_1,\\dots,e_n)$. This set has $d_a$-diameter at most $P_D+Q_D=D$. Counting by the number $j$ of negative coordinates gives\n$$M_n(D):=|S_{n,D}|=\\sum_{j=0}^n\\binom nj\\binom{P_D}{j}\\binom{Q_D+n-j}{n-j}.$$\nFor $n=3$ this equals $\\binom{D+3}{3}+(D+1)\\lfloor D^2/4\\rfloor$.\n\n**Conjecture.** For all integers $n,D\\ge0$, $A_n(D)=M_n(D)$.\n\n**Known cases.** The cases $n\\le 2$ are known. The paper proves $n=3$. The cases $D\\le1$ are trivial, since diameter-1 sets are cliques of size at most $n+1$.\n\n**Equivalent form.** Let $m=n+1$ and fix $D$. The conjecture in dimension $m-1$ is equivalent to the following: for all sufficiently large $K$, every family $\\mathcal F$ of $K$-multisets on an $m$-element ground set with $|a\\wedge b|=\\sum_i\\min(a_i,b_i)\\ge K-D$ for all $a,b\\in\\mathcal F$ satisfies $|\\mathcal F|\\le M_{m-1}(D)$.",
+   "source_tex": "\\label{conj:general-anticode}\nFor all integers $n,D\\ge0$,\n\\begin{equation}\n\\label{eq:general-anticode-conj}\n A_n(D)=M_n(D) \\coloneq |S_{n,D}|\n =\\sum_{j=0}^n\\binom nj\\binom{P_D}{j}\n       \\binom{Q_D+n-j}{n-j}.\n\\end{equation}",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Designs & Codes"
+}

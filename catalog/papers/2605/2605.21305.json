@@ -1,0 +1,39 @@
+{
+ "arxiv": "2605.21305",
+ "version": "v1",
+ "title": "Tverberg cores and Kalai's cascade conjecture",
+ "authors": [
+  "Pablo Soberón"
+ ],
+ "date": "2026-05-20",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "We study topological analogues of Kalai's cascade conjecture. Given a continuous map from an $n$-simplex to $\\mathbb R^d$, let $T_r(f)$ be the set of points contained in the images of $r$ pairwise disjoint faces. We prove that if $r$ is a prime power and $\\dim T_r(f)\\le k$, then there exists a point that remains an $r$-Tverberg point after any $t$ vertices are deleted, provided $n=(r-1)(d+1)+t(k+1)$. For $t=1$, this gives a topological analogue of a standard consequence of Kalai's cascade conjecture. We also confirm the cascade conjecture for finite point sets whose Radon set is $0$-dimensional.",
+ "problems": [
+  {
+   "id": "2605.21305-01",
+   "label": "conj:cascade",
+   "attribution": "Kalai 1974",
+   "statement": "Let $d\\ge 0$ be an integer and let $S\\subset\\mathbb{R}^d$ be a finite set of points (a set, so no repeated points; general position is not assumed). For a positive integer $r$, define the set of $r$-Tverberg points\n$$T_r(S)=\\Big\\{p\\in\\mathbb{R}^d : \\text{there is a partition } S=A_1\\sqcup\\dots\\sqcup A_r \\text{ with } p\\in\\operatorname{conv}(A_i) \\text{ for all } i=1,\\dots,r\\Big\\}.$$\n(Empty parts can never contribute, since $\\operatorname{conv}(\\emptyset)=\\emptyset$. Hence $T_r(S)=\\emptyset$ for $r>|S|$, and $T_1(S)=\\operatorname{conv}(S)$.) Each $T_r(S)$ is a finite union of convex polytopes, namely the sets $\\bigcap_{i=1}^r\\operatorname{conv}(A_i)$ over all partitions. Its dimension $\\dim T_r(S)$ is the maximum of the dimensions of these convex pieces (equivalently, its topological dimension), with the convention $\\dim(\\emptyset)=-1$.\n\nConjecture (Kalai, 1974, cascade conjecture):\n$$\\sum_{r=1}^{|S|}\\dim T_r(S)\\ \\ge\\ 0.$$",
+   "source_tex": "\\label{conj:cascade}\nLet $S \\subset \\rr^d$ be a finite set.  Then, $\\sum_{r=1}^{|S|} \\dim(T_r(S)) \\ge 0.$",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2605.21305-02",
+   "label": "conj:kalai-simplified",
+   "attribution": null,
+   "statement": "For a finite set $S\\subset\\mathbb{R}^d$ and a positive integer $r$, let\n$$T_r(S)=\\{p\\in\\mathbb{R}^d:\\ \\exists\\text{ a partition } S=A_1\\sqcup\\dots\\sqcup A_r \\text{ with } p\\in\\operatorname{conv}(A_i)\\ \\forall i\\}$$\nbe the set of $r$-Tverberg points. This set is a finite union of convex polytopes, and $\\dim$ means its (affine/topological) dimension, with $\\dim(\\emptyset)=-1$. A Tverberg $m$-partition of $S$ is a partition of $S$ into $m$ parts (necessarily nonempty) whose convex hulls share a common point, i.e. $T_m(S)\\neq\\emptyset$.\n\nConjecture. Let $d,r$ be positive integers and $k\\ge 0$ an integer. If $S$ is a set of exactly $(r-1)(d+1)+k+2$ distinct points in $\\mathbb{R}^d$ and $\\dim T_r(S)\\le k$, then $T_{r+1}(S)\\neq\\emptyset$.\n\nRemarks: $k\\ge d$ is Tverberg's theorem (only $k=d$ matters, since $\\dim T_r\\le d$ always). $r=1$ is Radon's theorem. The case $d\\le 2$ follows from Kadari's work. The statement is a consequence of Kalai's cascade conjecture $\\sum_{r\\ge1}\\dim T_r(S)\\ge 0$, and it is also known for points in sufficiently general position (Reay). The first open cases are $d=3$, $r=2$, $|S|\\in\\{6,7,8\\}$ (that is, $k=0,1,2$).",
+   "source_tex": "\\label{conj:kalai-simplified}\n    Let $d, r$ be positive integers and $k$ a non-negative integer.  If $S$ is a set of $(r-1)(d+1)+k+2$ points in $\\rr^d$ and $\\dim(T_{r}(S)) \\le k$, then $S$ has at least one Tverberg $(r+1)$-partition.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Polytopes & Discrete Geometry"
+}

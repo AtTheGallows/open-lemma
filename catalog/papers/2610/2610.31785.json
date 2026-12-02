@@ -1,0 +1,128 @@
+{
+ "arxiv": "2610.31785",
+ "version": "v1",
+ "title": "Principal specializations of the $t$-chromatic symmetric function",
+ "authors": [
+  "Aram Bingham",
+  "Kyle Celano",
+  "Patricia Commins",
+  "Rosa Orellana",
+  "Jianping Pan",
+  "Mary Claire Simone"
+ ],
+ "date": "2026-10-22",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "We introduce the $t$-chromatic symmetric function $Z_G(\\mathbf{x};t)$, a variant of Stanley's chromatic symmetric function in which the variable $t$ records the number of distinct colors used in a proper coloring. Although $Z_G(\\mathbf{x};t)$ is equivalent to the chromatic symmetric function as a graph invariant, its principal specializations retain substantially more information than those of the chromatic symmetric function. This construction is motivated by the work of Bajo--Beck--Vindas-Meléndez on the $q$-chromatic polynomial and the conjecture of Loehr--Warrington that the $n$th principal specialization of the chromatic symmetric function distinguishes trees on at most $n$ vertices, both of which stem from Stanley's longstanding question of whether the chromatic symmetric function distinguishes trees. We determine the classes of caterpillars resulting from the second principal specialization of $Z_G(\\mathbf{x};t)$, showing that the second specialization already captures some of the structure of trees. We then prove that the third principal specialization distinguishes and explicitly reconstructs caterpillars with three spine vertices as well as elongated bistars. Finally, we conjecture, based on computational data, that the fourth principal specialization distinguishes all caterpillars.",
+ "problems": [
+  {
+   "id": "2610.31785-01",
+   "label": "question:tree-isom",
+   "attribution": null,
+   "statement": "Let $G=(V,E)$ be a finite simple graph. A proper coloring is a map $\\kappa:V\\to\\mathbb{Z}_{>0}$ with $\\kappa(u)\\neq\\kappa(v)$ for every edge $\\{u,v\\}\\in E$. Stanley's chromatic symmetric function is $X_G(\\mathbf{x})=\\sum_{\\kappa\\text{ proper}}\\prod_{v\\in V}x_{\\kappa(v)}$, a homogeneous symmetric function of degree $|V|$ in the commuting variables $\\mathbf{x}=(x_1,x_2,\\dots)$. Conjecture (Stanley's tree isomorphism question, 1995; Stanley EC2, Exercise 7.47(b)): if $T$ and $T'$ are finite trees that are not isomorphic, then $X_T(\\mathbf{x})\\neq X_{T'}(\\mathbf{x})$. Note: Stanley posed this as a question, not a formal conjecture. The paper only restates it as motivation; it does not prove it.",
+   "source_tex": "{stanley1999enumerative}}]\\label{question:tree-isom}\nIf $T$ and $T'$ are non-isomorphic trees, then $X_T(\\mathbf{x})\\neq X_{T'}(\\mathbf{x})$.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2610.31785-02",
+   "label": "conj:LW",
+   "attribution": null,
+   "statement": "Let $G=(V,E)$ be a finite simple graph. Stanley's chromatic symmetric function is $X_G(\\mathbf{x})=\\sum_{\\kappa}\\prod_{v\\in V}x_{\\kappa(v)}$, where the sum runs over all proper colorings $\\kappa:V\\to\\mathbb{Z}_{>0}$, meaning $\\kappa(u)\\neq\\kappa(v)$ whenever $uv\\in E$. For a positive integer $n$ and a homogeneous symmetric function $f$, the $n$th principal specialization is $\\mathsf{ps}_n(f)=f(1,q,q^2,\\dots,q^{n-1},0,0,\\dots)$, a polynomial in $q$ (in $\\mathbb{Z}[q]$ when $f=X_G$). Equivalently, $\\mathsf{ps}_n(X_G)=\\sum_{\\kappa}q^{\\sum_{v}\\kappa(v)}$, where the sum runs over the proper colorings $\\kappa:V\\to\\{0,1,\\dots,n-1\\}$.\n\n**Conjecture (Loehr–Warrington 2024, Conj. 21).** For every integer $n\\ge 1$ and all (finite) trees $T,T'$ with at most $n$ vertices each, $T\\cong T'$ if and only if $\\mathsf{ps}_n(X_T)=\\mathsf{ps}_n(X_{T'})$.\n\nRemarks:\n- For $n\\ge 3$, evaluating at $q=1$ gives the chromatic polynomial value $\\chi_T(n)=n(n-1)^{m-1}$ for a tree on $m$ vertices. This is strictly increasing in $m$, so trees with different numbers of vertices are distinguished. For $n=1$ the only tree is $K_1$. For $n=2$, $\\mathsf{ps}_2(X_{K_1})=1+q\\neq 2q=\\mathsf{ps}_2(X_{K_2})$. So for every $n$ the conjecture reduces to pairs of trees with the same number $m\\le n$ of vertices, compared under $\\mathsf{ps}_n$.\n- The conjecture implies Stanley's tree isomorphism conjecture: $X_T$ distinguishes non-isomorphic trees.",
+   "source_tex": "{LoehrWarrington2024}}]\\label{conj:LW}\n    For all $n\\geq 1$, if $T$ and $T'$ are trees with at most $n$ vertices, then $T$ and $T'$ are isomorphic if and only if $\\ps_n(X_T(\\mathbf{x}))=\\ps_n(X_{T'}(\\mathbf{x})).$ In other words, $\\ps_n(X_T(\\mathbf{x}))$ distinguishes trees with at most $n$ vertices.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2610.31785-03",
+   "label": "conj:BBV",
+   "attribution": null,
+   "statement": "Let $G=(V,E)$ be a finite simple graph. Stanley's chromatic symmetric function is\n$$X_G(\\mathbf{x})=\\sum_{\\kappa}\\prod_{v\\in V}x_{\\kappa(v)},$$\nsummed over all proper colorings $\\kappa:V\\to\\{1,2,3,\\dots\\}$ (adjacent vertices get different colors). For a symmetric function $f$, the stable principal specialization is $\\ps(f)=f(1,q,q^2,\\dots)$, i.e. the formal power series in $q$ obtained by setting $x_i=q^{i-1}$. Equivalently, if colors are taken from $\\{0,1,2,\\dots\\}$,\n$$\\ps(X_G)=\\sum_{\\kappa\\ \\text{proper},\\ \\kappa:V\\to\\mathbb{Z}_{\\ge0}} q^{\\sum_{v\\in V}\\kappa(v)}\\in\\mathbb{Z}[[q]].$$\n(This equals, up to a scaling factor, the leading coefficient in $y$ of the $q$-chromatic polynomial $\\tilde\\chi^q_G(y)$ of Bajo–Beck–Vindas-Meléndez.)\n\nConjecture (BBV, Conjecture 1 / Corollary 18): for finite trees $T,T'$, $\\ps(X_T)=\\ps(X_{T'})$ if and only if $T\\cong T'$. That is, the stable principal specialization of the chromatic symmetric function distinguishes (unlabeled) trees. (The source does not say whether $T,T'$ must have the same number of vertices. For a tree on $n$ vertices, $X_T$ is homogeneous of degree $n$, and $\\ps(X_T)$ is a rational function with denominator $\\prod_{i=1}^n(1-q^i)$, so it very likely determines $n$ anyway.) Verified computationally for all trees with at most 17 vertices. If true, it implies a positive answer to Stanley's question of whether $X_T$ distinguishes trees.",
+   "source_tex": "\\cite[Conjecture 1, Corollary 18]{BBV}\\label{conj:BBV}\n       $\\ps(X_T(\\mathbf{x}))$ distinguishes trees.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2610.31785-04",
+   "label": "conj:q-chrom-polynomial-distinguishes",
+   "attribution": null,
+   "statement": "Let $G$ be a finite simple graph with vertex set $V$. A proper coloring is a map $\\kappa: V\\to\\mathbb{Z}_{>0}$ with $\\kappa(u)\\neq\\kappa(v)$ for every edge $uv$. Stanley's chromatic symmetric function is $X_G(\\mathbf{x})=\\sum_{\\kappa\\ \\text{proper}}\\prod_{v\\in V}x_{\\kappa(v)}$. For a symmetric function $f$ and $n\\ge 1$, the $n$th principal specialization is $\\mathrm{ps}_n(f)=f(1,q,q^2,\\dots,q^{n-1},0,0,\\dots)\\in\\mathbb{Z}[q]$. So $\\mathrm{ps}_n(X_G)=\\sum_{\\kappa:V\\to\\{1,\\dots,n\\}\\ \\text{proper}} q^{\\sum_v(\\kappa(v)-1)}$. The $q$-chromatic polynomial of Bajo–Beck–Vindas-Meléndez is the unique polynomial $\\tilde\\chi^q_G(y)$ in $y$ with coefficients in $\\mathbb{Q}(q)$ such that $\\tilde\\chi^q_G(1+q+\\cdots+q^{n-1})=\\mathrm{ps}_n(X_G)$ for all $n\\ge1$. Knowing it is equivalent to knowing the whole sequence $(\\mathrm{ps}_n(X_G))_{n\\ge1}$.\n\n**Conjecture (implicit in BBV).** The $q$-chromatic polynomial distinguishes trees: if $T$ and $T'$ are finite trees (unlabeled) with $\\mathrm{ps}_n(X_T)=\\mathrm{ps}_n(X_{T'})$ for every $n\\ge1$, then $T\\cong T'$.\n\nRemarks: $X_T$ determines every $\\mathrm{ps}_n(X_T)$, so this conjecture implies Stanley's question of whether $X_T$ distinguishes trees. It is weaker than the Loehr–Warrington conjecture ($\\mathrm{ps}_n(X_T)$ distinguishes trees on at most $n$ vertices) and weaker than the BBV conjecture that the stable specialization $\\mathrm{ps}(X_T)=X_T(1,q,q^2,\\dots)$ distinguishes trees. It has been verified for all trees with at most 17 vertices.",
+   "source_tex": "\\label{conj:q-chrom-polynomial-distinguishes}\n    The $q$-chromatic polynomial distinguishes trees. Equivalently, the set of values $\\{\\ps_n(X_T(\\mathbf{x})):n\\geq 1\\}$ distinguishes trees.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2610.31785-05",
+   "label": "conj:LW-for-ZG",
+   "attribution": null,
+   "statement": "Let $G=(V,E)$ be a finite simple graph. A proper coloring is a map $\\kappa:V\\to\\mathbb{Z}_{>0}$ with $\\kappa(u)\\neq\\kappa(v)$ for every edge $uv$. The $t$-chromatic symmetric function is\n$$Z_G(\\mathbf{x};t)=\\sum_{\\kappa\\text{ proper}} t^{|\\kappa(V)|}\\prod_{v\\in V}x_{\\kappa(v)},$$\nso that $t$ records the number of distinct colors used. Equivalently, if $X_G(\\mathbf{x})=\\sum_\\lambda c_\\lambda m_\\lambda$ is Stanley's chromatic symmetric function in the monomial basis, then $Z_G=\\sum_\\lambda c_\\lambda t^{\\ell(\\lambda)}m_\\lambda$. For $n\\ge1$, the $n$-th principal specialization $\\mathsf{ps}_n$ sets $x_i=q^{i-1}$ for $1\\le i\\le n$ and $x_i=0$ for $i>n$. (This is the standard convention; the excerpt does not restate it.) So $\\mathsf{ps}_n(Z_G)\\in\\mathbb{Z}[q,t]$.\n\nConjecture: for every $n\\ge1$ and all trees $T_1,T_2$ with at most $n$ vertices, $\\mathsf{ps}_n(Z_{T_1}(\\mathbf{x};t))=\\mathsf{ps}_n(Z_{T_2}(\\mathbf{x};t))$ implies $T_1\\cong T_2$.\n\nKnown facts from the paper: $\\mathsf{ps}_n(Z_G)=\\mathsf{ps}_n(Z_H)$ implies $\\mathsf{ps}_n(X_G)=\\mathsf{ps}_n(X_H)$. Hence this conjecture is implied by (and is strictly weaker than) the Loehr–Warrington conjecture that $\\mathsf{ps}_n(X_G)$ distinguishes trees with at most $n$ vertices. That conjecture has been verified for $n\\le17$, so this one also holds for $n\\le17$. Conversely, this conjecture implies Stanley's tree isomorphism conjecture: $X_G$ distinguishes trees.",
+   "source_tex": "\\label{conj:LW-for-ZG}\n    For all $n$, $\\ps_n(Z_G(\\mathbf{x};t))$ distinguishes trees with at most $n$ vertices.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2610.31785-06",
+   "label": "conj:ps_4Z",
+   "attribution": null,
+   "statement": "Let $G=(V,E)$ be a finite simple graph. A proper coloring is a map $\\kappa:V\\to\\mathbb{Z}_{>0}$ with $\\kappa(u)\\neq\\kappa(v)$ whenever $uv\\in E$. The $t$-chromatic symmetric function is\n$$Z_G(\\mathbf{x};t)=\\sum_{\\kappa\\text{ proper}} t^{|\\kappa(V)|}\\prod_{v\\in V}x_{\\kappa(v)},$$\nso $t$ counts the number of distinct colors used. At $t=1$ it is Stanley's chromatic symmetric function $X_G(\\mathbf{x})$. (This definition is not stated in the quoted excerpt. It is consistent with the paper's computed example $\\mathsf{ps}_3(Z_{C_{(3,4,2,3)}})$ and with $Z_T(\\mathbf{x};1)=X_T$.) For $n\\ge1$, the $n$-th principal specialization $\\mathsf{ps}_n$ sets $x_i=q^{i-1}$ for $1\\le i\\le n$ and $x_i=0$ for $i>n$. The convention $x_i=q^i$ would only multiply the result by $q^{|V|}$, which does not change the statement. So $\\mathsf{ps}_4(Z_G(\\mathbf{x};t))\\in\\mathbb{Z}[q,t]$ is the sum, over proper colorings $\\kappa:V\\to\\{1,2,3,4\\}$, of $t^{|\\kappa(V)|}q^{\\sum_v(\\kappa(v)-1)}$.\n\nA caterpillar is a tree in which removing all leaves leaves a path, called the spine. In the paper, caterpillars are written $C_{(a_1,\\dots,a_k)}$. Judging from the paper's example, $a_i$ is the number of vertices in the star at the $i$-th spine vertex: that vertex together with its leaves. Hence $\\sum_i a_i=|V|$, and the notation is defined up to reversal.\n\nConjecture: if $T_1,T_2$ are caterpillars with $\\mathsf{ps}_4(Z_{T_1}(\\mathbf{x};t))=\\mathsf{ps}_4(Z_{T_2}(\\mathbf{x};t))$, then $T_1\\cong T_2$. The number of vertices can be read off from the polynomial (its value at $q=t=1$ is $4\\cdot 3^{|V|-1}$), so it makes no difference whether the caterpillars are required to have the same size.\n\nA companion conjecture (Conj. ps_4X) makes the stronger claim that the same holds at $t=1$, i.e. that $\\mathsf{ps}_4(X_T)$ already distinguishes caterpillars. The authors verified both conjectures on all caterpillars with at most 25 vertices, and on caterpillars with 5 internal vertices and 30, 35, 40, 45 and 50 vertices in total.",
+   "source_tex": "\\label{conj:ps_4Z}\n  $\\ps_4(Z_T(\\mathbf{x};t))$ distinguishes caterpillars.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2610.31785-07",
+   "label": "conj:ps_4X",
+   "attribution": null,
+   "statement": "Let $T$ be a finite simple graph with vertex set $V$. Stanley's chromatic symmetric function is $X_T(\\mathbf{x})=\\sum_{\\kappa}\\prod_{v\\in V}x_{\\kappa(v)}$, where the sum runs over all proper colorings $\\kappa:V\\to\\{1,2,3,\\dots\\}$ (adjacent vertices get different colors). For $m\\ge1$, the $m$-th principal specialization is $\\mathrm{ps}_m(f)=f(1,q,q^2,\\dots,q^{m-1},0,0,\\dots)$. Hence $\\mathrm{ps}_4(X_T)=\\sum_{\\kappa:V\\to\\{0,1,2,3\\}\\text{ proper}} q^{\\sum_v \\kappa(v)}\\in\\mathbb{Z}[q]$. (Using the convention $x_i=q^i$ instead of $q^{i-1}$ only multiplies by $q^{|V|}$ and does not affect the statement.) A caterpillar is a tree such that deleting all its leaves leaves a path (the spine). Caterpillars are considered up to graph isomorphism.\n\nConjecture: if $T_1,T_2$ are caterpillars with $\\mathrm{ps}_4(X_{T_1})=\\mathrm{ps}_4(X_{T_2})$, then $T_1\\cong T_2$.\n\n(Equivalently, for a caterpillar with spine $v_1,\\dots,v_k$ where $v_i$ has $a_i$ attached leaves, $\\mathrm{ps}_4(X_T)=\\sum_{(c_1,\\dots,c_k)} \\prod_i q^{c_i}\\,([4]_q-q^{c_i})^{a_i}$, summed over $c_i\\in\\{0,1,2,3\\}$ with $c_i\\ne c_{i+1}$, where $[4]_q=1+q+q^2+q^3$; the conjecture says this polynomial determines the spine sequence of the caterpillar up to reversal, with the usual normalization of the spine choice.) The authors verified it for all caterpillars on at most 25 vertices and for caterpillars with 5 internal vertices on 30, 35, 40, 45, 50 vertices; the analogous statement for $\\mathrm{ps}_3$ is false (counterexample on 12 vertices).",
+   "source_tex": "\\label{conj:ps_4X}\n  $\\ps_4(X_T(\\mathbf{x}))$ distinguishes caterpillars.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2610.31785-08",
+   "label": null,
+   "attribution": null,
+   "statement": "Let $G=(V,E)$ be a finite simple graph. A proper coloring is a map $\\kappa:V\\to\\mathbb{Z}_{>0}$ with $\\kappa(u)\\neq\\kappa(v)$ for every edge $uv$. The $t$-chromatic symmetric function is\n$$Z_G(\\mathbf{x};t)=\\sum_{\\kappa\\text{ proper}} t^{|\\kappa(V)|}\\prod_{v\\in V}x_{\\kappa(v)},$$\nso $Z_G(\\mathbf{x};1)=X_G(\\mathbf{x})$ is Stanley's chromatic symmetric function. For $n\\ge 1$ the $n$-th principal specialization $\\mathsf{ps}_n$ sets $x_i=q^{i-1}$ for $1\\le i\\le n$ and $x_i=0$ for $i>n$ (standard convention; the source does not restate it here, and a shift of exponents does not affect the statement). Thus\n$$\\mathsf{ps}_n(Z_G(\\mathbf{x};t))=\\sum_{\\kappa:V\\to\\{1,\\dots,n\\}\\text{ proper}} t^{|\\kappa(V)|}\\,q^{\\sum_{v}(\\kappa(v)-1)}\\in\\mathbb{Z}[q,t].$$\n**Conjecture.** For every $n\\ge 2$, if $T_1,T_2$ are trees with at most $n$ vertices each and $\\mathsf{ps}_n(Z_{T_1}(\\mathbf{x};t))=\\mathsf{ps}_n(Z_{T_2}(\\mathbf{x};t))$, then $T_1\\cong T_2$.\n(This is weaker than the Loehr–Warrington conjecture, which asserts the same for $\\mathsf{ps}_n(X_T)$, the $t=1$ specialization. Since $Z_T$ is determined by $X_T$, it would imply Stanley's tree isomorphism conjecture.)",
+   "source_tex": "For each $n\\geq 2$, $\\ps_n(Z_T(\\mathbf{x};t))$ distinguishes trees with at most $n$ vertices.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2610.31785-09",
+   "label": null,
+   "attribution": null,
+   "statement": "For a finite simple graph $G=(V,E)$, a proper coloring is a map $\\kappa:V\\to\\mathbb{Z}_{>0}$ with $\\kappa(u)\\neq\\kappa(v)$ for every edge $uv$. The $t$-chromatic symmetric function is\n$$Z_G(\\mathbf{x};t)=\\sum_{\\kappa\\text{ proper}} t^{|\\kappa(V)|}\\prod_{v\\in V} x_{\\kappa(v)},$$\nso $t$ records the number of distinct colors used ($Z_G(\\mathbf{x};1)=X_G(\\mathbf{x})$ is Stanley's chromatic symmetric function). Let $\\mathsf{ps}$ denote the principal specialization $x_i\\mapsto q^{i-1}$ for all $i\\ge 1$, which turns $Z_G$ into a formal power series (in fact a rational function) in $q$ with coefficients in $\\mathbb{Z}[t]$. (By contrast, $\\mathsf{ps}_n$ sets $x_i=q^{i-1}$ for $1\\le i\\le n$ and $x_i=0$ for $i>n$.)\n\n**Conjecture.** If $T_1,T_2$ are finite trees with $\\mathsf{ps}(Z_{T_1}(\\mathbf{x};t))=\\mathsf{ps}(Z_{T_2}(\\mathbf{x};t))$, then $T_1\\cong T_2$.\n\nAmbiguity: the source writes only $\\mathsf{ps}$ with no subscript. It most likely means the stable principal specialization over all $i\\ge 1$ defined above. The paper presents it as the $t$-analogue of the Bajo–Beck–Vindas-Meléndez conjecture (the $q$-chromatic polynomial distinguishes trees) and says it is \"strictly weaker\" than that conjecture. Another possible reading is the whole family $\\{\\mathsf{ps}_n\\}_{n\\ge1}$. Note that under either reading the conjecture implies that $Z_T$, and hence $X_T$, distinguishes trees (Stanley's tree conjecture).",
+   "source_tex": "$\\ps(Z_T(\\mathbf{x};t))$ distinguishes trees.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Symmetric Functions"
+}

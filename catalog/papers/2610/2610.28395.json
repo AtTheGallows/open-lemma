@@ -1,0 +1,27 @@
+{
+ "arxiv": "2610.28395",
+ "version": "v1",
+ "title": "Sprinkling for random regular graphs and Kim-Vu's sandwich conjecture",
+ "authors": [
+  "Julien Portier"
+ ],
+ "date": "2026-10-20",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "We show that the uniform random $d$-regular graph model on $n$ vertices is, in total variation distance, asymptotically close to the union of $d$ uniformly random edge-disjoint perfect matchings, provided that $n$ is even and $ω(1) = d \\leq n^{1/10}$. This confirms a conjecture by Hollom, Lichev, Mond, Portier, and Wang for this range of parameters. This result has a couple of interesting consequences. First, this shows that random $d$-regular graphs on $n$ vertices exhibit sprinkling properties for some range of parameters, thereby confirming a conjecture by Isaev, McKay, Southwell and Zhukovskii in that range. Second, we give a short alternative proof of the upper side of Kim-Vu's sandwich conjecture in the sparse regime.",
+ "problems": [
+  {
+   "id": "2610.28395-01",
+   "label": "conj:IMSZ-coupling-sum",
+   "attribution": null,
+   "statement": "Notation. For integers $n\\ge 1$ and $0\\le d\\le n-1$ with $nd$ even, let $G(n,d)$ be a uniformly random simple $d$-regular graph on vertex set $[n]=\\{1,\\dots,n\\}$ (no loops or multiple edges, labelled vertices). Write $\\mu_d$ for its law. For $0\\le d_1\\le d_2\\le n-1$, let $\\mu_{d_1}\\oplus\\mu_{d_2-d_1}$ be the law obtained as follows: sample $G_1\\sim\\mu_{d_1}$ and $G_2\\sim\\mu_{d_2-d_1}$ independently, condition on $E(G_1)\\cap E(G_2)=\\emptyset$, and output the graph $G_1\\cup G_2$ on $[n]$, which is $d_2$-regular. Write $G_\\oplus\\sim G(n,d_1)\\oplus G(n,d_2-d_1)$ for a sample from this law.\n\nConjecture (Isaev, McKay, Southwell, Zhukovskii, 2023). Let $n\\to\\infty$ and let $d_1=d_1(n)$, $d_2=d_2(n)$ be integers with $1\\le d_1\\le d_2\\le n-1$, $d_2=\\omega(1)$ (i.e. $d_2\\to\\infty$), and with $nd_1$ and $nd_2$ even. Then there exists a coupling of $G_\\oplus\\sim G(n,d_1)\\oplus G(n,d_2-d_1)$ and $G\\sim G(n,d_2)$ with $\\mathbb P(G_\\oplus=G)=1-o(1)$. Equivalently, $d_{TV}(\\mu_{d_1}\\oplus\\mu_{d_2-d_1},\\,\\mu_{d_2})\\to 0$.\n\nRemarks / ambiguities: the source writes $d_1,d_2\\in[1,n-1]$ and does not state the parity conditions explicitly; they are needed for the models to be defined. The case $d_1=d_2$ is trivial (it uses $G(n,0)$, the empty graph). Known cases: $d_1=1$ with $\\omega(1)=d_2=o(n^{1/3})$; $\\min\\{d_1,d_2-d_1,n-d_2\\}=\\omega(n/\\log n)$; $d_1^2(n/\\min\\{d_2-d_1,n-d_2+d_1\\})^{2d_1}\\le(\\log n)/3$. The present paper proves it for $n$ even and $\\omega(1)=d_2\\le n^{1/10}$, via closeness to the union of $d$ random edge-disjoint perfect matchings. The general range, in particular $n^{1/10}<d_2$ with $d_2=o(n/\\log n)$, and odd $n$, remains open.",
+   "source_tex": "\\label{conj:IMSZ-coupling-sum}\nFor $d_1,d_2\\in [1,n-1]$ with $d_1\\le d_2 =\\omega(1)$, there exists a coupling of $G_{\\oplus} \\sim G(n,d_1) \\oplus G(n,d_2-d_1)$ and $G\\sim G(n,d_2)$ such that $\\mathbb{P}(G_{\\oplus} = G)=1-o(1)$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Random & Probabilistic"
+}

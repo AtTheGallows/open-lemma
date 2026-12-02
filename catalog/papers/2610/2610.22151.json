@@ -1,0 +1,51 @@
+{
+ "arxiv": "2610.22151",
+ "version": "v1",
+ "title": "Spectral comparison on Specht modules and mixing of the interchange process",
+ "authors": [
+  "Gil Alon"
+ ],
+ "date": "2026-10-15",
+ "category": "math.PR",
+ "area": "Probability & Statistics",
+ "abstract": "We characterize the cases in which the minimal eigenvalues of interchange-process Laplacians on two Specht modules can be compared up to a positive multiplicative constant, independent of the edge rates. In the comparable cases, we establish an inverse-polynomial lower bound for this constant. We conjecture that the constant can always be taken to be 2/3. We apply these ideas to the mixing times of the interchange and exclusion processes. Using the comparison method of Hermon, Kozma and Salez, we prove that our conjecture implies a conjecture of Oliveira on the mixing time of the interchange process. We also obtain unconditional mixing-time bounds for both processes.",
+ "problems": [
+  {
+   "id": "2610.22151-01",
+   "label": "conj:two-thirds",
+   "attribution": null,
+   "statement": "Let $n\\ge 2$. A weighted graph $G$ on vertex set $[n]=\\{1,\\dots,n\\}$ is a symmetric family of edge rates $w_{ij}=w_{ji}\\ge 0$ ($i\\ne j$), with no loops. The interchange Laplacian of $G$ is the element of the group algebra $\\mathbb{R}[S_n]$\n$$\\Delta_G=\\sum_{1\\le i<j\\le n} w_{ij}\\,\\bigl(e-(i\\,j)\\bigr),$$\nwhere $(i\\,j)$ is the transposition. For a partition $\\lambda\\vdash n$ let $\\rho_\\lambda$ be the irreducible (Specht) representation of $S_n$ indexed by $\\lambda$, and let $\\lambda_{\\min}(G,\\lambda)$ be the smallest eigenvalue of the positive semidefinite symmetric matrix $\\rho_\\lambda(\\Delta_G)=\\sum_{i<j} w_{ij}(I-\\rho_\\lambda((i\\,j)))$ (realized in an orthogonal form, e.g. Young's orthogonal form). For the trivial partition $[n]=(n)$ this is $0$. Write $\\sigma\\trianglerighteq\\tau$ for the dominance order: $\\sum_{i\\le r}\\sigma_i\\ge\\sum_{i\\le r}\\tau_i$ for all $r$. For nontrivial $\\tau,\\sigma\\vdash n$ define\n$$C(\\tau,\\sigma)=\\inf_{G:\\ \\lambda_{\\min}(G,\\sigma)>0}\\frac{\\lambda_{\\min}(G,\\tau)}{\\lambda_{\\min}(G,\\sigma)},$$\nthe infimum over all weighted graphs $G$ on $[n]$ with $\\lambda_{\\min}(G,\\sigma)>0$ (for $\\sigma\\neq(n)$ this holds e.g. when the graph of positive weights is connected).\n\nConjecture (Alon). For all $n$ and all partitions $\\tau,\\sigma\\vdash n$ with $(n)\\ne\\sigma\\trianglerighteq\\tau$, $C(\\tau,\\sigma)\\ge 2/3$; i.e. $\\lambda_{\\min}(G,\\tau)\\ge\\tfrac23\\,\\lambda_{\\min}(G,\\sigma)$ for every weighted graph $G$ on $[n]$.\n\nKnown context (from the paper): $C(\\tau,\\sigma)>0$ iff $\\sigma\\trianglerighteq\\tau$; unconditionally $C(\\tau,\\sigma)\\ge 1/n^3$; the constant $2/3$ is attained for an infinite star-type family; the inequality holds for complete and quasi-complete graphs ($w_{ij}$ depending only on $\\max\\{i,j\\}$), and with constant 1 when $\\sigma=(n-1,1)$ (Caputo–Liggett–Richthammer, Aldous' conjecture) and in the Aldous-order cases of Alon–Kozma. The conjecture implies Oliveira's conjecture on the mixing time of the interchange process.",
+   "source_tex": "\\label{conj:two-thirds}\n    For all $[n] \\neq \\sigma \\trianglerighteq \\tau$, we have\n    \\[\n        C(\\tau,\\sigma)\\geq \\frac{2}{3}.\n    \\]",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2610.22151-02",
+   "label": "conj:oliveira",
+   "attribution": "Oliveira",
+   "statement": "Let $G$ be a connected weighted graph on vertex set $[n]=\\{1,\\dots,n\\}$, $n\\ge 2$, with nonnegative symmetric edge rates $w_{ij}=w_{ji}\\ge 0$ (connected means the graph of pairs with $w_{ij}>0$ is connected). The continuous-time interchange process on $G$ is the Markov chain on the symmetric group $\\mathfrak S_n$ (vertices carry distinct labels) in which, for each pair $\\{i,j\\}$, the labels at $i$ and $j$ are swapped at rate $w_{ij}$; its generator is $\\mathcal L f(\\pi)=\\sum_{i<j} w_{ij}\\,(f(\\pi\\circ(i\\,j))-f(\\pi))$ (equivalently, random walk on $\\mathfrak S_n$ driven by the transpositions $(i\\,j)$ with rates $w_{ij}$). Let $\\gamma=\\gamma(G)$ be its spectral gap; by the Caputo–Liggett–Richthammer theorem, $\\gamma=\\lambda_{\\min}(G,[n-1,1])$, the smallest eigenvalue of the Laplacian $\\sum_{i<j} w_{ij}(I-\\rho(i\\,j))$ on the standard representation, which also equals the spectral gap of the single random walk on $G$ with rates $w_{ij}$ (the second-smallest eigenvalue of the weighted graph Laplacian). Let $t_{\\mathrm{mix}}(G)=\\inf\\{t\\ge 0:\\max_{\\pi_0\\in\\mathfrak S_n}\\|P_t(\\pi_0,\\cdot)-\\mathrm{Unif}(\\mathfrak S_n)\\|_{TV}\\le 1/4\\}$.\n\nConjecture (Oliveira): there is a universal constant $A<\\infty$ such that for every $n\\ge 2$ and every connected weighted graph $G$ on $[n]$,\n$$ t_{\\mathrm{mix}}(G)\\le A\\,\\frac{\\log n}{\\gamma}. $$\n(The trivial bound is $O(n\\log n/\\gamma)$.)",
+   "source_tex": "\\label{conj:oliveira}\nThere is a universal constant $A$ such that every connected weighted graph\n$G$ on $n\\ge2$ vertices satisfies\n\\[\n t_{\\mathrm{mix}}(G)\\le A\\frac{\\log n}{\\gamma}.\n\\]",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2610.22151-03",
+   "label": null,
+   "attribution": null,
+   "statement": "Let $n\\ge 2$. A weighted graph $G$ on $[n]=\\{1,\\dots,n\\}$ is a family of nonnegative edge rates $w_{ij}=w_{ji}\\ge 0$, $1\\le i<j\\le n$. For a partition $\\nu\\vdash n$, let $\\rho_\\nu$ be the irreducible representation of $S_n$ on the Specht module $S^\\nu$. The interchange-process Laplacian on $S^\\nu$ is\n$$L(G,\\nu)=\\sum_{i<j} w_{ij}\\,\\bigl(I-\\rho_\\nu((i\\,j))\\bigr),$$\nwhich is a positive semidefinite operator. Let $\\lambda_{\\min}(G,\\nu)$ be its smallest eigenvalue. Dominance order: $\\sigma\\trianglerighteq\\tau$ iff $\\sum_{i\\le r}\\sigma_i\\ge\\sum_{i\\le r}\\tau_i$ for all $r$. For $\\sigma\\trianglerighteq\\tau$, define $C(\\tau,\\sigma)$ as the largest constant $C$ such that $\\lambda_{\\min}(G,\\tau)\\ge C\\,\\lambda_{\\min}(G,\\sigma)$ for every weighted graph $G$ on $[n]$. Equivalently, $C(\\tau,\\sigma)=\\inf_G \\lambda_{\\min}(G,\\tau)/\\lambda_{\\min}(G,\\sigma)$, taken over $G$ with $\\lambda_{\\min}(G,\\sigma)>0$. The paper proves $C(\\tau,\\sigma)>0$ iff $\\sigma\\trianglerighteq\\tau$, and that $C(\\tau,\\sigma)\\ge n^{-3}$ when $\\sigma\\ne(n)$.\n\nConjecture: for every $n$ and all partitions $\\sigma\\trianglerighteq\\tau$ of $n$ with $\\sigma\\ne(n)$, we have $C(\\tau,\\sigma)\\ge 2/3$. That is, $\\lambda_{\\min}(G,\\tau)\\ge\\tfrac23\\lambda_{\\min}(G,\\sigma)$ for every weighted graph $G$.\n\nNote: the excerpt does not show the formal definition of $C(\\tau,\\sigma)$ or the normalization of the Laplacian. The reading above is inferred from Theorem (comparability). A constant rescaling of $L$ would not change the ratio.",
+   "source_tex": "For all $[n]\\neq\\sigma\\trianglerighteq\\tau$, we have\n\\[\n    C(\\tau,\\sigma)\\geq\\frac{2}{3}.\n\\]",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Probability"
+}

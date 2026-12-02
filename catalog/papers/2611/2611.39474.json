@@ -1,0 +1,28 @@
+{
+ "arxiv": "2611.39474",
+ "version": "v1",
+ "title": "$K_{1,2}$-Isolation in Triangle-Free Cubic Graphs",
+ "authors": [
+  "Yasemin Büyükçolak",
+  "Fatih Yetgin"
+ ],
+ "date": "2026-11-29",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "A $K_{1,2}$-isolating set of a graph $G$ is a vertex set whose closed neighborhood can be removed to leave a graph of maximum degree at most one. The minimum cardinality of such a set is denoted by $ι_1(G)$. We establish the sharp bounds $\\lceil \\frac{n}{7}\\rceil\\leqι_1(G)\\leq\\lfloor \\frac{n}{4}\\rfloor$ for connected triangle-free cubic graphs of order $n$, with both bounds attained. The upper bound confirms the triangle-free case of a conjecture for cubic graphs. The lower bound holds more generally for connected cubic graphs, and we characterize those satisfying $ι_1(G)=\\frac{n}{7}$, including the triangle-free members. We further characterize all connected bipartite cubic graphs satisfying $ι_1(G)=\\frac{n}{4}$, showing that they are precisely the members of an infinite family together with the Möbius-Kantor graph. We also prove that these graphs are vertex-critical: deleting any vertex decreases their $K_{1,2}$-isolation number by exactly one. In addition, we construct a nonbipartite triangle-free cubic graph of order sixteen and girth five attaining the upper bound.",
+ "problems": [
+  {
+   "id": "2611.39474-01",
+   "label": "conj:cubic-path-isolation",
+   "attribution": null,
+   "statement": "All graphs are finite and simple. A graph is cubic if every vertex has degree exactly 3. For $S\\subseteq V(G)$ let $N_G[S]=S\\cup\\{v: v \\text{ adjacent to some } u\\in S\\}$ be its closed neighbourhood. $S$ is a $K_{1,2}$-isolating set of $G$ if $G-N_G[S]$ contains no $P_3$ (equivalently, no $K_{1,2}$) as a subgraph, i.e. $G-N_G[S]$ has maximum degree at most 1 (it is empty or consists of isolated vertices and isolated edges). The $K_{1,2}$-isolation number $\\iota_1(G)$ is the minimum size of such a set.\n\nConjecture (Yin, An, Wu 2024). Every cubic graph $G$ of order $n$ satisfies $\\iota_1(G)\\le n/4$.\n\nRemarks: connectivity is not assumed, but $\\iota_1$ is additive over connected components, so it suffices to consider connected cubic graphs. Known cases: claw-free cubic graphs; triangle-free cubic graphs (this paper); bipartite cubic graphs; cubic graphs without induced $C_6$ (Bartolo–Borg–Scicluna). So any counterexample must contain a triangle and an induced 6-cycle and must not be claw-free.",
+   "source_tex": "\\label{conj:cubic-path-isolation}\nEvery cubic graph $G$ of order $n$ satisfies\n$\\iota_1(G) \\leq \\frac{n}{4}$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Structural Graph Theory"
+}

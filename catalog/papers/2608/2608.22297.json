@@ -1,0 +1,46 @@
+{
+ "arxiv": "2608.22297",
+ "version": "v2",
+ "title": "The strong form of Van der Waerden's conjecture via twisted Chowla",
+ "authors": [
+  "Theresa C. Anderson",
+  "Sam Chow",
+  "Rainer Dietmann",
+  "David Hokken",
+  "Peter Koymans",
+  "Robert J. Lemke Oliver",
+  "Will Sawin",
+  "Mark Shusterman"
+ ],
+ "date": "2026-08-23",
+ "category": "math.NT",
+ "area": "Number Theory",
+ "abstract": "Determining the properties of a random polynomial has fuelled significant investigation over the past century. One driving force of this research is a 1936 paper of Van der Waerden. Fix $n \\ge 3$ and let $E_n(B)$ be the number of monic, irreducible, non-$S_n$ polynomials $f = X^n + a_1 X^{n-1} + \\cdots + a_n$ with $|a_j| \\leq B$ for all $j$. A recent breakthrough of Bhargava bounds $E_n(B) \\ll B^{n-1}$. This spectacularly resolves a conjecture of Van der Waerden, but leaves open its stronger form, namely that $E_n(B) = o(B^{n-1})$. Inspired by recent progress, we now prove this stronger form for all $n \\ge 40$. Bhargava's result, together with work of Chow and Dietmann, essentially reduces the strong Van der Waerden conjecture to the claim that the number of polynomials $f$ with Galois group $A_n$ is $o(B^{n-1})$. We connect this claim to Chowla's conjecture, an area driving major mathematical progress. Indeed, we formulate a twisted function field version of Chowla's conjecture, and show how Van der Waerden's conjecture reduces to this conjecture for $n \\ge 8$. Finally, we make significant progress towards this twisted Chowla conjecture, leading to our resolution of the strong form of Van der Waerden's conjecture for all $n \\geq 40$.",
+ "problems": [
+  {
+   "id": "2608.22297-01",
+   "label": "vdW",
+   "attribution": "The strong form of Van der Waerden's conjecture",
+   "statement": "Let $n \\ge 3$ be an integer. For $B \\ge 1$, let $E_n(B)$ be the number of integer tuples $(a_1,\\dots,a_n) \\in \\mathbb{Z}^n$ with $|a_j| \\le B$ for every $1 \\le j \\le n$ such that the monic polynomial $f(X) = X^n + a_1 X^{n-1} + \\dots + a_n$ is irreducible over $\\mathbb{Q}$ and its Galois group $G_f$ (the Galois group of the splitting field of $f$ over $\\mathbb{Q}$, viewed as a permutation group on the $n$ roots) is not isomorphic to the symmetric group $S_n$. Conjecture: for each fixed $n \\ge 3$, $E_n(B) = o_n(B^{n-1})$ as $B \\to \\infty$.\n\nContext: Bhargava (2025) proved $E_n(B) = O_n(B^{n-1})$. The source paper proves $E_n(B) = O_n(B^{n-1-1/440})$ for all $n \\ge 40$, so the statement is proved for $n \\ge 40$. By the paper's reduction, combining Bhargava's result with work of Chow–Dietmann, what remains is essentially to show that the number of such $f$ with $G_f \\cong A_n$ is $o(B^{n-1})$. The conjecture is open only for the intermediate degrees not covered by this paper or by earlier work (some small degrees, such as $n = 3, 4$, are known from earlier work).",
+   "source_tex": "\\label{vdW}\nLet $n \\ge 3$ be an integer. For any $B \\geq 1$, let $E_n(B)$ be the number of irreducible polynomials\n    \\[\n        f(X)\n            = X^n + a_1X^{n-1} + \\dots + a_n \\in \\bZ[X]\n    \\]\nsuch that $|a_j| \\leq B$ for each $1 \\leq j \\leq n$ and such that $G_f \\not\\cong S_n$.  Then $$E_n(B) = o_n(B^{n-1})$$\nas $B \\to \\infty$.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2608.22297-02",
+   "label": null,
+   "attribution": null,
+   "statement": "Notation. For a prime $p$, let $\\mathcal M_n(\\mathbb F_p)$ be the set of monic polynomials of degree exactly $n$ in $\\mathbb F_p[X]$, and $\\mathcal A_{\\le n-1}(\\mathbb F_p)$ the set of all polynomials of degree $\\le n-1$ (including $0$). $\\mu_p$ is the Möbius function on monic polynomials of $\\mathbb F_p[X]$: $\\mu_p(g)=(-1)^r$ if $g$ is squarefree with $r$ monic irreducible factors, and $\\mu_p(g)=0$ otherwise. For monic $g=X^n+b_1X^{n-1}+\\dots+b_n$ and $\\theta=X^n+c_1X^{n-1}+\\dots+c_n$, set $g\\cdot\\theta=\\sum_{j=1}^n b_jc_j\\in\\mathbb F_p$. Let $e_p(x)=\\exp(2\\pi i x/p)$; this is well defined for $x\\in\\mathbb F_p$. $\\mathbb E_{g\\in\\mathcal M_n(\\mathbb F_p)}$ denotes the average over the $p^n$ monic polynomials of degree $n$. For $n\\in\\mathbb N$ and $\\tau>0$, the statement $\\mathrm{TC}(n,\\tau)$ says: there is a constant $C=C(n,\\tau)$ such that for all sufficiently large primes $p$,\n$$\\sup_{0\\ne h\\in\\mathcal A_{\\le n-1}(\\mathbb F_p),\\ \\theta\\in\\mathcal M_n(\\mathbb F_p)}\\Big|\\mathbb E_{g\\in\\mathcal M_n(\\mathbb F_p)}\\mu_p(g)\\mu_p(g+h)\\,e_p(g\\cdot\\theta)\\Big|\\le C\\,p^{-\\tau}.$$\nConjecture: for every $n\\ge 3$, $\\mathrm{TC}(n,\\tfrac{n-1}{2})$ holds.\n\nRemarks. By Plancherel, $\\mathrm{TC}(n,\\tau)$ fails for every $\\tau>n/2$. The exponent $(n-1)/2$ allows for the loss of one dimension caused by translation invariance $g(X)\\mapsto g(X+t)$ when $\\theta=0$. The paper proves $\\mathrm{TC}(n,k/2)$ for $n\\ge 4k+8$ (Theorem ChowlaMain), and shows that $\\mathrm{TC}(n,\\tau)$ with $4n/(n+2)<\\tau\\le n/2$ implies the strong Van der Waerden conjecture in degree $n\\ge 7$.",
+   "source_tex": "For all $n \\geq 3$, $\\TC(n, \\frac{n-1}{2})$ holds.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Algebraic Number Theory"
+}

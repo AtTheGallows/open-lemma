@@ -1,0 +1,28 @@
+{
+ "arxiv": "2610.19775",
+ "version": "v1",
+ "title": "On the Lattice Tilings by Lee Balls: Q-Polynomials, Group-Ring Equations, and a Decision Algorithm",
+ "authors": [
+  "Ang Xiao",
+  "Yue Zhou"
+ ],
+ "date": "2026-10-14",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "More than 50 years ago, Golomb and Welch conjectured that no tilings of $\\mathbb{Z}^n$ by Lee balls of radius $r$ exist for $n \\geq 3$ and $r \\geq 2$. This conjecture remains open even under the additional assumption that the tiling is a lattice tiling. In general, there are two known effective approaches to the lattice case which are based on symmetric polynomials and on the arithmetic of group-ring equations, respectively. In this paper, we develop both approaches. First, we determine all coefficients of the Q-polynomials associated with Lee balls; previously, only leading coefficients and certain special cases were known. Second, for arbitrary radii, we give necessary and sufficient conditions for the existence of lattice tilings by Lee balls in terms of group-ring equations, extending earlier results for radii $r=2$ and $3$. We then derive new necessary conditions for such tilings. For every radius $3\\le r\\le 50$, we prove that the set of dimensions for which no lattice tiling exists has positive density in \\(\\mathbb{Z}^+\\). We also give an algorithm that combines the available necessary conditions and apply it to all pairs $(n,r)$ for which the corresponding Lee ball of radius $r$ and dimension $n$ has size less than $2^{30}$. Among these $1{,}358$ pairs, the combined method excludes $1{,}356$, leaving only $(n,r)=(35,3)$ and $(805,3)$.",
+ "problems": [
+  {
+   "id": "2610.19775-01",
+   "label": null,
+   "attribution": "Golomb and Welch",
+   "statement": "For $x,y\\in\\mathbb{Z}^n$ let $d_L(x,y)=\\sum_{i=1}^n |x_i-y_i|$ (the Lee / $\\ell_1$ metric). The Lee ball of radius $r$ is $B^n(r)=\\{x\\in\\mathbb{Z}^n : d_L(x,0)\\le r\\}$, so $|B^n(r)|=\\sum_{i=0}^{\\min(n,r)}2^i\\binom{n}{i}\\binom{r}{i}$. A tiling of $\\mathbb{Z}^n$ by $B^n(r)$ is a set $C\\subseteq\\mathbb{Z}^n$ such that the translates $B^n(r)+c$, $c\\in C$, partition $\\mathbb{Z}^n$. Equivalently, $C$ is a perfect $r$-error-correcting Lee code in $\\mathbb{Z}^n$. The set $C$ need not be a lattice or periodic.\n\nConjecture (Golomb–Welch, 1970): for all integers $n\\ge 3$ and $r\\ge 2$, there is no tiling of $\\mathbb{Z}^n$ by $B^n(r)$.\n\n(Tilings do exist when $n\\in\\{1,2\\}$ or $r=1$. A weaker form, still open, restricts to lattice tilings, where $C$ is a subgroup of $\\mathbb{Z}^n$. That form is equivalent to the claim that no finite abelian group $G$ with an inverse-closed generating set $\\{\\pm g_1,\\dots,\\pm g_n\\}$ has $|G|=|B^n(r)|$ and a Cayley graph of diameter $\\le r$.)",
+   "source_tex": "There is no tiling of $ \\Z^n $ by the Lee ball $ B^n(r) $ for $ n\\ge3 $ and $ r\\ge2$.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Designs & Codes"
+}

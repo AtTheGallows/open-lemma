@@ -1,0 +1,29 @@
+{
+ "arxiv": "2610.20242",
+ "version": "v2",
+ "title": "On the Hardy--Littlewood--Chowla conjecture",
+ "authors": [
+  "Guangshi Lü",
+  "Zhiwei Wang",
+  "Jie Wu"
+ ],
+ "date": "2026-10-14",
+ "category": "math.NT",
+ "area": "Number Theory",
+ "abstract": "An old conjecture dating back at least to Hildebrand's work in 1989, asserts that the Möbius function exhibits cancellation on shifted primes; that is, $$\\sum_{p\\le x}μ(p+2)=o(π(x)),\\quad \\text{or equivalently}\\quad \\sum_{n\\le x}Λ(n)μ(n+2)=o(x).$$ This is also a well-known model case for the parity problem in sieve theory. In this paper, we prove this conjecture. As an application, we show that each of the two sets $\\{p:\\, μ(p+2)=1\\}$ and $\\{p:\\, μ(p+2)=-1\\}$ has asymptotic density $1/2$ among the primes $p$ with $μ^2(p+2)=1$: \\begin{equation*} \\lim_{x\\to\\infty} \\frac{\\#\\{p\\le x:\\ μ(p+2)=κ\\}} {\\#\\{p\\le x:\\ μ^2(p+2)=1\\}} =\\frac12, \\quad κ\\in\\{-1,\\,1\\}. \\end{equation*}",
+ "problems": [
+  {
+   "id": "2610.20242-01",
+   "label": "conj-HLC",
+   "attribution": "Hardy–Littlewood–Chowla",
+   "statement": "Let $\\mu$ be the Möbius function ($\\mu(n)=(-1)^{\\Omega(n)}$ if $n$ is squarefree, $0$ otherwise) and $\\Lambda$ the von Mangoldt function ($\\Lambda(n)=\\log p$ if $n=p^\\nu$ with $p$ prime and $\\nu\\ge1$, $0$ otherwise). Convention: $\\mu(m)=\\Lambda(m)=0$ for $m\\le 0$; this is only implicit in the source and affects only finitely many terms. Let $k,\\ell\\ge 0$ be integers and let $h_1,\\dots,h_k,a_1,\\dots,a_\\ell$ be pairwise distinct fixed integers. Conjecture: as $x\\to\\infty$,\n$$\\sum_{n\\le x}\\mu(n+h_1)\\cdots\\mu(n+h_k)\\,\\Lambda(n+a_1)\\cdots\\Lambda(n+a_\\ell)=(\\mathfrak S_{k,\\ell}+o(1))\\,x,$$\nwhere $\\mathfrak S_{k,\\ell}=0$ if $k>0$, and if $k=0$ then $\\mathfrak S_{0,\\ell}=\\mathfrak S_\\ell:=\\prod_p(1-1/p)^{-\\ell}\\bigl(1-|\\{a_1,\\dots,a_\\ell\\} \\bmod p|/p\\bigr)$ (the Hardy–Littlewood singular series; the empty product is $1$). Special cases: $k=0$ is the Hardy–Littlewood prime $\\ell$-tuples conjecture (it includes the twin prime conjecture); $\\ell=0$ is Chowla's conjecture; $k=\\ell=1$, $a_1=0$ is $\\sum_{p\\le x}\\mu(p+h)=o(\\pi(x))$. The paper claims a proof only for this last case. The general conjecture remains open.",
+   "source_tex": "\\label{conj-HLC}\n\tFor any integer $k,\\, \\ell \\geq 0$, let $h_1, \\ldots, h_k, a_1, \\ldots, a_{\\ell}$ be distinct integers. Then we have\n\t\\begin{equation}\\label{HLC-conj}\n\t\t\\sum_{n \\leq x} \\mu(n+h_1) \\cdots \\mu(n+h_k)\n\t\t\\Lambda(n+a_1) \\cdots \\Lambda(n+a_{\\ell})\n\t\t=\\big(\\mathfrak{S}_{k,\\, \\ell}+o(1)\\big) x.\n\t\\end{equation}\nwhere $\\mathfrak{S}_{k, \\ell} = \\mathfrak{S}_{\\ell}$ as in \\eqref{eq:HL-singular-series} if $k=0$ and $\\mathfrak{S}_{k, \\ell} =0$ if $k>0$. In particular, when $k=\\ell=1$ and $a_1=0$, then \\eqref{HLC-conj} reduces to the M\\\"obius function on shifted primes:\n\t$\\sum_{n \\leq x} \\mu\\bigl(n+h_1\\bigr)  \\Lambda(n) =o(x),$\nor equivalently\n\\begin{align}\\label{HLC-1-0}\n\t\\sum_{p \\leq x} \\mu\\bigl(p+h_1\\bigr) =o\\big(\\pi(x)\\big).\n\\end{align}",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Analytic Number Theory"
+}

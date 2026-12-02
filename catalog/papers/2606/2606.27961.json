@@ -1,0 +1,41 @@
+{
+ "arxiv": "2606.27961",
+ "version": "v1",
+ "title": "Transversal Difference Numbers in Finite Abelian Quotients",
+ "authors": [
+  "Mugurel Barcau",
+  "Vicenţiu Paşol",
+  "George C. Ţurcaş"
+ ],
+ "date": "2026-06-26",
+ "category": "math.NT",
+ "area": "Number Theory",
+ "abstract": "Given \\(H\\leq G\\) finite abelian groups, a transversal \\(T\\subseteq G\\) for \\(G/H\\) has fixed size \\(|G/H|\\), but its ambient difference support \\(D(T)=T-T\\) can vary with the embedding of \\(H\\) in \\(G\\). We call $ δ(G,H)=\\min_T |D(T)| $ the transversal difference number of the pair \\((G,H)\\). This invariant is related to finite abelian factorisation, tiling complements, and small-sumset questions, and is motivated by recent work regarding ambient Galois labels in CRT transforms for cyclotomic-subfield homomorphic encryption. We prove various results regarding this invariant, including a general lower bound $δ(G,H)\\geq 2|G/H|-m(G,H), $ where \\(m(G,H)\\) is the largest order of a subgroup of \\(G\\) disjoint from \\(H\\). The bound is sharp for cyclic quotients, and Kneser's theorem gives a cross-transversal estimate leading to exact product families with one nonsplit cyclic coordinate and arbitrary split factors. These results isolate the first genuinely new residual obstruction, namely the same-prime square plane \\[ G=(\\mathbb Z/p^2\\mathbb Z)^2,\\qquad H=pG. \\] For odd \\(p\\), this case is the technical core of the paper. Here transversals are graphs of functions \\(\\mathbb F_p^2\\to \\mathbb F_p^2\\), and \\(D(T)\\) decomposes into carry-corrected finite-field derivative images. We conjecture that \\[ δ(G,H)=(2p-1)^2 \\] for all odd primes \\(p\\), prove the unconditional lower bound \\(3p^2-p-1\\), and give small-prime, probabilistic, and fixed-polynomial evidence for the conjecture.",
+ "problems": [
+  {
+   "id": "2606.27961-01",
+   "label": "conj:odd-square-plane-box",
+   "attribution": null,
+   "statement": "Let $p$ be an odd prime, $G_p=(\\mathbb Z/p^2\\mathbb Z)^2$ and $H_p=pG_p$. A transversal $T\\subseteq G_p$ for $G_p/H_p$ is a set containing exactly one element from each coset of $H_p$ (so $|T|=p^2$). Let $D(T)=T-T=\\{t-t':t,t'\\in T\\}$ and $\\delta(G_p,H_p)=\\min_T |D(T)|$.\n\nConjecture: for every odd prime $p$, $\\delta(G_p,H_p)=(2p-1)^2$. The upper bound is attained by the coordinate box $\\{0,\\dots,p-1\\}^2$, so the content of the conjecture is the lower bound.\n\nEquivalent finite-field form. For $x\\in\\mathbb F_p^2$, let $[x]\\in\\{0,\\dots,p-1\\}^2$ be the coordinatewise standard lift. For $u,x\\in\\mathbb F_p^2$, define the carry vector $c_u(x)=([x+u]-[x]-[u])/p$, computed in $\\mathbb Z^2$ and reduced mod $p$. Its coordinates lie in $\\{0,-1\\}$. For $f:\\mathbb F_p^2\\to\\mathbb F_p^2$, set $d_uf(x)=f(x+u)-f(x)+c_u(x)$ and $A_u(f)=\\{d_uf(x):x\\in\\mathbb F_p^2\\}$. Then $|T_f-T_f|=\\sum_u |A_u(f)|$ for $T_f=\\{[x]+p[f(x)]\\}$, and the conjecture says that for every $f:\\mathbb F_p^2\\to\\mathbb F_p^2$,\n$$\\sum_{u\\in\\mathbb F_p^2}|A_u(f)|\\ \\ge\\ (2p-1)^2.$$\nThe minimum is attained by $f=0$. The paper proves the bound $\\ge 3p^2-p-1$.",
+   "source_tex": "\\label{conj:odd-square-plane-box}\nFor every odd prime $p$,\n\\[\n  \\delta\\bigl((\\mathbb Z/p^2\\mathbb Z)^2,\n              p(\\mathbb Z/p^2\\mathbb Z)^2\\bigr)=(2p-1)^2.\n\\]\nEquivalently, for every function $f:\\mathbb F_p^2\\to\\mathbb F_p^2$,\n\\[\n  \\sum_{u\\in\\mathbb F_p^2}|A_u(f)|\\geq (2p-1)^2.\n\\]",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2606.27961-02",
+   "label": "conj:higher-rank-box",
+   "attribution": null,
+   "statement": "Let $H\\le G$ be finite abelian groups. A transversal for $G/H$ is a set $T\\subseteq G$ containing exactly one element of each coset of $H$ (so $|T|=|G/H|$). Its difference set is $D(T)=T-T=\\{t-t' : t,t'\\in T\\}$ (with $0\\in D(T)$). The transversal difference number is $\\delta(G,H)=\\min_T |D(T)|$, the minimum over all transversals $T$ of $G/H$.\n\nConjecture. For every odd prime $p$ and every integer $r\\ge 1$,\n$$\\delta\\bigl((\\mathbb Z/p^2\\mathbb Z)^r,\\; p(\\mathbb Z/p^2\\mathbb Z)^r\\bigr)=(2p-1)^r.$$\n\nEquivalently: identify $G/H\\cong\\mathbb F_p^r$ and $H\\cong\\mathbb F_p^r$. Every transversal is $T_f=\\{\\tilde x + p\\,\\widetilde{f(x)} : x\\in\\mathbb F_p^r\\}$ for a function $f:\\mathbb F_p^r\\to\\mathbb F_p^r$, where $\\tilde{\\ }$ is the digit lift $\\{0,\\dots,p-1\\}$. The coordinate box $\\{0,\\dots,p-1\\}^r$ (i.e. $f\\equiv 0$) gives $|D(T)|=(2p-1)^r$, so the upper bound is immediate; the content is the lower bound $|D(T_f)|\\ge(2p-1)^r$ for all $f$. The case $r=1$ is proved in the paper (cyclic case); $r=2$ is the paper's separate central conjecture (proved lower bound $3p^2-p-1$, with small-prime certificates); $r\\ge3$ is fully open. The general lower bound from the paper gives only $2p^r-1$ here.",
+   "source_tex": "\\label{conj:higher-rank-box}\nFor every odd prime $p$ and every $r\\geq 1$,\n\\[\n  \\delta\\bigl((\\mathbb Z/p^2\\mathbb Z)^r,\n  p(\\mathbb Z/p^2\\mathbb Z)^r\\bigr)=(2p-1)^r.\n\\]",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Arithmetic Geometry"
+}

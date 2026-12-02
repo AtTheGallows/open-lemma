@@ -1,0 +1,39 @@
+{
+ "arxiv": "2605.17501",
+ "version": "v2",
+ "title": "The (n-2,2)-Spectrum of a Graph",
+ "authors": [
+  "Boris Shapiro"
+ ],
+ "date": "2026-05-17",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "We study a representation-theoretic refinement of the ordinary Laplacian spectrum of a graph. Given a graph $G$ on $n$ vertices, one may associate to it the element \\[ X_G=\\sum_{ij\\in E(G)} (ij)\\in \\C[S_n]. \\] The action of $X_G$ in irreducible representations of $S_n$ produces spectral invariants of graphs. The standard representation $(n-1,1)$ recovers the ordinary graph Laplacian spectrum, up to the elementary affine change $X_G=mI-L_G$, where $m=|E(G)|$. The next component, $(n-2,2)$, gives the first representation-theoretic correction. We give an explicit edge-space model for this component, derive a concrete coordinate formula for the induced operator, give a conceptual formula for all trace moments, specialize it to trees as universal linear combinations of support-forest counts, and then compute the first three moments explicitly. The third moment is expressed in terms of three-edge subgraph counts. We also introduce a weighted trace polynomial and prove that this weighted refinement already reconstructs every tree from the second moment, except for a single exceptional value of $n$ where the fourth moment suffices. Finally we discuss the relation with the invariant-theoretic approach of Thiéry \\cite{Thiery} and formulate a more explicit support-forest-profile conjecture for the unweighted graph isomorphism problem for trees.",
+ "problems": [
+  {
+   "id": "2605.17501-01",
+   "label": null,
+   "attribution": "Spectral support-forest-profile conjecture",
+   "statement": "Let $T$ be a finite simple tree on vertex set $[n]=\\{1,\\dots,n\\}$ with $m=n-1$ edges. Define $X_T=\\sum_{\\{i,j\\}\\in E(T)} (i\\,j)\\in\\mathbb C[S_n]$ (sum of the transpositions given by the edges). For an irreducible representation $\\rho_\\lambda$ of $S_n$, $\\mathrm{Spec}_\\lambda(T)$ is the multiset of eigenvalues of $\\rho_\\lambda(X_T)$ (well-defined up to relabelling of vertices since $X_T$ changes by conjugation). For $\\lambda=(n-1,1)$ one has $\\rho_{(n-1,1)}(X_T)\\cong mI-L_T$ restricted to $\\mathbf 1^\\perp$, so $\\mathrm{Spec}_{(n-1,1)}$ is equivalent to the Laplacian spectrum of $T$. Equivalently, the permutation module on $2$-subsets decomposes as $M^{(n-2,2)}=S^{(n)}\\oplus S^{(n-1,1)}\\oplus S^{(n-2,2)}$, and $X_T$ acts on it as $mI-L(F_2(T))$, where $F_2(T)$ is the 2-token graph (vertices: 2-subsets of $[n]$; $\\{a,b\\}\\sim\\{a,c\\}$ iff $bc\\in E(T)$); hence, given the Laplacian spectrum, knowing $\\mathrm{Spec}_{(n-2,2)}(T)$ is equivalent to knowing the Laplacian spectrum of $F_2(T)$.\n\nConjecture (Shapiro): if $T_1,T_2$ are trees on $n$ vertices with $\\mathrm{Spec}_{(n-1,1)}(T_1)=\\mathrm{Spec}_{(n-1,1)}(T_2)$ and $\\mathrm{Spec}_{(n-2,2)}(T_1)=\\mathrm{Spec}_{(n-2,2)}(T_2)$, then $T_1\\cong T_2$. (The paper phrases this also via the 'support-forest profile', i.e. the moments $\\mathrm{tr}\\,\\rho_{(n-2,2)}(X_T)^r$ for $1\\le r\\le n(n-3)/2$, which are equivalent to the $(n-2,2)$-spectrum; we take the spectral formulation as the precise statement.)",
+   "source_tex": "Let $T_1$ and $T_2$ be trees on $n$ vertices.  If $T_1$ and $T_2$ have the\nsame Laplacian spectrum and the same $(n-2,2)$ support-forest profile, then\n$T_1$ and $T_2$ are isomorphic.\nEquivalently, no two non-isomorphic trees have identical $(n-1,1)$- and\n$(n-2,2)$-spectra.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2605.17501-02",
+   "label": null,
+   "attribution": "Subtree separation form",
+   "statement": "Let $n\\ge 4$ and let $T$ be a tree (finite, simple, connected, acyclic) on vertex set $[n]$ with $m=n-1$ edges. Let $X_T=\\sum_{ij\\in E(T)}(i\\,j)\\in\\mathbb{C}[S_n]$. For $\\lambda\\vdash n$, let $\\mathrm{Spec}_\\lambda(T)$ be the multiset of eigenvalues of $X_T$ acting on the Specht module $S^\\lambda$; it depends only on the isomorphism class of $T$. Then $\\mathrm{Spec}_{(n-1,1)}(T)=\\{m-\\mu_k: k=2,\\dots,n\\}$, where $0=\\mu_1\\le\\mu_2\\le\\dots\\le\\mu_n$ is the Laplacian spectrum of $T$. Let $W_n\\cong S^{(n-2,2)}$, of dimension $n(n-3)/2$, and $M_r^{(2)}(T)=\\operatorname{tr}\\big((X_T|_{W_n})^r\\big)$. For trees, each $M_r^{(2)}(T)$ equals a universal linear combination of counts of embedded support forests of $T$ with at most $r$ edges. The values of these combinations, for $1\\le r\\le \\dim W_n$, form the $(n-2,2)$ support-forest profile, which carries the same information as $\\mathrm{Spec}_{(n-2,2)}(T)$.\n\nConjecture (subtree-separation form). The values $M_r^{(2)}(T)$ ($r\\ge1$), together with the Laplacian spectrum of $T$, determine, for every forest $F$, the number of subgraphs of $T$ isomorphic to $F$ (the embedded forest counts of $T$). In particular, if $T_1,T_2$ are trees on $n$ vertices with the same Laplacian spectrum and the same $(n-2,2)$-spectrum, then $T_1\\cong T_2$.\n\nNote on interpretation. If \"determine\" means only that these data are a function of the stated invariants on trees with $n$ vertices, the first sentence is equivalent to the \"in particular\" sentence, because the forest counts include the count of copies of $T$ itself. The source, however, calls this form \"still stronger\". It may intend that the forest counts are recovered from the moments and the Laplacian data by universal (e.g. degree-by-degree linear) inversion formulas, and under that reading the statement is genuinely stronger.",
+   "source_tex": "The universal support-subgraph-counting combinations arising from\n$M_r^{(2)}(T)$, together with the Laplacian spectrum, determine all\nembedded forest counts of $T$.  In particular they distinguish trees.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Spectral Graph Theory"
+}

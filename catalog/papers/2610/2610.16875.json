@@ -1,0 +1,27 @@
+{
+ "arxiv": "2610.16875",
+ "version": "v1",
+ "title": "Iterated Graph Systems (III): Alexander-Orbach conjecture on hierarchical lattices",
+ "authors": [
+  "Ziyu Neroli"
+ ],
+ "date": "2026-10-12",
+ "category": "math.PR",
+ "area": "Probability & Statistics",
+ "abstract": "Can the Alexander-Orbach conjecture hold on hierarchical lattices? We construct Gromov-Hausdorff-Prokhorov scaling limits of critical percolation clusters on hierarchical lattices in the chemical metric and determine the typical spectral dimensions of the associated diffusions. These dimensions are dense in $(1,2)$; however, outside a narrow region in dimension space, we prove that the Alexander-Orbach conjecture fails on every hierarchical lattice under consideration.",
+ "problems": [
+  {
+   "id": "2610.16875-01",
+   "label": "conj:ao-global",
+   "attribution": null,
+   "statement": "Setting (from Neroli, \"Iterated Graph Systems (III)\"; several definitions are only referenced, not reproduced, in the excerpt). A classical EIGS (edge iterated graph system) hierarchical lattice is given by a finite rule: a finite connected graph $R$ with two distinguished terminal vertices $v_+,v_-$; the level-$n$ graph $G_n$ is obtained by repeatedly substituting a copy of $R$ (glued along its terminals) for every edge of $G_{n-1}$ (e.g. the diamond lattice, where $R$ is a 4-cycle with opposite terminals). Run Bernoulli bond percolation with parameter $p$ on $G_n$; the terminal-connection probability satisfies a recursion $\\pi_n = f_R(\\pi_{n-1})$, and the critical point $p_c(R)\\in(0,1)$ is the nontrivial fixed point of $f_R$. At $p=p_c(R)$, condition on $v_+\\leftrightarrow v_-$ and consider the full terminal-connected cluster $\\mathfrak C_n$ with the chemical (graph/shortest-path) metric $d_{\\mathrm{ch}}$. The paper constructs a Gromov–Hausdorff–Prokhorov scaling limit $\\mathfrak C$ (a random metric measure space) and a natural limiting diffusion on it (via a resistance form). Associated exponents: the Minkowski dimension $\\dim_B(\\mathfrak C,d_{\\mathrm{ch}})$ (expressed through the spectral radius $\\rho(\\mathbf M_{\\mathfrak C})$ of a mean offspring matrix of a multitype branching structure and the chemical scaling factor $\\ell^{\\mathrm{ch}}_{\\mathfrak C}$, e.g. $\\dim_B=\\log\\rho(\\mathbf M_{\\mathfrak C})/\\log\\ell^{\\mathrm{ch}}_{\\mathfrak C}$ in the paper's setup), and a resistance dimension $\\dim_R(\\mathfrak C,d_{\\mathrm{ch}})$ (scaling exponent of effective resistance relative to chemical distance). The typical spectral dimension of the diffusion is $\\dim_S^{(N)}(\\mathfrak C)=\\frac{2\\dim_B}{\\dim_B+\\dim_R}$ (consistent with the paper's remarks: $\\dim_S^{(N)}=4/3 \\iff \\dim_B = 2\\dim_R$, and $\\dim_B>2\\dim_R \\Rightarrow \\dim_S^{(N)}>4/3$). The paper proves $\\dim_S^{(N)}\\neq 4/3$ outside a narrow region of the $(\\dim_B,\\dim_R)$ plane (in particular whenever $\\dim_B\\ge 2$ or $\\dim_B\\le 4/3$) and that the set of values $\\dim_S^{(N)}$ is dense in $(1,2)$.\n\nConjecture. For every finite classical EIGS rule, at its own critical point $p_c$, the typical spectral dimension of the natural limiting diffusion on the full terminal-connected critical cluster satisfies $\\dim_S^{(N)}(\\mathfrak C)\\neq 4/3$; i.e. the Alexander–Orbach conjecture $d_s=4/3$ fails on every classical EIGS hierarchical lattice.\n\nAmbiguity note: the precise definitions of \"classical EIGS\", of $\\dim_R$ (which involves the law of a random fixed point of a shortest-path/resistance recursion at $p_c$, generally not in closed form), and of the \"natural\" diffusion are not contained in the excerpt; the formula for $\\dim_S^{(N)}$ above is inferred from the surrounding text.",
+   "source_tex": "\\label{conj:ao-global}\nFor every classical EIGS hierarchical lattice at its own critical point, the typical spectral dimension of the natural limiting diffusion on the full terminal-connected cluster satisfies\n\\[\n\\dimspec^{(\\mathrm N)}(\\mathfrak C) \\neq \\frac{4}{3}.\n\\]\nThat is, the Alexander-Orbach conjecture does not hold on any classical EIGS hierarchical lattice.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Probability"
+}

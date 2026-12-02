@@ -1,0 +1,28 @@
+{
+ "arxiv": "2609.08012",
+ "version": "v1",
+ "title": "Kalai's Conjecture for Tight Trees",
+ "authors": [
+  "Dhruv Mubayi",
+  "Jacques Verstraete"
+ ],
+ "date": "2026-09-07",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "Let $r \\ge 2$ and $t \\ge 1$. It is shown that if $T$ is an $r$-uniform tight tree with $t$ edges and $H$ is a $T$-free $r$-uniform hypergraph, then $|E(H)|\\le (t-1)|\\sh H|/r$, where $\\sh H$ is the $(r-1)$-shadow of $H$. \\iffalse Equality holds only for $(n,t + r - 2,r)$-designs.\\fi The bound is tight infinitely often, and establishes Kalai's Conjecture, whose $r=2$ case is the Erd\\H os-Sós Conjecture. The proof was found by GPT-6 Astra, extending its method of proof for the Erd\\H os-Sós conjecture to the hypergraph setting. It is noteworthy that previous proofs of special cases of the Erd\\H os-Sós conjecture do not extend to give tights bounds in the hypergraph setting. A strengthening of the Erd\\H os-Sós conjecture due to the authors about tight lower bounds on the number of copies of a tree in a graph with average degree $d \\ge t-1\\ge 0$ remains open.",
+ "problems": [
+  {
+   "id": "2609.08012-02",
+   "label": "conj:hypcount",
+   "attribution": null,
+   "statement": "**Definitions.** An $r$-graph $H$ is a simple $r$-uniform hypergraph: $E(H)$ is a set of $r$-element subsets of $V(H)$, with no repeated edges. A *tight $r$-tree* is defined recursively. A single $r$-edge is a tight tree. If $T$ is a tight tree, $f$ is an $(r-1)$-subset of some edge of $T$, and $v\\notin V(T)$ is a new vertex, then the hypergraph $T+(f\\cup\\{v\\})$ is a tight tree. A tight tree with $t$ edges therefore has $t+r-1$ vertices. For $r=2$ these are exactly the ordinary trees with $t$ edges. The case $t=0$ (the empty tree) is allowed only through the condition $t-1\\ge 0$, so we take $t\\ge 1$. $N_T(H)$ is the number of injective maps $\\varphi:V(T)\\to V(H)$ such that $\\varphi(e)\\in E(H)$ for every $e\\in E(T)$ (labelled copies of $T$). The falling factorial is $(d)_t=d(d-1)\\cdots(d-t+1)$.\n\n**Conjecture (Mubayi–Verstraete).** Let $n\\ge r\\ge 2$ and $t\\ge 1$, and let $d$ be a real number with $d\\ge t-1$. Let $H$ be an $n$-vertex $r$-graph with $|E(H)|\\ge \\frac{d}{r}\\binom{n}{r-1}$. Then for every tight $r$-tree $T$ with $t$ edges,\n$$N_T(H)\\ \\ge\\ (r-1)!\\binom{n}{r-1}(d)_t .$$\nEquivalently, take $d=r|E(H)|/\\binom{n}{r-1}$, the average $(r-1)$-degree. If $d\\ge t-1$, the inequality must hold.\n\n**Notes on ambiguity.**\n1. The source does not say whether $d$ is real or an integer. The reading \"average degree $d$\" suggests real $d$. With real $d\\in(t-1,t)$ the right-hand side is small but positive.\n2. For $r=2$ this is the authors' strengthening of their counting conjecture with $d_0(t)=t-1$, which is open even for paths. In that case it implies Erdős–Sós. Kalai's Conjecture is the extremal version, which is proved in the paper.",
+   "source_tex": "\\label{conj:hypcount}\n\t\tLet $n \\geq r \\geq 2$, let $d \\geq t - 1 \\geq 0$, and let $H$ be an $n$-vertex $r$-uniform hypergraph with at least $\\frac{d}{r}{n \\choose r - 1}$ edges. Then for any tight tree $T$ with $t$ edges,\n\t\t\\begin{equation}\n\t\t\tN_T(H) \\geq (r-1)!{n\\choose r-1}(d)_t.\n\t\t\\end{equation}",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Hypergraphs & Set Systems"
+}

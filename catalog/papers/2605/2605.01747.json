@@ -1,0 +1,28 @@
+{
+ "arxiv": "2605.01747",
+ "version": "v1",
+ "title": "A bibasic double sum extension of a $q$-binomial theorem arising out of subspace enumeration",
+ "authors": [
+  "Gaurav Bhatnagar",
+  "Amritanshu Prasad"
+ ],
+ "date": "2026-05-03",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "We prove a conjecture that arose in the context of a subspace enumeration problem over finite fields. We prove, more generally, a bibasic, double-sum identity, which extends a $q$-analogue of the (terminating) binomial theorem.",
+ "problems": [
+  {
+   "id": "2605.01747-02",
+   "label": "conj:2",
+   "attribution": "Prasad and Ram",
+   "statement": "Let $q$ be a prime power, $m\\ge 0$, $n=3m$, and $T\\in M_{3m}(\\mathbb F_q)$. For a subspace $W\\subseteq\\mathbb F_q^{n}$, set $W_0=0$ and $W_i=W+TW+\\dots+T^{i-1}W$. Its dimension sequence is $(j_1,j_2,\\dots)$ with $j_i=\\dim W_i-\\dim W_{i-1}$. This is a weakly decreasing sequence. Let $\\sigma^T_{(m,m,m)}$ be the number of subspaces $W$ whose dimension sequence is $(m,m,m,0,\\dots)$, i.e. $\\dim W=m$ and $W\\oplus TW\\oplus T^2W=\\mathbb F_q^{3m}$. For $\\mathbf j=(j_1,j_2,j_3)\\in\\mathbb Z_{\\ge0}^3$ with $|\\mathbf j|=j_1+j_2+j_3=3m$, let\n$$Y^T_{\\mathbf j}=\\#\\{W_1\\subseteq W_2\\subseteq W_3\\ :\\ T(W_i)\\subseteq W_i,\\ \\dim(W_i/W_{i-1})=j_i\\}$$\nwith $W_0=0$. Since $|\\mathbf j|=3m$, necessarily $W_3=\\mathbb F_q^{3m}$. This count is invariant under permuting $\\mathbf j$.\n\nConjecture (Prasad–Ram, unpublished): for every $T\\in M_{3m}(\\mathbb F_q)$,\n$$\\sigma^T_{(m,m,m)}=q^{m^2-m}\\sum_{|\\mathbf j|=3m} q^{\\frac13\\left(\\sum_{i=1}^3\\binom{j_i}{2}-g(j_1,j_2,j_3)\\right)}\\,Y^T_{\\mathbf j}\\,\\omega^{j_2+2j_3},$$\nwhere the sum runs over all ordered triples of nonnegative integers summing to $3m$, and $\\omega$ is (presumably) a primitive cube root of unity.\n\nAMBIGUITY / MISSING DATA: the function $g(j_1,j_2,j_3)$ is defined in the paper's earlier Conjecture 1 (eq. conj1), which is not reproduced in the given excerpt. The exponent must be an integer, or the expression combined with $\\omega$ must make sense. The statement cannot be checked without that definition. The paper proves only the specialization to scalar $T$, where $Y^T_{\\mathbf j}=\\begin{bmatrix}3m\\\\ j_1,j_2,j_3\\end{bmatrix}_q$ and $\\sigma^T_{(m,m,m)}=\\delta_{m,0}$ (Conjecture 1). The general-$T$ statement remains open.",
+   "source_tex": "\\label{conj:2} For any $T\\in M_{3m}(\\Fq)$:\n\\begin{equation}\\label{eq:conj2}\n  \\sigma^T_{(m,m,m)} = q^{m^2-m}\\sum_{\\sumj=3m} q^{\\frac 13\\left(\\sum_{i=1}^3 \\binom{j_i}{2} - g(j_1,j_2,j_3)\\right)} Y^T_{\\j} \\omega^{j_2+2j_3},\n\\end{equation}\nwith $g(j_1,j_2,j_3)$ as in \\eqref{conj1}.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Partitions & q-Series"
+}

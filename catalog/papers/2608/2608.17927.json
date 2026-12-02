@@ -1,0 +1,40 @@
+{
+ "arxiv": "2608.17927",
+ "version": "v3",
+ "title": "Near-unit-root persistence of symmetric and asymmetric stable autoregressive sequences",
+ "authors": [
+  "José Ricardo G. Mendonça",
+  "Boubaker Smii"
+ ],
+ "date": "2026-08-18",
+ "category": "math.PR",
+ "area": "Probability & Statistics",
+ "abstract": "For an AR($1$) sequence with coefficient $0 < a < 1$, the probability of staying above zero decays exponentially in the number of steps; at the unit root $a=1$ it decays polynomially, with order $n^{-1/2}$ for symmetric increments. We study this transition for AR($1$) sequences driven by symmetric and asymmetric $α$-stable innovations. We write $Λ(a,α)$ for the symmetric exponential persistence rate and $Λ(a,α,ρ)$ for the rate of a strictly stable law with positivity parameter $ρ$. The entire chain admits an exact representation through a single stable Lévy process observed on a geometrically expanding time grid. In the symmetric case, comparison with continuous half-line survival gives $Λ(a,α) \\leq \\fracα{2}\\log{(1/a)}$. For $0 < α< 2$, this bound disproves the stable specialization of a conjecture of Hinrichs, Kolb and Wachtel concerning regularly varying innovation tails. Combining stable closure under subsampling with a monotonicity coupling yields a lower bound of the same near-unit order. This proves $Λ(a,α) \\asymp \\log{(1/a)}$ as $a \\uparrow 1$ and shows that $Λ(a,α)/\\log{(1/a)}$ converges to a limit in $(0,α/2]$ equal to the supremum of that ratio over $0 < a < 1$. A Lamperti transformation reduces identification of this constant to a dense-sampling problem for a stationary stable Ornstein-Uhlenbeck process. Existing Gaussian theory determines the sharp value at $α=2$; for $0 < α< 2$, rescued crossings between observations remain the obstacle. For asymmetric strictly stable innovations with $α\\neq 1$ and admissible $ρ\\in(0,1)$, the corresponding bounds are $Λ(a,α,ρ) \\leq α(1-ρ)\\log{(1/a)}$ and $Λ(a,α,ρ) \\asymp \\log{(1/a)}$. At $α=2$, only the symmetric case $ρ=1/2$ occurs.",
+ "problems": [
+  {
+   "id": "2608.17927-01",
+   "label": "conj:sharp",
+   "attribution": "Sharp near-unit constant",
+   "statement": "Fix $0<\\alpha<2$ and let $\\xi_1,\\xi_2,\\dots$ be i.i.d. symmetric $\\alpha$-stable random variables, $\\mathbb{E}e^{i u\\xi_1}=e^{-|u|^\\alpha}$ (the scale does not affect the statement). For $0<a<1$ consider the AR(1) sequence $X_n=aX_{n-1}+\\xi_n$, $n\\ge1$, with $X_0=0$. (The excerpt does not state the initial condition explicitly; $X_0=0$ is the standard convention. The exponential rate is expected not to depend on it.) The persistence rate $\\Lambda(a,\\alpha)$ is defined by\n$$\\Lambda(a,\\alpha)=-\\lim_{n\\to\\infty}\\frac1n\\log\\mathbb{P}(X_1>0,\\dots,X_n>0).$$\nThe paper proves that this limit exists, that $0<\\Lambda(a,\\alpha)\\le\\frac{\\alpha}{2}\\log(1/a)$, and that $\\Lambda(a,\\alpha)/\\log(1/a)$ converges as $a\\uparrow1$ to a limit in $(0,\\alpha/2]$. This limit is also the supremum of the ratio over $0<a<1$.\n**Conjecture.** For every $0<\\alpha<2$,\n$$\\lim_{a\\uparrow1}\\frac{\\Lambda(a,\\alpha)}{\\log(1/a)}=\\frac{\\alpha}{2}.$$\n**Equivalent form (Lamperti).** Let $(L_t)_{t\\ge0}$ be a symmetric $\\alpha$-stable Lévy process with $L_1\\overset{d}{=}\\xi_1$, and let $R_t=e^{-t/\\alpha}L_{e^t}$, $t\\in\\mathbb{R}$. This is a stationary stable Ornstein–Uhlenbeck process. Let\n$$\\lambda_\\alpha(h)=-\\lim_{n\\to\\infty}\\frac1n\\log\\mathbb{P}(R_{h}>0,R_{2h}>0,\\dots,R_{nh}>0)$$\nbe its persistence exponent under sampling with mesh $h>0$. The conjecture says that $\\lim_{h\\downarrow0}\\lambda_\\alpha(h)/h=1/2$. Here $1/2$ is the continuous-time persistence rate per unit log-time, and the correspondence is $h=\\alpha\\log(1/a)$. So the conjecture states that dense sampling recovers the continuous-time persistence rate. The case $\\alpha=2$ (Gaussian) is known from Feldheim–Feldheim–Mukherjee-type results.",
+   "source_tex": "\\label{conj:sharp}\nFor every $0 < \\alpha < 2$,\n\\begin{equation}\n\\label{eq:sharp-conjecture}\n\\lim_{a \\uparrow 1}\\frac{\\Lambda(a,\\alpha)}{\\log{(1/a)}} = \\frac{\\alpha}{2}.\n\\end{equation}\nEquivalently,\n\\begin{equation}\n\\label{eq:dense-conjecture}\n\\lim_{h \\downarrow 0}\\frac{\\lambda_{\\alpha}(h)}{h} = \\frac{1}{2}.\n\\end{equation}",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2608.17927-02",
+   "label": "conj:sharp-asym",
+   "attribution": "Sharp constant, skewed case",
+   "statement": "Let $0<\\alpha<2$, $\\alpha\\neq 1$, and let $L=(L_t)_{t\\ge0}$ be a strictly $\\alpha$-stable Lévy process (no drift beyond strict stability, $L_t \\overset{d}{=} t^{1/\\alpha}L_1$) with positivity parameter $\\rho=\\mathbb{P}(L_1>0)$. Admissible values: $\\rho\\in(0,1)$ for $0<\\alpha<1$, and $\\rho\\in[1-1/\\alpha,\\,1/\\alpha]$ for $1<\\alpha<2$ (the paper restricts to admissible $\\rho\\in(0,1)$); assume $\\rho\\neq 1/2$. Let $\\xi_1,\\xi_2,\\dots$ be i.i.d. with the law of $L_1$, and for $0<a<1$ consider the AR(1) sequence $X_n=aX_{n-1}+\\xi_n$, $n\\ge1$ (with a fixed initial condition, e.g. $X_0=0$; the paper's exact convention for $X_0$ is not reproduced in the excerpt, but the exponential rate is expected not to depend on it). The persistence rate is\n$$\\Lambda(a,\\alpha,\\rho)=-\\lim_{n\\to\\infty}\\frac1n\\log\\mathbb{P}(X_1>0,\\dots,X_n>0),$$\nwhich exists, and the paper proves $0<\\Lambda(a,\\alpha,\\rho)\\le \\alpha(1-\\rho)\\log(1/a)$ and $\\Lambda(a,\\alpha,\\rho)\\asymp\\log(1/a)$ as $a\\uparrow1$, with $\\lim_{a\\uparrow1}\\Lambda(a,\\alpha,\\rho)/\\log(1/a)$ existing and equal to $\\sup_{0<a<1}\\Lambda(a,\\alpha,\\rho)/\\log(1/a)$.\nEquivalently, let $R_t=e^{-t/\\alpha}L_{e^t}$ (the Lamperti transform, a stationary stable Ornstein–Uhlenbeck process) and let $\\lambda_{\\alpha,\\rho}(h)=-\\lim_{n\\to\\infty}\\frac1n\\log\\mathbb{P}(R_{jh}>0,\\ j=1,\\dots,n)$ be its persistence exponent under sampling at mesh $h>0$ (with $h=\\alpha\\log(1/a)$ relating the two pictures, so that $\\Lambda(a,\\alpha,\\rho)/\\log(1/a)=\\alpha\\,\\lambda_{\\alpha,\\rho}(h)/h$). Known: $\\lambda_{\\alpha,\\rho}(h)\\le(1-\\rho)h$, and continuous monitoring of $R$ has log-time rate $1-\\rho$.\nConjecture: $$\\lim_{a\\uparrow1}\\frac{\\Lambda(a,\\alpha,\\rho)}{\\log(1/a)}=\\alpha(1-\\rho),\\qquad\\text{equivalently}\\qquad \\lim_{h\\downarrow0}\\frac{\\lambda_{\\alpha,\\rho}(h)}{h}=1-\\rho,$$ i.e. dense sampling recovers the continuous-time persistence rate (the \"rescued crossings\" between sampling times are asymptotically negligible).\nNotes on ambiguity: the excerpt does not show the precise initial-condition convention or whether the spectrally one-sided endpoints $\\rho\\in\\{1-1/\\alpha,1/\\alpha\\}$ (for $1<\\alpha<2$, where the process can creep through 0) are meant to be included; behaviour there could differ.",
+   "source_tex": "\\label{conj:sharp-asym}\nLet $0<\\alpha<2$, $\\alpha\\neq1$, and let $\\rho\\neq1/2$ be an admissible positivity parameter defined by \\eqref{eq:rho-def}--\\eqref{eq:rho-range}. Then\n\\begin{equation}\n\\label{eq:sharp-asym}\n\\lim_{a \\uparrow 1} \\frac{\\Lambda(a,\\alpha,\\rho)}{\\log(1/a)} = \\alpha(1-\\rho),\n\\end{equation}\nor equivalently,\n\\begin{equation}\n\\label{eq:dense-conjecture-asym}\n\\lim_{h \\downarrow 0}\\frac{\\lambda_{\\alpha,\\rho}(h)}{h} = 1-\\rho.\n\\end{equation}",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Probability"
+}

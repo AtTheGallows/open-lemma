@@ -1,0 +1,49 @@
+{
+ "arxiv": "2610.40551",
+ "version": "v2",
+ "title": "Ramanujan Challenge Results: AI-Assisted Evaluation Pipeline for Multi-Format Proofs",
+ "authors": [
+  "Alan Sorani",
+  "Ashvni Narayanan",
+  "Michael Shalyt",
+  "Tali Monderer",
+  "Rotem Kalisch",
+  "Hila Barkan",
+  "Elyasheev Leibtag",
+  "Shachar Weinbaum",
+  "Carsten Schneider",
+  "John Campbell",
+  "Ido Kaminer"
+ ],
+ "date": "2026-10-29",
+ "category": "cs.AI",
+ "area": "Computer Science",
+ "abstract": "As AI's mathematical capabilities rapidly improve, meaningful benchmarks are shifting from university-level problems and math olympiads to research-level mathematics. The Ramanujan Challenge is a benchmark comprised of research-level problems in number theory, including unpublished results and open conjectures. It presented concrete formulas for mathematical constants whose correctness can be checked numerically, while their proofs may require non-obvious mathematics. Here, we analyze the Challenge submissions, measuring the relative success of different AI models, Computer Algebra Systems (CAS), and formal tools. We find correct submissions that are conceptually distinct from the official solutions, and a proof of one of the published open conjectures. Evaluating the submissions exposed a second challenge: judging complex proofs reliably at scale. We introduce an AI-assisted evaluation pipeline for natural language proofs, CAS code, and Lean formalizations that assesses semantic and logical correctness. Compared with the conventional one-shot LLM judgment, our pipeline reduces false-positive verdicts on natural language proofs from 23% to 6% and improves judgment accuracy on supporting code from 46% to 58%. This approach provides a methodology for evaluating research-level mathematics at scale, with potential applications across mathematics and AI for science.",
+ "problems": [
+  {
+   "id": "2610.40551-01",
+   "label": "conjecture:knot-polynomial",
+   "attribution": null,
+   "statement": "Let\n$$A(M,L)=L^5+L^4(M^{14}-M^{12}+3M^4+4M^2-2)+L^3(-2M^{18}+5M^{16}+M^{14}-4M^{12}+6M^8+5M^6+2M^4-4M^2+1)+L^2(M^{22}-4M^{20}+2M^{18}+5M^{16}+6M^{14}-4M^{10}+M^8+5M^6-2M^4)+L(-2M^{22}+4M^{20}+3M^{18}-M^{10}+M^8)+M^{22},$$\nwhich the source calls the A-polynomial of the knot $7_2$. (The polynomial as written is taken as the definition. Whether it matches the standard A-polynomial of $7_2$, including the $M$ vs. $M^2$ convention, has not been checked.)\nLet $\\alpha\\approx 0.349269$ be the real solution of $A(\\alpha,\\alpha^{1/2})=0$ closest to $0.349269$, and let $\\beta\\approx 0.406813$ be the real solution of $A(\\beta,\\beta)=0$ closest to $0.406813$. Let $y=y(x)$, for $\\alpha\\le x\\le\\beta$, be the real branch of the curve $A(x,y)=0$ that is positive and decreasing with $y'(x)\\le -2$. Implicitly this branch runs from $(\\alpha,\\alpha^{1/2})$ to $(\\beta,\\beta)$. That such a single smooth branch exists is assumed by the source and should be checked.\nConjecture (found empirically):\n$$\\int_{\\alpha}^{\\beta}\\Big(\\log x\\,\\frac{y'(x)}{y(x)}-\\frac{\\log y(x)}{x}\\Big)\\,dx=\\frac{4\\pi^2}{85}.$$",
+   "source_tex": "\\label{conjecture:knot-polynomial}\nLet $A_{7_{2}}(M, L)$ denote the $A$-polynomial for the prime knot $7_2$.\n\\[\n\\begin{aligned}\nA_{7_2}(M,L)\n={}& L^5 + L^4\\left(\nM^{14}-M^{12}+3M^4+4M^2-2\n\\right) \\\\\n&+ L^3\\left(\n-2M^{18}+5M^{16}+M^{14}-4M^{12}\n+6M^8+5M^6+2M^4-4M^2+1\n\\right) \\\\\n&+ L^2\\left(\nM^{22}-4M^{20}+2M^{18}+5M^{16}\n+6M^{14}-4M^{10}+M^8+5M^6-2M^4\n\\right) \\\\\n&+ L\\left(\n-2M^{22}+4M^{20}+3M^{18}-M^{10}+M^8\n\\right)+ M^{22}.\n\\end{aligned}\n\\]\nLet $\\alpha \\approx 0.349269\\ldots$ denote the real solution of $A_{7_{2}}\\left( \\alpha, \\alpha^{1/2} \\right) = 0$ closest to $0.349269$.\n Let $\\beta \\approx 0.406813\\ldots$ denote the real solution of $A_{7_{2}}(\\beta, \\beta) = 0$ closest to $0.406813$\n Let $y = y(x)$ denote the curve satisfying $A(x, y(x)) = 0$ for $\\alpha \\leq x \\leq \\beta$ and such that $y(x)$ is positive and decreasing with $y'(x) \\leq -2$.\n Prove the following formula, which was discovered empirically:\n $$ \\frac{4 \\pi ^2}{85} = \\int_{\\alpha}^{\\beta} \\left( \\log x \\frac{dy}{y} - \\log y \\frac{dx}{x} \\right). $$",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2610.40551-02",
+   "label": "conjecture:zeta3-optimality",
+   "attribution": null,
+   "statement": "Let $(a_n)_{n\\ge0}$ and $(b_n)_{n\\ge0}$ be the rational sequences satisfying Apéry's recurrence\n$$(n+1)^3u_{n+1}-(34n^3+51n^2+27n+5)u_n+n^3u_{n-1}=0\\qquad(n\\ge1),$$\nwith $a_0=0,\\ a_1=6$ and $b_0=1,\\ b_1=5$. So $b_n=\\sum_{k=0}^n\\binom nk^2\\binom{n+k}k^2$ (the Apéry numbers, integers), and $a_n/b_n\\to\\zeta(3)$. Let $d_n=\\operatorname{lcm}(1,\\dots,n)^3$ (with $\\operatorname{lcm}()=1$ for $n=0$). The paper asserts, citing Apéry, that $d_na_n,\\ d_nb_n\\in\\mathbb Z$. Caveat: the classical statement is often $2\\,\\operatorname{lcm}(1,\\dots,n)^3a_n\\in\\mathbb Z$; one checks $d_2a_2=702\\in\\mathbb Z$. If $d_na_n\\notin\\mathbb Z$ for some $n$, read the gcd as the gcd of rationals, or use $2d_na_n$; this changes the result only by a bounded factor.\n\nConjecture: $\\log\\gcd(d_na_n,\\,d_nb_n)=o(n)$ as $n\\to\\infty$, i.e. $\\gcd(d_na_n,d_nb_n)=e^{o(n)}$.\n\nMeaning: the common factors of Apéry's linear forms $d_n(a_n-\\zeta(3)b_n)$ cannot be removed to improve Apéry's irrationality-measure bound $13.417\\ldots$ for $\\zeta(3)$ by this construction alone.",
+   "source_tex": "\\label{conjecture:zeta3-optimality}\n\nThe sequences $(a_n)_{n\\ge 0}$ and $(b_n)_{n\\ge 0}$ are  solutions of Ap\\'ery's recurrence\n\\[\n  (n+1)^3 u_{n+1}\n  -\\bigl(34n^3+51n^2+27n+5\\bigr)u_n\n  +n^3 u_{n-1}=0\n  \\qquad (n\\ge 1),\n\\]\nwith initial values\n\\[\n  a_0=0,\\quad a_1=6,\n  \\qquad\n  b_0=1,\\quad b_1=5.\n\\]\nDefine $d_n\\coloneqq \\operatorname{lcm}(1,\\dots,n)^3$. Note that $d_na_n,d_nb_n\\in \\mathbb{Z}$ as shown in \\citep{Apery1979}.\n\nProve:\n\\[\n\\operatorname{gcd}(d_na_n,d_nb_n) = e^{o(n)}.\n\\]",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Learning Theory"
+}

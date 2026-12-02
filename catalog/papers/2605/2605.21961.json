@@ -1,0 +1,28 @@
+{
+ "arxiv": "2605.21961",
+ "version": "v4",
+ "title": "Excess Obstructions and Layer-Contained Certificates for the Hypergraph Nash--Williams--Tutte Conjecture",
+ "authors": [
+  "Yutong Zhang",
+  "Yaoran Yang"
+ ],
+ "date": "2026-05-21",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "Guo, Li, Shangguan, Tamo, and Wootters proposed a hypergraph analogue of the Nash--Williams--Tutte theorem, asserting that every $k$-weakly-partition-connected hypergraph admits a $k$-distinguishable tree assignment. We identify a sharp edge-count obstruction to the literal statement. A full tree assignment has $ρ(H)=\\sum_{e\\in E(H)}(|e|-1)$ labelled graph edges, whereas an ordered decomposition into $k$ spanning trees has exactly $k(t-1)$ edges. Since weak partition connectivity implies only $ρ(H)\\ge k(t-1)$, every strict inequality rules out a full decomposition. In particular, for all $t\\ge2$, $k\\ge1$, and $q\\ge1$, the hypergraph consisting of $k+q$ labelled copies of the full hyperedge is $k$-weakly-partition-connected but admits no $k$-distinguishable full tree assignment. We therefore isolate the critical regime $ρ(H)=k(t-1)$ and prove that every tree assignment of a critical $k$-weakly-partition-connected hypergraph admits a full ordered decomposition into $k$ spanning trees. Consequently, the critical conjecture reduces to the existence of some tree assignment having a decomposition whose signature fiber is a singleton. We establish this property for layer-contained certificates, without a star hypothesis or a rank restriction in interior layers. These certificates also imply weak partition connectivity by a quotient-rank argument and are stable under one-vertex sums. Finally, we derive a decomposition-indexed generalized-Laplace expansion for the relevant intersection-matrix minor, together with an exact formula for its collected monomial coefficients; we also give the required row-and-column perfect-shuffle normalization, identify criticality with the square full-assignment row count, and separate the critical conjecture from the additional overfull pruning problem.",
+ "problems": [
+  {
+   "id": "2605.21961-02",
+   "label": "conj:critical",
+   "attribution": "Critical form",
+   "statement": "Let $H$ be a finite labelled multihypergraph on a vertex set $V$ with $|V|=t$. Its hyperedge occurrences $e\\in E(H)$ are labelled subsets $e\\subseteq V$; parallel copies are allowed. Assume $|e|\\ge 2$; singletons contribute nothing. Define $\\rho(H)=\\sum_{e\\in E(H)}(|e|-1)$.\n\n**Weak partition connectivity.** $H$ is $k$-weakly-partition-connected ($k$-WPC) if, for every partition $\\mathcal P$ of $V$,\n$$\\sum_{e\\in E(H)}\\big(|\\{P\\in\\mathcal P: P\\cap e\\neq\\emptyset\\}|-1\\big)\\;\\ge\\;k(|\\mathcal P|-1).$$\nThis is the standard definition. The excerpt does not restate it, so this is assumed from the literature (Guo–Li–Shangguan–Tamo–Wootters).\n\n**Tree assignment.** A tree assignment of $H$ chooses, for each occurrence $e$, a spanning tree $F_e$ on the vertex set $e$. The resulting labelled multigraph is $G=\\biguplus_e F_e$. Each graph edge remembers its label $e$, so $|E(G)|=\\rho(H)$. Parallel edges in $G$ can only come from distinct labels.\n\n**Ordered $k$-tree decomposition.** An ordered $k$-tree decomposition of $G$ is an ordered partition $E(G)=E(T_0)\\dot\\cup\\cdots\\dot\\cup E(T_{k-1})$ in which every $T_i$ is a spanning tree of $V$ in the graphic-matroid sense. In particular, no $T_i$ contains two parallel edge occurrences.\n\n**Signature.** The signature of such a decomposition $\\mathcal T$ is the vector $\\mathrm{sig}_{\\mathcal T}\\in\\mathbb Z_{\\ge0}^{E(H)}$ given by\n$$\\mathrm{sig}_{\\mathcal T}(e)=\\sum_{i=0}^{k-1} i\\,|E(T_i)\\cap E(F_e)|.$$\n\n**Distinguishability.** $G$ is $k$-distinguishable if it has an ordered $k$-tree decomposition $\\mathcal T$ such that every ordered $k$-tree decomposition $\\mathcal T'$ of $G$ with $\\mathrm{sig}_{\\mathcal T'}=\\mathrm{sig}_{\\mathcal T}$ equals $\\mathcal T$.\n\n**Criticality.** $H$ is $k$-critical if $\\rho(H)=k(t-1)$.\n\n**Conjecture (critical form).** For all positive integers $t,k$: every $k$-critical, $k$-WPC labelled multihypergraph $H$ on $t$ vertices has a $k$-distinguishable tree assignment.\n\n**Remarks.**\n- The paper shows that at criticality every tree assignment admits some ordered $k$-tree decomposition. The open part is that some tree assignment has a decomposition whose signature fiber is a singleton.\n- The \"literal\" version without criticality is false, as the paper shows.\n- Possible ambiguity: whether this formulation, via signatures, faithfully reflects the original GLSTW conjecture. That conjecture is phrased in terms of a nonvanishing minor of an intersection matrix.",
+   "source_tex": "\\label{conj:critical}\nEvery $k$-critical, $k$-WPC hypergraph has a $k$-distinguishable tree assignment.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Matroids"
+}

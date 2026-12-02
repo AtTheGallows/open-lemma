@@ -1,0 +1,51 @@
+{
+ "arxiv": "2610.06340",
+ "version": "v1",
+ "title": "Geometric Realizations with Strong Self-Duality Part II: Diameter Graphs, Reuleaux Polyhedra, and Thrackles",
+ "authors": [
+  "Gábor Damásdi"
+ ],
+ "date": "2026-10-05",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "In this paper we construct new examples of diameter graphs and Reuleaux polyhedra in $\\mathbb{R}^3$, obtaining a full characterization of their combinatorial structure. For a finite set of points $X\\subset\\mathbb{R}^d$, its diameter graph is the graph on vertex set $X$ where pairs forming a diameter pair are connected by an edge. Grünbaum, Heppes and Straszewicz independently proved that the diameter graph of $X\\subset \\mathbb{R}^3$ has at most $2|X|-2$ edges, answering a question of Vázsonyi. Their proof relied on ball polytopes. The ball polytope $\\mathcal{B}(X)$ is the intersection of the unit balls centered at the points of $X$. We call a ball polytope a Reuleaux polyhedron if the centers form a family with $2|X|-2$ diameter pairs. Kupitz, Martini and Perles showed that the skeleton of a Reuleaux polyhedron must be a 2-connected strongly involutive self-dual graph. They conjectured that in the simple 3-connected case this is also sufficient. We not only confirm this conjecture, but we show that any 2-connected (not necessarily simple) strongly involutive self-dual graph arises as the skeleton of a Reuleaux polyhedron. To construct the new Reuleaux polyhedra we construct new diameter graphs. It was known that any 3-dimensional diameter graph is a subgraph of a non-bipartite quadrangulation of the projective plane. We show that the reverse holds. That is, for any such graph we construct a diameter realization. This also confirms and strengthens a conjecture of Montejano, Pauli, Raggi, Roldán-Pensado on metric embeddings of strongly involutive self-dual graphs. The construction relies on ideas from rigidity theory. We also discuss a number of applications of these results, such as the construction of bodies of constant width and connections to Steinitz's theorem and Borsuk's conjecture.",
+ "problems": [
+  {
+   "id": "2610.06340-03",
+   "label": null,
+   "attribution": null,
+   "statement": "Definitions. For a finite set $X\\subset\\mathbb{R}^3$ with $\\operatorname{diam}X=1$, the diameter graph $D(X)$ has vertex set $X$ and an edge $xy$ whenever $|x-y|=1$. By Grünbaum–Heppes–Straszewicz, $|E(D(X))|\\le 2|X|-2$; $X$ is called extremal if equality holds. A quadrangulation map of the projective plane is a cellular embedding of a graph in $\\mathbb{RP}^2$ in which every face is bounded by a closed walk of length 4. It is non-bipartite (NBQP) if the underlying graph is non-bipartite (equivalently, not all cycles are contractible in the appropriate sense). Euler's formula gives such a map exactly $2n-2$ edges on $n$ vertices. For an extremal $X$, $D(X)$ carries a canonical structure as a quadrangulation map of $\\mathbb{RP}^2$, the diameter quadrangulation, induced by the ball polytope $\\mathcal{B}(X)=\\bigcap_{x\\in X}B(x,1)$ (Part I of the paper and Kupitz–Martini–Perles). $\\mathrm{Aut}(Q)$ denotes the group of map automorphisms of $Q$: the graph automorphisms that preserve the facial structure. These may be fewer than the graph automorphisms when the graph is not 3-connected.\n\nConjecture. Let $Q$ be a simple non-bipartite quadrangulation map of the projective plane. Then there is an extremal set $X\\subset\\mathbb{R}^3$ whose diameter quadrangulation is $Q$ (identifying $X$ with $V(Q)$) such that every $\\varphi\\in\\mathrm{Aut}(Q)$ is induced by an isometry of $\\mathbb{R}^3$. That is, there is a homomorphism $\\rho:\\mathrm{Aut}(Q)\\to\\mathrm{Isom}(\\mathbb{R}^3)$ with $\\rho(\\varphi)(x_v)=x_{\\varphi(v)}$ for all $v$.\n\nThe paper states that this is equivalent to the following: for every 2-connected strongly involutive self-dual map $G$ there is an extremal $X$ with $\\mathrm{skel}(\\mathcal{B}(X))=G$ such that $\\mathrm{Aut}(G)$ acts by isometries on $\\mathcal{B}(X)$.\n\nAmbiguities. The precise definition of the induced map structure of the diameter quadrangulation, and of map automorphisms in the non-3-connected case, comes from Part I and is not reproduced here. \"Acts as a group of isometries\" is read as: each map automorphism extends to an isometry of $\\mathbb{R}^3$. Since $X$ spans $\\mathbb{R}^3$, that isometry is unique.",
+   "source_tex": "Suppose $Q$ is a simple non-bipartite quadrangulation map of the projective plane. Then there is an extremal set $X\\subset \\R^3$ such that the diameter quadrangulation is $Q$, and $Aut(Q)$ acts as a group of isometries on $X$.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2610.06340-04",
+   "label": null,
+   "attribution": null,
+   "statement": "**Definitions.**\n\n- **Diameter pairs and extremal sets.** Let $X\\subset\\mathbb{R}^3$ be finite with diameter $1$. A diameter pair is a pair $\\{x,y\\}\\subset X$ with $|x-y|=1$. By the Grünbaum–Heppes–Straszewicz theorem there are at most $2|X|-2$ such pairs. $X$ is called *extremal* if it has exactly $2|X|-2$ diameter pairs.\n- **Ball polytope and its skeleton.** The ball polytope is $\\mathcal{B}(X)=\\bigcap_{x\\in X}B(x,1)$, where $B(x,1)$ is the closed unit ball. When $X$ is extremal, $\\mathcal{B}(X)$ is a *Reuleaux polyhedron*. Its boundary has a natural cell structure: the vertices are the points of $X$, the edges are circular arcs, and the faces are spherical regions. The resulting map on $S^2$ is $\\mathrm{skel}(\\mathcal{B}(X))$.\n- **Maps and self-duality.** A *map* is a 2-cell embedding of a (possibly non-simple) graph in $S^2$. A map $G$ is *self-dual* if there is an incidence-reversing bijection $\\tau$ that sends vertices to faces, faces to vertices and edges to edges (i.e. an isomorphism $G\\to G^*$).\n  - It is *involutive* if moreover $\\tau^2=\\mathrm{id}$.\n  - It is *strongly involutive* if in addition no vertex $v$ is incident with its dual face $\\tau(v)$ (convention of Kupitz–Martini–Perles / Montejano et al.; the excerpt does not restate this definition).\n- **Map automorphisms.** $\\mathrm{Aut}(G)$ is the group of *map* automorphisms of $G$: incidence-preserving permutations of vertices, edges and faces. This is not the group of automorphisms of the abstract graph.\n- **Acting by isometries.** \"$\\mathrm{Aut}(G)$ acts as a group of isometries on $\\mathcal{B}(X)$\" means: for every $\\varphi\\in\\mathrm{Aut}(G)$ there is an isometry $T_\\varphi$ of $\\mathbb{R}^3$ with $T_\\varphi(\\mathcal{B}(X))=\\mathcal{B}(X)$ that induces $\\varphi$ on the skeleton (in particular $T_\\varphi(v)=\\varphi(v)$ for every vertex $v\\in X$).\n\n**Conjecture.** Let $G$ be a 2-connected, strongly involutive self-dual map (not necessarily simple). Then there exists an extremal set $X\\subset\\mathbb{R}^3$ such that:\n\n1. $\\mathrm{skel}(\\mathcal{B}(X))\\cong G$ as maps, and\n2. $\\mathrm{Aut}(G)$ acts as a group of isometries on $\\mathcal{B}(X)$.\n\n**Equivalent form (stated in the paper).** For every simple non-bipartite quadrangulation $Q$ of the projective plane there is an extremal $X\\subset\\mathbb{R}^3$ whose diameter quadrangulation is $Q$ and on which $\\mathrm{Aut}(Q)$ acts by isometries.\n\n**Ambiguities.**\n\n- The precise definition of \"strongly involutive\" is not reproduced in the excerpt.\n- It is not stated whether the isometries must be orientation-preserving. Presumably they need not be, so reflections are allowed.",
+   "source_tex": "Suppose $G$ is a 2-connected strongly involutive self-dual map.  Then there is an extremal set $X\\subset \\R^3$ such that $\\skel (\\Bc(X))=G$ and $Aut(G)$ acts as a group of isometries on $\\Bc(X)$.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2610.06340-05",
+   "label": null,
+   "attribution": "Kalai",
+   "statement": "Let $d\\ge 1$. A diameter framework in $\\mathbb{R}^d$ is a bar framework $(G,p)$, where $G=(V,E)$ is a finite simple graph and $p:V\\to\\mathbb{R}^d$ is injective, such that $\\|p(u)-p(v)\\|=\\operatorname{diam}(p(V))$ for every edge $uv\\in E$. Equivalently, $G$ is a (not necessarily spanning-maximal) subgraph of the diameter graph of the finite point set $X=p(V)$, with the induced realization. A self-stress of $(G,p)$ is a map $\\omega:E\\to\\mathbb{R}$ such that $\\sum_{v:\\,uv\\in E}\\omega_{uv}\\,(p(u)-p(v))=0$ for every $u\\in V$. The framework is stress-free if $\\omega\\equiv 0$ is its only self-stress, i.e. the rows of its rigidity matrix are linearly independent.\n\nConjecture (Kalai, 2015). If $(G,p)$ is a stress-free diameter framework in $\\mathbb{R}^d$, then $G$ is $(d+1)$-colorable, i.e. $\\chi(G)\\le d+1$.\n\n(The special case in which $G$ is the full diameter graph of $X$ is implied by this statement, but it is weaker and not equivalent.)",
+   "source_tex": "If $G$ is a stress-free diameter framework in $\\R^d$  then $G$ is $(d+1)$-colorable.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Polytopes & Discrete Geometry"
+}

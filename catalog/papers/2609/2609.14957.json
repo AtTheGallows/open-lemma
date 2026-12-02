@@ -1,0 +1,28 @@
+{
+ "arxiv": "2609.14957",
+ "version": "v1",
+ "title": "Majority dynamics on sparse random graphs",
+ "authors": [
+  "Gopal Goel",
+  "Ashwin Sah"
+ ],
+ "date": "2026-09-14",
+ "category": "math.PR",
+ "area": "Probability & Statistics",
+ "abstract": "Consider a simple undirected graph $G$ on $N$ vertices, with each vertex holding an opinion from one of two options. Starting from the initial opinions on day 1, we run majority dynamics: on each subsequent day, all vertices simultaneously adopt the majority opinion among their neighbors, retaining their current opinion in case of a tie. A well-studied conjecture of Benjamini, Chan, O'Donnell, Tamuz, and Tan states that if $G$ is drawn from the random binomial model $\\mathbb{G}(N,p)$, and if the starting opinions are chosen uniformly at random, then as long as $pN \\to \\infty$ the network will converge to 99% consensus with high probability. We confirm this conjecture as long as $pN \\ge N^{\\varepsilon}$ for any fixed $\\varepsilon > 0$, showing that full unanimity is reached with high probability in $O(1/\\varepsilon)$ days. This result improves on a line of results by Fountoulakis, Kang, and Makai, who achieve $\\varepsilon = 1/2$; Chakraborti, Kim, Lee, and Tran, who achieve $\\varepsilon = 2/5$; and Jaffe, who achieves $\\varepsilon = 1/3$. The proof technique involves iteratively revealing the \"opinion histories\" for each vertex through time, keeping track of the degrees between every vertex and each of $2^k$ opinion history classes on day $k$. Our analysis of this process requires intricate estimates for degree-constrained random graph models using graph enumeration tools from the work of McKay and Wormald as well as Canfield, Greenhill, and McKay, and their extensions by Liebenau and Wormald. In doing so, we connect the discrete dynamics to a deterministic idealized process, whose leading-order behavior is described by conditional Gaussian probabilities and expectations.",
+ "problems": [
+  {
+   "id": "2609.14957-01",
+   "label": null,
+   "attribution": null,
+   "statement": "Let $V$ be a finite set with $|V|=N$, and let $G\\sim\\mathbb G(V,p)$ be the Erdős–Rényi random graph: a simple undirected graph on $V$ in which each pair is an edge independently with probability $p=p(N)$. Let $c=c_1:V\\to\\{\\pm1\\}$ be a uniformly random initial coloring, independent of $G$. Majority dynamics: for $k\\ge1$ and $x\\in V$, set $c_{k+1}[x]=+1$ if $\\sum_{y\\sim x}c_k[y]>0$, $c_{k+1}[x]=-1$ if $\\sum_{y\\sim x}c_k[y]<0$, and $c_{k+1}[x]=c_k[x]$ if the sum is $0$. (All vertices update simultaneously; isolated vertices keep their opinion.) By Goles–Olivos, the process eventually reaches a fixed point or a 2-cycle.\n\nConjecture (BCOTT 2016, Conj. 1.5). Suppose $pN\\to\\infty$ as $N\\to\\infty$, and fix any constant $\\eta>0$. Then, with probability tending to $1$ as $N\\to\\infty$, $\\bigl|\\sum_{x\\in V}c_t[x]\\bigr|\\ge(1-2\\eta)N$ for all sufficiently large $t$ (i.e., eventually at least a $(1-\\eta)$ fraction of the vertices share the same opinion).\n\nStatus: Goel and Sah prove this (in fact full unanimity whp within $O(1/\\varepsilon)$ days) whenever $pN\\ge N^{\\varepsilon}$ for some fixed $\\varepsilon>0$. The conjecture remains open in the regime where $pN\\to\\infty$ but $pN=N^{o(1)}$ (e.g. $pN=\\log N$, $pN=\\log\\log N$). In that sparse regime full unanimity is generally impossible (e.g., below the connectivity threshold $pN<\\log N$ there are isolated vertices), which is why the statement asks only for a $(1-\\eta)$-fraction consensus.",
+   "source_tex": "{BCOTT16}}]\nSuppose that $pN\\to\\infty$, and fix any constant $\\eta>0$. Run majority dynamics on $G\\sim\\mb G(V,p)$, where $|V|=N$, from a uniformly random initial coloring $c$. Then, with probability tending to $1$ as $N\\to\\infty$, we have\n\\[\n\\bigl|\\sum_{x\\in V}c_t((G,c))[x]\\bigr|\\ge(1-2\\eta)N\n\\]\nfor all sufficiently large $t$.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Probability"
+}

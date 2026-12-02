@@ -1,0 +1,40 @@
+{
+ "arxiv": "2611.13439",
+ "version": "v1",
+ "title": "Claw-free minimal bricks",
+ "authors": [
+  "Guantao Chen",
+  "Yuying Ma"
+ ],
+ "date": "2026-11-10",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "A graph $G$ is called a \\emph{brick} if it is $3$-connected and $G-\\{u,v\\}$ has a perfect matching for every pair of distinct vertices $u,v\\in V(G)$. A brick is \\emph{minimal} if deleting any edge results in a graph that is no longer a brick. A graph is \\emph{claw-free} if it contains no induced $K_{1,3}$. Plummer proved that every $3$-connected claw-free graph of even order is a brick. In this paper, we completely characterize all claw-free minimal bricks. Apart from $K_4$ and the six-vertex wheel $W_5$, they are precisely the line graphs of graphs obtained from loopless $3$-edge-connected cubic multigraphs by subdividing every edge outside a matching of even size exactly once. Consequently, every claw-free minimal brick of order $n$ contains at least $4n/5$ cubic vertices and at least $4n/5$ edges joining cubic vertices. Both bounds are sharp. This establishes the conjectures of Norine and Thomas and of Lovász for claw-free minimal bricks in sharp quantitative forms. We also show that, for a claw-free minimal brick of order at least $8$, deleting an edge leaves a matching covered graph if and only if the edge lies in a triangle.",
+ "problems": [
+  {
+   "id": "2611.13439-01",
+   "label": "conj:RT",
+   "attribution": "Norine and Thomas",
+   "statement": "All graphs are finite, simple (no loops or parallel edges). A graph $G$ is a \\emph{brick} if it is $3$-connected and, for every pair of distinct vertices $u,v\\in V(G)$, the graph $G-\\{u,v\\}$ has a perfect matching (i.e. $G$ is $3$-connected and bicritical). A brick $G$ is \\emph{minimal} if for every edge $e\\in E(G)$ the graph $G-e$ is not a brick. A vertex is \\emph{cubic} if it has degree $3$; $|G|$ denotes the number of vertices.\n\nConjecture (Norine–Thomas, 2006): There exists an absolute constant $\\alpha>0$ such that every minimal brick $G$ has at least $\\alpha|G|$ cubic vertices.\n\nKnown: every minimal brick has at least 4 cubic vertices (Lin–Zhang–Lu); the conjecture holds for minimal bricks of average degree $\\ge 4.6$ (Feng), for solid minimal bricks with $\\alpha=2/5$ (He–Lu), and for claw-free minimal bricks with $\\alpha=4/5$ sharp (this paper). The general case is open. Note the statement is existential in $\\alpha$, so no single finite graph can refute it; a refutation needs an infinite family of minimal bricks with $o(|G|)$ cubic vertices.",
+   "source_tex": "\\label{conj:RT}\nThere exists a constant $\\alpha > 0$ such that every minimal brick $G$ has at least $\\alpha|G|$ cubic vertices.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2611.13439-02",
+   "label": "con:L",
+   "attribution": "Lovász",
+   "statement": "All graphs are finite, simple (no loops, no parallel edges); since bricks are 3-connected they are connected and every vertex has degree at least 3. A graph $G$ is a \\emph{brick} if it is 3-connected and for every pair of distinct vertices $u,v\\in V(G)$ the graph $G-\\{u,v\\}$ has a perfect matching (in particular $|V(G)|$ is even). A brick $G$ is \\emph{minimal} if for every edge $e\\in E(G)$ the graph $G-e$ is not a brick. A vertex is \\emph{cubic} if it has degree exactly 3.\n\nConjecture (Lovász, cf. Liu et al. 2009): Every minimal brick $G$ contains two adjacent cubic vertices, i.e. there is an edge $uv\\in E(G)$ with $\\deg_G(u)=\\deg_G(v)=3$.\n\n(Note: the source uses the simple-graph convention for bricks; the paper under discussion proves the statement only for claw-free minimal bricks, where it shows at least $4n/5$ edges join cubic vertices. The general case remains open.)",
+   "source_tex": "\\label{con:L}\nEvery minimal brick contains two adjacent cubic vertices.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Structural Graph Theory"
+}

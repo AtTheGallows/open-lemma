@@ -1,0 +1,39 @@
+{
+ "arxiv": "2610.20379",
+ "version": "v1",
+ "title": "GCD and ABC inequalities for abelian varieties over function fields",
+ "authors": [
+  "Guoquan Gao"
+ ],
+ "date": "2026-10-14",
+ "category": "math.NT",
+ "area": "Number Theory",
+ "abstract": "We prove two height inequalities for rational points on abelian varieties over function fields of characteristic 0. The first is the GCD inequality, which shows that the height with respect to a closed subscheme of an abelian variety of codimension at least 2 is much smaller than the usual height function. This can be viewed as a compact and geometric analogue of a theorem of Levin. The second is a special case of the (geometric) abc conjecture proposed by Vojta, which compares the truncated counting function and the usual counting function. This is a compact analogue of a theorem of Guo, Nguyen, Sun and Wang, and also resolves a conjecture of Buium, which was only known for traceless abelian varieties or constant abelian varieties previously. The proofs of these inequalities follow a common three-step pattern: from microscopic local estimates to local estimates, and then to global estimates. Building on the canonical Xie-Yuan heights, we control discrete counting functions by continuous integrals of Betti forms. The main new tools are uniform Nevanlinna-type estimates for families of linear entire curves on abelian varieties; combined with covering arguments based on Besicovitch theory and averaging, these handle overlaps and gaps precisely.",
+ "problems": [
+  {
+   "id": "2610.20379-01",
+   "label": "abc",
+   "attribution": "abc conjecture",
+   "statement": "For a positive integer $n$, let $\\mathrm{rad}(n)$ denote the product of the distinct primes dividing $n$. Conjecture (abc, Oesterlé–Masser 1985): for every real $\\varepsilon>0$ there are only finitely many triples $(a,b,c)$ of pairwise coprime positive integers with $a+b=c$ such that $\\log c > (1+\\varepsilon)\\log \\mathrm{rad}(abc)$, i.e. $c > \\mathrm{rad}(abc)^{1+\\varepsilon}$. (Since $a+b=c$, coprimality of $a,b,c$ as a triple is equivalent to pairwise coprimality, so \"coprime\" is unambiguous here.)",
+   "source_tex": "\\label{abc}\nFor every $\\varepsilon>0$, there exist only finitely many triples $(a, b, c)$ of coprime positive integers, with $a + b = c$, such that\n$$\n\\log c>(1+\\varepsilon)\\log({\\rm rad}(abc)).\n$$\nHere ${\\rm rad}(abc)$ is the product of all different prime divisors of $abc$.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2610.20379-02",
+   "label": "vojta",
+   "attribution": null,
+   "statement": "Let $K$ be either a number field or a function field of characteristic $0$ (i.e. $K=k(B)$ for a smooth projective curve $B$ over an algebraically closed field $k$ of characteristic 0). Let $X$ be a projective variety over $K$ (implicitly smooth, so that $K_X$ and normal crossings make sense), $D$ a normal crossings divisor on $X$, $K_X$ a canonical divisor, and $A$ a big Cartier divisor on $X$. Let $S$ be a finite set of places of $K$ containing all archimedean places. Heights $h_L$ are Weil heights (well defined up to $O(1)$). Fixing a model $(\\mathcal X,\\mathcal D)$ of $(X,D)$ over $B$ (resp. over $\\mathcal O_K$), for $x\\in (X\\setminus \\mathrm{Supp}\\,D)(K)$ the truncated counting function is\n$$N^{(1)}_{D,S}(x)=\\sum_{v\\notin S}\\min\\{1,\\ \\mathrm{ord}_v x^*\\mathcal D\\}\\cdot \\log N(v)$$\n(in the function field case the weight $\\log N(v)$ is replaced by $[k(v):k]$). Conjecture (Vojta, 1998, Conj. 2.3): for every $\\varepsilon>0$ there is a proper Zariski-closed subset $Z\\subsetneq X$ and a constant $C$ such that\n$$N^{(1)}_{D,S}(x)\\ \\ge\\ h_{K_X+D}(x)-\\varepsilon\\, h_A(x)-C\\quad\\text{for all } x\\in (X\\setminus Z)(K).$$\n(Vojta's original version also covers algebraic points of bounded degree with a discriminant term; here only $K$-rational points are considered.) For $K=\\mathbb Q$, $X=\\mathbb P^1$, $D=[0]+[1]+[\\infty]$ it implies the Masser–Oesterlé abc conjecture.",
+   "source_tex": "{zbMATH01270843}}]\\label{vojta}\nLet $K$ be a number field or a function field of characteristic $0$. Let $X$ be a projective variety over $K$. Let $D$ be a normal crossing divisor on $X$. Let $K_{X}$ be the canonical divisor on $X$ and let $A$ be a big Cartier divisor on $X$. Let $S$ be a finite set of places of $K$ containing all archimedean places. Then for any $\\varepsilon>0$, there is a proper closed subset $Z$ of $X$ such that\n$$\nN^{(1)}_{D,S}(x)\\geq h_{K_{X}+D}(x)-\\varepsilon h_{A}(x)-O(1)\n$$\nfor all $x\\in (X\\backslash Z)(K)$.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Other Number Theory"
+}

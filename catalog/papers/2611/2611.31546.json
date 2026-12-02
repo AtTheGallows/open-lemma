@@ -1,0 +1,28 @@
+{
+ "arxiv": "2611.31546",
+ "version": null,
+ "title": "Smale's Mean Values And Geometric Mean Values",
+ "authors": [
+  "Yunping Jiang",
+  "Zhe Wang"
+ ],
+ "date": "2026-11-23",
+ "category": "math.NT",
+ "area": "Number Theory",
+ "abstract": "We prove that, for every integer $d>2$ and every $L>0$, there exists a polynomial of degree $d$ whose geometric mean value exceeds $L$. This result demonstrates that the geometric mean value alone is insufficient to establish the smallest upper bound for the minimum of Smale's mean values. Under certain additional assumptions, we derive upper bounds for the geometric mean value, thereby verifying Smale's mean value conjecture for several subclasses of polynomials. Furthermore, we connect Smale's mean values to Fekete points. Motivated by this connection, we formulate a new problem concerning Fekete points in the spirit of Smale's mean values.",
+ "problems": [
+  {
+   "id": "2611.31546-01",
+   "label": null,
+   "attribution": null,
+   "statement": "Let $d\\ge 2$ and let $c_1,\\dots,c_{d-1}$ be nonzero complex numbers, not necessarily distinct. Equivalently, they are the critical points, listed with multiplicity, of the polynomial $P$ of degree $d$ with $P(0)=0$ and $P'(z)=\\prod_{j=1}^{d-1}(1-z/c_j)$. For each $1\\le i\\le d-1$ define\n$$f_i(z)=\\prod_{1\\le j\\le d-1,\\ j\\ne i}\\Big(1-\\frac{c_i}{c_j}z\\Big),\\qquad F_i(z)=\\int_0^z f_i(\\xi)\\,d\\xi = z+\\sum_{k=1}^{d-2}\\frac{(-1)^k}{k+1}\\sum_{\\substack{1\\le j_1<\\dots<j_k\\le d-1\\\\ j_s\\ne i}}\\frac{c_i}{c_{j_1}}\\cdots\\frac{c_i}{c_{j_k}}\\,z^{k+1}.$$\n(For context, Smale's quantity is $A_{i,P}=P(c_i)/c_i=G_i(1)$, where $G_i(z)=\\int_0^z F_i$.) The statement the authors propose to study is: for all such $c_1,\\dots,c_{d-1}$,\n$$\\min_{1\\le i\\le d-1}|F_i(1)|\\ \\le\\ 1+\\sum_{k=1}^{d-2}\\Big|\\frac{(-1)^k}{k+1}\\Big| \\;=\\;\\sum_{k=0}^{d-2}\\frac{1}{k+1}=H_{d-1}.$$",
+   "source_tex": "$$\n\\min_{1\\leq i\\leq d-1}\\{ |F_{i}(1)|\\} \\leq 1 +\\sum_{k=1}^{d-2} \\Big| \\frac{(-1)^{k}}{k+1}\\Big|=\\sum_{k=0}^{d-2} \\frac{1}{k+1}.\n$$",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Other Number Theory"
+}

@@ -1,0 +1,51 @@
+{
+ "arxiv": "2607.02535",
+ "version": "v3",
+ "title": "On the Harborth Conjecture. Part I. Quadrilaterals",
+ "authors": [
+  "Shiva Kintali"
+ ],
+ "date": "2026-06-17",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "Harborth conjecture states that every planar graph has a crossing-free straight-line drawing in which every edge has an integer length. Kleber's strengthening asks for the vertices themselves to have integer coordinates. In this series of papers, we make progress towards settling these conjectures. Kleber's conjecture reduces to local rational-distance statements for special polygons with at most five vertices. The triangle case is known from the results of Almering and Berry. In this paper, we prove the existence of a rational-distance point on an interior integer diagonal in all the cases for non-degenerate and degenerate quadrilaterals. In the upcoming papers, we focus on non-degenerate and degenerate pentagons.",
+ "problems": [
+  {
+   "id": "2607.02535-01",
+   "label": "q1:conj:harborth",
+   "attribution": "Harborth",
+   "statement": "Let $G=(V,E)$ be any finite simple (no loops, no multiple edges) planar graph. A straight-line drawing of $G$ is an injective map $\\varphi:V\\to\\mathbb{R}^2$ in which each edge $uv\\in E$ is drawn as the closed segment $[\\varphi(u),\\varphi(v)]$. The drawing is plane if two distinct edge segments intersect only when the corresponding edges share an endpoint, and then only at that endpoint, and no edge segment contains a vertex that is not one of its endpoints.\n\nConjecture (Harborth): every finite simple planar graph $G$ has a plane straight-line drawing $\\varphi$ with $\\|\\varphi(u)-\\varphi(v)\\|\\in\\mathbb{Z}$ for every edge $uv\\in E$. Vertex coordinates may be arbitrary reals; only edge lengths must be integers.\n\nEquivalent formulation: since every simple planar graph is a subgraph of a planar triangulation, and passing to a subgraph keeps a drawing plane with integer edge lengths, it suffices to prove the conjecture for maximal planar graphs (triangulations).\n\nRelated strengthening (Kleber), stated in the same paper but not the conjecture under review here: we can additionally require $\\varphi(V)\\subset\\mathbb{Z}^2$.",
+   "source_tex": "\\label{q1:conj:harborth}\nEvery finite simple planar graph has a plane straight-line drawing whose edge lengths are\nintegers.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2607.02535-02",
+   "label": "q1:conj:kleber",
+   "attribution": "Kleber",
+   "statement": "Let $G=(V,E)$ be a finite simple graph (no loops, no multiple edges) which is planar. A \\emph{plane straight-line drawing} of $G$ is an injective map $\\varphi:V\\to\\mathbb{R}^2$, where each edge $uv\\in E$ is drawn as the closed segment $[\\varphi(u),\\varphi(v)]$. The drawing must satisfy two conditions: (a) two distinct edge segments may meet only when the edges share an endpoint, and then only at that endpoint; (b) no edge segment contains a vertex that is not one of its endpoints. An \\emph{integral drawing} is a plane straight-line drawing with $\\varphi(V)\\subset\\mathbb{Z}^2$ and $\\|\\varphi(u)-\\varphi(v)\\|\\in\\mathbb{Z}$ (Euclidean norm) for every edge $uv\\in E$.\n\n\\textbf{Conjecture (Kleber).} Every finite simple planar graph has an integral drawing.\n\nEquivalently, after scaling: every finite simple planar graph has a plane straight-line drawing with all vertices in $\\mathbb{Q}^2$ and all edge lengths in $\\mathbb{Q}$.\n\nThis strengthens Harborth's conjecture, which only asks for integer edge lengths and puts no condition on the coordinates. No particular embedding is required. Since every planar graph is a subgraph of a triangulation, it suffices to prove the conjecture for maximal planar graphs.",
+   "source_tex": "\\label{q1:conj:kleber}\nEvery finite simple planar graph has an integral drawing.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2607.02535-03",
+   "label": "q1:conj:pentagon",
+   "attribution": "Admissible pentagon insertion",
+   "statement": "Let $P=A_1A_2A_3A_4A_5$ be a simple (non-self-intersecting) pentagon in the plane with $A_i\\in\\mathbb{Z}^2$ and integer side lengths $\\|A_{i+1}-A_i\\|\\in\\mathbb{Z}$ for $1\\le i\\le 5$ (indices mod 5). Flat vertices (angle $\\pi$) are allowed. Call a point $p$ an \\emph{admissible insertion point} if $p$ lies in the strict interior of $P$ and, for every $i$, the spoke $[p,A_i]$ meets the boundary of $P$ only at its endpoint $A_i$ (equivalently: the open segments $(p,A_i)$ lie in the open interior of $P$, so that joining $p$ to all five vertices gives a crossing-free straight-line triangulation of $P$ into five triangles). Conjecture: there exists an admissible insertion point $p\\in\\mathbb{Q}^2$ with $\\|p-A_i\\|\\in\\mathbb{Q}$ for all $1\\le i\\le5$.\n(Note: the definition of \"admissible\" is not given verbatim in the excerpt; it is reconstructed from context — every interior point of the kernel of $P$ is admissible, and a point whose spoke contains a boundary side is not. By scaling, the rational and integer versions are equivalent.)",
+   "source_tex": "\\label{q1:conj:pentagon}\nLet \\(P=A_1A_2A_3A_4A_5\\) be a simple pentagon with\n\\[\n A_i\\in\\Z^2,\\qquad A_iA_{i+1}\\in\\Z\\qquad(1\\le i\\le5),\n\\]\nwhere indices are taken modulo \\(5\\). Then there exists an admissible\ninsertion point \\(p\\in\\Q^2\\) such that\n\\[\n \\|p-A_i\\|\\in\\Q\\qquad(1\\le i\\le5).\n\\]",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Polytopes & Discrete Geometry"
+}

@@ -1,0 +1,48 @@
+{
+ "arxiv": "2606.07748",
+ "version": "v1",
+ "title": "Decomposing tournaments into comparability graphs",
+ "authors": [
+  "Pierre Aboulker",
+  "Logan Crew",
+  "Julien Duron",
+  "Xinyue Fan",
+  "Hugo Jacob",
+  "Rémy Kimbrough",
+  "Hidde Koerts",
+  "Benjamin Moore",
+  "Sophie Spirkl",
+  "Stéphan Thomassé"
+ ],
+ "date": "2026-06-05",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "In this note, we introduce the \\emph{partial order decomposition number} of a digraph $D$, denoted $pod(D)$, defined as the minimum integer $k$ such that $A(D)=A(P_1)\\cup\\cdots\\cup A(P_k)$, where $P_1,\\ldots,P_k$ are partial orders on $V(D)$. We prove that $\\dic(D)\\le \\diomega(D)^{pod(D)}$ for every digraph $D$. In particular, every class of digraphs with bounded $pod$ is polynomially $\\dic$-bounded. We apply this to tournaments, showing that if $\\mathcal C$ is a class of tournaments with bounded dichromatic number, then the closure of $\\mathcal C$ under substitution is polynomially $\\dic$-bounded, thereby making progress on a question of Aubian, Charbit, Lopes, and the first author. As further applications of $pod$, we prove that poset tournaments of bounded dimension are $\\dic$-bounded, derive polynomial lower bounds on the directed clique number of an explicit family of tournaments, thereby answering a conjecture of Gutowski and Rams, and show that tournaments with bounded $pod$ have bounded domination number.",
+ "problems": [
+  {
+   "id": "2606.07748-01",
+   "label": "conj:substitution",
+   "attribution": null,
+   "statement": "A tournament is an orientation of a complete (simple, finite) graph. For a digraph $D$, the dichromatic number $\\vec\\chi(D)$ is the minimum $k$ such that $V(D)$ can be partitioned into $k$ sets each inducing an acyclic subdigraph. The directed clique number $\\vec\\omega(D)$ is the maximum order of a transitive subtournament of $D$ (for tournaments, the largest acyclic, i.e. transitive, induced subtournament). A class $\\mathcal C$ of tournaments is polynomially $\\vec\\chi$-bounded if there is a polynomial $p$ with $\\vec\\chi(T)\\le p(\\vec\\omega(T))$ for all $T\\in\\mathcal C$.\n\nSubstitution: given tournaments $T$ and $T'$ and a vertex $v\\in V(T)$, the tournament $T[v\\leftarrow T']$ is obtained from $T-v$ and a disjoint copy of $T'$ by adding, for every $u\\in V(T)\\setminus\\{v\\}$ and every $w\\in V(T')$, the arc $u\\to w$ if $u\\to v$ in $T$ and $w\\to u$ if $v\\to u$ in $T$. For a class $\\mathcal C$, $\\mathcal C^{subst}$ is the closure of $\\mathcal C$ under substitution (smallest class of tournaments containing $\\mathcal C$ and closed under isomorphism and substituting members of the class for vertices of members of the class).\n\nConjecture (Aboulker–Aubian–Charbit–Lopes): If a class $\\mathcal C$ of tournaments is polynomially $\\vec\\chi$-bounded, then $\\mathcal C^{subst}$ is also polynomially $\\vec\\chi$-bounded.\n\nNotes: the source does not say whether $\\mathcal C$ is assumed hereditary (closed under induced subtournaments) or whether the closure also includes induced subtournaments; the recalled definition of substitution is in a later section of the paper not shown. The paper proves the special case where every tournament in $\\mathcal C$ has $\\vec\\chi\\le k$, with bound $\\vec\\chi(T)\\le\\vec\\omega(T)^{2\\lceil\\log_2 k\\rceil+1}$.",
+   "source_tex": "\\label{conj:substitution}\nIf a class of tournaments $\\mathcal{C}$\nis polynomially $\\dic$-bounded, then so is $\\mathcal{C}^{subst}$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2606.07748-03",
+   "label": "conj:poset_chi_bounded",
+   "attribution": null,
+   "statement": "A tournament $T$ is a \\emph{poset tournament} if there is a total order $<$ on $V(T)$ such that for all $u<v<w$, if $u\\to_T v$ and $v\\to_T w$ then $u\\to_T w$. Equivalently, the arcs of $T$ that go forward with respect to $<$ form a strict partial order. The class of poset tournaments is hereditary, i.e. closed under taking subtournaments. The \\emph{dichromatic number} $\\vec\\chi(T)$ is the minimum $k$ such that $V(T)$ can be partitioned into $k$ sets, each inducing an acyclic subtournament (that is, a transitive one). The \\emph{directed clique number} $\\vec\\omega(T)$ is the maximum order of a transitive subtournament of $T$. As in the source, $\\vec\\omega$ is the clique number of a tournament. For general digraphs the paper uses the notion of $\\vec\\omega$ from its Introduction, which this excerpt does not show, but for tournaments it reduces to the largest transitive subtournament.\n\n\\textbf{Conjecture.} There is a function $f:\\mathbb N\\to\\mathbb N$ such that $\\vec\\chi(T)\\le f(\\vec\\omega(T))$ for every poset tournament $T$.\n\nThe paper proves the special case of poset tournaments of bounded dimension. The dimension of $T$ is the minimum of $\\dim(P)$ over all witnesses $(P,<)$. A witness is a pair where $P$ is a poset on $V(T)$, $<$ is a linear extension of $P$, and for $u<v$ we have $v\\to_T u$ iff $u<_P v$.",
+   "source_tex": "\\label{conj:poset_chi_bounded}\n    The class of poset tournaments is $\\dic$-bounded.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Directed Graphs"
+}

@@ -1,0 +1,29 @@
+{
+ "arxiv": "2612.00880",
+ "version": "v1",
+ "title": "Pattern Recurrence Indices of Double Occurrence Words",
+ "authors": [
+  "Tristan Cohen-Rider",
+  "Manda Riehl",
+  "Kaelin Wang Hu"
+ ],
+ "date": "2026-12-01",
+ "category": "cs.DM",
+ "area": "Combinatorics",
+ "abstract": "Double occurrence words (DOWs) arise naturally in models of gene rearrangement in the ciliate Oxytricha trifallax, where scrambled micronuclear DNA is reorganized into functional genes during macronuclear development. We study the pattern recurrence index of a DOW, which is the minimum number of repeat and return reductions required to obtain the empty word. We prove that an optimal reduction sequence can always be chosen using only maximal reductions, allowing us to restrict the search space of an exact algorithm without sacrificing optimality. Using this result, we exhaustively compute the pattern recurrence indices of DOWs up to size 9 and examine randomly sampled DOWs up to size 24. Our computational results suggest approximately linear growth in the mean pattern recurrence index and increasing concentration of the normalized pattern recurrence index. As well, we investigate a randomized greedy algorithm and observe that its performance relative to optimality deteriorates as the size of the DOW increases. Finally, we conjecture a cubic expression for the number of leximin DOWs with pattern recurrence index two and verify it computationally for sizes 3 through 20.",
+ "problems": [
+  {
+   "id": "2612.00880-01",
+   "label": "conj:two",
+   "attribution": null,
+   "statement": "A \\emph{double occurrence word} (DOW) of size $n$ is a word over an alphabet of $n$ symbols in which each symbol occurs exactly twice (so its length is $2n$). The \\emph{empty word} $\\varepsilon$ is the DOW of size $0$. A DOW is \\emph{leximin} (in ascending order) if, read left to right, the first occurrences of its symbols are $1,2,\\dots,n$ in that order. Every DOW is equivalent under relabeling to exactly one leximin DOW, and there are $(2n-1)!!$ leximin DOWs of size $n$.\n\nLet $\\alpha=a_1a_2\\cdots a_k$ ($k\\ge1$) be a word with pairwise distinct letters and let $\\alpha^R=a_k\\cdots a_1$ be its reverse. A DOW $w$ contains a \\emph{repeat pattern} $\\alpha\\alpha$ if $w=x\\,\\alpha\\,y\\,\\alpha\\,z$ for some (possibly empty) words $x,y,z$, i.e. $\\alpha$ occurs twice as a contiguous factor. It contains a \\emph{return pattern} $\\alpha\\alpha^R$ if $w=x\\,\\alpha\\,y\\,\\alpha^R\\,z$. A \\emph{repeat reduction} (resp. \\emph{return reduction}) deletes both occurrences of $\\alpha$ (resp. of $\\alpha$ and $\\alpha^R$), giving the DOW $xyz$ on the remaining symbols. The \\emph{pattern recurrence index} $\\operatorname{PI}(w)$ is the minimum number of repeat and return reductions needed to transform $w$ into $\\varepsilon$. (These are the conventions of the paper, following Burns–Jonoska–Saito et al.; the paper's excerpt does not restate them explicitly, so the precise convention, e.g. that factors must be contiguous and that $k=1$ is allowed, is taken from the standard literature. With these conventions there are, up to relabeling, at most two DOWs of each size with $\\operatorname{PI}=1$, namely $12\\cdots n\\,12\\cdots n$ and $12\\cdots n\\,n\\cdots 21$, which matches the paper.)\n\n\\textbf{Conjecture.} For every integer $n\\ge3$, the number of leximin DOWs $w$ of size $n$ with $\\operatorname{PI}(w)=2$ is\n$$a_{n,2}=\\tfrac73 n^3-6n^2-\\tfrac73 n+10.$$\n(Values $12,54,140,284,500,802,1204$ for $n=3,\\dots,9$; the authors report checking $n=3,\\dots,20$.)",
+   "source_tex": "\\label{conj:two}\nFor every integer $n\\geq3$, the number of leximin DOWs of size $n$ with pattern recurrence index two is\n\\begin{equation}\\label{eq:cubic}\n    a_{n,2}=\\frac{7}{3}n^3-6n^2-\\frac{7}{3}n+10.\n\\end{equation}",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Permutations & Patterns"
+}

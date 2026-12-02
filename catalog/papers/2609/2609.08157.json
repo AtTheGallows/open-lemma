@@ -1,0 +1,27 @@
+{
+ "arxiv": "2609.08157",
+ "version": "v2",
+ "title": "Multicolor Ramsey numbers of ordered matchings",
+ "authors": [
+  "Xiangyu Li"
+ ],
+ "date": "2026-09-08",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "For an ordered graph $H$ and an integer $q\\geq2$, let $r_{<}(H;q)$ denote the $q$-color ordered Ramsey number of $H$. Conlon, Fox, Lee and Sudakov asked whether, for every $q\\geq3$, there is a constant $c_q$ such that $r_{<}(M;q)\\leq n^{c_q\\log n}$ for every ordered matching $M$ on $n$ vertices. We answer this negatively in a strong form: for every $q\\geq2$, there is $c_q>0$ such that almost every perfect matching $M$ on $[n]$ satisfies $$r_{<}(M;q)>2^{c_q(\\log n)^q/(\\log\\log n)^{q-1}}.$$ This matches the general upper bound up to a factor of $(\\log\\log n)^{q-1}$ in the exponent. We also give two applications. First, we prove a lower bound conjectured by Fox, He and Wigderson for multicolor Ramsey numbers of acyclic digraphs. Second, we strengthen a result of Axenovich, Rollin and Ueckerdt by giving a superquasipolynomial lower bound on the maximum chromatic number of $M$-free ordered graphs, for almost every perfect matching $M$ on $[n]$.",
+ "problems": [
+  {
+   "id": "2609.08157-01",
+   "label": "conj:fhw",
+   "attribution": null,
+   "statement": "Definitions. A tournament is an orientation of a complete graph. For an acyclic digraph $H$ and an integer $q\\ge 1$, let $\\overrightarrow r_q(H)$ be the least $N$ such that every $q$-edge-coloring of every tournament on $N$ vertices contains a monochromatic copy of $H$ (an injective map of vertices that sends each arc of $H$ to an arc of the same orientation, all of one color). For integers $q,\\Delta\\ge1$ and $n>\\Delta$, let $H_{q,n,\\Delta}$ be an $n$-vertex acyclic digraph of maximum total degree (in-degree plus out-degree) at most $\\Delta$ that maximizes $\\overrightarrow r_q(H)$. Logarithms are base 2.\n\nKnown (Fox–He–Wigderson): for fixed $q\\ge2$, $\\Delta\\ge3$, $\\Omega((\\log n)^2/\\log\\log n)\\le \\log \\overrightarrow r_q(H_{q,n,\\Delta}) \\le O_{q,\\Delta}((\\log n)^{2^{2q-1}})$.\n\nConjecture (Fox–He–Wigderson, Conjecture 6.3). There exist $\\Delta\\ge3$ and constants $c_q$ with $c_q\\to\\infty$ as $q\\to\\infty$ (i.e. $c_q=\\omega_q(1)$) and $C_q=2^{o(q)}$ such that, for every $q\\ge 2$ and $n\\to\\infty$,\n$$\\Omega_q\\big((\\log n)^{c_q}\\big)\\le \\log \\overrightarrow r_q(H_{q,n,\\Delta})\\le O_q\\big((\\log n)^{C_q}\\big).$$\n\nStatus in this paper: the lower-bound part is proved (with $\\Delta=3$ and exponent $q-o(1)$: $\\log \\overrightarrow r_q(H_{q,n,3})=\\Omega_q((\\log n)^q/(\\log\\log n)^{q-1})$). The upper-bound part (a subexponential-in-$q$ exponent $C_q=2^{o(q)}$, for the same $\\Delta$) remains open. Note: the paper's lower bound forces $C_q\\ge q-o(1)$, so the upper part asks for an exponent between roughly $q$ and $2^{o(q)}$, improving the known $2^{2q-1}$.",
+   "source_tex": "{FHW}}]\n    \\label{conj:fhw}\n    There exist \\(\\Delta\\geq3\\) and constants \\(c_q=\\omega_q(1)\\) and\n    \\(C_q=2^{o(q)}\\) such that\n    \\[\n        \\Omega_q(\\log^{c_q} n)\n        \\leq \\log \\overrightarrow r_q(H_{q,n,\\Delta})\n        \\leq O_q(\\log^{C_q} n).\n    \\]",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Ramsey Theory"
+}

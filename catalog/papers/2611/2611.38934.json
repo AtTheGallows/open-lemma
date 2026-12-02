@@ -1,0 +1,42 @@
+{
+ "arxiv": "2611.38934",
+ "version": "v1",
+ "title": "Inequalities and Parity Biases involving Partitions with Parts Separated by Parity",
+ "authors": [
+  "Abdulaziz M. Alanazi",
+  "Gitartha Kalita",
+  "Pankaj Jyoti Mahanta",
+  "Manjil P. Saikia"
+ ],
+ "date": "2026-11-28",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "We study inequalities between the eight classical families of integer partitions whose parts are separated by parity in the sense of Andrews. We establish several new comparisons among the counting functions $p_{yx}^{wz}(n)$ and among their non-unitary analogues $q_{yx}^{wz}(n)$, in which parts equal to $1$ are forbidden. All of our proofs are combinatorial. In particular, we show that $q_{od}^{eu}(n)\\le q_{eu}^{od}(n)$ for every $n\\ge1$, and we determine all cases of equality in both of the conventions used in the literature for partitions whose parts all have the same parity. We also study a parity bias between $q_{od}^{eu}(n)$ and $q_{ed}^{ou}(n)$ in the convention of Ballantine and Welch: in that convention we prove combinatorially that $q_{ed}^{ou}(n)>q_{od}^{eu}(n)$ for all odd $n>7$, and we conjecture that the reverse inequality holds for all even $n>6$.",
+ "problems": [
+  {
+   "id": "2611.38934-01",
+   "label": "conj:parity",
+   "attribution": null,
+   "statement": "**Partitions with parts separated by parity (Andrews).** For $y,w\\in\\{o,e\\}$ with $\\{y,w\\}=\\{o,e\\}$ (o = odd, e = even) and $x,z\\in\\{u,d\\}$ (u = unrestricted, d = distinct), $P_{yx}^{wz}(n)$ is the set of partitions of $n$ in which every part of parity $w$ is larger than every part of parity $y$. Parts of parity $y$ (the lower block) satisfy condition $x$ and parts of parity $w$ (the upper block) satisfy condition $z$. Here d means the parts in that block are pairwise distinct, and u means repetitions are allowed. $Q_{yx}^{wz}(n)\\subseteq P_{yx}^{wz}(n)$ is the subset of partitions with no part equal to $1$. We write $q_{yx}^{wz}(n)=|Q_{yx}^{wz}(n)|$.\n\n**Conventions for partitions whose parts all have the same parity.** This is reconstructed from the paper's identity $B_A(n)=B_{BW}(n)+E(n)-(p_o(n)-p_o(n-1))$ and the surrounding text; the source definitions are not in the excerpt.\n- In Convention (BW) (Ballantine–Welch), a partition whose parts all have one parity is counted if those parts satisfy the condition attached to that parity. So $Q_{od}^{eu}(n)$ contains every partition of $n$ into even parts and every partition of $n$ into distinct odd parts $>1$. Likewise, $Q_{ed}^{ou}(n)$ contains every partition into distinct even parts and every partition into odd parts $>1$.\n- In Convention (A) (Andrews), single-parity partitions are counted only when their parity is the lower (subscript) parity. So $Q_{od}^{eu}$ loses the all-even partitions, and $Q_{ed}^{ou}$ loses the all-odd partitions.\n\n**Conjecture.**\n(i) In Convention (BW), $q_{od}^{eu}(n)>q_{ed}^{ou}(n)$ for every even $n>6$.\n(ii) In Convention (A), $q_{ed}^{ou}(n)>q_{od}^{eu}(n)$ for every odd $n>15$. This is the inequality the paper proves in Convention (BW) for odd $n>7$.\n\nThe paper reports both parts verified for $n\\le 400$. Part (i) fails at $n=6$, and part (ii) fails at $n=9,11,15$. Ambiguity: the exact wording of the two conventions is inferred, not quoted.",
+   "source_tex": "\\label{conj:parity}\nIn Convention \\textup{(BW)} we have\n\\begin{equation}\\label{q-10}\nq_{od}^{eu}(n)>q_{ed}^{ou}(n) \\qquad \\text{for all even } n>6.\n\\end{equation}\nIn Convention \\textup{(A)}, inequality \\eqref{q-odd} holds for all odd $n>15$.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2611.38934-02",
+   "label": "conj:ratios",
+   "attribution": null,
+   "statement": "**Setting (Andrews' partitions separated by parity).** Fix parities $w,y\\in\\{e,o\\}$ with $w\\ne y$ (even/odd) and conditions $z,x\\in\\{u,d\\}$ (unrestricted/distinct). Then $p_{yx}^{wz}(n)$ counts partitions of $n$ in which:\n- every part of parity $w$ is larger than every part of parity $y$;\n- the parts of parity $w$ satisfy condition $z$ (all distinct if $z=d$);\n- the parts of parity $y$ satisfy condition $x$.\n\nThe non-unitary analogue $q_{yx}^{wz}(n)$ counts the same partitions with the extra rule that no part equals $1$.\n\n**Conventions.** Two conventions are used for partitions all of whose parts have the same parity.\n- Convention (BW), after Ballantine–Welch: these partitions are allowed in every family whenever they satisfy the conditions.\n- Convention (A): judging from the paper's remark, a partition is counted only if it has at least one part of the lower (\"subscript\") parity $y$. For example, partitions into even parts are excluded from $Q_{od}^{eu}$, and partitions into odd parts are excluded from $Q_{ed}^{ou}$.\n\nThe paper does not define (A) in the excerpt. The reading above is inferred from the identity $B_A(n)=B_{BW}(n)+E(n)-(p_o(n)-p_o(n-1))$, so it should be checked against the paper.\n\n**Conjecture.**\n1. In Convention (A), $q_{eu}^{od}(n) > 5\\,q_{od}^{eu}(n)$ for every even $n\\ge 2$. Here $q_{od}^{eu}(n)$ counts partitions of $n$ with no part $1$, whose odd parts are distinct and at least one odd part occurs, and whose even parts (unrestricted) are all larger than every odd part. $q_{eu}^{od}(n)$ counts partitions of $n$ with no part $1$, whose even parts are unrestricted and at least one even part occurs, and whose distinct odd parts are all larger than every even part.\n2. In Convention (BW), inequality (q-ratio) holds for $n=23$ and for all $n\\ge 25$. (q-ratio) is the Convention (BW) analogue of the paper's Theorem \"ratio2\". Its exact form, presumably $p_{ou}^{ed}(n) > 2\\,p_{ed}^{ou}(n)$ or a $q$-version of it, does **not** appear in the excerpt, so part 2 is not fully determined by the given text.\n\nBoth inequalities hold for all sufficiently large $n$ (Prop. limits: the ratios tend to $\\infty$). The content of the conjecture is the explicit range.",
+   "source_tex": "\\label{conj:ratios}\nIn Convention \\textup{(A)} we have\n\\[\nq_{eu}^{od}(n)>5\\,q_{od}^{eu}(n) \\qquad\\text{for all even } n\\ge 2.\n\\]\nIn Convention \\textup{(BW)}, inequality \\eqref{q-ratio} holds for $n=23$ and for all $n\\ge 25$.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Partitions & q-Series"
+}

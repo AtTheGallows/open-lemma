@@ -1,0 +1,27 @@
+{
+ "arxiv": "2605.30781",
+ "version": "v1",
+ "title": "The NF-operator and the NF-Numbers of Simplicial Complexes",
+ "authors": [
+  "Bilal Ahmad Rather"
+ ],
+ "date": "2026-05-29",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "Let $\\bigtriangleup$ be a simplicial complex and let $δ_{\\mathcal{NF}}$ denote the NF-operator. The NF-complex $δ_{\\mathcal{NF}}(\\bigtriangleup)$ is defined as the Stanley--Reisner complex of the facet ideal of $\\bigtriangleup$. Iterating $δ_{\\mathcal{NF}}$ gives a periodic orbit (up to isomorphism), and the smallest positive integer $t$ for which $δ_{\\mathcal{NF}}^{\\,t}(\\bigtriangleup)\\cong \\bigtriangleup$ is called the \\emph{NF-number} of $\\bigtriangleup$ (Habi and Mahmood, Algebra Colloquium, 2022). In this work, we provide various results and determine explicit formulas for the NF-number for several families of graphs. In particular, we compute the NF-number for dumbbell graphs. We also prove that the NF-number of the complete split graph $S_{n,m}$ equals $m+n+2$, and that the NF-number of the double star $D_{p+q}$ equals $p+q+4$. We conclude with remarks, open problems, and conjectures to guide future research.",
+ "problems": [
+  {
+   "id": "2605.30781-01",
+   "label": "conj:nf-dumbbell",
+   "attribution": null,
+   "statement": "Fix a finite vertex set $V$. For a simplicial complex $\\Delta$ on $V$ with facet set $\\mathcal F(\\Delta)$, the facet ideal is $I(\\Delta)=(\\prod_{v\\in F}x_v : F\\in\\mathcal F(\\Delta))\\subseteq \\Bbbk[x_v: v\\in V]$. The NF-operator sends $\\Delta$ to $\\delta_{\\mathcal{NF}}(\\Delta)$, the Stanley–Reisner complex of $I(\\Delta)$, i.e. the complex on $V$ whose faces are the subsets of $V$ containing no facet of $\\Delta$. Equivalently, the facets of $\\delta_{\\mathcal{NF}}(\\Delta)$ are the sets $V\\setminus C$, where $C$ ranges over the minimal vertex covers (minimal transversals) of $\\mathcal F(\\Delta)$. A simple graph $G$ is regarded as the 1-dimensional complex whose facets are its edges (isolated vertices do not occur here). The NF-number $\\mathcal{NF}(\\Delta)$ is the least $t\\ge 1$ such that $\\delta_{\\mathcal{NF}}^{t}(\\Delta)\\cong\\Delta$ (isomorphism of simplicial complexes, i.e. a relabelling of the vertices). Such a $t$ exists because the orbit is periodic.\n\nFor $n,m\\ge 2$, the dumbbell graph $B_{n,m}$ has vertex set $A\\cup B$ with $A=\\{x_1,\\dots,x_n\\}$ and $B=\\{y_1,\\dots,y_m\\}$. Its edges are those of a complete graph $K_n$ on $A$, a complete graph $K_m$ on $B$, and the bridge $x_1y_1$. This is consistent with the paper's results $\\delta_{\\mathcal{NF}}(B_{n,m})=K_{n,m}\\setminus\\{x_1y_1\\}$ and $\\mathcal F(\\delta^2_{\\mathcal{NF}}(B_{n,m}))=\\{A,B,\\{x_1,y_1\\}\\}$.\n\nConjecture: $\\mathcal{NF}(B_{n,m})=n+m+2$ for all $(n,m)\\neq(2,2)$ with $n,m\\ge 2$, and $\\mathcal{NF}(B_{2,2})=2$.\n\nAMBIGUITY / INCONSISTENCY: $B_{2,2}=P_4$, and $\\delta_{\\mathcal{NF}}(P_4)=K_{2,2}\\setminus\\{x_1y_1\\}\\cong P_4$. So under the up-to-isomorphism convention that the paper says it uses, $\\mathcal{NF}(B_{2,2})=1$, as Hibi–Mahmood state. The value 2 only makes sense under a labelled convention that the paper does not define precisely. Read literally, the $(2,2)$ case is false. The substantive content of the conjecture is the formula $n+m+2$ for $(n,m)\\neq(2,2)$.",
+   "source_tex": "\\label{conj:nf-dumbbell}\n\t\tLet $n,m\\ge 2$ and let $G=B_{n,m}$.\n\t\tThen\n\t\t\\[\n\t\t\\mathcal{NF}(G)=\n\t\t\\begin{cases}\n\t\t\t2, & (n,m)=(2,2),\\\\\n\t\t\tn+m+2, & \\text{otherwise}.\n\t\t\\end{cases}\n\t\t\\]",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Polytopes & Discrete Geometry"
+}

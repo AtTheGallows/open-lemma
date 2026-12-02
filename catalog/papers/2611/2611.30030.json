@@ -1,0 +1,30 @@
+{
+ "arxiv": "2611.30030",
+ "version": null,
+ "title": "Evidence Toward a Conjecture in List Recoverability of Folded Reed--Solomon Codes",
+ "authors": [
+  "Yeyuan Chen",
+  "Mahdi Cheraghchi",
+  "King-Siong Si",
+  "Zihan Zhang"
+ ],
+ "date": "2026-11-23",
+ "category": "cs.IT",
+ "area": "Computer Science",
+ "abstract": "This paper investigates the list-recoverability of folded Reed--Solomon codes and provides new evidence toward a recent conjecture. Chen--Zhang (STOC 2025) established that for any $\\ell,a \\ge 2$ and $L = \\ell^a - 1$, if a folded Reed--Solomon code of rate $R$ is $(ρ,\\ell,L)$-list-recoverable, then $ρ\\leq \\frac{L+1-\\ell}{L+1}(1-\\frac{aR}{a-1}).$ It is conjectured that this upper bound is tight. We provide two pieces of evidence concerning this conjecture. First, we prove that explicit folded Reed--Solomon codes of rate arbitrarily close to $\\tfrac{a-1}{a+\\ell-2}$ are $(0,\\ell,L)$-list-recoverable, which confirms the conjecture in the special case $ρ=0$ and $\\ell=2$. Second, we show that for any $R\\in(0,\\tfrac{a-1}{a})$, there are rates arbitrarily close to $R$ at which attaining the conjectured bound requires exponentially large alphabets. This mirrors the phenomenon observed by Alrabiah--Guruswami--Li (SODA 2024), where achieving the generalized Singleton bound in the list-decoding setting also necessitates exponential alphabet size.",
+ "problems": [
+  {
+   "id": "2611.30030-01",
+   "label": "conj:main",
+   "attribution": null,
+   "statement": "**Definitions.** Let $q$ be a prime power, let $\\gamma$ be a generator of $\\mathbb{F}_q^\\times$, and let $s,n,k$ be positive integers. Take evaluation points $\\alpha_1,\\dots,\\alpha_n\\in\\mathbb{F}_q$ such that the $sn$ elements $\\alpha_i\\gamma^j$ ($1\\le i\\le n$, $0\\le j<s$) are pairwise distinct. The folded Reed–Solomon code $\\mathsf{FRS}^{(s,\\gamma)}_{n,k}(\\alpha_1,\\dots,\\alpha_n)\\subseteq(\\mathbb{F}_q^s)^n$ is the set of words\n$$c_f=\\big((f(\\alpha_i),f(\\gamma\\alpha_i),\\dots,f(\\gamma^{s-1}\\alpha_i))\\big)_{i=1}^n,\\qquad f\\in\\mathbb{F}_q[x],\\ \\deg f<k.$$\nIts rate is $R=k/(sn)$. A code $C\\subseteq\\Sigma^n$ is $(\\rho,\\ell,L)$-list-recoverable if for every choice of input lists $S_1,\\dots,S_n\\subseteq\\Sigma$ with $|S_i|\\le\\ell$, there are at most $L$ codewords $c\\in C$ with $|\\{i: c_i\\notin S_i\\}|\\le\\rho n$.\n\n**Known upper bound (Chen–Zhang, STOC 2025).** For $\\ell,a\\ge2$ and $L=\\ell^a-1$, if a folded RS code of rate $R$ is $(\\rho,\\ell,L)$-list-recoverable, then asymptotically $\\rho\\le\\frac{L+1-\\ell}{L+1}\\big(1-\\frac{aR}{a-1}\\big)$.\n\n**Conjecture (CZ25, Conj. 3.6).** Fix constants $\\epsilon>0$, integers $\\ell\\ge2$ and $a\\ge2$, $L=\\ell^a-1$, a rate $R\\le\\frac{a-1}{a}$, and (for each $q$) a generator $\\gamma$ of $\\mathbb{F}_q^\\times$. Then there is a constant $C$ such that, whenever $s\\ge C$, $\\frac{k-1}{s}\\ge a$, and $n$ is large enough, every folded RS code $\\mathsf{FRS}^{(s,\\gamma)}_{n,k}(\\alpha_1,\\dots,\\alpha_n)$ of rate $R=k/(sn)$ with *appropriate* evaluation points is $(\\rho-\\epsilon,\\ell,L)$-list-recoverable, where\n$$\\rho=\\frac{L+1-\\ell}{L+1}\\Big(1-\\frac{aR}{a-1}\\Big).$$\n\n**Ambiguities.** (i) \"Appropriate evaluation points\" is not defined. It could mean that some choice of points exists, that generic or random points work, or that a specific explicit choice works. The quantifier \"any ... code ... with appropriate evaluation points\" makes this unclear. (ii) The alphabet size $q$ is not specified. The same paper shows that, at some rates, reaching the bound forces $q$ to be exponentially large, so the conjecture must allow $q$ to grow with $n$. (iii) \"Rate $R$\" means $k/(sn)$, which can only approximate a given real number $R$.\n\n**Known cases.** The case $\\ell=2$, $L=3$ (that is, $a=2$) is proved in CZ25. The present paper proves the case $\\rho=0$, $\\ell=2$ (zero-error list recovery at rate approaching $\\frac{a-1}{a}$).",
+   "source_tex": "\\label{conj:main}\n    For any constants $\\epsilon>0, \\ell\\ge 2, L+1=\\ell^a, a\\in\\mathbb{N}^{\\ge 2}, R\\leq \\frac{a-1}{a}$ and a generator $\\gamma$ of $\\mathbb{F}^{\\times}_q$, there exists a constant $C$ such that if $s\\ge C$, $\\frac{k-1}{s}\\ge a$, and $n$ is sufficiently large, then any rate\n$R=\\frac{k}{sn}$ folded Reed--Solomon code $\\mathsf{FRS}^{(s,\\gamma)}_{n,k}(\\alpha_1,\\alpha_2,\\dots,\\alpha_n)$ with appropriate evaluation points in $\\mathbb{F}_q$ is $(\\rho-\\epsilon,\\ell, L)$-list-recoverable, where\n\\[\\rho=\\frac{L+1-\\ell}{L+1}\\left(1-\\frac{aR}{a-1}\\right).\\]",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Information & Coding Theory"
+}

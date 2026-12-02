@@ -1,0 +1,39 @@
+{
+ "arxiv": "2611.16279",
+ "version": "v1",
+ "title": "On the reduction of GAP Conjecture to certain classes of groups and around",
+ "authors": [
+  "Rostislav Grigorchuk"
+ ],
+ "date": "2026-11-12",
+ "category": "math.GR",
+ "area": "Algebra",
+ "abstract": "In this note we revise our approach from [Rostislav Grigorchuk. On the gap conjecture concerning group growth. Bull. Math. Sci., 4(1):113--128, 2014] to the reduction of the Gap Conjecture on Group Growth to the class of just-infinite groups. For this purpose we introduce the class of groups that we call \\emph{(GAPSY)} as well as some other classes. The properties of these classes are discussed in the relation with growth, elementary amenability, and just-infiniteness. Additionally, we discuss the GAP type problems for cancellative semigroups. A number of (old and new) open problems and few historical remarks is included in the note as well.",
+ "problems": [
+  {
+   "id": "2611.16279-01",
+   "label": "GAPConjBeta",
+   "attribution": null,
+   "statement": "Let $G$ be a finitely generated group with finite generating set $A$, and let $\\gamma_G^A(n)=\\#\\{g\\in G: |g|_A\\le n\\}$ be its growth function. For non-decreasing functions $f,g:\\mathbb N\\to\\mathbb N$ write $f\\preceq g$ if there is a positive integer $C$ with $f(n)\\le g(Cn)$ for all $n\\ge1$, and $f\\sim g$ if $f\\preceq g$ and $g\\preceq f$. The equivalence class of $\\gamma_G^A$ does not depend on $A$. $G$ has polynomial growth if $\\gamma_G^A(n)\\le Cn^k$ for some constants $C,k$ (equivalently, by Gromov's theorem, $G$ is virtually nilpotent).\n\nLet $\\alpha=\\frac{\\log 2}{\\log(2/\\eta)}\\approx 0.7674$, where $\\eta$ is the real root of $x^3+x^2+x-2$. Fix $\\beta$ with $0<\\beta<\\alpha$.\n\n**Conjecture $\\mathcal C(\\beta)$.** If the growth of $G$ is strictly less than $e^{n^\\beta}$, i.e. $\\gamma_G\\preceq e^{n^\\beta}$ and $\\gamma_G\\not\\sim e^{n^\\beta}$ (that is, $\\gamma_G\\prec e^{n^\\beta}$), then $G$ has polynomial growth.\n\nThe main case is $\\beta=1/2$ (the Gap Conjecture proper): every finitely generated group whose growth is strictly below $e^{\\sqrt n}$ is virtually nilpotent. The weaker versions for smaller $\\beta$ are also open in general. Ambiguity note: \"strictly less\" is read here as $\\preceq$ and not $\\sim$. Some formulations use only $\\prec$ in a weaker sense, for example $\\gamma_G(n)=o$-type comparisons. These readings are not obviously equivalent.",
+   "source_tex": "]  \\label{GAPConjBeta}\nIf the  growth  of  $G$  is (strictly)  less  than  the  growth  of the  function  $e^{n^{\\beta}}$,  then  it  is  polynomial.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2611.16279-02",
+   "label": "GAPConjBeta_star",
+   "attribution": null,
+   "statement": "Let $G$ be a finitely generated group with finite symmetric generating set $S$, and let $\\gamma_G(n)=\\#\\{g\\in G: |g|_S\\le n\\}$ be its growth function (word length w.r.t. $S$). For non-decreasing functions $f,g:\\mathbb N\\to\\mathbb N$ write $f\\preceq g$ if there is $C\\ge1$ with $f(n)\\le g(Cn)$ for all $n$, and $f\\sim g$ if $f\\preceq g$ and $g\\preceq f$; the class of $\\gamma_G$ up to $\\sim$ does not depend on $S$. $G$ has polynomial growth if $\\gamma_G(n)\\preceq n^d$ for some $d$ (equivalently, by Gromov, $G$ is virtually nilpotent). Let $\\alpha=0.7674\\ldots$ be the Bartholdi / Muchnik–Pak exponent, i.e. $\\alpha=\\log 2/\\log(2/\\eta)$ where $\\eta\\approx0.811$ is the real root of $x^3+x^2+x-2=0$; the first Grigorchuk group $\\mathcal G$ satisfies $e^{n^{\\alpha-\\varepsilon}}\\preceq\\gamma_{\\mathcal G}(n)\\preceq e^{n^{\\alpha}}$ for all $\\varepsilon>0$.\n\nConjecture $\\mathcal C^*(\\beta)$, for a fixed parameter $0<\\beta<\\alpha$: for every finitely generated group $G$, if the growth of $G$ is not polynomial, then $\\gamma_G(n)\\succeq e^{n^{\\beta}}$.\n\n(The non-star version $\\mathcal C(\\beta)$ says only that if $\\gamma_G(n)\\prec e^{n^{\\beta}}$ then $G$ has polynomial growth. Because $\\preceq$ is not a total preorder on growth degrees, $\\mathcal C^*(\\beta)$ is formally stronger, and it is not known whether the two are equivalent. The best-known case is $\\beta=1/2$, the Gap Conjecture. For $\\beta>\\alpha$ the statement already fails because of $\\mathcal G$, which is why $\\beta<\\alpha$.)",
+   "source_tex": "\\label{GAPConjBeta_star}\nIf the  growth  of  $G$  is not  polynomial  then   $\\gamma_G(n) \\succeq e^{n^{\\beta}}$.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Group Theory"
+}

@@ -1,0 +1,123 @@
+{
+ "arxiv": "2609.06553",
+ "version": "v3",
+ "title": "The Converse Problem for the Morley Tetrahedron: Counterexamples, Conjectures, and Partial Results",
+ "authors": [
+  "Quang Hung Tran"
+ ],
+ "date": "2026-09-06",
+ "category": "math.MG",
+ "area": "Geometry & Topology",
+ "abstract": "In a paper in Acta Mathematica Hungarica the author proved that the Morley tetrahedron of an isosceles tetrahedron, obtained by trisecting the six dihedral angles, is again isosceles, and proposed two converse conjectures. We show that both are false. There is a nonisosceles tetrahedron $T_1$ and an isosceles, nonregular tetrahedron $T_2$ whose Morley tetrahedra are regular, and there are nonisosceles tetrahedra, even a two-parameter family of tetrahedra without any symmetry, whose Morley tetrahedra are isosceles. In $T_1$ and in $T_2$ there is a pair of opposite edges such that the other four edges are equal, and we conjecture that a regular Morley tetrahedron always forces this. We prove the conjecture for every tetrahedron with a nontrivial symmetry, and we show that, up to similarity, the regular tetrahedron, $T_1$ and $T_2$ are the only tetrahedra with this edge pattern and a regular Morley tetrahedron. The tetrahedron $T_2$ has $AB=CD=1$ and $AC=AD=BC=BD=\\sqrt{(21+4\\sqrt6)/45}$, while $T_1$ is given by a root of a sextic with Galois group $S_6$ and cannot be expressed by radicals. We also prove that a tetrahedron with a regular Morley tetrahedron is regular if it is orthocentric, if it is isodynamic, if its three sums of opposite edges are equal, if it has three equal edges at a vertex, if it has an equilateral face, or if none of its dihedral angles is larger than $95^\\circ$; the tetrahedron $T_2$ has two dihedral angles of about $98.7^\\circ$. For isosceles Morley tetrahedra we conjecture that $(AB^2-CD^2)(AC^2-BD^2)(AD^2-BC^2)\\ge0$ and that $AB=CD$ forces a second pair of equal opposite edges. We also conjecture that a tetrahedron with $AC=BD$ whose Morley tetrahedron satisfies $A'B'=B'C'=C'D'=D'A'$ has a nontrivial symmetry. Some proofs are computer assisted; they use exact rational arithmetic or interval arithmetic with outward rounding.",
+ "problems": [
+  {
+   "id": "2609.06553-03",
+   "label": "conj:four",
+   "attribution": "Four equal cross edges",
+   "statement": "Let $ABCD$ be a nondegenerate tetrahedron in $\\mathbb{R}^3$. For each of its six edges, trisect the interior dihedral angle at that edge by two planes through the edge. For each face, take the three trisecting planes that lie next to that face, one through each edge of the face. The three planes next to face $BCD$ meet in a point $A'$; the points $B', C', D'$ are defined the same way from the faces opposite $B, C, D$. The tetrahedron $A'B'C'D'$ is the Morley tetrahedron of $ABCD$.\n\n(Ambiguity: the excerpt does not give this construction. It only says the Morley tetrahedron is \"obtained by trisecting the six dihedral angles\", following the author's earlier paper in Acta Math. Hungarica. The definition above is the natural analogue of Morley's triangle, but it should be checked against that paper.)\n\n**Conjecture.** If the Morley tetrahedron $A'B'C'D'$ is regular, then after relabeling the vertices,\n$$AC = AD = BC = BD.$$\nThat is, there is a pair of opposite edges ($AB$ and $CD$) such that the other four edges, which form a skew quadrilateral, all have the same length. Equivalently, $ABCD$ has two reflection symmetries that swap the endpoints of these two opposite edges. Nothing is required of $AB$ and $CD$.\n\nKnown examples:\n- the regular tetrahedron;\n- $T_2$, with $AB = CD = 1$ and the other four edges equal to $\\sqrt{(21+4\\sqrt6)/45}$;\n- $T_1$, with $AB \\ne CD$, given by a root of a sextic with Galois group $S_6$.\n\nThe paper proves the conjecture for tetrahedra with a nontrivial symmetry.",
+   "source_tex": "\\label{conj:four} Let $ABCD$ be a nondegenerate tetrahedron. If its Morley tetrahedron is regular, then, after relabeling the vertices,\n\\[\nAC=AD=BC=BD.\n\\]\nIn other words, there is a pair of opposite edges such that the remaining four edges, which form a skew quadrilateral, all have the same length. Equivalently, the tetrahedron has two reflection symmetries interchanging the endpoints of these two opposite edges.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2609.06553-04",
+   "label": "conj:classification",
+   "attribution": "Classification",
+   "statement": "Let $ABCD$ be a nondegenerate tetrahedron in $\\mathbb{R}^3$. For each of its six edges, trisect the interior dihedral angle at that edge by two half-planes through the edge; each trisector is \"adjacent\" to one of the two faces containing the edge. The Morley tetrahedron $A'B'C'D'$ is formed from these trisector planes. Convention assumed here (the excerpt does not define it; it refers to the author's paper in Acta Math. Hungarica): for each face, e.g. $BCD$, the vertex $A'$ is the common point of the three trisector planes adjacent to face $BCD$ at the edges $BC$, $CD$, $DB$. This is the 3D analogue of Morley's construction, and the exact convention must be checked against the source.\n\nKnown examples (from the paper): the regular tetrahedron; $T_2$ with $AB=CD=1$ and $AC=AD=BC=BD=\\sqrt{(21+4\\sqrt6)/45}$, which is isosceles and nonregular; and $T_1$, which is nonisosceles with $AC=AD=BC=BD$ and $AB\\neq CD$, and whose shape is determined by a root of an explicit sextic with Galois group $S_6$. Up to similarity, these are the only tetrahedra that have a pair of opposite edges whose four cross edges are equal and that have a regular Morley tetrahedron.\n\nConjecture (Classification): If the Morley tetrahedron of $ABCD$ is regular, then, up to similarity and relabeling of the vertices, $ABCD$ is the regular tetrahedron, $T_1$ or $T_2$.\n\n(This implies the \"four equal cross edges\" conjecture, which the paper also leaves open. The paper proves the four-equal-cross-edges statement for tetrahedra with a nontrivial symmetry, and proves full regularity under several extra hypotheses, e.g. all dihedral angles $\\le 95^\\circ$.)",
+   "source_tex": "\\label{conj:classification}\nUp to similarity and relabeling, the only tetrahedra with a regular Morley tetrahedron are the regular tetrahedron and the two exceptional similarity classes represented by $T_1$ and $T_2$.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2609.06553-05",
+   "label": "conj:symmetry",
+   "attribution": "Symmetry conjecture",
+   "statement": "Let $ABCD$ be a nondegenerate tetrahedron in $\\mathbb{R}^3$. Its Morley tetrahedron $A'B'C'D'$ is built by trisecting each of the six interior dihedral angles at the edges. Following the author's earlier paper (Acta Math. Hungarica), for each face, the three trisector planes through that face's edges that lie next to the face are intersected. This gives a point, and the four points obtained this way are the vertices of the Morley tetrahedron. The vertex $A'$ comes from the face opposite $A$. (The excerpt does not repeat this definition. The exact convention, i.e. which trisector is used and how the new vertices are labeled, has to be checked against the source. It is equivalently encoded in the paper's Gram-matrix formulation $H=\\varphi[K]$, $B=K^{-1}HK^{-1}$.)\n\n**Conjecture (Symmetry).** If the Morley tetrahedron of $ABCD$ is regular (all six edges $A'B',\\dots,C'D'$ have equal length), then some isometry of $\\mathbb{R}^3$ other than the identity maps the vertex set $\\{A,B,C,D\\}$ onto itself. In other words, the symmetry group of $ABCD$ is nontrivial.\n\nContext: the paper proves this for tetrahedra that already have a nontrivial symmetry, together with other partial results. It also gives the known solutions up to similarity: the regular tetrahedron, $T_1$ (with $AC=AD=BC=BD$, $AB\\ne CD$) and $T_2$ (with $AB=CD=1$ and $AC=AD=BC=BD=\\sqrt{(21+4\\sqrt6)/45}$). All of them have nontrivial symmetry. This conjecture is weaker than the 'four equal cross edges' conjecture and the classification conjecture.",
+   "source_tex": "\\label{conj:symmetry}\nIf the Morley tetrahedron of $ABCD$ is regular, then some isometry other than the identity maps the vertex set $\\{A,B,C,D\\}$ onto itself.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2609.06553-06",
+   "label": "conj:onepair",
+   "attribution": "One pair of equal opposite edges",
+   "statement": "Let $ABCD$ be a nondegenerate tetrahedron in $\\mathbb R^3$. Each of its six edges has an interior dihedral angle, bounded by the two faces that contain the edge. Trisect each dihedral angle by two half-planes through the edge. For each face, for instance the face $F_A=BCD$ opposite $A$, take the three trisecting planes that are adjacent to $F_A$, one at each of the edges $BC$, $CD$, $DB$. Their common point is $A'$. The points $B'$, $C'$, $D'$ are defined in the same way. The tetrahedron $A'B'C'D'$ is the Morley tetrahedron of $ABCD$. (Caveat: the excerpt does not define the Morley tetrahedron. This is the natural analogue of Morley's triangle and the presumed definition from the author's Acta Math. Hungar. paper. The paper also uses an equivalent Gram-matrix formulation: $K$ symmetric with $q_{ii}=1$ and $1<q_{ij}<2$, $H=\\varphi[K]$, $B=K^{-1}HK^{-1}$. The excerpt does not specify $\\varphi$ or the normalization conditions.)\n\nConjecture. Suppose $AB=CD$ and the Morley tetrahedron $A'B'C'D'$ is regular. Then for some pair of opposite edges the other four edges have equal length. That is, after a relabeling of the vertices (which need not keep the pair $\\{AB,CD\\}$), $AC=AD=BC=BD$. The two remaining edges need not be equal to each other. For example, the exceptional tetrahedron $T_1$ can be labeled so that $AB=CD$, yet it is not isosceles.",
+   "source_tex": "\\label{conj:onepair}\nLet $ABCD$ be a nondegenerate tetrahedron satisfying $AB=CD$. If its Morley tetrahedron is regular, then $ABCD$ has four equal cross edges with respect to some pair of opposite edges, which need not be the pair $\\{AB,CD\\}$.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2609.06553-07",
+   "label": "conj:positivity",
+   "attribution": "Matrix form",
+   "statement": "Setting (Tran, Acta Math. Hungar.; converse-problem paper 2026). Let $ABCD$ be a nondegenerate tetrahedron in $\\mathbb R^3$. At each of its six edges, trisect the interior dihedral angle. The Morley tetrahedron $A'B'C'D'$ is the tetrahedron whose vertices are intersections of the trisecting planes adjacent to the faces, following the construction in Tran's Acta paper (roughly: $A'$ is the intersection of the three trisecting planes adjacent to the face opposite $A$, at the edges of that face). The construction in the source is defined precisely only through a Gram-matrix encoding (Section \"gram\" of the paper).\n\nConjecture (geometric form, stated in the paper to be equivalent to the matrix form). If the Morley tetrahedron of $ABCD$ is regular, then after relabeling the vertices\n$$AC=AD=BC=BD,$$\ni.e. there is a pair of opposite edges such that the other four edges all have the same length.\n\nMatrix form (as given in the source). Let $K=(q_{ij})_{i,j=1}^4$ be symmetric with $q_{ii}=1$ and $1<q_{ij}<2$ for $i\\neq j$. Suppose that $H=\\varphi[K]$ (an entrywise transform of $K$ that the paper defines) satisfies the condition (eq:positivekernel) (in particular $H$ has a kernel vector with positive entries $S_1,\\dots,S_4$), and that $B=K^{-1}HK^{-1}$ satisfies the normalization (eq:normalizedgram), which corresponds to the Morley tetrahedron being regular. Then, after permuting the indices, $q_{13}=q_{14}=q_{23}=q_{24}$.\n\nAmbiguity note: the map $\\varphi$ and the conditions (eq:positivekernel) and (eq:normalizedgram) are not reproduced in the excerpt, so the matrix form cannot be pinned down from the given text alone. The exact choice of trisector planes in the Morley construction also has to be taken from Tran's Acta paper. Known facts from the paper: up to similarity the only tetrahedra with this edge pattern and a regular Morley tetrahedron are the regular tetrahedron, $T_1$ and $T_2$. The conjecture is proved for tetrahedra with a nontrivial symmetry, and it is equivalent to the classification conjecture (the only solutions are the regular tetrahedron, $T_1$ and $T_2$) and to the symmetry conjecture.",
+   "source_tex": "\\label{conj:positivity}\nLet $K$ be symmetric with $q_{ii}=1$ and $1<q_{ij}<2$ for $i\\ne j$. Suppose that $H=\\ph[K]$ satisfies \\eqref{eq:positivekernel}, and that $B=K^{-1}HK^{-1}$ satisfies \\eqref{eq:normalizedgram}. Then, after a permutation of the indices,\n\\[\nq_{13}=q_{14}=q_{23}=q_{24}.\n\\]",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2609.06553-08",
+   "label": "conj:psector",
+   "attribution": null,
+   "statement": "Let $ABCD$ be a nondegenerate tetrahedron in $\\mathbb{R}^3$. For real numbers $e,f,g>1$, let $\\mathcal M_{e,f,g}(ABCD)=A'B'C'D'$ be the tetrahedron produced by the construction of [Tran, Acta Math. Hungar., Theorem 6]. That construction generalizes the Morley tetrahedron, in which the six dihedral angles are trisected, to planes that divide the dihedral angles in ratios determined by $e,f,g$ (\"$p$-secting planes\"). The precise definition of how $e,f,g$ enter, i.e. which dihedral angles are divided in which ratios and which intersection points become $A',B',C',D'$, is NOT given in the source excerpt. It must be taken from Theorem 6 of the Acta paper, presumably with the same vertex conventions as for the Morley tetrahedron. The ordinary Morley tetrahedron is a special case.\nConjecture: if $\\mathcal M_{e,f,g}(ABCD)$ is a regular tetrahedron, then after relabeling the vertices $AC=AD=BC=BD$. That is, there is a pair of opposite edges ($AB$, $CD$) whose four cross edges are all equal. Equivalently, $ABCD$ has two reflection symmetries that swap the endpoints of $AB$ and of $CD$.\n(Ambiguity: the statement depends on the undefined construction $\\mathcal M_{e,f,g}$. It is also unclear whether $e,f,g$ are arbitrary reals $>1$ or integers.)",
+   "source_tex": "\\label{conj:psector} Let $\\M_{e,f,g}(ABCD)$ denote the tetrahedron $A'B'C'D'$ of \\cite[Theorem 6]{TranActa}, for numbers $e,f,g>1$. If $\\M_{e,f,g}(ABCD)$ is regular, then, after relabeling the vertices, $AC=AD=BC=BD$.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2609.06553-09",
+   "label": "conj:isoproduct",
+   "attribution": null,
+   "statement": "Let $ABCD$ be a nondegenerate tetrahedron in $\\mathbb R^3$. Its \\emph{Morley tetrahedron} $A'B'C'D'$ is obtained by trisecting the six interior dihedral angles: for each edge, the dihedral angle at that edge is divided into three equal parts by two planes through the edge, and each of these trisector planes is the one adjacent to one of the two faces containing the edge. For each face, the three trisector planes adjacent to that face (one for each edge of the face) meet in a point. The four points obtained this way are the vertices of the Morley tetrahedron. The labeling convention (following Tran, Acta Math. Hungarica) is that $A'$ comes from the face opposite $A$, and so on. A tetrahedron is \\emph{isosceles} (a disphenoid) if all three pairs of opposite edges are equal: $AB=CD$, $AC=BD$, $AD=BC$. Set\n$$P=(AB^2-CD^2)(AC^2-BD^2)(AD^2-BC^2),$$\nwhich does not depend on how the vertices are labeled.\n\nConjecture. Suppose the Morley tetrahedron of $ABCD$ is isosceles, that is, $A'B'=C'D'$, $A'C'=B'D'$ and $A'D'=B'C'$. Then\n(i) $P\\ge 0$, i.e. no vertex has all three of its edges shorter than the respective opposite edges;\n(ii) if $AB=CD$, then $AC=BD$ or $AD=BC$.\n\nTogether, (i) and (ii) say that $P\\ge0$, with $P=0$ only when $ABCD$ has a half-turn symmetry (two pairs of equal opposite edges).\n\nCaveats. The text only describes the Morley construction as \"trisecting the six dihedral angles\"; the exact choice of trisector planes, namely the ones adjacent to each face, is taken from the earlier paper. \"Isosceles\" for the Morley tetrahedron is a condition on its edge lengths and does not depend on how the correspondence $A\\mapsto A'$ is chosen.",
+   "source_tex": "\\label{conj:isoproduct}\nSuppose that the Morley tetrahedron of $ABCD$ is isosceles. Then\n\\begin{enumerate}[label=\\textup{(\\roman*)}]\n\\item $P=(AB^2-CD^2)(AC^2-BD^2)(AD^2-BC^2)\\ge0$;\n\\item if $AB=CD$, then $AC=BD$ or $AD=BC$.\n\\end{enumerate}",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2609.06553-10",
+   "label": "conj:isosign",
+   "attribution": null,
+   "statement": "Let $ABCD$ be a nondegenerate tetrahedron in $\\mathbb R^3$. **Morley tetrahedron** (convention of Tran, Acta Math. Hungar.): trisect each of the six interior dihedral angles with two planes through the edge. For each face, take the three edges of that face. For each of these edges, take the trisector plane adjacent to that face, i.e. the one making angle $\\theta_e/3$ with it, where $\\theta_e$ is the dihedral angle at edge $e$. These three planes meet in one point. Let $A'$ be the point for face $BCD$ (opposite $A$), and define $B',C',D'$ in the same way for the faces opposite $B,C,D$. Then $A'B'C'D'$ is the Morley tetrahedron. (The text given here does not restate this definition. It is taken from the earlier paper, and the exact choice of trisectors should be checked against the source.)\n\n**Conjecture.** Suppose $AB=CD$ and that the Morley tetrahedron satisfies $A'C'=B'D'$ and $A'D'=B'C'$. Then\n$$(A'B'-C'D')\\,(AC-BD)\\,(AD-BC)\\ \\ge\\ 0,$$\nwith equality only if $AC=BD$ or $AD=BC$.\n\nEquivalent form: put $\\tau_{XY}=(XY^2-ZW^2)/(XY^2+ZW^2)$ for opposite edges, and similarly $\\tau'$ for $A'B'C'D'$. On tetrahedra with $AB=CD$ we can write $\\tau'_{AC}=\\tau_{AC}a$, $\\tau'_{AD}=\\tau_{AD}b$ and $\\tau'_{AB}=\\tau_{AC}\\tau_{AD}k$, with $a,b,k$ analytic. The claim is that $k>0$ wherever $a=b=0$ and $\\tau_{AC}\\tau_{AD}\\neq0$.",
+   "source_tex": "\\label{conj:isosign}\nSuppose that $AB=CD$ and that the Morley tetrahedron satisfies $A'C'=B'D'$ and $A'D'=B'C'$. Then\n\\[\n(A'B'-C'D')(AC-BD)(AD-BC)\\ge0,\n\\]\nwith equality only if $AC=BD$ or $AD=BC$.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2609.06553-11",
+   "label": "conj:skew",
+   "attribution": null,
+   "statement": "Let $ABCD$ be a nondegenerate tetrahedron in $\\mathbb R^3$ with dihedral angles $\\theta_{XY}\\in(0,\\pi)$ along its six edges $XY$. **Morley tetrahedron.** It is obtained by trisecting the six dihedral angles: each dihedral angle $\\theta_{XY}$ is cut by two planes through the line $XY$ into three equal parts $\\theta_{XY}/3$. For each face, the three trisector planes adjacent to that face (one for each edge of the face) meet in a point. That point is the Morley vertex attached to the face, and it is labelled $A',B',C',D'$ after the vertex opposite the face. $A'B'C'D'$ is the Morley tetrahedron. (Caveat: the excerpt does not give the construction explicitly. This is the standard reading of the Acta Math. Hungarica construction, and the exact labelling and choice of trisectors must be checked against the source.) **Hypothesis.** The Morley tetrahedron satisfies (eq. skewmorley) $A'B'=B'C'=C'D'=D'A'$: the skew quadrilateral $A'B'C'D'$ has four equal sides. Also $AC=BD$. **Conjecture.** Then $ABCD$ has a nontrivial isometry permuting its vertices. More precisely, exactly one of the following holds: (a) $AB=CD$ or $AD=BC$, i.e. there is a half-turn swapping the edges $AC$ and $BD$; (b) (a) fails, but $AB=AD$ and $CB=CD$ (a mirror plane through $AC$), or $AB=BC$ and $AD=CD$ (a mirror plane through $BD$). In case (b), moreover, $A'C'\\neq B'D'$, and the shorter of $A'C'$, $B'D'$ joins the two Morley vertices swapped by the reflection. The main claim is the first one: no solution lacks symmetry.",
+   "source_tex": "\\label{conj:skew}\nSuppose that the Morley tetrahedron of $ABCD$ satisfies \\eqref{eq:skewmorley} and that $AC=BD$. Then $ABCD$ has a nontrivial symmetry. More precisely, one of the following holds.\n\\begin{enumerate}[label=\\textup{(\\alph*)}]\n\\item $ABCD$ has a half-turn that interchanges the edges $AC$ and $BD$, that is, $AB=CD$ or $AD=BC$.\n\\item $ABCD$ has no such half-turn, but it has a plane of symmetry through $AC$ or through $BD$, that is, $AB=AD$ and $CB=CD$, or $AB=BC$ and $AD=CD$. Then $A'C'\\ne B'D'$, and the shorter of these two edges joins the two Morley vertices interchanged by the reflection.\n\\end{enumerate}",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Metric & Discrete Geometry"
+}

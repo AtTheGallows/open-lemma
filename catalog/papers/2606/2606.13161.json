@@ -1,0 +1,51 @@
+{
+ "arxiv": "2606.13161",
+ "version": "v1",
+ "title": "Exhaustive Generation of Genus-One Knot and Link Diagrams via Maps on the Torus",
+ "authors": [
+  "Alexander Omelchenko"
+ ],
+ "date": "2026-06-11",
+ "category": "cs.DM",
+ "area": "Combinatorics",
+ "abstract": "We present an algorithmic framework for the exhaustive generation and tabulation of knot and link diagrams on the thickened torus T^2 x I, based on the theory of maps on surfaces. Cellular 4-regular torus projections are encoded by permutation pairs (alpha, sigma), and unsensed equivalence classes are enumerated completely and without duplication via canonical representatives. Crossing assignments, local diagram-level reductions, and the generalized Kauffman-type bracket are formulated entirely within the same permutation model. The pipeline is validated against published genus-one classifications for crossing numbers N <= 5 and then extended to N = 6, 7, 8, producing, to our knowledge, the first complete genus-one tabulation at these crossing numbers under the stated comparison conventions. The resulting dataset contains more than 33,000 knot and link types. Besides the tables, the computation yields proved structural facts, including a parity statement for the a-span of the bracket and a sharp upper bound N-1 for the number of bigon faces in a 4-regular torus map. It also suggests several conjectures, among them a formula for the maximum number of straight-ahead components, the absence of equi-quadrilateral knot projections, and a 4N upper bound for the genus-one bracket span.",
+ "problems": [
+  {
+   "id": "2606.13161-01",
+   "label": "conj:cmax",
+   "attribution": null,
+   "statement": "**Setting.** A *torus projection* with $N$ crossings is a cellular embedding of a connected 4-regular multigraph $G$ (loops and multiple edges allowed) with $N$ vertices in the torus $T^2$. Cellular means every face is an open disk. By Euler's formula such a map has $2N$ edges and $N$ faces. The paper encodes these maps as permutation pairs $(\\alpha,\\sigma)$ on $4N$ darts and considers them up to unsensed equivalence, i.e. homeomorphisms of $T^2$ that may reverse orientation.\n\n**Straight-ahead components.** At each vertex the four half-edges have a cyclic order. Pairing opposite half-edges and following a path that always goes straight ahead through vertices splits the edge set into closed curves. Let $c(P)$ be the number of these curves, i.e. the number of components of any link diagram supported on $P$.\n\n**Prime.** A projection is *prime* if it has no (essential) 2-edge-cut. **Ambiguity:** the source does not give an explicit definition here. Proposition `prop:lattice` uses “no 2-edge-cut” as the primeness certificate. Elsewhere the paper uses a local bigon-reduction rule and mentions global primeness conventions. The exact notion (for example, whether bigons or other local reductions are also excluded, and how 2-edge-cuts separating a disk region are treated) should be checked in the paper's definitions section.\n\n**Definition.** Let $c_{\\max}(N)$ be the maximum of $c(P)$ over all prime torus projections $P$ with $N$ vertices.\n\n**Known lower bound (proved in the paper, even $N$).** For even $N\\ge 4$, take the quotient of the square lattice $\\mathbb{Z}^2$ by $\\Lambda_N=\\langle(2,0),(0,N/2)\\rangle$. This is a prime projection with $N$ vertices, $N$ quadrilateral faces and $N/2+2$ straight-ahead components.\n\n**Conjecture.** For all $N\\ge 3$,\n$$c_{\\max}(N)=\\lfloor N/2\\rfloor+2 .$$\n\nSupplementary claim, verified only for $3\\le N\\le 8$ and not part of the main conjecture: the maximizer is unique. For even $N$ it is the lattice projection above. For odd $N$ it is a projection with face-degree vector $(3,3,4^{N-3},6)$.\n\nWhat remains open is the upper bound $c(P)\\le\\lfloor N/2\\rfloor+2$ for every prime $P$, together with the lower bound for odd $N\\ge 9$.",
+   "source_tex": "\\label{conj:cmax}\nFor all $N\\ge 3$, $c_{\\max}(N)=\\lfloor N/2\\rfloor+2$.\nIn the computed range the maximizer is unique: the lattice projection for even $N$;\na projection with face-degree vector $(3,3,4^{N-3},6)$ for odd $N$.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2606.13161-02",
+   "label": "conj:equiquad",
+   "attribution": null,
+   "statement": "Let $M$ be a cellular 4-regular map on the torus $T^2$ with $N$ vertices (loops and multiple edges allowed a priori), encoded by permutations $(\\alpha,\\sigma)$ on $4N$ darts, with $\\alpha$ a fixed-point-free involution (edges), $\\sigma$ with cycle type $(4^N)$ (vertex rotations), $\\varphi=\\sigma\\alpha$ the face permutation, and $\\langle\\sigma,\\alpha\\rangle$ transitive; genus one means $N - 2N + |\\mathrm{cyc}(\\varphi)| = 0$. $M$ is called equi-quadrilateral if every face has degree 4, i.e. $\\varphi$ has cycle type $(4^N)$. A straight-ahead component is a closed curve obtained by always leaving each vertex through the edge opposite to the one you arrived on; equivalently, the components correspond to pairs of mutually reverse cycles of $\\rho=\\sigma^2\\alpha$. $M$ is prime in the sense of the paper (roughly: no 2-edge-cut / not a nontrivial diagrammatic connected sum; the exact definition is not reproduced in the excerpt). Conjecture: every prime equi-quadrilateral 4-regular map on the torus has at least 2 straight-ahead components. Equivalently: if $\\sigma$ and $\\sigma\\alpha$ both have cycle type $(4^N)$ and the group is transitive, must $\\rho=\\sigma^2\\alpha$ have at least 4 cycles?",
+   "source_tex": "\\label{conj:equiquad}\nEvery prime equi-quadrilateral $4$-regular map on the torus has at least\n$2$ straight-ahead components.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2606.13161-03",
+   "label": "conj:span",
+   "attribution": null,
+   "statement": "Setting. A genus-one diagram $D$ with $N$ crossings is a link diagram on the torus $T^2$ (representing a link in $T^2\\times I$) whose underlying projection is a cellularly embedded 4-regular map on $T^2$ (every face is a disk), given by permutations $(\\alpha,\\sigma)$. For a Kauffman state $s$ (a choice of A- or B-smoothing at each crossing), let $A(s),B(s)$ be the numbers of A- and B-smoothings; the smoothed diagram is a disjoint union of simple closed curves on $T^2$, of which $\\gamma(s)$ are contractible and the rest essential. The generalized (genus-one) bracket is the state sum\n$$\\langle D\\rangle(a,x)=\\sum_s a^{A(s)-B(s)}\\,(-a^2-a^{-2})^{\\gamma(s)}\\,x^{\\varepsilon(s)},$$\nwhere $\\varepsilon(s)$ records the essential circles (the paper's exact convention for the $x$-weight, e.g. number of essential circles or a normalized version such as $x^{\\varepsilon(s)}$ with possible $\\pm1$ shift, is not reproduced in the excerpt; ASSUMPTION: essential circles contribute only powers of $x$ and no powers of $a$). $X_D$ is the normalized invariant (presumably $X_D=(-a^3)^{-w(D)}\\langle D\\rangle$, which has the same $a$-span). For a Laurent polynomial $Q(a,x)$, $\\operatorname{span}_a Q=\\max\\{k:[a^k]Q\\neq0\\}-\\min\\{k:[a^k]Q\\neq0\\}$, where $[a^k]Q\\in\\mathbb Z[x^{\\pm1}]$.\n\nConjecture. For every genus-one knot diagram $D$ with $N$ crossings, $\\operatorname{span}_a(X_D)\\le 4N$. (The paper additionally asserts, as a verified fact only for $3\\le N\\le 8$, the same bound for link diagrams.)\n\nAmbiguities: the exact definition of $X_D$ and of the $x$-exponent is not in the excerpt; whether diagrams must be prime/reduced is not stated (the table refers to knot types, presumably minimal diagrams). The bound is claimed for all diagrams of the stated kind.",
+   "source_tex": "\\label{conj:span}\nFor every genus-one knot diagram with $N$ crossings,\n$\\operatorname{span}_a(X_D)\\le 4N$.\nThe same bound holds for the bracket of link diagrams in the computed range\n$3\\le N\\le 8$.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Polytopes & Discrete Geometry"
+}

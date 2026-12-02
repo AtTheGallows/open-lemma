@@ -1,0 +1,27 @@
+{
+ "arxiv": "2603.27975",
+ "version": "v2",
+ "title": "Size conditions for admissible or consecutive even cycles in graphs",
+ "authors": [
+  "Jifu Lin"
+ ],
+ "date": "2026-03-30",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "In 2022, Gao, Huo, Liu, and Ma proved that every graph with minimum degree at least $k+1$ contains $k$ admissible cycles, where a set of $k$ cycles is said to be admissible if their lengths form an arithmetic progression with common difference one or two. In this paper, we provide a sharp size analogue of their result and characterize the extremal graphs attaining the lower bound. In 2016, Verstraëte conjectured that every $n$-vertex graph $G$ containing no $k$ cycles of consecutive even lengths has at most $(2k+1)(n-1)/2$ edges, with equality only if every block of $G$ is a clique of order $2k+1$. We prove this conjecture for $2k+2\\leq n\\leq 4k+1$, and in fact obtain a stronger result in this range.",
+ "problems": [
+  {
+   "id": "2603.27975-02",
+   "label": "c1",
+   "attribution": null,
+   "statement": "All graphs are finite and simple (no loops or multiple edges), and need not be connected. Let $k\\ge 1$. A graph $G$ contains $k$ cycles of consecutive even lengths if, for some integer $\\ell\\ge 2$, $G$ has cycles of lengths $2\\ell, 2\\ell+2, \\dots, 2\\ell+2(k-1)$. These cycles need not be disjoint.\n\nConjecture (Verstraëte, 2016). Let $G$ be an $n$-vertex graph that does not contain $k$ cycles of consecutive even lengths. Then\n$$e(G)\\le \\frac{(2k+1)(n-1)}{2},$$\nand equality holds only if every block (maximal 2-connected subgraph or bridge) of $G$ is a clique $K_{2k+1}$. In particular, equality forces $G$ to be connected and $2k \\mid n-1$.\n\nThis bound is attained: the clique $K_{2k+1}$ has even cycles of lengths $4,6,\\dots,2k$ only, which is just $k-1$ consecutive even lengths. Known cases: $k=1$ is trivial and $k=2$ was proved by Gao–Li–Ma–Xie. Lin (2026) proves the conjecture for all $k$ when $2k+2\\le n\\le 4k+1$, and shows that $e(G)\\ge 2k(n-k-1/2)$ with $n\\ge 2k+2$ already forces $k$ such cycles. The cases $k\\ge 3$ with $n$ outside this range remain open.",
+   "source_tex": "\\label{c1}\n\tIf $G$ is an $n$-vertex graph not containing $k$ cycles of consecutive even lengths,\n\tthen $e(G)\\leq (2k+1)(n-1)/2$, with equality only if every block of $G$\n\tis a clique of order $2k+1$.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Extremal Graph Theory"
+}

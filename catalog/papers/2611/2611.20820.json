@@ -1,0 +1,51 @@
+{
+ "arxiv": "2611.20820",
+ "version": "v1",
+ "title": "Collapsibility of Vietoris--Rips complexes of hypercube graphs in codimension two",
+ "authors": [
+  "S Selvaraja"
+ ],
+ "date": "2026-11-16",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "Shukla conjectured that the collapsibility number of the Vietoris-Rips complex $\\mathrm{VR}(I_n;r)$ of the $n$-dimensional hypercube graph at scale $r$ equals $2^r$ for all $n\\ge r+1$. We prove the conjecture for $n=r+2$ and every $r$, which gives the first known cases with $r\\ge 4$ beyond the cross-polytope case $n=r+1$. Writing $\\mathrm{VR}(I_n;r)$ as the independence complex of the graph $H_{n,r}$ that joins two points when their Hamming distance exceeds $r$, we construct a cover of $H_{r+2,r}$ by $2^r$ co-chordal subgraphs. The key general tool is the inequality that, for every graph $G$, the $θ$-number of Bıyıkoğlu and Civan of the independence complex of $G$, and hence the collapsibility number of that complex, is at most the co-chordal cover number of $G$; this strengthens Woodroofe's regularity bound. We also show, using a theorem of Alon, Jin, and Sudakov, that the induced matching number of $H_{n,r}$ equals $2^r$ for every $n>r$, and that $\\mathrm{VR}(I_n;r)$ is vertex decomposable if and only if $r=1$ or $n=r+1$. As consequences, we determine the top degree of nonvanishing homology and the coconnectivity of $\\mathrm{VR}(I_{r+2};r)$, and we prove split injectivity in top-degree integral homology. Finally, assuming a recent skew Hamming set-pair theorem of Gao and Zhao, we prove that the collapsibility number of $\\mathrm{VR}(I_n;r)$ is at most $2^{r+1}-4$ for all $n>r\\ge 2$.",
+ "problems": [
+  {
+   "id": "2611.20820-01",
+   "label": "conj:shukla",
+   "attribution": "Shukla",
+   "statement": "Let I_n be the n-dimensional hypercube graph, with vertex set F_2^n = {0,1}^n and Hamming distance d_H. For an integer r >= 1, the Vietoris–Rips complex VR(I_n; r) is the abstract simplicial complex on vertex set F_2^n whose faces are the nonempty subsets sigma of F_2^n with d_H(x,y) <= r for all x,y in sigma (equivalently, the clique complex of the graph joining points at Hamming distance <= r; equivalently the independence complex of the graph H_{n,r} joining points at Hamming distance > r). A face sigma with |sigma| <= d contained in a unique facet is removed together with all faces containing it (elementary d-collapse; sigma = emptyset allowed). A complex is d-collapsible if it can be reduced to the void complex by a finite sequence of elementary d-collapses; the collapsibility number C(X) is the least d for which X is d-collapsible. Conjecture (Shukla): for all integers n, r with n >= r+1 >= 2, C(VR(I_n; r)) = 2^r. (The lower bound 2^r is known, via induced subcomplex = boundary of the 2^r-dimensional cross-polytope on a coordinate subcube of dimension r+1. The open part is the upper bound C <= 2^r. Known: r=1, r=2, r=3, n=r+1, and (by this paper) n=r+2 for all r. The paper also proves C <= 2^{r+1}-4 conditionally on a theorem of Gao–Zhao.)",
+   "source_tex": "\\label{conj:shukla}\nFor all integers $n$ and $r$ with $n\\ge r+1\\ge 2$,\n\\[\n  \\coll(\\VR(I_n;r))=2^r.\n\\]",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2611.20820-02",
+   "label": "conj:theta",
+   "attribution": null,
+   "statement": "Notation. For n ≥ 1, let I_n be the n-dimensional hypercube graph with vertex set F_2^n (F_2 = Z/2), and let d_H be the Hamming distance. For an integer r ≥ 1, VR(I_n; r) is the Vietoris–Rips simplicial complex on vertex set F_2^n whose simplices are the nonempty subsets of F_2^n of Hamming diameter at most r (every two points at Hamming distance ≤ r). Equivalently, VR(I_n; r) is the independence complex of the graph H_{n,r} on F_2^n, where two points are adjacent iff d_H > r.\n\nθ-number: the invariant θ(K) of a simplicial complex K is the one of Bıyıkoğlu and Civan. It is defined in the paper and satisfies: C(K) ≤ θ(K), where C is the collapsibility number; Leray number ≤ C; monotonicity under induced subcomplexes (F:mono); θ of a simplex = 0; θ(Ind(G)) ≤ the co-chordal cover number of G. The paper's text does not reproduce the precise definition (it is the recursive/inductive definition of Bıyıkoğlu–Civan, based on links and deletions of vertices). It must be taken from that reference.\n\nConjecture: For all integers n and r with n ≥ r+1 ≥ 2, θ(VR(I_n; r)) = 2^r.\n\nKnown: the lower bound θ ≥ C ≥ 2^r holds (Theorem VR-matching in the paper, via the induced matching number of H_{n,r} equal to 2^r). Upper bound θ ≤ 2^r is proved for n = r+1 (cross-polytope) and n = r+2 (cover of H_{r+2,r} by 2^r co-chordal subgraphs). The conjecture is open for n ≥ r+3. It implies Shukla's conjecture (C(VR(I_n;r)) = 2^r).",
+   "source_tex": "\\label{conj:theta}\nFor all integers $n$ and $r$ with $n\\ge r+1\\ge 2$,\n$\\theta(\\VR(I_n;r))=2^r.$",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2611.20820-03",
+   "label": "conj:skew",
+   "attribution": null,
+   "statement": "Let $n>r\\ge 1$ be integers, let $\\mathbb{F}_2^n$ carry the Hamming distance $d_H$, and let $k\\ge 1$ be an integer. Conjecture: if $v_1,\\ldots,v_k\\in\\mathbb{F}_2^n$ satisfy $d_H(v_i,v_j)\\le r$ for all $i,j\\in\\{1,\\ldots,k\\}$, and there exist $w_1,\\ldots,w_k\\in\\mathbb{F}_2^n$ such that $d_H(w_i,v_i)\\ge r+1$ for every $i$ and $d_H(w_i,v_j)\\le r$ whenever $1\\le j<i\\le k$, then $k\\le 2^r$. (Nothing is required of $d_H(w_i,v_j)$ for $j>i$. The $v_i$ are not assumed distinct, but the hypotheses force it: if $v_i=v_j$ with $j<i$, then $r+1\\le d_H(w_i,v_i)=d_H(w_i,v_j)\\le r$, a contradiction.) Context from the source, not part of the claim: the bound would be sharp, as shown by the $2^r$ vertices of an $r$-dimensional coordinate subcube $Q$ inside an $(r+1)$-dimensional coordinate subcube $R$, with $w_i$ the antipode of $v_i$ in $R$. The paper states that, for each pair $(n,r)$, the conjecture is equivalent to $d'(\\mathrm{VR}(I_n;r))=2^r$, and that it holds for $r\\le 2$ and for $n=r+1$.",
+   "source_tex": "\\label{conj:skew}\nLet $n>r\\ge 1$, and let $v_1,\\ldots,v_k\\in\\F^n$ satisfy\n$d_H(v_i,v_j)\\le r$ for all $i$ and $j$. If there exist\n$w_1,\\ldots,w_k\\in\\F^n$ such that $d_H(w_i,v_i)\\ge r+1$ for every $i$\nand $d_H(w_i,v_j)\\le r$ whenever $j<i$, then $k\\le 2^r$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Polytopes & Discrete Geometry"
+}

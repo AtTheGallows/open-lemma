@@ -1,0 +1,43 @@
+{
+ "arxiv": "2611.33966",
+ "version": null,
+ "title": "PatternMiner: Automated Mathematical Discovery Through LLM-Guided Training and Interpretation of Small Models",
+ "authors": [
+  "Michael Ruofan Zeng",
+  "Junaid Hasan",
+  "Xuanyu Yang",
+  "Emily Xia Meng",
+  "Henry Kvinge"
+ ],
+ "date": "2026-11-25",
+ "category": "cs.AI",
+ "area": "Computer Science",
+ "abstract": "There are several approaches to AI-driven mathematical discovery. One of these involves the use of large language models (LLMs) to resolve well-specified conjectures via text-based reasoning, while another uses narrow models and interpretability for more open-ended, human-in-the-loop exploration using object-based mathematical data. The latter is limited in its ability to move beyond simple empirical pattern detection while the former is not well-designed for direct, open-ended exploration of large mathematical datasets. In this paper we introduce PatternMiner, a system that combines these two paradigms. In PatternMiner, an LLM agent generates mathematical datasets based on an initial broad question, trains narrow machine learning models on them, uses interpretability techniques to extract patterns from these trained models, and uses these patterns to formulate conjectures. Once an initial conjecture has been formulated, PatternMiner instructs the agent to search for counterexamples using calls to mathematical software. If a set of counterexamples can be found, these are used as feedback for conjecture refinement or another round of training and interpretability. The conjecture progressively evolves through this iterative sequence with the agent allowed to try to prove it at any point. We describe the results of applying PatternMiner to five well-known positivity problems in algebraic combinatorics. PatternMiner proves several new theorems related to Schubert positivity and projection, a character-row evaluation formula, a restricted version of the Kazhdan--Lusztig combinatorial invariance conjecture, and Schur positivity for a family of immanant coefficients. We end by analyzing the most common routes to conjecture generation that are used by PatternMiner in our case studies as well as documenting the most common failure modes.",
+ "problems": [
+  {
+   "id": "2611.33966-01",
+   "label": "conj:kl-descent",
+   "attribution": "LLM-generated",
+   "statement": "Setting: $S_{12}$ with Bruhat order $\\le$, length $\\ell$, and Kazhdan–Lusztig polynomials $P_{u,v}(q)$ (with $P_{u,v}=0$ if $u\\not\\le v$). For $x<w$ with $d=\\ell(w)-\\ell(x)$ odd, $\\mu(x,w)=[q^{(d-1)/2}]P_{x,w}$ is the leading (KL) coefficient. A right descent $s=(a,a+1)$ of $w$ means $ws<w$. A common right descent of $x,w$ is a simple reflection $s$ with $xs<x$ and $ws<w$.\n\nThe following notions are used in the paper but are NOT defined in the excerpt: \"uncompressible pair\" (a condition on $(x,w)$ about prefix counts at common entries, which is preserved under applying a common descent), \"transposition graph\" of the interval (a graph built from the transpositions $t$ with $x<xt\\le w$, or from the relative permutation $x^{-1}w$), and \"cycles in $x^{-1}w$\" (the number of cycles of the permutation $x^{-1}w$, which here is 3). These must be taken from the source paper (PatternMiner, Appendix on KL combinatorial invariance, Theorem 'kl-twelve', Lemma 'kl-factorization', and Eq. 'kl-transpositions'). The precise statement cannot be fixed without them.\n\nConjecture (LLM-generated, stated as open): For every uncompressible pair $x\\le w$ in $S_{12}$ with $\\ell(w)-\\ell(x)=13$, connected transposition graph, exactly three cycles in $x^{-1}w$, and $\\mu(x,w)>0$, every common right descent $s$ satisfies\n$$\\mu(x,w)-\\mu(xs,ws)\\le 4.$$\nThe paper's Proposition shows that if combinatorial invariance of KL polynomials fails at length 13, then some such pair has $\\mu(x,w)-\\mu(xs,ws)\\ge5$. So the conjecture would imply combinatorial invariance at length 13 (for the restricted class of pairs considered). Its falsity would not by itself refute invariance.",
+   "source_tex": "\\label{conj:kl-descent}\nFor every uncompressible pair $x\\leq w$ in $S_{12}$ with length difference thirteen, connected transposition graph, three cycles in $x^{-1}w$, and $\\mu(x,w)>0$, every common right descent $s$ satisfies $\\mu(x,w)-\\mu(xs,ws)\\leq4$.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2611.33966-02",
+   "label": "conj:kl-genus-zero",
+   "attribution": null,
+   "statement": "Setting: the symmetric group S_n (type A) with Bruhat order and length function \\ell. For x \\le w in S_n, P_{x,w}(q) is the Kazhdan–Lusztig polynomial and d=\\ell(w)-\\ell(x) is the length of the interval [x,w]. Let m be the number of positions of the interval, and let c be the number of cycles of the permutation x^{-1}w, counting fixed points. The terms \"uncompressible\" and \"connected transposition graph\" are defined in Appendix app:pm-kl-frontier of the source paper. That appendix is NOT included in the text provided, so their exact definitions, and the exact meaning of \"positions\", are unspecified here. Presumably: uncompressible means the interval cannot be reduced to one with fewer positions, and the transposition graph has the positions as vertices and the transpositions arising in the Bruhat interval as edges. Define, for odd d, G(x,w) = (d - m - c + 2)/2. The paper states that the transposition argument gives G \\ge 0 (inequality eq:kl-transpositions).\n\nConjecture (conj:kl-genus-zero): for every uncompressible type-A interval [x,w] with connected transposition graph and odd length d, if G(x,w)=0 (that is, d = m + c - 2), then the coefficient [q^{(d-1)/2}] P_{x,w}(q) \\le 1. This is the coefficient at the largest degree allowed by the degree bound \\deg P \\le (d-1)/2, and it may be 0. The paper says that this conjecture would exclude the hypothetical length-13 obstruction with (m,d,c)=(12,13,3), and that it is open.",
+   "source_tex": "\\label{conj:kl-genus-zero}\nFor every uncompressible type-A interval $[x,w]$ with connected transposition graph and odd length $d$, if $G(x,w)=0$, then\n\\[\n [q^{(d-1)/2}]P_{x,w}(q)\\leq1.\n\\]",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Learning Theory"
+}

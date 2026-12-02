@@ -1,0 +1,27 @@
+{
+ "arxiv": "2609.08613",
+ "version": "v1",
+ "title": "A Chvátal-type codegree condition for Hamiltonian cycles in $k$-uniform hypergraphs",
+ "authors": [
+  "Lu-Ming Zhang"
+ ],
+ "date": "2026-09-08",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "We prove an asymptotic Chvátal-type codegree criterion for tight Hamiltonian cycles in $k$-uniform hypergraphs for every fixed $k\\ge3$. The criterion allows small degrees to be compensated by large degrees in the link graphs of $(k-2)$-tuples. It strengthens the asymptotic Dirac-type theorem by Rödl, Ruciński and Szemerédi and implies a Pósa-type criterion conjectured by Schülke.",
+ "problems": [
+  {
+   "id": "2609.08613-01",
+   "label": null,
+   "attribution": null,
+   "statement": "Fix $k\\ge 3$. A $k$-graph $G$ on vertex set $[n]=\\{1,\\dots,n\\}$ is a family of $k$-element subsets (edges) of $[n]$. For $S\\in\\binom{[n]}{k-1}$ write $d(S)=d_G(S)=|\\{x\\notin S: S\\cup\\{x\\}\\in E(G)\\}|$. For $A\\in\\binom{[n]}{k-2}$ the link graph $L(A)$ is the graph on vertex set $[n]\\setminus A$ (with $m:=n-k+2$ vertices) whose edges are the pairs $\\{v,x\\}$ with $A\\cup\\{v,x\\}\\in E(G)$; so the degree of $v$ in $L(A)$ is $d(A\\cup\\{v\\})$. Let $\\mathcal R(A)$ be the multiset of these $m$ degrees and let $c_1(A)\\le c_2(A)\\le\\dots\\le c_m(A)$ be its nondecreasing ordering. A tight Hamiltonian cycle is a cyclic ordering $v_1,\\dots,v_n$ of $[n]$ such that every $k$ cyclically consecutive vertices form an edge.\n\nConjecture. For every $k\\ge 3$ there is $n_0$ such that for all $n\\ge n_0$ the following holds. Let $G$ be a $k$-graph on $[n]$ such that for every $A\\in\\binom{[n]}{k-2}$ and every integer $i$ with $1\\le i<\\min\\{\\min A,\\,(n-k+2)/2\\}$ (here $\\min A$ is the smallest label in $A$; so the condition depends on the labelling of the vertices and is vacuous when $1\\in A$), at least one of\n$$c_i(A)\\ge i+k-1\\qquad\\text{or}\\qquad c_{n-2k+4-i}(A)\\ge n-k+2-i$$\nholds (the second is equivalent to: at least $i+k-1$ members of $\\mathcal R(A)$ are $\\ge n-k+2-i$). Then $G$ contains a tight Hamiltonian cycle.\n\n(The paper proves an asymptotic version in which the thresholds are weakened by an additive $\\alpha n$ term; it shows by an explicit construction that the constants $k-1$ in the first inequality and the indices in the second cannot be weakened in the stated ways.)",
+   "source_tex": "\\label[conjecture]{conj:exact}\nFor every $k\\ge3$, there exists $n_0$ such that the following holds for every $n\\ge n_0$. Let $G$ be a $k$-graph on $[n]$.\nSuppose that, for every $A\\in\\binom{[n]}{k-2}$ and every integer $1\\le i<\\min\\{\\min A,(n-k+2)/2\\}$, at least one of the following holds:\n\\[\nc_i(A)\\ge i+k-1\n\\quad\\text{or}\\quad\nc_{n-2k+4-i}(A)\\ge n-k+2-i.\n\\]\nThen, $G$ contains a (tight) Hamiltonian cycle.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Hypergraphs & Set Systems"
+}

@@ -1,0 +1,39 @@
+{
+ "arxiv": "2609.11358",
+ "version": "v1",
+ "title": "On union-closed families with prescribed number of $k$-sets",
+ "authors": [
+  "Amir Jafari"
+ ],
+ "date": "2026-09-10",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "Fix positive integers $N,k,n$ with $n\\ge k$. We seek the minimum number of members of size at least $n$ in a finite family of finite sets closed under union and containing exactly $N$ distinct sets of size $k$. This problem is a specialization of the Leck--Roberts--Simpson weighted conjecture: assign weight one to sets of size at least $n$ and zero to smaller sets. The predicted minimizer consists of the unions of nonempty subfamilies of the first $N$ $k$-subsets of the natural numbers, ordered by their largest elements and, when these agree, by their increasing lists lexicographically. For an integer $t\\ge 1$, call the range \\[ \\binom{n+t-1}{k}<N\\le\\binom{n+t}{k} \\] the $t$-th strip. We prove the layered conjecture throughout the first strip, and throughout the second strip for $k=3$. For arbitrary $k$, we prove the second strip for families of subsets of an $(n+2)$-element set. For $k,t\\ge 3$, we prove the $t$-th strip for families of subsets of an $(n+t)$-element set whenever $n\\ge(t+1)(k-1)$. With no restriction on the ground set, we prove it for $k\\ge 3$ and $t\\ge 2$ whenever $n>\\frac{5}{2} k^2t$. For sufficiently large $k$, we obtain a sufficient bound of order $k^2t/\\log k$, uniformly in $t\\ge2$.",
+ "problems": [
+  {
+   "id": "2609.11358-01",
+   "label": null,
+   "attribution": "Leck–Roberts–Simpson",
+   "statement": "Let $\\mathbb N=\\{1,2,3,\\dots\\}$. For a finite family $\\mathcal A$ of finite sets, its union-closure is $\\langle\\mathcal A\\rangle=\\{\\bigcup\\mathcal B:\\ \\varnothing\\ne\\mathcal B\\subseteq\\mathcal A\\}$ (the empty union is not included; in particular $\\langle\\varnothing\\rangle=\\varnothing$).\n\nMax-lex order on $k$-subsets of $\\mathbb N$ ($k\\ge1$): for distinct $k$-sets $A,B\\subseteq\\mathbb N$, $A$ precedes $B$ if $\\max A<\\max B$, or if $\\max A=\\max B$ and the smallest integer belonging to exactly one of $A$ and $B$ belongs to $A$. (Example: $\\{1,4,5\\}$ precedes $\\{2,3,5\\}$.) For positive integers $N,k$, let $\\mathcal F_k(N)$ be the family of the first $N$ $k$-subsets of $\\mathbb N$ in this order.\n\nFor real weights $0\\le w_0\\le w_1\\le w_2\\le\\cdots$ (nonnegative and nondecreasing), define, for every finite family $\\mathcal F$ of finite sets, $w(\\mathcal F)=\\sum_{A\\in\\mathcal F} w_{|A|}$.\n\n**Conjecture (Leck–Roberts–Simpson 2012, Conj. 6).** Let $N,k\\ge1$ be integers. For every family $\\mathcal A$ of $N$ distinct $k$-sets (without loss of generality $k$-subsets of $\\mathbb N$) and every nonnegative nondecreasing weight sequence $(w_j)_{j\\ge0}$,\n$$ w(\\langle\\mathcal A\\rangle)\\ \\ge\\ w(\\langle\\mathcal F_k(N)\\rangle).$$\n\nRemark (equivalent form). Write $\\mathcal F_{\\ge n}=\\{A\\in\\mathcal F:|A|\\ge n\\}$. Every nonnegative nondecreasing weight sequence is a nonnegative combination of the threshold weights $w_j=\\mathbf 1[j\\ge n]$, $n\\ge0$. Hence the conjecture is equivalent to: for all $N,k\\ge1$, every such $\\mathcal A$ and every integer $n\\ge0$, $|\\langle\\mathcal A\\rangle_{\\ge n}|\\ge|\\langle\\mathcal F_k(N)\\rangle_{\\ge n}|$. For $n\\le k$ this is Roberts's size conjecture $|\\langle\\mathcal A\\rangle|\\ge|\\langle\\mathcal F_k(N)\\rangle|$. Context from the source: Roberts's size conjecture was proved for $k=2$ by Leck, Roberts and Simpson. Ranđelović proved the size conjecture when $N=\\binom mk$, for each fixed $k$ and all sufficiently large $m$.",
+   "source_tex": "Let \\(N,k\\ge1\\). For every family \\(\\mathcal A\\) of \\(N\\) distinct \\(k\\)-sets and every nonnegative nondecreasing sequence of weights,\n\\[\n w(\\langle\\mathcal A\\rangle)\n \\ge w(\\langle\\mathcal F_k(N)\\rangle).\n\\]",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2609.11358-02",
+   "label": "conj:layered",
+   "attribution": "Layered form",
+   "statement": "Let $\\mathbb N=\\{1,2,3,\\dots\\}$ and $k\\ge1$. **Max-lex order** on $k$-subsets of $\\mathbb N$: for distinct $k$-sets $A,B$, $A$ precedes $B$ if $\\max A<\\max B$, or if $\\max A=\\max B$ and the smallest integer in exactly one of $A,B$ belongs to $A$ (for example, $\\{1,4,5\\}$ precedes $\\{2,3,5\\}$). Let $\\mathcal F_k(N)$ be the family of the first $N$ $k$-sets in this order. For a family $\\mathcal A$ of finite sets, $\\langle\\mathcal A\\rangle$ is its union-closure: the family of all unions of nonempty subfamilies of $\\mathcal A$. For a family $\\mathcal F$, set $\\mathcal F_{\\ge n}=\\{A\\in\\mathcal F:|A|\\ge n\\}$.\n\n**Conjecture (layered form).** Let $N,k,n$ be positive integers with $n\\ge k$. If $\\mathcal F$ is a finite family of finite sets that is closed under union and contains exactly $N$ distinct sets of size $k$, then\n$$|\\mathcal F_{\\ge n}|\\ \\ge\\ |\\langle\\mathcal F_k(N)\\rangle_{\\ge n}|.$$\n\nEquivalently, since $\\mathcal F$ contains the union-closure of its $k$-sets, it suffices to prove this for $\\mathcal F=\\langle\\mathcal A\\rangle$ with $\\mathcal A$ a family of $N$ distinct $k$-sets. Taken over all cutoffs $n$, this is equivalent to the Leck–Roberts–Simpson weighted conjecture: $w(\\langle\\mathcal A\\rangle)\\ge w(\\langle\\mathcal F_k(N)\\rangle)$ for every nonnegative nondecreasing weight sequence $(w_j)$, where $w(\\mathcal F)=\\sum_{A\\in\\mathcal F}w_{|A|}$. The case $n=k$ is Roberts's size conjecture. The paper proves only partial cases: the first strip $\\binom{n}{k}<N\\le\\binom{n+1}{k}$; the second strip for $k=3$; and the cases with $n$ large relative to $k^2t$, among others.",
+   "source_tex": "\\label{conj:layered} Let \\(N,k,n\\) be positive integers with \\(n\\ge k\\). If \\(\\mathcal F\\) is a union-closed family containing exactly \\(N\\) \\(k\\)-sets, then \\[\n|\\mathcal F_{\\ge n}|\n\\ge\n|\\langle\\mathcal F_k(N)\\rangle_{\\ge n}|.\n\\]",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Hypergraphs & Set Systems"
+}

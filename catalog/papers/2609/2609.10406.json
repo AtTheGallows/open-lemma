@@ -1,0 +1,52 @@
+{
+ "arxiv": "2609.10406",
+ "version": "v1",
+ "title": "Induced Forest Minor Theorem for Graphs Without an Induced Star",
+ "authors": [
+  "Robert Hickingbotham",
+  "Gwenaël Joret"
+ ],
+ "date": "2026-09-09",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "Motivated by recent work on tree independence number, we study the path independence number of a graph $G$: the minimum integer $k$ such that there is a path decomposition of $G$ where each bag induces a graph with independence number at most $k$. We show that every graph excluding both an induced forest minor and an induced star has bounded path independence number. This characterises when a graph class that excludes an induced star has bounded path independence number while also partially resolving a conjecture of Dallard, Krnc, Kwon, Milani{č}, Munaro, Štorgel and Wiederrecht (2024). Furthermore, we show that graphs excluding both an apex-forest induced minor and an induced star have bounded tree independence number. As a consequence, for every fixed apex-forest $H$ and integer $t$, there is a polynomial-time algorithm to test whether a $K_{1,t}$-induced-subgraph-free graph contains $H$ as an induced minor. Moreover, it follows that the Maximum Weight Independent Set problem, as well as several other NP-hard problems, can be solved in polynomial-time on $K_{1,t}$-induced-subgraph-free graphs that exclude $H$ as an induced minor.",
+ "problems": [
+  {
+   "id": "2609.10406-01",
+   "label": "ConjTreeAlpha",
+   "attribution": null,
+   "statement": "All graphs are finite, simple and undirected (not necessarily connected). A graph $H$ is an \\emph{induced minor} of $G$ if $H$ can be obtained from $G$ by deleting vertices and contracting edges (equivalently, there are pairwise disjoint connected vertex sets $(X_v)_{v\\in V(H)}$ of $G$ such that, for $u\\neq v$, there is an edge between $X_u$ and $X_v$ iff $uv\\in E(H)$). $G$ is \\emph{$K_{1,t}$-free} if it contains no induced subgraph isomorphic to the star $K_{1,t}$ (equivalently, every vertex neighbourhood has independence number $<t$). A tree-decomposition of $G$ is a pair $(T,\\{B_x\\}_{x\\in V(T)})$ with $T$ a tree and bags $B_x\\subseteq V(G)$ such that every vertex and every edge of $G$ lies in some bag, and for each vertex $v$ the set $\\{x: v\\in B_x\\}$ induces a subtree of $T$. The \\emph{tree independence number} $\\alpha\\text{-tw}(G)$ is the minimum over tree-decompositions of $\\max_x \\alpha(G[B_x])$, where $\\alpha$ is the independence number.\n\nConjecture (Dallard, Krnc, Kwon, Milanič, Munaro, Štorgel, Wiederrecht 2024). For every planar graph $H$ and every $t\\in\\mathbb{N}$ there exists $k=k(H,t)\\in\\mathbb{N}$ such that every $K_{1,t}$-free graph $G$ that does not contain $H$ as an induced minor satisfies $\\alpha\\text{-tw}(G)\\le k$.",
+   "source_tex": "\\label{ConjTreeAlpha}\n    For every planar graph $H$ and $t\\in \\NN$, there exists $k\\in \\NN$ such that every $K_{1,t}$-free graph $G$ with no $H$ induced minor has $\\atw(G)\\leq k$.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2609.10406-02",
+   "label": "ConjInducedMinorObs",
+   "attribution": null,
+   "statement": "All graphs are finite, simple and undirected. They need not be connected. A \\emph{path-decomposition} of $G$ is a sequence of bags $B_1,\\dots,B_m\\subseteq V(G)$ with two properties: every edge of $G$ has both ends in some bag, and for every vertex $v$ the bags containing $v$ form a nonempty set of consecutive indices. The \\emph{independence number} of a bag $B$ is $\\alpha(G[B])$. The \\emph{path independence number} $\\alpha\\text{-pw}(G)$ is the minimum $k$ such that $G$ has a path-decomposition in which every bag $B$ satisfies $\\alpha(G[B])\\le k$. A graph $H$ is an \\emph{induced minor} of $G$ if $H$ can be obtained from $G$ by deleting vertices and contracting edges (removing loops and parallel edges). $K_{t,t}$ is the complete bipartite graph. $T_h$ is the complete binary tree of height $h$; the paper does not fix whether height counts levels or edges, but this changes nothing asymptotically.\n\nConjecture: there exists a function $f:\\mathbb N\\times\\mathbb N\\to\\mathbb N$ such that for all $t,h\\in\\mathbb N$, every graph $G$ containing neither $K_{t,t}$ nor $T_h$ as an induced minor satisfies $\\alpha\\text{-pw}(G)\\le f(t,h)$.\n\n(The converse direction holds: $\\alpha\\text{-pw}$ is monotone under induced minors, $\\alpha\\text{-pw}(T_h)\\ge h/4$, and $\\alpha\\text{-pw}(K_{t,t})\\ge t$.)",
+   "source_tex": "\\label{ConjInducedMinorObs}\n    There exists a function $f$ such that, for all $t,h\\in \\NN$, every graph $G$ with no $K_{t,t}$ or $T_h$ induced minor has path independence number at most $f(t,h)$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2609.10406-03",
+   "label": "ConjInducedMinorObsDomination",
+   "attribution": null,
+   "statement": "All graphs are finite and simple, and they need not be connected. A \\emph{path-decomposition} of $G$ is a sequence of bags $B_1,\\dots,B_m\\subseteq V(G)$ such that (i) every vertex lies in some bag, (ii) every edge has both ends in some bag, and (iii) for each vertex $v$, the set $\\{i: v\\in B_i\\}$ is an interval. $H$ is an \\emph{induced minor} of $G$ if $H$ can be obtained from $G$ by deleting vertices and contracting edges. Equivalently, there are pairwise disjoint vertex sets $X_u$ ($u\\in V(H)$), each inducing a connected subgraph, such that $X_u$ and $X_v$ are joined by an edge of $G$ if and only if $uv\\in E(H)$. $T_h$ is the complete binary tree of height $h$. The convention for \"height\" (edges versus levels on a root-to-leaf path) is not fixed in the source, but it does not affect the statement. The \\emph{path domination number} of $G$ is the least $k$ such that $G$ has a path-decomposition in which every bag is contained in $N_G[v_1]\\cup\\dots\\cup N_G[v_k]$ for some vertices $v_1,\\dots,v_k\\in V(G)$. The source does not say whether the $v_i$ must lie in the bag; the natural reading is that they are arbitrary vertices of $G$.\n\nConjecture (Hickingbotham–Joret 2026): There exists a function $f:\\mathbb N\\to\\mathbb N$ such that, for every $h\\in\\mathbb N$, every graph $G$ with no $T_h$ induced minor has path domination number at most $f(h)$.",
+   "source_tex": "\\label{ConjInducedMinorObsDomination}\n    There exists a function $f$ such that, for all $h\\in \\NN$, every graph $G$ with no $T_h$ induced minor has path domination number at most $f(h)$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Structural Graph Theory"
+}

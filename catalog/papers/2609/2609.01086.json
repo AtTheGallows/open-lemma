@@ -1,0 +1,39 @@
+{
+ "arxiv": "2609.01086",
+ "version": "v1",
+ "title": "The real-rootedness of the toric $g$-contribution polynomials",
+ "authors": [
+  "Qiqi Xiao"
+ ],
+ "date": "2026-09-01",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "Recently, Ehrenborg, Hetyei and Readdy expressed the toric $g$-polynomial of a simple polytope as a linear combination of a family of polynomials, called $g$-contribution polynomials, with coefficients given by the entries of its gamma-vector. They conjectured that these toric $g$-contribution polynomials are real-rooted. This paper proves this conjecture.",
+ "problems": [
+  {
+   "id": "2609.01086-02",
+   "label": "EHR2",
+   "attribution": null,
+   "statement": "**Toric $g$-polynomial (Stanley).** For a convex polytope $P$ with face lattice $L(P)$ (the empty face $\\emptyset$ has dimension $-1$), define recursively for every face $F$: $g(\\emptyset,x)=h(\\emptyset,x)=1$, and for $\\dim F=d\\ge 0$\n$$h(F,x)=\\sum_{G\\subsetneq F\\ \\text{face (incl. }\\emptyset)} g(G,x)\\,(x-1)^{d-1-\\dim G},\\qquad g(F,x)=h_0+\\sum_{i=1}^{\\lfloor d/2\\rfloor}(h_i-h_{i-1})x^i,$$\nwhere $h(F,x)=\\sum_i h_i x^i$. The polynomial $g(P,x)$ is the toric $g$-polynomial of $P$. (Assumed convention: the polynomial is computed on the face lattice of the simple polytope $P$ itself, not on its simplicial polar. In the polar case it would be the ordinary $g$-polynomial, so the nontrivial reading is the one used here. The excerpt does not restate this explicitly.)\n\n**Polytopes.** (i) $\\mathcal C_n$ is the $n$-dimensional cyclohedron (Bott–Taubes polytope), a simple polytope. (ii) A building set $\\mathcal B$ on $[n+1]$ is *chordal* (Postnikov–Reiner–Williams) if for every $I=\\{i_1<\\dots<i_r\\}\\in\\mathcal B$ and every $s$, the set $\\{i_s,\\dots,i_r\\}$ lies in $\\mathcal B$. The nestohedron $P_{\\mathcal B}$ of a connected chordal building set is an $n$-dimensional simple polytope.\n\n**Known structure (Ehrenborg–Hetyei–Readdy).** For every $n$-dimensional simple polytope, $g(P,x)=\\sum_{j=0}^{\\lfloor n/2\\rfloor}\\gamma_j(P)\\,g_{n,j}(x)$, where $\\gamma(P)$ is the $\\gamma$-vector and the $g_{n,j}$ are universal \"$g$-contribution polynomials\", given explicitly through Catalan numbers. For example, $g_{n,j}(x)=f_{n,j}(x-1)$, and $f_{n,j}$ is the coefficient of $t^n$ in a generating function $F_j(x,t)$ involving the Catalan series $C(u)$. Xiao proved that each $g_{n,j}$ is real-rooted. For $\\mathcal C_n$ one has $\\gamma_j=\\binom{n}{2j}\\binom{2j}{j}$. For chordal $P_{\\mathcal B}$, $\\gamma_j\\ge 0$ counts the right-adjusted Foata–Strehl trees representing a $\\mathcal B$-permutation and having $j$ forks.\n\n**Conjecture (EHR, Conj. 11.2).** For every $n\\ge 1$, the toric $g$-polynomial $g(\\mathcal C_n,x)$ has only real roots. Likewise, $g(P_{\\mathcal B},x)$ has only real roots for every $n$-dimensional chordal nestohedron $P_{\\mathcal B}$.\n\n(The paper reports that $(g_{n,0},\\dots,g_{n,\\lfloor n/2\\rfloor})$ is an interlacing sequence for $n\\le120$. Since all $\\gamma_j\\ge0$, this implies the conjecture for $n\\le120$. The stronger interlacing conjecture would imply it for all $n$.)",
+   "source_tex": "(\\cite[Conjecture 11.2]{EHR25})\\label{EHR2}\nThe $g$-polynomials of the $n$-dimensional cyclohedron and chordal nestohedra are real-rooted.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2609.01086-03",
+   "label": "Conjg",
+   "attribution": null,
+   "statement": "Setting (Ehrenborg–Hetyei–Readdy, EHR25). For every simple $n$-dimensional polytope $P$ with $\\gamma$-vector $(\\gamma_0,\\dots,\\gamma_{\\lfloor n/2\\rfloor})$ (so that $h(P,x)=\\sum_j \\gamma_j x^j(1+x)^{n-2j}$), the toric $g$-polynomial of $P$ can be written as $g(P,x)=\\sum_{j=0}^{\\lfloor n/2\\rfloor}\\gamma_j\\, g_{n,j}(x)$, where the $g_{n,j}(x)\\in\\mathbb{Z}[x]$ are universal polynomials, the \"toric $g$-contribution polynomials\", depending only on $n$ and $j$. The explicit formula for $g_{n,j}$ comes from EHR25 and is NOT reproduced in the excerpt. It involves Catalan numbers $C_m$ and terms $(-1)^k\\binom{n-k}{k}$; for example $g_{n,j}(0)$-type evaluations give $\\sum_k(-1)^k\\binom{n-k}{k}C_{n-k-j}$, and $x=0$ is a root of $g_{n,j}$ for $j\\ge1$, $n\\ge2j$. Xiao proves that each $g_{n,j}(x)$ is real-rooted.\nInterlacing: for real-rooted $f,g$ with positive leading coefficients, $f\\preceq g$ (\"$f$ interlaces $g$\") means, in the standard Brändén / Borcea–Brändén convention, that $\\deg g\\in\\{\\deg f,\\deg f+1\\}$ and the roots $\\ldots\\le s_2\\le s_1$ of $f$ and $\\ldots\\le r_2\\le r_1$ of $g$ satisfy $\\cdots\\le s_2\\le r_2\\le s_1\\le r_1$. A sequence $(f_0,\\dots,f_m)$ is interlacing if $f_i\\preceq f_j$ for all $0\\le i<j\\le m$.\nConjecture (Xiao, suggested by Athanasiadis): for every $n\\ge0$, the sequence $(g_{n,0}(x),g_{n,1}(x),\\dots,g_{n,\\lfloor n/2\\rfloor}(x))$ is interlacing. It has been verified for $n\\le120$. Consequence: the toric $g$-polynomial of every simple polytope with nonnegative $\\gamma$-vector is real-rooted, which would imply EHR Conjecture 11.2 for cyclohedra and chordal nestohedra.\nCaveat: the exact definition of $g_{n,j}$, and possible sign or normalization conventions such as leading coefficient signs, must be taken from EHR25 or from Xiao's paper.",
+   "source_tex": "\\label{Conjg}\nThe polynomial sequence $(g_{n,0}(x),g_{n,1}(x),\\dots,g_{n,\\lfr{n/2}}(x))$ is interlacing for every $n\\ge 0$.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Coxeter & Lie Combinatorics"
+}

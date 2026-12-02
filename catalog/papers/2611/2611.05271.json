@@ -1,0 +1,40 @@
+{
+ "arxiv": "2611.05271",
+ "version": "v2",
+ "title": "Alperin weight bijections and dimensions of simple modules",
+ "authors": [
+  "Xin Huang",
+  "Hanxiao Li"
+ ],
+ "date": "2026-11-03",
+ "category": "math.GR",
+ "area": "Algebra",
+ "abstract": "We propose a new refinement of the (blockwise) Alperin weight conjecture taking dimensions of simple modules (or degrees of irreducible Brauer characters) into consideration. This is similar to Giannelli's refinement of the (Alperin--)McKay conjecture. We prove this new refinement for blocks with a cyclic or Klein four defect group, for inertial blocks (which include the Broué--Puig nilpotent blocks), and for $p$-blocks of $p$-solvable groups.",
+ "problems": [
+  {
+   "id": "2611.05271-01",
+   "label": "conj: non-block version",
+   "attribution": null,
+   "statement": "Let $p$ be a prime and $k=\\overline{\\mathbb{F}_p}$. For a finite group $H$, let $\\mathrm{IBr}(H)$ be the set of isomorphism classes of simple $kH$-modules, and let $\\mathcal{W}(H)\\subseteq \\mathrm{IBr}(H)$ be the set of isomorphism classes of simple $kH$-modules that are also projective (i.e. the $p$-modular reductions of irreducible characters of $p$-defect zero). Let $G$ be a finite group, let $s_p(G)$ be the set of all $p$-subgroups of $G$ (including the trivial one), and let $[s_p(G)/\\sim_G]$ be a set of representatives of the $G$-conjugacy classes of these subgroups.\n\nConjecture (Huang–Li, non-block version): there is a bijection\n$$f:\\mathrm{IBr}(G)\\to \\bigsqcup_{P\\in[s_p(G)/\\sim_G]} \\mathcal{W}(N_G(P)/P)$$\nsuch that $\\dim_k f([V])\\le \\dim_k V$ for every simple $kG$-module $V$.\n\nRemarks. (1) The existence of any bijection at all is Alperin's weight conjecture, which is open in general. (2) Once the two multisets of dimensions have the same size, a bijection with $\\dim f([V])\\le\\dim V$ exists if and only if, after sorting both lists of dimensions in increasing order, the $i$-th weight dimension is $\\le$ the $i$-th Brauer character degree for every $i$ (Hall's condition). So for any specific $G$ and $p$ the statement is a finite check. (3) The paper also gives a blockwise version (Conjecture 1.2), but it is not stated here. The paper proves it for blocks with cyclic or Klein four defect groups, for inertial blocks, and for $p$-solvable groups.",
+   "source_tex": "\\label{conj: non-block version}\nLet $G$ be a finite group and let $s_p(G)$ be the set of all $p$-subgroups of $G$. Then there exists a bijection\n$$f:\\IBr(G)\\to\\bigsqcup_{P\\in [s_p(G)/\\sim_G]}\\W(N_G(P)/P),$$\nsuch that for any isomorphism class $[V]$ of a simple $kG$-module $V$, we have $\\dim_k(f([V]))\\leq \\dim_k([V])$. Here $[s_p(G)/\\sim_G]$ denotes a set of representatives of $s_p(G)$ under $G$-conjugation, and $\\dim_k([V])$ is defined to be $\\dim_k(V)$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2611.05271-02",
+   "label": "conj:block version",
+   "attribution": null,
+   "statement": "Let $p$ be a prime and $k$ an algebraically closed field of characteristic $p$ (the excerpt does not state the hypothesis on $k$; this is the standard convention and is assumed here). Let $G$ be a finite group and $b$ a central idempotent of $kG$ (it suffices to take $b$ a block idempotent). For a $p$-subgroup $P\\le G$, let $(kG)^P$ be the $P$-fixed points of $kG$ under conjugation, and let $\\mathrm{br}_P:(kG)^P\\to kC_G(P)$, $\\sum_g \\alpha_g g\\mapsto \\sum_{g\\in C_G(P)}\\alpha_g g$, be the Brauer homomorphism. Put $b_P=\\mathrm{br}_P(b)$, which is a central idempotent of $kN_G(P)$ lying in $kC_G(P)$, and let $\\bar b_P$ be its image in $k[N_G(P)/P]$. This image is a central idempotent, possibly $0$. For a finite group $H$ and a central idempotent $e$ of $kH$, $\\mathrm{IBr}(H,e)$ is the set of isomorphism classes of simple $kHe$-modules, and $\\mathcal W(H,e)$ is the subset of classes that are projective $kH$-modules. Let $[s_p(G)/\\sim_G]$ be a set of representatives of the $G$-conjugacy classes of $p$-subgroups of $G$, including $P=1$ and the Sylow subgroups.\n\n**Conjecture.** There is a bijection\n$$f:\\mathrm{IBr}(G,b)\\to\\bigsqcup_{P\\in[s_p(G)/\\sim_G]}\\mathcal W(N_G(P)/P,\\bar b_P)$$\nsuch that $\\dim_k f([V])\\le\\dim_k V$ for every simple $kGb$-module $V$.\n\nEquivalently: the blockwise Alperin weight conjecture holds, so both sides have the same cardinality. Moreover, by Hall's theorem, for every $d\\ge1$ the number of simple $kGb$-modules of dimension $\\le d$ is at most the number of weights, i.e. elements on the right-hand side, of dimension $\\le d$. With $b=1$ this gives the non-block version.",
+   "source_tex": "\\label{conj:block version}\nLet $G$ be a finite group and $b$ a central idempotent of $kG$. Denote by $\\bar{b}_P$ the image of $b_P:=\\br_P^{kG}(b)$ in $kN_G(P)/P$, which is a central idempotent of $kN_G(P)/P$. Then there exists a bijection\n$$f:\\IBr(G,b)\\to\\bigsqcup_{P\\in [s_p(G)/\\sim_G]}\\W(N_G(P)/P,\\bar{b}_P),$$\nsuch that for any isomorphism class $[V]$ of a simple $kGb$-module $V$, we have $\\dim_k(f([V]))\\leq \\dim_k([V])$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Group Theory"
+}

@@ -1,0 +1,44 @@
+{
+ "arxiv": "2611.13273",
+ "version": "v1",
+ "title": "Properties of the Dichromatic Polynomial",
+ "authors": [
+  "Lila Crew",
+  "Benjamin Keller",
+  "Katharina Kuehr",
+  "Shao Yuan Lin",
+  "Megan Ixchel Monroy Rodríguez",
+  "Tabitha Williams"
+ ],
+ "date": "2026-11-09",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "The chromatic polynomial is a well-studied function of graphs whose coefficients, factorization, and other properties are well-known to encode structural information about the underlying graph. An analogous notion of graph colouring exists for directed graphs which is also well-studied, but little is yet known about the corresponding dichromatic polynomial. We investigate properties of the dichromatic polynomial, including its coefficient interpretations, root-dense regions, and asymptotic growth. We also show that chordal digraphs' polynomials split into linear factors in a way analogous to the undirected case, confirm a conjecture on dichromatic uniqueness posed by González-Moreno et al., and study the density of dichromatic polynomials within certain larger families of polynomials.",
+ "problems": [
+  {
+   "id": "2611.13273-01",
+   "label": "conj:shameful_conj",
+   "attribution": "Dichromatic Shameful Conjecture",
+   "statement": "Let $D=(V,A)$ be a digraph on $n=|V|\\ge 2$ vertices (finite, loopless; we take $D$ to have no parallel arcs, but digons, i.e. pairs of opposite arcs $uv,vu$, are allowed; parallel arcs would not change anything). For a positive integer $q$, a map $f:V\\to[q]$ is an acyclic colouring if no directed cycle of $D$ (digons count as directed 2-cycles) is monochromatic, i.e. every colour class $f^{-1}(i)$ induces an acyclic subdigraph. The dichromatic polynomial $P_D(q)$ is the number of acyclic colourings $V\\to[q]$. It is a polynomial in $q$: $P_D(q)=\\sum_k a_k\\,(q)_k$, where $a_k$ is the number of partitions of $V$ into $k$ nonempty acyclic sets. Equivalently, $P_D$ is the chromatic polynomial of the hypergraph on $V$ whose edges are the vertex sets of the directed cycles of $D$. Then $P_D(q)/q^n$ is the probability that a uniformly random map $V\\to[q]$ is an acyclic colouring.\n\nConjecture (Dichromatic Shameful Conjecture): for every digraph $D$ of order $n\\ge 2$,\n$$\\frac{P_D(n)}{n^n}\\ \\ge\\ \\frac{P_D(n-1)}{(n-1)^n}.$$\n(If $D$ is symmetric this is the Bartels–Welsh Shameful Conjecture, which Dong proved in 2000. A stronger companion conjecture says $P_D(x)/x^n$ is increasing on $[n-1,\\infty)$.) Ambiguities: the source does not say whether loops are allowed (a loop would force $P_D\\equiv 0$, so assume loopless), and $n=1$ has to be excluded or read as trivial.",
+   "source_tex": "\\label{conj:shameful_conj}\nLet $D$ be a digraph of order $n$. Then \\[\\frac{P_D(n)}{n^n}\\geq\\frac{P_D(n-1)}{(n-1)^n}.\\]",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2611.13273-02",
+   "label": "conj:monotonicity_conj",
+   "attribution": "Dichromatic Monotonicity Conjecture",
+   "statement": "Let $D=(V,A)$ be a digraph on $n=|V|\\ge 1$ vertices. Convention (assumed, not fully fixed by the excerpt): $D$ is finite and loopless, has no parallel arcs in the same direction, and may contain digons (both $uv$ and $vu$). For a positive integer $q$, a map $f:V\\to[q]$ is an acyclic (dichromatic) $q$-colouring if no directed cycle of $D$ is monochromatic, i.e. every colour class induces an acyclic subdigraph. The dichromatic polynomial $P_D(q)$ is the number of such maps; it is a polynomial in $q$, namely $P_D(x)=\\sum_{k\\ge1} a_k(D)\\,x(x-1)\\cdots(x-k+1)$, where $a_k(D)$ is the number of partitions of $V$ into $k$ nonempty sets each inducing an acyclic subdigraph. It is monic of degree $n$. (When every arc lies in a digon, $P_D$ is the chromatic polynomial of the underlying graph.)\n\nConjecture (Dichromatic Monotonicity). For every digraph $D$ of order $n$, the real function $F_D(x)=P_D(x)/x^n$ is monotonically increasing (presumably non-strictly, i.e. non-decreasing) on the real interval $[n-1,\\infty)$. Equivalently, $x P_D'(x)-nP_D(x)\\ge 0$ for all real $x\\ge n-1$.\n\nIt strengthens the Dichromatic Shameful Conjecture $P_D(n)/n^n\\ge P_D(n-1)/(n-1)^n$. Ambiguities: whether monotonicity is required over the reals or only on the integers $\\ge n-1$ (the text says 'function on $[n-1,\\infty)$', i.e. reals), whether it is strict or non-strict, and the exact digraph convention (digons allowed or not); none of them changes the essence.",
+   "source_tex": "\\label{conj:monotonicity_conj}\nLet $D$ be a digraph of order $n$. Then the function \\[F_D(x)=\\frac{P_D(x)}{x^n}\\]\n\nis monotonically increasing on $[n-1,\\infty)$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Graph Colouring"
+}

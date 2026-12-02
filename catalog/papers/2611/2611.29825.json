@@ -1,0 +1,39 @@
+{
+ "arxiv": "2611.29825",
+ "version": null,
+ "title": "Twisted K-Theory and Reduced Norms over Global and Higher Local Fields",
+ "authors": [
+  "Hisato Matsukawa"
+ ],
+ "date": "2026-11-22",
+ "category": "math.NT",
+ "area": "Number Theory",
+ "abstract": "We prove the Merkurjev--Suslin conjecture concerning reduced norms over both global and local fields. Furthermore, in both settings, we construct maps between truncated K-theory spectra that induce the reduced norms in degrees 1 and 2, and show that these maps are equivalences over local fields. Over global fields, we establish finiteness properties of their fibers and give a detailed description of their structure. We also extend the Merkurjev--Suslin conjecture to two-dimensional local fields and three-dimensional local fields with characteristic sequences (0, 0, 0) and (0, 0, p), and prove it in these settings. Finally, we apply these results to noncommutative class field theory over number fields and obtain a description of the Artin map associated with a central simple algebra.",
+ "problems": [
+  {
+   "id": "2611.29825-01",
+   "label": "conj:paper-three-local-sk2",
+   "attribution": null,
+   "statement": "Definitions. A $0$-dimensional local field is a finite field. For $n\\ge1$, an $n$-dimensional local field is a field $F$ complete with respect to a discrete valuation whose residue field is an $(n-1)$-dimensional local field. The residue fields $k_0=F, k_1, \\dots, k_n$ (with $k_n$ finite) give the characteristic sequence $(\\operatorname{char} k_0, \\operatorname{char} k_1, \\dots)$ (the paper writes $(\\operatorname{char}k_0,\\operatorname{char}k_1,\\operatorname{char}k_2)$ for $n=3$, e.g. $(0,0,0)$, $(0,0,p)$, $(0,p,p)$, $(p,p,p)$). Let $D$ be a finite-dimensional central division algebra over $F$. Let $K_2(D)$ be Quillen's $K_2$ of $D$, and let $\\operatorname{Nrd}_{D,2}\\colon K_2(D)\\to K_2(F)$ be the reduced norm in degree 2. Define $\\operatorname{SK}_2(D)=\\ker(\\operatorname{Nrd}_{D,2})$. (The degree-2 reduced norm is the one of Merkurjev–Suslin/Rost, characterized by compatibility with transfers from splitting fields, $\\operatorname{Nrd}_2\\circ\\theta_E=N_{E/F}$. In the paper it is also induced by a map of truncated K-theory spectra. The source does not spell out which of these equivalent constructions it uses.)\n\nConjecture. For every three-dimensional local field $F$ and every central division algebra $D$ over $F$, $\\operatorname{SK}_2(D)=0$.\n\nKnown cases (from the paper): the analogue holds in dimensions $\\le2$. It holds in dimension 3 when the first residue field has characteristic $0$, i.e. sequences $(0,0,0)$ and $(0,0,p)$. A special case with sequence $(0,p,p)$ is stated without proof. The analogue fails in dimension $\\ge4$. Open cases: the sequences $(0,p,p)$ and $(p,p,p)$ in general.",
+   "source_tex": "\\label{conj:paper-three-local-sk2}\nFor every three-dimensional local field $F$ and every central division algebra $D$ over $F$, one has $\\SK_2(D)=0$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2611.29825-02",
+   "label": "conj:paper-global-sk2",
+   "attribution": null,
+   "statement": "Let $h\\in\\{2,3\\}$. An $h$-dimensional global field is a finitely generated field $F$ that has transcendence degree $h$ over a finite field, or transcendence degree $h-1$ over a number field. Let $D$ be a central division algebra over $F$ of finite dimension. Write $K_2(D)$ for Quillen's (equivalently, Milnor/Steinberg) $K_2$ of the ring $D$. Write $\\mathrm{Nrd}_2: K_2(D)\\to K_2(F)$ for the reduced norm in degree 2, constructed by Merkurjev and Suslin (e.g. via the $K$-theory of the Severi–Brauer variety of $D$). It is characterized by the property that composing it with $K_2(F)\\to K_2(D)$ gives multiplication by $\\deg D$ up to the usual compatibilities. Define $\\mathrm{SK}_2(D)=\\ker(\\mathrm{Nrd}_2)$.\n\nConjecture: $\\mathrm{SK}_2(D)=0$ for every such $F$ and every such $D$.\n\nContext from the source: the paper states without proof that the conjecture holds for two-dimensional global fields when $v_2(\\deg D)\\le 3$, $v_3(\\deg D)\\le 2$ and $v_\\ell(\\deg D)\\le 1$ for all $\\ell\\ge5$. Counterexamples exist over four-dimensional global fields, built from Platonov's algebras with $\\mathrm{SK}_1\\neq0$. The source does not spell out which construction of $\\mathrm{Nrd}_2$ it uses; the standard Merkurjev–Suslin reduced norm is assumed.",
+   "source_tex": "\\label{conj:paper-global-sk2}\nLet $F$ be a two- or three-dimensional global field, that is, a finitely generated field of transcendence degree $h\\in\\{2,3\\}$ over a finite field or of transcendence degree $h-1$ over a number field.\nThen $\\SK_2(D)=0$ for every central division algebra $D$ over $F$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Algebraic Number Theory"
+}

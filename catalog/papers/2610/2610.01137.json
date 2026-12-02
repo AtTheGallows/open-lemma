@@ -1,0 +1,52 @@
+{
+ "arxiv": "2610.01137",
+ "version": "v2",
+ "title": "Covering Bridgeless Claw-Free Cubic Graphs with Perfect Matchings",
+ "authors": [
+  "Huaibin Zhou",
+  "Xiumei Wang"
+ ],
+ "date": "2026-10-01",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "The Berge conjecture [Proc. London Math. Soc., 1979] asserts that every bridgeless cubic graph can be covered by five perfect matchings. The 5-cycle double cover conjecture, proposed independently by Preissmann (1981) and Celmins (1984), asserts that every bridgeless graph admits five even subgraphs such that every edge belongs to exactly two of them. Hakobyan and Mkrtchyan [Ars Math. Contemp., 2019] proved that the 5-cycle double cover conjecture holds if and only if every bridgeless claw-free cubic graph can be covered by four perfect matchings. In this paper, we prove that the Berge conjecture holds for every bridgeless claw-free cubic graph $G$ and that $G$ has four perfect matchings covering at least $\\frac{299}{315}|E(G)|$ edges.",
+ "problems": [
+  {
+   "id": "2610.01137-01",
+   "label": "conj:bf",
+   "attribution": "Berge-Fulkerson",
+   "statement": "Convention (from the source paper): graphs are finite, connected and loopless; parallel edges are allowed. A graph is cubic if every vertex has degree 3, and bridgeless if no edge is a cut-edge. A perfect matching is a set of pairwise non-adjacent edges covering every vertex.\n\nConjecture (Berge–Fulkerson, Fulkerson 1971). Every bridgeless cubic graph $G$ has six perfect matchings $M_1,\\dots,M_6$ (not necessarily distinct) such that every edge $e\\in E(G)$ lies in exactly two of them, i.e. $\\sum_{i=1}^6 \\mathbf{1}_{M_i} = 2\\cdot\\mathbf{1}_{E(G)}$.\n\nRemarks: the statement is the same whether or not parallel edges are allowed (the multigraph version reduces to the simple case by standard reductions), and connectivity is harmless. 3-edge-colourable graphs satisfy it trivially (take each colour class twice), so the content lies in snarks. The source paper does not attack this conjecture. It only cites it as background, together with Mazzuoccolo's equivalence with Berge's 5-cover conjecture.",
+   "source_tex": "\\label{conj:bf}\n\tEvery bridgeless cubic graph has six perfect matchings such that every edge belongs to exactly two of them.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2610.01137-02",
+   "label": "conj:berge",
+   "attribution": "Berge",
+   "statement": "Conventions (as in the source): graphs are finite, connected and loopless; parallel edges are allowed. A graph is cubic if every vertex has degree 3. An edge is a bridge if deleting it disconnects the graph; a graph is bridgeless if it has no bridge. A perfect matching of $G$ is a set $M\\subseteq E(G)$ of pairwise non-adjacent edges such that every vertex of $G$ is incident with exactly one edge of $M$. A family $M_1,\\dots,M_k$ of perfect matchings covers $G$ if $M_1\\cup\\cdots\\cup M_k=E(G)$.\n\nConjecture (Berge; stated in Seymour 1979). Every bridgeless cubic graph $G$ has perfect matchings $M_1,\\dots,M_5$, not necessarily distinct, such that $M_1\\cup M_2\\cup M_3\\cup M_4\\cup M_5=E(G)$.\n\n(Notes: by Petersen's theorem every bridgeless cubic graph has a perfect matching. Allowing parallel edges does not change the problem in any important way. Graphs with a 3-edge-colouring are covered by 3 perfect matchings, so any counterexample must be a snark-like graph. In this paper the claw-free case is proved, but the general conjecture is only cited as open.)",
+   "source_tex": "\\label{conj:berge}\n\tEvery bridgeless cubic graph can be covered by five perfect matchings.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2610.01137-03",
+   "label": "conj:5cdc",
+   "attribution": "5-cycle double cover",
+   "statement": "Let $G$ be a finite bridgeless graph (in the source, graphs are finite, connected and loopless, with parallel edges allowed; a bridge is an edge whose removal increases the number of connected components). An \\emph{even subgraph} of $G$ is a spanning subgraph (equivalently, an edge set $C\\subseteq E(G)$) in which every vertex has even degree. A \\emph{$5$-cycle double cover} of $G$ is a family $(C_1,\\dots,C_5)$ of even subgraphs, possibly empty and not necessarily distinct, such that every edge of $G$ belongs to exactly two of the $C_i$.\n\nConjecture (5-CDC; Celmins 1984, Preissmann 1981): every bridgeless graph has a $5$-cycle double cover.\n\nEquivalent forms: (i) it is enough to prove it for bridgeless cubic graphs. (ii) By Hakobyan–Mkrtchyan / Mazzuoccolo, it holds if and only if the edge set of every bridgeless claw-free cubic graph (a cubic graph with no induced $K_{1,3}$, parallel edges allowed) is the union of four perfect matchings. Remark: allowing loops makes no difference, since a loop is itself an even subgraph and can be put into two of the $C_i$.",
+   "source_tex": "\\label{conj:5cdc}\n\tEvery bridgeless graph has five even subgraphs such that every edge belongs to exactly two of them.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Structural Graph Theory"
+}

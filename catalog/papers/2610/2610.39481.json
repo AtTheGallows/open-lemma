@@ -1,0 +1,29 @@
+{
+ "arxiv": "2610.39481",
+ "version": "v1",
+ "title": "$e$-Positive caterpillars have maximum degree at most three",
+ "authors": [
+  "Davion Q. B. Tang",
+  "David G. L. Wang",
+  "Monica M. Y. Wang"
+ ],
+ "date": "2026-10-29",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "Dahlberg, She, and van Willigenburg conjectured that every $e$-positive tree has maximum degree at most three. We prove this conjecture for caterpillars. Our proof introduces a specialization--cone method: we evaluate chromatic symmetric functions under finite-support specializations that are nonnegative on the elementary symmetric functions, express the evaluations through transfer matrices, and certify negativity using finitely generated cones. Two specializations and three cones handle all caterpillars remaining after a connected-partition reduction, with no bound on the number or spacing of their trivalent vertices. The required cone inclusions and strict sign inequalities are certified by exact rational arithmetic. We also exhibit two infinite families of non-spider caterpillars of maximum degree four that admit connected partitions of every type, showing that Wolfgang's criterion alone leaves cases requiring further obstructions. Our result also reduces Li's criterion on $e$-positivity for caterpillars of maximum degree three to an explicit condition on the positions of trivalent vertices.",
+ "problems": [
+  {
+   "id": "2610.39481-01",
+   "label": "conj:e-.tree",
+   "attribution": null,
+   "statement": "Let $T$ be a finite simple tree on $n$ vertices. Its chromatic symmetric function (Stanley) is $X_T(x_1,x_2,\\dots)=\\sum_{\\kappa} \\prod_{v\\in V(T)} x_{\\kappa(v)}$, where the sum runs over all proper colorings $\\kappa: V(T)\\to\\{1,2,3,\\dots\\}$ (adjacent vertices get different colors). $X_T$ is a homogeneous symmetric function of degree $n$, so it can be written uniquely as $X_T=\\sum_{\\lambda\\vdash n} c_\\lambda e_\\lambda$ in the basis of elementary symmetric functions $e_\\lambda=e_{\\lambda_1}e_{\\lambda_2}\\cdots$. $T$ is called $e$-positive if $c_\\lambda\\ge 0$ for every partition $\\lambda\\vdash n$.\n\nConjecture (Dahlberg–She–van Willigenburg, 2020): every $e$-positive tree has maximum degree $\\Delta(T)\\le 3$.\n\nKnown context: by Wolfgang's connected-partition criterion together with Barth–Fournier, every $e$-positive tree has $\\Delta\\le 4$ (also proved via chromatic symmetric functions by Zheng ($\\Delta\\le 5$) and Tom ($\\Delta\\le 4$)). So the open part is ruling out $e$-positive trees with $\\Delta=4$. The paper proves the conjecture for caterpillars, i.e. trees in which deleting all leaves leaves a path. The general case is still open.",
+   "source_tex": "\\label{conj:e-.tree}\nAny $e$-positive tree has maximum degree $\\Delta\\le 3$.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Symmetric Functions"
+}

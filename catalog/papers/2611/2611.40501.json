@@ -1,0 +1,28 @@
+{
+ "arxiv": "2611.40501",
+ "version": "v1",
+ "title": "List-avoiding orientation of graphs and spanning Alon-Tarsi subdigraphs",
+ "authors": [
+  "Chenglong Deng",
+  "Xuding Zhu"
+ ],
+ "date": "2026-11-30",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "Given a graph $G$ and a list assignment $F$ that assigns to each vertex $v$ a set $F(v)$ of integers, an orientation $D$ of $G$ is $F$-avoiding if $d_D^+(v) \\notin F(v)$ for each vertex $v$. Akbari, Dalirrooyfard, Ehsani, Ozeki and Sherkati proposed the following conjectures: (1) If $G$ has an orientation $D$ such that $|F(v)| \\le d_D^+(v)-1$, then $G$ has an $F$-avoiding orientation. (2) If $|F(v)| \\le \\frac{d_G(v)-1}{2}$, then $G$ has an $F$-avoiding orientation. An application of Combinatorial Nullstellensatz relates the list avoiding orientation problem of a graph $G$ to Alon-Tarsi orientation of spanning subgraphs of $G$. This paper proves that every finite loopless digraph $D$ has a subset $S$ of arcs such that the underlying graph $\\underline{S}$ of $S$ is a forest, and $D-S$ is an AT-digraph. Moreover, every orientation $S'$ of $\\underline{S}$ extends to an orientation $D'$ of $\\underline{D}$ such that $D$ and $D'$ have the same out-degree sequence, and $D'-S'$ is an AT-digraph. As a consequence, we confirm Conjecture (1), and a slightly weaker version of Conjecture (2):If $|F(v)| \\le d_G(v)/2-1$ for each vertex $v$, then $G$ has an $F$-avoiding orientation. We also prove the upper bound $o_\\ell(G)\\le o(G)+2$ conjectured by Abe and Ozeki for the list-orientation number.",
+ "problems": [
+  {
+   "id": "2611.40501-01",
+   "label": "conj:degree",
+   "attribution": null,
+   "statement": "Let $G$ be a finite graph (the source paper works with loopless graphs; whether multiple edges are allowed is not stated explicitly in the excerpt; the original conjecture of Akbari–Dalirrooyfard–Ehsani–Ozeki–Sherkati is usually stated for simple graphs). A \\emph{forbidden-list assignment} $F$ assigns to each vertex $v$ a finite set $F(v)\\subseteq\\mathbb{Z}_{\\ge 0}$. An orientation $D$ of $G$ is \\emph{$F$-avoiding} if $d^+_D(v)\\notin F(v)$ for every vertex $v$, where $d^+_D(v)$ is the out-degree of $v$ in $D$.\n\nConjecture (Akbari et al.). If $|F(v)|\\le \\frac{d_G(v)-1}{2}$ for every vertex $v\\in V(G)$, then $G$ has an $F$-avoiding orientation.\n\nRemarks: since $|F(v)|$ is an integer, the hypothesis is $|F(v)|\\le\\lfloor (d_G(v)-1)/2\\rfloor$. The same paper proves the result under $|F(v)|\\le\\max\\{0,d_G(v)/2-1\\}$, which coincides with the conjecture for even $d_G(v)$; so the open case is exactly allowing $|F(v)|=(d_G(v)-1)/2$ at vertices of odd degree. Without loss of generality $F(v)\\subseteq\\{0,\\dots,d_G(v)\\}$.",
+   "source_tex": "\\label{conj:degree}\n    Assume $F$ is a forbidden-list assignment of $G$. If\n    $|F(v)|\\le \\frac{d_G(v)-1}{2}$ for every vertex, then $G$ has an\n$F$-avoiding orientation.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Directed Graphs"
+}

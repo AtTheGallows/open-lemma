@@ -1,0 +1,28 @@
+{
+ "arxiv": "2605.01269",
+ "version": "v1",
+ "title": "Extremal Problems for the Family of $k$-Strongly Connected Digraphs",
+ "authors": [
+  "Qinglin Wang",
+  "Yingzhi Tian"
+ ],
+ "date": "2026-05-02",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "Let $\\mathcal{D}$ be a family of digraphs. A digraph $D$ is \\emph{$\\mathcal{D}$-saturated} if it contains no member of $\\mathcal{D}$ as a subdigraph, but for any arc $e$ in the complement of $D$, the digraph $D + e$ contains some member of $\\mathcal{D}$ as a subdigraph. The \\emph{saturation number} $\\mathrm{sat}(n,\\mathcal{D})$ and the \\emph{extremal number} $\\mathrm{ex}(n,\\mathcal{D})$ are the minimum number and the maximum number of arcs among all $n$-vertex $\\mathcal{D}$-saturated digraphs. For a positive integer $k$, let $\\mathcal{D}_k$ denote the family of \\emph{$k$-strongly connected digraphs}. In this paper, firstly, we prove that $$\\mathrm{sat}(n,\\mathcal{D}_k)=(k-1)(2n-k)+\\binom{n-k+1}{2}.$$ Then for $n\\geq 3(k-1)$, we prove that $$\\mathrm{ex}(n,\\mathcal{D}_k)\\leq \\binom{n-k+1}{2}+\\frac{17}{6}(k-1)(n-k+1).$$ In addition, we conjecture that for sufficiently large $n$, $$\\mathrm{ex}(n,\\mathcal{D}_k)=\\binom{n}{2}+\\frac{3}{2}(k-\\frac{4}{3})(n-k+1).$$",
+ "problems": [
+  {
+   "id": "2605.01269-01",
+   "label": null,
+   "attribution": null,
+   "statement": "Digraphs are finite, loopless, without parallel arcs; both arcs (u,v) and (v,u) may be present (2-cycles allowed), so an n-vertex digraph has at most $2\\binom{n}{2}$ arcs. For an integer $k\\ge 1$, a digraph $H$ is \\emph{$k$-strongly connected} if $|V(H)|\\ge k+1$ and $H-S$ is strongly connected for every $S\\subseteq V(H)$ with $|S|\\le k-1$. Let $\\mathcal{D}_k$ be the family of all $k$-strongly connected digraphs. A digraph $D$ is $\\mathcal{D}_k$-saturated if no subdigraph of $D$ is in $\\mathcal{D}_k$, but $D+e$ has a subdigraph in $\\mathcal{D}_k$ for every arc $e\\notin A(D)$. Let $\\mathrm{ex}(n,\\mathcal{D}_k)$ be the maximum number of arcs of an $n$-vertex $\\mathcal{D}_k$-saturated digraph. Since every maximal digraph with no $k$-strongly connected subdigraph is saturated, this is the same as the maximum number of arcs of an $n$-vertex digraph with no $k$-strongly connected subdigraph.\nConjecture (Wang–Tian): for each fixed $k$ (presumably $k\\ge 2$) and all sufficiently large $n$,\n$$\\mathrm{ex}(n,\\mathcal{D}_k)=\\binom{n}{2}+\\tfrac{3}{2}\\bigl(k-\\tfrac{4}{3}\\bigr)(n-k+1).$$\nRemarks on ambiguity: (a) For $k=1$ the right-hand side is $\\binom n2-n/2$, but $\\mathrm{ex}(n,\\mathcal{D}_1)=\\binom n2$ (acyclic digraphs), so the statement is false for $k=1$ and $k\\ge2$ must be intended. (b) For $k\\ge3$ the right-hand side is often not an integer. For example, when $k=3$ it equals $\\binom n2+\\tfrac52(n-2)$, which is a half-integer for odd $n$. So equality cannot hold literally for all large $n$. The paper's construction reaches the bound exactly only when $n$ is a multiple of $k-1$. The intended statement is probably the upper bound $\\mathrm{ex}(n,\\mathcal{D}_k)\\le\\binom n2+\\tfrac32(k-\\tfrac43)(n-k+1)$, with equality when $(k-1)\\mid n$.",
+   "source_tex": "For sufficiently large $n$, $$\\mathrm{ex}(n,\\mathcal{D}_k)= \\frac{3}{2}(k-\\frac{4}{3})(n-k+1)+\\binom{n}{2}.$$",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Directed Graphs"
+}

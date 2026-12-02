@@ -1,0 +1,27 @@
+{
+ "arxiv": "2611.01282",
+ "version": "v1",
+ "title": "Small-LCM Distinct Covering Systems via Segmented Local Search",
+ "authors": [
+  "Jiheng Zhang"
+ ],
+ "date": "2026-10-31",
+ "category": "math.NT",
+ "area": "Number Theory",
+ "abstract": "We construct distinct covering systems with minimum moduli 8, 9, 10, 11 and least common multiples 20160, 75600, 302400, 3326400, respectively, and conjecture that these values are minimal. For minimum modulus 8, the exclusion computations leave only 10080 and 15120 unresolved below our construction. The constructions use segmented local search: moduli are introduced in increasing blocks, followed by joint reoptimization of selected blocks. We give complete residue lists and an independent integer-arithmetic verifier. Two computational studies, comprising 180 initial runs and 130 follow-up runs, compare initialization orders, revisit rules and seed-bank capacities under fixed scan limits.",
+ "problems": [
+  {
+   "id": "2611.01282-01",
+   "label": "conj:minimal-lcm",
+   "attribution": null,
+   "statement": "A \\emph{distinct covering system} is a finite family of congruences $x\\equiv a_i \\pmod{d_i}$, $i=1,\\dots,k$, with $a_i\\in\\mathbb Z$, pairwise distinct moduli $1<d_1<d_2<\\dots<d_k$, such that every integer satisfies at least one congruence. Its minimum modulus is $d_1$ and its LCM is $L=\\operatorname{lcm}(d_1,\\dots,d_k)$; covering $\\mathbb Z$ is equivalent to covering $\\{0,\\dots,L-1\\}$. For $m\\ge2$ let $L_{\\min}(m)$ be the minimum LCM over all distinct covering systems with minimum modulus exactly $m$ ($\\infty$ if none exists). (Since a system with minimum modulus $>m$ is not counted, but deleting nothing changes the minimum, note that $L_{\\min}$ is defined with minimum modulus equal to $m$; a system with all moduli $\\ge m$ and some modulus $=m$ is the relevant object. Systems with all moduli $\\ge m$ but minimum $>m$ could be augmented by adding the modulus $m$ only if $m\\mid L$ keeps the LCM; this subtlety does not affect the conjectured values as stated.) Known: $L_{\\min}(2)=12$, $L_{\\min}(3)=120$, $L_{\\min}(4)=360$, $L_{\\min}(5)=1440$, $L_{\\min}(6)=5040$, $L_{\\min}(7)=10080$. Explicit constructions give $L_{\\min}(8)\\le 20160$, $L_{\\min}(9)\\le 75600$, $L_{\\min}(10)\\le 302400$, $L_{\\min}(11)\\le 3326400$.\n\\textbf{Conjecture.} $L_{\\min}(8)=20160,\\ L_{\\min}(9)=75600,\\ L_{\\min}(10)=302400,\\ L_{\\min}(11)=3326400$.\nEquivalently: for each $m\\in\\{8,9,10,11\\}$ there is no distinct covering system with minimum modulus $m$ and LCM strictly smaller than the stated value. (For $m=8$ the author reports that exclusion computations leave only $L=10080$ and $L=15120$ unresolved.)",
+   "source_tex": "\\label{conj:minimal-lcm}\n\\[\n L_{\\min}(8)=20160,\\qquad L_{\\min}(9)=75600,\\qquad\n L_{\\min}(10)=302400,\\qquad L_{\\min}(11)=3326400.\n\\]",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Additive & Combinatorial Number Theory"
+}

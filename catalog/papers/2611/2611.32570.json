@@ -1,0 +1,42 @@
+{
+ "arxiv": "2611.32570",
+ "version": null,
+ "title": "Arithmetic Siegel-Weil formulas for unitary Shimura varieties with Iwahori levels",
+ "authors": [
+  "Sungyoon Cho",
+  "Qiao He",
+  "Chul-hee Lee",
+  "Zhiyu Zhang"
+ ],
+ "date": "2026-11-24",
+ "category": "math.NT",
+ "area": "Number Theory",
+ "abstract": "In this paper, we formulate conjectural formulas for the arithmetic intersection numbers of special cycles on unitary Shimura varieties with Iwahori level structure. We first introduce a framework for formulating Kudla-Rapoport conjectures: we develop the theory of weighted representation densities and special cycles for general parahoric level structures, prove dimension-reduction formulas on both the analytic and geometric sides and duality relations for special cycles. We then formulate the Kudla-Rapoport conjecture for Iwahori level structures based on these properties. Finally, we prove the conjecture when $n=2$.",
+ "problems": [
+  {
+   "id": "2611.32570-01",
+   "label": "conjectureintro",
+   "attribution": "Theorem , Conjecture",
+   "statement": "Setting (from Cho–He–Lee–Zhang, \"Arithmetic Siegel–Weil formulas for unitary Shimura varieties with Iwahori levels\"). Let F/Q_p be a finite extension with residue field of size q, and E/F the unramified quadratic extension. The notation is as in the paper: N_{2n}^{[h]} is the unitary Rapoport–Zink space with Iwahori level structure for h=(1,3,...,2n-1); V is the space of special homomorphisms (a hermitian space); Z_{2n-1}(x_1),...,Z_1(x_n), Y_1(y_1),...,Y_{2n-1}(y_n) are the special cycles of the distinct types; I_alpha^{[h]}(x_1,...,x_n,y_1,...,y_n) is the arithmetic intersection number of these cycles (a derived intersection, defined in the paper's Definition 3.3.10 and following). The weighted representation densities W_alpha(B,r), and their derivative W_alpha'(B), are those of the paper's Definition 2.1. The definitions of the cycles, of the densities and of the set E_{2n}^h are NOT fully reproduced in the text provided, so the statement is not self-contained.\n\nConjecture. Let alpha=(-2n+1,-2n+3,...,-1,1,...,2n-1) in E_{2n}^h, where E_m is the set of integer tuples with -m<=alpha_1<=...<=alpha_m<=m and all alpha_i of the same parity. Let {x_1,...,x_n,y_1,...,y_n} be a basis of V, and B the 2n x 2n hermitian Gram matrix of this basis (the h(x_i,x_j), h(x_i,y_l), etc. entries). Then\nI_alpha^{[h]}(x_1,...,x_n,y_1,...,y_n) = q^{6n^2-n}/((q+1)^2 (q^2-1)^{n-1}) * { W_alpha'(B) - q^{-4n^2+2n} * sum_beta C_{beta, 2n-1-beta_{2n}} W_beta(B,0) },\nwhere beta runs over the elements of E_{2n} such that (1) beta_i=-beta_{2n+1-i} for all i, and (2) alpha-beta is weakly increasing. The constant C_{beta,i} is: for i=2k-1, q^{4n^2-2n delta_beta - sum_j beta_j} (-1)^k {1/(q^{2k-1}+1) + 1/(q^{2k}-1)}; for i=2k-2, q^{4n^2-2n delta_beta - sum_j beta_j} (-1)^k {1/(q^{2k-2}-1) + 1/(q^{2k-1}+1)}; and 0 for i=0. The quantity delta_beta is NOT defined in the provided text (ambiguity). Also the index i=2n-1-beta_{2n} is read as an integer in the formula, with i=0 giving 0. The paper proves the case of the space N_2^{[h]} (dimension 2).",
+   "source_tex": "\\label{conjectureintro} \tLet $\\mathds{h}=(1,3,\\dots,2n-1)$ and $\\alpha=(-2n+1,-2n+3,\\dots,-1,1,\\dots,2n-1) \\in \\CE_{2n}^{\\mathds{h}}$. Let $\\lbrace x_1$,$\\dots$,$x_{n}$,$y_1$,$\\dots$,$y_{n} \\rbrace$ be a basis of the space of special homomorphisms $\\BV$. Then, we have\n\t \t\t\\begin{equation*}\\begin{array}{ll}\n\t \t\t\t\\CI_{\\alpha}^{[\\mathds{h}]}(x_1,\\dots,x_{n},y_1,\\dots,y_{n})\n\t \t\t\t&=\\dfrac{q^{6n^2-n}}{(q+1)^2(q^2-1)^{n-1}}\\lbrace W_{\\alpha}'(B)-q^{-4n^2+2n}\\mathlarger{\\sum}_{\\beta}C_{\\beta,2n-1-\\beta_{2n}}W_{\\beta}(B,0) \\rbrace,\n\t \t\t\\end{array}\n\t \t\\end{equation*}\n\t \twhere $C_{\\beta,i}$ is defined by\n\t \\begin{equation*}\n\t \tC_{\\beta,i}:=\\left\\lbrace \\begin{array}{ll}\n\t \t\tq^{4n^2-2n\\delta_{\\beta}-\\sum_{i=1}^{2n} \\beta_i}(-1)^k\\lbrace \\dfrac{1}{q^{2k-1}+1}+\\dfrac{1}{q^{2k}-1} \\rbrace & \\tx{if }i=2k-1,\\\\\n\t \t\tq^{4n^2-2n\\delta_{\\beta}-\\sum_{i=1}^{2n} \\beta_i}(-1)^k\\lbrace \\dfrac{1}{q^{2k-2}-1}+\\dfrac{1}{q^{2k-1}+1} \\rbrace & \\tx{if }i=2k-2,\\\\0 &\\tx{if } i=0.\n\t \t\\end{array}\\right.\n\t \\end{equation*}\n\t Here, $\\beta$ runs over the subset of $\\CE_{2n}$ satisfying the following conditions:\n\t \\begin{enumerate}\n\t \t\\item $\\beta_i=-\\beta_{2n+1-i}$ for all $1 \\leq i \\leq 2n$.\n\t \t\\item $\\alpha-\\beta$ is increasing, i.e., $\\alpha_i-\\beta_i \\leq \\alpha_{i+1}-\\beta_{i+1}$ for all $1 \\leq i \\leq 2n-1$.\n\t \\end{enumerate}",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2611.32570-02",
+   "label": "conjecture4.3",
+   "attribution": null,
+   "statement": "Setting (from the paper, not fully reproducible here): F is a non-archimedean local field with residue field of cardinality q; E/F is the unramified quadratic extension. Notation: \\mathcal{E}_{2n} is the set of weight vectors \\alpha=(\\alpha_1\\le\\dots\\le\\alpha_{2n}) of integers (the precise definition of \\mathcal{E}_{2n} and of \\mathcal{E}_{2n}^{\\mathds h} is in the paper and not given in the excerpt). W_\\alpha(B,s) is the weighted representation density (local Whittaker-type function) attached to a Hermitian matrix B and weight \\alpha, and W_\\alpha'(B)=\\frac{d}{ds}W_\\alpha(B,s)|_{s=0}. A_{2n,1} is the matrix of Definition 2.1 of the paper (not reproduced in the excerpt). \\mathcal{I}_\\alpha^{[\\mathds h]} is the arithmetic intersection number of special cycles on the unitary Rapoport-Zink space with Iwahori level, with \\mathds h=(1,3,\\dots,2n-1). Let \\alpha=(-2n+1,-2n+3,\\dots,-1,1,\\dots,2n-1). Let x_1,\\dots,x_n,y_1,\\dots,y_n be a basis of the space \\mathbb V of special homomorphisms, and let B=(h(\\cdot,\\cdot)) be the 2n\\times 2n Gram matrix of this basis. The conjecture (Conj. 4.3) says: \\mathcal I_\\alpha^{[\\mathds h]}(x_1,\\dots,x_n,y_1,\\dots,y_n)=\\frac{1}{W_\\alpha(A_{2n,1},0)}\\{W_\\alpha'(B)-q^{-4n^2+2n}\\sum_\\beta C_{\\beta,2n-1-\\beta_{2n}}W_\\beta(B,0)\\}=\\frac{q^{6n^2-n}}{(q+1)^2(q^2-1)^{n-1}}\\{W_\\alpha'(B)-q^{-4n^2+2n}\\sum_\\beta C_{\\beta,2n-1-\\beta_{2n}}W_\\beta(B,0)\\}. Here \\beta runs over \\beta\\in\\mathcal E_{2n} with \\beta_i=-\\beta_{2n+1-i} and \\alpha-\\beta increasing. C_{\\beta,i}=q^{4n^2-2n\\delta_\\beta-\\sum\\beta_i}(-1)^k\\{1/(q^{2k-1}+1)+1/(q^{2k}-1)\\} if i=2k-1; =q^{4n^2-2n\\delta_\\beta-\\sum\\beta_i}(-1)^k\\{1/(q^{2k-2}-1)+1/(q^{2k-1}+1)\\} if i=2k-2 (i>0); C=0 if i=0. (\\delta_\\beta is defined in the paper, not in the excerpt.) The paper proves the conjecture for n=2 (as stated, the analytic side is proved). Ambiguities: the definitions of \\mathcal E_{2n}, \\delta_\\beta, W_\\alpha, \\mathcal I and the geometric side are not in the excerpt, so the statement cannot be fixed without the paper.",
+   "source_tex": "\\label{conjecture4.3}\n\t\tLet $\\mathds{h}=(1,3,\\dots,2n-1)$ and $\\alpha=(-2n+1,-2n+3,\\dots,-1,1,\\dots,2n-1) \\in \\CE_{2n}^{\\mathds{h}}$. Let $\\lbrace x_1$,$\\dots$,$x_{n}$,$y_1$,$\\dots$,$y_{n} \\rbrace$ be a basis of the space of special homomorphisms $\\BV$. Then, we have\n\t\t\\begin{equation*}\\begin{array}{ll}\n\t\t\t\t\\CI_{\\alpha}^{[\\mathds{h}]}(x_1$,$\\dots$,$x_{n}$,$y_1$,$\\dots$,$y_{n})&=\\dfrac{1}{W_{\\alpha}(A_{2n,1},0)}\t\\lbrace W_{\\alpha}'(B)-q^{-4n^2+2n}\\mathlarger{\\sum}_{\\beta}C_{\\beta,2n-1-\\beta_{2n}}W_{\\beta}(B,0) \\rbrace\\\\\n\t\t\t\t&=\\dfrac{q^{6n^2-n}}{(q+1)^2(q^2-1)^{n-1}}\\lbrace W_{\\alpha}'(B)-q^{-4n^2+2n}\\mathlarger{\\sum}_{\\beta}C_{\\beta,2n-1-\\beta_{2n}}W_{\\beta}(B,0) \\rbrace.\n\t\t\t\\end{array}\n\t\t\\end{equation*}\n\t\tHere, $B$ is the $2n \\times 2n$ matrix\n\t\t\\begin{equation*}\n\t\t\tB=\t\\left(\\begin{array}{cc}\n\t\t\t\th(x_i,x_j) & h(x_i,y_l)\\\\\n\t\t\t\th(y_k,x_j)& h(y_k,y_l)\n\t\t\t\\end{array}\n\t\t\t\\right)_{\\substack{1\\leq i,j \\leq n\\\\ 1 \\leq k,l \\leq n}}.\n\t\t\\end{equation*}\n\t\tWe note that the matrix $A_{2n,1}$ is defined in Definition \\ref{definition2.1}.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Modular & Automorphic Forms"
+}

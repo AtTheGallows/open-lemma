@@ -1,0 +1,27 @@
+{
+ "arxiv": "2610.25958",
+ "version": "v1",
+ "title": "Size Ramsey numbers of star forests with two components on one side",
+ "authors": [
+  "Chunlin You"
+ ],
+ "date": "2026-10-19",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "We determine the size Ramsey number of a two-component star forest versus an arbitrary star forest. Let $q,a,b,n_1,\\ldots,n_q$ be positive integers with $a\\ge b$ and $n_1\\ge\\cdots\\ge n_q$. We prove that \\[ \\begin{split} \\rhat\\left(K_{1,a}\\sq K_{1,b}, \\bigsqcup_{i=1}^{q}K_{1,n_i}\\right) ={}&(a+n_1-1) +\\sum_{i=1}^{q-1}\\max\\{a+n_{i+1}-1,b+n_i-1\\}\\\\ &+(b+n_q-1). \\end{split} \\] This proves the conjecture of Burr, Erdős, Faudree, Rousseau and Schelp (Erdős Problem~\\#561) in the case where one of the two star forests has exactly two components. The formula holds without any restriction on the parity of the star sizes. The proof combines vertex deletion, iterated matching deletion, and Lovász's factor theorem.",
+ "problems": [
+  {
+   "id": "2610.25958-01",
+   "label": "conj:general-star-forest",
+   "attribution": null,
+   "statement": "All graphs are finite and simple. For graphs $G,F,H$ write $G\\to(F,H)$ if every red/blue colouring of $E(G)$ contains a red copy of $F$ (not necessarily induced) or a blue copy of $H$. The size Ramsey number is $\\hat r(F,H)=\\min\\{e(G): G\\to(F,H)\\}$. $K_{1,n}$ is the star with $n$ edges, and $\\bigsqcup$ is the vertex-disjoint union.\n\n**Conjecture (Burr–Erdős–Faudree–Rousseau–Schelp 1978; Erdős Problem #561).** Let $s,t\\ge1$ and let $n_1\\ge\\cdots\\ge n_s\\ge1$ and $m_1\\ge\\cdots\\ge m_t\\ge1$ be integers. Then\n$$\\hat r\\Big(\\bigsqcup_{i=1}^{s}K_{1,n_i},\\ \\bigsqcup_{j=1}^{t}K_{1,m_j}\\Big)=\\sum_{k=2}^{s+t}\\ell_k,\\qquad \\ell_k=\\max_{\\substack{i+j=k\\\\1\\le i\\le s,\\ 1\\le j\\le t}}\\{n_i+m_j-1\\}.$$\n\nThe upper bound $\\le$ is standard: a disjoint union of stars $K_{1,\\ell_k}$ works. The open part is the lower bound. Known cases include: all components equal on each side (Burr et al.); the Győri–Schelp condition $\\binom{\\ell_k}{2}>\\sum_{i\\ge k}\\ell_i$; one side a single star; all star sizes odd (Davoodi et al. 2025); and, by the present paper, one side having exactly two components. The general case is still open.",
+   "source_tex": "\\label{conj:general-star-forest}\nLet $s,t$ be positive integers, and let\n\\[\n n_1\\ge\\cdots\\ge n_s\\ge1,\n \\qquad\n m_1\\ge\\cdots\\ge m_t\\ge1\n\\]\nbe sequences of positive integers. Then\n\\[\n\\rhat\\left(\\bigsqcup_{i=1}^{s}K_{1,n_i},\n            \\bigsqcup_{j=1}^{t}K_{1,m_j}\\right)\n=\\sum_{k=2}^{s+t}\\ell_k,\n\\qquad\n\\ell_k=\\max_{i+j=k}\\{n_i+m_j-1\\}.\n\\]",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Ramsey Theory"
+}

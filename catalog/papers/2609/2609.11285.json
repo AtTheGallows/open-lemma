@@ -1,0 +1,28 @@
+{
+ "arxiv": "2609.11285",
+ "version": "v2",
+ "title": "Max Independent Set Remains NP-hard when Excluding a Planar Induced Minor (and More)",
+ "authors": [
+  "Édouard Bonnet",
+  "Yeonsu Chang"
+ ],
+ "date": "2026-09-10",
+ "category": "cs.CC",
+ "area": "Computer Science",
+ "abstract": "We show that Max Independent Set (MIS) remains NP-hard in graphs excluding the $5 \\times 5$ grid as an induced minor. This negatively answers a question of Dallard--Milanič--Štorgel that has attracted sustained attention, and refutes a conjecture by Gartland and Lokshtanov. Unless $N$-variable 3-SAT can be solved in time $2^{\\mathcal O(N^{1-\\varepsilon})}$ for some $\\varepsilon > 0$, MIS requires $2^{Ω(n^{1/2-o(1)})}$ time on $n$-vertex graphs in this class. This complements a $2^{\\widetilde{O}(n^{2/3})}$-time algorithm on any $H$-induced-minor-free class by Korhonen and Lokshtanov. Exploiting a connection between low twin-width or reduced parameters on one hand and planar-induced-minor-freeness on the other, we further show that 3-Coloring, Feedback Vertex Set and Dominating Set are NP-complete on weakly sparse graphs of reduced component max-leaf (hence twin-width) at most 3, even when a witnessing contraction sequence is given. Classes of bounded reduced component max-leaf (by any constant) and of twin-width at most 3 are known to exclude a fixed planar graph as an induced minor. The 3-Coloring and Feedback Vertex Set results refute more cases of the Gartland--Lokshtanov conjecture, even when the inputs are weakly sparse. The complexity of MIS in weakly sparse graphs excluding a planar induced minor remains open.",
+ "problems": [
+  {
+   "id": "2609.11285-04",
+   "label": "conj:struct-gl",
+   "attribution": "Gartland–Lokshtanov",
+   "statement": "All graphs are finite and simple. A graph $H$ is an \\emph{induced minor} of $G$ if $H$ can be obtained from $G$ by a sequence of vertex deletions and edge contractions (equivalently, there are pairwise disjoint vertex sets $B_v\\subseteq V(G)$, $v\\in V(H)$, each inducing a connected subgraph, such that for $u\\neq v$ there is an edge between $B_u$ and $B_v$ iff $uv\\in E(H)$). $G$ is \\emph{$H$-induced-minor-free} if $H$ is not an induced minor of $G$. For $X\\subseteq V(G)$, $N_G[X]$ denotes the closed neighborhood of $X$. A set $S\\subseteq V(G)$ is a \\emph{balanced separator} of an $n$-vertex graph $G$ if every connected component of $G-S$ has at most $n/2$ vertices (the standard convention; the paper does not specify the balance constant, and any fixed constant $c<1$ in place of $1/2$ gives an equivalent conjecture up to changing $k$).\n\nConjecture (Gartland–Lokshtanov). For every planar graph $H$ there is a constant $k=k(H)$ such that every $H$-induced-minor-free graph $G$ (on any number $n$ of vertices) has a set $X\\subseteq V(G)$ with $|X|\\le k$ such that $N_G[X]$ is a balanced separator of $G$.",
+   "source_tex": "\\label{conj:struct-gl}\nFor every planar graph $H$, there is a~constant $k := k(H)$ such that every $n$-vertex $H$-induced-minor-free graph $G$ admits a~set $X \\subseteq V(G)$ of size at~most~$k$ such that the closed neighborhood of~$X$ is a~balanced separator of $G$.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Complexity"
+}

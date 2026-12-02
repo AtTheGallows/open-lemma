@@ -1,0 +1,39 @@
+{
+ "arxiv": "2611.19473",
+ "version": "v1",
+ "title": "A Proof of The Twin-Star Hypothesis in Dimension Five",
+ "authors": [
+  "Patrick Nyadjo Fonga"
+ ],
+ "date": "2026-11-14",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "It was recently shown that the question of whether the determinant-like map \\(\\det^{S^2}\\) is unique up to multiplication by a scalar is equivalent to a combinatorial conjecture regarding cycle-free \\(d\\)-partitions of the complete graph \\(K_{2d}\\), known as the twin-star hypothesis. This hypothesis asserts that every cycle-free \\(d\\)-partition of \\(K_{2d}\\) is weakly equivalent to one that contains a component isomorphic to the twin-star graph \\(TS_d\\). This hypothesis was previously established for \\(d\\le4\\). In the present paper, we prove it for \\(d=5\\). Consequently, the associated determinant-like map \\(\\det^{S^2}\\) is unique up to a scalar in dimension \\(5\\).",
+ "problems": [
+  {
+   "id": "2611.19473-01",
+   "label": "conj:Cd",
+   "attribution": null,
+   "statement": "Let d ≥ 2 and let K_{2d} be the complete graph on 2d vertices (simple, undirected). A cycle-free d-partition of K_{2d} is an ordered d-tuple P=(Γ_1,...,Γ_d) of cycle-free spanning subgraphs whose edge sets are pairwise disjoint and whose union is the whole edge set of K_{2d}. Since |E(K_{2d})| = d(2d-1) and each forest has at most 2d-1 edges, each Γ_i is a spanning tree (exactly 2d-1 edges). Equivalently: an ordered decomposition of the edges of K_{2d} into d spanning trees. For three distinct vertices x,y,z, Lippold–Staic–Stancu proved that there is a unique cycle-free d-partition P^{(x,y,z)} that agrees with P on every edge outside the triangle {xy,yz,xz} and differs from P on at least two of these three edges; P -> P^{(x,y,z)} is an involution (the triangle involution (x,y,z)). Two cycle-free d-partitions are involution equivalent if one is obtained from the other by a finite sequence of triangle involutions. Conjecture (Lippold–Staic–Stancu): for every d ≥ 2, any two cycle-free d-partitions of K_{2d} are involution equivalent (i.e., the graph on all cycle-free d-partitions with edges given by triangle involutions is connected). Note: the displayed conjecture is this one, not the twin-star hypothesis (every cycle-free d-partition is weakly equivalent, up to vertex relabeling and component permutation, to one with a component isomorphic to TS_d), which the paper proves for d=5. Known: Conjecture holds for d=3 (LSS); the paper's twin-star hypothesis is a reduction, proved for d≤5. The ordering of components is part of the data (the involutions do not permute components).",
+   "source_tex": "\\label{conj:Cd}\nAny two cycle-free $d$-partitions of $K_{2d}$\nare involution equivalent.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2611.19473-02",
+   "label": "conj:TSd",
+   "attribution": null,
+   "statement": "Let $d\\ge 1$. A \\emph{$d$-partition} of $K_{2d}$ is a partition of the edge set of the complete graph $K_{2d}$ (which has $d(2d-1)$ edges) into $d$ subsets (components) of $2d-1$ edges each. It is \\emph{cycle-free} if every component is acyclic, i.e. a spanning tree of $K_{2d}$. For a cycle-free $d$-partition $\\mathcal P$ and distinct vertices $x,y,z$, there is a unique cycle-free $d$-partition $\\mathcal P^{(x,y,z)}$ that agrees with $\\mathcal P$ on all edges outside the triangle $xyz$ and differs from $\\mathcal P$ on at least two of the three triangle edges (Lippold–Staic–Stancu); $\\mathcal P\\mapsto\\mathcal P^{(x,y,z)}$ is an involution (the triangle involution). Two cycle-free $d$-partitions are \\emph{involution equivalent} if related by a finite sequence of triangle involutions. They are \\emph{weakly equivalent} if, after relabeling the vertices of $K_{2d}$ and permuting the components of one of them, they are involution equivalent. The twin-star graph $TS_d$ is the tree on $2d$ vertices consisting of two adjacent vertices of degree $d$, each joined to $d-1$ leaves.\n\nTwin-star hypothesis: for every $d\\ge1$, every cycle-free $d$-partition of $K_{2d}$ is weakly equivalent to a cycle-free $d$-partition having at least one component isomorphic to $TS_d$. (Known for $d\\le 4$; the source paper proves $d=5$; the general case is open. Note: the definition of the involution is taken from the cited reference and is not reproved in the text.)",
+   "source_tex": "\\label{conj:TSd}\nEvery cycle-free $d$-partition of $K_{2d}$\nis weakly equivalent to one containing a component\nisomorphic to $TS_d$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Partitions & q-Series"
+}

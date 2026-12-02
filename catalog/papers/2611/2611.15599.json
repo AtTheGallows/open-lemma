@@ -1,0 +1,52 @@
+{
+ "arxiv": "2611.15599",
+ "version": "v1",
+ "title": "Covering numbers of metric spaces",
+ "authors": [
+  "Kai Cieliebak",
+  "Milan Cieliebak"
+ ],
+ "date": "2026-11-11",
+ "category": "math.MG",
+ "area": "Geometry & Topology",
+ "abstract": "We propose and provide evidence for the following conjecture: the covering number of a product of metric spaces with the sum metric is greater than or equal to the product of their covering numbers. This generalizes Vizing's conjecture in graph theory. We prove an infinitesimal version of the conjecture for Finsler manifolds of dimension at least six.",
+ "problems": [
+  {
+   "id": "2611.15599-02",
+   "label": "conj:Vizing",
+   "attribution": "Vizing",
+   "statement": "Let G and H be finite, simple, connected graphs (as in the source; vertex sets X, Y, with the graph metric of edge length 1). A dominating set of G is a subset D of V(G) such that every vertex of V(G)\\D is adjacent to some vertex of D. The domination number gamma(G) is the minimum size of a dominating set. The Cartesian product G \\square H has vertex set V(G) x V(H), with (x,y) adjacent to (x,y') whenever yy' is an edge of H, and (x,y) adjacent to (x',y) whenever xx' is an edge of G. Vizing's conjecture (1963/1968): for all such G, H, \\gamma(G \\square H) \\ge \\gamma(G)\\,\\gamma(H). Equivalently, it is the case p=1, r=1 of the paper's Conjecture 1 (cov(X x Y, d_1, r) >= cov(X,r) cov(Y,r)), which the paper does not prove. Connectedness is assumed in the source, but the statement is equivalent for disconnected graphs because gamma is additive over components.",
+   "source_tex": "\\label{conj:Vizing}\nFor all graphs $G,H$ we have\n$$\n  \\gamma(G\\square H) \\geq \\gamma(G)\\,\\gamma(H).\n$$",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2611.15599-03",
+   "label": "conj:cov-infinitesimal",
+   "attribution": null,
+   "statement": "Notation. For a convex body $K\\subset\\mathbb{R}^k$ (compact, convex, nonempty interior), the translative covering density is $\\vartheta_T(K)=\\inf \\frac{N\\,\\mathrm{vol}(K)}{\\mathrm{vol}(\\text{region})}$ in the asymptotic sense. Precisely, it is the infimum over translative coverings $\\{K+t_i\\}$ of $\\mathbb{R}^k$ of the upper density $\\limsup_{R\\to\\infty}\\frac{\\sum_i \\mathrm{vol}((K+t_i)\\cap[-R,R]^k)}{\\mathrm{vol}([-R,R]^k)}$. Always $\\vartheta_T(K)\\ge 1$, and $\\vartheta_T(K)=1$ iff $K$ tiles by translations. For convex bodies $A\\subset\\mathbb{R}^m$, $B\\subset\\mathbb{R}^n$, $A\\times_1 B\\subset\\mathbb{R}^{m+n}$ is the unit ball of the $\\ell^1$-sum of the (gauge) norms of $A$ and $B$: $A\\times_1B=\\{(x,y):\\|x\\|_A+\\|y\\|_B\\le 1\\}$. For $A,B$ containing $0$ in the interior this is $\\mathrm{conv}(A\\times\\{0\\}\\cup\\{0\\}\\times B)$. (The source's exact convention for non-symmetric $A,B$, or for $0$ not in the interior, is not visible in the excerpt. It should be checked in the paper. For $p=1$ one has $\\mathrm{vol}(A\\times_1B)=\\mathrm{vol}(A)\\mathrm{vol}(B)\\,m!\\,n!/(m+n)!$.)\n\nConjecture. For all integers $m,n\\ge1$ and all convex bodies $A\\subset\\mathbb{R}^m$, $B\\subset\\mathbb{R}^n$:\n$$\\binom{m+n}{n}\\,\\vartheta_T(A\\times_1B)\\;>\\;\\vartheta_T(A)\\,\\vartheta_T(B).$$\nThe paper proves the case $n=1$ (or $m=1$). It also proposes the stronger sufficient inequality $\\binom{m+n}{n}>\\vartheta_T(A)\\vartheta_T(B)$, which follows from $\\vartheta_T(A\\times_1B)\\ge1$.",
+   "source_tex": "\\label{conj:cov-infinitesimal}\nFor all convex bodies $A\\subset\\R^m,B\\subset\\R^n$ we have\n\\begin{equation}\\label{eq:cov-infinitesimal-binom}\n  \\binom{m+n}{n}\\vartheta_T(A\\times_1B) > \\vartheta_T(A)\\vartheta_T(B).\n\\end{equation}",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2611.15599-04",
+   "label": null,
+   "attribution": null,
+   "statement": "Work in $(\\mathbb{R}^{2n},\\omega_{std})$, $n\\ge 2$ (the case $n=1$ is area-preserving and presumably different). Let $B^{2n}=B^{2n}(1)$ be the closed unit ball (the paper's normalization of radius/capacity is not fixed in the quoted excerpt; $B^{2n}(r)$ denotes the ball scaled by $r$). For a compact set $X\\subset\\mathbb{R}^{2n}$, the symplectic covering number $\\mathrm{cov}_S(X;B^{2n})$ is (presumably) the minimal number $N$ of symplectic embeddings (images under symplectomorphisms of $\\mathbb{R}^{2n}$, or symplectic embeddings of the ball) $\\psi_1(B^{2n}),\\dots,\\psi_N(B^{2n})$ whose union contains $X$. The symplectic covering density is presumably $\\vartheta_S(X;B^{2n})=\\liminf_{k\\to\\infty}\\ \\mathrm{cov}_S(X^{(k)};B^{2n})\\cdot \\mathrm{vol}(B^{2n})/\\mathrm{vol}(X^{(k)})$ or an analogous asymptotic quantity under rescaling $X\\to rX$, $r\\to\\infty$ (the exact definition is in the paper and not in the excerpt; this is an ambiguity). Conjecture: for every compact $X\\subset\\mathbb{R}^{2n}$ with sufficiently nice (e.g. piecewise smooth) boundary, $\\vartheta_S(X;B^{2n})=1$, i.e. symplectic balls can cover X with asymptotically no volume waste.",
+   "source_tex": "For every compact subset $X\\subset\\R^{2n}$ with sufficiently nice\n(e.g.~piecewise smooth) boundary we have $\\vartheta_S(X;B^{2n})=1$.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Metric & Discrete Geometry"
+}

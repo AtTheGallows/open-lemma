@@ -1,0 +1,88 @@
+{
+ "arxiv": "2609.08612",
+ "version": "v2",
+ "title": "Around higher-order Godbersen conjectures",
+ "authors": [
+  "Filip Fryš",
+  "Jan Kotrbatý"
+ ],
+ "date": "2026-09-08",
+ "category": "math.MG",
+ "area": "Geometry & Topology",
+ "abstract": "We consider two higher-order generalizations of the Godbersen conjecture for mixed volumes of convex bodies, which were first proposed by Schneider in 2000. First, we establish the conjectures in several special cases, in particular in low dimensions. Second, we prove that certain consequences of the conjectures hold. More precisely, we define a higher-order version of the unbalanced difference body and prove related weighted inequalities, generalizing previous results of Artstein-Avidan and Putterman. Finally, we introduce higher-order analogs of unbalanced joins of convex bodies considered by Artstein-Avidan, Einhorn, Florentin, and Ostrover, prove the corresponding volume bounds, and propose conjectures that interpolate between the higher-order Godbersen conjectures and a conjecture due to Fáry and Rédei.",
+ "problems": [
+  {
+   "id": "2609.08612-02",
+   "label": "KK1",
+   "attribution": null,
+   "statement": "Let $\\mathcal K(\\mathbb R^n)$ denote the convex bodies (nonempty compact convex sets) in $\\mathbb R^n$, and $|K|$ the $n$-dimensional volume. For $p\\in\\mathbb N$ let $\\Delta_p:\\mathbb R^n\\to\\mathbb R^{pn}=(\\mathbb R^n)^p$, $x\\mapsto(x,\\dots,x)$, be the diagonal embedding, so $\\Delta_pK$ is an $n$-dimensional convex body in $\\mathbb R^{pn}$, and $-\\Delta_pK=\\Delta_p(-K)$. Let $K^p=K\\times\\cdots\\times K\\subset\\mathbb R^{pn}$. Let $V(L_1,\\dots,L_{pn})$ be the mixed volume on $\\mathbb R^{pn}$, normalized so that $V(L[pn])=\\mathrm{vol}_{pn}(L)$; $L[m]$ means $L$ repeated $m$ times.\n\nConjecture. Let $p\\in\\mathbb N$ and $0\\le j\\le n$. For every $K\\in\\mathcal K(\\mathbb R^n)$,\n$$V\\big(-\\Delta_pK[j],\\,K^p[np-j]\\big)\\le \\binom{n}{j}|K|^p .$$\nMoreover, if $p\\ge 2$, $j>0$ and $\\dim K=n$, equality holds if and only if $K$ is a simplex.\n\nRemarks: for $p=1$ this is Godbersen's conjecture $V(-K[j],K[n-j])\\le\\binom nj|K|$, now proved in general (Kotrbatý–Mouamine). The interesting case is $p\\ge2$, $1\\le j\\le n$. Summing over $j$ with binomial weights gives Schneider's inequality $|D_pK|\\le\\binom{np+n}{n}|K|^p$ for the higher-order difference body $D_pK=-\\Delta_pK+K^p$. The paper proves the conjecture in some special cases (e.g., low dimensions), but it remains open in general.",
+   "source_tex": "{K25}}]\\label{KK1}\nLet  $p\\in\\NN$ and $0\\leq j\\leq n$. For any  $K\\in\\mathcal{K}(\\mathbb{R}^n)$ one has\n\\begin{equation}\\label{KOTR}\n    V\\big(-\\Delta_pK[j],K^p[np-j]\\big)\\leq{n\\choose j}|K|^p.\n\\end{equation}\nMoreover, if $p\\geq2$, $j>0$, and $\\dim(K)=n$, equality holds if and only if $K$ is a simplex.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2609.08612-03",
+   "label": "KK2",
+   "attribution": null,
+   "statement": "Let $\\mathcal K(\\mathbb R^n)$ be the set of convex bodies (nonempty compact convex sets) in $\\mathbb R^n$ and $|K|$ the $n$-dimensional volume. For $p\\in\\mathbb N$, identify $\\mathbb R^{pn}=\\mathbb R^n\\times\\cdots\\times\\mathbb R^n$ ($p$ factors), let $\\Delta_p:\\mathbb R^n\\to\\mathbb R^{pn}$, $x\\mapsto(x,\\dots,x)$, be the diagonal embedding and $\\iota_i:\\mathbb R^n\\to\\mathbb R^{pn}$ the inclusion into the $i$-th factor. For convex bodies $L_1,\\dots,L_{pn}\\subset\\mathbb R^{pn}$, $V(L_1,\\dots,L_{pn})$ denotes the mixed volume in $\\mathbb R^{pn}$, normalized so that $V(L,\\dots,L)=\\mathrm{vol}_{pn}(L)$; $L[m]$ means $L$ repeated $m$ times.\n\nConjecture. Let $p\\in\\mathbb N$ and $j_0,\\dots,j_p\\in\\mathbb N_0$ with $j_0+\\cdots+j_p=n$ (so that $(n-j_0)+\\sum_{i=1}^p(n-j_i)=pn$). For every $K\\in\\mathcal K(\\mathbb R^n)$,\n$$V\\big(-\\Delta_pK[n-j_0],\\ \\iota_1K[n-j_1],\\dots,\\iota_pK[n-j_p]\\big)\\le \\frac{(n!)^p}{(np)!}\\binom{n}{j_0,\\dots,j_p}|K|^p .$$\nMoreover, if $p\\ge2$, all $j_0,\\dots,j_p<n$, and $\\dim K=n$, equality holds if and only if $K$ is a simplex.\n\n(Remarks: for $p=1$ this is Godbersen's conjecture, recently proved by Kotrbatý–Mouamine. The case $j_0=n$ is an identity. Proposed by Schneider (2000, p. 537), restated as Conjecture 1.3 in Kotrbatý (2025). Known for anti-blocking bodies and for Janson's case $p=n-1$, $j_0=\\dots=j_{n-1}=1$.)",
+   "source_tex": "{K25}}]\\label{KK2}\nLet $p\\in\\NN$ and $j_0,\\dots,j_p\\in\\NN_0$ such that $j_0+\\cdots+j_p=n$. For any $K\\in\\calK(\\RR^n)$ one has\n\\begin{align}\n\\label{KOTRB}\n    V\\big(-\\Delta_pK[n-j_0],\\iota_1K[n-j_1],\\dots,\\iota_pK[n-j_p]\\big)\\leq\\frac{(n!)^p}{(np)!}{n\\choose j_0, \\dots, j_p}|K|^p.\n    \\end{align}\nMoreover, if $p\\geq2$, $j_0, \\dots, j_p<n$, and $\\dim(K)=n$, equality holds if and only if $K$ is a simplex.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2609.08612-04",
+   "label": "COn",
+   "attribution": null,
+   "statement": "Notation. $\\mathcal K(\\mathbb R^n)$ is the set of convex bodies (nonempty compact convex sets) in $\\mathbb R^n$, and $|\\cdot|$ is Lebesgue volume in the relevant dimension. For $p\\in\\mathbb N$ and $K\\in\\mathcal K(\\mathbb R^n)$, let $K^p=K\\times\\cdots\\times K\\subset\\mathbb R^{np}$ ($p$ factors). Let $\\Delta_pK=\\{(x,\\dots,x)\\in\\mathbb R^{np}: x\\in K\\}$ be the diagonal copy of $K$; it is an $n$-dimensional body in $\\mathbb R^{np}$. (This is the standard reading in Schneider's higher-order setting, where Schneider's higher-order difference body is $\\{(x_1,\\dots,x_p): K\\cap\\bigcap_i(K+x_i)\\neq\\emptyset\\}=\\Delta_pK-K^p$. The excerpt itself does not define $\\Delta_p$.) For $t\\in[0,1]$, define the higher-order unbalanced difference body\n$$D_p^tK=(1-t)K^p-t\\,\\Delta_pK=\\{(1-t)a-tb:\\ a\\in K^p,\\ b\\in\\Delta_pK\\}\\subset\\mathbb R^{np}.$$\nFor $p=1$ this is the Artstein-Avidan–Putterman unbalanced difference body $(1-t)K-tK$. By multilinearity of mixed volumes,\n$$|D_p^tK|=\\sum_{j=0}^n\\binom{np}{j}t^j(1-t)^{np-j}V(-\\Delta_pK[j],K^p[np-j]).$$\n\nConjecture. Let $p\\in\\mathbb N$, let $K\\in\\mathcal K(\\mathbb R^n)$ with $\\dim K=n$, and let $t\\in[0,1]$. Then\n$$\\frac{|D_p^tK|}{|K|^p}\\le\\frac{|D_p^tS_n|}{|S_n|^p},$$\nwhere $S_n$ is any $n$-simplex (the right-hand side is affine invariant). Moreover, if equality holds for some $t\\in(0,1)$, then $K$ is a simplex.\n\nRemarks. The cases $t=0$ and $t=1$ are trivial. The case $t=1/2$ is Schneider's inequality $|\\Delta_pK-K^p|\\le\\binom{np+n}{n}|K|^p$. For $p=1$ the statement is Conjecture 2 of Artstein-Avidan–Putterman. It follows from the higher-order Godbersen conjecture $V(-\\Delta_pK[j],K^p[np-j])\\le\\binom{n}{j}\\binom{np}{j}^{-1}\\cdots$ (Schneider's conjecture KK1 in the paper, with equality for simplices).",
+   "source_tex": "\\label{COn}\n   Let $p\\in\\mathbb{N}$. For any $K\\in\\mathcal{K}(\\mathbb{R}^n)$ with $\\dim(K)=n$ and any $t\\in[0, 1]$, one has\n    \\begin{align}\n    \\label{EQ47ll}\n            \\frac{|D_p^tK|}{|K|^p}\\leq\\frac{|D_p^tS_n|}{|S_n|^p},\n        \\end{align}\n    where $S_n\\in\\calK(\\RR^n)$ is an $n$-simplex. If equality holds for some $t\\in(0, 1)$, then $K$ is a simplex.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2609.08612-05",
+   "label": "QQ",
+   "attribution": null,
+   "statement": "Notation. $\\mathcal K(\\mathbb R^n)$ is the set of convex bodies (nonempty compact convex sets) in $\\mathbb R^n$. For $p\\in\\mathbb N$ and $K\\in\\mathcal K(\\mathbb R^n)$:\n- $K^p = K\\times\\cdots\\times K\\subset(\\mathbb R^n)^p=\\mathbb R^{np}$ ($p$ factors);\n- $\\Delta_p K=\\{(x,x,\\dots,x)\\in\\mathbb R^{np}: x\\in K\\}$ is the diagonal embedding of $K$. This reading is inferred from the context: for $p=1$ the statement has to reduce to Artstein-Avidan–Einhorn–Florentin–Ostrover, and Theorem 1.x gives the bound $(1-t)^{n(p-1)}|K|^p$. The excerpt does not define $\\Delta_p$ explicitly.\n- $A\\vee B=\\operatorname{conv}(A\\cup B)$, and $|\\cdot|$ is Lebesgue volume in $\\mathbb R^{np}$ (so $|K^p|=|K|^p$).\n\nConjecture. Let $p\\in\\mathbb N$. For every $K\\in\\mathcal K(\\mathbb R^n)$ with $\\dim K=n$ and every $t\\in[0,1]$ there is a point $x\\in K$ such that\n$$\\frac{\\left|-t\\Delta_p(K-x)\\vee(1-t)(K-x)^p\\right|}{|K|^p}\\le\\frac{\\left|-t\\Delta_pS_n\\vee(1-t)S_n^p\\right|}{|S_n|^p},$$\nwhere $S_n$ is an $n$-simplex whose centroid is at the origin. For $p=1$ this is Conjecture 1.2 of Artstein-Avidan, Einhorn, Florentin and Ostrover, which interpolates between the Godbersen conjecture and the Fáry–Rédei conjecture.",
+   "source_tex": "\\label{QQ}\n    Let $p\\in\\mathbb{N}.$ For any $K\\in\\mathcal{K}(\\mathbb{R}^n)$ with $\\dim(K)=n$, and every $t\\in[0, 1]$, there exists $x\\in K$ such that\n    $$\n    \\frac{\\left|-t\\Delta_p(K-x)\\vee (1-t)(K-x)^p \\right|}{|K|^p}\\leq\\frac{\\left|-t\\Delta_pS_n\\vee (1-t)(S_n)^p \\right|}{|S_n|^p},\n    $$\n    where $S_n\\in\\calK(\\RR^n)$ is a centered $n$-simplex.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2609.08612-06",
+   "label": "COn2",
+   "attribution": null,
+   "statement": "Let $\\mathcal K(\\mathbb R^n)$ be the set of convex bodies (nonempty compact convex sets) in $\\mathbb R^n$, and let $|\\cdot|$ denote Lebesgue volume in the appropriate dimension. Fix $p\\in\\mathbb N$. Identify $\\mathbb R^{np}=(\\mathbb R^n)^p$. For $K\\in\\mathcal K(\\mathbb R^n)$ set\n$$\\Delta_pK=\\{(x,\\dots,x): x\\in K\\}\\subset\\mathbb R^{np},\\qquad \\iota_lK=\\{(0,\\dots,0,\\underbrace{x}_{l\\text{-th slot}},0,\\dots,0): x\\in K\\},\\ l=1,\\dots,p.$$\nLet $\\Theta_p=\\{\\mathbf t=(t_0,\\dots,t_p)\\in[0,1]^{p+1}: t_0+\\dots+t_p=1\\}$ (assumed reading: the standard $p$-simplex of weights; the excerpt does not restate the definition), with relative interior $\\operatorname{relint}(\\Theta_p)$ (all $t_i>0$). Define the higher-order unbalanced difference body\n$$D_p^{\\mathbf t}K:=-t_0\\,\\Delta_pK+\\sum_{l=1}^p t_l\\,\\iota_lK\\subset\\mathbb R^{np}$$\n(Minkowski sum).\n\nConjecture. For every $K\\in\\mathcal K(\\mathbb R^n)$ with $\\dim K=n$ and every $\\mathbf t\\in\\Theta_p$,\n$$\\frac{|D_p^{\\mathbf t}K|}{|K|^p}\\le\\frac{|D_p^{\\mathbf t}S_n|}{|S_n|^p},$$\nwhere $S_n$ is any $n$-simplex. Moreover, if equality holds for some $\\mathbf t\\in\\operatorname{relint}(\\Theta_p)$, then $K$ is a simplex.\n\nEquivalently, with $W_{p,K}(\\mathbf j)$ the mixed volumes in the expansion $|D_p^{\\mathbf t}K|=\\sum_{\\mathbf j\\in\\mathcal J^n_p}\\binom{np}{n-\\mathbf j}\\mathbf t^{n-\\mathbf j}W_{p,K}(\\mathbf j)$, the claim is $\\sum_{\\mathbf j}\\binom{np}{n-\\mathbf j}\\mathbf t^{n-\\mathbf j}W_{p,K}(\\mathbf j)\\le\\sum_{\\mathbf j}\\binom{n}{j_0}\\cdots\\binom{n}{j_p}\\mathbf t^{n-\\mathbf j}|K|^p$; for the simplex $|D_p^{\\mathbf t}S_n|=\\sum_{\\mathbf j}\\binom n{j_0}\\cdots\\binom n{j_p}\\mathbf t^{n-\\mathbf j}|S_n|^p$. For $p=1$ this is the Artstein-Avidan–Putterman conjecture $|t_1K-t_0K|\\le|t_1S_n-t_0S_n|\\,|K|/|S_n|$. (The index set $\\mathcal J^n_p$ and $W_{p,K}$ are defined earlier in the paper and not reproduced here; the geometric formulation above suffices.)",
+   "source_tex": "\\label{COn2}\n   Let $p\\in\\mathbb{N}$. For any $K\\in\\mathcal{K}(\\mathbb{R}^n)$ with $\\dim(K)=n$ and any $\\bt\\in\\Theta_p$, one has\n     \\begin{equation}\\label{UUU}\n        \\frac{|D_p^{\\bt}K|}{|K|^p}\\leq \\frac{|D_p^{\\bt}S_n|}{|S_n|^p}\n    \\end{equation}\n     where $S_n\\in\\calK(\\RR^n)$ is an $n$-simplex. If equality holds for some $t\\in\\relint(\\Theta_p)$, then $K$ is a simplex.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2609.08612-07",
+   "label": "QQQ",
+   "attribution": null,
+   "statement": "Notation (reconstructed from the paper's context; the excerpt does not define \\Theta_p, \\Delta_p, \\iota_l or R_{p,t,K} explicitly, so these are the most likely readings and should be checked against the source). \\mathcal K(\\mathbb R^n) is the set of convex bodies (nonempty compact convex sets) in \\mathbb R^n, and |\\cdot| is Lebesgue volume in the relevant dimension. Fix p\\in\\mathbb N.\n- \\Theta_p=\\{t=(t_0,\\dots,t_p)\\in\\mathbb R^{p+1}_{\\ge 0}:\\sum_l t_l=1\\} is the standard p-simplex of weights. A bare ``\\Theta_p'' includes boundary points; \\mathrm{relint}(\\Theta_p) is used separately in the paper.\n- \\Delta_p:\\mathbb R^n\\to(\\mathbb R^n)^p, \\Delta_p(x)=(x,\\dots,x), is the diagonal embedding.\n- \\iota_l:\\mathbb R^n\\to(\\mathbb R^n)^p, for l=1,\\dots,p, places x in the l-th factor and 0 in the other factors.\n- R_{p,t,K}=\\mathrm{conv}\\big(-t_0\\Delta_pK\\,\\cup\\,\\bigcup_{l=1}^p t_l\\iota_lK\\big)\\subset\\mathbb R^{np}. This agrees with the paper's computation R_{p,t,S_n}=\\mathrm{conv}\\{-t_0\\Delta_p(v_i),\\,t_l\\iota_l(v_i)\\}. For p=1 it is the unbalanced join \\mathrm{conv}(-t_0K\\cup t_1K) of Artstein-Avidan–Einhorn–Florentin–Ostrover.\n\nConjecture. Let p\\in\\mathbb N, let K\\in\\mathcal K(\\mathbb R^n) with \\dim K=n, and let t\\in\\Theta_p. Then there exists x\\in K such that\n\\[ \\frac{|R_{p,t,K-x}|}{|K|^p}\\le\\frac{|R_{p,t,S_n}|}{|S_n|^p}, \\]\nwhere S_n is an n-simplex centered at its centroid.\n\nFor p=1 this includes Conjecture 1.2 of Artstein-Avidan et al. (2015), a Fáry–Rédei-type conjecture saying the simplex is extremal for the volume of \\mathrm{conv}(K\\cup -K) after an optimal translation.",
+   "source_tex": "\\label{QQQ}\n    Let $p\\in\\mathbb{N}$. For any $K\\in\\mathcal{K}(\\mathbb{R}^n)$ with $\\dim(K)=n$, and any $\\bm{t}\\in\\Theta_p$, there exists $x\\in K$ such that\n    $$\\frac{|R_{p,\\bm{t}, K-x}|}{|K|^p}\\leq\\frac{|R_{p,\\bm{t}, S_n}|}{|S_n|^p},$$\n    where $S_n\\in\\mathcal{K}(\\mathbb{R}^n)$ is a centered $n$-simplex.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Metric & Discrete Geometry"
+}

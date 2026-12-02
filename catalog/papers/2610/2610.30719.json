@@ -1,0 +1,29 @@
+{
+ "arxiv": "2610.30719",
+ "version": "v1",
+ "title": "Weighted odd-cycle transversals and fractional colorings of planar graphs",
+ "authors": [
+  "Xiaolan Hu",
+  "Jiaao Li",
+  "Zhouningxin Wang"
+ ],
+ "date": "2026-10-22",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "We bound fractional chromatic numbers by establishing a connection with low-weight odd-cycle transversals. Let $\\ell\\geq 3$ be an integer and let $G$ be a graph of odd girth at least $\\ell$ whose odd-cycle covering polyhedron is integral. For every nonnegative weight vector $w=(w_v)_{v\\in V(G)}\\in \\mathbb{R}_{\\geq 0}^{V(G)}$, we obtain a set $Z\\subseteq V(G)$ such that $G-Z$ is bipartite and $w(Z)\\leq\\frac{mad(G)}{2\\ell}w(V(G))$. Here, $w(S)=\\sum_{v\\in S}w_v$ for any $S\\subseteq V(G)$, and $mad(G)$ denotes the maximum average degree of $G$. Consequently, if $mad(G)<2\\ell$, then $G$ has fractional chromatic number at most $\\frac{4\\ell}{2\\ell-mad(G)}$. As applications, we prove that, for every positive integer $k$, every $n$-vertex planar graph of girth at least $2k+3$ has fractional chromatic number at most $\\frac{2k+1}{k}(1-\\frac{1}{kn+1})$, establishing the girth version of Naserasr's fractional coloring conjecture with a strict inequality. For $k=1$, we furthermore prove that the upper bound $\\frac{3n}{n+1}$ holds for every $n$-vertex triangle-free planar graph and this is attained for infinitely many values of $n$.",
+ "problems": [
+  {
+   "id": "2610.30719-01",
+   "label": "conj:Naserasr-fractional",
+   "attribution": null,
+   "statement": "All graphs are finite and simple. The odd girth of a graph is the length of a shortest odd cycle (infinite if the graph is bipartite). For integers $a\\ge b\\ge1$, an $(a\\colon b)$-coloring of $G$ is a map $\\varphi:V(G)\\to\\binom{[a]}{b}$ such that $\\varphi(u)\\cap\\varphi(v)=\\emptyset$ whenever $uv\\in E(G)$. The fractional chromatic number is $\\chi_f(G)=\\inf\\{a/b : G \\text{ admits an } (a\\colon b)\\text{-coloring}\\}$ (equivalently, the LP optimum of fractionally covering $V(G)$ by independent sets).\n\nConjecture (Naserasr). For every integer $k\\ge1$, every planar graph $G$ with odd girth at least $2k+3$ satisfies $\\chi_f(G)\\le \\frac{2k+1}{k}$.\n\nRemarks: the hypothesis cannot be weakened to odd girth $\\ge 2k+1$. A stronger form (Naserasr, Conj. 3.3) asks for a $(2k+1\\colon k)$-coloring. Known cases: $k=1$ (Grötzsch), $k=2$ (Dvořák–Škrekovski–Valla: odd girth $\\ge9$ gives a $(5\\colon2)$-coloring). The present paper proves the version with girth (not odd girth) $\\ge 2k+3$, with strict inequality $\\chi_f(G)\\le\\frac{2k+1}{k}(1-\\frac{1}{kn+1})$. So the odd-girth statement remains open for $k\\ge3$.",
+   "source_tex": "{\\em \\cite{Naserasr}}\n\\label{conj:Naserasr-fractional}\nFor every integer $k\\ge1$, every planar graph $G$ of odd girth at least $2k+3$ satisfies $\\chi_f(G)\\leq \\frac{2k+1}{k}$.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Graph Colouring"
+}

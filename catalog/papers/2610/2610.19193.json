@@ -1,0 +1,40 @@
+{
+ "arxiv": "2610.19193",
+ "version": "v1",
+ "title": "A Bounded-Defect Construction for the Mondrian Art Problem",
+ "authors": [
+  "Cooper O'Kuhn",
+  "Freeman Slaughter"
+ ],
+ "date": "2026-10-13",
+ "category": "math.NT",
+ "area": "Number Theory",
+ "abstract": "We construct an infinite family of solutions to the Mondrian art problem with absolute defect bounded above by $280$, of side lengths $n_0 = 315$, $n_1 = 106785$, and $n_{j+2} = 340n_{j+1} - n_j$, where $n_j$ is congruent to $315 \\pmod{630}$. This absolute bound shows that the minimum defect does not necessarily increase with $n$, providing a counterexample to a conjecture which has been open since the problem's original proposal. Our design is derived from a well-known seven-rectangle dissection over the real quadratic field $\\mathbb{Q}(\\sqrt{19})$, with non-integer side lengths; we tailor the side lengths to be integers via an infinite Pell family. Using the same method, we devise a second family with defect $560$ that contains infinitely many side lengths which are divisible by any given positive integer, implying that for any $k$ there are infinitely many side lengths $n \\equiv 0 \\pmod{k}$ with defect bounded above by $560$. This constant bound offers a dramatic improvement on the previous quadratic bounds.",
+ "problems": [
+  {
+   "id": "2610.19193-01",
+   "label": null,
+   "attribution": null,
+   "statement": "**Setting (Mondrian art problem).** For an integer $n\\ge 3$, a *Mondrian partition* of the $n\\times n$ square $[0,n]^2$ is a dissection into finitely many ($\\ge 2$) axis-parallel rectangles with integer side lengths (vertices on $\\mathbb Z^2$) that are pairwise noncongruent (no two have the same unordered pair of side lengths $\\{a,b\\}$). Its *defect* is $\\max_i \\operatorname{area}(R_i)-\\min_i \\operatorname{area}(R_i)$. Let $M(n)$ be the minimum defect over all Mondrian partitions of the $n\\times n$ square.\n\n**Conjecture (O'Kuhn–Slaughter 2026).** Restrict to Mondrian partitions with exactly seven rectangles, and let $M_7(n)$ be the minimum defect over all Mondrian partitions of $[0,n]^2$ into exactly seven pairwise noncongruent integer-sided rectangles ($M_7(n)=\\infty$ if none exists). Then\n$$\\liminf_{n\\to\\infty} M_7(n)=280.$$\nEquivalently: (i) $M_7(n)\\le 280$ for infinitely many $n$, which the paper proves (family $n_0=315$, $n_1=106785$, $n_{j+2}=340n_{j+1}-n_j$, derived from a seven-rectangle equal-area dissection over $\\mathbb Q(\\sqrt{19})$); and (ii) the open part: $M_7(n)\\ge 280$ for all sufficiently large $n$.\n\n**Ambiguity.** The source writes \"$M(n)$\" but prefaces it with \"For partitions with seven pairwise noncongruent integer-sided rectangles\". The reading $M_7$ above is the one consistent with the surrounding text, which speaks of \"dissections of the same type\". It is unclear whether \"same type\" means exactly seven rectangles of any combinatorial layout, or only the specific seven-rectangle layout used in the paper. For that specific layout, the paper's Proposition already proves the bound 280 within its parameterized family. Read literally as the unrestricted $M(n)$, the statement would be a much stronger claim (no partition with any number of rectangles achieves defect $<280$ for infinitely many $n$).",
+   "source_tex": "For partitions with seven pairwise noncongruent integer-sided rectangles, we conjecture that the above defect bound is optimal, in the sense that\n\n    \\[\\liminf\\limits_{n\\to\\infty} M(n) = 280.\\]",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2610.19193-02",
+   "label": null,
+   "attribution": null,
+   "statement": "**Definitions.** Let $m,n\\ge 1$ be integers. A *Mondrian partition* of the rectangle $[0,m]\\times[0,n]$ is a partition into at least two axis-parallel rectangles with integer side lengths (integer vertex coordinates) that are pairwise noncongruent. An $a\\times b$ rectangle and a $b\\times a$ rectangle count as congruent. The *defect* of a partition is (largest rectangle area) minus (smallest rectangle area). $M(m,n)$ is the minimum defect over all Mondrian partitions of $[0,m]\\times[0,n]$, and $M(n)=M(n,n)$ is the square case. The source paper constructs infinitely many $n$ with $M(n)\\le 280$.\n\n**Conjecture (O'Kuhn–Slaughter).** There is a constant $c\\in\\mathbb N$ with $c<280$ such that\n$$\\liminf_{m,n\\to\\infty} M(m,n)\\le c.$$\nIn words, the rectangular Mondrian problem reaches a strictly smaller asymptotic bound on the absolute defect than the square construction gives.\n\n**Ambiguity.** The paper does not define $\\liminf_{m,n\\to\\infty}$ for two indices. The natural reading is: for every $N$ there are $m,n\\ge N$ with $M(m,n)\\le c$, i.e. infinitely many pairs with both sides unbounded and defect at most $c$. The paper also does not say whether the number of rectangles is limited (for example to seven, as in the square conjecture stated just before it). The unrestricted reading is assumed here. The conjecture states only an upper bound, so an explicit infinite family with constant defect below $280$ proves it.",
+   "source_tex": "We conjecture that the rectangular analogue of the Mondrian art problem correspondingly attains a defect bound of the form\n    \\[\\liminf\\limits_{m,n\\to\\infty} M(m,n) \\leq c,\\]\n    where $c \\in \\N$ does not depend on $m$ or $n$, but satisfies $c < 280$.\n    Namely, that the rectangular Mondrian problem achieves a lower absolute bound on the defect than the square version.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Diophantine Problems"
+}

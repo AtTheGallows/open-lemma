@@ -1,0 +1,27 @@
+{
+ "arxiv": "2607.05592",
+ "version": "v1",
+ "title": "Polarised noncrossing partititions and the coherent self-dual $ω$-equivalence",
+ "authors": [
+  "Amar Hadzihasanovic"
+ ],
+ "date": "2026-07-06",
+ "category": "math.CT",
+ "area": "Algebra",
+ "abstract": "We construct an acyclic augmented chain complex of abelian groups whose entry in degree $n > 0$ is free on the set of noncrossing partitions of degree $n-1$ equipped with a $\\{0, 1\\}$-labelling of their gaps. The definition of the differential in this complex is related, via a restricted Leibniz rule, to the gap-insertion operad of Ebrahimi-Fard, Foissy, Kock, and Patras. We conjecture that this augmented chain complex is the linearisation of a polygraph presenting a self-dual model of the coherent walking $ω$-equivalence constructed by the author, Loubaton, Ozornova, and Rovelli, and provide evidence for this conjecture.",
+ "problems": [
+  {
+   "id": "2607.05592-01",
+   "label": "conj:main_conjecture",
+   "attribution": null,
+   "statement": "Setting. $\\omega\\mathrm{Cat}$ is the category of strict $\\omega$-categories with the folk model structure (Lafont–Métayer–Worytkiewicz); cofibrant objects are polygraphs, i.e. strict $\\omega$-categories $X$ such that for each $n$ there is a set $\\mathscr{X}_n\\subseteq X_n$ of generating $n$-cells with $\\sigma_{\\le n}X$ obtained from $\\sigma_{\\le n-1}X$ as the pushout of $\\coprod_{x\\in\\mathscr X_n}\\partial O^n\\hookrightarrow\\coprod_{x\\in\\mathscr X_n} O^n$. The linearisation $\\lambda X_\\bullet$ is the augmented chain complex with $\\lambda X_n=\\mathbb Z(\\sigma_{\\le n}X)/\\langle t\\#_k u - t - u : k<n\\rangle$, differential $x\\mapsto \\partial^+_{n-1}x-\\partial^-_{n-1}x$, augmentation $x\\mapsto 1$ on 0-cells; for a polygraph $\\lambda X_n$ is free on $\\mathscr X_n$.\n\nData from the paper (NOT defined in the excerpt): $\\mathrm{NCP}_{\\mathbb F_2}(n)$ is the set of noncrossing partitions of degree $n$ with a $\\{0,1\\}$-labelling of their gaps (\"polarised noncrossing partitions\"); $E_\\bullet$ is the acyclic augmented chain complex constructed in the paper with $E_{n+1}$ free on $\\mathrm{NCP}_{\\mathbb F_2}(n)$ (and presumably $E_0=\\mathbb Z\\{s,t\\}$), whose differential is defined through a restricted Leibniz rule related to the gap-insertion operad of Ebrahimi-Fard–Foissy–Kock–Patras; $E^{(k)}_\\bullet$ and $\\mathrm{NCP}^{(k)}_{\\mathbb F_2}(n)$ are filtration pieces defined in the paper (presumably via a level function); $\\tau:E_\\bullet\\to E_\\bullet$ is an involution of $E_\\bullet$ defined in the paper. Conventions: $E^{(\\omega)}=E$, $\\mathrm{NCP}^{(\\omega)}_{\\mathbb F_2}(n)=\\mathrm{NCP}_{\\mathbb F_2}(n)$, $\\tau_{\\le\\omega}=\\mathrm{id}$.\n\nConjecture. There is a polygraph $\\omega E$ with a chain of cofibrations $0E\\hookrightarrow 1E\\hookrightarrow\\cdots\\hookrightarrow kE\\hookrightarrow\\cdots$ with colimit $\\omega E$ such that for all $k\\in\\mathbb N\\cup\\{\\omega\\}$: (1) $kE$ has exactly two 0-cells $s,t$; (2) for all $n\\in\\mathbb N$ the generating $(n+1)$-cells of $kE$ are in bijection with $\\mathrm{NCP}^{(k)}_{\\mathbb F_2}(n)$; (3) $\\lambda(kE)_\\bullet\\cong E^{(k)}_\\bullet$; (4) $\\tau_{\\le k}(kE)$ is contractible in the folk model structure on $k\\mathrm{Cat}$. Moreover there is an involutive automorphism $\\sigma$ of $\\omega E$ swapping $s,t$, restricting to an automorphism of each $kE$ ($k>0$), with $\\lambda(\\sigma)=\\tau$.\n\nNote: the statement is not self-contained from the excerpt: the precise differential of $E_\\bullet$, the filtration $E^{(k)}$ and the involution $\\tau$ must be taken from the paper.",
+   "source_tex": "\\label{conj:main_conjecture}\n\tThere exists a polygraph $\\omega E$, together with a filtration of cofibrations\n\\[\\begin{tikzcd}\n\t{0 E} & {1 E} & \\ldots & {k E} & \\ldots\n\t\\arrow[hook, from=1-1, to=1-2]\n\t\\arrow[hook, from=1-2, to=1-3]\n\t\\arrow[hook, from=1-3, to=1-4]\n\t\\arrow[hook, from=1-4, to=1-5]\n\\end{tikzcd}\n\\]\nwhose colimit is $\\omega E$, satisfying the following properties: for all $k \\in \\NN \\cup \\set{\\omega}$,\n\\begin{enumerate}\n\t\t\\item $k E$ has exactly two 0-cells $s, t$,\n\t\t\\item for all $n \\in \\NN$, the set of generating $(n+1)$\\nbd cells of $k E$ is in bijection with $\\filtr{k}{\\PNCP}(n)$,\n\t\t\\item $\\linea{(k E)}_\\bullet$ is isomorphic to $\\filtr{k}{E}_\\bullet$,\n\t\t\\item $\\trunc{k}{(k E)}$ is contractible in the folk model structure on $k \\Cat$.\n\t\\end{enumerate}\n\tMoreover, there exists an involutive automorphism $\\sigma\\colon \\omega E \\to \\omega E$ which swaps $s$ and $t$, and restricts to an automorphism of $k E$ for each $k > 0$, such that $\\linea{(\\sigma)} = \\tau\\colon E_\\bullet \\to E_\\bullet$.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Category Theory"
+}

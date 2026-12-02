@@ -1,0 +1,40 @@
+{
+ "arxiv": "2610.13168",
+ "version": "v1",
+ "title": "Real Fiducial Vectors Only Exist in Dimensions $d\\equiv 3 \\pmod{4}$",
+ "authors": [
+  "Igor Van Loo",
+  "Frédérique Oggier"
+ ],
+ "date": "2026-10-09",
+ "category": "math.NT",
+ "area": "Number Theory",
+ "abstract": "We investigate restrictions on the dimensions and coordinate fields of real Weyl-Heisenberg fiducial vectors. Our main result is that such vectors can exist only in dimensions $d\\equiv 3\\pmod{4}$. This result is motivated by evidence showing that real Weyl-Heisenberg fiducial vectors can exist only in dimensions $d = 4m^2 + 3, m \\in \\mathbb{Z}_{\\geq 0}$. We further restrict the possible dimensions when the coordinate field is a totally real number field, an even or odd degree extension of $\\mathbb{Q}$, a real quadratic field, or a maximal real subfield of a cyclotomic field. Lastly, we establish non-existence over odd-degree number fields under either positivity of all non-trivial cyclic-shift overlaps or a conjectural containment of a distinguished quadratic field in the SIC field.",
+ "problems": [
+  {
+   "id": "2610.13168-01",
+   "label": "conj:ray_class_field_conj",
+   "attribution": null,
+   "statement": "Let $d>3$ be an integer, let $\\omega_d=e^{2\\pi i/d}$, and let $X,Z\\in M_d(\\mathbb{C})$ be the shift and clock matrices: $X e_j=e_{j+1}$, $Z e_j=\\omega_d^{\\,j} e_j$ (indices mod $d$). A Weyl–Heisenberg fiducial vector is a unit vector $v\\in\\mathbb{C}^d$ such that $|\\langle X^aZ^b v, v\\rangle|^2 = 1/(d+1)$ for all $(a,b)\\in\\mathbb{Z}_d^2\\setminus\\{(0,0)\\}$. The $d^2$ projectors $X^aZ^b vv^\\dagger (X^aZ^b)^\\dagger$ form a (Weyl–Heisenberg covariant) SIC-POVM. Let $\\Pi=vv^\\dagger$ be the fiducial projector, and define its SIC field $E_{\\Pi}=\\mathbb{Q}(\\omega_{2d},\\Pi_{jl}:0\\le j,l<d)$. Let $\\mathbb{K}_d=\\mathbb{Q}(\\sqrt{(d+1)(d-3)})$, a real quadratic field.\n\nConjecture (Ray Class Field Conjecture, Appleby–Flammia–McConnell–Yard): (i) for every Weyl–Heisenberg fiducial projector $\\Pi$ in dimension $d$, $E_\\Pi$ is an abelian extension of $\\mathbb{K}_d$; (ii) there is at least one Weyl–Heisenberg SIC-POVM in dimension $d$ whose SIC field equals $\\mathfrak{R}$, the ray class field of $\\mathbb{K}_d$; (iii) every other SIC field in dimension $d$ is a finite Galois extension of $\\mathbb{Q}$ containing $\\mathfrak{R}$.\n\nAmbiguity: the source text does not specify the modulus of the ray class field. In the original literature (Appleby–Flammia–McConnell–Yard 2016/2017; Appleby et al. 2025) $\\mathfrak{R}$ is the ray class field of $\\mathbb{K}_d$ with modulus $d'\\infty_1\\infty_2$, where $d'=d$ if $d$ is odd and $d'=2d$ if $d$ is even, with ramification allowed at both infinite places. This reading is assumed here but is not stated in the paper's excerpt. The conjecture implicitly includes the existence of Weyl–Heisenberg SICs in every dimension $d$ (Zauner's conjecture).",
+   "source_tex": "\\label{conj:ray_class_field_conj}\n    Let $d > 3$, and let\n    \\begin{equation}\n        \\K_d = \\Q(\\sqrt{(d + 1)(d - 3)}).\n    \\end{equation}\n    Then $E_{\\Pi(\\bold{v})}$ is an Abelian extension of $\\K_d$. Furthermore, there is at least one SIC-POVM whose corresponding SIC field is equal to $\\mathfrak{R}$, the ray class field of $\\K_d$. Moreover, every other SIC field in dimension $d$ is a finite Galois extension of $\\Q$ containing $\\mathfrak{R}$.",
+   "self_contained": false,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2610.13168-02",
+   "label": "conj:real_fid_vec_in_4m2+3",
+   "attribution": null,
+   "statement": "Let $d\\ge 2$, $\\omega=e^{2\\pi i/d}$, and let $X,Z$ be the $d\\times d$ shift and clock matrices on $\\mathbb{C}^d$ (indices mod $d$): $X e_j=e_{j+1}$, $Z e_j=\\omega^j e_j$. For $(a,b)\\in\\mathbb{Z}_d^2$ set $D_{a,b}=(-e^{\\pi i/d})^{ab}X^aZ^b$ (the Weyl–Heisenberg displacement operators; the phase is irrelevant to what follows). A unit vector $v\\in\\mathbb{C}^d$ is a Weyl–Heisenberg (WH) fiducial vector (it generates a WH-covariant SIC-POVM) if\n$$|\\langle v, D_{a,b} v\\rangle|^2=\\frac{1}{d+1}\\quad\\text{for all }(a,b)\\neq(0,0)\\text{ in }\\mathbb{Z}_d^2.$$\nA real fiducial vector is a WH fiducial vector with $v\\in\\mathbb{R}^d$ (real coordinates in the standard basis in which $X,Z$ are as above).\n\nConjecture (Scott; restated by Van Loo–Oggier): if a real WH fiducial vector exists in $\\mathbb{R}^d$, then $d=4m^2+3$ for some integer $m\\ge 0$ (i.e. $d\\in\\{3,7,19,39,67,\\dots\\}$).\n\nKnown context: the paper proves that $d\\equiv 3\\pmod 4$ is necessary, and $d=4m^2-1$ if the coordinate field is totally real; real fiducials are known (exactly or numerically) for $d=3,7,19,39,\\dots$. Note: the trivial case $d=1$ (no condition) is implicitly excluded. The conjecture is a pure non-existence statement for every $d\\equiv 3\\pmod 4$ not of the form $4m^2+3$ (e.g. $d=11,15,23,27,31,35,43,\\dots$).",
+   "source_tex": "\\label{conj:real_fid_vec_in_4m2+3}\n    Real fiducial vectors only exist in dimensions $d = 4m^2 + 3, m \\in \\Z_{\\geq 0}$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Algebraic Number Theory"
+}

@@ -1,0 +1,27 @@
+{
+ "arxiv": "2611.01273",
+ "version": "v1",
+ "title": "Artinian reduction applied to the Largest Intersection Problem",
+ "authors": [
+  "Yuxin Lin"
+ ],
+ "date": "2026-10-31",
+ "category": "math.AG",
+ "area": "Algebraic Geometry",
+ "abstract": "Suppose we have $r$ hypersurfaces in $\\mathbb{P}^m$ of degree $d$, whose defining polynomials are linearly independent and whose intersection is zero-dimensional. What is the maximum number of points in their intersection? This problem is motivated by computing the generalized Hamming weights of projective Reed-Muller codes, and a conjectured formula for this maximum was given in [21]. We prove the conjectured formula for arbitrary $m$ when $\\binom{m+d}{d}-\\binom{d+2}{2}<r\\leq\\binom{m+d}{d}$. We use the notion of Artinian reduction to reformulate the problem in terms of graded Artinian algebras and then apply combinatorial tools to bound their Hilbert functions.",
+ "problems": [
+  {
+   "id": "2611.01273-01",
+   "label": "Conjecture urdm",
+   "attribution": null,
+   "statement": "Let $\\kappa$ be an algebraically closed field (any characteristic), $S=\\kappa[x_0,\\dots,x_m]$ and $S_d$ its degree-$d$ homogeneous component. For $W\\subseteq S_d$ let $V(W)\\subseteq\\mathbb{P}^m$ be the common zero set. For integers $m,d\\ge 1$ and $m\\le r\\le\\binom{m+d}{d}$ define\n$$u_r(d,m)=\\max\\{|V(W)| : W\\subseteq S_d \\text{ a } \\kappa\\text{-linear subspace},\\ \\dim W=r,\\ \\dim V(W)=0\\}.$$\n(So the $r$ forms are linearly independent and their common zero set is finite. The source does not say explicitly whether the maximum may depend on $\\kappa$; the conjecture is stated for every algebraically closed field.)\nLet\n$$\\Omega'(d,m)=\\{(\\alpha_1,\\dots,\\alpha_{m+1})\\in\\mathbb{N}_0^{m+1} : \\textstyle\\sum_i\\alpha_i=d,\\ d\\notin\\{\\alpha_2,\\dots,\\alpha_m\\}\\},$$\nso $|\\Omega'(d,m)|=\\binom{m+d}{d}-(m-1)$. Order $\\Omega'(d,m)$ lexicographically and let $\\omega'_s(d,m)$ be its $s$-th largest element (so $\\omega'_1=(d,0,\\dots,0)$). If $\\omega'_s(d,m)=(\\alpha_1,\\dots,\\alpha_{m+1})$, set\n$$H'_s(d,m)=\\alpha_1 d^{m-1}+\\alpha_2 d^{m-2}+\\dots+\\alpha_{m-1}d+\\alpha_m.$$\n**Conjecture** (Lin et al., Conjecture 1.6): for all $d,m\\ge1$ and $m\\le r\\le\\binom{m+d}{d}$,\n$$u_r(d,m)=H'_{r-(m-1)}(d,m).$$\nKnown: the inequality $\\ge$ holds in general. Equality is known when $d=1$; when $m\\le2$; when $r=m$; when $\\binom{m+d}{d}-d\\le r$; and, by the present paper, when $r>\\binom{m+d}{d}-\\binom{d+2}{2}$. The remaining open cases are $m\\ge3$, $d\\ge2$, $m<r\\le\\binom{m+d}{d}-\\binom{d+2}{2}$. The smallest is $(m,d,r)=(3,2,4)$, where the prediction is $u_4(2,3)=6$.",
+   "source_tex": "{\\cite[Conjecture 1.6]{lin2026largest}}\\label{Conjecture urdm}\nGiven $d,m\\geq 1$ and $m\\leq r\\leq \\binom{d+m}{m}$, we have\n\\[\nu_r(d,m)=H_{r-(m-1)}'(d,m).\n\\]",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "General Algebraic Geometry"
+}

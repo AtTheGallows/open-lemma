@@ -1,0 +1,28 @@
+{
+ "arxiv": "2604.27107",
+ "version": "v1",
+ "title": "Stretched Schubert coefficients are eventually quasi-polynomial",
+ "authors": [
+  "Igor Pak",
+  "Zachary Slonim"
+ ],
+ "date": "2026-04-29",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "For a permutation $u\\in S_n$, let $N\\ast u\\in S_{Nn}$ be the permutation with scaled Lehmer code. For given $u,v,w\\in S_n$ and integer $N$, the stretched Schubert coefficients are defined as $f_{u,v,w}(N):=c_{N*u,N*v}^{N*w}$. Our main result is that the function $f_{u,v,w}(N)$ is eventually quasi-polynomial. This proves Kirillov's conjecture (2004), that the generating function for the sequence $\\{f_{u,v,w}(N)\\}$ is rational. For the proof, we use combinatorics of pipe dreams to show that Schubert coefficients are given as an alternating sum of the numbers of integer points in certain polytopes. These polytopes behave nicely under stretching, and we use Ehrhart theory to obtain the result. As a consequence of the proof, we also present new counterexamples to the saturation conjecture for Schubert coefficients, and give computational applications.",
+ "problems": [
+  {
+   "id": "2604.27107-01",
+   "label": "conj:evpoly",
+   "attribution": null,
+   "statement": "For a permutation $u\\in S_n$ let $\\mathrm{code}(u)=(c_1,\\dots,c_n)$ be its Lehmer code, $c_i=\\#\\{j>i: u(j)<u(i)\\}$. For an integer $N\\ge 1$, define $N*u\\in S_{Nn}$ (viewed in $S_\\infty$) as the unique permutation whose Lehmer code is $N\\cdot\\mathrm{code}(u)=(Nc_1,\\dots,Nc_n,0,0,\\dots)$. Let $\\mathfrak S_w(x)$ be the Schubert polynomial of $w\\in S_\\infty$, and define the Schubert structure constants $c_{u,v}^{w}\\in\\mathbb Z_{\\ge0}$ by $\\mathfrak S_u\\,\\mathfrak S_v=\\sum_{w\\in S_\\infty} c_{u,v}^{w}\\,\\mathfrak S_w$. For $u,v,w\\in S_n$ define the stretched Schubert coefficients $f_{u,v,w}(N):=c_{N*u,\\,N*v}^{\\,N*w}$. Pak–Slonim proved that $f_{u,v,w}(N)$ is eventually a quasi-polynomial in $N$ (equivalently, $P_{u,v,w}(t)=\\sum_{N\\ge1} f_{u,v,w}(N)t^N$ is rational with poles only at roots of unity).\n\nConjecture (Kirillov 2004, Conj. 6.28; Pak–Slonim): For all $n$ and all $u,v,w\\in S_n$, $f_{u,v,w}(N)$ is eventually polynomial in $N$, i.e. there exist $M$ and a polynomial $p\\in\\mathbb Q[N]$ with $f_{u,v,w}(N)=p(N)$ for all $N\\ge M$ (equivalently, $P_{u,v,w}(t)$ has poles only at $t=1$). (The authors further suggest, from exhaustive experiments for $n\\le7$, that $M=2n-5$ suffices.)",
+   "source_tex": "\\label{conj:evpoly}\n    Let \\. $u,v,w\\in S_n\\ts$. Then \\. $f_{u,v,w}(N)$ \\. is eventually polynomial in~$N$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Symmetric Functions"
+}

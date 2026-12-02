@@ -1,0 +1,52 @@
+{
+ "arxiv": "2608.22285",
+ "version": "v2",
+ "title": "Uniformity in rational torsion and small points on abelian varieties",
+ "authors": [
+  "Ziyang Gao",
+  "Kaiyuan Gu"
+ ],
+ "date": "2026-08-23",
+ "category": "math.NT",
+ "area": "Number Theory",
+ "abstract": "In this paper, we propose a method to study the {\\it Uniform Boundedness Conjecture} and the {\\it Lang-Silverman Conjecture} for abelian varieties $A$ defined over a global field $K$; the latter is a uniform lower bound on the heights of non-torsion rational points. Our method is inspired by Vojta's proof of the Mordell Conjecture (Faltings's Theorem). Over function fields of characteristic $0$, a recent breakthrough of Looper-Yap (arXiv:2603.23396) proves both conjectures with inexplicit bounds. In our paper, we give a new proof of both conjectures with explicit bounds, which also depend polynomially on the field $K$ unless $A/K$ admits a factor of good reduction everywhere. We also prove explicit bounds for elliptic curves over function fields of characteristic $p>0$. Over number fields, we prove both conjectures under a suitable high-dimensional Szpiro conjecture (weaker than Hindry's version, Conjecture 3.4 of https://webusers.imj-prg.fr/~marc.hindry/MW-size.pdf) that we propose.",
+ "problems": [
+  {
+   "id": "2608.22285-01",
+   "label": "ConjUBC",
+   "attribution": "Uniform Boundedness Conjecture",
+   "statement": "Uniform Boundedness Conjecture (for abelian varieties). For every integer $g \\ge 1$ and every number field $K$ (finite extension of $\\mathbb{Q}$) there is a constant $c(g,K)$, depending only on $g$ and $K$, such that for every abelian variety $A$ of dimension $g$ defined over $K$, the finite group $A(K)_{\\mathrm{tor}}$ of $K$-rational torsion points satisfies $\\#A(K)_{\\mathrm{tor}} \\le c(g,K)$. (By Weil restriction, the statement for all $g$ is equivalent to having a bound $c(g,[K:\\mathbb{Q}])$ that depends only on $g$ and the degree $[K:\\mathbb{Q}]$.) Known: $g=1$ (Mazur for $K=\\mathbb{Q}$, Kamienny–Mazur, Merel in general); CM abelian varieties (Silverberg). Open for general $g\\ge 2$.",
+   "source_tex": "\\label{ConjUBC}\nLet $A$ be an abelian variety of dimension $g \\ge 1$ defined over a number field $K$. Then  $\\#A(K)_{\\mathrm{tor}} \\le c(g,K)$.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2608.22285-02",
+   "label": "ConjSzpiroWeakIntro",
+   "attribution": "Generalized Szpiro Conjecture, weak version",
+   "statement": "Let $K$ be a number field and $g\\ge 1$. Let $A/K$ be an abelian variety of dimension $g$. The context strongly suggests $A$ is semistable, but the conjecture itself does not say so explicitly; see the ambiguity below. Notation:\n- $\\mathfrak{Bad}(A/K)$ is the set of finite places $v$ of $K$ where $A$ has bad reduction.\n- For $v\\in\\mathfrak{Bad}(A/K)$, $r_v$ is the toric rank of the special fibre of the Néron model at $v$, so $1\\le r_v\\le g$ in the semistable bad case.\n- $\\Phi_v$ is the component group of the special fibre of the Néron model, and $\\#\\Phi_v=\\#\\Phi_v(\\bar k_v)$.\n- $N_v$ is the norm of $v$ (the size of the residue field). For archimedean $v$, $\\log N_v$ is the local-degree weight used in the paper.\n\nGeneralized Szpiro ratio:\n$$\\mathfrak{s}_{A/K}=\\frac{\\sum_{v\\in\\mathfrak{Bad}}(\\#\\Phi_v)^{1/r_v}\\log N_v}{\\sum_{v\\in\\mathfrak{Bad}} r_v\\log N_v}$$\nif $\\mathfrak{Bad}\\neq\\emptyset$, and $\\mathfrak{s}_{A/K}=1/g$ otherwise.\n\nBoundary height: $h_\\partial(A)=h_{\\partial,\\mathrm{fin}}(A)+\\frac{1}{[K:\\mathbb{Q}]}\\min_{[L]}\\sum_{v\\mid\\infty}\\alpha_v(A,L)\\log N_v$, where:\n- $h_{\\partial,\\mathrm{fin}}(A)=\\frac{1}{[K:\\mathbb{Q}]}\\sum_{v\\in\\mathfrak{Bad}}(\\#\\Phi_v)^{1/r_v}\\log N_v$.\n- $L$ runs over the classes of polarizations of minimal degree.\n- $\\alpha_v(A,L)=\\max_H \\mathrm{Tr}(\\mathrm{Im}\\,\\tau_{v,H})$. Here $H$ runs over the maximal isotropic subgroups of $\\ker\\phi_L$, and $\\tau_{v,H}$ is the Siegel-reduced period matrix of $(A/H)_v(\\mathbb{C})$ with the induced principal polarization.\n\n$h_{\\mathrm{Fal}}(A)$ denotes the Faltings height.\n\n**Conjecture.** There exist constants $\\kappa_1(g,K)>0$ and $\\kappa_2(g,K)>0$ such that every such $A/K$ of dimension $g$ satisfies $\\mathfrak{s}_{A/K}\\le\\kappa_1$ and $h_{\\mathrm{Fal}}(A)\\le\\kappa_2\\,h_\\partial(A)$.\n\nFor $g=1$ the second inequality holds with $\\kappa_2=6/\\pi$, and the conjecture becomes Szpiro's conjecture, which is equivalent to the abc conjecture.\n\n**Ambiguity.** The text does not say whether $A$ is assumed semistable. Without that assumption, $r_v$ can be $0$ at a place of bad reduction (additive, potentially good reduction), and then $(\\#\\Phi_v)^{1/r_v}$ is undefined.",
+   "source_tex": "\\label{ConjSzpiroWeakIntro}\nThere exist positive constants $\\kappa_1 = \\kappa_1(g, K) >0$ and $\\kappa_2 = \\kappa_2(g, K) >0$ such that\n\\begin{equation}\\label{EqSzpiroConjRatioIntro}\n\\mathfrak{s}_{A/K}  \\le \\kappa_1\n\\end{equation}\nand\n\\begin{equation}\\label{EqSzpiroConjHeightIntro}\nh_{\\mathrm{Fal}}(A) \\le  \\kappa_2 h_{\\partial }(A).\n\\end{equation}",
+   "self_contained": false,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2608.22285-03",
+   "label": "ConjSzpiroStrong",
+   "attribution": "Generalized Szpiro Conjecture, strong version",
+   "statement": "Let $K$ be a number field and $g\\ge 1$ an integer. For an abelian variety $A$ of dimension $g$ defined over $K$, let $h_{\\mathrm{Fal}}(A)$ denote its Faltings height. Normalization ambiguity: the source does not fix it in the excerpt; presumably it is the stable Faltings height normalized by $[K:\\mathbb{Q}]$, or the Faltings height over $K$. Let $\\mathfrak{f}_{A/K}$ denote the conductor of $A/K$, viewed as the positive integer $N_{K/\\mathbb{Q}}(\\mathfrak{f}_{A/K})$, i.e. the absolute norm of the conductor ideal $\\prod_v \\mathfrak{p}_v^{f_v}$, where $f_v$ is the conductor exponent at $v$. The exact definition is equation (EqConductorNF) of the paper, which is not reproduced here.\n\nConjecture (Hindry, Conj. 3.4 of \"MW-size\"): there exist positive constants $\\kappa'_2=\\kappa'_2(g,K)$ and $\\kappa_3=\\kappa_3(g,K)$ such that, for every abelian variety $A/K$ of dimension $g$,\n$$h_{\\mathrm{Fal}}(A)\\le \\kappa'_2\\,\\log \\mathfrak{f}_{A/K}+\\kappa_3.$$\n\nUnresolved ambiguities in the excerpt:\n- whether $A$ ranges over all abelian varieties of dimension $g$ or only over those that are, for example, semistable or principally polarized;\n- the exact normalization of $h_{\\mathrm{Fal}}$.\n\nFor $g=1$ and $K=\\mathbb{Q}$ this is equivalent to Szpiro's conjecture with some exponent, i.e. $|\\Delta_{\\min}|\\ll N^{c}$, which is equivalent to a weak form of the $abc$ conjecture.",
+   "source_tex": "{HindrySzpiro}}]\\label{ConjSzpiroStrong}\nThere exist positive constants $\\kappa'_2=\\kappa'_2(g, K)$ and $\\kappa_3=\\kappa_3(g, K)$ such that\n\\begin{equation}\\label{EqSzpiroConjStrong}\nh_{\\mathrm{Fal}}(A) \\le \\kappa'_2 \\log \\mathfrak{f}_{A/K} + \\kappa_3.\n\\end{equation}",
+   "self_contained": false,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Arithmetic Geometry"
+}

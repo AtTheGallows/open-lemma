@@ -1,0 +1,29 @@
+{
+ "arxiv": "2609.13666",
+ "version": "v3",
+ "title": "The edge spectral extremal problem for odd wheels in nonzero residue classes",
+ "authors": [
+  "Honghao Chen",
+  "Jing Gao",
+  "Shuchao Li"
+ ],
+ "date": "2026-09-12",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "For a fixed integer $k\\ge 2$, let $W_{2k+1}=K_1\\vee C_{2k}$ be an odd wheel graph. The fixed-size spectral extremal problem aims to determine \\[ \\operatorname{spex}(m,W_{2k+1}):=\\max\\{ρ(G): e(G)=m,\\ G \\text{ is } W_{2k+1}\\text{-free}\\}, \\] where $ρ(G)$ denotes the adjacency spectral radius. Based on this problem, Yu, Li, and Peng [18] proposed the following conjecture: For large $m$, every $W_{2k+1}$-free graph of size $m$ satisfies $ρ(G)^2-(k-1)ρ(G)\\le m-\\binom{k}{2}$ with equality precisely for $K_k\\vee qK_1$ and $m-\\binom{k}{2}=kq$. Very recently, Fang, Zhai and Zhang [7] confirmed the Yu--Li--Peng conjecture. When $m$ is large, $k\\ge 2$ and $m-\\binom{k}{2}$ is not divisible by $k$, the exact solution for the above problem is still open. Regarding this problem, Yu, Zhang, and Zhang [19] proposed the following conjecture: Let $r$ be a nonzero remainder when $m-\\binom{k}{2}$ is divided by $k$. Then $S_{k,m}$ is the unique graph among $W_{2k+1}$-free graphs of size $m$ having maximum spectral radius, where $S_{k,m}$ is obtained from $K_k\\vee qK_1$ by adding a vertex $z$ and joining it to exactly $r$ vertices of the $K_k$. In this paper we address this problem in each nonzero residue class. Our result completely settles the Yu-Zhang-Zhang conjecture for $k\\ge 3$.",
+ "problems": [
+  {
+   "id": "2609.13666-04",
+   "label": "conj:1.4",
+   "attribution": "Yu-Zhang-Zhang",
+   "statement": "All graphs are finite and simple; $\\rho(G)$ denotes the largest eigenvalue of the adjacency matrix of $G$. For $k\\ge 2$, $W_{2k+1}=K_1\\vee C_{2k}$ is the odd wheel; $G$ is $W_{2k+1}$-free if it has no (not necessarily induced) subgraph isomorphic to $W_{2k+1}$, equivalently $G[N_G(v)]$ is $C_{2k}$-free for every vertex $v$. Write $m=\\binom{k}{2}+kq+r$ with $q\\ge 0$ and $1\\le r\\le k-1$. Let $S_{k,m}$ be the graph obtained from $K_k\\vee qK_1$ (which has $\\binom{k}{2}+kq$ edges) by adding a new vertex $z$ adjacent to exactly $r$ vertices of the $K_k$; then $e(S_{k,m})=m$.\n\nConjecture (Yu–Zhang–Zhang). Fix $k\\ge 2$. For all sufficiently large $m$ with $m-\\binom{k}{2}\\not\\equiv 0 \\pmod k$, every $W_{2k+1}$-free graph $G$ with $m$ edges satisfies $\\rho(G)\\le\\rho(S_{k,m})$, with equality if and only if $G\\cong S_{k,m}$ (up to isolated vertices; the paper's theorem is stated for connected $G$).\n\nStatus: the source paper proves this for every $k\\ge 3$. Only the case $k=2$ remains open there ($W_5=K_1\\vee C_4$, $m=1+2q+1$, i.e. $m$ even, and $S_{2,m}$ is the book $K_2\\vee qK_1$ plus a pendant vertex attached to one vertex of the spine $K_2$). The authors defer this case to a separate article and say that for $k=2$ \"the extremal graphs depend genuinely on the arithmetic of $m$\". That suggests the conjecture as stated may fail for $k=2$ for some residues of $m$. Ambiguity: the text does not make clear whether isolated vertices or disconnected graphs are allowed; this does not affect $\\rho$.",
+   "source_tex": "\\label{conj:1.4}\nLet $k\\ge 2$ be fixed and $m$ be sufficiently large, and let $G$ be a\n$W_{2k+1}$-free graph with $m$ edges.\nIf $m=\\binom{k}{2}+kq+r$ with $1\\le r\\le k-1$, then\n\\(\n\\rho(G)\\le \\rho(S_{k,m}),\n\\)\nequality holds if and only if\n$G\\cong S_{k,m}$, where $S_{k,m}$ is obtained from $K_k\\vee qK_1$ by adding a vertex $z$ and joining it to exactly $r$ vertices of the\n$K_k$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Spectral Graph Theory"
+}

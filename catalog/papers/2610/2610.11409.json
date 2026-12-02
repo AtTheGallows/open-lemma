@@ -1,0 +1,27 @@
+{
+ "arxiv": "2610.11409",
+ "version": "v1",
+ "title": "A linear upper bound for Berge saturation numbers",
+ "authors": [
+  "Tianying Xie"
+ ],
+ "date": "2026-10-08",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "For a graph $F$ with at least one edge, a $k$-uniform hypergraph is Berge-$F$-saturated if it contains no Berge-$F$, but adding any missing hyperedge creates a Berge-$F$. The saturation number $\\text{sat}_k(n,\\text{Berge-}F)$ is the minimum number of edges in such a hypergraph on $n$ vertices. English, Gordon, Graber, Methuku and Sullivan conjectured a linear upper bound for every fixed finite family of forbidden graphs. We prove the single-graph case: $\\text{sat}_k(n,\\text{Berge-}F)=O_{F,k}(n)$ for every fixed integer $k\\ge2$ and every fixed finite simple graph $F$ with at least one edge. The proof combines a sparse construction with degree and matching arguments.",
+ "problems": [
+  {
+   "id": "2610.11409-01",
+   "label": "conj:family",
+   "attribution": "English et al",
+   "statement": "Let $F$ be a finite simple graph. A hypergraph $\\mathcal H$ with $V(F)\\subseteq V(\\mathcal H)$ is a Berge-$F$ if there is a bijection $\\psi:E(F)\\to E(\\mathcal H)$ with $e\\subseteq\\psi(e)$ for every $e\\in E(F)$. For $k\\ge 2$, $\\mathcal B_k(F)$ is the (finite) family of $k$-uniform Berge-$F$ hypergraphs up to isomorphism (isolated vertices outside the core omitted). For a family $\\mathcal F$ of graphs set $\\mathcal B_k(\\mathcal F)=\\bigcup_{F\\in\\mathcal F}\\mathcal B_k(F)$. A $k$-uniform hypergraph $\\mathcal H$ (simple: no repeated edges) is Berge-$\\mathcal F$-free if it contains no subhypergraph isomorphic to a member of $\\mathcal B_k(\\mathcal F)$, and Berge-$\\mathcal F$-saturated if it is Berge-$\\mathcal F$-free and, for every $k$-set $e\\notin E(\\mathcal H)$, $\\mathcal H+e$ contains a Berge-$F$ for some $F\\in\\mathcal F$. Let $\\mathrm{sat}_k(n,\\text{Berge-}\\mathcal F)$ be the minimum number of edges of a Berge-$\\mathcal F$-saturated $k$-uniform hypergraph on $n$ vertices.\n\nConjecture (English et al., Conj. 6.3): for every fixed integer $k\\ge 2$ and every fixed finite nonempty family $\\mathcal F$ of graphs, each with at least one edge,\n$$\\mathrm{sat}_k(n,\\text{Berge-}\\mathcal F)=O_{\\mathcal F,k}(n)\\quad (n\\to\\infty).$$\n\nStatus: the case $|\\mathcal F|=1$ is proved in this paper (Xie 2026); $k=2$ is Kászonyi–Tuza (which holds for finite families). The remaining open part is $k\\ge 3$ with $|\\mathcal F|\\ge 2$. (The text does not state explicitly whether graphs in $\\mathcal F$ may have isolated vertices; this is irrelevant to the asymptotic statement only up to minor conventions.)",
+   "source_tex": "{EGGMS}}]\\label{conj:family}\nFor every fixed integer $k\\ge2$ and every fixed finite nonempty family\n$\\mathcal F$ of graphs, each having at least one edge,\n\\[\n \\sat_k(n,\\textup{Berge-}\\mathcal F)=O_{\\mathcal F,k}(n).\n\\]",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Hypergraphs & Set Systems"
+}

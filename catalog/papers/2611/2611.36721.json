@@ -1,0 +1,27 @@
+{
+ "arxiv": "2611.36721",
+ "version": null,
+ "title": "A proof of the weak Meyniel's Conjecture",
+ "authors": [
+  "Joshua Erde"
+ ],
+ "date": "2026-11-26",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "Cops and robbers is a pursuit game played on graphs by two players, one controlling a robber and one controlling a family of cops. The cop number $c(G)$ of a graph is defined to be the smallest number of cops which have a strategy to catch a robber. Probably the most well-known conjecture in the area is Meyniel's conjecture, that $c(G) = O( \\sqrt{n})$ for every connected $n$-vertex graph $G$. Despite much attention, after 40 years the best known bounds are of the form $c(G) \\leq n^{1-o(1)}$ and it is an open problem, known as the weak Meyniel's conjecture, to give a bound of the form $n^{1-\\varepsilon}$ for some $\\varepsilon >0$. In this paper we give a proof of the weak Meyniel's conjecture, showing that $c(G) = O\\left( n^{\\frac{3}{4}}\\ln n\\right)$. Our proof is probabilistic in nature, relying on an information theoretical argument to show that for every fixed distribution on robber walks of length $\\textrm{diam}(G)\\cdot \\ln n$, there is a deterministic adaptive strategy for one cop that intercepts a walk sampled from this distribution with probability $Ω\\left(n^{-\\frac{1}{2}}\\right)$.",
+ "problems": [
+  {
+   "id": "2611.36721-01",
+   "label": null,
+   "attribution": "Meyniel's conjecture",
+   "statement": "Cops and Robbers is played on a finite, simple, connected graph $G=(V,E)$ with $n=|V|$. First, $k\\ge 1$ cops choose starting vertices (several cops may share a vertex); then the robber chooses a starting vertex. Rounds alternate: in each round every cop simultaneously moves to a neighbouring vertex or stays, then the robber moves to a neighbouring vertex or stays. Both players have full information. The cops win if at some time a cop occupies the same vertex as the robber; otherwise the robber wins. The cop number $c(G)$ is the least $k$ for which the cops have a winning strategy. Meyniel's conjecture: there is an absolute constant $C>0$ such that for every connected $n$-vertex graph $G$, $c(G)\\le C\\sqrt{n}$. (Known: $c(G)=O(n/2^{(1-o(1))\\sqrt{\\log n}})$; the source paper claims $c(G)=O(n^{3/4}\\ln n)$, the weak Meyniel conjecture. The full conjecture is open.)",
+   "source_tex": "If $G$ is a connected $n$-vertex graph, then $c(G) = O(\\sqrt{n})$.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Graph Theory"
+}

@@ -1,0 +1,39 @@
+{
+ "arxiv": "2607.15213",
+ "version": "v1",
+ "title": "Asymptotic Brill-Noether Existence at the Half-Canonical Degree: Energy Pairing, Cheeger Inequality and Covering Radii",
+ "authors": [
+  "Madhusudan Manjunath"
+ ],
+ "date": "2026-07-16",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "We study asymptotic versions of the Brill-Noether existence conjecture on graphs via techniques inspired by the geometry of numbers. We confirm an asymptotic version of the conjecture at (and near) the half-canonical degree in several well-connected families of graphs. They include expander graphs of even valence, almost-Ramanujan graphs of a fixed valence at least five and certain random graphs. In particular, for any fixed $k \\geq 5$, almost all simple, connected, $k$-regular graphs satisfy the Brill-Noether existence conjecture at the half-canonical degree up to a constant factor. The key tool is a Cheeger-style inequality for the covering radius of a certain periodic set with respect to the energy quadratic form associated with the graph. As an application, we lower bound the diameter of graphs associated with certain dynamical systems called reversal systems. We conclude with a suggestion to tackle the asymptotic version of the conjecture, in general, i.e. beyond half-canonical degrees.",
+ "problems": [
+  {
+   "id": "2607.15213-01",
+   "label": null,
+   "attribution": null,
+   "statement": "Let $G=(V,E)$ be a finite, undirected, connected multigraph without loops (parallel edges allowed). Its genus is the first Betti number $g=|E|-|V|+1$. A divisor is a formal integer combination $D=\\sum_{v\\in V} D(v)\\,v$, with degree $\\deg D=\\sum_v D(v)$. $D$ is effective if $D(v)\\ge 0$ for all $v$. Two divisors are linearly equivalent if their difference lies in the image of the graph Laplacian $L=\\mathrm{Deg}-A$ (equivalently, they differ by a sequence of chip-firing moves). The Baker–Norine rank $r(D)$ is $-1$ if $D$ is not equivalent to any effective divisor. Otherwise it is the largest $r\\ge 0$ such that for every effective divisor $E$ of degree $r$, $D-E$ is equivalent to an effective divisor. Define the Brill–Noether number $\\rho(g,r,d)=g-(r+1)(g-d+r)$.\n\nConjecture (Baker 2008, Conj. 3.9(1)): for all non-negative integers $r_0,d_0$ with $\\rho(g,r_0,d_0)\\ge 0$, there is a divisor $D$ on $G$ with $\\deg D=d_0$ and $r(D)\\ge r_0$. Equivalently, there is a divisor of degree at most $d_0$ and rank exactly $r_0$.\n\nRemarks. The case $r_0=1$ is the gonality conjecture: the divisorial gonality satisfies $\\mathrm{gon}(G)\\le\\lfloor (g+3)/2\\rfloor$. The paper only proves asymptotic versions, up to a constant factor and near the half-canonical degree $d\\approx g-1$, for families such as expanders and almost-Ramanujan graphs. It does not prove the conjecture itself.",
+   "source_tex": "{{\\rm \\bf{(Brill-Noether Existence Conjecture for Graphs)}}}\nLet $G$ be a finite, undirected, connected, loop-free, multigraph of genus $g$.  For every pair of non-negative integers $r_0,d_0$ satisfying $\\rho(g,r_0,d_0) \\geq 0$, there is a divisor $D$ on $G$ of degree $d_0$ and rank at least $r_0$ (or equivalently, a divisor of degree at most $d_0$ and rank equal to $r_0$).",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2607.15213-02",
+   "label": "crc_conj",
+   "attribution": null,
+   "statement": "Let $G$ be a finite connected graph (the excerpt does not say whether multigraphs are allowed) on vertex set $\\{v_1,\\dots,v_n\\}$ with $m$ edges and genus $g=m-n+1\\ge 1$. Let $Q_G$ be its Laplacian matrix and $L_G=Q_G\\mathbb{Z}^n\\subset H_0=\\{x\\in\\mathbb{R}^n:\\sum_i x_i=0\\}$ its Laplacian lattice. Let $\\mathcal N_G$ be the set of non-special divisors of $G$, i.e. divisors $D\\in\\mathbb{Z}^n$ of degree $g-1$ with Baker–Norine rank $r(D)=-1$. Let $\\pi_0(p)=p-\\frac{\\sum_i p_i}{n}(1,\\dots,1)$. By Amini–Manjunath (Thm 6.9(ii)), $\\mathrm{Crit}_\\triangle(L_G)=-\\pi_0(\\mathcal N_G)$. This is the set of local maxima (\"holes\") of the simplicial distance function to $L_G$, and it is an $L_G$-periodic discrete subset of $H_0$. If $G$ is regular, it equals $\\pi_0(\\mathcal N_G)$.\nFor a distance function $d_{\\mathfrak C}$ on $H_0$ with unit ball $\\mathfrak C$ and a discrete $L_G$-periodic set $T$, define $h_{\\mathfrak C,T}(p)=\\min_{r\\in T}d_{\\mathfrak C}(p,r)$. The covering radius is $\\mathrm{Cov}_{\\mathfrak C}(T)=\\max_{p\\in H_0}h_{\\mathfrak C,T}(p)$.\nConjecture (CRC): for all positive reals $\\alpha,\\bar\\alpha$ with $\\alpha/\\bar\\alpha\\in[1/g,g]$,\n$$\\mathrm{Cov}_{P_{\\alpha,\\bar\\alpha}}\\big(\\mathrm{Crit}_\\triangle(L_G)\\big)\\ \\ge\\ \\frac{\\sqrt g}{n\\sqrt{\\alpha\\bar\\alpha}}.$$\nAMBIGUITY: the excerpt never defines the distance function/convex body $P_{\\alpha,\\bar\\alpha}$. It is presumably a polyhedral gauge built from the standard simplex $\\triangle$ and its reflection $\\bar\\triangle=-\\triangle$, scaled by $\\alpha$ and $\\bar\\alpha$ (for example the gauge of $\\alpha\\triangle\\cap\\bar\\alpha\\bar\\triangle$ or of their Minkowski sum), but this cannot be checked from the text. The excerpt also does not pin down whether $G$ may have multiple edges. The paper says CRC is equivalent to the $\\mathbb{R}$-divisor version of Brill–Noether existence on $G$.",
+   "source_tex": "{\\rm {\\bf (CRC)}}\\label{crc_conj}\nLet $G$ be a graph of genus $g \\geq 1$.  For positive reals $\\alpha,\\bar{\\alpha}$ such that $\\alpha/{\\bar{\\alpha}} \\in [1/g,g]$, the covering radius ${\\rm Cov}_{P_{\\alpha,\\bar{\\alpha}}}({\\rm Crit}_{\\triangle}(L_G)) \\geq \\dfrac{\\sqrt{g}}{n \\cdot \\sqrt{\\alpha \\cdot \\bar{\\alpha}}}$.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Polytopes & Discrete Geometry"
+}

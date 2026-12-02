@@ -1,0 +1,40 @@
+{
+ "arxiv": "2611.22801",
+ "version": "v1",
+ "title": "Invariant distributions and common denominators in the Bernstein center",
+ "authors": [
+  "Alexander Braverman",
+  "David Kazhdan"
+ ],
+ "date": "2026-11-17",
+ "category": "math.RT",
+ "area": "Algebra",
+ "abstract": "Let $G$ be a connected reductive group over a non-Archimedean local field. We conjecture that every invariant distribution whose support is compact modulo conjugation belongs to the rational Bernstein center. We also make an explicit conjecture about the ideal of possible denominators (the description is using a version of the local Langlands correspondence and involves working with endoscopic subgroups of $G$). We prove this for products of general linear groups; in this case the above idea is much more explicit and Langlands correspondence is not needed for its description (it is a principle ideal, where the generator is given by some version of the discriminant function). We also prove our general conjecture for $G=\\mathrm{SL}(2)$.",
+ "problems": [
+  {
+   "id": "2611.22801-01",
+   "label": "conj:denominator",
+   "attribution": null,
+   "statement": "Let $F$ be a non-Archimedean local field and $G$ a connected reductive group over $F$. Fix a Haar measure on $G(F)$. Let $\\mathcal H_G=C_c^\\infty(G(F),\\mathbb C)$ be the Hecke algebra and $\\mathcal D_G$ the space of conjugation-invariant distributions on $G(F)$. The Bernstein center $\\mathcal Z_G\\subset\\mathcal D_G$ is realized as the algebra of essentially compact invariant distributions, i.e. invariant distributions $z$ with $z*h\\in\\mathcal H_G$ for all $h\\in\\mathcal H_G$. The action of $z\\in\\mathcal Z_G$ on an arbitrary $\\alpha\\in\\mathcal D_G$ is $(z*\\alpha)(h)=\\alpha(z^\\vee*h)$, where $h^\\vee(g)=h(g^{-1})$ and $z^\\vee(h)=z(h^\\vee)$. Let $\\mathcal D_G^c\\subset\\mathcal D_G$ be the space of invariant distributions $\\alpha$ such that there is a compact set $C\\subset G(F)$ with $\\operatorname{Supp}(\\alpha)\\subset C^{G(F)}=\\{gcg^{-1}: g\\in G(F), c\\in C\\}$ (e.g. orbital integrals).\n\nConjecture (Braverman–Kazhdan): For every connected reductive $G/F$ there is a non-zero-divisor $z\\in\\mathcal Z_G$ such that $z*\\mathcal D_G^c\\subset\\mathcal Z_G$. (Consequence: every $\\alpha\\in\\mathcal D_G^c$ lies in the rational Bernstein center $\\mathcal R_G=\\{\\alpha: z*\\alpha\\in\\mathcal Z_G$ for some non-zero-divisor $z\\}$.) The paper proves this for products of $\\mathrm{GL}(N)$ and for $\\mathrm{SL}(2)$; it is open in general. Note: $\\mathcal Z_G=\\prod_{\\mathfrak s}Z_{\\mathfrak s}$ is an infinite product over Bernstein components, so a non-zero-divisor has to be non-zero-divisor in every component.",
+   "source_tex": "\\label{conj:denominator}\nFor every connected reductive group $G/F$ there exists a non-zero divisor $z\\in \\mcZ _G$ such that $z\\ast \\mcD_G^c \\subset \\mcZ _G$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2611.22801-02",
+   "label": "conj:geometric",
+   "attribution": "Endoscopic description of the denominator ideal",
+   "statement": "Let $F$ be a non-Archimedean local field and $G$ a connected reductive group over $F$. Let $\\mathcal Z_G$ be the Bernstein center of $G(F)$, i.e. the ring of invariant distributions on $G(F)$ that act on smooth representations as the endomorphisms of the identity functor, and let $\\mathcal Z_G\\otimes\\mathbb Q$ (equivalently, $\\mathrm{Frac}$ componentwise on the Bernstein variety) denote the rational Bernstein center. Conjecture 1 (denominator conjecture) in the paper states that every invariant distribution $D$ on $G(F)$ whose support is compact modulo conjugation lies in the rational Bernstein center, i.e. there exists a non-zero-divisor $z\\in\\mathcal Z_G$ with $zD\\in\\mathcal Z_G$. Let $\\mathcal J_G\\subset\\mathcal Z_G$ be the ideal of common denominators: $\\mathcal J_G=\\{z\\in\\mathcal Z_G:\\ zD\\in\\mathcal Z_G \\text{ for every such } D\\}$.\n\nSpectral side: let $A_G$ be the ring of regular functions on the (bounded pieces $U$ of the) space $Y_G$ of $L$-parameters $\\varphi:W_F\\to {}^LG$ modulo $\\widehat G$-conjugation (with $A_{G,U}$ the ring on each bounded piece), and let $\\Psi_G:A_G\\to\\mathcal Z_G$ be the map given by a version of the local Langlands correspondence (spectral-to-Bernstein identification).\n\nEndoscopic ideal: for each ordinary untwisted endoscopic datum $\\mathfrak e=(H,\\mathcal H,s,\\eta)$ of $G$ and each parameter $\\varphi_H$ of $H$, put $V=\\mathrm{Lie}(\\widehat G)/\\mathrm{Lie}(\\widehat H)$, $n=\\dim V$. On a finite-type parameter piece the action of $\\varphi_H$ on $V$ (via $\\eta$ and adjoint) factors through a finitely generated group with generators $\\gamma_1,\\dots,\\gamma_m$; let $T_{\\varphi_H}:V\\to V^{\\oplus m}$, $v\\mapsto((\\gamma_i-1)v)_i$. Let $J'$ be the ideal of regular functions on the parameter space of $H$ generated by all $n\\times n$ minors of $T$ (unit ideal if $n=0$); its zero set is the exceptional locus $\\{\\dim Z_{\\widehat G}(\\eta\\circ\\varphi_H)>\\dim Z_{\\widehat H}(\\varphi_H)\\}$. Let $J_{\\mathfrak e,U}=J'\\cap(\\widehat H\\text{-invariants})$, let $f_{\\mathfrak e,U}:Y_{\\mathfrak e,U}\\to Y_{G,U}$ be the transfer map, and $\\mathcal I^{\\mathfrak e}_{G,U}=\\{a\\in A_{G,U}: f^*_{\\mathfrak e,U}a\\in J_{\\mathfrak e,U}\\}$. Define $\\mathcal I^{\\cap}_G\\subset A_G$ as the intersection over all ordinary untwisted endoscopic data $\\mathfrak e$ of the $\\mathcal I^{\\mathfrak e}_{G,U}$, on every bounded piece $U$.\n\nConjecture: $\\mathcal I^{\\cap}_G$ is intrinsic (independent of the choices made) and\n$$\\mathcal J_G=\\mathcal Z_G\\cdot\\Psi_G(\\mathcal I^{\\cap}_G),$$\nand this ideal contains a non-zero-divisor of $\\mathcal Z_G$.\n\nCaveat: the precise definitions of $A_G$, $Y_{G,U}$, $\\Psi_G$ (which \"version\" of local Langlands is used), and the handling of bounded pieces are given only in later sections of the paper (Sections on spectral and endoscopic constructions), so the statement is not fully pinned down from the excerpt. The paper proves it for products of $\\mathrm{GL}_N$ (where the ideal is principal, generated by a discriminant $\\Delta_{\\mathfrak s}$) and for $\\mathrm{SL}_2$.",
+   "source_tex": "\\label{conj:geometric}\nThe endoscopic ideal $\\Icap_G$ is intrinsic and satisfies\n\\begin{equation}\\label{eq:intersection-equality}\n {\\mcJ_G=\\mcZ_G\\cdot\\Psi_G(\\Icap_G).}\n\\end{equation}\nThis ideal contains a non-zero-divisor of $\\mcZ_G$.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Representation Theory"
+}

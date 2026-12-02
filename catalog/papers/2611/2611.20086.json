@@ -1,0 +1,41 @@
+{
+ "arxiv": "2611.20086",
+ "version": "v1",
+ "title": "Structure of gaps and generalized Wilf's conjecture",
+ "authors": [
+  "Om Prakash Bhardwaj",
+  "Carmelo Cisto",
+  "Priyavrat Deshpande"
+ ],
+ "date": "2026-11-15",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "In this article, we study the gaps, the maximal gaps, and the pseudo-Frobenius elements of generalized numerical semigroups of minimum embedding dimension. For these semigroups, we give an explicit description of the set of gaps, explicit formulas for the genus and the number of maximal gaps, and an explicit description of the set of pseudo-Frobenius elements in terms of the blocks of consecutive gaps of an associated numerical semigroup. In particular, we obtain an explicit formula for the type. As a consequence, we show that the type is unbounded even in minimum embedding dimension. Further, we prove that every generalized numerical semigroup with minimum embedding dimension has at least as many non-gaps below its gaps as gaps, and therefore satisfies the generalized Wilf's conjecture. We also prove the conjecture for generalized numerical semigroups in $\\mathbb{N}^2$ graded by two-generated numerical semigroups, and asymptotically in higher dimension. For an arbitrary generalized numerical semigroup we bound the number of non-gaps below the gaps in terms of the genus and the type. Finally, we introduce nearly-symmetric generalized numerical semigroups and classify them in minimum embedding dimension. Although the type is unbounded in minimum embedding dimension generalized numerical semigroups, nearly-symmetric ones have type at most two.",
+ "problems": [
+  {
+   "id": "2611.20086-01",
+   "label": "GenWilf",
+   "attribution": "Generalized Wilf's conjecture",
+   "statement": "Let $d\\ge 1$ and let $\\mathbb{N}=\\{0,1,2,\\dots\\}$, with $\\mathbb{N}^d$ ordered componentwise ($\\mathbf{x}\\le_{\\mathbb{N}^d}\\mathbf{y}$ iff $x_i\\le y_i$ for all $i$). A generalized numerical semigroup is a submonoid $S\\subseteq\\mathbb{N}^d$ (containing $\\mathbf 0$, closed under addition) whose complement $\\mathcal{H}(S)=\\mathbb{N}^d\\setminus S$ (the set of gaps) is finite. Let $\\operatorname{e}(S)$ be the embedding dimension, i.e. the number of minimal generators of $S$ (the unique minimal generating set). Define\n- $\\operatorname{N}(S)=\\{\\mathbf{x}\\in S\\mid \\mathbf{x}\\le \\mathbf{h}\\text{ for some }\\mathbf{h}\\in\\mathcal{H}(S)\\}$,\n- $\\operatorname{C}(S)=\\{\\mathbf{x}\\in\\mathbb{N}^d\\mid \\mathbf{x}\\le \\mathbf{h}\\text{ for some }\\mathbf{h}\\in\\mathcal{H}(S)\\}$,\n- $\\operatorname{n}(S)=|\\operatorname{N}(S)|$, $\\operatorname{c}(S)=|\\operatorname{C}(S)|$, $\\operatorname{g}(S)=|\\mathcal{H}(S)|$ (so $\\operatorname{c}=\\operatorname{n}+\\operatorname{g}$).\n\nConjecture (Generalized Wilf, Cisto et al. 2020): for every generalized numerical semigroup $S\\subseteq\\mathbb{N}^d$,\n$$\\operatorname{e}(S)\\operatorname{n}(S)\\ \\ge\\ d\\,\\operatorname{c}(S),\\qquad\\text{equivalently}\\qquad (\\operatorname{e}(S)-d)\\operatorname{n}(S)\\ \\ge\\ d\\,\\operatorname{g}(S).$$\nFor $d=1$ this is the classical Wilf conjecture (open). Known: $\\operatorname{e}(S)\\ge 2d$ when $S\\neq\\mathbb{N}^d$, so the inequality follows whenever $\\operatorname{n}(S)\\ge \\operatorname{g}(S)$; the paper proves this for minimum embedding dimension $\\operatorname{e}=2d$, for $\\mathbb{N}^2$ graded by two-generated numerical semigroups, and asymptotically in higher dimension. The general case is open.",
+   "source_tex": "\\label{GenWilf}\nLet $S\\subseteq \\mathbb{N}^d$ be a generalized numerical semigroup. Define:\n\\begin{itemize}\n\t\\item $\\operatorname{N}(S)=\\{\\mathbf{x}\\in S\\mid \\mathbf{x}\\leq_{\\mathbb{N}^d} \\mathbf{h}\\text{ for some }\\mathbf{h}\\in  \\mathcal{H}(S)\\}$.\n\t\\item $\\operatorname{C}(S)=\\{\\mathbf{x}\\in \\mathbb{N}^d\\mid \\mathbf{x}\\leq_{\\mathbb{N}^d}  \\mathbf{h}\\text{ for some }\\mathbf{h}\\in  \\mathcal{H}(S)\\}$.\n\t\\item $\\operatorname{n}(S)=|\\operatorname{N}(S)|$, $\\operatorname{c}(S)=|\\operatorname{C}(S)|$, and $\\operatorname{g}(S) = \\vert \\mathcal{H}(S) \\vert$.\n\\end{itemize}\nThen, $S$ satisfies the following inequality:\n\t$$\\operatorname{e}(S)\\operatorname{n}(S)\\geq d \\operatorname{c}(S)~\\text{or equivalently}\\quad (\\operatorname{e}(S)-d)\\operatorname{n}(S)\\geq d \\operatorname{g}(S).$$",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2611.20086-02",
+   "label": "ExtWilf",
+   "attribution": "Extended Wilf's conjecture",
+   "statement": "Let $d\\ge 1$ and let $S\\subseteq \\mathbb{N}^d$ be a generalized numerical semigroup, i.e. a submonoid of $(\\mathbb{N}^d,+)$ with finite complement $\\mathcal{H}(S)=\\mathbb{N}^d\\setminus S$ (the gaps). Write $g(S)=|\\mathcal{H}(S)|$ and $e(S)$ for the embedding dimension (the cardinality of the minimal generating set of $S$). Let $\\prec$ be a monomial order on $\\mathbb{N}^d$ (a total order compatible with addition, with $\\mathbf 0$ minimal) such that every element is preceded by only finitely many elements. Let $Fb(S)=\\max_{\\prec}\\mathcal{H}(S)$, with the convention $Fb(\\mathbb{N}^d)=(-1,\\dots,-1)$. Let $n_\\prec(S)=|\\{\\mathbf a\\in S\\mid \\mathbf a\\prec Fb(S)\\}|$ and $\\mathcal{N}(Fb(S))=n_\\prec(S)+g(S)$. Extended Wilf conjecture (García-Sánchez, Garcia 2018, Conj. 14): for every such $S$, and (presumably) every admissible order $\\prec$, $$n_\\prec(S)\\,e(S)\\ \\ge\\ \\mathcal{N}(Fb(S))+1 .$$ Ambiguity: the source does not say whether the inequality is meant for every monomial order or for a fixed one. The statement above is read as holding for every admissible order. For $d=1$ it reduces to Wilf's conjecture, which is open. The paper notes that the generalized Wilf conjecture of Cisto et al. (e(S)n(S) ≥ d·c(S)) implies this one.",
+   "source_tex": "{garcia2018extension}}]\\label{ExtWilf}\nLet $S\\subseteq \\mathbb{N}^d$ be a generalized numerical semigroup. Let $n_{\\prec}(S)$ be the cardinality of\n\tthe finite set $\\{{\\bf a} \\in S \\mid {\\bf a} \\prec Fb(S)\\}$, and $\\mathcal{N}(Fb(S))$ be the number $n_{\\prec}(S) + \\operatorname{g}(S).$ Then, $S$ satisfies the following inequality:\n\t$$n_{\\prec}(S)\\operatorname{e}(S) \\geq \\mathcal{N}(Fb(S)) + 1.$$",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Other Combinatorics"
+}

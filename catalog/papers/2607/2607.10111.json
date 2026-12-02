@@ -1,0 +1,28 @@
+{
+ "arxiv": "2607.10111",
+ "version": "v2",
+ "title": "Hypergraph Erdős--Rogers functions with consecutive clique sizes",
+ "authors": [
+  "Qizhong Lin",
+  "Lin Niu"
+ ],
+ "date": "2026-07-11",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "For integers \\(k\\le s<t\\), the hypergraph Erdős--Rogers function \\(f^{(k)}_{s,t}(n)\\) is the largest integer \\(m\\) such that every \\(n\\)-vertex \\(K_t^{(k)}\\)-free \\(k\\)-graph contains a set of \\(m\\) vertices spanning no copy of \\(K_s^{(k)}\\). We prove that, for every fixed \\(s\\ge4\\), \\[ f^{(4)}_{s,s+1}(n)=(\\log n)^{o(1)}, \\] thereby resolving a problem posed by Conlon, Fox and Sudakov. The key input is a new \\(3\\)-uniform estimate: for every fixed \\(s\\ge3\\), \\(f^{(3)}_{s,s+1}(n)=O(\\frac{\\log n}{\\log\\log n})\\), which improves the logarithmic upper bound of Dudek and Mubayi. The proof develops a probabilistic pair-coloring construction based on a robust auxiliary palette and hypergraph containers. As a further consequence, we obtain \\(f^{(k)}_{k+1,k+2}(n)=(\\log_{(k-3)} n)^{o(1)}\\) for every fixed \\(k\\ge5\\), making substantial progress towards a conjecture of Mubayi and Suk.",
+ "problems": [
+  {
+   "id": "2607.10111-01",
+   "label": "conj:MS",
+   "attribution": "Mubayi and Suk",
+   "statement": "Let $k\\ge 3$. A $k$-graph is a $k$-uniform hypergraph (a vertex set together with a family of $k$-element subsets, the edges). $K_t^{(k)}$ is the complete $k$-graph on $t$ vertices. For integers $k\\le s<t$, the hypergraph Erdős–Rogers function $f^{(k)}_{s,t}(n)$ is the largest integer $m$ such that every $n$-vertex $K_t^{(k)}$-free $k$-graph has a set of $m$ vertices that contains no copy of $K_s^{(k)}$, i.e. no $s$ vertices all of whose $k$-subsets are edges. Iterated logarithms: $\\log_{(0)}x=x$ and $\\log_{(i+1)}x=\\log(\\log_{(i)}x)$.\n\nConjecture (Mubayi–Suk). For each fixed $k\\ge3$ there are constants $0<c_1\\le c_2$, depending on $k$, such that for all sufficiently large $n$\n$$(\\log_{(k-2)} n)^{c_1}\\le f^{(k)}_{k+1,k+2}(n)\\le (\\log_{(k-2)} n)^{c_2},$$\nthat is, $f^{(k)}_{k+1,k+2}(n)=(\\log_{(k-2)}n)^{\\Theta(1)}$.\n\nKnown results. The lower bound $(\\log_{(k-2)}n)^{1/3-o(1)}$ holds for all $k$ (Conlon–Fox–Sudakov). So the open part is the upper bound. For $k=3$ the conjecture already follows from the known bounds, $(\\log n)^{1/3-o(1)}\\le f\\le O(\\log n)$. For $k=4$ the paper only proves $(\\log n)^{o(1)}$. For $k\\ge5$, Fan–Hu–Lin–Lu proved $O(\\log_{(k-3)}n)$, and this paper proves $(\\log_{(k-3)}n)^{o(1)}$.",
+   "source_tex": "\\label{conj:MS}\nFor each \\(k\\ge3\\),\n\\[\n        f_{k+1,k+2}^{(k)}(n)\n        =\n        \\left(\\log_{(k-2)}n\\right)^{\\Theta(1)}.\n\\]",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Ramsey Theory"
+}

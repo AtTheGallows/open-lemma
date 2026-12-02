@@ -1,0 +1,28 @@
+{
+ "arxiv": "2609.11578",
+ "version": "v2",
+ "title": "Negative correlation for the random-cluster model below one on high-degree regular graphs",
+ "authors": [
+  "Pengfei Tang",
+  "Zibo Zhang"
+ ],
+ "date": "2026-09-10",
+ "category": "math.PR",
+ "area": "Probability & Statistics",
+ "abstract": "The random-cluster model with cluster parameter \\(0<q<1\\) is conjectured to exhibit negative dependence, but even pairwise negative correlation between distinct edges remains open on general finite graphs. We first establish a reduction showing that the pairwise conjecture is equivalent to its restriction to regular graph sequences of diverging degrees $(d_n)$, even for edge pairs at distance \\(o(d_n/\\log d_n)\\). We then prove strict pairwise negative correlation for a broad class of high-degree regular graph sequences satisfying a two-scale edge-isoperimetric condition. More precisely, for every fixed \\(p\\in(0,1)\\), all sufficiently large graphs in the sequence have strictly negative covariance between any two distinct edge indicators at distance \\(o(d_n/\\log d_n)\\), uniformly in \\(q\\in[0,1)\\) and in the choice of the two edges. In particular, the result includes the \\(q=0\\) endpoint, corresponding to Bernoulli bond percolation conditioned to be connected. The isoperimetric hypothesis is satisfied by high-degree expander families and, with probability tending to one, by uniformly random regular graphs of diverging degree; its two-scale form also allows product geometries such as hypercubes and fixed-side high-dimensional discrete tori. The proof is based on a polymer representation and cluster expansion, together with a geometric identification of the leading contribution to the two-edge correlation.",
+ "problems": [
+  {
+   "id": "2609.11578-01",
+   "label": "conj:pnc",
+   "attribution": "Pairwise negative correlation",
+   "statement": "Let $G=(V,E)$ be a finite graph. For $p\\in(0,1)$ and $q>0$, the random-cluster measure on $\\{0,1\\}^E$ (identified with subsets $\\omega\\subseteq E$) is\n$$\\phi_{G,p,q}(\\omega)=\\frac{1}{Z}\\,p^{|\\omega|}(1-p)^{|E\\setminus\\omega|}\\,q^{k(\\omega)},$$\nwhere $k(\\omega)$ is the number of connected components (including isolated vertices) of the spanning subgraph $(V,\\omega)$ and $Z$ is the normalising constant. Let $X_g(\\omega)=\\mathbf 1[g\\in\\omega]$.\n\n**Conjecture (pairwise negative correlation).** For every finite graph $G$, every $p\\in(0,1)$ and every $q\\in(0,1)$, and every pair of distinct edges $e\\neq f$ of $G$,\n$$\\phi_{G,p,q}(X_e=1,\\,X_f=1)\\;\\le\\;\\phi_{G,p,q}(X_e=1)\\,\\phi_{G,p,q}(X_f=1),$$\ni.e. $\\mathrm{Cov}_{\\phi_{G,p,q}}(X_e,X_f)\\le 0$. Equivalently, with $\\mathcal Z_G(q,\\mathbf x)=\\sum_{\\omega\\subseteq E}q^{k(\\omega)-1}\\prod_{g\\in\\omega}x_g$, one asks $\\partial_{x_e}\\partial_{x_f}\\log\\mathcal Z_G(q,\\mathbf x)\\le 0$ at the homogeneous point $x_g=p/(1-p)$ for all $g$.\n\nNotes on ambiguity: the inequality labelled (eq:negative-correlation) is not displayed in the excerpt; the standard reading (non-strict $\\le$ for distinct edges) is assumed. The excerpt does not say whether multigraphs or loops are allowed; loops are trivially independent, and parallel edges are generally included in the \"finite graph\" setting of this literature. This is a weakening of the Kahn–Neiman conjecture (NA$^+$ for $q<1$), which would require the inequality for all inhomogeneous activities $\\mathbf x\\in(0,\\infty)^E$.",
+   "source_tex": "\\label{conj:pnc}\n\tFor every finite graph $G$, every $p\\in(0,1)$, and every $q\\in(0,1)$,\n\tthe random-cluster measure $\\phi_{G,p,q}$ satisfies\n\t\\eqref{eq:negative-correlation}.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Probability"
+}

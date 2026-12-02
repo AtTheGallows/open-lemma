@@ -1,0 +1,42 @@
+{
+ "arxiv": "2604.02835",
+ "version": "v2",
+ "title": "A Note on Generalized Erdős-Rogers Problems",
+ "authors": [
+  "Longma Du",
+  "Xinyu Hu",
+  "Ruilong Liu",
+  "Guanghui Wang"
+ ],
+ "date": "2026-04-03",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "For a $k$-uniform hypergraph $F$ and positive integers $s$ and $N$, the generalized Erdős-Rogers function $f^{(k)}_{F,s}(N)$ denotes the largest integer $m$ such that every $K_s^{(k)}$-free $k$-graph on $N$ vertices contains an $F$-free induced subgraph on $m$ vertices. In particular, if $F = K^{(k)}_t$, then we write $f^{(k)}_{t,s}(N)$ for $f^{(k)}_{F,s}(N)$. Mubayi and Suk (\\emph{J. London. Math. Soc. 2018}) conjectured that $f^{(4)}_{5,6}(N)=(\\log \\log N)^{Θ(1)}$. Motivated by this conjecture, we prove that $f^{(4)}_{5^{-},6}(N)=(\\log\\log N)^{Θ(1)}$, where $5^{-}$ denotes the $4$-graph obtained from $K_5^{(4)}$ by deleting one edge. Our proof combines a probabilistic construction of a $2$-coloring of pairs with a stepping-up construction and an analysis of multi-layer local extremum structures. Furthermore, we derive an upper bound for a more general Erdős-Rogers function, which implies the lower bound $r_4(6,n)\\ge 2^{2^{cn^{1/2}}}$. By applying a variant of the Erdős-Hajnal stepping-up lemma due to Mubayi and Suk, we also slightly improve the lower bound for $r_k(k+2,n)$.",
+ "problems": [
+  {
+   "id": "2604.02835-01",
+   "label": "con-1",
+   "attribution": "Mubayi and Suk",
+   "statement": "A $k$-graph is a $k$-uniform hypergraph (edges are $k$-element subsets of the vertex set). $K_s^{(k)}$ is the complete $k$-graph on $s$ vertices. For a $k$-graph $F$ and positive integers $s,N$, the generalized Erdős–Rogers function $f^{(k)}_{F,s}(N)$ is the largest integer $m$ such that every $K_s^{(k)}$-free $k$-graph on $N$ vertices contains a set of $m$ vertices whose induced subgraph is $F$-free. Write $f^{(k)}_{t,s}(N)$ for $f^{(k)}_{K_t^{(k)},s}(N)$. Logarithms are base 2.\n\nConjecture (Mubayi–Suk, J. London Math. Soc. 2018): $f^{(4)}_{5,6}(N) = (\\log\\log N)^{\\Theta(1)}$. That is, there are absolute constants $c_1, c_2 > 0$ such that for all sufficiently large $N$: (i) every $K_6^{(4)}$-free 4-graph on $N$ vertices has a $K_5^{(4)}$-free induced subgraph on at least $(\\log\\log N)^{c_1}$ vertices; and (ii) there exist $K_6^{(4)}$-free 4-graphs on $N$ vertices in which every $K_5^{(4)}$-free induced subgraph has at most $(\\log\\log N)^{c_2}$ vertices.\n\nPart (i) is already known: Erdős–Rado gives $f^{(4)}_{4,6}(N) \\ge (\\log\\log N)^{\\Omega(1)}$, and $f^{(4)}_{5,6}\\ge f^{(4)}_{4,6}$. So the open content is the upper bound (ii), i.e. a construction. The best known upper bound is $f^{(4)}_{5,6}(N) = O(\\log N)$ up to the known results. This is the $k=4$ case of the general conjecture $f^{(k)}_{k+1,k+2}(N)=(\\log_{(k-2)}N)^{\\Theta(1)}$ for $k\\ge4$.",
+   "source_tex": "\\label{con-1}\nIt holds that $f^{(4)}_{5,6}(N)=(\\log \\log N)^{\\Theta(1)}.$",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2604.02835-02",
+   "label": "E-H-C",
+   "attribution": "Erdős and Hajnal",
+   "statement": "For integers $k\\ge 2$, $s>k$ and $n$, let $r_k(s,n)$ denote the hypergraph Ramsey number: the least $N$ such that every $k$-uniform hypergraph ($k$-graph) on $N$ vertices contains either a copy of $K_s^{(k)}$ (a set of $s$ vertices all of whose $k$-subsets are edges) or an independent set of size $n$ (a set of $n$ vertices containing no edge). Equivalently, $r_k(s,n)$ is the least $N$ such that every red/blue colouring of the $k$-subsets of $[N]$ contains a red $K_s^{(k)}$ or a blue $K_n^{(k)}$. Define the tower function by $\\operatorname{twr}_1(x)=x$ and $\\operatorname{twr}_{i+1}(x)=2^{\\operatorname{twr}_i(x)}$.\n\nConjecture (Erdős–Hajnal). For all fixed integers $k,s$ with $4\\le k<s$ there is a constant $c=c(k,s)>0$ such that $r_k(s,n)\\ge \\operatorname{twr}_{k-1}(cn)$ for all sufficiently large $n$.\n\nKnown status (as recalled in the source): it holds for $k\\ge4$, $s\\ge k+3$ (Mubayi–Suk; Conlon–Fox–Sudakov). The open cases are $s=k+1$ and $s=k+2$; best known bounds are $r_k(k+1,n)\\ge \\operatorname{twr}_{k-2}(n^{\\Omega(\\log n)})$ and $r_k(k+2,n)\\ge \\operatorname{twr}_{k-1}(\\Omega(n^{1/5}))$ (Mubayi–Suk), improved in this paper to e.g. $r_4(6,n)\\ge 2^{2^{cn^{1/2}}}$. The matching upper bound $r_k(s,n)\\le \\operatorname{twr}_{k-1}(n^{O(1)})$ (Erdős–Rado) is known, so the conjecture concerns the order of growth of the top exponent.",
+   "source_tex": "\\label{E-H-C}\n    For fixed integers $4\\le k<s$, it holds that\n$r_k(s,n)\\ge \\operatorname{twr}_{k-1}(\\Omega(n)).$",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Ramsey Theory"
+}

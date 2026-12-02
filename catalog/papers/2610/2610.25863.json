@@ -1,0 +1,39 @@
+{
+ "arxiv": "2610.25863",
+ "version": "v2",
+ "title": "On Multi-label radio Labelings of Graphs",
+ "authors": [
+  "Olivier Togni"
+ ],
+ "date": "2026-10-19",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "We propose and study a multi-labeling generalization of the $k$-radio labeling problem of graphs: given a graph $G$ and integers $k$ and $m$, assign to each vertex of $G$ a set of $m$ integer labels such that distinct labels assigned to a vertex differ by at least $k+1$, and the labels of any two distinct vertices $x$ and $y$ pairwise differ by at least $k+1-d(x,y)$, with $d(x,y)$ being the distance between vertices $x$ and $y$. We prove general bounds on the minimum span of such a labeling and more refined results for the case $k=1$. For paths and cycles, we derive sharp bounds on the minimum span when $k$ is small. We finally propose a conjecture for the minimum span on the path and for an almost-tight bound on the cycle.",
+ "problems": [
+  {
+   "id": "2610.25863-01",
+   "label": null,
+   "attribution": null,
+   "statement": "Let $G$ be a simple connected graph with graph distance $d(x,y)$. For integers $k\\ge 1$, $m\\ge 1$, an $(m,k)$-radio labeling of $G$ is a map $f$ assigning to each vertex $x$ a set $f(x)\\subseteq \\mathbb{Z}_{\\ge 0}$ with $|f(x)|=m$ such that (i) any two distinct labels $a,b\\in f(x)$ satisfy $|a-b|\\ge k+1$; (ii) for distinct vertices $x\\neq y$ and all $a\\in f(x)$, $b\\in f(y)$: $|a-b|\\ge k+1-d(x,y)$ (vacuous when $d(x,y)\\ge k+1$). The span of $f$ is $\\max\\bigcup_x f(x)$ (labels start at $0$), and $\\lambda_k^m(G)$ is the minimum span over all $(m,k)$-radio labelings of $G$. Let $P_n$ be the path on $n$ vertices.\n\nConjecture: for all $k,m\\ge 1$ there exists $n_0=n_0(k,m)$ such that for all $n\\ge n_0$,\n$$\\lambda_k^m(P_n)=\\left\\lceil \\frac{(k+1)^2}{2}\\right\\rceil m-1.$$\n\nNotes: the paper proves it for $k=1,2$ and proves the upper bound $8m-1$ for $k=3$. The case $m=1$ is the 2007 conjecture of Kchikech, Khennoufa and Togni, which is still open. Since $\\lambda_k^m(P_n)$ is nondecreasing in $n$ (subpaths are isometric), the conjecture is equivalent to this: the minimum span of an $(m,k)$-radio labeling of the two-way infinite path equals the stated value.",
+   "source_tex": "For any $k,m \\ge 1$, there exists an integer $n_0$ such that for any $n\\ge n_0$,\n$$\\lambda_k^m(P_n) = \\left\\lceil\\frac{(k+1)^2}{2}\\right\\rceil m -1.$$",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2610.25863-02",
+   "label": null,
+   "attribution": null,
+   "statement": "Let $G$ be a finite simple connected graph with shortest-path distance $d(x,y)$, and let $k,m\\ge 1$ be integers. An $(m,k)$-radio labeling of $G$ assigns to each vertex $v$ a set $f(v)$ of exactly $m$ nonnegative integers such that:\n(i) any two distinct labels $a,a'\\in f(v)$ satisfy $|a-a'|\\ge k+1$;\n(ii) for distinct vertices $x\\ne y$ and every $a\\in f(x)$, $b\\in f(y)$: $|a-b|\\ge k+1-d(x,y)$. This is vacuous when $d(x,y)\\ge k+1$. When $d(x,y)\\le k$ it forces the labels to be distinct and separated.\nThe span of $f$ is $\\max\\bigcup_v f(v)$, with labels starting from $0$ (convention used in the paper; for example a span of $8m-1$ uses labels $\\{0,\\dots,8m-1\\}$). $\\lambda_k^m(G)$ is the minimum span over all $(m,k)$-radio labelings of $G$.\nLet $C_n$ be the cycle on $n$ vertices.\n\nConjecture: for all integers $k,m\\ge 1$ there is $n_0=n_0(k,m)$ such that for every $n\\ge n_0$,\n$$\\lambda_k^m(C_n)\\le \\left\\lceil \\tfrac{(k+1)^2}{2}\\right\\rceil m.$$\nThis is one more than the value $\\lceil (k+1)^2/2\\rceil m-1$ conjectured for paths $P_n$.",
+   "source_tex": "For any $k,m \\ge 1$, there exists an integer $n_0$ such that for any $n\\ge n_0$,\n$$\\lambda_k^m(C_n) \\le \\left\\lceil\\frac{(k+1)^2}{2}\\right\\rceil m.$$",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Structural Graph Theory"
+}

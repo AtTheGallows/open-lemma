@@ -1,0 +1,27 @@
+{
+ "arxiv": "2610.05776",
+ "version": "v1",
+ "title": "On three conjectures of Kimberling concerning the array $\\lfloor k\\varphi^n\\rfloor$",
+ "authors": [
+  "Alex Ashburn"
+ ],
+ "date": "2026-10-05",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "Let $\\varphi$ be the golden ratio and let $R_n=\\{\\lfloor k\\varphi^n\\rfloor : k\\ge 1\\}$ be the $n$-th row of the array $T(n,k)=\\lfloor k\\varphi^n\\rfloor$ (OEIS A128440). In 2022 Kimberling conjectured that the rows $R_{2n-1}$ and $R_{2n}$ are disjoint, and that after the two rows are merged and each entry is replaced by its rank, they become the lower and upper Wythoff sequences. He also conjectured (OEIS A358359) that if $a(N)$ is the number of rows containing $N$, then every positive integer occurs infinitely often among the values of $a$. We show that the first two conjectures follow quickly from the Skolem-Bang theorem, which also yields the exact rule for when two rows are disjoint: $R_i\\cap R_j=\\emptyset$ ($i<j$) if and only if $j-i$ is odd and divides $i$. We then prove the third conjecture. The main tools are an explicit determination of the rows containing an odd-indexed Lucas number, which extends a result of Noppakaew, Kanwarunyu and Wanitchatchawan, and a \"Lucas shift\" lemma: if $N+1$ is not of the form $L_{2e}$ with $e\\ge1$, then adding a sufficiently large even-indexed Lucas number to $N$ does not change the set of rows containing it. We also show that each value of $a$ is taken on a set of positive natural density, and we report computations up to $10^8$ suggesting that the least $N$ lying in exactly $v\\ge 2$ rows is the Lucas number $L_{4v-5}$.",
+ "problems": [
+  {
+   "id": "2610.05776-04",
+   "label": null,
+   "attribution": null,
+   "statement": "Let $\\varphi=(1+\\sqrt5)/2$ and, for each integer $m\\ge1$, let $R_m=\\{\\lfloor k\\varphi^m\\rfloor : k\\ge1\\}$ (the $m$-th row of OEIS A128440; row index starts at $m=1$, so the trivial row $m=0$, which would be all of $\\mathbb{N}$, is NOT counted). For a positive integer $N$ let $a(N)=\\#\\{m\\ge1 : N\\in R_m\\}$ (OEIS A358359); this is finite since $N\\in R_m$ requires $\\varphi^m< N+1$. Let $L_n$ be the Lucas numbers ($L_0=2, L_1=1, L_{n+1}=L_n+L_{n-1}$). It is known (proved in the paper) that $a(L_{4v-5})=v$ for every $v\\ge2$. Conjecture: for every $v\\ge2$, $L_{4v-5}$ is the least positive integer $N$ with $a(N)=v$; equivalently, $a(N)<v$ for all $1\\le N<L_{4v-5}$ (equivalently, $a(N)\\le v$ whenever $N<L_{4v-1}$). Examples: $v=2$: $L_3=4$; $v=3$: $L_7=29$; $v=4$: $L_{11}=199$. Verified by the author for $v\\le10$ (computations up to $10^8$).",
+   "source_tex": "For every $v\\ge2$, the least $N$ with $a(N)=v$ is $L_{4v-5}$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Other Combinatorics"
+}

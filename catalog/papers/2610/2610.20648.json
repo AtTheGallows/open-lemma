@@ -1,0 +1,27 @@
+{
+ "arxiv": "2610.20648",
+ "version": "v1",
+ "title": "Connectivity and Diameter of Friends and Strangers Graphs Using Minimum Degree",
+ "authors": [
+  "Kai Mawhinney"
+ ],
+ "date": "2026-10-12",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "Given graphs $X,Y$ on $n$ vertices, Defant and Kravitz defined the friends and strangers graph, denoted $\\mathrm{FS}(X,Y)$. The vertices of $\\mathrm{FS}(X,Y)$ are bijections $σ:V(X)\\to V(Y)$, and two bijections $σ$ and $σ'$ are adjacent in $\\mathrm{FS}(X,Y)$ if they differ by a transposition $(ab)$ such that $a$ and $b$ are adjacent in $X$ and $σ(a)$ and $σ(b)$ are adjacent in $Y$. Our main result resolves a conjecture of Bangachev that if $X,Y$ are connected graphs and $2\\min\\{δ(X),δ(Y)\\}+3\\max\\{δ(X),δ(Y)\\}\\ge 3n$, then $\\mathrm{FS}(X,Y)$ is connected. The main step in the proof is showing that there exists an absolute constant $C$ such that for any adjacent vertices $a,b\\in V(X)$ and any vertex $σ\\in V(\\mathrm{FS}(X,Y))$, $a$ and $b$ can swap positions in at most $C$ moves. Furthermore, we prove that if $X,Y$ are connected graphs satisfying the above minimum degree condition, then the diameter of $\\mathrm{FS}(X,Y)$ is $O(n^2/\\min\\{δ(X),δ(Y)\\})$, and that this is sharp as a bound on the maximum diameter of $\\mathrm{FS}(X,Y)$ in this regime. This work improves the diameter results of Akella and Li, and resolves many of their questions. Moreover, we show that even for disconnected graphs $X$ and $Y$, the same minimum degree condition implies that the diameter of any connected component of $\\mathrm{FS}(X,Y)$ is $O(n^2)$.",
+ "problems": [
+  {
+   "id": "2610.20648-02",
+   "label": "conj:conn implies O(n2/min)",
+   "attribution": null,
+   "statement": "Let $X,Y$ be simple graphs on $n$ vertices. The friends-and-strangers graph $\\mathrm{FS}(X,Y)$ has as vertex set the bijections $\\sigma:V(X)\\to V(Y)$. Two bijections $\\sigma,\\sigma'$ are adjacent if $\\sigma'=\\sigma\\circ(a\\,b)$ for some edge $ab\\in E(X)$ such that $\\sigma(a)\\sigma(b)\\in E(Y)$. Write $\\delta(\\cdot)$ for the minimum degree.\n\nDefinition (reconstructed; the paper's Definition \"imply FS connected\" is not reproduced in the excerpt). A pair $(\\alpha,\\beta)\\in[0,1]^2$ *implies $\\mathrm{FS}$ is connected* if there is an $n_0$ such that for every $n\\ge n_0$ and all connected graphs $X,Y$ on $n$ vertices with $\\delta(X)\\ge\\alpha n$ and $\\delta(Y)\\ge\\beta n$, the graph $\\mathrm{FS}(X,Y)$ is connected. The exact quantifiers in the original definition are unknown: it might use strict inequalities, or \"for all $n$\" rather than \"for all sufficiently large $n$\".\n\nConjecture. If $(\\alpha,\\beta)$ implies $\\mathrm{FS}$ is connected, then there is a constant $C=C(\\alpha,\\beta)$ such that for all such $n,X,Y$,\n$$\\mathrm{diam}(\\mathrm{FS}(X,Y))\\le C\\,n^2/\\min\\{\\delta(X),\\delta(Y)\\}.$$\nThe paper proves this in the region $2\\min\\{\\delta(X),\\delta(Y)\\}+3\\max\\{\\delta(X),\\delta(Y)\\}\\ge 3n$. The full set of pairs that imply connectivity is itself unknown (Question: classify such pairs).",
+   "source_tex": "\\label{conj:conn implies O(n2/min)}\n    If a pair implies $\\FS$ is connected, then it also implies\n    \\[\\diam(\\FS)=O(n^2/\\min\\{\\dd(X),\\dd(Y)\\}).\\]",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Graph Theory"
+}

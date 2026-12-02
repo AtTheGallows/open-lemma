@@ -1,0 +1,28 @@
+{
+ "arxiv": "2607.16854",
+ "version": "v3",
+ "title": "Linear Turán Numbers of Uniform Hypertrees",
+ "authors": [
+  "Rajat Adak",
+  "Pragya Verma"
+ ],
+ "date": "2026-07-18",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "A hypergraph is linear if every pair of vertices is contained in at most one hyperedge. We study linear Turán numbers of acyclic $r$-uniform hypergraphs, extending earlier work of Gyárfás, Ruszinkó, and Sárközy from uniformity $3$ to general $r$, with emphasis on hypertrees with four hyperedges. For the linear path $P_4^r$, we prove $\\operatorname{ex}^{\\mathrm{lin}}_r(n,P_4^r)\\le (r+1)n/r$, with equality precisely for disjoint unions of Steiner systems $S(2,r,r^2)$, whenever such systems exist. We also give counterexamples to a structural claim used in a previously proposed proof for $r=4$. The same bound and equality characterization hold for the broom $B_4^r$. For the crown $E_4^r$, writing $B=\\{v:d(v)\\le r\\}$ and $C=\\{v:r+1\\le d(v)\\le2r-1\\}$, we prove $|E(H)|\\le r|B|/(r-1)+(2r-1)|C|/r$, and hence $\\operatorname{ex}^{\\mathrm{lin}}_r(n,E_4^r)\\le(2r-1)n/r$. We also give a lower-bound construction and formulate a sharper conjecture. Finally, for the linear star $S_k^r$, we prove $\\operatorname{ex}^{\\mathrm{lin}}_r(n,S_k^r)\\le n(k-1)/r$, with equality precisely for $(k-1)$-regular linear $r$-uniform hypergraphs, whenever such hypergraphs exist. Under suitable divisibility and existence assumptions, we also construct $T_k^r$-free examples with $n(k-1)/r$ edges for every linear $r$-uniform hypertree $T_k^r$ with $k$ hyperedges.",
+ "problems": [
+  {
+   "id": "2607.16854-01",
+   "label": null,
+   "attribution": null,
+   "statement": "Let $r\\ge 3$. An $r$-uniform hypergraph $H=(V,E)$ is a set $V$ of $n$ vertices and a set $E$ of $r$-element subsets of $V$ (hyperedges). It is \\emph{linear} if any two distinct hyperedges share at most one vertex. The degree $d(v)$ is the number of hyperedges containing $v$. The \\emph{crown} $E_4^r$ is the linear $r$-uniform hypertree with four hyperedges $e_0,e_1,e_2,e_3$ such that $e_0\\cap e_i=\\{x_i\\}$ for $i=1,2,3$, where $x_1,x_2,x_3$ are three distinct vertices of $e_0$, and $e_1,e_2,e_3$ are pairwise disjoint. (This is the standard crown from Gyárfás–Ruszinkó–Sárközy for $r=3$; the paper's own figure/definition of $E_4^r$ is not reproduced in the excerpt, so this definition is the standard one and is assumed.) $H$ is $E_4^r$-free if it has no (not necessarily induced) subhypergraph isomorphic to $E_4^r$, i.e. there is no hyperedge $e_0$ and three hyperedges through three distinct vertices of $e_0$ that are pairwise disjoint.\n\n\\textbf{Conjecture.} Let $H$ be an $n$-vertex linear $r$-uniform $E_4^r$-free hypergraph, $r\\ge 3$, and let $s=|\\{v\\in V(H): d(v)\\ge 2r\\}|$. Then\n$$|E(H)|\\le \\frac{r(n-s)}{r-1}.$$\n\nKnown: true for $r=3$ (Tang–Wu–Zhang–Zheng); true when no vertex has degree in $\\{r+1,\\dots,2r-1\\}$ (paper's corollary); in general the paper proves $|E(H)|\\le \\frac{r}{r-1}|B|+\\frac{2r-1}{r}|C|$ with $B=\\{v:d(v)\\le r\\}$, $C=\\{v: r+1\\le d(v)\\le 2r-1\\}$. Equality is attained by a construction based on affine planes of order $r-1$.",
+   "source_tex": "\\label[conjecture]{crownconj}\nLet \\(H\\) be an \\(n\\)-vertex linear \\(r\\)-uniform \\(E_4^r\\)-free\nhypergraph, where \\(r\\geq 3\\), and let\n$$\ns=\\bigl|\\{v\\in V(H):d(v)\\geq 2r\\}\\bigr|.\n$$\nThen\n$$\n|E(H)|\\leq \\frac{r(n-s)}{r-1}.\n$$",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Hypergraphs & Set Systems"
+}

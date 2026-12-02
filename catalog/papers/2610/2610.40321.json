@@ -1,0 +1,27 @@
+{
+ "arxiv": "2610.40321",
+ "version": "v3",
+ "title": "Cycles and Symmetries of Non-Transitive Dice with Minimal and Uniform Winning Advantages",
+ "authors": [
+  "Terry Easlick"
+ ],
+ "date": "2026-10-29",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "We consider non-transitivity among dice with \\(n\\) sides restricted to taking face values in the set \\(\\{1,\\ldots,n\\}\\). We investigate properties of the directed graphs arising from minimal and uniform winning advantages, including embeddings, isolated vertices and an involutive antiautomorphism. For every \\(n\\geq9\\), we construct a non-transitive triple admitting no pairwise ties with uniform and minimal winning advantage. Moreover, for every \\(n\\geq7\\), we construct a non-transitive triple which is invariant under the involutive antiautomorphism. We consider a two-player game utilizing these constructions and investigate the winning probabilities as \\(n\\) increases. We give a computer-assisted proof that \\(n=6\\) is the smallest \\(n\\geq3\\) which admits a non-transitive cycle of maximum length \\(n\\) with uniform and minimal winning advantage, and identify the two unique such cycles. Finally, we present computational evidence supporting a conjecture that \\(n=6\\) is also the largest such \\(n\\).",
+ "problems": [
+  {
+   "id": "2610.40321-01",
+   "label": "con1",
+   "attribution": null,
+   "statement": "**Setting (reconstructed; the excerpt does not give the definitions).** For $n\\ge 3$, an $n$-sided die is a multiset of $n$ face values from $[n]=\\{1,\\dots,n\\}$, written as a non-decreasing vector $v=(v_1\\le\\dots\\le v_n)$. There are $\\binom{2n-1}{n}$ such dice. These are the \"non-standard $n$-sided dice\"; there appears to be no constraint on the face sum, since $|V|=\\binom{2n-1}{n}$ in the paper's table.\n\nFor dice $A,B$, let\n- $W(A,B)=\\#\\{(i,j): a_i>b_j\\}$, and\n- $L(A,B)=\\#\\{(i,j): a_i<b_j\\}$.\n\n$A$ beats $B$ if $W(A,B)>L(A,B)$. The winning advantage is presumably $W-L$ (or $(W-L)/n^2$). It is *minimal* when it takes the smallest possible positive value, presumably $W-L=1$. A cycle $D_1\\to D_2\\to\\dots\\to D_k\\to D_1$ with each die beating the next is a non-transitive cycle. Its advantage is *uniform* if all $k$ consecutive advantages are equal, and *minimal* if this common value is the minimal one. Let $G_n$ be the digraph on all $\\binom{2n-1}{n}$ dice with an arc $A\\to B$ when $A$ beats $B$ with minimal advantage.\n\n**Conjecture (Easlick).** $n=6$ is the largest $n\\ge 3$ such that the set of $n$-sided dice admits a non-transitive cycle of **maximum** length $n$ with uniform and minimal winning advantage.\n\n**Most plausible reading.** The longest cycle in $G_n$ (the longest uniform, minimal-advantage non-transitive cycle) has length exactly $n$. The paper proves by computer that this holds for $n=6$ and fails for $n=3,4,5$. The conjecture says it fails for every $n\\ge 7$. The paper's evidence suggests it fails because there are cycles of length $\\ge n+1$: explicit cycles $C_{n+1,n}$ are given for $n=7,\\dots,12$, some using only face values in $[5]$ or $[6]$.\n\n**Ambiguities.**\n1. The exact definition of \"minimal winning advantage\" is not in the excerpt: is it $W-L=1$, or the minimum over the graph?\n2. \"Maximum length $n$\" could instead mean a cycle of length exactly $n$. That reading seems untenable: $G_7$ has a strongly connected component with 1081 vertices, so 7-cycles almost certainly exist.\n3. It is unclear whether ties between non-consecutive dice in the cycle matter.",
+   "source_tex": "\\label{con1}\n\\(n=6\\) is the largest \\(n\\ge3\\) such that the set of non-standard \\(n\\)-sided dice admits a non-transitive cycle of \\underline{maximum} length \\(n\\) with \\underline{uniform} and \\underline{minimal} winning advantage.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Directed Graphs"
+}

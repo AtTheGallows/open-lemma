@@ -1,0 +1,52 @@
+{
+ "arxiv": "2607.04903",
+ "version": "v2",
+ "title": "Pythagorean triples in level sets of completely multiplicative functions",
+ "authors": [
+  "Guilherme Azevedo",
+  "Joel Moreira"
+ ],
+ "date": "2026-07-06",
+ "category": "math.NT",
+ "area": "Number Theory",
+ "abstract": "We show that given completely multiplicative functions $f_1,\\dots,f_d$ taking values in the unit circle, there exist Pythagorean triples (i.e., integer solutions to $x^2+y^2=z^2$) with $f_i(x),f_i(y),f_i(z)$ all arbitrarily close to $1$ for all $i$. This is a new special case of the conjecture that any finite colouring of $\\mathbb{N}$ has a monochromatic Pythagorean triple. Our proof combines vanishing averages for aperiodic functions with concentration estimates for pretentious functions. A similar proof is applied to obtain the analogous statement for more general equations of the form $ax^2+by^2=cz^2$ whenever $a,b,c$ are perfect squares satisfying the Rado's condition.",
+ "problems": [
+  {
+   "id": "2607.04903-01",
+   "label": "conj_pythtriples",
+   "attribution": null,
+   "statement": "Let $\\mathbb{N}=\\{1,2,3,\\dots\\}$. A Pythagorean triple is a triple $(x,y,z)\\in\\mathbb{N}^3$ with $x^2+y^2=z^2$. Conjecture (Erdős–Graham): for every $r\\in\\mathbb{N}$ and every colouring $c:\\mathbb{N}\\to\\{1,\\dots,r\\}$ there is a Pythagorean triple $(x,y,z)$ with $c(x)=c(y)=c(z)$. (Known: true for $r=2$ (Heule–Kullmann–Marek 2016, by SAT; in fact $\\{1,\\dots,7825\\}$ suffices). Open for every $r\\ge 3$.) A counterexample would have to be an infinite colouring. By compactness, the conjecture for a fixed $r$ is equivalent to the existence of a finite $N$ such that every $r$-colouring of $\\{1,\\dots,N\\}$ contains a monochromatic triple.",
+   "source_tex": "\\label{conj_pythtriples}\n    Any finite colouring of $\\N$ has a monochromatic Pythagorean triple.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2607.04903-02",
+   "label": "eq:genPyth",
+   "attribution": null,
+   "statement": "Let $\\mathbb{N}=\\{1,2,3,\\dots\\}$. An equation $P(x,y,z)=0$ is called partition regular (over $\\mathbb{N}$) if for every finite colouring $\\mathbb{N}=C_1\\cup\\dots\\cup C_r$ there exist $x,y,z\\in\\mathbb{N}$ all in the same colour class $C_j$ with $P(x,y,z)=0$. (Whether solutions with $x=y=z$ or other degenerate solutions are allowed is irrelevant here, since $ax^2+by^2=cz^2$ with $x=y=z$ forces $a+b=c$; the standard convention in this literature is that any monochromatic solution in $\\mathbb{N}$ counts, and nontrivial solutions are intended.)\n\nConjecture (Frantzikinakis–Klurman–Moreira, Conjecture 1 in 'Recurrence for pretentious systems...'; restated by Azevedo–Moreira). For coefficients $a,b,c\\in\\mathbb{N}$, the equation\n$$ax^2+by^2=cz^2$$\nis partition regular if and only if $c\\in\\{a,b,a+b\\}$.\n\nRemarks: the 'only if' direction follows from Rado's theorem (it is open only in the 'if' direction). The special case $a=b=c=1$... rather $a=b=1,c=2$? No: the case $a=b=1$, $c=a+b$ gives $x^2+y^2=2z^2$, and the case $a=b=c=1$ is the Pythagorean equation $x^2+y^2=z^2$, whose partition regularity is the well-known open Pythagorean triples problem (only the 2-colour case is known, by SAT computation). Currently it is not known that the equation is partition regular for ANY triple $(a,b,c)$.",
+   "source_tex": "Given coefficients $a,b,c\\in\\N$, the equation\n    \\begin{equation}\\label{eq:genPyth}\n        ax^2+by^2=cz^2\n    \\end{equation}\n    is partition regular if and only if $c\\in\\{a,b,a+b\\}$.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2607.04903-03",
+   "label": "conj_mainergodic",
+   "attribution": null,
+   "statement": "Let $\\mathbb{N}=\\{1,2,3,\\dots\\}$. A \\emph{multiplicative measure preserving system} $(X,\\mu,T)$ consists of a probability space $(X,\\mu)$ and an action $T=(T_n)_{n\\in\\mathbb{N}}$ of the semigroup $(\\mathbb{N},\\times)$ on $X$ (so $T_1=\\mathrm{id}$ and $T_{mn}=T_m\\circ T_n$) by measurable maps $T_n:X\\to X$ satisfying $\\mu(T_n^{-1}B)=\\mu(B)$ for all measurable $B$ and all $n$.\n\nConjecture (Frantzikinakis–Klurman–Moreira, Conjecture 2 in \"Recurrence for pretentious systems and generalized Pythagorean triples\"; restated by Azevedo–Moreira). Let $(X,\\mu,T)$ be a multiplicative system and let $A\\subset X$ be measurable. Suppose there is $r\\in\\mathbb{N}$ with\n$$\\mu\\big(A\\cup T_1^{-1}A\\cup T_2^{-1}A\\cup\\cdots\\cup T_r^{-1}A\\big)=1.$$\nThen there exist $x,y,z\\in\\mathbb{N}$ with $x^2+y^2=z^2$ such that\n$$\\mu\\big(T_x^{-1}A\\cap T_y^{-1}A\\cap T_z^{-1}A\\big)>0.$$\n\n(Remarks: since $T_1=\\mathrm{id}$, the term $T_1^{-1}A$ is just $A$; the source's list is presumably meant to start from $A$ and run through $T_2^{-1}A,\\dots,T_r^{-1}A$, which does not affect the statement. Via Furstenberg's correspondence principle this is equivalent to the conjecture that every finite colouring of $\\mathbb{N}$ admits a monochromatic Pythagorean triple $x^2+y^2=z^2$ with $x,y,z\\in\\mathbb{N}$. The hypothesis cannot be weakened to $\\mu(A)>0$. The paper proves only the special case of Kronecker systems, i.e. the version for level sets of finitely many completely multiplicative functions with values in the unit circle.)",
+   "source_tex": "{frantzikinakis2025recurrencepretentioussystemsgeneralized}}]\\label{conj_mainergodic}\n    Let $(X,\\mu,T)$ be a multiplicative system and let $A\\subset X$.\n    Suppose that $\\mu(A\\cup T_1^{-1}A\\cup\\cdots T_r^{-1}A)=1$ for some $r\\in\\N$.\n    Then there exists a solution $(x,y,z)$ to $x^2+y^2=z^2$ such that\n    $$\\mu(T_x^{-1}A\\cap T_y^{-1}A\\cap T_z^{-1}A)>0.$$",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Partitions & q-Series"
+}

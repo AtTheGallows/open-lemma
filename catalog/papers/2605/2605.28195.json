@@ -1,0 +1,40 @@
+{
+ "arxiv": "2605.28195",
+ "version": "v1",
+ "title": "Counterexamples to Stanley's conjecture on dimer coverings",
+ "authors": [
+  "Xuejun Guo",
+  "Zhengyu Tao"
+ ],
+ "date": "2026-05-27",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "Let $Q_k(x)$ be Stanley's explicit denominator for the dimer-covering generating function $F_k(x)=\\sum_{n\\ge0}A_{k,n}x^n$ of $k\\times n$ rectangles. Stanley conjectured in 1985 that $Q_k(x)$ has only simple roots; this longstanding conjecture was recently recorded in Lai's list of open problems on tilings (see [6, Problem 33]). We disprove the conjecture by proving that $Q_{14h-1}(x)$ and $Q_{30h-1}(x)$ have repeated roots for every $h\\ge1$; in particular, $k=13$ is the smallest counterexample. The construction comes from two exceptional multiplicative identities among trigonometric algebraic units. We further propose a conjecture concerning this class of trigonometric identities, which appears to be related to Robinson's problem on primitive Pell factors.",
+ "problems": [
+  {
+   "id": "2605.28195-02",
+   "label": "conj:tri_iden",
+   "attribution": null,
+   "statement": "For integers $n\\ge 2$ and $1\\le j<n$ set\n$$c_n(j)=\\cos\\frac{j\\pi}{n}+\\sqrt{1+\\cos^2\\frac{j\\pi}{n}}\\quad(>0,\\ \\text{real algebraic unit, root of } x^2-2\\cos(j\\pi/n)\\,x-1).$$\nLet $k\\ge1$ and $n=k+1$. A *subset identity* for $k$ is a pair of distinct subsets $S,T\\subseteq\\{1,\\dots,\\lfloor k/2\\rfloor\\}$ such that\n$$\\prod_{j\\in S}c_n(j)=\\prod_{j\\in T}c_n(j). \\tag{*}$$\n\n**Conjecture (Guo–Tao).**\n(a) If a subset identity exists for $k$, then $7\\mid k+1$ or $30\\mid k+1$.\n(b) Suppose $S\\cap T=\\varnothing$ and the identity is *primitive*: there are no $S'\\subseteq S$, $T'\\subseteq T$ with $\\varnothing\\ne S'\\cup T'\\ne S\\cup T$ and $\\prod_{j\\in S'}c_n(j)=\\prod_{j\\in T'}c_n(j)$. Then the identity is one of the four basic identities:\n (1) $c_7(1)=c_7(2)\\,c_7(3)$;\n (2) $c_{30}(7)=c_{30}(10)\\,c_{30}(13)$;\n (3) $c_{30}(1)=c_{30}(10)\\,c_{30}(11)$ (note $c_{30}(10)=c_3(1)=(1+\\sqrt5)/2$);\n (4) $c_{30}(1)\\,c_{30}(13)=c_{30}(7)\\,c_{30}(11)$.\n\nRemarks on ambiguity. (i) The excerpt only shows (3) and (4) explicitly; (1) and (2) are labelled eq:keyeq1, eq:keyeq2 and are not reproduced. The forms above are reconstructed: (2) follows from (3),(4) since the paper says any two of (2),(3),(4) imply the third, and (1) is the natural relation for $7\\mid n$; both were checked numerically ($c_7(1)\\approx2.2470\\approx c_7(2)c_7(3)$; $c_{30}(7)\\approx1.989\\approx c_{30}(10)c_{30}(13)$), but should be confirmed against the source. (ii) Since $c_n(j)=c_{mn}(mj)$, every identity at $n$ gives an identity at each multiple $mn$ with indices multiplied by $m$. Read literally, (b) would be false for e.g. $n=14$ or $n=60$. The intended meaning, which the paper signals by \"essentially\", is that the identity is one of (1)–(4) *up to this rescaling* $j\\mapsto mj$ (and perhaps up to swapping $S$ and $T$). Motivation: by the paper's criterion, Stanley's dimer denominator $Q_k(x)$ has a repeated root iff such an identity exists with suitable parity ($|S|\\equiv|T|\\pmod 2$ when $k$ is even). The conjecture therefore implies that $Q_k$ has repeated roots iff $k=14h-1$ or $k=30h-1$.",
+   "source_tex": "\\label{conj:tri_iden}\nLet $k\\ge 1$. If there exist distinct subsets\n$S,T\\subseteq \\{1,\\dots,\\lfloor k/2\\rfloor\\}$\nfor which~\\eqref{eq:subsetproduct} holds, then either $7\\mid k+1$ or $30\\mid k+1$. Moreover, if $S\\cap T=\\varnothing$ and there do not exist subsets $S'$ of $S$ and $T'$ of $T$ such that $\\varnothing\\neq S'\\cup T'\\neq S\\cup T$ and\n\\[\n\\prod_{j\\in S'}\\left(\\cos\\frac{j\\pi}{k+1}+\\sqrt{1+\\cos^2\\frac{j\\pi}{k+1}}\\right)\n=\n\\prod_{j\\in T'}\\left(\\cos\\frac{j\\pi}{k+1}+\\sqrt{1+\\cos^2\\frac{j\\pi}{k+1}}\\right),\n\\]\nthen the identity must be one of\n\\eqref{eq:keyeq1}, \\eqref{eq:keyeq2}, \\eqref{eq:keyeq3}, and \\eqref{eq:keyeq4}.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2605.28195-03",
+   "label": "conj:revised_conj",
+   "attribution": null,
+   "statement": "Setup. For $k\\ge 1$ let $A_{k,n}$ be the number of dimer coverings (domino tilings) of the $k\\times n$ rectangle, and let $F_k(x)=\\sum_{n\\ge 0}A_{k,n}x^n$. Stanley (1985, \"On dimer coverings of rectangles of fixed width\") showed that $F_k$ is rational and gave an explicit denominator $Q_k(x)$. Write $m=\\lfloor k/2\\rfloor$ and, for $1\\le j\\le m$,\n$$c_j=c_{k+1}(j)=\\cos\\frac{j\\pi}{k+1}+\\sqrt{1+\\cos^2\\frac{j\\pi}{k+1}},$$\nwhich is a real algebraic unit, $c_j>1$. Up to normalisation, the roots of $Q_k$ are the reciprocals of the signed products $\\prod_{j=1}^{m}(\\pm c_j^{\\pm1})$ coming from the eigenvalues of the transfer matrix, as in Stanley's formula. (This statement does not reproduce Stanley's explicit formula. It relies on the authors' Lemma \"criterion\", which turns the question below into a purely multiplicative one.)\n\nEquivalent criterion (from the paper). $Q_k(x)$ has a repeated root if and only if there are distinct subsets $S,T\\subseteq\\{1,\\dots,m\\}$ with\n$$\\prod_{j\\in S}c_j=\\prod_{j\\in T}c_j .$$\nFor even $k$ the paper suggests an extra parity condition, $|S|\\equiv|T|\\pmod 2$, may also be needed. The excerpt leaves this unclear (\"When $k$ is even, which of these identities have $|S|\\equiv|T|\\pmod 2$?\"), so the exact criterion for even $k$ should be checked against the paper's Lemma.\n\nConjecture (Guo–Tao, revised form of Stanley's conjecture). $Q_k(x)$ has repeated roots if and only if $k=14h-1$ or $k=30h-1$ for some integer $h\\ge 1$, i.e. if and only if $14\\mid k+1$ or $30\\mid k+1$.\n\nKnown. The paper proves the \"if\" direction: $Q_{14h-1}$ and $Q_{30h-1}$ have repeated roots. So the open part is the \"only if\" direction: no other $k$ gives a repeated root. The authors' stronger Conjecture says that any subset identity forces $7\\mid k+1$ or $30\\mid k+1$, and that the primitive (disjoint, minimal) identities are exactly four. These are found at $k+1=14$ (one identity) and at $k+1=30$ (three identities), for example $c_{30}(1)=c_{30}(10)\\,c_{30}(11)$. The authors state that this stronger conjecture implies the revised conjecture. Note that the stronger conjecture allows $7\\mid k+1$ with $k+1$ odd, so even $k$ would also need the parity condition. Numerical evidence: $k\\le 50$.",
+   "source_tex": "\\label{conj:revised_conj}\nStanley's polynomial \\(Q_k(x)\\) has repeated roots if and\nonly if\n\\[\n   k=14h-1\n   \\qquad\\text{or}\\qquad\n   k=30h-1\n\\]\nfor some positive integer \\(h\\).",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Enumerative Combinatorics"
+}

@@ -1,0 +1,65 @@
+{
+ "arxiv": "2609.00210",
+ "version": "v1",
+ "title": "Localization of the Caro-Wei bound and its applications to bipartiteness",
+ "authors": [
+  "Aida Abiad",
+  "Hitesh Kumar",
+  "Shivaramakrishna Pragada"
+ ],
+ "date": "2026-08-31",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "We confirm a conjecture of Brause, Randerath, Rautenbach and Schiermeyer (2016) by proving a localized lower bound on the independence number of a graph that strengthens the classical bounds of Fajtlowicz (1978) and of Caro (1979) and Wei (1981), which in turn settles a conjecture by Bertram and Horák (1996). Our proof is based on a new Motzkin--Straus-type inequality involving local clique numbers and the independence number. We then apply the developed methods to study spectral and algebraic measures of graph bipartiteness. In particular, we extend a theorem of Brandt (1998) on spectral bipartiteness from regular $K_{r+1}$-free graphs to all $K_{r+1}$-free graphs, we improve a general upper bound for the least signless Laplacian eigenvalue of $K_{r+1}$-free graphs, and we disprove a conjecture of de Lima, Nikiforov and Oliveira (2016) in the case of $K_4$-free graphs.",
+ "problems": [
+  {
+   "id": "2609.00210-03",
+   "label": "conj:bipartiteness",
+   "attribution": "Erdős , Sudakov",
+   "statement": "Let $G$ be a finite simple graph on $n$ vertices containing no copy of $K_{r+1}$ (complete graph on $r+1$ vertices), where $r\\ge 2$ is an integer. Let $\\epsilon_b(G)$ be the minimum number of edges whose deletion makes $G$ bipartite (equivalently, $e(G)-\\mathrm{maxcut}(G)$). Conjecture:\n$$\\frac{\\epsilon_b(G)}{n^2}\\le \\begin{cases} 1/25 & r=2,\\\\ 1/9 & r=3,\\\\ \\frac{r-2}{4r} & r\\ge 4 \\text{ even},\\\\ \\frac{(r-1)^2}{4r^2} & r\\ge 4\\text{ odd}.\\end{cases}$$\nThe bounds are attained by the balanced blow-up of $C_5$ ($r=2$) and by the balanced Turán graph $T_r(n)$ ($r\\ge 3$, when $r\\mid n$). The case $r=2$ is the Erdős conjecture (open), $r=3$ was proved by Sudakov (2007), $r=5$ by Hu–Lidický–Martins–Norin–Volec (2021); the remaining cases $r=4$ and $r\\ge 6$ (Sudakov's conjecture) are open. The source states the inequality for all $n$ (not only asymptotically).",
+   "source_tex": "\\label{conj:bipartiteness} Let $G$ be a $K_{r+1}$-free graph of order $n$. Then\n\\[\\frac{\\epsilon_b(G)}{n^2} \\le\n\\begin{cases}\n\\frac{1}{25} & r= 2;\\\\\n\\frac{1}{9} & r = 3;\\\\\n\\frac{r-2}{4r} & r\\ge 4 \\text{ and even};\\\\\n\\frac{(r-1)^2}{4r^2} & r\\ge 4 \\text{ and odd}.\n\\end{cases}\\]",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2609.00210-04",
+   "label": "conj:algebraic_K_r_free",
+   "attribution": "de Lima, Nikiforov, and Oliveira",
+   "statement": "Let $G$ be a finite simple graph on $n$ vertices with adjacency matrix $A(G)$ and degree matrix $D(G)$. The signless Laplacian is $Q(G)=D(G)+A(G)$, and $q_n(G)$ is its smallest eigenvalue. This is the \"algebraic bipartiteness\": $q_n(G)=0$ iff $G$ has a bipartite connected component. $G$ is $K_{r+1}$-free if it contains no complete subgraph on $r+1$ vertices.\n\nConjecture (de Lima–Nikiforov–Oliveira, 2016): for every integer $r\\ge 3$ and every $K_{r+1}$-free graph $G$ of order $n$,\n$$\\frac{q_n(G)}{n}\\le 1-\\frac{2}{r}.$$\nEquality holds for the Turán graph $T_r(n)$ when $r\\mid n$.\n\nStatus: Abiad–Kumar–Pragada (2026) disprove the case $r=3$. They give a sequence of $K_4$-free graphs with $q_n(G_n)/n\\to (60-4\\sqrt5)/(137+7\\sqrt5)\\approx 0.33446>1/3$. They also prove the weaker bound $q_n(G)/n\\le (1-1/r)^2$ for all $r$. So the open question is the case $r\\ge 4$: does every $K_{r+1}$-free graph satisfy $q_n(G)/n\\le 1-2/r$, or is there a counterexample? The stronger form, uniqueness of $T_r(n)$ as maximizer, was already refuted by Oboudi (2022).",
+   "source_tex": "\\label{conj:algebraic_K_r_free}  Let $G$ be a $K_{r+1}$-free graph of order $n$ where $r\\ge 3$. Then\n    \\[ \\frac{q_n(G)}{n} \\le \\left(1-\\frac{2}{r}\\right).\\]",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2609.00210-05",
+   "label": null,
+   "attribution": null,
+   "statement": "Let $G$ be a finite simple (undirected, loopless, no multiple edges) triangle-free graph on $n$ vertices; connectedness is not assumed. Let $A(G)$ be its adjacency matrix, with eigenvalues $\\lambda_1(G)\\ge\\cdots\\ge\\lambda_n(G)$. Let $Q(G)=D(G)+A(G)$ be its signless Laplacian, where $D(G)$ is the diagonal degree matrix, with eigenvalues $q_1(G)\\ge\\cdots\\ge q_n(G)\\ge 0$.\n\nConjecture. For every such $G$:\n(i) $q_n(G)\\le 0.14\\,n$ (the source attributes this part with a \"cf.\" to Balogh–Clemen–Lidický–Norin–Volec, 2023);\n(ii) $\\lambda_1(G)+\\lambda_n(G)\\le 0.14\\,n$.\n\nRemark (from the source): the bound $0.14n$ is attained, for both $q_n$ and $\\lambda_1+\\lambda_n$, by the Higman–Sims graph $\\mathrm{SRG}(100,22,0,6)$, whose adjacency eigenvalues are $22,2,-8$ so that $q_n=\\lambda_1+\\lambda_n=14$, and by its blow-ups. For the balanced blow-up, where each vertex is replaced by an independent set of size $t$, one gets $q_n=\\lambda_1+\\lambda_n=14t=0.14\\cdot 100t$.",
+   "source_tex": "Let $G$ be a triangle-free graph of order $n$.\n\\begin{enumerate}[$(i)$]\n    \\item \\emph{(cf. \\cite{Balogh_Clemen_Felix_Lidicky_Norin_Volec_2023})} We have $q_n(G) \\leq 0.14 n$.\n    \\item We have $\\lambda_1(G) + \\lambda_n(G) \\leq 0.14 n$.\n\\end{enumerate}",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2609.00210-06",
+   "label": null,
+   "attribution": null,
+   "statement": "Let $G$ be a finite simple graph on $n$ vertices with adjacency matrix $A(G)$, degree matrix $D(G)$ and signless Laplacian $Q(G)=D(G)+A(G)$. Let $\\lambda_1(G)\\ge\\dots\\ge\\lambda_n(G)$ be the eigenvalues of $A(G)$ and let $q_n(G)$ be the smallest eigenvalue of $Q(G)$. Suppose $G$ is $K_{r+1}$-free (contains no complete subgraph on $r+1$ vertices). Conjecture:\n(i) for every $r\\ge 4$, $q_n(G)/n \\le 1-\\tfrac{2}{r}$;\n(ii) for every $r\\ge 3$, $(\\lambda_1(G)+\\lambda_n(G))/n \\le 1-\\tfrac{2}{r}$.\nBoth bounds are attained by the balanced complete $r$-partite (Turán) graph $T(n,r)$ when $r\\mid n$. For $r=3$, statement (i) is false: the paper shows $\\overline{K}_{n-5t}\\vee C_5^{(t)}$ (with $t\\approx\\frac{15+\\sqrt5}{95+11\\sqrt5}n$) has $q_n/n\\to\\frac{60-4\\sqrt5}{137+7\\sqrt5}>1/3$. No connectivity is assumed. Since $q_n=\\lambda_1+\\lambda_n$ for regular graphs, a regular counterexample to (i) would also refute (ii).",
+   "source_tex": "Let $G$ be a $K_{r+1}$-free of order $n$.\n\\begin{enumerate}[$(i)$]\n    \\item For $r \\ge 4$, we have\n     \\[ \\frac{q_n(G)}{n} \\leq  1 - \\frac{2}{r}.\\]\n     \\item For $r \\ge 3$, we have\n    \\[ \\frac{\\lambda_1(G)+\\lambda_n(G)}{n} \\leq  1 - \\frac{2}{r}.\\]\n\\end{enumerate}",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Spectral Graph Theory"
+}

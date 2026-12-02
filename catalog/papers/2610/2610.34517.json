@@ -1,0 +1,41 @@
+{
+ "arxiv": "2610.34517",
+ "version": "v1",
+ "title": "Generators and Lefschetz properties of general hyperplane arrangement apolar algebras",
+ "authors": [
+  "Jarosław Buczyński",
+  "Zach Teitler",
+  "Alexander Woo"
+ ],
+ "date": "2026-10-25",
+ "category": "math.AC",
+ "area": "Algebra",
+ "abstract": "Hyperplane arrangements are rich combinatorial, topological, and geometric objects with numerous applications. Apolarity is a method of turning a homogeneous polynomial into a finite graded Gorenstein algebra. Invariants of the apolar algebra of the defining equation of a hyperplane arrangement are invariants of the arrangement itself. We investigate such invariants, including the Hilbert function, minimal generators of the apolar ideal, and Lefschetz properties. The main focus of the article is on combinatorially general arrangements of degree d in dimension n with d between n and 2n-2. In this range, we determine the Hilbert function and conjecture that the same formula is valid for larger values of d too. Minimal generators of the apolar ideal in the initial degree are in natural bijection to the lines of the arrangement. The initial degree characterizes arrangements that are combinatorially general. Finally, we prove that the apolar algebra has the Weak Lefschetz Property and precisely characterize the Weak Lefschetz elements.",
+ "problems": [
+  {
+   "id": "2610.34517-01",
+   "label": "conj-higher-degree-hilbert-function",
+   "attribution": null,
+   "statement": "Let $\\Bbbk$ be a field of characteristic $0$ or of characteristic $p>d$, infinite (or sufficiently large). Let $S=\\Bbbk[x_1,\\dots,x_n]$ and let $T=\\Bbbk[\\alpha_1,\\dots,\\alpha_n]$ act on $S$ by apolarity (contraction/differentiation, $\\alpha_i$ dual to $x_i$). For a form $F\\in S_d$ put $\\Ann(F)=\\{\\theta\\in T:\\theta\\hook F=0\\}$ and $A_F=T/\\Ann(F)$, an Artinian Gorenstein graded algebra with socle degree $d$ and symmetric Hilbert function $H_F(i)=\\dim_\\Bbbk (A_F)_i$, $0\\le i\\le d$.\n\nA hyperplane arrangement of degree $d$ in dimension $n$ is given by $d$ linear forms $\\ell_1,\\dots,\\ell_d\\in S_1$; its defining equation is $F=\\ell_1\\cdots\\ell_d$. \"General arrangement\" means that $(\\ell_1,\\dots,\\ell_d)$ lies in a suitable nonempty Zariski-open subset of $(S_1)^d$ (this is strictly stronger than combinatorially general, i.e. every $n$ of the $\\ell_j$ linearly independent; the paper gives combinatorially general counterexamples such as $xyz(x^3+y^3+z^3-3xyz)$ and $xy(x+y)(x-y)$).\n\nConjecture. For every $n\\ge 1$ and every $d\\ge 2n$, for a general arrangement the apolar algebra $A_F$ has the Hilbert function given by formula (hf-high-degree) of the paper. The formula is not reproduced in the excerpt; from context (the remark that for $n=3$ the algebra is \"compressed, i.e. has maximal possible Hilbert function, as predicted by the conjecture\" and the claim about the initial degree), it is\n$$H_F(i)=\\min\\left\\{\\binom{i+n-1}{n-1},\\ \\binom{d-i+n-1}{n-1}\\right\\},\\qquad 0\\le i\\le d,$$\ni.e. $A_F$ is compressed. In particular the initial degree of $\\Ann(F)$ (the smallest degree with $\\Ann(F)_i\\neq 0$) equals $\\lfloor d/2\\rfloor+1$, the smallest integer strictly greater than $d/2$.\n\nAmbiguity: the exact equation (hf-high-degree) is not shown in the excerpt; the reading above as the compressed Hilbert function is inferred from the surrounding text.",
+   "source_tex": "\\label{conj-higher-degree-hilbert-function}\nFor a general arrangement of degree $d \\geqslant 2n$,\nif the field has characteristic $0$ or strictly greater than $d$ and is infinite or sufficiently large,\nthe apolar algebra of the defining equation of the arrangement has the Hilbert function given by \\eqref{eqn:hf-high-degree}.\nIn particular the initial degree of the annihilating ideal is the smallest integer strictly greater than $d/2$.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2610.34517-02",
+   "label": "conj_SLP",
+   "attribution": null,
+   "statement": "Let $\\Bbbk$ be a field of characteristic $0$ or of characteristic $p>d$, and assume $\\Bbbk$ is infinite (or \"sufficiently large\"; the source does not quantify this). Let $S=\\Bbbk[x_1,\\dots,x_n]$ and let $T=\\Bbbk[y_1,\\dots,y_n]$ act on $S$ by apolarity (contraction/differentiation, $y_i\\,\\lrcorner\\,$ acting as $\\partial/\\partial x_i$; in characteristic $p>d$ differentiation and contraction give isomorphic algebras in degrees $\\le d$). A hyperplane arrangement of degree $d$ in dimension $n$ is given by $d$ nonzero linear forms $\\ell_1,\\dots,\\ell_d\\in S_1$, with defining equation $F=\\ell_1\\cdots\\ell_d\\in S_d$. The arrangement is *combinatorially general* if its intersection lattice is that of a generic arrangement, i.e. every $k\\le n$ of the forms $\\ell_i$ are linearly independent (equivalently, every $n\\times n$ minor of the $n\\times d$ coefficient matrix is nonzero). (The excerpt does not repeat this definition; this is the standard meaning and the one used in the paper's abstract.) Let $\\mathrm{Ann}(F)=\\{g\\in T: g\\,\\lrcorner\\,F=0\\}$ and $A^F=T/\\mathrm{Ann}(F)$, a graded Artinian Gorenstein algebra with socle degree $d$. $A^F$ has the *Strong Lefschetz Property (SLP)* if there exists $\\alpha\\in T_1$ such that for all $i\\ge0$, $k\\ge1$ the multiplication map $\\alpha^k: A^F_i\\to A^F_{i+k}$ has full rank (is injective or surjective).\n\n**Conjecture.** Fix integers $n,d$ with $n\\le d\\le 2n-2$. Under the above hypotheses on $\\Bbbk$, for every combinatorially general arrangement of degree $d$ in dimension $n$ with defining equation $F$, the algebra $A^F$ has the SLP.\n\n(The paper proves the Weak Lefschetz Property in this range and determines the Hilbert function; the conjecture is supported only by computations on random examples. Note: it is a statement about *every* combinatorially general arrangement, not only generic ones, and the phrase \"sufficiently large\" field is not made precise.)",
+   "source_tex": "\\label{conj_SLP}\nFix integers $n,d$ such that $n \\leqslant d \\leqslant 2n-2$.\nAssume the characteristic of the field is zero or strictly greater than $d$.\nAssume also that the field is infinite, or sufficiently large.\nLet $F$ be the defining equation of a combinatorially general arrangement in $n$ dimensions of degree $d$.\nThen the apolar algebra $A^F$ has the Strong Lefschetz Property.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Commutative Algebra"
+}

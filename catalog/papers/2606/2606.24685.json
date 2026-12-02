@@ -1,0 +1,43 @@
+{
+ "arxiv": "2606.24685",
+ "version": "v1",
+ "title": "Reconfiguration of Nowhere-zero Flows",
+ "authors": [
+  "Daniel W. Cranston",
+  "Jiaao Li",
+  "Bo Su",
+  "Zhouningxin Wang",
+  "Ningyan Xu"
+ ],
+ "date": "2026-06-23",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "Fix an abelian group $A$, a graph $G$, and nowhere-zero $A$-flows $f'$ and $f''$ on $G$. Now $f'$ and $f''$ are \\emph{$A$-flow-adjacent} if there exists a cycle $C$ in $G$ such that $f'(e)-f''(e)=0$ for all edges $e\\notin E(C)$. And $f'$ and $f''$ are \\emph{$A$-flow-equivalent} if there exists a sequence $f_0,\\ldots,f_s$ of $A$-flows such that $f_0=f'$, $f_s=f''$, and $f_i$ and $f_{i-1}$ are $A$-flow-adjacent for all $i\\in[s]$. Given a group $A$, we seek conditions on a graph $G$ such that all $A$-flows on $G$ are pairwise $A$-flow-equivalent; in this case, we say that $G$ is \\emph{$A$-flow-connected}. Analogously, we define $k$-flow-connectedness for nowhere-zero (integer) $k$-flows. The notions of $A$-flow-connectedness and $k$-flow-connectedness were first investigated by Esperet et al., who showed, among other results, that every $2$-edge-connected graph is $A$-flow-connected whenever $A=\\mathbb{Z}_2^8$ or $|A| \\ge 1.15\\times 10^{694}$. In this paper, we first characterize the graphs that are $\\mathbb{Z}_3$-flow-connected and that are $3$-flow-connected. We show that every 2-edge-connected graph is $A$-flow-connected if and only if this is true for every 2-edge-connected cubic graphs. We show that all cubic bipartite graphs are $\\mathbb{Z}_4$-flow-connected, and construct other cubic graphs that are and are not $\\mathbb{Z}_4$-flow-connected. We conjecture that every Eulerian graph is $k$-flow-connected and $A$-flow-connected whenever $k$ or $|A|$ is even; and provide evidence for this conjecture. Finally, we consider $4$-edge-connected graphs $G$. Here, we show that $G$ is $A$-flow-connected whenever $|A|\\ge 5.3\\times 10^6$.",
+ "problems": [
+  {
+   "id": "2606.24685-01",
+   "label": null,
+   "attribution": null,
+   "statement": "Conventions: graphs are finite and may have parallel edges (loops are irrelevant). For a finite abelian group $A$ and a graph $G$, an $A$-flow is a pair $(D,f)$ where $D$ is an orientation of $G$ and $f:E(G)\\to A$ satisfies $\\sum_{e\\in E_D^+(v)} f(e)-\\sum_{e\\in E_D^-(v)} f(e)=0_A$ at every vertex $v$. It is nowhere-zero if $f(e)\\neq 0_A$ for every edge $e$. (By Tutte, $G$ has a nowhere-zero $\\mathbb{Z}_k$-flow iff it has a nowhere-zero integer $k$-flow, i.e. one with values in $\\{\\pm1,\\dots,\\pm(k-1)\\}$.)\n\nConjecture (Tutte; the paper restates it as background):\n(1) 5-Flow Conjecture: every 2-edge-connected graph has a nowhere-zero $\\mathbb{Z}_5$-flow.\n(2) 4-Flow Conjecture: every 2-edge-connected graph with no Petersen-graph minor has a nowhere-zero $\\mathbb{Z}_4$-flow.\n(3) 3-Flow Conjecture: every 4-edge-connected graph has a nowhere-zero $\\mathbb{Z}_3$-flow.\n\nNote: these are Tutte's classical conjectures, quoted as motivation. They are not the paper's own conjecture, which concerns the flow-connectedness of Eulerian graphs. There is also an inconsistency in the source: the abstract says \"$k$ or $|A|$ is even\", while the LaTeX abstract says \"at least 4\". That inconsistency affects only the paper's own conjecture, not this statement.",
+   "source_tex": "The 3 statements below all hold.\n\t\\begin{itemize}\n\t\t\\item Every 2-edge-connected graph has a nowhere-zero $\\Z_5$-flow.\n\t\t\\item Every 2-edge-connected graph with no Petersen minor has a nowhere-zero $\\Z_4$-flow.\n\t\t\\item Every 4-edge-connected graph has a nowhere-zero $\\Z_3$-flow.\n\t\\end{itemize}",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2606.24685-02",
+   "label": "conjA",
+   "attribution": null,
+   "statement": "Let $G$ be a finite graph (the source does not say explicitly whether parallel edges or loops are allowed; flow papers usually allow multigraphs, and the answer may depend on this, so it is an ambiguity). Fix a reference orientation $D$ of $G$. For an abelian group $A$, an $A$-flow is a map $f:E(G)\\to A\\setminus\\{0\\}$ satisfying Kirchhoff's law at every vertex with respect to $D$ (nowhere-zero). For an integer $k\\ge 1$, a (nowhere-zero) $k$-flow is an integer flow $f:E(G)\\to\\mathbb Z$ with $0<|f(e)|<k$ for every $e$. Two flows $f',f''$ of the same kind are adjacent if there is a cycle $C$ of $G$ with $f'(e)=f''(e)$ for every $e\\notin E(C)$. Equivalently, $f'-f''$ is a (possibly zero) flow supported on a single cycle, i.e. a constant multiple of the signed characteristic vector of $C$. $\\mathcal F(G,A)$ (resp. $\\mathcal F(G,k)$) is the graph whose vertices are the $A$-flows (resp. $k$-flows) of $G$, with edges given by this adjacency. By convention, the empty graph counts as connected.\n\nConjecture (Esperet et al.): for every graph $G$ and every positive integer $k$, $\\mathcal F(G,k)$ is connected if and only if $\\mathcal F(G,\\mathbb Z_k)$ is connected.\n\n(The direction \"$\\mathcal F(G,k)$ connected $\\Rightarrow$ $\\mathcal F(G,\\mathbb Z_k)$ connected\" is easy: reduction mod $k$ sends walks to walks, and by Tutte every $\\mathbb Z_k$-flow lifts to a $k$-flow. The open direction is the converse.)",
+   "source_tex": "For each graph $G$ and each positive integer $k$, the graph $\\F(G,k)$ is connected if and only if the graph $\\F(G,\\Z_k)$ is connected.\n\\label{conjA}",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Structural Graph Theory"
+}

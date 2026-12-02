@@ -1,0 +1,87 @@
+{
+ "arxiv": "2609.06717",
+ "version": "v2",
+ "title": "Residual structure and growing inversion-monotonicity regions for 1324-avoiding permutations",
+ "authors": [
+  "Lingsen Meng"
+ ],
+ "date": "2026-09-06",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "Let $a(n,k)$ be the number of $1324$-avoiding permutations of length $n$ with $k$ inversions. Linusson and Verkama proved $a(n,k)\\le a(n+1,k)$ for $k\\le2n-7$. We study the obstruction beyond that line: the residuals $\\mathcal R_{δ,n}$, namely the indecomposable, non-almost-decomposable avoiders at defect $δ=k-2n+7$. Contracting maximal increasing consecutive runs reduces residuality to a quadratic equation on a finite family of skeletons. It follows that, for every fixed $δ$, the eventual count has the form $|\\mathcal R_{δ,n}|=A_δn^2+B_δn+C_δ$. Our central uniform result determines the quadratic coefficient at every defect: with $P(q)=\\prod_{j\\ge1}(1-q^j)^{-1}$, $\\sum_{δ\\ge0}A_δq^δ=4q^3(1+q)P(q)^2/(1-q)^2$. This is a formula for the leading coefficient of the residual count, not for the full count. The same structural estimates give computer-assisted proofs of $a(n,k)\\le a(n+1,k)$ for every $n\\ge1$ and $k\\le2n+6$, and of regions whose width grows with $n$: for $n\\ge2^{16},2^{18},2^{20}$ the defect may be as large as $\\lfloor\\sqrt n/4\\rfloor$, $\\lfloor\\sqrt n/3\\rfloor$, $\\lfloor\\sqrt n/2\\rfloor$, respectively. More generally, every fixed $c<\\sqrt2\\log(5)/\\log(68)$ is admissible for all sufficiently large $n$. The three added fixed defects $11,12,13$ use complete catalogue and rational-sum certificates supplied in the accompanying archival supplement. The leading-coefficient theorem is obtained from a complete finite classification of marked rank-three cores and all-parameter extension lemmas. We also determine the exact rank-three stabilization onset, while keeping it separate from the still unknown onset of the complete residual count. The unrestricted Claesson--Jel'inek--Steingr'imsson conjecture, the full residual polynomials, and the sharp global base-length bound remain open.",
+ "problems": [
+  {
+   "id": "2609.06717-01",
+   "label": "conj:cat",
+   "attribution": null,
+   "statement": "Let $\\mathrm{Av}_n(1324)$ be the set of permutations of length $n$ avoiding the pattern $1324$, and $\\operatorname{inv}$ the number of inversions. For a $1324$-avoider $\\pi$ of length $n$ define its defect $\\delta(\\pi)=\\operatorname{inv}(\\pi)-2n+7$. A residual of defect $\\delta$ and length $n$ is a $1324$-avoider $\\pi$ of length $n$ with $\\delta(\\pi)=\\delta$ that is indecomposable (not a direct sum $\\alpha\\oplus\\beta$ of two nonempty permutations) and not almost-decomposable. The latter notion comes from the paper and from Linusson–Verkama, and is not defined in the excerpt. Write $\\mathcal R_{\\delta,n}$ for the set of such residuals. The skeleton $\\mathrm{sk}(\\pi)$ is the reduced permutation obtained by contracting each maximal increasing consecutive run of $\\pi$ to a single point, i.e. each maximal factor of entries $i,i+1,\\dots,i+j$ in consecutive positions (presumed reading). Let $\\Sigma^{(N)}_\\delta=\\{\\mathrm{sk}(\\pi):\\pi\\in\\mathcal R_{\\delta,n},\\ 6\\le n\\le N\\}$, and let $\\Sigma_\\delta$ be the union over all $N$ of the $\\Sigma^{(N)}_\\delta$, together with the finitely many skeletons of residuals of length $\\le5$. These are the decreasing permutations $321$ and $4321$ at $\\delta=5$, $4321$ at $\\delta=6$ and $54321$ at $\\delta=7$, which the paper adjoins. The paper proves that $\\Sigma_\\delta$ is finite, with all members of length $\\le 8\\delta+25$. Computation gives $|\\Sigma^{(22)}_\\delta|=2,21,113,422,1234,2941,6295,12495,22978,40269$ for $\\delta=1,\\dots,10$, with maximal skeleton lengths $5,7,9,11,13,13,14,15,15,16$.\n\nConjecture: for every $1\\le\\delta\\le10$, $\\Sigma_\\delta=\\Sigma^{(22)}_\\delta$ (with the decreasing skeletons adjoined at $\\delta=5,6,7$). Equivalently, no residual of any length $n>22$ has a skeleton that is not already the skeleton of a residual of length $\\le22$.\n\nAmbiguity note: the precise definitions of \"almost-decomposable\", of the skeleton contraction, and of the paper's membership criterion for a reduced permutation to lie in $\\Sigma_\\delta$ are not given in the excerpt. The statement is only fully pinned down with the paper.",
+   "source_tex": "\\label{conj:cat}\n$\\Sigma_\\delta=\\Sigma^{(22)}_\\delta$ for $1\\le\\delta\\le10$.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2609.06717-02",
+   "label": "conj:skel",
+   "attribution": null,
+   "statement": "Let $\\mathrm{Av}_n(1324)$ be the set of permutations of $[n]$ avoiding the pattern $1324$, and $\\mathrm{inv}(\\pi)$ the number of inversions. For $\\pi\\in\\mathrm{Av}_n(1324)$ with $k=\\mathrm{inv}(\\pi)$, define its defect $\\delta(\\pi)=k-2n+7$. A permutation is decomposable if it is a nontrivial direct sum $\\alpha\\oplus\\beta$, and indecomposable otherwise. \"Almost decomposable\" is used in the sense of Claesson–Jelínek–Steingrímsson / Linusson–Verkama. Roughly, it means the permutation becomes decomposable after removing a single entry, but the precise definition is NOT given in the excerpt. A residual of defect $\\delta$ and length $n$ is a 1324-avoider $\\pi\\in\\mathrm{Av}_n(1324)$ with $\\delta(\\pi)=\\delta$ that is indecomposable and not almost decomposable. The set of these is $\\mathcal R_{\\delta,n}$. The skeleton $\\mathrm{sk}(\\pi)$ is obtained by contracting each maximal increasing consecutive run to a single point and standardizing. Presumably a run is a maximal factor $\\pi(i),\\pi(i+1),\\dots,\\pi(j)$ with $\\pi(t+1)=\\pi(t)+1$; the exact convention is not given in the excerpt. Let $\\Sigma_\\delta$ be the set of skeletons of residuals of defect $\\delta$, over all lengths $n$.\n\nConjecture: every $\\sigma\\in\\Sigma_\\delta$ has length at most $2\\delta+3$. Equivalently, every residual $\\pi$ satisfies $\\delta(\\pi)\\ge\\lceil(|\\mathrm{sk}(\\pi)|-3)/2\\rceil$.\n\nKnown results: the paper proves $|\\sigma|\\le 8\\delta+25$ for every $\\sigma\\in\\Sigma_\\delta$. Enumeration of all residuals of length $\\le 22$ confirms the conjectured bound for $\\delta\\le10$. It is tight for skeleton lengths $s=5,\\dots,13$. For $s=14,15,16$ the observed minimal defect is $7,8,10$, strictly above the bound.",
+   "source_tex": "\\label{conj:skel}\nEvery $\\sigma\\in\\Sigma_\\delta$ has length at most $2\\delta+3$; equivalently, every residual $\\pi$ satisfies\n$\\delta(\\pi)\\ge\\big\\lceil(|\\sk(\\pi)|-3)/2\\big\\rceil$.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2609.06717-03",
+   "label": "conj:del",
+   "attribution": null,
+   "statement": "Let $\\Av_n(1324)$ be the set of permutations of $[n]$ avoiding the pattern $1324$, and for $\\pi\\in\\Av_n(1324)$ let $\\inv(\\pi)$ be its number of inversions. The defect of $\\pi$ is $\\delta(\\pi)=\\inv(\\pi)-2n+7$. A permutation is decomposable if it is a direct sum $\\alpha\\oplus\\beta$ of two nonempty permutations, and indecomposable otherwise. A residual of length $n$ at defect $\\delta$ is a $1324$-avoiding permutation of length $n$ with defect $\\delta$ that is indecomposable and not almost-decomposable. \"Almost-decomposable\" follows Linusson–Verkama (LV) and the paper; its exact definition is not reproduced in the excerpt. The set of residuals is $\\mathcal R_{\\delta,n}$. The skeleton $\\sk(\\pi)$ is obtained by contracting every maximal increasing consecutive run of $\\pi$ to a single entry and standardizing. A run here is a maximal factor of adjacent positions whose values are consecutive and increasing, $\\pi_i,\\pi_i+1,\\dots$. Then $\\pi=\\sigma[b]$ is the inflation of the skeleton $\\sigma$ by identity blocks of sizes $b_j$. For an entry $x$ of $\\pi$, let $D(x)$ be the number of entries of $\\pi$ that form an inversion with $x$, and let $\\pi\\setminus x$ be the standardized permutation obtained by deleting $x$. The deletion of $x$ is called admissible if $\\pi\\setminus x$ is again a residual and\n$$2D(x)\\ \\ge\\ 4+\\big(|\\sk(\\pi)|-|\\sk(\\pi\\setminus x)|\\big).$$\nConjecture: every residual $\\pi$ of length $n\\ge 10$, at any defect, has an entry $x$ whose deletion is admissible.\n(Ambiguity: the precise definitions of \"almost-decomposable\" and of the skeleton (run contraction) come from the paper and from LV and are not fully contained in the excerpt. The statement is not determined without them.)",
+   "source_tex": "\\label{conj:del}\nEvery residual of length at least $10$ admits an admissible deletion.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2609.06717-04",
+   "label": "conj:hubs",
+   "attribution": null,
+   "statement": "Let $\\tau\\in S_m$ ($m\\ge 2$) be a permutation avoiding the pattern $1324$ (no indices $i<j<k<l$ with $\\tau_i<\\tau_k<\\tau_j<\\tau_l$). Assume $\\tau$ is sum-indecomposable, i.e. there is no $1\\le r<m$ with $\\{\\tau_1,\\dots,\\tau_r\\}=\\{1,\\dots,r\\}$ (equivalently, its inversion graph is connected). The inversion graph $G(\\tau)$ has vertex set $\\{1,\\dots,m\\}$ (positions) and an edge $\\{i,j\\}$, $i<j$, whenever $\\tau_i>\\tau_j$. Write $\\operatorname{inv}(\\tau)=m-1+\\gamma$, so $\\gamma\\ge 0$ is the cyclomatic number of the connected graph $G(\\tau)$. An entry (vertex) meets an inversion (edge) if it is one of its endpoints.\n\nConjecture. (a) There exist three positions $i_1,i_2,i_3$ such that at most $\\gamma$ inversions of $\\tau$ avoid all of $i_1,i_2,i_3$ (i.e. $|E(G(\\tau)-\\{i_1,i_2,i_3\\})|\\le\\gamma$). (b) $G(\\tau)$ has a vertex cover of size at most $\\gamma+2$.\n\n(Interpretation note: \"indecomposable\" is read as sum-indecomposable, consistent with the paper's $\\gamma=0$ theorem; for $m\\le 3$ part (a) is trivial. The case $\\gamma=0$ is proved in the paper.)",
+   "source_tex": "\\label{conj:hubs}\nLet $\\tau$ be an indecomposable $1324$-avoiding permutation of length $m$ with $\\inv(\\tau)=m-1+\\gamma$, so\nthat $\\gamma$ is the cyclomatic number of its inversion graph in the sense of \\cite{TV}. Then three entries of\n$\\tau$ meet all but at most $\\gamma$ of its inversions; and $\\gamma+2$ entries meet all of them.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2609.06717-05",
+   "label": "conj:K",
+   "attribution": "base inequality",
+   "statement": "Let $\\Av_n(1324)$ be the set of permutations of length $n$ that avoid the pattern 1324, and let $\\inv(\\pi)$ be the number of inversions. For a 1324-avoider $\\pi$ of length $n$, define its defect $\\delta(\\pi)=\\inv(\\pi)-2n+7$. A *residual* is a 1324-avoider $\\pi$ that is indecomposable (not a direct sum $\\alpha\\oplus\\beta$ with both parts nonempty) and not \"almost-decomposable\" (a notion from the Linusson–Verkama framework that the excerpt does not define). $\\mathcal R_{\\delta,n}$ is the set of residuals of length $n$ and defect $\\delta$. Contract every maximal run of consecutive increasing values to get a *skeleton* $\\sigma$. A *base residual* $\\rho=\\sigma[\\ell]$ is a particular residual obtained from a skeleton $\\sigma$ by a choice of run lengths $\\ell$. The excerpt does not define this exactly; it seems to be the minimal or base inflation of the skeleton that is still residual.\n\n**Conjecture.** Every base residual $\\rho$ satisfies $|\\rho|\\le\\delta(\\rho)+8$. Equivalently, $\\inv(\\rho)\\ge 3|\\rho|-15$.\n\nKnown: it was checked for every base residual with $|\\rho|\\le20$ and $\\delta\\le12$, and with $|\\rho|\\le22$ and $\\delta\\le10$. The bound is sharp: equality holds exactly for 4358129111067 and 56213101147998 ($\\delta=3$, length 11), and for 4357281011113129 6 and 8521313461271191110 ($\\delta=5$, length 13). Ambiguity: the precise definitions of \"almost-decomposable\" and \"base residual\" ($\\sigma[\\ell]$) are in earlier parts of the paper and are not reproduced here.",
+   "source_tex": "\\label{conj:K}\nEvery base residual $\\rho$ satisfies $|\\rho|\\le\\delta(\\rho)+8$; equivalently $\\inv(\\rho)\\ge3|\\rho|-15$.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2609.06717-06",
+   "label": "conj:Kdel",
+   "attribution": null,
+   "statement": "Setting. For a permutation $\\rho$ of length $n=|\\rho|$ let $\\operatorname{inv}(\\rho)$ be its number of inversions. $\\rho$ avoids $1324$ if it has no subsequence order-isomorphic to $1324$. A $1324$-avoider $\\rho$ of length $n$ with $k$ inversions has defect $\\delta(\\rho)=k-2n+7$. A residual is a $1324$-avoider that is (direct-sum) indecomposable and not \"almost-decomposable\" (Meng, following Linusson–Verkama). A base residual is a residual that is not obtained from a smaller skeleton by inflating maximal increasing consecutive runs (the canonical irreducible representatives of the run-contraction/skeleton reduction). The inversion degree $D(x)$ of an entry $x$ is the number of inversions of $\\rho$ that involve $x$. $\\rho\\setminus x$ is the permutation obtained by deleting $x$ and standardizing.\n\nConjecture. Every base residual $\\rho$ with $|\\rho|\\ge 14$ and $\\delta(\\rho)\\le |\\rho|-9$ has an entry $x$ with $D(x)\\ge 3$ such that $\\rho\\setminus x$ is again a base residual.\n\nRemarks. (i) By the paper's Proposition, this conjecture implies the base inequality: $|\\rho|\\le\\delta(\\rho)+8$ for every base residual, i.e. $\\operatorname{inv}(\\rho)\\ge 3|\\rho|-15$. (ii) Conversely, if the base inequality holds, the hypothesis $\\delta(\\rho)\\le|\\rho|-9$ never holds, so this conjecture becomes vacuously true; the two are therefore essentially equivalent. (iii) AMBIGUITY: the precise definitions of \"almost-decomposable\" and \"base residual\" appear only earlier in the paper and are not reproduced in the excerpt; the statement above relies on the paper's definitions.",
+   "source_tex": "\\label{conj:Kdel}\nEvery base residual $\\rho$ with $|\\rho|\\ge14$ and $\\delta(\\rho)\\le|\\rho|-9$ has an entry of inversion\ndegree at least three whose deletion is again a base residual.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Permutations & Patterns"
+}

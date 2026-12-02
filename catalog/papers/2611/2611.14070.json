@@ -1,0 +1,41 @@
+{
+ "arxiv": "2611.14070",
+ "version": "v1",
+ "title": "Treewidth versus Hadwiger number: Graph classes with dominated balanced separators are quasi-linearly treewidth-Hadwiger bounded",
+ "authors": [
+  "Clément Dallard",
+  "J. Pascal Gollin",
+  "Andrea Munaro"
+ ],
+ "date": "2026-11-10",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "In a hereditary graph class $\\mathcal{G}$, the treewidth of a graph in $\\mathcal{G}$ is bounded by a function of the size of a largest clique minor of the graph if and only if the class $\\mathcal{G}$ excludes some planar graph as an induced minor. Campbell et al. (arXiv 2024) conjectured that such a bounding function can always be chosen to be linear. We verify this conjecture for several classes of graphs (including even-hole-free graphs) and show that if a hereditary graph class $\\mathcal{G}$ has dominated binary-weighted balanced separators, then the bounding function can be taken to be in ${O(h \\log h)}$, where $h$ is the Hadwiger number. We say that $\\mathcal{G}$ has dominated binary-weighted balanced separators if, for every ${G \\in \\mathcal{G}}$ and every $\\mathsf{w} \\colon V(G) \\to \\{0,1\\}$, there is a set ${D \\subseteq V(G)}$ of bounded size so that deleting the closed neighbourhood $N_G[D]$ of $D$ leaves each component with at most a fixed fraction of the total weight of $G$. Our result reduces the quasi-linear weakening of the conjecture of Campbell et al. to a conjecture of Gartland and Lokshtanov stating that every graph class excluding a planar graph as an induced minor admits dominated binary-weighted balanced separators.",
+ "problems": [
+  {
+   "id": "2611.14070-01",
+   "label": "conj:main",
+   "attribution": "Campbell et al",
+   "statement": "All graphs are finite and simple. For a graph $G$, $\\mathsf{tw}(G)$ denotes its treewidth and $\\mathsf{had}(G)$ its Hadwiger number (the largest $h$ such that $K_h$ is a minor of $G$). A graph class $\\mathcal{G}$ is hereditary if it is closed under taking induced subgraphs (and under isomorphism). A hereditary class $\\mathcal{G}$ is $(\\mathsf{tw},\\mathsf{had})$-bounded if there is a function $f:\\mathbb{N}\\to\\mathbb{N}$ such that $\\mathsf{tw}(G)\\le f(\\mathsf{had}(G))$ for every $G\\in\\mathcal{G}$. Equivalently (Campbell et al. 2024), $\\mathcal{G}$ excludes some planar graph $H$ as an induced minor, where $H$ is an induced minor of $G$ if $H$ can be obtained from $G$ by deleting vertices and contracting edges (simplifying parallel edges). The class is linearly $(\\mathsf{tw},\\mathsf{had})$-bounded if such an $f$ can be chosen with $f(h)=O(h)$, i.e. there is a constant $c=c(\\mathcal{G})$ with $\\mathsf{tw}(G)\\le c\\cdot\\mathsf{had}(G)$ (up to an additive constant) for all $G\\in\\mathcal{G}$.\n\nConjecture (Campbell et al.): Every $(\\mathsf{tw},\\mathsf{had})$-bounded hereditary graph class is linearly $(\\mathsf{tw},\\mathsf{had})$-bounded. Equivalently: for every planar graph $H$ there is a constant $c_H$ such that every $H$-induced-minor-free graph $G$ satisfies $\\mathsf{tw}(G)\\le c_H\\,\\mathsf{had}(G)$ (it suffices to take $\\mathcal{G}=\\mathcal{F}_{im}(H)$, the class of all $H$-induced-minor-free graphs, with $H$ ranging over planar graphs, or grids).",
+   "source_tex": "\\label{conj:main}\n    Every ${(\\tw,\\had)}$-bounded hereditary graph class is linearly ${(\\tw,\\had)}$-bounded.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2611.14070-02",
+   "label": "conj:balancedseps",
+   "attribution": null,
+   "statement": "All graphs are finite and simple. A graph $H$ is an \\emph{induced minor} of $G$ if $H$ can be obtained from $G$ by deleting vertices and contracting edges. For a graph $H$, let $\\mathcal{F}_{\\mathsf{im}}(H)$ be the class of all graphs that do not contain $H$ as an induced minor. This class is hereditary, meaning it is closed under induced subgraphs. For $S\\subseteq V(G)$, $N[S]$ is the closed neighbourhood of $S$: the set $S$ together with all its neighbours. For $\\mathsf{w}:V(G)\\to\\{0,1\\}$ and $X\\subseteq V(G)$, write $\\mathsf{w}(X)=\\sum_{v\\in X}\\mathsf{w}(v)$.\n\nDefinition: for a positive integer $d$ and a real $c\\in[1/2,1)$, a hereditary class $\\mathcal{G}$ has \\emph{$d$-dominated binary-weighted $c$-balanced separators} if, for every $G\\in\\mathcal{G}$ and every $\\mathsf{w}:V(G)\\to\\{0,1\\}$, there is a set $S\\subseteq V(G)$ with $|S|\\le d$ such that every connected component $C$ of $G-N[S]$ satisfies $\\mathsf{w}(V(C))\\le c\\cdot \\mathsf{w}(V(G))$.\n\nConjecture (Gartland–Lokshtanov, stated in the binary-weighted form of Dallard–Gollin–Munaro): for every planar graph $H$ there exist a positive integer $d=d(H)$ and some $c=c(H)\\in[1/2,1)$ such that $\\mathcal{F}_{\\mathsf{im}}(H)$ has $d$-dominated binary-weighted $c$-balanced separators.\n\nRemarks:\n- The original formulation uses only constant weightings $\\mathsf{w}$ and fixes $c=1/2$. The paper states that the two formulations are equivalent and sketches the proof in its appendix.\n- Since every planar graph is an induced minor of a sufficiently large grid, it is enough to prove the conjecture for $H$ equal to the $k\\times k$ grid (or a similar grid-like graph), for every $k$.\n- The paper proves the conjecture for several $H$, including paths, cycles, fans and wheels.",
+   "source_tex": "\\label{conj:balancedseps}\n    For every planar graph~$H$ there exists a positive integer~$d$ and a~${c \\in \\halftoone}$ such that $\\Free{im}{H}$ has $d$-dominated binary-weighted $c$-balanced separators.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Structural Graph Theory"
+}

@@ -1,0 +1,88 @@
+{
+ "arxiv": "2609.20505",
+ "version": "v1",
+ "title": "Computational results on sums of a prime with squares or cubes",
+ "authors": [
+  "Kenny Applegate",
+  "Kyle Pratt"
+ ],
+ "date": "2026-09-17",
+ "category": "math.NT",
+ "area": "Number Theory",
+ "abstract": "One conjectures that all integers greater than 14 are the sum of an odd prime and two positive squares. We prove that all integers $n$ with $14<n<10^{26}$ can be represented in this manner. Along the way, we investigate sums of a prime and one square and then ``bootstrap'' to get our results on sums of a prime and two squares. We also show that all integers between $308$ and $10^{16}$ can be represented as the sum of an odd prime and two positive cubes. Our methods require the determination of the integral points on various elliptic curves.",
+ "problems": [
+  {
+   "id": "2609.20505-01",
+   "label": "conj:prime squares",
+   "attribution": null,
+   "statement": "Conjecture. For every integer $n>14$ there exist an odd prime $p$ and positive integers $x,y\\ge 1$ such that $n=p+x^2+y^2$.\n\nContext: Hooley (1957, under GRH) and Linnik (1960, unconditionally) proved that every sufficiently large integer is a sum of a prime and two squares. Their versions allow general squares, possibly zero. The \"sufficiently large\" threshold is not explicit. The paper verifies the statement computationally for all $14<n<10^{26}$. So the open part is to close the gap between $10^{26}$ and an explicit Linnik-type threshold, or to give an argument that works for all $n$.",
+   "source_tex": "\\label{conj:prime squares}\n    If $n>14$, then $n=p+x^2+y^2$, where $p$ is an odd prime and $x, y$ are positive integers.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2609.20505-02",
+   "label": "conj:prime square",
+   "attribution": null,
+   "statement": "Conjecture. Let $n$ be an integer with $n > 21679$ such that $n$ is not a perfect square. Then there exist an odd prime $p$ and a positive integer $x \\ge 1$ with $n = p + x^2$.\n\nRemarks/conventions: \"prime\" means a positive rational prime; $p=2$ is not allowed; $x=0$ is not allowed. Perfect squares $n=m^2$ are excluded because $m^2 - x^2 = (m-x)(m+x)$ is prime only when $x = m-1$ and $2m-1$ is prime, so infinitely many squares are (conjecturally) not representable. The number $21679$ is conjectured to be the largest non-square integer with no such representation. This is an explicit form of Hardy–Littlewood's Conjecture H (finiteness of the set of non-squares that are not a prime plus a square). The paper (Applegate–Pratt) verifies it computationally for all $n \\le 10^{14}$ and uses it as an input; it is not proved in general.",
+   "source_tex": "\\label{conj:prime square}\n    If $n>21679$ is an integer that is not a square, then $n=p+x^2$, where $p$ is an odd prime and $x$ is a positive integer.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2609.20505-03",
+   "label": "conj:prime cubes",
+   "attribution": null,
+   "statement": "Conjecture. For every integer $n > 308$ there exist an odd prime $p$ and positive integers $x, y \\ge 1$ such that $n = p + x^3 + y^3$. (Here $x$ and $y$ need not be distinct, and the order does not matter. The paper says $308$ is conjectured to be the largest exception. The authors verify the statement computationally for all $308 < n < 10^{16}$.)",
+   "source_tex": "\\label{conj:prime cubes}\n    If $n>308$ is a positive integer, then $n=p+x^3+y^3$, where $p$ is an odd prime and $x,y$ are positive integers.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2609.20505-04",
+   "label": "conj:prime cube",
+   "attribution": null,
+   "statement": "Conjecture. Let $n$ be an integer with $n > 78526384$ such that $n$ is not a perfect cube, i.e. $n \\neq m^3$ for every integer $m$. Then there exist an odd prime $p$ and a positive integer $x \\ge 1$ such that $n = p + x^3$.\n\nRemarks. (i) Cubes have to be excluded: if $n=m^3$, then $n-x^3=(m-x)(m^2+mx+x^2)$, and this is prime only when $m-x=1$, which happens only rarely. (ii) The authors think $78526384$ is the largest non-cube integer with no such representation, and they report checking the conjecture up to $10^{12}$. (iii) This is the cubic analogue of Hardy–Littlewood's Conjecture H (a non-square integer is $p+x^2$ for all sufficiently large $n$). The statement covers infinitely many $n$, so it cannot be settled by any finite computation, although a single counterexample $n$ would refute it and could be checked exactly.",
+   "source_tex": "\\label{conj:prime cube}\n    If $n>78526384$ is an integer that is not a cube, then $n=p+x^3$, where $p$ is an odd prime and $x$ is a positive integer.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2609.20505-05",
+   "label": null,
+   "attribution": null,
+   "statement": "Let $n>8$ be an integer and $t=\\lfloor n^{1/3}\\rfloor$ (so $t^3\\le n<(t+1)^3$). Conjecture: the three nonnegative integers $n-t^3$, $n-(t-1)^3$, $n-(t-2)^3$ are not all perfect cubes of integers. Equivalently: there are no integers $t\\ge 2$ and $a,b,c\\ge 0$ with $a\\le 3^{1/3}\\cdots$ i.e. $0\\le a^3<3t^2+3t+1$, such that\n$$t^3+a^3=(t-1)^3+b^3=(t-2)^3+c^3$$\n(with $n=t^3+a^3>8$). Since $n-t^3\\ge 0$, the cubes involved are automatically nonnegative; whether $0$ counts as a cube does not matter, because $a=0$ would force $3t^2-3t+1=b^3$, i.e. $b^3+(t-1)^3=t^3$, impossible for $t\\ge 2$ by Fermat's theorem for exponent 3. The paper also poses the stronger version (its Conjecture \"3 cubes\"): for all positive integers $a,b,c,t$, the integers $t^3+a^3$, $(t-1)^3+b^3$, $(t-2)^3+c^3$ are not all equal. Over $\\mathbb{Z}$ without positivity there are trivial solutions $a=-t,b=-(t-1),c=-(t-2)$ and the nontrivial one $t=6,a=-3,b=4,c=5$.",
+   "source_tex": "Let $n>8$ be a positive integer, and let $t=\\lfloor n^{1/3}\\rfloor$. Then $n-t^3$, $n-(t-1)^3$, and $n-(t-2)^3$ are not all cubes.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2609.20505-06",
+   "label": "conj:3 cubes",
+   "attribution": null,
+   "statement": "Conjecture. There are no positive integers $a,b,c,t$ such that\n$$t^3+a^3=(t-1)^3+b^3=(t-2)^3+c^3.$$\nHere $t\\ge 1$, so $t-1$ and $t-2$ may be $0$ or negative when $t\\in\\{1,2\\}$. Small-case checks show there are no solutions for $t\\le 2$. Context: this is a stronger form of the claim that for $n>8$ and $t=\\lfloor n^{1/3}\\rfloor$, the numbers $n-t^3$, $n-(t-1)^3$ and $n-(t-2)^3$ are not all cubes. If negative values are allowed, there are trivial solutions $a=-t$, $b=-(t-1)$, $c=-(t-2)$ and the nontrivial solution $(t,a,b,c)=(6,-3,4,5)$. The authors' brute-force search found no counterexample with $t<10^4$.",
+   "source_tex": "\\label{conj:3 cubes}\n    For any positive integers $a, b, c, t$, the integers $t^3+a^3$, $(t-1)^3+b^3$, and $(t-2)^3+c^3$ are not all equal.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Analytic Number Theory"
+}

@@ -1,0 +1,41 @@
+{
+ "arxiv": "2611.08316",
+ "version": "v1",
+ "title": "$p$-parity conjecture for Panchishkin Galois representations",
+ "authors": [
+  "Subham Garai",
+  "Somnath Jha",
+  "Sudhanshu Shekhar"
+ ],
+ "date": "2026-11-05",
+ "category": "math.NT",
+ "area": "Number Theory",
+ "abstract": "Let $p$ be an odd prime, and let $V_1$ and $V_2$ be symplectic self-dual $p$-adic de Rham representations of $G_{\\mathbb{Q}}$ that are pure (of weight $-1$) and satisfy the Panchishkin condition at $p$. Suppose that $V_1$ and $V_2$ are residually isomorphic, compatibly with their Panchishkin filtrations. We prove the relative $p$-parity conjecture relating the ratio of the global root numbers of $V_1$ and $V_2$ to the difference of their Bloch-Kato Selmer dimensions. We have no restriction on the dimension of the Galois representation, the Hodge-Tate weights or the monodromy operator at $p$, and the residual isomorphism need not be symplectic. The proof expresses ratios of local root numbers in terms of local invariants over the cyclotomic $\\mathbb{Z}_p$-extension: a new invariant introduced at $p$, and local Iwasawa $λ$-invariants at $\\ell\\neq p$. Both are compatible with the arithmetic local constants of Mazur-Rubin and Nekovář. A key input, proved using Sen theory, is that the Bloch-Kato and strict local conditions at $p$ coincide over the cyclotomic $\\mathbb{Z}_p$-extension, generalising results of Coates-Greenberg and Nekovář. As applications, we obtain new cases of the $p$-parity conjecture, including cases of rank greater than two: Artin twists of CM Hida families, orthogonal Artin twists of ordinary modular forms, symmetric cubes along Hida families, and families of abelian surfaces, together with unconditional numerical examples.",
+ "problems": [
+  {
+   "id": "2611.08316-01",
+   "label": "p-parity",
+   "attribution": null,
+   "statement": "Fix an odd prime $p$, a number field $L$, a number field $F$ (coefficients) and a prime $\\mathfrak p \\mid p$ of $F$. Let $V$ be a finite-dimensional $F_{\\mathfrak p}$-vector space with a continuous action of $G_L = \\mathrm{Gal}(\\bar{\\mathbb Q}/L)$ such that:\n(i) $V$ is unramified at all but finitely many primes of $L$;\n(ii) $V$ is de Rham at every prime of $L$ above $p$;\n(iii) $V$ is symplectic self-dual: there is a nondegenerate alternating $G_L$-equivariant pairing $V \\times V \\to F_{\\mathfrak p}(1)$, so that $V \\cong V^*(1) := \\mathrm{Hom}_{F_{\\mathfrak p}}(V, F_{\\mathfrak p}(1))$, where $F_{\\mathfrak p}(1)$ is $F_{\\mathfrak p}$ twisted by the $p$-adic cyclotomic character.\nLet $S_{\\mathrm{BK}}(V/L) \\subseteq H^1(L,V)$ be the Bloch–Kato Selmer group (local conditions: $H^1_f$ at every place, i.e. unramified classes at $v \\nmid p$ and $\\ker(H^1(L_v,V)\\to H^1(L_v, V\\otimes B_{\\mathrm{crys}}))$ at $v\\mid p$). Let $W(V) = \\prod_v W(V_v) \\in \\{\\pm1\\}$ be the global root number, the product over all places $v$ of $L$ of the local Deligne–Langlands $\\varepsilon$-factor signs of the Weil–Deligne representations attached to $V|_{G_{L_v}}$ (via Grothendieck's monodromy theorem for $v\\nmid p$, via Fontaine's $D_{\\mathrm{pst}}$ for $v\\mid p$, and via the Hodge structure / archimedean recipe at infinite places), as in the paper's definition. Conjecture ($p$-parity):\n$$W(V) = (-1)^{\\dim_{F_{\\mathfrak p}} S_{\\mathrm{BK}}(V/L) - \\dim_{F_{\\mathfrak p}} H^0(L,V)}.$$\n(If $V$ is moreover pure of weight $-1$, then $H^0(L,V)=0$.) This is the mod-2 shadow of the Bloch–Kato conjecture $\\mathrm{ord}_{s=0}L(M,s) = \\dim S_{\\mathrm{BK}}(V^*(1)/L) - \\dim H^0(L,V^*(1))$ for $V = M_{\\mathfrak p}$, since $W(V)$ is expected to be the sign of the functional equation. The paper proves only the relative version for pairs $V_1, V_2$ over $\\mathbb Q$ that are pure of weight $-1$, Panchishkin at $p$ and residually congruent compatibly with the Panchishkin filtrations; the general conjecture stated here is not proved.",
+   "source_tex": "\\label{p-parity} ($p$-parity conjecture) Let $V$ be a  symplectic  self-dual $p$-adic representation  of $G_L$, which is unramified at all but finitely many primes and de Rham at $p$. Then we have\n\\begin{equation*}\n    W(V)= (-1)^{\\rank_{F_\\p}\\ S_\\BK(V/L)-\\rank_{F_\\p}\\ H^0(L, V)}. \\tag*{\\qed}\n\\end{equation*}",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2611.08316-02",
+   "label": "relative_p-parity",
+   "attribution": null,
+   "statement": "Let $p$ be an odd prime, $L$ a number field, $F$ a number field with a prime $\\mathfrak p\\mid p$, and let $V_1,V_2$ be finite-dimensional $F_{\\mathfrak p}$-vector spaces with continuous $F_{\\mathfrak p}$-linear actions of $G_L=\\mathrm{Gal}(\\bar{\\mathbb Q}/L)$ such that each $V_i$ is (a) symplectic self-dual, i.e. there is a non-degenerate alternating $G_L$-equivariant pairing $V_i\\times V_i\\to F_{\\mathfrak p}(1)$, so $V_i\\cong V_i^*(1)$; (b) unramified outside a finite set of primes; (c) de Rham at all primes above $p$; (d) pure of weight $-1$ (so $H^0(L,V_i)=0$). Let $S_{\\mathrm{BK}}(V_i/L)\\subset H^1(L,V_i)$ be the Bloch-Kato Selmer group (local conditions $H^1_f$, i.e. unramified classes at $v\\nmid p$ and $\\ker(H^1(L_v,V)\\to H^1(L_v,V\\otimes B_{\\mathrm{crys}}))$ at $v\\mid p$), and let $W(V_i)=\\prod_v W(V_i|_{G_{L_v}})\\in\\{\\pm1\\}$ be the global root number, the product of the local epsilon-factor root numbers of the associated Weil–Deligne representations (via Fontaine's $D_{\\mathrm{pst}}$ at $v\\mid p$) and the archimedean factors. Conjecture: $$\\frac{W(V_1)}{W(V_2)}=(-1)^{\\dim_{F_{\\mathfrak p}} S_{\\mathrm{BK}}(V_1/L)-\\dim_{F_{\\mathfrak p}} S_{\\mathrm{BK}}(V_2/L)}.$$ (No congruence relation between $V_1$ and $V_2$ is assumed in the conjecture as stated; it follows from the absolute $p$-parity conjecture $W(V)=(-1)^{\\dim S_{\\mathrm{BK}}(V/L)-\\dim H^0(L,V)}$. The paper proves it only under the extra hypotheses $L=\\mathbb Q$, Panchishkin condition at $p$, and residual isomorphism compatible with the Panchishkin filtrations.)",
+   "source_tex": "\\label{relative_p-parity}(Relative $p$-parity conjecture)\n  Let $V_1$ and $V_2$ be   two symplectic  self-dual $p$-adic representations  of $G_L$, that are unramified at all but finitely many primes and de Rham at $p$ and pure (of weight $-1$). Then we have\n\\begin{equation*}\n    \\frac{W(V_1)}{W(V_2)}= (-1)^{\\rank_{F_\\p}\\ S_\\BK(V_1/L)- \\rank_{F_\\p}\\ S_\\BK(V_2/L)}. \\tag*{\\qed}\n\\end{equation*}",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Algebraic Number Theory"
+}

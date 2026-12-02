@@ -1,0 +1,43 @@
+{
+ "arxiv": "2604.01999",
+ "version": "v1",
+ "title": "Tree-independence number and forbidden induced subgraphs: excluding a $6$-vertex path and a $(2,t)$-biclique",
+ "authors": [
+  "Maria Chudnovsky",
+  "Julien Codsi",
+  "J. Pascal Gollin",
+  "Martin Milanič",
+  "Varun Sivashankar"
+ ],
+ "date": "2026-04-02",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "We show that for every positive integer ${t \\geq 2}$ there exists an integer $s$ such that every graph that contains no induced subgraph isomorphic to either the $6$-vertex path or the $(2,t)$-biclique, the complete bipartite graph $K_{2,t}$, has tree-independence number at most $s$. This result makes partial progress on a conjecture of Dallard, Krnc, Kwon, Milanič, Munaro, Štorgel, and Wiederrecht.",
+ "problems": [
+  {
+   "id": "2604.01999-01",
+   "label": "conj:PrKtt",
+   "attribution": "Dallard et al",
+   "statement": "All graphs are finite, simple and undirected. A tree decomposition of a graph $G$ is a pair $(T,\\{X_x\\}_{x\\in V(T)})$, where $T$ is a tree and the bags $X_x\\subseteq V(G)$ satisfy three conditions: every vertex of $G$ lies in some bag; every edge of $G$ has both ends in some common bag; and for each $v\\in V(G)$, the nodes $x$ with $v\\in X_x$ induce a connected subtree of $T$. The independence number of the decomposition is $\\max_{x}\\alpha(G[X_x])$. The tree-independence number $\\mathrm{tree}\\text{-}\\alpha(G)$ is the minimum of this quantity over all tree decompositions of $G$. $P_r$ denotes the path on $r$ vertices and $K_{t,t}$ the complete bipartite graph with both parts of size $t$. A graph is $\\{P_r,K_{t,t}\\}$-free if it has no induced subgraph isomorphic to $P_r$ or to $K_{t,t}$.\n\nConjecture (Dallard, Krnc, Kwon, Milanič, Munaro, Štorgel, Wiederrecht): for all positive integers $r,t$ there is an integer $s=s(r,t)$ such that every $\\{P_r,K_{t,t}\\}$-free graph $G$ satisfies $\\mathrm{tree}\\text{-}\\alpha(G)\\le s$.\n\nKnown results: the conjecture holds for $r\\le 4$ (Dallard et al.). A polylogarithmic bound $\\mathrm{tree}\\text{-}\\alpha(G)=O(\\mathrm{polylog}\\,|V(G)|)$ follows from Chudnovsky et al. The weaker version with $K_{2,t}$ in place of $K_{t,t}$ is proved in this paper for $r\\le 6$.",
+   "source_tex": "\\label{conj:PrKtt}\n    For any two positive integers~$r$ and~$t$, the class of~${\\{P_r, K_{t,t}\\}}$-free graphs has bounded tree-independence number.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2604.01999-02",
+   "label": "conj:PrK2t",
+   "attribution": null,
+   "statement": "All graphs are finite, simple and undirected; they need not be connected. A graph $G$ is $\\mathcal{F}$-free if no induced subgraph of $G$ is isomorphic to a member of $\\mathcal{F}$. $P_r$ is the path on $r$ vertices, and $K_{2,t}$ is the complete bipartite graph with parts of sizes $2$ and $t$. A tree decomposition of $G$ is a pair $(T,\\{X_x\\}_{x\\in V(T)})$ in which $T$ is a tree and the bags $X_x\\subseteq V(G)$ satisfy three conditions: every vertex lies in some bag, every edge has both ends in some bag, and for each $v$ the set $\\{x : v\\in X_x\\}$ induces a subtree of $T$. The independence number of a decomposition is $\\max_x \\alpha(G[X_x])$. The tree-independence number $\\mathrm{tree}\\text{-}\\alpha(G)$ is the minimum of this quantity over all tree decompositions of $G$.\n\n**Conjecture (Dallard, Krnc, Kwon, Milanič, Munaro, Štorgel, Wiederrecht).** For all positive integers $r$ and $t$ there exists $s=s(r,t)$ such that every $\\{P_r,K_{2,t}\\}$-free graph $G$ satisfies $\\mathrm{tree}\\text{-}\\alpha(G)\\le s$.\n\nKnown results: the case $r\\le 4$ is due to Dallard et al. The case $r\\le 6$ with arbitrary $t$ is proved in this paper. A polylogarithmic bound $\\mathrm{tree}\\text{-}\\alpha(G)=O(\\mathrm{polylog}\\,|V(G)|)$ is also known. The conjecture is a special case of the open conjecture that $\\{P_r,K_{t,t}\\}$-free graphs have bounded tree-independence number. The first open case is $r=7$.",
+   "source_tex": "\\label{conj:PrK2t}\n    For any two positive integers~$r$ and~$t$, the class of ${\\{P_r, K_{2,t}\\}}$-free graphs has bounded tree-independence number.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Structural Graph Theory"
+}

@@ -1,0 +1,28 @@
+{
+ "arxiv": "2604.24192",
+ "version": "v3",
+ "title": "Structural Classes for Chollet's Permanent Conjecture",
+ "authors": [
+  "Priyanshu Pant",
+  "Ranveer Singh"
+ ],
+ "date": "2026-04-27",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "In 1982, Chollet conjectured that $\\operatorname{per}(A\\circ B)\\le \\operatorname{per}(A)\\operatorname{per}(B)$ for Hermitian positive semidefinite matrices $A,B$, where $\\circ$ denotes the Hadamard (entrywise) product. In this paper, we study natural structural classes for which the conjecture holds. We first show that a stronger inequality holds for a broad class of matrices with bipartite support. We then introduce a simple way of joining positive semidefinite matrices and give conditions under which Chollet's inequality is preserved under this operation. For graph Laplacians, this operation corresponds to vertex coalescence and gives larger structured graph families satisfying Chollet's inequality from simpler graph classes.",
+ "problems": [
+  {
+   "id": "2604.24192-01",
+   "label": "conj:chollet",
+   "attribution": null,
+   "statement": "For an $n\\times n$ complex matrix $A=(a_{ij})$ let $\\operatorname{per}(A)=\\sum_{\\sigma\\in S_n}\\prod_{i=1}^n a_{i,\\sigma(i)}$. Write $A\\succeq 0$ if $A$ is Hermitian positive semidefinite, and let $(A\\circ B)_{ij}=a_{ij}b_{ij}$ be the Hadamard (entrywise) product. Conjecture (Chollet, 1982): for every $n\\ge 1$ and all $n\\times n$ Hermitian positive semidefinite matrices $A,B$,\n$$\\operatorname{per}(A\\circ B)\\le \\operatorname{per}(A)\\,\\operatorname{per}(B).$$\n(All three permanents are real and nonnegative because the matrices involved are PSD; $A\\circ B\\succeq0$ by the Schur product theorem.) Chollet observed that it is equivalent to prove $\\operatorname{per}(A\\circ\\overline{A})\\le|\\operatorname{per}(A)|^2$ for every Hermitian PSD $A$. Known: true for $n\\le 3$ (Gregorac–Hentzel), and for $n=4$ (Hutchinson for real matrices, Rodtes in general). The stronger Bapat–Sunder inequality $\\operatorname{per}(A\\circ B)\\le\\operatorname{per}(A)\\prod_i b_{ii}$ is false (Drury, 2016, $n=7$); that counterexample does not refute Chollet's conjecture.",
+   "source_tex": "\\label{conj:chollet}\nIf $A,B\\succeq0$ are Hermitian positive semidefinite matrices, then\n\\[\n\\per(A\\circ B)\\le\\per(A)\\per(B).\n\\]",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Other Combinatorics"
+}

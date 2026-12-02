@@ -1,0 +1,40 @@
+{
+ "arxiv": "2606.27131",
+ "version": "v2",
+ "title": "A characterization of edge-chromatic 3-critical graphs",
+ "authors": [
+  "Le Chen",
+  "Songling Shan"
+ ],
+ "date": "2026-06-25",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "A graph with maximum degree $Δ$ is \\emph{$Δ$-critical} if it is connected, has chromatic index $Δ+1$, and the deletion of any edge reduces its chromatic index to $Δ$; it is \\emph{nontrivial} if it has no subgraph $H$ with $|E(H)|>Δ\\lfloor |V(H)|/2\\rfloor$. We prove a characterization of all nontrivial $3$-critical graphs: every such graph is obtained either from smaller $3$-critical graphs by replacing a vertex with a triangle, by a Hajós-join, or by replacing a vertex with a suitable class~$1$ graph, or from a snark by deleting at most one vertex and some independent edges. The third operation, which we call a Meredith-type extension, generalizes the Meredith extension by allowing other class~$1$ graphs in place of $K_{2,3}$, and we give a sufficient condition under which it produces new nontrivial $3$-critical graphs from smaller ones. To the best of our knowledge, this is the first characterization of this kind for edge-chromatic $3$-critical graphs, and the Meredith-type extension has not previously been considered in this generality. The characterization was found by analyzing the output of an exhaustive computer search for nontrivial $3$-critical graphs of orders $13$ to $24$, and we make the resulting data publicly available. Based on these data, we also propose two conjectures that are closely related to the case $Δ=3$ of Seymour's exact conjecture and to Grötzsch's conjecture on the $3$-edge-colorability of planar graphs.",
+ "problems": [
+  {
+   "id": "2606.27131-01",
+   "label": "conj:snark-cases",
+   "attribution": null,
+   "statement": "All graphs are finite and simple. For a graph $G$ with maximum degree $\\Delta$, $G$ is \\emph{$\\Delta$-critical} if it is connected, $\\chi'(G)=\\Delta+1$ (class 2), and $\\chi'(G-e)=\\Delta$ for every edge $e$. A $\\Delta$-critical graph is \\emph{nontrivial} if no subgraph $H$ satisfies $|E(H)|>\\Delta\\lfloor |V(H)|/2\\rfloor$. A \\emph{snark} is a cubic (3-regular) graph with chromatic index 4 (the paper's exact snark convention, e.g. whether girth $\\ge 5$ / cyclic 4-edge-connectivity is required, is not given in the excerpt).\n\nThe paper (Chen–Shan 2026) defines three operations that build 3-critical graphs from smaller 3-critical graphs: (i) \\emph{vertex-blowup} (replace a degree-3 vertex by a triangle); (ii) \\emph{Hajós-join} of two 3-critical graphs; (iii) \\emph{Meredith-type extension} (replace a vertex by a suitable class-1 graph $H$, generalizing Meredith's replacement by $K_{2,3}$). The precise definitions of (ii) and (iii) — in particular which class-1 graphs $H$ and which attachments are allowed — are NOT given in the excerpt and must be taken from the paper. Their characterization theorem says every nontrivial 3-critical graph either arises from smaller 3-critical graphs by (i)–(iii) or is obtained from a snark by deleting at most one vertex and a set of independent edges.\n\n\\textbf{Conjecture.} Let $G$ be a nontrivial 3-critical graph that is not obtained from smaller 3-critical graphs by a vertex-blowup, a Hajós-join, or a Meredith-type extension. If $|V(G)|$ is odd, then $G$ is obtained from a snark by deleting exactly one vertex (and no edges); if $|V(G)|$ is even, then $G$ is obtained from a snark by deleting exactly two independent edges. Equivalently (by the characterization theorem), $G$ has exactly three vertices of degree 2 if $|V(G)|$ is odd and exactly four if $|V(G)|$ is even.\n\nKnown: verified exhaustively for all orders $\\le 24$ (the even-order evidence consists of only two graphs, of orders 22 and 24). A counterexample would thus have order $\\ge 25$, e.g. a snark minus one vertex and $\\ge1$ further independent edges (odd order, $\\ge5$ degree-2 vertices) or a snark minus $\\ge3$ independent edges (even order, $\\ge6$ degree-2 vertices) that is 3-critical, nontrivial, and not decomposable by (i)–(iii).",
+   "source_tex": "\\label{conj:snark-cases}\nLet $G$ be a nontrivial $3$-critical graph that is not obtained from\nsmaller $3$-critical graphs by a vertex-blowup, a Haj\\'os-join, or a\nMeredith-type extension. If $|V(G)|$ is odd, then $G$ is obtained from a\nsnark by deleting exactly one vertex; if $|V(G)|$ is even, then $G$ is\nobtained from a snark by deleting exactly two independent edges.\nBy Theorem~\\ref{thm:characterization}, this is equivalent to $G$ having\nexactly three vertices of degree $2$ if $|V(G)|$ is odd, and exactly four\nif $|V(G)|$ is even.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2606.27131-02",
+   "label": "conj:petersen-minor",
+   "attribution": null,
+   "statement": "All graphs are finite and simple (assumed in the paper: chromatic index of simple graphs, Vizing class 1/class 2). Let $G$ be a graph with maximum degree $\\Delta$ and chromatic index $\\chi'(G)$. $G$ is \\emph{$\\Delta$-critical} if it is connected, $\\chi'(G)=\\Delta+1$, and $\\chi'(G-e)=\\Delta$ for every edge $e$. A $\\Delta$-critical graph is \\emph{nontrivial} if it has no subgraph $H$ with $|E(H)|>\\Delta\\lfloor |V(H)|/2\\rfloor$ (i.e. no $\\Delta$-overfull subgraph). Let $P^*$ be the graph obtained from the Petersen graph by deleting one vertex (9 vertices, 12 edges; it is vertex-transitive, so the choice of vertex is irrelevant). A graph $H$ is a minor of $G$ if $H$ can be obtained from a subgraph of $G$ by contracting edges.\n\nConjecture: Every nontrivial $3$-critical graph (i.e. $\\Delta(G)=3$) contains $P^*$ as a minor.\n\nRemarks: verified by the authors for all nontrivial 3-critical graphs of order at most 24. Since $P^*$ is nonplanar, the conjecture implies that every planar 3-critical graph is trivial, hence Grötzsch's conjecture (every 2-connected planar graph with $\\Delta\\le 3$ is 3-edge-colourable unless it has exactly one vertex of degree 2) and Seymour's exact conjecture for simple planar subcubic graphs; both imply the Four Colour Theorem.",
+   "source_tex": "\\label{conj:petersen-minor}\nEvery nontrivial $3$-critical graph contains $P^*$ as a minor.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Graph Colouring"
+}

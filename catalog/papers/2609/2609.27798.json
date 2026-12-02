@@ -1,0 +1,27 @@
+{
+ "arxiv": "2609.27798",
+ "version": "v1",
+ "title": "A Sharp Surface-Area Extension of Vaaler's Theorem",
+ "authors": [
+  "Michał Zwierzyński"
+ ],
+ "date": "2026-08-19",
+ "category": "math.MG",
+ "area": "Geometry & Topology",
+ "abstract": "Karasev proved, in dimensions two and three, a sharp surface-area counterpart of a polyhedral extension of Vaaler's theorem [8, Theorem 1.2]. We remove the dimension restriction. More precisely, if an $n$-dimensional convex polytope $P$ contains the origin in its interior and the affine hull of every nonempty proper face of codimension $k\\in\\{1,\\ldots,n\\}$ is at distance at least $\\sqrt{k}$ from the origin, then $$ \\mathcal{H}^{n-1}(\\partial P)\\geqslant n2^n. $$ Consequently, the boundary of every $n$-dimensional linear section of the cube $[-1,1]^N$ has $(n-1)$-dimensional measure at least $n2^n$. This confirms, in all dimensions, a conjecture of Grigory M. Ivanov recorded by Karasev [8, Section 1]. The proof combines the Rogers--Karasev flag decomposition with a dimension-free Gaussian comparison for orthoschemes. Its main step is an ordered-square substitution which converts all face-distance assumptions into a pointwise domination of a single positive integral. We also disprove the naive extension to all skeletal measures, formulate a ridge-skeleton conjecture, and establish two partial results toward it.",
+ "problems": [
+  {
+   "id": "2609.27798-01",
+   "label": "conj:ridge",
+   "attribution": "Ridge-skeleton conjecture",
+   "statement": "Let $n\\ge 3$ and let $P\\subset\\mathbb{R}^n$ be an $n$-dimensional convex polytope with $0$ in its interior. Call $P$ \\emph{admissible} if for every $k\\in\\{1,\\dots,n\\}$ and every nonempty face $F$ of $P$ of codimension $k$ (i.e. $\\dim F=n-k$; so facets have $k=1$ and vertices have $k=n$), the affine hull satisfies $\\operatorname{dist}(0,\\operatorname{aff}F)\\ge\\sqrt{k}$. For $0\\le j\\le n$ let $\\Phi_j(P)=\\sum_{F\\text{ a }j\\text{-face of }P}\\mathcal{H}^j(F)$ denote the total $j$-dimensional Hausdorff measure of the $j$-skeleton. (The paper proves that every admissible $P$ satisfies $\\Phi_{n-1}(P)=\\mathcal{H}^{n-1}(\\partial P)\\ge n2^n$; every $n$-dimensional linear section of $[-1,1]^N$ is admissible.)\n\nConjecture: every admissible $P\\subset\\mathbb{R}^n$, $n\\ge3$, satisfies\n$$\\Phi_{n-2}(P)\\ge 2^n\\binom{n}{2}=n(n-1)2^{n-1},$$\nwith equality for $P=[-1,1]^n$.\n\nRemarks: for $n=3$ this is the Besicovitch–Eggleston theorem (a polyhedron containing the unit ball has total edge length $\\ge24$), so the first open case is $n=4$ (bound $96$). The analogous statement fails for $\\Phi_j$ with $j$ small relative to $n$ (e.g. $\\Phi_1$ for $n=4$, and $\\Phi_j$ of $\\mathsf{O}^{\\times m}$, $\\mathsf O$ the regular octahedron section of $[-1,1]^4$).",
+   "source_tex": "\\label{conj:ridge}\nLet $n\\geqslant3$, and let $P\\subset\\R^n$ satisfy the~hypotheses of Theorem \\ref{thm:main}.  Then\n\\begin{equation}\\label{eq:ridge-conjecture}\n  \\Phi_{n-2}(P)\\geqslant2^n\\binom{n}{2}\n  =n(n-1)2^{n-1}.\n\\end{equation}\nEquality is attained by $[-1,1]^n$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Metric & Discrete Geometry"
+}

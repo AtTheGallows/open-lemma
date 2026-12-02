@@ -1,0 +1,27 @@
+{
+ "arxiv": "2606.23721",
+ "version": "v2",
+ "title": "Holes in Valid-Extension Sets of Finite Gilbreath Sequences",
+ "authors": [
+  "Leila Muney"
+ ],
+ "date": "2026-06-18",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "Given a finite sequence of integers, form its difference triangle by repeatedly taking absolute differences of consecutive entries. We call the sequence Gilbreath if the leftmost entry of every row below the top is 1. The Gilbreath conjecture, which remains open, asserts that every initial segment of the primes is a Gilbreath sequence. This paper studies the local extension problem: given a Gilbreath sequence, which integers can be appended to it while preserving the Gilbreath property? We call the set of such admissible values the valid-extension set of the sequence. A previously proposed characterization in the literature predicts that this set always fills a natural parity interval around the last term. We show that this fails in general: the valid-extension set can have interior holes, with the smallest failure occurring at length 5 for the sequence (2,3,5,9,15). The paper develops a corrected theory of valid extensions. We give an exact criterion for membership in the valid-extension set, an algorithm that computes it, and a sharp condition determining exactly when the set fills the candidate interval. This last condition is an order-sensitive analogue of the classical Brown completeness criterion for subset sums. We also establish endpoint validity and reflection symmetry, determine the exact minimum size of the valid-extension set together with its unique minimizer, exhibit a family whose valid-extension set has exponentially many components, and provide enumeration data through length 11.",
+ "problems": [
+  {
+   "id": "2606.23721-01",
+   "label": "conj:max",
+   "attribution": "Maximum width",
+   "statement": "Let $S=(s_1,\\dots,s_n)$ be a finite sequence of integers. Its difference triangle has rows $s^0_j=s_j$ and $s^{k}_j=|s^{k-1}_{j+1}-s^{k-1}_j|$ for $1\\le k\\le n-1$, $1\\le j\\le n-k$. $S$ is called Gilbreath if $s^k_1=1$ for every $k=1,\\dots,n-1$. Let $\\mathcal G_n$ be the set of Gilbreath sequences of length $n$ normalized as in the paper, with $(s_1,s_2)=(2,3)$. (AMBIGUITY: the excerpt does not give the exact definition of $\\mathcal G_n$. It is presumably all Gilbreath sequences of length $n$ with $s_1=2$, $s_2=3$, which is a finite set because each valid-extension set is finite. The paper may add further restrictions, such as positivity or monotonicity of the entries, that are not visible in the excerpt.) For $S\\in\\mathcal G_n$, the valid-extension set is $K_S=\\{x\\in\\mathbb Z : (s_1,\\dots,s_n,x)\\text{ is Gilbreath}\\}$. It is known to be finite and symmetric about $s_n$, with $K_S=\\{s_n\\pm d: d\\in D_S\\}$ for a set $D_S$ of nonnegative even integers, so $|K_S|=2|D_S|-1$ when $0\\in D_S$. Let $U_n=(2,3,5,9,17,\\dots,2^{n-1}+1)$, i.e. $u_1=2$ and $u_i=2^{i-1}+1$ for $i\\ge2$; the paper proves $|K_{U_n}|=2^{n-1}+1$. Conjecture: for every $n\\ge2$, $\\max_{S\\in\\mathcal G_n}|K_S|=2^{n-1}+1$, and $U_n$ is the unique $S\\in\\mathcal G_n$ attaining this maximum.",
+   "source_tex": "\\label{conj:max}\nFor every $n \\geq 2$, $\\max_{S \\in \\G_n} |K_S| = 2^{n-1} + 1$, uniquely\nachieved by $U_n$.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Other Combinatorics"
+}

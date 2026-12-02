@@ -1,0 +1,27 @@
+{
+ "arxiv": "2610.09312",
+ "version": "v3",
+ "title": "Log-concavity and unimodality of cluster monomials in fan coordinates of type A_n",
+ "authors": [
+  "Zhichao Chen"
+ ],
+ "date": "2026-10-07",
+ "category": "math.RT",
+ "area": "Algebra",
+ "abstract": "We prove that every cluster monomial of type A_n is log-concave and unimodal with respect to its Laurent expansion in a fan initial cluster. We derive a coefficient formula for laminar interval products arising from compatible diagonals in the polygon model. This gives partial affirmative answers to the log-concavity conjecture of Chen-Huang-Sun and the unimodality conjecture of Chen. Our result for cluster A-varieties also complements Shen's study on the supports of products of canonical basis elements for cluster X-varieties of type A_n.",
+ "problems": [
+  {
+   "id": "2610.09312-01",
+   "label": "conj:cluster-monomials",
+   "attribution": null,
+   "statement": "Let $n\\ge 4$ and let $\\mathcal A$ be the coefficient-free, skew-symmetric cluster algebra of type $A_n$ (equivalently, the cluster algebra of a triangulated $(n+3)$-gon: cluster variables are diagonals, clusters are triangulations, cluster monomials are products $\\prod_{\\gamma\\in S} x_\\gamma^{m_\\gamma}$ with $m_\\gamma\\in\\mathbb N$ over a set $S$ of pairwise noncrossing diagonals). Fix an initial seed, i.e. a triangulation $T$ with cluster $\\mathbf x=(x_1,\\dots,x_n)$. By the Laurent phenomenon and positivity, every cluster monomial $M$ is a Laurent polynomial $M=\\sum_{\\mathbf e\\in\\mathbb Z^n} c_{\\mathbf e}\\,\\mathbf x^{\\mathbf e}$ with $c_{\\mathbf e}\\in\\mathbb Z_{\\ge0}$.\n\nMultivariate convention: $M$ is called log-concave (resp. unimodal) if for every coordinate $i\\in\\{1,\\dots,n\\}$ and every fixed choice of the other exponents $(e_j)_{j\\ne i}$, the one-variable coefficient sequence $k\\mapsto c_{(e_1,\\dots,e_{i-1},k,e_{i+1},\\dots,e_n)}$ is log-concave, i.e. $c_k^2\\ge c_{k-1}c_{k+1}$ for all $k$ (resp. unimodal: weakly increasing then weakly decreasing).\n\nConjecture (Chen–Huang–Sun, Conj. 5.5; Chen, Conj. 5.11):\n(1) Every cluster monomial of type $A_n$ is log-concave and unimodal (with respect to its Laurent expansion in an initial cluster).\n(2) For each cluster monomial, these properties hold independently of the choice of the initial seed, i.e. for every triangulation $T$ as initial seed.\n\nStatus/ambiguity: the present paper proves (1)–(2) only when $T$ is a fan triangulation (initial quiver a linearly oriented $A_n$ path). The remaining open case is arbitrary (non-fan) initial triangulations, i.e. arbitrary orientations / quivers mutation-equivalent to $A_n$. Ambiguity: the source's Definition of log-concavity is not reproduced here; it is unclear whether \"log-concave\" additionally requires no internal zeros in the coordinate sequences (with the plain inequality $c_k^2\\ge c_{k-1}c_{k+1}$ log-concavity does not imply unimodality, which is presumably why both are stated). Also unclear why $n\\ge4$ is required (presumably $n\\le3$ already settled).",
+   "source_tex": "{CHS26}, \\cite[Conjecture~5.11]{Che26}}]\\label{conj:cluster-monomials}\nLet $n\\geq4$.\n\\begin{enumerate}\n\\item Cluster monomials of type $A_n$ are log-concave and unimodal.\n\\item For each cluster monomial of type $A_n$, these properties are independent of the choice of the initial seed.\n\\end{enumerate}",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Representation Theory"
+}

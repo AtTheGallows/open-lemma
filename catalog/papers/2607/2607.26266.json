@@ -1,0 +1,77 @@
+{
+ "arxiv": "2607.26266",
+ "version": "v1",
+ "title": "Rank Contributions of Vertices in Rigidity Matroids of Clique Covered Graphs",
+ "authors": [
+  "Bill Jackson",
+  "Tibor Jordán",
+  "Soma Villányi"
+ ],
+ "date": "2026-07-28",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "The problems of characterizing the graphs $G$ which are generically rigid in ${\\mathbb R}^d$, or more generally, determining the rank function of the $d$-dimensional rigidity matroid ${\\cal R}_d(G)$ of an arbitrary graph $G$, have been solved when $d\\leq 2$ but are major open problems in discrete geometry when $d\\geq 3$. In this paper we shall concentrate on the case when $d=3$. We first revisit a conjecture of Dress from 1987 that the rank of the ${\\cal R}_3$-closure of a graph $G$ is determined by its maximal complete subgraphs of size at least five. We show that his conjectured value for the rank of the closure gives an upper bound on the actual value. We also deduce that the truth of this conjecture would imply a good characterization of the rank of ${\\cal R}_3(G)$ for all graphs $G$. The rank formula in Dress's conjecture leads us to consider the family of $K_t$-covered graphs, i.e., graphs in which every edge belongs to a complete subgraph $K_t$, for some $t\\geq 3$. This family contains several well-studied graph classes such as body-pin graphs, combinatorial zeolites, and molecular graphs. We introduce a new notion of rank contributions of vertices in an arbitrary matroid on the edge set of a graph $G$, and use it to obtain lower bounds on the rank contributions of vertices in ${\\cal R}_3(G)$ and ${\\cal C}^1_2(G)$ when $G$ is $K_t$-covered. We use these bounds to show that a conjectured min-max formula for the rank of body-pin graphs in ${\\cal R}_3$ holds for the $C_2^1$-cofactor matroid (which is conjectured by Whiteley to be equal to ${\\cal R}_3$), and to obtain new sufficient connectivity conditions for the (global) rigidity of $K_4$- and $K_5$-covered graphs in ${\\mathbb R}^3$.",
+ "problems": [
+  {
+   "id": "2607.26266-01",
+   "label": "con:dress",
+   "attribution": "The Dress Conjecture",
+   "statement": "All graphs are finite and simple. For a graph $G=(V,E)$ with $V\\subseteq\\{1,\\dots,n\\}$, a generic realization $p:V\\to\\mathbb{R}^3$ (coordinates algebraically independent over $\\mathbb{Q}$) gives the rigidity matrix $R(G,p)$. It is the $|E|\\times 3|V|$ matrix whose row for the edge $uv$ has $p(u)-p(v)$ in the columns of $u$, $p(v)-p(u)$ in the columns of $v$, and $0$ elsewhere. The 3-dimensional generic rigidity matroid $\\mathcal{R}_3(K_n)$ is the row matroid of $R(K_n,p)$ on $E(K_n)$. Write $r_3$ for its rank function, so $r_3(G)=\\operatorname{rank} R(G,p)$. A graph $G\\subseteq K_n$ is $\\mathcal{R}_3$-closed if $E(G)$ is a closed set (flat) of $\\mathcal{R}_3(K_n)$, i.e. $r_3(G+e)>r_3(G)$ for every $e\\in E(K_n)\\setminus E(G)$. This notion does not depend on $n$ once $V(G)\\subseteq[n]$.\n\nFor a family $\\mathcal{X}$ of vertex subsets and a pair $h=\\{u,v\\}$, let $\\deg_{\\mathcal{X}}(h)=|\\{X\\in\\mathcal{X}: u,v\\in X\\}|$. A pair $h$ is a hinge if $\\deg_{\\mathcal{X}}(h)\\ge 2$, and $\\mathcal{H}(\\mathcal{X})$ denotes the set of hinges.\n\n**Conjecture (Dress, 1987).** Let $G$ be an $\\mathcal{R}_3$-closed graph. Let $\\hat{\\mathcal{X}}$ be the set of vertex sets of the maximal cliques of $G$ with at least 5 vertices, and let $F$ be the set of edges of $G$ not contained in any $X\\in\\hat{\\mathcal{X}}$. Then\n$$r_3(G)=|F|+\\sum_{X\\in\\hat{\\mathcal{X}}}(3|X|-6)-\\sum_{h\\in\\mathcal{H}(\\hat{\\mathcal{X}})}(\\deg_{\\hat{\\mathcal{X}}}(h)-1).$$\n\nKnown facts:\n- The paper proves that the right-hand side is always an upper bound for $r_3(G)$.\n- The analogous statement for the $C^1_2$-cofactor matroid is a theorem (Clinch–Jackson–Tanigawa).\n- The conjecture would therefore follow from Whiteley's conjecture $\\mathcal{R}_3(K_n)=\\mathcal{C}^1_2(K_n)$.",
+   "source_tex": "\\label{con:dress}\nLet $G$ be an $\\cR_3$-closed graph, $\\hXX$ be the set of maximal cliques in $G$ of size at least five and $F$ be the set of edges of $G$ which are not covered by $\\hXX$. Then\n\\begin{equation}\\label{eq:dress}\nr_3(G)=|F|+\\sum_{X\\in \\hXX}(3|X|-6)-\\sum_{h\\in \\mathcal{H(\\hXX)}}(\\deg_{\\hXX}(h)-1).\n\\end{equation}",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2607.26266-02",
+   "label": "con:walter",
+   "attribution": null,
+   "statement": "Let $n\\ge 2$ and let $K_n$ be the complete graph on $V=\\{1,\\dots,n\\}$.\n\n(1) **3-dimensional generic rigidity matroid** $\\mathcal{R}_3(K_n)$. Take a generic map $p:V\\to\\mathbb{R}^3$, for example one whose coordinates are algebraically independent over $\\mathbb{Q}$. The rigidity matrix $R(K_n,p)$ is the $\\binom n2\\times 3n$ matrix whose row for the edge $ij$ has $p(i)-p(j)$ in the three columns of vertex $i$, $p(j)-p(i)$ in the columns of vertex $j$, and $0$ elsewhere. $\\mathcal{R}_3(K_n)$ is the row matroid of this matrix on the ground set $E(K_n)$. It does not depend on the choice of generic $p$.\n\n(2) **$C_2^1$-cofactor matroid** $\\mathcal{C}_2^1(K_n)$. Take a generic map $q:V\\to\\mathbb{R}^2$ with $q(i)=(x_i,y_i)$. For $i\\ne j$ put $D(q_i,q_j)=\\big((x_i-x_j)^2,\\,(x_i-x_j)(y_i-y_j),\\,(y_i-y_j)^2\\big)\\in\\mathbb{R}^3$. The cofactor matrix $C(K_n,q)$ is the $\\binom n2\\times 3n$ matrix whose row for the edge $ij$ has $D(q_i,q_j)$ in the columns of $i$, $-D(q_i,q_j)$ in the columns of $j$, and $0$ elsewhere. $\\mathcal{C}_2^1(K_n)$ is its generic row matroid on $E(K_n)$.\n\n**Conjecture (Whiteley).** For every $n\\ge 2$, $\\mathcal{R}_3(K_n)=\\mathcal{C}_2^1(K_n)$ as matroids on $E(K_n)$. Equivalently, for every graph $G$, $\\operatorname{rank}R(G,p)=\\operatorname{rank}C(G,q)$ for generic $p$ and $q$.\n\nThe paper shows that this conjecture is equivalent to the Dress conjecture on the rank of $\\mathcal{R}_3$-closed graphs. Both matroids are known to be abstract 3-rigidity matroids of rank $3n-6$ on $K_n$ for $n\\ge 3$.",
+   "source_tex": "\\label{con:walter}\n$\\cR_3(K_n)=\\cC_2^1(K_n)$ for all $n\\geq 2$.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2607.26266-03",
+   "label": "con:body-pin",
+   "attribution": null,
+   "statement": "Let $H=(W,E)$ be a finite multigraph (parallel edges allowed; we assume no loops, since the construction below does not define them). The \\emph{body-pin graph} $G_H$ is the simple graph obtained as follows: replace each $w\\in W$ by a complete graph $B_w$ (the body of $w$) on at least $d_H(w)+4$ vertices, the bodies being vertex-disjoint. Then, for each edge $e=xy\\in E$, identify one vertex of $B_x$ with one vertex of $B_y$ into a single \\emph{pin vertex}, choosing the vertices so that all pins are pairwise distinct (each body vertex is used for at most one pin). A graph $G$ is \\emph{rigid in $\\mathbb R^3$} if a generic realization $p:V(G)\\to\\mathbb R^3$ is infinitesimally rigid, i.e. the 3-dimensional rigidity matrix has rank $3|V(G)|-6$ (for $|V(G)|\\ge 3$). For disjoint $X,Y\\subseteq W$, let $d_H(X,Y)$ be the number of edges of $H$ between $X$ and $Y$, and set $\\ell_H(X,Y)=6$ if $d_H(X,Y)\\ge 3$, $5$ if $d_H(X,Y)=2$, $3$ if $d_H(X,Y)=1$, $0$ if $d_H(X,Y)=0$.\n\n\\textbf{Conjecture} (Jackson–Jordán, Tanigawa; Király–Tanigawa 2019, Conj. 5). $G_H$ is rigid in $\\mathbb R^3$ if and only if for every partition $\\mathcal P=\\{P_1,\\dots,P_t\\}$ of $W$,\n$$\\sum_{1\\le i<j\\le t}\\ell_H(P_i,P_j)\\ \\ge\\ 6(t-1).$$\n(Here $t=|\\mathcal P|$; the letter $t$ is reused in the source with an unrelated meaning in a preceding example.) The paper proves the analogous statement with rigidity replaced by $\\mathcal C^1_2$-cofactor rigidity, but leaves the $\\mathcal R_3$ version open.",
+   "source_tex": "\\label{con:body-pin}\nLet $G_H$ be a body-pin graph defined by a multigraph $H=(W,E)$. Then\n$G_H$ is rigid in $\\R^3$\nif and only if\n$$\\sum_{1\\leq i<j\\leq t}\n\\ell_H(P_i,P_j) \\geq 6(|{\\cal P}|-1)$$\nfor all partitions ${\\cal P}=\\{P_1,P_2,\\dots,P_t\\}$ of $W$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2607.26266-04",
+   "label": "con:zeo",
+   "attribution": null,
+   "statement": "Let $G=(V,E)$ be a finite simple graph. $G$ is called $K_4$-covered if every edge of $G$ lies in some complete subgraph $K_4$ of $G$. $G$ is $k$-connected if $|V|\\ge k+1$ and $G-X$ is connected for every $X\\subseteq V$ with $|X|\\le k-1$. A framework $(G,p)$, $p:V\\to\\mathbb{R}^3$, is rigid if every continuous motion of the vertices preserving all edge lengths preserves all pairwise distances; $G$ is (generically) rigid in $\\mathbb{R}^3$ if $(G,p)$ is rigid for a generic $p$ (with algebraically independent coordinates). Equivalently, the rank of $G$ in the 3-dimensional generic rigidity matroid $\\mathcal{R}_3$ (the row matroid of the rigidity matrix at a generic $p$) equals $3|V|-6$ (for $|V|\\ge 3$).\n\nConjecture (Jackson–Jordán–Villányi). Every 6-connected $K_4$-covered graph is rigid in $\\mathbb{R}^3$.\n\nContext: the analogous statement for the $C^1_2$-cofactor matroid is proved in the paper, so the conjecture follows from Whiteley's conjecture that $\\mathcal{C}^1_2=\\mathcal{R}_3$. 5-connectivity is not enough (the paper gives an example), and 5-connected, $\\mathcal{R}_3$-bridgeless, $K_4$-covered graphs are proved rigid.",
+   "source_tex": "\\label{con:zeo}\nEvery $6$-connected $K_4$-covered graph is rigid in $\\R^3$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2607.26266-05",
+   "label": "con:zeo2",
+   "attribution": null,
+   "statement": "A \\emph{3-dimensional combinatorial zeolite} is the line graph $L(H)$ of a $4$-regular graph $H$. (The source does not say explicitly whether $H$ must be simple or may have parallel edges/loops; the natural reading is a simple 4-regular graph, but this is ambiguous.) Since $H$ is 4-regular, $L(H)$ is $6$-regular, has $|V(L(H))|=2|V(H)|$ vertices and $3|V(L(H))|$ edges, and every edge of $L(H)$ lies in one of the copies of $K_4$ coming from the vertices of $H$ (so $L(H)$ is $K_4$-covered). A graph $G$ is \\emph{globally rigid in $\\mathbb{R}^3$} if for a generic $p:V(G)\\to\\mathbb{R}^3$ every framework $(G,q)$ with $\\|q(u)-q(v)\\|=\\|p(u)-p(v)\\|$ for all $uv\\in E(G)$ is congruent to $(G,p)$ (equivalently, by Gortler–Healy–Thurston, $G$ has $\\ge 5$ vertices and a generic framework has an equilibrium stress whose stress matrix has rank $|V(G)|-4$; or $G$ is a complete graph on $\\le 4$ vertices).\n\n\\textbf{Conjecture.} If $H$ is a $4$-regular graph such that $L(H)$ is $6$-connected (vertex connectivity), then $L(H)$ is globally rigid in $\\mathbb{R}^3$.",
+   "source_tex": "\\label{con:zeo2}\nEvery $6$-connected, 3-dimensional combinatorial zeolite is globally rigid in $\\R^3$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Matroids"
+}

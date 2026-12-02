@@ -1,0 +1,42 @@
+{
+ "arxiv": "2609.24373",
+ "version": "v1",
+ "title": "How to Construct High Barrycades",
+ "authors": [
+  "Jakub Binięda",
+  "Michał Dębski",
+  "Grzegorz Gutowski",
+  "Mateusz Milewski"
+ ],
+ "date": "2026-09-21",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "Given two positive integers height $h$ and order $n$, the barrycade construction problem asks for a set of $h$ permutations of the integers from $1$ to $n$ such that all the proper partial sums given by these permutations are pairwise distinct. The name barrycade was coined by Richard K. Guy and refers to Barry Cipra, who introduced this kind of arrangement problem. A simple calculation shows that a solution can only exist for $n \\ge 2h-2$ and it is conjectured that there always exists a solution for every height $h \\ge 2$ and order $n \\ge 2h-2$. In this work, for every height $h \\ge 1$, we present a construction of a barrycade of height $h$ and order $n = 2h+3$. We also present a randomized heuristic that allows us to find a barrycade of height $h$ and conjectured optimal order $n=2h-2$, for every height $2 \\leq h \\leq 50$. Thus, we confirm the conjectured optimal order for all heights up to $50$. We also consider a related corral construction problem, where the permutations define a cyclic arrangement. In this setting, for every height $h \\ge 1$, we present a construction of a corral of height $h$ and order $n=2h$. A heuristic approach, similar to the one used for barrycades, allows us to find a corral of height $h$ and conjectured optimal order $n=2h-1$, for every height $1 \\leq h \\leq 50$. We confirm Tomoki Nakamigawa's conjecture on well-dispersed partitions of cyclic groups for the number of parts up to $20$.",
+ "problems": [
+  {
+   "id": "2609.24373-01",
+   "label": "cnj:corral",
+   "attribution": null,
+   "statement": "Fix positive integers $h$ (height) and $n$ (order), and let $w = n(n+1)/2$ (width). Let $\\rho_1,\\dots,\\rho_h$ be permutations of $\\{1,2,\\dots,n\\}$ (written as sequences $\\rho_i(1),\\dots,\\rho_i(n)$) and let $\\tau_1,\\dots,\\tau_h \\in \\mathbb{Z}$ be shifts. For $1\\le i\\le h$, $1\\le j\\le n$ define the cyclic partial sum\n$$\\sigma_{i,j} = \\Big(\\tau_i + \\sum_{k=1}^{j} \\rho_i(k)\\Big) \\bmod w \\in \\mathbb{Z}_w .$$\nThe data $(\\rho_i,\\tau_i)_{i=1}^h$ form a *breakfree corral* of height $h$, order $n$ and width $w$ if the $hn$ residues $\\sigma_{i,j}$ ($1\\le i\\le h$, $1\\le j\\le n$) are pairwise distinct. (Equivalently: each row $i$ is a cyclic arrangement of bricks of lengths $1,\\dots,n$ around a circle of circumference $w$, and no two rows share a brick boundary.) Counting gives the necessary condition $hn\\le w$, i.e. $n\\ge 2h-1$.\n\n**Conjecture.** For all positive integers $h$ and all $n \\ge 2h-1$ there exists a breakfree corral of height $h$ and order $n$.\n\n(Remarks: since deleting rows preserves the property, the conjecture is equivalent to existence for every $n\\ge1$ with the maximal height $h=\\lfloor (n+1)/2\\rfloor$. The paper proves existence for $n=2h$ for all $h$, and finds by computer corrals with $n=2h-1$, i.e. tight case $hn = w - \\,$… precisely $w = hn$ when $n=2h-1$, so every residue mod $w$ is used, for $1\\le h\\le 50$. The remaining open cases are essentially the odd orders $n=2h-1$, $h\\ge 51$.)",
+   "source_tex": "\\label{cnj:corral}\n    For all positive integers $h$ and $n\\ge 2h-1$, there exists a breakfree corral of height~$h$ and order~$n$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2609.24373-02",
+   "label": "cnj:barrycade",
+   "attribution": null,
+   "statement": "Fix positive integers $h$ (height) and $n$ (order). Let $\\pi_1,\\dots,\\pi_h$ be permutations of $\\{1,2,\\dots,n\\}$ (viewed as sequences $(\\pi_i(1),\\dots,\\pi_i(n))$). For $1\\le i\\le h$ and $1\\le j\\le n-1$ define the proper partial sum $s_{i,j}=\\sum_{k=1}^{j}\\pi_i(k)$; these lie in $\\{1,\\dots,w-1\\}$, where $w=n(n+1)/2$. The $h$ permutations form a breakfree barrycade of height $h$ and order $n$ if the $h(n-1)$ proper partial sums $s_{i,j}$ ($1\\le i\\le h$, $1\\le j\\le n-1$) are pairwise distinct. (Geometrically, each row of the wall is $n$ bricks of lengths $1,\\dots,n$, and no two rows have a brick joint at the same interior position.) Counting gives $h(n-1)\\le w-1$, i.e. $n\\ge 2h-2$.\n\nConjecture: for every integer $h\\ge 2$ and every integer $n\\ge 2h-2$, there exists a breakfree barrycade of height $h$ and order $n$.\n\n(Context from the paper: constructions are given for $n=2h+3$ for every $h$, and computer search finds the case $n=2h-2$ for $2\\le h\\le 50$. The conjecture covers every $n\\ge 2h-2$ and every $h$, so it is an infinite statement. The paper also notes that the case $h=3$, $n=3$ has no solution, which is consistent because $3<2\\cdot 3-2$.)",
+   "source_tex": "\\label{cnj:barrycade}\n    For all positive integers $h\\ge2$ and $n\\ge 2h-2$, there exists a breakfree barrycade of height~$h$ and order~$n$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Permutations & Patterns"
+}

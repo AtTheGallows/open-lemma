@@ -1,0 +1,161 @@
+{
+ "arxiv": "2606.31702",
+ "version": "v1",
+ "title": "List-Coloring and Chromatic-Choosability -- A Dynamic Survey",
+ "authors": [
+  "Nandana K Vasudevan",
+  "K Somasundaram",
+  "N Narayanan"
+ ],
+ "date": "2026-06-30",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "List-coloring, introduced independently by Vizing and by Erdős, Rubin, and Taylor in the 1970s, generalizes ordinary vertex coloring by assigning to each vertex its own set of admissible colors. A graph is chromatic-choosable if its list chromatic number equals its chromatic number. The previous survey on list-coloring by D R Woodall (2001), emphasized defective choosability, the list-coloring conjectures, and different methods used for list-coloring. This survey reviews major developments on list-coloring and chromatic-choosability, with emphasis on graph classes for which equality is known, graph classes exhibiting a nontrivial gap, and the principal methods used to prove such results. The survey covers embedded graphs, perfect graphs, complete bipartite and multipartite graphs, claw-free graphs, line graphs, powers of graphs, graph products, and selected variants of list-coloring.",
+ "problems": [
+  {
+   "id": "2606.31702-03",
+   "label": null,
+   "attribution": "Alon from Open Problem Garden",
+   "statement": "All graphs are finite and simple. For a graph $G$, the list chromatic number (choice number) $\\chi_\\ell(G)$ is the least $k$ such that for every assignment of lists $L(v)$ with $|L(v)|\\ge k$ to the vertices, there is a proper coloring $f$ with $f(v)\\in L(v)$ for all $v$. $\\Delta(G)$ is the maximum degree. Conjecture (Alon–Krivelevich, 1998): there exists an absolute constant $c>0$ such that every bipartite graph $G$ with $\\Delta(G)\\ge 2$ satisfies $\\chi_\\ell(G)\\le c\\log \\Delta(G)$. (Equivalently, $\\chi_\\ell(G)=O(\\log\\Delta(G))$ for bipartite $G$.) Note on ambiguity: the survey writes \"For a bipartite graph $G$, there exists a constant $c$...\", which read literally would let $c$ depend on $G$ and be trivial; the intended and standard reading is that $c$ is a universal constant independent of $G$. Also, $\\Delta\\ge 2$ (or $\\log$ replaced by $\\log(\\Delta+1)$ etc.) is needed to avoid the degenerate cases $\\Delta\\in\\{0,1\\}$. Known: $\\chi_\\ell(G)\\le (1+o(1))\\Delta/\\log\\Delta$ for bipartite $G$ (Johansson/Molloy-type bounds, and Alon–Krivelevich/ Alon); the lower bound $\\chi_\\ell(K_{\\Delta,\\Delta})=(1+o(1))\\log_2\\Delta$ shows the conjecture would be tight up to the constant.",
+   "source_tex": "For a bipartite graph $G$, there exists a constant $c$ such that $\\chi_\\ell(G) \\leq c \\log \\Delta(G)$.",
+   "self_contained": false,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2606.31702-06",
+   "label": null,
+   "attribution": "Noel from Open Problem Garden",
+   "statement": "All graphs are finite and simple. For a graph $G$, $\\chi(G)$ is the chromatic number and $\\chi_\\ell(G)$ (the choice number) is the least $t$ such that for every assignment of lists $L(v)$ with $|L(v)|\\ge t$ there is a proper coloring $c$ with $c(v)\\in L(v)$ for all $v$. Notation: $K_{m*k}$ is the complete $k$-partite graph with $k$ parts, each of size $m$ (so it has $mk$ vertices and chromatic number $k$). Note: this differs from the order used in the survey's notation $K_{r*n}$ ($n$ parts of size $r$); here $K_{m*k}$ means $k$ parts of size $m$, as the comparison with $k$-chromatic graphs requires.\n\nConjecture (Noel, Open Problem Garden). Let $k\\ge 1$ and $m\\ge 1$ be integers. If $G$ is a graph with $\\chi(G)=k$ and $|V(G)|\\le mk$, then $\\chi_\\ell(G)\\le \\chi_\\ell(K_{m*k})$.\n\nEquivalent form: $\\chi_\\ell$ is monotone under taking subgraphs, and every $k$-chromatic graph on $n\\le mk$ vertices is a subgraph of a complete $k$-partite graph $K_{a_1,\\dots,a_k}$ with $\\sum a_i = n$. So the conjecture says: for every complete $k$-partite graph $K_{a_1,\\dots,a_k}$ with all $a_i\\ge 1$ and $\\sum a_i\\le mk$, we have $\\chi_\\ell(K_{a_1,\\dots,a_k})\\le\\chi_\\ell(K_{m*k})$. Known cases: $m=2$ follows from Ohba's conjecture (Noel–Reed–Wu), and $m=3$ follows from the bound of Noel–West–Wu–Zhu.",
+   "source_tex": "If $G$ is a $k$-chromatic graph with at most $mk$ vertices, then $\\chi_\\ell(G) \\leq \\chi_\\ell(K_{m*k})$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2606.31702-07",
+   "label": null,
+   "attribution": "LCC for claw-free graphs",
+   "statement": "Let $G$ be a finite simple graph that is claw-free, i.e. it contains no induced subgraph isomorphic to $K_{1,3}$. Let $\\chi(G)$ denote its chromatic number and $\\chi_\\ell(G)$ its list chromatic number (choice number): the least $k$ such that for every assignment of lists $L(v)$ with $|L(v)| \\ge k$ for each vertex $v$, there is a proper coloring $c$ with $c(v) \\in L(v)$ for all $v$. Conjecture (Gravier–Maffray, 1997): for every claw-free graph $G$, $\\chi_\\ell(G) = \\chi(G)$. Since line graphs (of multigraphs) are claw-free, this conjecture implies the List Coloring Conjecture (list edge-colouring conjecture) $\\chi'_\\ell(H) = \\chi'(H)$ for every multigraph $H$.",
+   "source_tex": "For every claw-free graph $G$, $\\chi_\\ell(G)=\\chi(G)$.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2606.31702-08",
+   "label": null,
+   "attribution": null,
+   "statement": "Let $G$ be a finite simple graph with maximum degree $\\Delta(G)$. A graph is $k$-choosable if for every assignment of lists $L(v)$ with $|L(v)|\\ge k$ to the vertices there is a proper coloring $c$ with $c(v)\\in L(v)$ for all $v$. Conjecture (list Borodin–Kostochka conjecture, Cranston–Rabern): if $\\Delta(G)\\ge 9$ and $\\omega(G)<\\Delta(G)$ (i.e. $G$ contains no $K_{\\Delta(G)}$), then $G$ is $(\\Delta(G)-1)$-choosable, i.e. $\\chi_\\ell(G)\\le \\Delta(G)-1$.\n\nAmbiguity note: the survey places this statement in the section on claw-free graphs, right after Cranston–Rabern's proof of the ordinary Borodin–Kostochka conjecture for claw-free graphs, but the statement as written says \"every graph\". With that reading it strengthens the (still open) Borodin–Kostochka conjecture for general graphs. The claw-free restriction is also discussed: the survey says Cranston–Rabern proved it for claw-free graphs with $\\Delta\\ge 69$, and that the claw-free case $9\\le\\Delta\\le 68$ is still open.",
+   "source_tex": "Every graph $G$ with $\\Delta(G) \\geq 9$ and has no clique of size $\\Delta(G)$ is $(\\Delta(G)-1)$-choosable.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2606.31702-09",
+   "label": null,
+   "attribution": "LCC for claw-free perfect graphs",
+   "statement": "All graphs are finite and simple. A graph $G$ is \\emph{claw-free} if it has no induced subgraph isomorphic to $K_{1,3}$. It is \\emph{perfect} if $\\chi(H)=\\omega(H)$ for every induced subgraph $H$ of $G$. A \\emph{list assignment} $L$ gives each vertex $v$ a finite set $L(v)$ of colors. $G$ is \\emph{$L$-colorable} if there is a proper coloring $c$ with $c(v)\\in L(v)$ for every $v$. $G$ is \\emph{$k$-choosable} if it is $L$-colorable for every $L$ with $|L(v)|\\ge k$ for all $v$. The list chromatic number $\\chi_\\ell(G)$ is the least such $k$.\n\nConjecture (Gravier, Maffray et al., 2016): for every claw-free perfect graph $G$, $\\chi_\\ell(G)=\\chi(G)$, which here equals $\\omega(G)$.\n\nKnown cases: $\\omega\\le 3$ (Gravier–Maffray 2004), $\\omega=4$ (Gravier et al. 2016), elementary graphs with $\\omega\\le 3$, peculiar graphs, and line graphs of bipartite graphs (Galvin). By Chvátal's decomposition (no clique cutset implies elementary or peculiar), the conjecture remains open for non-peculiar claw-free perfect graphs with $\\omega\\ge 5$.",
+   "source_tex": "For every claw-free perfect graph $G$, $\\chi_\\ell(G)=\\chi(G)$.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2606.31702-10",
+   "label": null,
+   "attribution": "List Edge Coloring Conjecture",
+   "statement": "Let $G$ be a finite graph. An edge colouring of $G$ is proper if any two edges that share an endpoint get different colours. The chromatic index $\\chi'(G)$ is the least $k$ such that $G$ has a proper edge colouring with $k$ colours. A list assignment $L$ gives each edge $e$ a finite set $L(e)$ of colours. $G$ is $L$-edge-colourable if there is a proper edge colouring $c$ with $c(e)\\in L(e)$ for every edge $e$. $G$ is $k$-edge-choosable if it is $L$-edge-colourable for every $L$ with $|L(e)|=k$ for all $e$. The list chromatic index $\\chi'_\\ell(G)$ is the least such $k$.\n\n**Conjecture (List Edge Colouring Conjecture; Vizing, Gupta, Albertson–Collins, Bollobás–Harris; Häggkvist–Chetwynd):** for every graph $G$, $\\chi'_\\ell(G)=\\chi'(G)$. Equivalently, $\\chi_\\ell(L(G))=\\chi(L(G))$, where $L(G)$ is the line graph of $G$.\n\n**Ambiguity:** the survey says \"any graph\" and does not say whether multiple edges are allowed. The standard form of the LECC is for finite loopless multigraphs, which is stronger than the simple-graph version. Both forms are open. Since $\\chi'_\\ell\\ge\\chi'$ always holds, the content of the conjecture is the inequality $\\chi'_\\ell(G)\\le\\chi'(G)$.",
+   "source_tex": "For any graph $G$, $\\chi_\\ell'(G)=\\chi'(G)$.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2606.31702-11",
+   "label": null,
+   "attribution": "LCC for Line Graphs",
+   "statement": "Let $G$ be a finite graph. In the usual formulation (Vizing; Gupta; Albertson–Collins; Bollobás–Harris; Häggkvist–Chetwynd), $G$ may be a loopless multigraph. The survey says only \"any graph\", so it is ambiguous whether multiple edges are allowed. The standard conjecture allows them, and the simple-graph version is a special case. The line graph $L(G)$ has vertex set $E(G)$, and two distinct vertices are adjacent iff the corresponding edges share at least one endpoint. For a graph $H$, $\\chi(H)$ is the least $k$ such that $H$ has a proper vertex coloring with $k$ colors. $\\chi_\\ell(H)$, the choice number, is the least $k$ such that for every assignment $L$ of lists $L(v)$ with $|L(v)|=k$ there is a proper coloring $c$ with $c(v)\\in L(v)$ for all $v$. Conjecture (List Edge Coloring Conjecture, in Häggkvist–Chetwynd's line-graph form): for every (multi)graph $G$, $\\chi_\\ell(L(G))=\\chi(L(G))$. Equivalently, $\\chi'_\\ell(G)=\\chi'(G)$.",
+   "source_tex": "For any graph $G$, $\\chi_\\ell(L(G))=\\chi(L(G))$.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2606.31702-12",
+   "label": null,
+   "attribution": "List Total Coloring Conjecture",
+   "statement": "Let $G$ be a finite multigraph (parallel edges allowed; loops excluded). A total coloring of $G$ assigns colors to $V(G)\\cup E(G)$ so that adjacent vertices get different colors, edges sharing an endpoint get different colors (parallel edges count as incident), and each edge gets a color different from both of its endpoints. $\\chi''(G)$ is the least number of colors in a total coloring. Given a list assignment $L$ that gives every element $x\\in V(G)\\cup E(G)$ a set $L(x)$ of admissible colors, $G$ is $L$-totally colorable if it has a total coloring $c$ with $c(x)\\in L(x)$ for every $x$. $G$ is $k$-totally choosable if it is $L$-totally colorable for every $L$ with $|L(x)|=k$ for all $x$. The list total chromatic number $\\chi''_\\ell(G)$ is the least such $k$. Equivalently, with $T(G)$ the total graph of $G$, $\\chi''(G)=\\chi(T(G))$ and $\\chi''_\\ell(G)=\\chi_\\ell(T(G))$.\n\nConjecture (List Total Coloring Conjecture, Borodin–Kostochka–Woodall 1997): for every multigraph $G$, $\\chi''_\\ell(G)=\\chi''(G)$.",
+   "source_tex": "For any multigraph $G$, $\\chi_\\ell''(G)=\\chi''(G)$.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2606.31702-15",
+   "label": null,
+   "attribution": null,
+   "statement": "All graphs are finite and simple. For a graph $G$, $\\chi_\\ell(G)$ (the choice number) is the least $k$ such that for every assignment of lists $L(v)$ with $|L(v)|\\ge k$ to the vertices there is a proper colouring $c$ with $c(v)\\in L(v)$ for all $v$. The Cartesian product $G_1\\Box G_2$ has vertex set $V(G_1)\\times V(G_2)$, and $(u,v)\\sim(u',v')$ iff ($u=u'$ and $vv'\\in E(G_2)$) or ($v=v'$ and $uu'\\in E(G_1)$).\n\nConjecture (Borowiecki, Jendrol', Král', Miškuf 2006): there exists an absolute constant $C$ such that for every pair of graphs $G_1,G_2$,\n$$\\chi_\\ell(G_1\\Box G_2)\\le C\\,\\bigl(\\chi_\\ell(G_1)+\\chi_\\ell(G_2)\\bigr).$$\n\nNote on ambiguity: the survey writes \"For every pair of graphs $G_1,G_2$ there exists a constant $C$\", which read literally is trivial (take $C$ depending on $G_1,G_2$, e.g. $C=|V(G_1)||V(G_2)|$). The meaningful reading, used here, has $C$ uniform over all pairs (quantifier $\\exists C\\,\\forall G_1,G_2$). Known context: $\\chi_\\ell(G_1\\Box G_2)\\le\\min\\{\\chi_\\ell(G_1)+\\mathrm{col}(G_2),\\ \\mathrm{col}(G_1)+\\chi_\\ell(G_2)\\}-1$, where $\\mathrm{col}$ is the colouring number (degeneracy $+1$). This can be exponentially larger than $\\chi_\\ell$, because $\\chi_\\ell=\\Omega(\\log \\mathrm{col})$ by Alon's theorem.",
+   "source_tex": "For every pair of graphs $G_1$ and $G_2$, there exists a constant $C$ such that $\\chi_\\ell(G_1 \\Box G_2) \\leq C(\\chi_\\ell(G_1)+\\chi_\\ell(G_2))$.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2606.31702-16",
+   "label": null,
+   "attribution": null,
+   "statement": "All graphs are finite and simple. For a graph $G$, $\\chi_\\ell(G)$ denotes the list chromatic number (choice number): the least $k$ such that for every assignment of lists $L(v)$ with $|L(v)|\\ge k$ there is a proper coloring $c$ with $c(v)\\in L(v)$ for all $v$. The Cartesian product $G_1\\Box G_2$ has vertex set $V(G_1)\\times V(G_2)$, and $(u,v)\\sim(u',v')$ iff either ($u=u'$ and $vv'\\in E(G_2)$) or ($v=v'$ and $uu'\\in E(G_1)$). $\\Delta(G)$ denotes the maximum degree.\n\nConjecture (Borowiecki, Jendrol', Král', Miškuf, 2006): there is a function $g(\\Delta)=o(\\Delta)$ (as $\\Delta\\to\\infty$) such that for every $\\Delta$ and all graphs $G_1,G_2$ with $\\Delta(G_1)\\le\\Delta$ and $\\Delta(G_2)\\le\\Delta$,\n$$\\chi_\\ell(G_1\\Box G_2)\\le \\Delta+g(\\Delta).$$\n(Interpretation: the $o(\\Delta)$ term is uniform over all pairs $(G_1,G_2)$ and depends only on $\\Delta$. Note that $\\Delta(G_1\\Box G_2)$ can be $2\\Delta$, so the conjecture asserts roughly half of the trivial greedy bound $2\\Delta+1$.)",
+   "source_tex": "Let $G_1$ and $G_2$ be two graphs with $\\Delta(G_1) \\leq \\Delta$ and $\\Delta(G_2) \\leq \\Delta$. Then $\\chi_\\ell(G_1 \\Box G_2) \\leq \\Delta+o(\\Delta)$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2606.31702-17",
+   "label": null,
+   "attribution": null,
+   "statement": "Let $C_k$ be the cycle on $k$ vertices. For graphs $G,H$, the Cartesian product $G\\Box H$ has vertex set $V(G)\\times V(H)$, with $(u,v)\\sim(u',v')$ iff ($u=u'$ and $vv'\\in E(H)$) or ($v=v'$ and $uu'\\in E(G)$). Thus $C_{2m+1}\\Box C_{2n+1}$ is the simple 4-regular toroidal grid on $(2m+1)(2n+1)$ vertices. A graph $G$ is $k$-choosable if for every assignment $L$ of lists with $|L(v)|\\ge k$ to the vertices (colors from an arbitrary set) there is a proper coloring $c$ with $c(v)\\in L(v)$ for all $v$. The list chromatic number $\\chi_\\ell(G)$ is the least such $k$.\n\nConjecture (Li et al., 2023): for all integers $m,n\\ge 1$, $\\chi_\\ell(C_{2m+1}\\Box C_{2n+1})=3$.\n\nRemarks: $\\chi(C_{2m+1}\\Box C_{2n+1})=3$, so $\\chi_\\ell\\ge 3$ and the content is that the graph is 3-choosable. The Alon–Tarsi number is known to be $4$, so the Alon–Tarsi method cannot prove it. The case $m=n=1$ ($K_3\\Box K_3=L(K_{3,3})$) follows from Galvin's theorem.",
+   "source_tex": "$\\chi_\\ell(C_{2m+1}\\Box C_{2n+1})=3$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2606.31702-18",
+   "label": null,
+   "attribution": null,
+   "statement": "All graphs are finite and simple. For a graph $G$ and integers $a\\ge b\\ge 1$, $G$ is \\emph{$(a:b)$-choosable} if for \\emph{every} assignment $L$ of lists with $|L(v)|=a$ for all $v\\in V(G)$, there exist sets $L'(v)\\subseteq L(v)$ with $|L'(v)|=b$ such that $L'(x)\\cap L'(y)=\\emptyset$ for every edge $xy\\in E(G)$. $G$ is \\emph{$a$-choosable} if it is $(a:1)$-choosable. Let $(G)_b$ be the graph obtained from $G$ by replacing each vertex $v$ with a clique $K_b$ (vertices $v_1,\\dots,v_b$) and joining $u_i$ to $v_j$ for all $i,j$ whenever $uv\\in E(G)$, i.e. the lexicographic product $G[K_b]$. (Interpretation note: the survey does not define $(G)_b$ in the excerpt; this blow-up reading is the standard one in Prowse–Woodall's context. Also, the survey's definition of $(a:b)$-choosability omits the quantifier \"for every $a$-list assignment $L$\", which is restored here.)\n\\textbf{Conjecture.} For all $a,b\\in\\mathbb{N}$ and every graph $G$: $G$ is $(a:b)$-choosable if and only if $G[K_b]$ is $a$-choosable.\n(The direction \"$G[K_b]$ is $a$-choosable $\\Rightarrow$ $G$ is $(a:b)$-choosable\" is immediate by giving every copy $v_i$ the list $L(v)$; the content is the converse, where in $G[K_b]$ the $b$ copies of a vertex may receive different lists.)",
+   "source_tex": "For all $a,b \\in \\mathbb{N}$, a graph $G$ is $(a:b)$-choosable if and only if $(G)_{b}$ is $a$-choosable.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Graph Colouring"
+}

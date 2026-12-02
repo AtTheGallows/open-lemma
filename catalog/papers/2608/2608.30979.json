@@ -1,0 +1,51 @@
+{
+ "arxiv": "2608.30979",
+ "version": "v1",
+ "title": "A $(q,t)$-Overview of $q$-Analogs",
+ "authors": [
+  "François Bergeron"
+ ],
+ "date": "2026-08-31",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "By a simple homogenization process, one may turn a $q$-analog into a symmetric $(q,t)$-analog. Although simple, this bijective correspondence makes many concepts and identities become more natural, and proofs follow readily from classical properties of symmetric functions in two variables. A more intricate non-homogeneous extension is also developed. We illustrate this approach, revisiting recent developments in the study of $γ$-positivity, Lucas analogues, and the monoid of Cyclotomic generating functions. This also leads naturally to new constructions and conjectures. We further explore other avenues of investigations, included graded and equivariant $γ$-positivity and $γ$-anti-positivity (also known as alternatingly $γ$-positive).",
+ "problems": [
+  {
+   "id": "2608.30979-01",
+   "label": "conj_bergeron_vessenes",
+   "attribution": null,
+   "statement": "For a nonnegative integer $m$ let $[m]_q=1+q+\\dots+q^{m-1}$, $[m]_q!=\\prod_{i=1}^m[i]_q$, and $\\binom{n+k}{k}_q=\\frac{[n+k]_q!}{[n]_q![k]_q!}$ (Gaussian binomial; a polynomial of degree $nk$ with symmetric coefficients). Its homogenization is the symmetric homogeneous polynomial in two variables $\\left[\\begin{smallmatrix}n+k\\\\k\\end{smallmatrix}\\right](q,t)=t^{nk}\\binom{n+k}{k}_{q/t}$, which equals the plethysm $h_n\\circ h_k$ evaluated at the two variables $(q,t)$. A symmetric polynomial $f(q,t)$ is Schur-positive if it is a nonnegative integer combination of the two-variable Schur polynomials $s_{(\\lambda_1,\\lambda_2)}(q,t)=(qt)^{\\lambda_2}\\sum_{i=0}^{\\lambda_1-\\lambda_2}q^it^{\\lambda_1-\\lambda_2-i}$.\n\nConjecture. For all positive integers $a\\le b\\le c\\le d$ with $ad=bc$, the polynomial\n$$\\left[\\begin{smallmatrix}b+c\\\\b\\end{smallmatrix}\\right](q,t)-\\left[\\begin{smallmatrix}a+d\\\\a\\end{smallmatrix}\\right](q,t)$$\nis Schur-positive.\n\nEquivalent one-variable form: since both terms are homogeneous of the same degree $ad=bc$, this says that the polynomial $D(q)=\\binom{b+c}{b}_q-\\binom{a+d}{a}_q$ (symmetric about $q^{ad/2}$) has nonnegative coefficients and they are unimodal, i.e. if $D(q)=\\sum_{j=0}^{ad}d_jq^j$ then $0\\le d_0\\le d_1\\le\\dots\\le d_{\\lfloor ad/2\\rfloor}$. (The case $a=b$ gives $D=0$ and is trivial; $a=0$ is excluded or trivial.)",
+   "source_tex": "\\label{conj_bergeron_vessenes}\n    For all integers $a\\leq b\\leq c\\leq d$ such that $ad=bc$, the polynomial\n    \\begin{align}\\label{bergeron_vessenes}\n         \\ebinom{b+c}{b} -\\ebinom{a+d}{a}\n    \\end{align}\nis Schur-positive (hence $(q,t)$-unimodal).",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2608.30979-02",
+   "label": "conj_bergeron_vessenes_lucas",
+   "attribution": null,
+   "statement": "Work in the ring $\\Lambda_2=\\mathbb{Z}[e_1,e_2]$ of symmetric polynomials in two variables $x,y$, where $e_1=x+y$ and $e_2=xy$. The Schur basis is $s_{(i,j)}(x,y)=(xy)^j h_{i-j}(x,y)$ for $i\\ge j\\ge 0$. Define the Lucas integers $\\{n\\}\\in\\Lambda_2$ by $\\{0\\}=0$, $\\{1\\}=1$ and $\\{n\\}=e_1\\{n-1\\}+e_2\\{n-2\\}$. So $\\{2\\}=e_1$, $\\{3\\}=e_1^2+e_2$, and so on; each $\\{n\\}$ is homogeneous of degree $n-1$ when $\\deg e_1=1$ and $\\deg e_2=2$. Set $\\{n\\}!=\\{1\\}\\{2\\}\\cdots\\{n\\}$ and $\\lbinom{n}{k}=\\{n\\}!/(\\{k\\}!\\{n-k\\}!)$. This Lucas binomial is a polynomial in $e_1,e_2$ with nonnegative coefficients, homogeneous of degree $k(n-k)$.\n\nConjecture: let $a,b,c,d$ be positive integers with $a\\le b\\le d$, $a\\le c\\le d$ and $ad=bc$. Then $\\lbinom{b+c}{b}-\\lbinom{a+d}{a}$ is homogeneous of degree $bc=ad$. The conjecture says that, up to a single global sign, all coefficients of its expansion in the basis $\\{s_{(i,j)}(x,y)\\}$ are nonnegative.\n\nAmbiguity: the paper uses an isomorphism $\\widetilde{(-)}$ that relates $q$-analogs to Lucas analogs, essentially through the sign change $e_2\\mapsto -e_2$ relative to the homogenized $(q,t)$-setting. The source does not say whether \"Schur-positive\" means the ordinary Schur functions in $x,y$ with $e_1,e_2$ read literally, as above, or the transformed basis $\\widetilde{s}$. Under the second reading the statement would just be equivalent to the original Bergeron–Vessenes conjecture for $q$-binomials, so the nontrivial reading, adopted above, is the first. Also, \"$a\\le b,c\\le d$\" is read as $a\\le\\min(b,c)$ and $\\max(b,c)\\le d$. The author reports checking all cases with $ad=bc\\le 36$.",
+   "source_tex": "\\label{conj_bergeron_vessenes_lucas}\n    For all integers $a\\leq b,c\\leq d$ such that $ad=bc$, the polynomial\n    \\begin{align}\\label{bergeron_vessenes_lucas}\n         \\lbinom{b+c}{b} -\\lbinom{a+d}{a}\n    \\end{align}\nis Shur-positive, up to a global sign.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2608.30979-03",
+   "label": null,
+   "attribution": null,
+   "statement": "**Setup.** A Markov number is any entry of a positive integer solution of $x^2+y^2+z^2=3xyz$: $1,2,5,13,29,34,89,169,194,233,\\dots$. For each Markov number $a$, let $[a]_q$ be the $q$-deformed Markov number. This is the palindromic polynomial with nonnegative integer coefficients and $[a]_1=a$ obtained by Leclere–Morier-Genoud (equivalently Kogiso) from $q$-deformed Cohn matrices / the $q$-deformed Markov equation, normalised so that its constant term is $1$. Examples: $[2]_q=1+q^2$, $[5]_q=1+q+q^2+q^3+q^4$, $[13]_q=1+2q+2q^2+3q^3+2q^4+2q^5+q^6$. Its degree is $d_a=2\\alpha(a)-2$, where $\\alpha$ is Zagier's map to the Euclid tree.\n\n**Homogenisation.** For $a\\ge 2$, set $[a]^{(M)}(q,t):=t^{d_a}[a]_{q/t}$. This is a symmetric homogeneous polynomial of degree $d_a$ in $q,t$, so it can be written uniquely as\n$$[a]^{(M)}=\\sum_{k=0}^{d_a/2}\\gamma_k\\,e_1^{d_a-2k}e_2^{k},\\qquad e_1=q+t,\\quad e_2=qt.$$\n(The paper's convention for $a=1$ is $[1]^{(M)}=e_2$.) Data from the paper, which pins down the normalisation:\n- $[2]^{(M)}=e_1^2-2e_2$\n- $[5]^{(M)}=e_1^4-3e_2e_1^2+e_2^2$\n- $[13]^{(M)}=e_1^6-4e_2e_1^4+3e_2^2e_1^2+e_2^3$\n- $[29]^{(M)}=e_1^8-6e_2e_1^6+12e_2^2e_1^4-9e_2^3e_1^2+e_2^4$\n- $[34]^{(M)}=e_1^8-5e_2e_1^6+6e_2^2e_1^4+e_2^3e_1^2-2e_2^4$\n\n**Anti-operator.** Define\n$$\\{a\\}^{(M)}:=\\sum_k(-1)^k\\gamma_k\\,e_1^{d_a-2k}e_2^{k},$$\ni.e. replace $e_2$ by $-e_2$ in the $(e_1,e_2)$-expansion. This is consistent with all the data in the paper. For example, $\\{2\\}^{(M)}=e_1^2+2e_2=3s_{11}+s_2$ and $\\{5\\}^{(M)}=6s_{22}+6s_{31}+s_4$. At $q=t=1$ the values $a=2,5,29,169$ give $6,29,869,26041$.\n\n**Conjecture (Bergeron).** For every Markov number $a\\ge 2$:\n1. $\\{a\\}^{(M)}$ is Schur-positive, i.e. it is a nonnegative integer combination of two-variable Schur polynomials $s_{(\\lambda_1,\\lambda_2)}(q,t)$.\n2. Its $(q,t)$-expansion is log-concave. Writing $\\{a\\}^{(M)}=\\sum_i c_i q^i t^{d_a-i}$, this means $c_i^2\\ge c_{i-1}c_{i+1}$ for all $i$.\n\nIn two variables, Schur-positivity is equivalent to the coefficient sequence $(c_i)$ being nonnegative and unimodal. So for positive sequences without internal zeros, part 2 implies part 1.\n\n**Ambiguities.**\n- The excerpt does not contain the defining $(q,t)$-Markov equation; only the phrase \"taking only the numerator of the solution\" appears. The precise definition of $[a]_q$ must therefore be taken from Leclere–Morier-Genoud.\n- The anti-operator $\\widetilde{(\\cdot)}$ is defined earlier in the paper; the reading $e_2\\mapsto -e_2$ is inferred from the data, which it matches.\n- \"anti-Markov number $a\\ge 2$\" is read as \"Markov number $a\\ge 2$\".\n- The paper reports checks for all $a\\le 135137$.",
+   "source_tex": "For all anti-Markov number $a\\geq 2$, the polynomial $\\mlint{a}$ is Schur-positive, and its $(q,t)$-expansion is log-concave.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Symmetric Functions"
+}

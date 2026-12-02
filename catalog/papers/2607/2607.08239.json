@@ -1,0 +1,29 @@
+{
+ "arxiv": "2607.08239",
+ "version": "v1",
+ "title": "On the Etzion-Silberstein conjecture for block Ferrers diagrams",
+ "authors": [
+  "Marco Calderini",
+  "Marta Messia",
+  "Alessandro Neri"
+ ],
+ "date": "2026-07-09",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "Ferrers diagram rank-metric codes are rank-metric codes with prescribed support, and their dimension is bounded from above by the Etzion--Silberstein bound. In this paper, we study this problem for block Ferrers diagrams, namely Ferrers diagrams whose dots are grouped into square blocks of a fixed size. Motivated by the diagonal construction for MDS-constructible Ferrers diagrams, we introduce the notion of MSRD-constructibility, where MDS codes on diagonals are replaced by maximum sum-rank distance (MSRD) codes on block diagonals. We show that MSRD-constructible pairs yield optimal Ferrers diagram rank-metric codes over sufficiently large finite fields. We then relate MSRD-constructibility of a block Ferrers diagram to MDS-constructibility of its contraction, proving an equivalence when the distance is compatible with the block size and giving lifting criteria in the general case. As a consequence, we obtain MSRD-constructibility for strictly block-monotone and initially block-convex diagrams. Finally, we prove a reduction to block triangular diagrams and use it to obtain new arbitrary-field cases of the Etzion--Silberstein conjecture for MSRD-constructible block Ferrers diagrams.",
+ "problems": [
+  {
+   "id": "2607.08239-01",
+   "label": "con:etzsilb",
+   "attribution": "see",
+   "statement": "Let $[n]=\\{1,\\dots,n\\}$. A \\emph{Ferrers diagram of order $n$} is a set $\\mathcal F\\subseteq[n]^2$ (with $(i,l)$ meaning row $i$, column $l$) that is top-right justified: if $(i,l)\\in\\mathcal F$ then $(i',l)\\in\\mathcal F$ for all $i'\\le i$ and $(i,l')\\in\\mathcal F$ for all $l'\\ge l$. Let $c_l=|\\{i:(i,l)\\in\\mathcal F\\}|$ be the number of dots in column $l$, so $c_1\\le c_2\\le\\dots\\le c_n$. For a prime power $q$, an $[\\mathcal F,k,d]_q$-code is an $\\mathbb F_q$-linear subspace $\\mathcal C\\subseteq\\mathbb F_q^{n\\times n}$ of dimension $k$ such that every $M\\in\\mathcal C$ has $\\operatorname{supp}(M)=\\{(i,l):M_{il}\\neq0\\}\\subseteq\\mathcal F$, and every nonzero $M\\in\\mathcal C$ has $\\operatorname{rk}(M)\\ge d$. For $1\\le d\\le n$ and $j\\in\\{0,\\dots,d-1\\}$ put\n$$\\nu_j(\\mathcal F,d)=\\sum_{l=1}^{n-j}\\max\\{0,\\,c_l-d+1+j\\}$$\n(the number of dots of $\\mathcal F$ remaining after deleting the first $d-1-j$ rows and the last $j$ columns), and $\\nu_{\\min}(\\mathcal F,d)=\\min_{0\\le j\\le d-1}\\nu_j(\\mathcal F,d)$. Etzion and Silberstein proved $k\\le\\nu_{\\min}(\\mathcal F,d)$ for every $[\\mathcal F,k,d]_q$-code.\n\n\\textbf{Conjecture (Etzion–Silberstein, 2009).} For every Ferrers diagram $\\mathcal F$ of order $n$, every integer $1\\le d\\le n$ and every prime power $q$, there exists an $[\\mathcal F,\\nu_{\\min}(\\mathcal F,d),d]_q$-code (a maximum Ferrers diagram, MFD, code).\n\n(Remark: the original formulation uses $m\\times n$ diagrams; embedding in a square $n\\times n$ grid with possibly empty rows/columns is equivalent.)",
+   "source_tex": "{bib:etzion1}}]\n\\label{con:etzsilb}\nFor every Ferrers diagram $\\mathcal{F}$ of order $n$, every integer $1\\leq{d}\\leq n$ and every finite field $\\mathbb{F}_q$ there exists an  $[\\mathcal{F},{\\nu_{\\min}(\\mathcal{F},d)},d]_q$ MFD code.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Designs & Codes"
+}

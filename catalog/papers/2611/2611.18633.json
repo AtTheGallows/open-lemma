@@ -1,0 +1,39 @@
+{
+ "arxiv": "2611.18633",
+ "version": "v1",
+ "title": "Minimum cores in lattice graphs: zonotope structure and quartic growth",
+ "authors": [
+  "Navid Mehrdad"
+ ],
+ "date": "2026-10-06",
+ "category": "cs.SI",
+ "area": "Computer Science",
+ "abstract": "A core of a graph is a nonempty vertex set in which every member has at least as many neighbours inside the set as outside. We study the minimum size $c_{m,n}$ of a finite core in the graph on $\\Z^m$ joining points at sup-norm distance at most $n$. The local majority condition imposes a global geometric constraint: the convex hull of every core has an explicit lattice zonotope $H_n^{(m)}$ as a Minkowski summand. In the plane, this zonotope has width asymptotic to $6ζ(3)n^3/π^2$. We prove that all its lattice points form a core and construct a shell with $O(n^4)$ points. Together with a packing argument, this gives $c_{2,n}=Θ(n^4)$ and coordinate widths $Θ(n^3)$ for every minimum core. We determine $c_{2,1}=12$ and $c_{2,2}=96$ by analytic arguments and prove uniqueness up to translation in both cases. Explicit forced-set and deficit certificates determine further minima within the prescribed zonotope hull. We distinguish these restricted results from global optimality and state the remaining geometric conjectures. We also give a direct reduction from \\textsc{Clique} showing that the core problem is NP-complete on general finite graphs, which settles a conjecture of Hassanpour in the terms in which it was posed.",
+ "problems": [
+  {
+   "id": "2611.18633-01",
+   "label": "conj:tube",
+   "attribution": "A tube inequality",
+   "statement": "Setting. Fix an integer $n\\ge1$. Let $G_n$ be the graph on $\\mathbb Z^2$ in which $x\\ne y$ are adjacent iff $\\|x-y\\|_\\infty\\le n$. Write $B_n(z)=\\{x\\in\\mathbb R^2:\\|x-z\\|_\\infty\\le n\\}$. A core is a nonempty finite set $S\\subset\\mathbb Z^2$ in which every $v\\in S$ has at least as many $G_n$-neighbours in $S$ as outside $S$; that is, $|B_n(v)\\cap S|-1\\ge \\tfrac12((2n+1)^2-1)$.\n\nObjects taken from the paper. These are not fully defined in the excerpt.\n- $H_n=H_n^{(2)}$ is an explicit lattice zonotope. By the paper's summand theorem, it is a Minkowski summand of $\\mathrm{conv}(S)$ for every core $S$. It is a sum of lattice segments in the primitive directions $d$ with $\\|d\\|_\\infty\\le n$, and its width is asymptotic to $6\\zeta(3)n^3/\\pi^2$. The exact multiplicities and normalisation of these segments are not given in the excerpt.\n- For a lattice polygon $P$, $F_n(P)$ is the \"forced set\": the lattice points of $P$ forced by the hull vertices of $P$. Its precise definition is in the paper and is not reproduced in the excerpt.\n- $Z_n(P)=\\partial P\\cap F_n(P)$.\n- For a boundary lattice point $z$ on an edge of $P$ with primitive direction $d$ and lattice length $\\lambda$, at $j$ primitive steps from one endpoint, set $k=\\lfloor n/\\|d\\|_\\infty\\rfloor$ and define the slack $s_z=\\min(j,k)+\\min(\\lambda-j,k)-k$. For a vertex, the convention is unspecified, presumably $j=0$.\n- $\\mathrm{LB}_n(P)=\\bigl|\\bigcup_{z\\in Z_n(P)}(B_n(z)\\cap P\\cap\\mathbb Z^2)\\bigr|-\\sum_{z\\in Z_n(P)}s_z$.\n- $A_n=\\mathrm{LB}_n(H_n)$, which is also the size of the forced set of $H_n$. Known values: $A_1=12$, $A_2=96$, $A_3=388$.\n\nConjecture (tube inequality). For every $n\\ge1$ and every lattice polytope $Q\\subset\\mathbb R^2$ that is not a single point, $\\mathrm{LB}_n(H_n+Q)\\ge A_n+2$.\n\nKnown cases. The paper proves the case $Q=[0,t]e_i$ via the closed formula $\\mathrm{LB}_n(H_n+[0,t]e_1)=A_n+2(n+1)\\min(t,3n+1)-2n\\min(t,n+1)$. For $n=2$, it is also checked for all $Q$ that make $H_2+Q$ a zonotope with edge directions among the ball directions. If the conjecture holds for $n=3$, it gives $c_{2,3}=388$ with a unique minimiser.\n\nAmbiguity. The exact definitions of $H_n$ and $F_n(P)$, and the slack convention at vertices, must be taken from the source paper.",
+   "source_tex": "\\label{conj:tube}\nFor every $n\\ge1$ and every nonpoint lattice polytope $Q\\subset\\R^2$,\n\\[\n\\operatorname{LB}_n(H_n+Q)\\ge A_n+2.\n\\]",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2611.18633-02",
+   "label": "conj:hull",
+   "attribution": "A minimum hull suffices",
+   "statement": "Let $G_{2,n}$ be the (simple, infinite) graph with vertex set $\\mathbb Z^2$, in which distinct points $p,q$ are adjacent iff $\\|p-q\\|_\\infty\\le n$. A \\emph{core} of a graph is a nonempty vertex set $S$ such that every $v\\in S$ has at least as many neighbours in $S$ as outside $S$, i.e. $|N(v)\\cap S|\\ge |N(v)\\setminus S|$. In $G_{2,n}$ each vertex has degree $(2n+1)^2-1$, so the condition reads $|N(v)\\cap S|\\ge ((2n+1)^2-1)/2=2n(n+1)$. Let $c_{2,n}$ denote the minimum size of a finite core of $G_{2,n}$; a \\emph{minimum core} is a finite core of size $c_{2,n}$. The paper proves that the convex hull $\\operatorname{conv}(S)$ of every finite core $S$ has a specific lattice zonotope $H_n=H_n^{(2)}$ as a Minkowski summand (its width is asymptotic to $6\\zeta(3)n^3/\\pi^2$); $H_n$ is built from segments in the directions of the displacement vectors of the ball $B_n$ with forced minimum edge multiplicities, but its exact definition is NOT given in the provided excerpt.\n\nConjecture. For every $n\\ge 3$, there exists a minimum core $S$ of $G_{2,n}$ such that $\\operatorname{conv}(S)=H_n+t$ for some $t\\in\\mathbb Z^2$.\n\n(Known: true for $n=1,2$, where $c_{2,1}=12$, $c_{2,2}=96$ with unique minimizers up to translation. For $n=3$ the hull-restricted minimum is $388$, and the conjecture would give $c_{2,3}=388$.) Ambiguity: the precise definition of $H_n$ (generators and multiplicities) must be taken from the paper.",
+   "source_tex": "\\label{conj:hull}\nFor every $n\\ge3$, some minimum core of $G_{2,n}$ has hull a lattice translate of $H_n$.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Networks"
+}

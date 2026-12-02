@@ -1,0 +1,51 @@
+{
+ "arxiv": "2608.04040",
+ "version": "v2",
+ "title": "Havel--Hakimi Residues of Common-Divisor Graphs: Complete Asymptotics and Prime-Counting Structure",
+ "authors": [
+  "Randy Davila"
+ ],
+ "date": "2026-08-03",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "Let $G_n$ be the graph on $\\{2,\\ldots,n\\}$ in which two integers are adjacent when they have a common divisor greater than one. We determine the complete asymptotic expansion of its Havel--Hakimi residue $\\R(G_n)$, confirming a leading-constant prediction of Staton recorded in Fajtlowicz's \\emph{Written on the Wall}. If $A=\\sum_{k=2}^{\\infty}(\\log k)/(k^2(k-1))$, then the first two terms are $\\R(G_n)=(ζ(2)-1)n/\\log n+(ζ(2)-1-A)n/\\log^2n +O(n/\\log^3n)$. More precisely, the difference between $\\R(G_n)$ and the prime-vertex contribution to the Caro--Wei sum is $O_β(n\\exp\\{-(\\log n)^β\\})$ for every fixed $0<β<1/2$; this estimate yields every coefficient in the expansion. The upper bound follows from a degree-preserving realization in which almost all relevant prime vertices are partitioned into cliques. We also prove that the unlabeled graph determines $π(n)$ through its simplicial true-twin classes. Stable inverses for weighted sums of the resulting degree-class counts give criteria equivalent to the Riemann hypothesis, including one involving only the Caro--Wei sum. An exact local-defect identity additionally reduces the conjectured sharp $+2$ residue bound to explicit prefix estimates.",
+ "problems": [
+  {
+   "id": "2608.04040-01",
+   "label": "conj:bounded-defect",
+   "attribution": null,
+   "statement": "For an integer $n\\ge 2$ let $G_n$ be the simple graph with vertex set $\\{2,3,\\ldots,n\\}$ in which distinct $a,b$ are adjacent iff $\\gcd(a,b)>1$. Let $d(v)$ be the degree of $v$ in $G_n$.\n\n**Havel–Hakimi residue.** For a graphic degree sequence $d_1\\ge d_2\\ge\\cdots\\ge d_m$, repeat the following: remove the largest term $d_1$ and subtract $1$ from each of the next $d_1$ largest terms, then re-sort in nonincreasing order. Stop when all remaining terms are $0$. The residue $\\R(G)$ is the number of zeros left at the end. It depends only on the degree sequence, and by Favaron–Mahéo–Saclé it is well defined and satisfies $\\R(G)\\ge \\CW(G)$.\n\n**Caro–Wei sum.** $\\CW(G)=\\sum_{v\\in V(G)} \\frac{1}{d(v)+1}$.\n\n**Conjecture (Davila; called the \"sharp $+2$ residue bound\").** For every $n\\ge2$,\n$$\\lceil \\CW(G_n)\\rceil \\le \\R(G_n) \\le \\lceil \\CW(G_n)\\rceil + 2.$$\nThe lower inequality is known from Favaron et al. (because $\\R$ is an integer and $\\R\\ge\\CW$). The open part is the upper inequality, i.e. $\\R(G_n)-\\lceil\\CW(G_n)\\rceil\\le 2$ for every $n$. The paper reports a computational check for all $n\\le 10^4$ and for selected $n$ up to $10^6$, and shows that the bound follows from a stronger conjecture: $B_n\\le 3/2$ for the defect contributed before the first unit-band step.",
+   "source_tex": "\\label{conj:bounded-defect}\nIf $n\\geq2$, then\n\\[\n \\left\\lceil\\CW(G_n)\\right\\rceil\n \\leq\\R(G_n)\n \\leq\\left\\lceil\\CW(G_n)\\right\\rceil+2.\n\\]",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2608.04040-02",
+   "label": "conj:prefix-charge",
+   "attribution": null,
+   "statement": "Let $G_n$ be the simple graph on vertex set $\\{2,\\dots,n\\}$ in which $a\\neq b$ are adjacent iff $\\gcd(a,b)>1$. Let $\\mathrm{CW}(G_n)=\\sum_v 1/(\\deg v+1)$ be the Caro–Wei sum and $\\mathrm{R}(G_n)$ the Havel–Hakimi residue (the number of zeros left when the Havel–Hakimi process is applied to the degree sequence: repeatedly delete a largest term $D$ and subtract $1$ from the next $D$ largest terms, until all terms are zero). The Havel–Hakimi process on $G_n$ runs through steps $j=0,1,\\dots$ with pivot degrees $D_j$; the paper attaches to each step a local defect $\\delta_j$ (from an exact \"local-defect identity\" with $\\mathrm{R}(G_n)-\\mathrm{CW}(G_n)=\\sum_j\\delta_j$) and defines $\\tau_n$ as the index of the first \"unit-band\" step. Define $B_n=\\sum_{j<\\tau_n}\\delta_j$ (equivalently $B_n=\\sum_{k\\ge1}C_k(n)$ with $C_k(n)=\\sum_{j<\\tau_n,\\ n/(k+1)\\le D_j<n/k}\\delta_j$).\nConjecture: for every $n\\ge 15$, $B_n\\le 3/2$.\nAMBIGUITY: the precise definitions of $\\delta_j$, of a \"unit-band step\", of $\\tau_n$, and the tie-breaking rule in Havel–Hakimi (if relevant to $\\delta_j$) are given earlier in the paper and are not in the excerpt; the statement cannot be fixed exactly without them.",
+   "source_tex": "\\label{conj:prefix-charge}\nFor every $n\\geq15$, the defect contribution before the first unit-band step\nsatisfies\n\\[\n B_n\\leq\\frac32.\n\\]",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2608.04040-03",
+   "label": "conj:static-envelope",
+   "attribution": null,
+   "statement": "Let $G_n$ be the simple graph on vertex set $\\{2,3,\\ldots,n\\}$ in which distinct $a,b$ are adjacent iff $\\gcd(a,b)>1$. Let $\\R(G_n)$ be its Havel--Hakimi residue: the number of zeros left when the Havel--Hakimi process is run to termination on the degree sequence (repeatedly delete a largest term $D$ and subtract 1 from the next $D$ largest terms, re-sorting each time). Let $\\CW(G_n)=\\sum_{v}1/(\\deg v+1)$ be the Caro--Wei sum. The paper writes $\\R(G_n)-\\CW(G_n)$ as a sum of local defects $\\delta_j$ over Havel--Hakimi steps $j$ with pivot degrees $D_j$. It splits this sum into a prefix part $B_n$ (steps before the first 'unit-band' step $\\tau_n$) and a terminal part $T_n$. It also defines a quantity $E_n$ in equation (eq:static-envelope), described only as an 'initial-degree upper bound' (a static envelope) built from the order statistics of the initial degree sequence of $G_n$. Conjecture: for every $n\\ge 4$, $E_n<8$. AMBIGUITY: the exact formula for $E_n$ (eq. static-envelope) is NOT in the supplied text, so the statement cannot be pinned down without the paper. Reported data: $\\max_{4\\le n\\le 2000}E_n=E_{20}=7.0333\\ldots$, $E_n<7.053$ for all $n\\le 10^4$, and $E_n<7.016$ at $n=16000,10^5,5\\cdot10^5$. By the paper's Corollary (cor:static-envelope), the conjecture implies that $\\R(G_n)-\\CW(G_n)$ is bounded.",
+   "source_tex": "\\label{conj:static-envelope}\nFor every $n\\geq4$, the quantity in \\eqref{eq:static-envelope} satisfies\n\\[\n E_n<8.\n\\]",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Enumerative Combinatorics"
+}

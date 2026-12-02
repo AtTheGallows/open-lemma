@@ -1,0 +1,39 @@
+{
+ "arxiv": "2611.39915",
+ "version": "v1",
+ "title": "Quantum Riemannian geometries on graphs over $\\Bbb F_2$",
+ "authors": [
+  "Shahn Majid"
+ ],
+ "date": "2026-11-29",
+ "category": "math.QA",
+ "area": "Algebra",
+ "abstract": "A graph is Eulerian when every vertex has even degree and we similarly call a graph co-Eulerian when any two distinct vertices have an even codegree. We show that a connected graph $G$ admits a quantum Riemannian geometry (QRG) with calculus $Ω_{\\min}$ over the field $\\Bbb F_2=\\{0,1\\}$ if and only if it is Eulerian or co-Eulerian or both. Each type has a base quantum Levi-Civita connection (QLC) $\\nabla$ which is inner and $*$-preserving in an appropriate sense. Every other $*$-preserving QLC of the chosen type is of the form $\\nabla+α$, where $α\\in V_*(G)$, a linear space with basis given by the connected components of the anti-Gallai graph $D_*(G)$. We show for large order $n$ that almost all QRGs are Eulerian and that almost every connected Eulerian graph has $V_*(G)$ one-dimensional. We show that the probability of a uniformly chosen connected graph admitting a QLC is asymptotic to $2^{1-n}$. Our results also suggest that asymptotically almost all QLCs are $*$-preserving and that at even order the co-Eulerian graphs are asymptotically equally divided between Eulerian and odd-degree graphs, related by a de Morgan type duality. We prove that the fraction of \\(*\\)-preserving QLCs which are flat decays exponentially in \\(n^2\\). We also conjecture that for odd $n>3$ the only connected flat QRGs over $\\Bbb F_2$ are the canonical geometries on the $n$-gons, and prove this for $n<17$. We display all maps between graph quantum Riemannian geometries over $\\Bbb F_2$ up to six vertices in the form of a quiver.",
+ "problems": [
+  {
+   "id": "2611.39915-01",
+   "label": "conj:odd-flat",
+   "attribution": null,
+   "statement": "Setting (Majid, \"Quantum Riemannian geometries on graphs over $\\mathbb F_2$\"). Let $G=(V,E)$ be a finite simple undirected connected graph on $n$ vertices. Let $A=\\mathbb F_2(V)$ be the algebra of $\\mathbb F_2$-valued functions on $V$. Equip it with the graph first-order differential calculus $\\Omega^1$, spanned over $A$ by the arrow forms $\\omega_{x\\to y}$ with $\\{x,y\\}\\in E$, and with the minimal (maximal-prolongation-quotient) exterior algebra $\\Omega_{\\min}$, as in the paper. A quantum Riemannian geometry (QRG) is a quantum metric $g\\in\\Omega^1\\otimes_A\\Omega^1$, here over $\\mathbb F_2$ necessarily the edge-indicator metric $g=\\sum_{x\\to y}\\omega_{x\\to y}\\otimes\\omega_{y\\to x}$, together with a quantum Levi-Civita connection (QLC). A QLC is a left bimodule connection $\\nabla:\\Omega^1\\to\\Omega^1\\otimes_A\\Omega^1$ that is torsion-free ($\\wedge\\nabla=\\mathrm d$) and metric-compatible ($\\nabla g=0$), all computed over $\\mathbb F_2$. It is flat if its curvature $R_\\nabla=(\\mathrm d\\otimes\\mathrm{id}-\\wedge\\nabla)\\nabla$ vanishes. The paper shows that a connected $G$ admits a QLC iff $G$ is Eulerian (every degree even) or co-Eulerian (every two distinct vertices have an even number of common neighbours). It also notes that the precise definitions of $\\Omega_{\\min}$, of the $*$-structure and of the bimodule map $\\sigma$ are those of the paper; this excerpt does not reproduce them.\n\nConjecture. Let $n>3$ be odd and let $G$ be a connected simple graph on $n$ vertices. Then $G$ admits a flat QLC (with respect to $\\Omega_{\\min}$ over $\\mathbb F_2$) if and only if $G\\cong C_n$, the $n$-cycle. In that case the unique flat QLC is the canonical inner $*$-preserving one.\n\nKnown reductions stated in the paper: the conjecture holds for all odd $3<n<17$, and for odd-order Cayley graphs with ad-invariant generating sets. Any counterexample must be a co-Eulerian graph that is $r$-regular with $4\\mid r$, $8\\le r\\le 2\\lfloor n/4\\rfloor$ (so $n\\ge17$), and has some codegree $\\ge4$. Note that at odd order, $r$ even together with co-Eulerian means $A_G^2\\equiv0\\pmod 2$.",
+   "source_tex": "\\label{conj:odd-flat}\nA connected graph of odd order \\(n>3\\) admits a flat QLC if and\nonly if it is \\(C_n\\), whose unique flat connection is the inner\n\\(*\\)-preserving one.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2611.39915-02",
+   "label": "conj:star-asymptotic",
+   "attribution": null,
+   "statement": "Setting (Majid, \"Quantum Riemannian geometries on graphs over $\\mathbb F_2$\"). Let $G$ be a finite simple connected graph on $n$ vertices. $G$ is *Eulerian* if every vertex has even degree. $G$ is *co-Eulerian* if any two distinct vertices have an even number of common neighbours. Over $\\mathbb F_2$ with the minimal calculus $\\Omega_{\\min}$, $G$ admits a quantum Riemannian geometry (QRG) iff it is Eulerian or co-Eulerian. For each applicable type there is a base quantum Levi-Civita connection (QLC) $\\nabla$ that is $*$-preserving. The $*$-preserving QLCs of that type are exactly $\\nabla+\\alpha$ with $\\alpha\\in V_*(G)$, an $\\mathbb F_2$-vector space whose basis is the set of connected components of the \"anti-Gallai graph\" $D_*(G)$. Write $d^*(G)=\\dim V_*(G)$. A graph of that type then carries exactly $2^{d^*(G)}$ $*$-preserving QLCs. The precise construction of $D_*(G)$ and of $V_*(G)$, including whether and how it depends on the type, is given in the paper and is not reproduced in the excerpt. The classical anti-Gallai graph has the edges of $G$ as vertices, with two edges adjacent when they lie in a common triangle, but the paper's $D_*$ may be a variant.\n\nDefine $Q_{*,n}$ as the total number of $*$-preserving QLCs on connected graphs of order $n$. Graphs are counted up to isomorphism, and when a graph is both Eulerian and co-Eulerian, both types (\"both braidings\") are counted. Let $e_n$ be the number of connected Eulerian graphs on $n$ vertices up to isomorphism.\n\n**Conjecture.** $Q_{*,n}\\sim 2e_n$ as $n\\to\\infty$, i.e. $Q_{*,n}/e_n\\to2$.\n\nKnown reduction stated in the paper: the conjecture is equivalent to $Z_n(2,1)\\sim2e_n$. Let $e_{n,k}$ be the number of connected Eulerian graphs with $d^*(G)=k$. Then $Z_n(2,1)/e_n = 2 - e_{n,0}/e_n + e_n^{-1}\\sum_{k\\ge2}(2^k-2)e_{n,k}$. A proved theorem says that almost every connected Eulerian graph has $d^*=1$. So the conjecture is equivalent to $\\sum_{k\\ge2}(2^k-2)e_{n,k}=o(e_n)$, which amounts to controlling the $2^{d^*}$-weighted tail over Eulerian graphs.",
+   "source_tex": "\\label{conj:star-asymptotic} The total number  \\(Q_{*,n}\\) of star-preserving QLCs on connected graphs of order $n$ obeys \\(Q_{*,n}\\sim2e_n\\) as $n\\to \\infty$.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Quantum Algebra"
+}

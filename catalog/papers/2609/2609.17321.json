@@ -1,0 +1,41 @@
+{
+ "arxiv": "2609.17321",
+ "version": "v1",
+ "title": "A class formula for effective Anderson motives",
+ "authors": [
+  "Xavier Caruso",
+  "Quentin Gazda",
+  "Alexis Lucas"
+ ],
+ "date": "2026-09-15",
+ "category": "math.NT",
+ "area": "Number Theory",
+ "abstract": "We establish a class formula with variable for arbitrary effective Anderson motives. This pursues the pioneering work of Taelman and extends the scope of the work of Angl{è}s-Ngo Dac-Tavares Ribeiro, removing the admissibility assumption and allowing for more general Anderson modules. In the same setting, we further conjecture a ''nondeterminantal'' version of the class formula which holds before taking determinants and prove a weak version of it. Finally, we prove an overconvergent version of the class formula and derive from it strong convergence properties for the associated L-series.",
+ "problems": [
+  {
+   "id": "2609.17321-01",
+   "label": "conj:nondet:classformula",
+   "attribution": null,
+   "statement": "Setting (Caruso–Gazda–Lucas, \"A class formula for effective Anderson motives\"). Let $A=\\mathbb F_q[t]$ (or more generally the paper's base ring), $K=\\mathrm{Frac}(A)$, $K_\\infty$ the completion at $\\infty$; let $L/K$ be a finite extension, $R$ the integral closure of $A$ in $L$, $L_\\infty = K_\\infty\\otimes_K L$. Let $M$ be an effective Anderson motive (in the sense of the paper) with associated Lie functor $\\mathrm{Lie}_M(-)$ and exponential; $K_\\infty\\langle\\tau\\rangle$ denotes the ring of Tate-type (convergent) skew series in the Frobenius $\\tau$, and $J[\\tau]$, $L_\\infty\\langle\\tau\\rangle$ are the corresponding coefficient rings. For each nonzero ideal $J\\subset R$, $U_M^{(J)}\\subset \\mathrm{Lie}_M(L_\\infty\\langle\\tau\\rangle)$ is the \"unit module with variable\" attached to $J$ as defined in the paper (it is abstractly isomorphic to $\\mathrm{Lie}_M(J[\\tau])$ as an $A[\\tau]$-module). Let $\\mathcal E=\\mathrm{End}_{K_\\infty\\langle\\tau\\rangle}(\\mathrm{Lie}_M(L_\\infty\\langle\\tau\\rangle))$ with the operator norm $\\|f\\|=\\sup_{\\|x\\|\\le 1}\\|f(x)\\|$ for any of the norms of the paper (the topology is independent of the choice).\n\nConjecture. Let $\\mathcal J$ be the set of nonzero ideals of $R$, directed by inclusion ($J\\to 0$ means $J$ becomes small/divisible). There exists a family $(\\alpha^{(J)})_{J\\in\\mathcal J}$ in $\\mathcal E$ such that (i) $\\alpha^{(J)}(\\mathrm{Lie}_M(J[\\tau]))=U_M^{(J)}$ for all $J$, and (ii) $\\alpha^{(J)}\\to \\mathrm{id}$ in the $\\infty$-adic operator-norm topology, i.e. for every $\\varepsilon>0$ there is $J_\\varepsilon$ with $\\|\\alpha^{(J)}-\\mathrm{id}\\|\\le\\varepsilon$ for all $J\\subset J_\\varepsilon$.\n\nNotes: the precise definitions of $U_M^{(J)}$, $\\mathrm{Lie}_M$, the norms and the class of motives are only in the paper; the statement is not self-contained from the excerpt. The paper proves the analogue for the $\\tau$-adic topology and the version after tensoring with $K$ (replacing $\\mathrm{Lie}_M(J[\\tau])$ by $\\mathrm{Lie}_M(L[\\tau])$ and $U_M^{(J)}$ by $K\\otimes_A U_M^{(J)}$); taking determinants recovers the (proved) class formula.",
+   "source_tex": "\\label{conj:nondet:classformula}\nLet $\\mathcal J$ be the set of nonzero ideals of $R$.\nThere exists a sequence $(\\alpha^{(J)})_{J \\in \\mathcal J}$\nof elements of $\\mathcal E$ such that:\n\\begin{itemize}\n\\item for all $J \\in \\mathcal J$, we have\n$\\alpha^{(J)}\\big(\\Lie_M(J[\\tau])\\big) = U_M^{(J)}$,\n\\item $\\lim_{J \\to 0} \\alpha^{(J)} = \\id_{\\Lie_M(L_\\infty\\langle\\tau\\rangle)}$.\n\\end{itemize}",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2609.17321-02",
+   "label": null,
+   "attribution": null,
+   "statement": "Setting (Caruso–Gazda–Lucas, \"A class formula for effective Anderson motives\"): $\\mathbb F_q$ finite field, $A$ the ring of functions of a curve over $\\mathbb F_q$ regular away from a fixed place $\\infty$ (e.g. $A=\\mathbb F_q[t]$), $K=\\mathrm{Frac}(A)$, $K_\\infty$ the completion at $\\infty$ with valuation $v_\\infty$. $L/K$ is a finite extension (with completion data $L_\\infty = L\\otimes_K K_\\infty$), $R$ a coefficient ring (the paper's $A$-algebra over which the motive is defined, e.g. the integral closure of $A$ in $L$), $M$ an effective Anderson motive over $R$ with associated Anderson module, $\\mathrm{Lie}_M(L)$ its Lie algebra over $L$ (a finite-dimensional $K$-vector space, and an $A\\otimes R$-module), $J$ an auxiliary finite set of primes / parameter as in the paper, and $L^{(J)}(M;\\tau)\\in K_\\infty[[\\tau]]$ the L-series \"with variable\" $\\tau$ attached to $M$ (Taelman-type Goss L-series with a formal variable, appearing in the paper's class formula $L^{(J)}(M;\\tau)=\\det(\\text{regulator})\\cdot(\\text{class module term})$ up to $K^\\times$).\nFor $s>0$, $K_\\infty\\langle\\langle\\tau; s\\rangle\\rangle$ denotes the set of series $f=\\sum_{i\\ge0} a_i\\tau^i$, $a_i\\in K_\\infty$, such that $\\liminf_{i\\to\\infty} v_\\infty(a_i)\\,q^{-i s}>0$ (equivalently, with $s=1/\\alpha$: $\\liminf \\alpha^{-1}v_\\infty(a_i)q^{-i/\\alpha}>0$, as implicit in the paper's Lemma on products; exact normalization should be checked in the source).\nKnown (paper, Cor.): $L^{(J)}(M;\\tau)\\in K_\\infty\\langle\\langle\\tau;1/d\\rangle\\rangle$ with $d=\\dim_K\\mathrm{Lie}_M(L)$; and (Caruso–Gazda, Thm 2.2.6) an analogous statement with $d$ replaced by the rank of $M$ when $M$ is abelian.\nConjecture: Let $\\mathfrak j\\subset A\\otimes R$ be the ideal generated by $a\\otimes1-1\\otimes a$, $a\\in A$. Then $L^{(J)}(M;\\tau)\\in K_\\infty\\langle\\langle\\tau;1/w\\rangle\\rangle$ with $w=\\dim_K\\big(\\mathrm{Lie}_M(L)/\\mathfrak j\\cdot\\mathrm{Lie}_M(L)\\big)$.\nCaveat: the excerpt does not define $R$, $J$, $L$, $L^{(J)}$ nor $K_\\infty\\langle\\langle\\tau;s\\rangle\\rangle$ precisely; these are reconstructed from context and must be taken from the paper. If $w=0$ the statement needs an interpretation (presumably excluded or meaning arbitrarily fast decay).",
+   "source_tex": "We have\n$L^{(J)}(M; \\tau) \\in K_\\infty\\llangle\\tau; \\frac 1 w\\rrangle$ with\n$w = \\dim_K \\Lie_M(L) / \\mathfrak j{\\cdot}\\Lie_M(L)$\nwhere $\\mathfrak j$ is the\nideal of $A \\otimes R$ generated by the $a \\otimes 1 - 1 \\otimes\na$, $a \\in A$.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Arithmetic Geometry"
+}

@@ -1,0 +1,51 @@
+{
+ "arxiv": "2610.27231",
+ "version": "v1",
+ "title": "Small sums of roots of unity: polylogarithmic exceptional sets and conditional separation",
+ "authors": [
+  "Qi Cheng"
+ ],
+ "date": "2026-10-19",
+ "category": "math.NT",
+ "area": "Number Theory",
+ "abstract": "We prove a polylogarithmic exceptional-set estimate for symmetric five-term sums of roots of unity of arbitrary order. More precisely, at most $O((\\log(2N))^{11})$ points of the $N$-grid satisfy $|1+2\\cos(2πx)+2\\cos(2πy)|<\\exp(-C(\\log(2N))^{13})$. This implies the corresponding bound for small conjugates at the reduced conductor: outside polylogarithmically many real embeddings, every such sum is at least quasipolynomially large. The proof is unconditional and combines a polynomial-vector-field multiplicity estimate, arithmetic jet determinants, analytic propagation, and interpolation determinants for nearby grid points. As a companion result, assuming a uniform number-field $abc$ conjecture, we prove that every sum of a fixed number of distinct prime-order roots of unity has modulus at least $\\exp(-\\varepsilon p)$ for every $\\varepsilon>0$ and all sufficiently large primes $p$, uniformly in the exponents. That proof uses simultaneous compression of the exponents, discriminant estimates, and cyclic resultants.",
+ "problems": [
+  {
+   "id": "2610.27231-01",
+   "label": "conj:A",
+   "attribution": "Uniform quasipolynomial separation",
+   "statement": "For a prime $p>5$ let $\\zeta_p=e^{2\\pi i/p}$. Call a pair $(a,b)\\in\\mathbb F_p^2$ admissible if $a\\neq0$, $b\\neq0$ and $a\\neq\\pm b$ (so the five roots $1,\\zeta_p^{\\pm a},\\zeta_p^{\\pm b}$ are distinct), and set\n\\[\n\\alpha_p(a,b)=1+\\zeta_p^a+\\zeta_p^{-a}+\\zeta_p^b+\\zeta_p^{-b}=1+2\\cos(2\\pi a/p)+2\\cos(2\\pi b/p)\\in\\mathbb R .\n\\]\n(It is nonzero, since a sum of $k<p$ distinct $p$-th roots of unity cannot vanish.)\n\nConjecture: there are absolute constants $C>0$ and $B\\ge1$ such that for every prime $p>5$ and every admissible pair $(a,b)$,\n\\[\n|\\alpha_p(a,b)|\\ge \\exp\\{-C(\\log p)^B\\}.\n\\]\nEquivalently, $\\min_{(a,b)\\text{ admissible}}|\\alpha_p(a,b)|\\ge \\exp(-O((\\log p)^B))$ uniformly in $p$. This is an asymptotic statement: for any finite set of primes, suitable constants always exist.",
+   "source_tex": "\\label{conj:A}\nThere are absolute constants $C>0$ and $B\\ge1$ such that, for every prime $p>5$ and every admissible pair $(a,b)$,\n\\[\n |\\alpha_p(a,b)|\\ge \\exp\\{-C(\\log p)^B\\}.\n\\]",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2610.27231-02",
+   "label": "conj:B",
+   "attribution": "Uniform subexponential separation",
+   "statement": "Let $p>5$ be prime and $\\zeta_p=e^{2\\pi i/p}$. A pair $(a,b)\\in\\mathbb F_p^2$ is called admissible if $a\\neq 0$, $b\\neq 0$ and $a\\neq \\pm b$ (mod $p$). For such a pair put\n\\[\\alpha_p(a,b)=1+\\zeta_p^a+\\zeta_p^{-a}+\\zeta_p^b+\\zeta_p^{-b}=1+2\\cos(2\\pi a/p)+2\\cos(2\\pi b/p).\\]\nThen the five roots are distinct, so $\\alpha_p(a,b)\\neq 0$, because a sum of $k<p$ distinct $p$-th roots of unity never vanishes.\n\nConjecture (uniform subexponential separation): for every $\\varepsilon>0$ there exists $p_0(\\varepsilon)>5$ such that for every prime $p\\ge p_0(\\varepsilon)$ and every admissible pair $(a,b)$,\n\\[|\\alpha_p(a,b)|\\ge \\exp(-\\varepsilon p).\\]\nEquivalently, $\\min_{(a,b)\\text{ admissible}}|\\alpha_p(a,b)|\\ge \\exp(-o(p))$ as $p\\to\\infty$ over primes.\n\n(The paper notes that the stronger Conjecture A, $|\\alpha_p(a,b)|\\ge\\exp(-C(\\log p)^B)$ for absolute constants $C,B$, implies this one. The paper proves this statement only conditionally on a uniform number-field $abc$ conjecture. Unconditionally it proves only an exceptional-set bound: for $\\alpha$ at conductor $N$, at most $O((\\log 2N)^{11})$ real embeddings satisfy $|\\sigma(\\alpha)|<\\exp(-C(\\log 2N)^{13})$.)",
+   "source_tex": "\\label{conj:B}\nFor every $\\varepsilon>0$ there is $p_0(\\varepsilon)>5$ such that, for every prime $p\\ge p_0(\\varepsilon)$ and every admissible pair $(a,b)$,\n\\[\n |\\alpha_p(a,b)|\\ge \\exp(-\\varepsilon p).\n\\]\nEquivalently, the minimum over all admissible pairs is at least $\\exp(-o(p))$ as $p$ tends to infinity through primes.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2610.27231-03",
+   "label": "conj:uabc",
+   "attribution": null,
+   "statement": "Let $K$ be a number field of degree $e=[K:\\mathbb Q]$ with absolute discriminant $\\Delta_K$. For $a,b,c\\in K$, not all zero, define the absolute logarithmic projective height\n$$h(a:b:c)=\\frac1e\\sum_{w}[K_w:\\mathbb Q_w]\\log\\max\\{|a|_w,|b|_w,|c|_w\\},$$\nwhere $w$ runs over all places of $K$ (finite and infinite), with the usual normalized absolute values extending those of $\\mathbb Q$. Define the finite radical\n$$r_K(a:b:c)=\\frac1e\\sum_{\\mathfrak p\\in\\mathcal S(a,b,c)}\\log \\mathrm{N}\\mathfrak p,$$\nwhere $\\mathcal S(a,b,c)$ is the set of nonzero prime ideals $\\mathfrak p$ of $\\mathcal O_K$ at which $v_{\\mathfrak p}(a),v_{\\mathfrak p}(b),v_{\\mathfrak p}(c)$ are not all equal.\n\n**Conjecture (uniform number-field abc).** For every $\\eta>0$ there is a constant $c_\\eta\\ge0$, independent of $K$ (in particular independent of the degree $[K:\\mathbb Q]$), such that for every number field $K$ and all $a,b,c\\in K^\\times$ with $a+b+c=0$,\n$$h(a:b:c)\\le(1+\\eta)\\Big(r_K(a:b:c)+\\frac{\\log|\\Delta_K|}{[K:\\mathbb Q]}\\Big)+c_\\eta.$$\nEquivalently (Granville–Stark), $H(a,b,c)\\ll_\\eta(\\mathrm{rd}_K\\,N_K(a,b,c))^{1+\\eta}$ with $\\mathrm{rd}_K=|\\Delta_K|^{1/e}$ the root discriminant and $\\log N_K=r_K$. The key point is uniformity in fields of unbounded degree.",
+   "source_tex": "\\label{conj:uabc}\nFor every $\\eta>0$ there exists $c_\\eta\\ge0$, independent of $K$, such that for every number field $K$ and every $a,b,c\\in K^\\times$ with $a+b+c=0$,\n\\begin{equation}\\label{eq:uabc}\nh(a:b:c)\\le(1+\\eta)\\left(r_K(a:b:c)+\\frac{\\log|\\Delta_K|}{[K:\\Q]}\\right)+c_\\eta.\n\\end{equation}",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Diophantine Problems"
+}

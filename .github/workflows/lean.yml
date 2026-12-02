@@ -1,0 +1,61 @@
+name: Lean
+
+on:
+  pull_request:
+    paths: ["lean/**", "scripts/ci_guard.py", ".github/workflows/lean.yml"]
+  push:
+    branches: [main]
+    paths: ["lean/**", "scripts/ci_guard.py", ".github/workflows/lean.yml"]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: lean-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Rules (frozen statements, banned keywords, metadata)
+        id: guard
+        env:
+          IS_FORK: ${{ github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name != github.repository }}
+          BASE: ${{ github.event_name == 'pull_request' && github.event.pull_request.base.sha || github.event.before }}
+        run: |
+          if ! git cat-file -e "$BASE^{commit}" 2>/dev/null; then BASE=$(git rev-list --max-parents=0 HEAD | tail -1); fi
+          python3 scripts/ci_guard.py "$BASE"
+
+      - name: Install Lean
+        if: steps.guard.outputs.modules != ''
+        run: |
+          curl -sSfL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+
+      - name: Mathlib cache
+        if: steps.guard.outputs.modules != ''
+        working-directory: lean
+        run: lake exe cache get
+
+      - name: Build and check each problem
+        if: steps.guard.outputs.modules != ''
+        working-directory: lean
+        run: |
+          lake build check
+          for m in ${{ steps.guard.outputs.modules }}; do
+            echo "::group::$m"
+            lake build "Problems.$m.Solution"
+            for extra in StatementB Equivalence; do
+              if [ -f "Problems/$m/$extra.lean" ]; then lake build "Problems.$m.$extra"; fi
+            done
+            lake exe check "Problems.$m"
+            # Replay the compiled declarations through the kernel.
+            lake env leanchecker "Problems.$m.Solution"
+            echo "::endgroup::"
+          done

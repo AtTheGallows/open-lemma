@@ -1,0 +1,48 @@
+{
+ "arxiv": "2607.12912",
+ "version": "v1",
+ "title": "The chromatic number of 3-stable Kneser graphs",
+ "authors": [
+  "Wei-Chia Chen",
+  "Alex Parker",
+  "Shira Zerbib"
+ ],
+ "date": "2026-07-14",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "For an integer $s \\ge 2$, a subset $S \\subseteq [n]$ is {\\em $s$-stable} if $\\min \\{j - i, n + i - j\\}\\ge s$ for every $i,j \\in S$ with $i<j$. Denote the set of all $s$-stable subsets of size $k$ of $[n]$ by $\\binom{[n]}{k}_{s\\text{-stable}}$. Schrijver proved in 1978 that whenever $n\\ge 2k$, the chromatic number of the Kneser graph $\\mathrm{KG}\\big( \\binom{[n]}{k}_{2\\text{-stable}}\\big)$ is $n - 2k +2$. Generalizing this result, Meunier conjectured in 2011 that $χ\\left( \\mathrm{KG}\\big( \\binom{[n]}{k}_{s\\text{-stable}} \\big) \\right)= n - sk +s$ for all $n\\ge sk$. This conjecture was previously proven for all even $s$, for $s \\ge 4$ and large enough $n$, and for $k=2$. We prove the conjecture in the cases $s=3$ and $n$ large enough, or $k=s=3$. To this end, we prove versions of the Hilton-Milner theorem for $s$-stable sets. We also present a topological approach towards Meunier's conjecture.",
+ "problems": [
+  {
+   "id": "2607.12912-01",
+   "label": "conj:main",
+   "attribution": "Meunier",
+   "statement": "Let $n,k,s$ be integers with $k\\ge 2$, $s\\ge 2$. For $i,j\\in[n]=\\{1,\\dots,n\\}$ with $i\\le j$, let $d(i,j)=\\min\\{j-i,\\ n+i-j\\}$ (the distance on the cycle $C_n$ with vertices $1,2,\\dots,n$ in natural cyclic order). A $k$-subset $A\\subseteq[n]$ is $s$-stable if $d(i,j)\\ge s$ for all distinct $i,j\\in A$. Let $\\binom{[n]}{k}_{s\\text{-stable}}$ be the family of all $s$-stable $k$-subsets of $[n]$, and let $\\mathrm{KG}(n,k)_{s\\text{-stable}}$ be the simple graph on this vertex set in which $A,B$ are adjacent iff $A\\cap B=\\emptyset$. Conjecture (Meunier, 2011): for all $s\\ge 2$, $k\\ge 2$ and $n\\ge sk$,\n$$\\chi\\big(\\mathrm{KG}(n,k)_{s\\text{-stable}}\\big)=n-sk+s.$$\nThe upper bound always holds, via the coloring $c(A)=\\min\\{\\min A,\\ n-sk+s\\}$, so the content is the lower bound. Known cases: $s=2$ (Schrijver); $n=sk$ (trivial) and $n=sk+1$ (Meunier); all even $s$ (Chen 2015); $s\\ge4$ with $n\\ge 2s(k-1)+2$ (Jonsson); $k=2$ (Daneshpajouh–Meunier–Mizrahi); and, in this paper, $s=3$ with $k\\ge4$ and $n\\ge k^3+3k^2$, and $k=s=3$. Still open: odd $s\\ge3$ with $k\\ge3$ in the intermediate ranges ($s=3$: $sk+2\\le n<k^3+3k^2$ for $k\\ge4$; odd $s\\ge5$: $sk+2\\le n<2s(k-1)+2$).",
+   "source_tex": "\\label{conj:main}\n    For all $s\\ge 2$ and $n \\geq sk$,\n    $$\\chi(\\kgstable{n}{k}{s}) = n-sk +s.$$",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2607.12912-02",
+   "label": null,
+   "attribution": null,
+   "statement": "Fix integers $s\\ge 2$ (the paper does not restrict $s$ explicitly in this conjecture; its context is $s\\ge 2$, mainly $s\\ge 3$) and $k\\ge 4$. Identify $[n]=\\{1,\\dots,n\\}$ with the cycle $\\mathbb{Z}_n$. A set $S\\subseteq[n]$ is $s$-stable if $\\min\\{j-i,\\,n+i-j\\}\\ge s$ for all $i<j$ in $S$, i.e. any two elements are at cyclic distance at least $s$. Let $\\binom{[n]}{k}_{s\\text{-stable}}$ be the set of all $s$-stable $k$-subsets of $[n]$. A family $\\mathcal F\\subseteq\\binom{[n]}{k}_{s\\text{-stable}}$ is intersecting if $F\\cap F'\\neq\\emptyset$ for all $F,F'\\in\\mathcal F$. It is a star if some element $x$ lies in every member. Its covering number $\\tau(\\mathcal F)$ is the smallest size of a set meeting every member. For an intersecting family, being non-star is the same as $\\tau\\ge 2$, so the two hypotheses are redundant. For $x\\in[n]$ and $Y\\in\\binom{[n]}{k}_{s\\text{-stable}}$ with $x\\notin Y$, define\n$$\\mathcal F_{s,k}(x,Y)=\\{Y\\}\\cup\\Big\\{F\\in\\binom{[n]}{k}_{s\\text{-stable}} : x\\in F,\\ F\\cap Y\\neq\\emptyset\\Big\\}.$$\nThe source writes \"$F\\subseteq$\", which is clearly a typo for \"$F\\in$\". Let $\\mathcal G_{s,k}$ be the set of all such families. **Conjecture:** for $n$ sufficiently large (in terms of $s,k$), every non-star intersecting family $\\mathcal F\\subseteq\\binom{[n]}{k}_{s\\text{-stable}}$ satisfies $|\\mathcal F|\\le\\max\\{|\\mathcal G| : \\mathcal G\\in\\mathcal G_{s,k}\\}$. **Ambiguity:** the authors add a tentative threshold, \"$n\\ge k(2s-1)+1$?\", with a question mark. The asymptotic version (\"$n$ large enough\") and the version with this explicit threshold are different statements. Only the explicit-threshold version can be refuted by a finite object.",
+   "source_tex": "Let $k \\geq 4$ and suppose $\\mathcal{F} \\subseteq \\bstable{n}{k}{s}$ is a non-star intersecting family with $\\tau(\\mathcal{F}) \\geq 2$. Then, for $n$ large enough, \\textcolor{blue}{$n \\geq k(2s-1)+1$?}\n    $$|\\mathcal{F}| \\leq \\max\\{|F| \\mid F \\in \\mathcal{G}_{s,k}\\}.$$",
+   "self_contained": true,
+   "well_known": false,
+   "status": "verified",
+   "formal": "double",
+   "novelty": "clear",
+   "kind": "partial",
+   "outcome": "Proved for n sufficiently large",
+   "result_url": "https://github.com/Javiops/conjeturas-resultados/tree/main/results/chen-parker-zerbib-stable-hilton-milner",
+   "lean_url": "https://github.com/Javiops/conjeturas-resultados/tree/main/lean/Conjeturas/Arxiv26071291202",
+   "solver": "Javiops",
+   "agent": "Claude",
+   "authors": "notified"
+  }
+ ],
+ "subarea": "Polytopes & Discrete Geometry"
+}

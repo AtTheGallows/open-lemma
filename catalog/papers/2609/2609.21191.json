@@ -1,0 +1,40 @@
+{
+ "arxiv": "2609.21191",
+ "version": "v2",
+ "title": "Surface subgroups of Baumslag doubles along short words",
+ "authors": [
+  "Hoang Le Xuan",
+  "Nam Hung Tran Nguyen"
+ ],
+ "date": "2026-09-18",
+ "category": "math.GR",
+ "area": "Algebra",
+ "abstract": "If $U$ is a minimal, diskbusting, finite list of words in a free group $F_n$ of rank $n$ such that the sum of the lengths of words in $U$ is at most $2n+4$, we prove that the natural presentation complex of the Baumslag double of $F_n$ along $U$ virtually contains a $π_1$-injective embedded closed hyperbolic surface. This verifies the Tiling Conjecture of Kim and Wilton for this type of lists of words, and in particular, implies that the corresponding Baumslag double contains a hyperbolic surface subgroup.",
+ "problems": [
+  {
+   "id": "2609.21191-01",
+   "label": "conj11",
+   "attribution": null,
+   "statement": "**Setup.** Let $n\\ge 2$, let $F_n$ be free on $a_1,\\dots,a_n$, and let $\\mathcal A_n=\\{a_1^{\\pm1},\\dots,a_n^{\\pm1}\\}$ (so $|\\mathcal A_n|=2n\\ge 4$). Let $U$ be a finite list of nontrivial cyclically reduced words in $F_n$.\n\n**Whitehead graph $W(U)$.** This is a finite multigraph, not necessarily simple, with vertex set $\\mathcal A_n$. For every word $w\\in U$, viewed cyclically, and every cyclic subword $xy$ of length 2, add one edge joining $x$ and $y^{-1}$. Because the words are cyclically reduced, there are no loops. Parallel edges are allowed, and an edge $\\{v,v^{-1}\\}$ occurs exactly when $vv$ is a cyclic subword.\n\nEach occurrence of a letter $v$, with cyclic predecessor $x$ and successor $y$, gives two edges: $e=\\{x,v^{-1}\\}$, incident with $v^{-1}$, and $e^v=\\{v,y^{-1}\\}$, incident with $v$. This defines a fixed bijection $e\\mapsto e^v$ from the edges at $v^{-1}$ to the edges at $v$, and in particular $\\deg(v)=\\deg(v^{-1})$. Abstractly, $W(U)$ is a loopless multigraph on $\\mathcal A_n$ together with such pairings.\n\n**Pairwise well-connected.** $W(U)$ is *pairwise well-connected* if, for every $a\\in\\mathcal A_n$, there are $\\deg(a)$ edge-disjoint paths in $W(U)$ from $a$ to $a^{-1}$. By classical results of Whitehead, Stallings and Stong, $U$ is minimal and diskbusting if and only if $W(U)$ is connected and pairwise well-connected.\n\n**Balanced list of cycles.** A cycle in $W(U)$ is a closed path with no repeated vertex. Cycles of length 2, formed by two parallel edges, are allowed. A non-empty finite list $\\mathcal C$ of cycles, with repetitions allowed, is *balanced* if both of the following hold:\n- (i) some cycle in $\\mathcal C$ has length at least 3;\n- (ii) for every vertex $v$ and every pair of distinct edges $e,f$ incident with $v^{-1}$, the number of cycles in $\\mathcal C$ that contain both $e$ and $f$ equals the number of cycles in $\\mathcal C$ that contain both $e^v$ and $f^v$.\n\nBy Kim–Oum, Lemma 10, $U$ is polygonal if and only if $W(U)$ admits a balanced list of cycles.\n\n**Conjecture (Kim–Oum, Conjecture 11; equivalent to the Tiling Conjecture of Kim–Wilton).** Every connected, pairwise well-connected Whitehead graph on at least four vertices, i.e. with $n\\ge 2$, admits a balanced list of cycles.\n\n**Known cases.** The conjecture holds when $n=2$ and when $W$ is regular (Kim–Oum). The present paper proves it when $\\sum_{w\\in U}|w|\\le 2n+4$.\n\n**Stronger variant (Conjecture 2 in the paper).** The list can additionally be chosen *uniform*, meaning every edge lies in the same number of cycles of $\\mathcal C$.\n\n**Possible ambiguity.** In (ii), \"pairs of edges\" presumably means unordered pairs of distinct edges. When the edge $\\{v,v^{-1}\\}$ is present, it is incident with both $v$ and $v^{-1}$ and takes part in both pairings.",
+   "source_tex": "{kim2010}}]\\label{conj11}\n       A connected and pairwise well-connected Whitehead graph on at least four vertices admits a balanced list of cycles.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2609.21191-02",
+   "label": "stronger",
+   "attribution": null,
+   "statement": "Setup. Let $F_n=\\langle x_1,\\dots,x_n\\rangle$, $n\\ge 2$, and let $U$ be a finite list of cyclically reduced words. The Whitehead graph $W(U)$ is the multigraph (loops are impossible, multiple edges are allowed) on the $2n$ vertices $x_1^{\\pm1},\\dots,x_n^{\\pm1}$. For each cyclic subword $ab$ (two consecutive letters, read cyclically) of each word in $U$, it has one edge joining $a$ and $b^{-1}$. Each edge $e$ incident with $v^{-1}$ comes from one occurrence of the letter $v$ (or $v^{-1}$) in a word. That same occurrence gives a unique edge $e^{v}$ incident with $v$. This gives the canonical bijection $e\\mapsto e^v$ between the edges at $v^{-1}$ and the edges at $v$, so $\\deg v=\\deg v^{-1}$.\n\nPairwise well-connected. $W(U)$ is pairwise well-connected if, for every vertex $a$, there are $\\deg(a)=\\deg(a^{-1})$ pairwise edge-disjoint paths from $a$ to $a^{-1}$. This is the reading of the truncated definition in the source. Equivalently (Stallings, Stong, Whitehead), when $W(U)$ is also connected, $U$ is minimal and diskbusting.\n\nBalanced list. A cycle is a closed path without repeated vertices; length-2 cycles through a double edge are allowed. A non-empty finite list $\\mathcal C$ of cycles of $W(U)$, with repetitions allowed, is balanced if:\n(i) some cycle in $\\mathcal C$ has length at least 3; and\n(ii) for every vertex $v$ and every pair of edges $e,f$ incident with $v^{-1}$, the number of cycles in $\\mathcal C$ containing both $e$ and $f$ equals the number of cycles in $\\mathcal C$ containing both $e^v$ and $f^v$.\n\nUniform list. $\\mathcal C$ is uniform if every edge of $W(U)$ lies in the same number of cycles of $\\mathcal C$.\n\nConjecture. Every connected, pairwise well-connected Whitehead graph on at least four vertices (that is, $n\\ge2$) admits a list of cycles that is both uniform and balanced.\n\nNotes. This strengthens Conjecture 11 of Kim–Oum, which asks only for a balanced list and is equivalent to the Kim–Wilton Tiling Conjecture. The strengthened statement is known for $n=2$ and for regular $W(U)$. The precise definition of \"pairwise well-connected\" is cut off in the excerpt. The intended meaning is presumably Kim–Oum's.",
+   "source_tex": "\\label{stronger}\n       A connected and pairwise well-connected Whitehead graph on at least four vertices admits a uniform and balanced list of cycles.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Group Theory"
+}

@@ -1,0 +1,28 @@
+{
+ "arxiv": "2610.40571",
+ "version": "v2",
+ "title": "On the Quantum Chromatic Gap II",
+ "authors": [
+  "Lorenzo Ciardo",
+  "Antoine Mottet"
+ ],
+ "date": "2026-10-29",
+ "category": "quant-ph",
+ "area": "Mathematical Physics",
+ "abstract": "We confirm a conjecture of the first author [SODA'26] on a strong form of pseudo-telepathy for Khot's $d$-to-$1$ games: for every $d\\geq 4$, every $ε>0$, and every $k\\in\\mathbb N$, there is a $d$-to-$1$ label-cover game of classical value less than $ε$ that admits a perfect quantum strategy using finite-dimensional shared entanglement with measurement contexts of radius at least $k$. As a consequence, there exist graphs whose quantum chromatic number $χ_q$ is $3$ and whose classical chromatic number $χ$ is arbitrarily large. This is the first super-exponential $χ_q$ vs. $χ$ gap, and it improves on the exponential lower bounds of Brassard, Cleve, and Tapp [Phys. Rev. Lett. '99], who produced graphs for which $χ\\geq 1.1397^{χ_q}$, and Lalonde, who recently achieved $χ\\geq 1.1546^{χ_q}$. To prove the conjecture, we proceed as follows. We start with a ``stretched'' version of the Mermin-Peres magic square, obtained by spacing out its equations and linking them with additional long equation wires. This operation increases the radius of the initial measurement contexts of a perfect quantum strategy for the game, while preserving classical unsatisfiability. We then apply parallel repetition to make the classical value small, and we turn the system into a pseudo-telepathic multi-layered Kneser hypergraph via a PCP construction of Dinur, Guruswami, Khot, and Regev [STOC'03]. Finally, we feed the resulting hypergraph into the reduction of Fei, Minzer, and Wang from hypergraph colouring to $4$-to-$1$ games, we establish quantum completeness of this reduction, and we show that it preserves context radius.",
+ "problems": [
+  {
+   "id": "2610.40571-01",
+   "label": "conj_d_to_1_khot_quantum",
+   "attribution": null,
+   "statement": "**Definitions.** A $d$-to-$1$ instance $\\Phi$ (Khot's $d$-to-$1$ label-cover game) consists of a finite bipartite graph $(U\\cup V,E)$, a right alphabet $[R]$, a left alphabet $[dR]$, and for each edge $(u,v)\\in E$ a map $\\pi_{uv}:[dR]\\to[R]$ that is exactly $d$-to-$1$ (every $b\\in[R]$ has exactly $d$ preimages). A classical assignment $\\sigma:U\\to[dR]$, $V\\to[R]$ satisfies the edge $(u,v)$ if $\\pi_{uv}(\\sigma(u))=\\sigma(v)$. $\\mathrm{sat}(\\Phi)$ is the maximum fraction of satisfied edges over all classical assignments. A quantum assignment of dimension $n<\\infty$ gives each variable $x$ a projection-valued measurement $\\{P_x^a\\}_a$ on $\\mathbb C^n$ (orthogonal projections summing to $I$), indexed by the variable's alphabet. It is used by two players who share the maximally entangled state on $\\mathbb C^n\\otimes\\mathbb C^n$. It is *perfect* if every constraint is satisfied with certainty. For constraints whose variables commute, this means $P_u^aP_v^b=0$ whenever $\\pi_{uv}(a)\\neq b$. For the exact formal convention, see Ciardo, \"On the quantum chromatic gap\", SODA'26, §Preliminaries. It is *$k$-compatible* if $P_x^aP_y^b=P_y^bP_x^a$ for all labels $a,b$ and all variables $x,y$ at distance at most $k$ in the constraint (Gaifman) graph of $\\Phi$. For $k=1$ this is oracularisability.\n\n**Conjecture (Ciardo, SODA'26, Conj. 2).** Fix $d\\ge 2$. For every $\\epsilon>0$ and every $k\\in\\mathbb N$ there is a $d$-to-$1$ instance $\\Phi$ that admits a perfect $k$-compatible finite-dimensional quantum assignment but has $\\mathrm{sat}(\\Phi)<\\epsilon$.\n\n**Status.** The paper (Ciardo–Mottet, 2026) proves the conjecture for every $d\\ge 4$. As stated, the conjecture ranges over all $d\\ge 2$, so the cases $d=2$ and $d=3$ remain open.",
+   "source_tex": "{ciardo2026quantum}}]\n\\label{conj_d_to_1_khot_quantum}\nFix $d\\geq 2$. For each $\\epsilon>0$ and each $k\\in\\N$ there exists a $d$-to-$1$ instance $\\Phi$ such that\n$\\Phi$ admits a perfect $k$-compatible quantum assignment but $\\sat(\\Phi)<\\epsilon$.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Quantum Information"
+}

@@ -1,0 +1,27 @@
+{
+ "arxiv": "2607.23117",
+ "version": "v1",
+ "title": "Oddtown and eventown theorems for lattice paths",
+ "authors": [
+  "Umesh Shankar"
+ ],
+ "date": "2026-07-25",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "For North-East lattice paths (which we simply call lattice paths), we define intersection in terms of common edges. We prove that a family of paths from $(0,0)$ to $(n,n)$ in which every two distinct paths have an even number of common edges has size at most $2^n$, and that this bound is attained. If $M_{\\mathrm{odd}}(n)$ denotes the maximum size of a family in which every two distinct paths have an odd number of common edges, then we prove \\[ M_{\\mathrm{odd}}(n)\\le n(n-1)+1 \\] and construct families showing that $M_{\\mathrm{odd}}(n)=Θ(n^2)$. Finally, we construct at least $C_n$ distinct extremal even-intersecting families, where $C_n$ is the $n$th Catalan number, and conjecture that these are all the extremal families.",
+ "problems": [
+  {
+   "id": "2607.23117-01",
+   "label": "conj:catalan",
+   "attribution": null,
+   "statement": "A North-East lattice path from $(0,0)$ to $(n,n)$ is a word $w=w_1\\cdots w_{2n}\\in\\{E,N\\}^{2n}$ with exactly $n$ letters $E$ and $n$ letters $N$; identify it with the set of $2n$ unit edges of $\\mathbb Z^2$ it traverses (step $E$ = $(x,y)\\to(x+1,y)$, step $N$ = $(x,y)\\to(x,y+1)$). For two paths $w,w'$ let $|w\\cap w'|$ be the number of unit edges they share. A family $\\mathcal F$ of such paths is *even-intersecting* if $|w\\cap w'|$ is even for all distinct $w,w'\\in\\mathcal F$. The paper proves $|\\mathcal F|\\le 2^n$ for every even-intersecting family, with equality attained.\nConstruction: for a noncrossing perfect matching $M$ of $[2n]$, let $\\mathcal F_M=\\{w\\in\\{E,N\\}^{2n}: \\{w_i,w_j\\}=\\{E,N\\}\\text{ for all }\\{i,j\\}\\in M\\}$. Each $\\mathcal F_M$ is even-intersecting with $|\\mathcal F_M|=2^n$, and distinct $M$ give distinct families, so there are at least $C_n=\\frac{1}{n+1}\\binom{2n}{n}$ such extremal families.\nConjecture: for every $n\\ge1$, the number of even-intersecting families of size exactly $2^n$ of lattice paths from $(0,0)$ to $(n,n)$ is exactly $C_n$; equivalently, every extremal even-intersecting family equals $\\mathcal F_M$ for some noncrossing perfect matching $M$ of $[2n]$. (Families are sets of distinct paths; the paper reports verification for $n\\le5$.)",
+   "source_tex": "\\label{conj:catalan}\nThere are exactly $C_n$ families of size $2^n$ in which every two distinct paths have an even number of common edges.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Extremal Graph Theory"
+}

@@ -1,0 +1,27 @@
+{
+ "arxiv": "2609.26464",
+ "version": "v1",
+ "title": "Refining invariants of finite groups with class functions",
+ "authors": [
+  "Christopher A. Schroeder"
+ ],
+ "date": "2026-09-22",
+ "category": "math.GR",
+ "area": "Algebra",
+ "abstract": "Many numerical invariants of a finite group arise as the multiplicity of the trivial character in a naturally associated class function, and the remaining multiplicities carry finer structural information. For the number of conjugacy classes of elements whose order involves only a chosen set of primes, the natural such class function is a generalized character interpolating between the classical conjugating character and the regular character. We prove that it is a character in two important general cases, obtained independently by Robinson, and we rule out a family of groups and characters in which, we argue, a counterexample would be most likely to arise. Furthermore, we characterize when these class functions are compatible with passing to a subgroup and thereby sharpen a theorem of Sangroniz. The analogous class function for real elements is shown to always give a character. Finally, we give a dual construction that, together with the recently proved McKay Conjecture, yields a best-possible criterion for a finite group to have an abelian Sylow $p$-subgroup.",
+ "problems": [
+  {
+   "id": "2609.26464-01",
+   "label": "c:Picharacter",
+   "attribution": null,
+   "statement": "Let $G$ be a finite group and $\\pi$ any set of primes. An element $g\\in G$ is a $\\pi$-element if every prime divisor of its order lies in $\\pi$. Define the class function $\\Pi_{\\pi,G}$ on $G$ by\n$$\\Pi_{\\pi,G}(g)=\\begin{cases}|\\mathbf C_G(g)| & \\text{if } g \\text{ is a } \\pi\\text{-element},\\\\ 0 & \\text{otherwise.}\\end{cases}$$\n(For $\\pi$ = all primes this is the conjugating character $\\Pi_G(g)=|\\mathbf C_G(g)|$, and for $\\pi=\\emptyset$ it is the regular character. $[\\Pi_{\\pi,G},1_G]$ is the number of conjugacy classes of $\\pi$-elements. The paper proves $\\Pi_{\\pi,G}$ is always a generalized character.) Note: the excerpt does not restate the definition of $\\Pi_{\\pi,G}$. This reconstruction is inferred from the abstract and from the paper's remark that the conjecture is equivalent to nonnegativity of partial row sums.\n\nConjecture: $\\Pi_{\\pi,G}$ is a character of $G$, i.e. for every $\\chi\\in\\mathrm{Irr}(G)$,\n$$[\\Pi_{\\pi,G},\\chi]=\\frac1{|G|}\\sum_{g\\ \\pi\\text{-elt}}|\\mathbf C_G(g)|\\,\\overline{\\chi(g)}=\\sum_{K}\\chi(g_K)\\ \\ge 0,$$\nwhere $K$ runs over the conjugacy classes of $\\pi$-elements of $G$ and $g_K\\in K$. Equivalently, every row of the character table has a nonnegative partial row sum over the $\\pi$-element classes. Known cases (proved in the paper and independently by Robinson): $\\pi=p'$ (complement of one prime) and $G$ $\\pi$-separable. It is also known for $\\mathrm{PSU}_3(q)$ with $(3,q+1)=1$ and its Weil character.",
+   "source_tex": "\\label{c:Picharacter}\nLet $G$ be a finite group, and let $\\pi$ be an arbitrary collection of primes. Then $\\Pi_{\\pi,G}$ is a character of $G$; that is, $[\\Pi_{\\pi,G},\\chi] \\ge 0$ for all $\\chi \\in \\Irr{G}$.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Group Theory"
+}

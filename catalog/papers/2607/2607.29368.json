@@ -1,0 +1,41 @@
+{
+ "arxiv": "2607.29368",
+ "version": "v2",
+ "title": "Structure of 2-step nilpotent ergodic averages for distinct-degree polynomials",
+ "authors": [
+  "Andreas Koutsogiannis",
+  "Borys Kuca",
+  "Wenbo Sun"
+ ],
+ "date": "2026-07-31",
+ "category": "math.DS",
+ "area": "Analysis & Dynamics",
+ "abstract": "We investigate manifestations of the Nilpotent Heuristic, which posits that recurrence and convergence phenomena known for measure-preserving $\\mathbb{Z}^D$-systems extend to nilpotent group actions. Our main results establish seminorm estimates and limiting formulas for multiple ergodic averages arising from actions of 2-step nilpotent groups. In particular, if $T_1,\\ldots,T_\\ell$ are totally ergodic and generate a 2-step nilpotent group, then \\[ \\lim_{N\\to\\infty}\\frac{1}{N}\\sum_{n=1}^N T_1^n f_1 \\cdots T_\\ell^{n^\\ell}f_\\ell = \\prod_{j=1}^{\\ell}\\int f_j\\,dμ\\] in the $L^{2}$ norm for all bounded functions $f_{1},\\dots,f_{\\ell}$; the same holds for any distinct-degree polynomial iterates. We also obtain popular-common-difference versions of the polynomial Szemeédi theorem in the same setting. In a different direction, our approach allows us to completely resolve the joint ergodicity conjecture for multidimensional polynomials and $\\mathbb Z^D$-systems; we also present an example showing that, surprisingly enough, the 2-step nilpotent analog fails. We conclude with many open problems concerning joint ergodicity, seminorm estimates, and the structure theory of nilpotent systems.",
+ "problems": [
+  {
+   "id": "2607.29368-01",
+   "label": "C: main conjecture",
+   "attribution": null,
+   "statement": "Let $(X,\\mathcal X,\\mu)$ be a probability space and let $T_1,\\dots,T_\\ell$ ($\\ell\\in\\mathbb N$) be invertible measure-preserving transformations of $X$ that generate a nilpotent group (of any nilpotency step); such a tuple is called a nilpotent system. Assume each $T_j$ is totally ergodic, i.e. $T_j^r$ is ergodic for every $r\\in\\mathbb N$. Polynomials $p_1,\\dots,p_\\ell\\in\\mathbb Z[n]$ are called independent if every nontrivial linear combination $\\sum_j c_j p_j$ with $(c_1,\\dots,c_\\ell)\\neq 0$ is a nonconstant polynomial. Write $\\mathbb E_{n\\in[N]}=\\frac1N\\sum_{n=1}^N$.\n\nConjecture: for every such system, all independent $p_1,\\dots,p_\\ell\\in\\mathbb Z[n]$, and all $f_1,\\dots,f_\\ell\\in L^\\infty(\\mu)$,\n$$\\lim_{N\\to\\infty}\\Big\\|\\mathbb E_{n\\in[N]}\\, T_1^{p_1(n)}f_1\\cdots T_\\ell^{p_\\ell(n)}f_\\ell-\\int f_1\\,d\\mu\\cdots\\int f_\\ell\\,d\\mu\\Big\\|_{L^2(\\mu)}=0.$$\n(Here $T f = f\\circ T$. The paper proves this when the group generated is 2-step nilpotent and $0<\\deg p_1<\\dots<\\deg p_\\ell$; the commuting case is known from Frantzikinakis–Kuca.)",
+   "source_tex": "\\label{C: main conjecture}\n     Let $\\ell\\in\\N$. For all nilpotent systems $(X, \\CX, \\mu, T_1, \\ldots, T_\\ell)$ with totally ergodic $T_1, \\ldots, T_\\ell$, independent polynomials $p_1, \\ldots, p_\\ell\\in\\Z[n]$, and functions $f_1, \\ldots, f_\\ell\\in L^\\infty(\\mu)$, we have\n    \\begin{align}\n    \\lim_{N\\to\\infty}\\norm{\\E_{n\\in[N]}T_1^{p_1(n)}f_1\\cdots T_\\ell^{p_\\ell(n)}f_\\ell - \\int f_1\\; d\\mu\\cdots \\int f_\\ell\\; d\\mu}_{L^2(\\mu)} = 0.\n\\end{align}",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2607.29368-02",
+   "label": "Conj: popular common differences",
+   "attribution": null,
+   "statement": "Setting. Let $(X,\\mathcal X,\\mu)$ be a probability space and let $T_1,\\dots,T_\\ell$ be invertible measure-preserving transformations of it. Assume the group $G=\\langle T_1,\\dots,T_\\ell\\rangle$ is nilpotent, of arbitrary (finite) step; it need not be abelian or 2-step. Let $p_1,\\dots,p_\\ell\\in\\mathbb Z[n]$ be linearly independent polynomials. We presumably also need $p_j(0)=0$, the standard convention for recurrence results; the source does not say this explicitly here.\n\nConjecture (ergodic Khintchine-type form). For every $A\\in\\mathcal X$ with $\\mu(A)>0$ and every $\\varepsilon>0$, the set\n$$\\{n\\in\\mathbb Z:\\ \\mu(A\\cap T_1^{-p_1(n)}A\\cap\\cdots\\cap T_\\ell^{-p_\\ell(n)}A)>\\mu(A)^{\\ell+1}-\\varepsilon\\}$$\nis syndetic, i.e. it has bounded gaps.\n\nConjecture (combinatorial form). Let $H$ be a finitely generated nilpotent group of arbitrary step. Let $A\\subseteq H$ have positive upper Banach density $d^*(A)>0$. Here $d^*(A)=\\sup_\\Phi\\limsup_N |A\\cap\\Phi_N|/|\\Phi_N|$, where the supremum runs over all left Følner sequences $\\Phi$ of $H$. Then for all $h_1,\\dots,h_\\ell\\in H$ and all $\\varepsilon>0$, the set\n$$\\{n\\in\\mathbb Z:\\ d^*(A\\cap h_1^{-p_1(n)}A\\cap\\cdots\\cap h_\\ell^{-p_\\ell(n)}A)>d^*(A)^{\\ell+1}-\\varepsilon\\}$$\nis syndetic. The same should hold with $d^*$ replaced by $\\bar d_\\Phi$ for a fixed Følner sequence $\\Phi$.\n\nKnown case (proved in the paper). The 2-step nilpotent case with $p_j(n)=n^{d_j}$ for distinct degrees $d_j$.\n\nAmbiguities.\n- The exact hypotheses of the paper's Theorem \"Khintchine\" are not reproduced in the excerpt. For example, it may assume ergodicity or total ergodicity of the $T_i$, or that $d_1<\\dots<d_\\ell$.\n- The excerpt does not say explicitly whether \"independent\" means linear independence over $\\mathbb Z$, or whether $p_j(0)=0$ is required.",
+   "source_tex": "\\label{Conj: popular common differences}\n    The conclusions of Theorem~\\ref{T: Khintchine} and Corollary \\ref{C: popular common differences} hold for a nilpotent system/group of arbitrary step and all independent polynomials $p_1, \\ldots, p_\\ell\\in\\Z[n]$ (rather than  just $n^{d_1}, \\ldots, n^{d_\\ell}$).",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Dynamical Systems"
+}

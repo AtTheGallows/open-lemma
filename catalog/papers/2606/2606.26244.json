@@ -1,0 +1,40 @@
+{
+ "arxiv": "2606.26244",
+ "version": "v2",
+ "title": "Geometric Complexity Theory and Graph Isomorphism",
+ "authors": [
+  "Joshua A. Grochow",
+  "Jacob Urisman"
+ ],
+ "date": "2026-06-24",
+ "category": "cs.CC",
+ "area": "Computer Science",
+ "abstract": "We investigate ideas from the Geometric Complexity Theory approach to separating complexity classes (Mulmuley & Sohoni, SIAM J. Comput., 2001) in the setting of graph isomorphism. This provides us a playground of finite combinatorial objects on which to explore these techniques. We seek to separate non-isomorphic pairs of graphs using vector spaces of polynomials that are set-wise invariant under permutations (so-called separating modules). We characterize the power of this method for distinguishing graphs under several different complexity measures: - We show that separating modules of \"support-degree\" $k$ are equivalent in power to the counts of $O(k)$-vertex subgraphs. - We show that separating modules of symmetric algebraic circuit size $n^{Θ(k)}$ are equivalent to $Θ(k)$-dimensional Weisfeiler-Leman. This generalizes and strengthens the result of Dawar & Wilsenach (CSL '18; ICALP '20; ACM Trans. Comput. Log., 2022; Theory Comput., 2025). - When considering only the representation-theoretic multiplicities of separating modules, we show that two graphs are separated by multiplicities if and only if their automorphism groups have different multiplicity of cycle types (cycle index). The latter result is notable in the analogy with GCT, as it is the only result we are aware of in which the multiplicity approach to separating isomorphism types of objects has been given an \"intrinsic\" characterization in terms of the objects themselves. We show that for graphs, multiplicity obstructions are stronger than occurrence obstructions. We also connect support size (from the study of WL) to complexity measures on $S_n$ (Dafni, Filmus, Lifshitz, Lindzey, & Vinyals, ITCS '21); as well as connections between invariant polynomials, the Graph Reconstruction Conjectures, and Forman's \"invariants of finite type\" (Adv. Math., 2004).",
+ "problems": [
+  {
+   "id": "2606.26244-01",
+   "label": null,
+   "attribution": "Reconstruction Conjecture",
+   "statement": "Let $G$ be a finite simple undirected graph (no loops, no multiple edges; not necessarily connected). For a vertex $v$, $G\\setminus v$ is the induced subgraph on $V(G)\\setminus\\{v\\}$. The (1-vertex) deck of $G$ is the multiset of isomorphism classes $VD_1(G)=\\{\\!\\{[G\\setminus v] : v\\in V(G)\\}\\!\\}$; the cards are unlabeled, so the deck does not say which vertex was removed. **Conjecture (Kelly 1942/1957, Ulam 1960).** If $G$ and $H$ are finite simple graphs with $|V(G)|=|V(H)|\\ge 3$ and $VD_1(G)=VD_1(H)$ as multisets of isomorphism types, then $G\\cong H$. (Equal decks force the same number of vertices, because the deck has $|V|$ cards. The bound $n\\ge 3$ is needed: $K_2$ and $\\overline{K_2}$ have the same deck.)",
+   "source_tex": "Every finite simple undirected graph on at least 3 vertices is reconstructible from its $1$-vertex deck.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2606.26244-02",
+   "label": null,
+   "attribution": "Edge-Reconstruction Conjecture",
+   "statement": "Let $G$ be a finite simple undirected graph (isolated vertices allowed). Its $1$-edge deck is the multiset $ED_1(G)=\\{\\!\\{[G\\setminus e] : e\\in E(G)\\}\\!\\}$, where $G\\setminus e$ is the graph on the same vertex set $V(G)$ with the edge $e$ deleted, and $[\\cdot]$ denotes the isomorphism class. Because every card keeps all $n=|V(G)|$ vertices, the deck determines $n$, and for $|E(G)|\\ge 2$ it also determines $|E(G)|$. $G$ is edge-reconstructible if, for every finite simple graph $H$, $ED_1(H)=ED_1(G)$ implies $H\\cong G$.\n\n**Conjecture (Edge-Reconstruction Conjecture, Harary 1964).** Every finite simple undirected graph with at least $4$ edges is edge-reconstructible.\n\nRemarks: the bound of 4 edges is needed. For example, $K_3\\cup K_1$ and $K_{1,3}$ have the same edge deck, and so do $2K_2$ and $P_3\\cup K_1$. Some authors state the conjecture only for graphs without isolated vertices; with the same-vertex-set convention used here the two versions are equivalent. The paper only restates this conjecture as background. It does not prove it.",
+   "source_tex": "Every finite simple undirected graph with at least 4 edges is reconstructible from its $1$-edge deck.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Complexity"
+}

@@ -1,0 +1,34 @@
+{
+ "arxiv": "2606.03613",
+ "version": "v1",
+ "title": "On the maximum size of $(a,b)$-town (mod $k$) families",
+ "authors": [
+  "Hanlin Zou"
+ ],
+ "date": "2026-06-02",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "For integers $n \\geq k \\geq 2$ and $0 \\leq a,b \\leq k-1$, let $m_{k,n}(a,b)$ denote the maximum size of an $(a,b)$-town (mod $k$) family of an $n$-element set, a collection of subsets of whose cardinalities are congruent to $a$ modulo $k$ and whose pairwise intersections are congruent to $b$ modulo $k$. This notion generalizes the classical Oddtown and Eventown problems. We prove that $m_{k,n}(a,b)\\leq n$ whenever $a\\not\\equiv b\\pmod{k}$, thereby resolving a conjecture of Veselinov and Marinov. We also disprove another conjecture of theirs by showing that $m_{3,11}(2,2)>m_{3,11}(1,1)$. For the diagonal case $a\\equiv b\\pmod{k}$, we establish the general bound $m_{k,n}(a,a)\\leq 2^{\\lfloor n/2\\rfloor}$ and completely determine when equality holds. We further obtain improved bounds and exact values in several special cases. The proofs combine characteristic-zero linear algebra with methods from coding theory and finite geometry.",
+ "problems": [
+  {
+   "id": "2606.03613-03",
+   "label": null,
+   "attribution": null,
+   "statement": "Let $k\\ge 2$, $n\\ge k$ and $0\\le a\\le k-1$ be integers, and let $[n]=\\{1,\\dots,n\\}$. A family $\\mathcal F$ of pairwise distinct subsets of $[n]$ is an $(a,b)$-town (mod $k$) family if $|F|\\equiv a \\pmod k$ for every $F\\in\\mathcal F$ and $|F\\cap F'|\\equiv b\\pmod k$ for all distinct $F,F'\\in\\mathcal F$. Let $m_{k,n}(a,b)$ be the maximum size of such a family. (It is the clique number of the graph whose vertices are the subsets of $[n]$ with size $\\equiv a \\pmod k$, where two vertices are adjacent when their intersection has size $\\equiv b \\pmod k$.)\n\nConjecture (Zou, 2026): if $n\\ge k+a$, then $m_{k,n}(a,a)$ is even.\n\nKnown special case (proved in the paper): if $n\\equiv 0\\pmod k$, then $m_{k,n}(0,0)$ is even, because the complement of a member of a maximum family can be added to it. The conjecture is based only on computational evidence for small parameters.",
+   "source_tex": "If $n\\geq k+a$, then $m_{k,n}(a,a)$ is even.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "verified",
+   "formal": "double",
+   "novelty": "clear",
+   "kind": "disproved",
+   "outcome": "Disproved (k = 6, a = 3; n = 20 and 25)",
+   "result_url": "https://github.com/Javiops/conjeturas-resultados/tree/main/results/zou-town-families-parity",
+   "lean_url": "https://github.com/Javiops/conjeturas-resultados/tree/main/lean/Conjeturas/Arxiv26060361303",
+   "solver": "Javiops",
+   "agent": "Claude",
+   "authors": "pending"
+  }
+ ],
+ "subarea": "Hypergraphs & Set Systems"
+}

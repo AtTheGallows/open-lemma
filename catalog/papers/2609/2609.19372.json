@@ -1,0 +1,32 @@
+{
+ "arxiv": "2609.19372",
+ "version": "v1",
+ "title": "The phylogenetic rank of a graph",
+ "authors": [
+  "Franklin Ashworth",
+  "Oliver Clarke",
+  "Jeffrey Giansiracusa",
+  "Jackson Jones",
+  "Julio Quijas-Aceves",
+  "Yue Ren"
+ ],
+ "date": "2026-09-16",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "The Pachter-Sturmfels phylogenetic rank of a graph G is the minimal number of metric trees needed to embed G isometrically. Here, all edges of G are of length one and the product of metric trees is endowed with the supremum norm. We develop both a greedy and an exact algorithm for computing phylogenetic ranks. Using our algorithms, we construct a database of phylogenetic ranks which includes all graphs on 6 and 7 vertices. In particular, we exhibit examples disproving that the phylogenetic rank is hereditary, bounded by $\\lceil \\frac{n}{2} \\rceil$, and a generalised 4-point conjecture by Pachter and Sturmfels. In addition, we show that the phylogenetic rank is subadditive under 1-sums and certain 2-vertex-sums, and that it is trivially upper bounded by n-1, where n denotes the number of vertices. We also provide a complete classification of graphs with phylogenetic rank 1 and construct several infinite families with phylogenetic rank $\\lceil \\frac{n}{2} \\rceil$.",
+ "problems": [
+  {
+   "id": "2609.19372-02",
+   "label": "conj:phylogeneticDensity",
+   "attribution": null,
+   "statement": "Let $G$ be a finite simple graph on vertex set $V(G)$, $|V(G)|=n$, with shortest-path metric $d_G$ (all edges have length 1). Connectedness is implicitly required for $d_G$ to be a finite metric; this is not stated explicitly in the excerpt. A metric tree is a tree with positive real edge lengths, viewed as a geodesic metric space. A product $\\Gamma_1\\times\\cdots\\times\\Gamma_k$ of metric trees carries the supremum metric $d((x_i),(y_i))=\\max_i d_{\\Gamma_i}(x_i,y_i)$. The (Pachter–Sturmfels) phylogenetic rank $r_T(G)$ is the least $k$ such that there is an isometric embedding $(V(G),d_G)\\hookrightarrow \\Gamma_1\\times\\cdots\\times\\Gamma_k$. Equivalently, it is the least $k$ such that $d_G=\\max(\\delta_1,\\dots,\\delta_k)$ pointwise, where each $\\delta_i$ is a tree (pseudo)metric on $V(G)$. The phylogenetic density is $\\rho_T(G)=r_T(G)/n$. The paper proves $r_T(G)\\le n-1$, so $0\\le\\rho_T<1$. Conjecture: $\\lim_{n\\to\\infty}\\max_{|V(G)|=n}\\rho_T(G)=1$, i.e. for every $\\varepsilon>0$ and every sufficiently large $n$ there is an $n$-vertex (connected) graph with $r_T(G)\\ge(1-\\varepsilon)n$.",
+   "source_tex": "\\label{conj:phylogeneticDensity}\n  We have\n  \\begin{math}\n    \\lim_{n\\rightarrow\\infty} \\max_{|V(G)|=n} \\phylogeneticdensity(G)=1.\n  \\end{math}",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Polytopes & Discrete Geometry"
+}

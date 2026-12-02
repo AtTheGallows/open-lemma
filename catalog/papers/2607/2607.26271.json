@@ -1,0 +1,29 @@
+{
+ "arxiv": "2607.26271",
+ "version": "v2",
+ "title": "Sharp bounds for the fractional chromatic number of high-girth $d$-degenerate graphs",
+ "authors": [
+  "Peter Allen",
+  "Abhishek Dhawan",
+  "Jonathan A. Noel"
+ ],
+ "date": "2026-07-28",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "Martinsson and Steiner recently proved that the fractional chromatic number of any $d$-degenerate triangle-free graph $G$ satisfies $χ_f(G) = O\\left(\\frac{d}{\\log d}\\right)$. They further conjectured a sharp leading constant $1 + o(1)$. In this paper, we confirm their upper bound conjecture for graphs having girth at least $5$. Our proof is constructive: it gives an efficient randomized algorithm that, with high probability, computes a fractional coloring of weight at most $(1 + o(1))\\frac{d}{\\log d}$ in such graphs. Furthermore, we establish their conjectured lower bound in a stronger form: for any constant $g \\ge 4$, there exist $d$-degenerate graphs having girth at least $g$ with $χ_f(G) \\ge (1 - o(1))\\frac{d}{\\log d}$. This lower bound is achieved by analyzing a random graph based on the uniform attachment model. Notably, our results reveal that this model lacks the typical computational complexity barriers found in Erdős-Rényi graphs, where there is a conjectured factor-$2$ algorithmic gap for this problem.",
+ "problems": [
+  {
+   "id": "2607.26271-01",
+   "label": "conj:MS",
+   "attribution": null,
+   "statement": "All graphs are finite and simple. A graph $G$ is $d$-degenerate if every subgraph of $G$ has a vertex of degree at most $d$. The fractional chromatic number is $\\chi_f(G)=\\min\\{\\sum_{I\\in\\mathcal I(G)} x_I : x\\ge 0,\\ \\sum_{I\\ni v} x_I\\ge 1\\ \\forall v\\in V(G)\\}$, where $\\mathcal I(G)$ is the family of independent sets of $G$. Logarithms are natural.\n\nConjecture (Martinsson–Steiner, Conjecture 5.2):\n(i) (Upper bound) There is a function $\\varepsilon(d)\\to 0$ as $d\\to\\infty$ such that every triangle-free $d$-degenerate graph $G$ satisfies $\\chi_f(G)\\le (1+\\varepsilon(d))\\,\\frac{d}{\\log d}$.\n(ii) (Lower bound) For every sufficiently large $d$ there is a triangle-free $d$-degenerate graph $G$ with $\\chi_f(G)\\ge (1-\\varepsilon(d))\\,\\frac{d}{\\log d}$, where $\\varepsilon(d)\\to 0$.\n\nStatus in the source paper (Allen–Dhawan–Noel, 2026): part (ii) is proved, even in the stronger form with girth $\\ge g$ for any fixed $g\\ge 4$. Part (i) is proved only under the extra hypothesis girth $\\ge 5$ (no $C_3$ and no $C_4$). What remains open is part (i) for triangle-free graphs that may contain 4-cycles. Previously known: $\\chi_f(G)\\le (4+o(1))\\,d/\\log d$ (Martinsson–Steiner).",
+   "source_tex": "{MartStein}}]\\label{conj:MS}\nThe following holds for any sufficiently large $d$.\n\\begin{enumerate}[label=\\ep{\\roman*}]\n    \\item\\label{conj: ub} $\\chi_f(G)\\le(1+o(1))\\frac{d}{\\log d}$ for all $d$-degenerate triangle-free graphs $G$.\n    \\item\\label{conj: lb} There exists a triangle-free $d$-degenerate graph $G$ with $\\chi_f(G)\\ge(1-o(1))\\frac{d}{\\log d}$.\n\\end{enumerate}",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Graph Colouring"
+}

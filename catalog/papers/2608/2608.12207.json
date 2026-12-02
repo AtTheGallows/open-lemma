@@ -1,0 +1,55 @@
+{
+ "arxiv": "2608.12207",
+ "version": "v2",
+ "title": "The Hajnal-Szemerédi theorem in digraphs revisited",
+ "authors": [
+  "Yufei Chang",
+  "Louis DeBiasio",
+  "H. A. Kierstead",
+  "Shuo Wei",
+  "Jin Yan"
+ ],
+ "date": "2026-08-12",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "The Hajnal--Szemerédi theorem states that every graph with $Δ(G)\\le k-1$ admits an equitable $k$-coloring. Using a reduction implicit in Aboulker, Oijid, Petit, Rocton, and Simon (which itself builds on the literature surrounding feedback arc sets), we prove that this theorem is equivalent to each of four digraph analogues guaranteeing equitable acyclic $k$-colorings under various degree conditions. A minor modification of the proof method in makes the construction algorithmic, so the equitable acyclic coloring guaranteed by these statements can be found in polynomial time. The same reduction shows that the Ore-type Hajnal--Szemerédi theorem is equivalent to its four digraph analogues. These equivalences settle the conjecture of Treglown that every $n$-vertex digraph with $r\\mid n$ and $δ^{\\max}(D)\\ge(1-\\frac{1}{r})n$ contains a $T_r$-factor, answer a question of Molla and Treglown by determining the exact Ore-type threshold for $T_r$-factors, and recover the directed Hajnal--Szemerédi theorems of Czygrinow, DeBiasio, Kierstead, and Molla as immediate corollaries of this reduction. We also discuss related problems for oriented graphs which do not follow immediately from the reduction mentioned above.",
+ "problems": [
+  {
+   "id": "2608.12207-02",
+   "label": null,
+   "attribution": null,
+   "statement": "Let $G$ be a finite simple graph on $n$ vertices and $k\\ge 1$ an integer. An \\emph{equitable $k$-coloring} of $G$ is a proper vertex coloring $f:V(G)\\to\\{1,\\dots,k\\}$ such that the color classes $f^{-1}(i)$ satisfy $\\bigl||f^{-1}(i)|-|f^{-1}(j)|\\bigr|\\le 1$ for all $i,j$. Kierstead and Kostochka proved the Ore-type Hajnal–Szemerédi theorem: if $d_G(x)+d_G(y)\\le 2k-1$ for every edge $xy\\in E(G)$, then $G$ has an equitable $k$-coloring. (This generalizes Hajnal–Szemerédi: $\\Delta(G)\\le k-1$ implies an equitable $k$-coloring, and for that case Kierstead–Kostochka–Mydlarz–Szemerédi gave an $O(kn^2)$ algorithm.)\n\nConjecture (Kierstead–Kostochka–Xiang, Conjecture 1 of [KKX]): There is an algorithm that, given any positive integer $k$ and any $n$-vertex graph $G$ with $d_G(x)+d_G(y)\\le 2k-1$ for all $xy\\in E(G)$, outputs an equitable $k$-coloring of $G$ in time polynomial in $n$ (uniformly in $k$; one may assume $k\\le n$, since for $k>n$ the problem is trivial).\n\nNote: this is an algorithmic statement; the existence of the coloring is already a theorem. The paper shows that the digraph analogues (equitable acyclic colorings) would become polynomial-time constructible if this graph conjecture holds.",
+   "source_tex": "For every positive integer $k$ and every $n$-vertex graph $G$ with\n$d_G(x)+d_G(y)\\le2k-1$ for all $xy\\in E(G)$, an equitable $k$-coloring\nof $G$ can be found in polynomial (in $n$) time.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2608.12207-03",
+   "label": "conjBKTcolor",
+   "attribution": "Balogh, Kostochka and Treglown",
+   "statement": "Let $G$ be a finite simple (undirected, loopless, no multiple edges) graph on $n$ vertices, not necessarily connected. An \\emph{equitable $k$-coloring} of $G$ is a proper vertex coloring $f:V(G)\\to\\{1,\\dots,k\\}$ (adjacent vertices get different colors) such that any two color classes differ in size by at most $1$. Since $k<n$ below, every class then has size $\\lfloor n/k\\rfloor$ or $\\lceil n/k\\rceil$.\n\nConjecture (Balogh–Kostochka–Treglown, Chvátal-type; equitable-coloring formulation). Let $n,k\\in\\mathbb{N}$ with $1\\le k<n$, and set $q=\\lceil n/k\\rceil$ (so $q\\ge 2$). Let $G$ be an $n$-vertex graph with degree sequence $d_1\\le d_2\\le\\cdots\\le d_n$. Suppose that for every $i\\in\\{1,\\dots,k\\}$,\n$$ d_{(q-1)i}\\le i-1 \\quad\\text{or}\\quad d_{n-i+1}\\le 2k-i-1. $$\n(The indices are valid because $(q-1)i\\le (q-1)k<n$.) Then $G$ has an equitable $k$-coloring.\n\nRemarks: for $i=k$ the condition says that either at least $(q-1)k$ vertices have degree $\\le k-1$ or at most $k-1$ vertices have degree $\\ge k$. For $i=1$ it says that either $G$ has at least $q-1$ isolated vertices or $\\Delta(G)\\le 2k-2$. The paper shows (footnote) that this statement is equivalent to the divisible case $k\\mid n$ (by adding a disjoint $K_{kq-n}$), and that it is equivalent to a digraph version about equitable acyclic $k$-colorings under the same condition applied to the sorted values $d^{\\min}(v)=\\min(d^+(v),d^-(v))$. By complementation it is the Chvátal-type degree-sequence conjecture of Balogh, Kostochka and Treglown for $K_{q}$-factors (perfect $K_q$-tilings).",
+   "source_tex": "\\label{conjBKTcolor}\nLet $n,k\\in\\mathbb{N}$ with $1\\le k<n$, and set $q=\\ceil{\\frac{n}{k}}$.\nIf $G$ is an $n$-vertex graph with degree sequence\n$d_1\\le\\cdots\\le d_n$ such that, for all $1\\le i\\le k$,\n\\begin{equation}\\label{eq:chvatal}\n  d_{(q-1)i}\\le i-1\n  \\qquad\\text{or}\\qquad\n  d_{n-i+1}\\le 2k-i-1,\n\\end{equation}\nthen $G$ has an equitable $k$-coloring.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2608.12207-04",
+   "label": "conjBKTdigraphcolor",
+   "attribution": null,
+   "statement": "Conventions. A digraph $D=(V,A)$ is finite, loopless, without parallel arcs; both arcs $uv$ and $vu$ may be present (2-cycles allowed; this is the standard convention for acyclic colorings of digraphs and the one under which the paper's graph-to-digraph reduction, replacing each edge by a 2-cycle, works; it is not restated explicitly in the excerpt). For $v\\in V$ let $d^+(v)$, $d^-(v)$ be its out- and in-degree, and $d^{\\min}(v)=\\min\\{d^+(v),d^-(v)\\}$. An acyclic $k$-coloring of $D$ is a partition of $V$ into $k$ classes, each inducing an acyclic subdigraph (no directed cycle, in particular no 2-cycle). It is equitable if any two class sizes differ by at most $1$.\n\nConjecture. Let $n,k\\in\\mathbb N$ with $1\\le k<n$, and let $q=\\lceil n/k\\rceil$ (note $q\\ge 2$, so all indices below lie in $\\{1,\\dots,n\\}$). Let $D$ be an $n$-vertex digraph and let $a_1\\le a_2\\le\\dots\\le a_n$ be the values $d^{\\min}(v)$, $v\\in V(D)$, sorted in nondecreasing order. Suppose that for every $i$ with $1\\le i\\le k$,\n$$a_{(q-1)i}\\le i-1\\qquad\\text{or}\\qquad a_{n-i+1}\\le 2k-i-1.$$\nThen $D$ has an equitable acyclic $k$-coloring.\n\nRemark (from the paper). Via the paper's reduction this is equivalent to the undirected Chvátal-type conjecture of Balogh, Kostochka and Treglown: if an $n$-vertex simple graph $G$ with degree sequence $d_1\\le\\dots\\le d_n$ satisfies, for all $1\\le i\\le k$, $d_{(q-1)i}\\le i-1$ or $d_{n-i+1}\\le 2k-i-1$, then $G$ has an equitable $k$-coloring (a proper coloring with class sizes differing by at most 1).",
+   "source_tex": "\\label{conjBKTdigraphcolor}\nLet $n,k\\in\\mathbb{N}$ with $1\\le k<n$, and set $q=\\ceil{\\frac{n}{k}}$.\nLet $D$ be an $n$-vertex digraph, and write\n$a_1\\le\\cdots\\le a_n$ for the nondecreasing sequence of the\nmindegrees $\\dmin(v)$ of its vertices.  If, for all $1\\le i\\le k$,\n\\[\n  a_{(q-1)i}\\le i-1\n  \\qquad\\text{or}\\qquad\n  a_{n-i+1}\\le 2k-i-1,\n\\]\nthen $D$ has an equitable acyclic $k$-coloring.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Graph Colouring"
+}

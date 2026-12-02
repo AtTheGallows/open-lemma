@@ -1,0 +1,51 @@
+{
+ "arxiv": "2609.25395",
+ "version": "v1",
+ "title": "On inversion sets of joins in weak Bruhat order",
+ "authors": [
+  "Ming Yean Lim"
+ ],
+ "date": "2026-09-21",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "It is well-known that any Coxeter group $W$ is a meet-semilattice with respect to weak order. Furthermore, when $W$ is finite, it is a lattice. In the first part of this paper, we give a recursive algorithm that computes joins in weak order for arbitrary finite $W$. In the second part, we complete the proof of a conjecture of Dyer expressing the inversion set of a join in terms of the union of inversion sets of each factor, under the assumption that $W$ is finite. Some proofs were developed in collaboration with Claude Opus 5.",
+ "problems": [
+  {
+   "id": "2609.25395-02",
+   "label": "conj:br_of_2_closed",
+   "attribution": null,
+   "statement": "Let $(W,S)$ be a Coxeter group with set of reflections $T$, root system $\\Phi$ and positive roots $\\Phi^+$. Identify $T$ with $\\Phi^+$ via $\\beta\\mapsto s_\\beta$. For $w\\in W$ let $\\Phi_w=\\{\\beta\\in\\Phi^+: w(\\beta)\\in\\Phi^-\\}$ (the inversion set) and $\\ell$ the length; $\\le$ denotes Bruhat order.\n\n**2-closure (Dyer).** A set $B\\subseteq\\Phi^+$ is *2-closed* if whenever $\\alpha,\\beta\\in B$ and $\\gamma=a\\alpha+b\\beta\\in\\Phi^+$ with $a,b\\ge 0$, then $\\gamma\\in B$. For $A\\subseteq T\\cong\\Phi^+$, $\\overline{A}$ is the smallest 2-closed set containing $A$.\n\n**Bruhat preclosure (Dermenjian, arXiv 2025, \"Bruhat preclosure\").** For $A\\subseteq T$, $\\overline{A}^{\\mathrm{br}}$ is the set of reflections $t\\in T$ that can be written $t=t_1t_2\\cdots t_k$ with all $t_i\\in A$ and with a strictly increasing Bruhat chain $e< t_1< t_1t_2<\\cdots< t_1\\cdots t_k=t$ (equivalently $\\ell(t_1\\cdots t_{i})>\\ell(t_1\\cdots t_{i-1})$ for all $i$). *Caveat:* the paper does not restate this definition in the excerpt; the version above is the reconstruction from Dermenjian's paper and must be checked against the original. The *palindromic* variant $\\overline{A}^{\\mathrm{pbr}}$ restricts to palindromic words $t=t_1\\cdots t_{l-1}t_lt_{l-1}\\cdots t_1$; it is already known (Thm. in the paper; Dermenjian Thm. 4.21) that $\\overline{A}^{\\mathrm{pbr}}\\subseteq\\overline{A}$.\n\n**Conjecture.** For every $A\\subseteq T$ we have $\\overline{A}^{\\mathrm{br}}\\subseteq\\overline{A}$.\n\nAmbiguity: the excerpt does not say whether $W$ is arbitrary or finite (the text says \"for any $A\\subseteq T$\", and the paper's later conjectures are for arbitrary finite $W$); the phrase \"We initially conjectured\" may mean the authors are no longer sure the statement holds in full generality. Its main application concerns finite simply-laced types $A,D,E$, where combined with $\\overline{A}=\\overline{A}^{\\mathrm{pbr}}$ it would imply Dermenjian's Conjecture 3.4 (Bruhat preclosure is a closure operator).",
+   "source_tex": "\\label{conj:br_of_2_closed}\n    For any $A \\subseteq T$, we have $\\overline{A}^\\br \\subseteq \\overline{A}$.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2609.25395-03",
+   "label": null,
+   "attribution": null,
+   "statement": "Let $(W,S)$ be a Coxeter system with root system $\\Phi=\\Phi^+\\sqcup\\Phi^-$, and let $T=\\{wsw^{-1}: w\\in W, s\\in S\\}$ be its set of reflections, identified with $\\Phi^+$ via $\\beta\\mapsto s_\\beta$. For $A\\subseteq T$, Dermenjian (arXiv 2025, \"Bruhat preclosure\") defines a set $\\overline{A}^{\\mathrm{br}}\\subseteq T$, the *Bruhat preclosure* of $A$. It satisfies $A\\subseteq\\overline{A}^{\\mathrm{br}}$ and is monotone in $A$. **The precise definition is NOT given in the excerpt available here**; it must be taken from Dermenjian's paper. Lim's paper also uses the *2-closure* $\\overline{A}$: the smallest set $B\\supseteq A$ of positive roots such that whenever $\\alpha,\\beta\\in B$, $a,b\\ge 0$ and $a\\alpha+b\\beta\\in\\Phi^+$, we have $a\\alpha+b\\beta\\in B$. It further uses a *palindromic Bruhat preclosure* $\\overline{A}^{\\mathrm{pbr}}$, which also is not defined in the excerpt.\n\n**Conjecture (Dermenjian, Conj. 3.4).** If $W$ is a Coxeter group of type $A_n$, $D_n$ or $E_6,E_7,E_8$ (simply laced, finite), then Bruhat preclosure is a closure operator: for every $A\\subseteq T$, $\\overline{\\overline{A}^{\\mathrm{br}}}^{\\mathrm{br}}=\\overline{A}^{\\mathrm{br}}$ (idempotence). Dermenjian has already proved type $A$, so types $D$ and $E$ remain open. Lim shows that the conjecture follows from his conjecture that $\\overline{A}^{\\mathrm{br}}\\subseteq\\overline{A}$ for all $A\\subseteq T$, because in the simply laced case $\\overline{A}=\\overline{A}^{\\mathrm{pbr}}\\subseteq\\overline{A}^{\\mathrm{br}}$.",
+   "source_tex": "{dermenjian2025bruhatpreclosure}}]\n    Bruhat preclosure is a closure operator for Coxeter groups of type $A$, $D$, or $E$.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2609.25395-04",
+   "label": null,
+   "attribution": null,
+   "statement": "Let $(W,S)$ be a finite Coxeter group with root system $\\Phi=\\Phi^+\\sqcup\\Phi^-$ in its geometric representation, and let $T=\\{wsw^{-1}\\}$ be its set of reflections. Identify $T$ with $\\Phi^+$ via $\\alpha\\mapsto s_\\alpha$. For $w\\in W$, the inversion set is $\\Phi_w=\\{\\alpha\\in\\Phi^+ : w^{-1}(\\alpha)\\in\\Phi^-\\}$. Ambiguity: the left/right convention, i.e. $w(\\alpha)<0$ versus $w^{-1}(\\alpha)<0$, is not shown in the excerpt.\n\n**2-closure.** A set $A\\subseteq\\Phi^+$ is *2-closed* if, whenever $\\alpha,\\beta\\in A$ and $\\gamma=a\\alpha+b\\beta\\in\\Phi^+$ with $a,b\\ge 0$, we have $\\gamma\\in A$. The 2-closure $\\overline{A}$ is the smallest 2-closed set containing $A$.\n\n**Palindromic Bruhat preclosure.** This is reconstructed from the proof fragment in the paper and is not given verbatim. For $A\\subseteq\\Phi^+$, a positive root $\\beta$ belongs to $\\overline{A}^{\\mathrm{pbr}}$ if there exist $\\alpha_1,\\dots,\\alpha_l\\in A$, with $t_i=s_{\\alpha_i}$, such that:\n(i) $\\beta=t_1t_2\\cdots t_{l-1}(\\alpha_l)$, so that $s_\\beta=t_1\\cdots t_{l-1}t_lt_{l-1}\\cdots t_1$ is a palindromic product;\n(ii) for every $1\\le r\\le l-1$, $t_1\\cdots t_r(\\alpha_{r+1})\\in\\Phi_{s_\\beta}$.\nAmbiguity: the excerpt does not say whether $\\overline{\\cdot}^{\\mathrm{pbr}}$ is this one-step set or its iteration. The exact definition should be taken from the paper or from Dermenjian (2025, Bruhat preclosure).\n\n**Conjecture (Lim).** For all $u,w\\in W$ with $W$ finite, the set $\\overline{\\Phi_u\\cup\\Phi_w}^{\\mathrm{pbr}}$ is 2-closed.\n\nContext: the paper proves that $\\overline{A}^{\\mathrm{pbr}}=\\overline{A}$ for every $A$ when $W$ is simply laced. In types A, D and E the conjecture is therefore automatic. The real content is in types $B_n$, $F_4$, $H_3$, $H_4$ and $I_2(m)$. The conjecture is proposed as a route to a uniform proof of Dyer's conjecture, which the paper proves case by case.",
+   "source_tex": "For $u, w \\in W$, $\\overline{\\Phi_u \\cup \\Phi_w}^\\pbr$ is $2$-closed.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Coxeter & Lie Combinatorics"
+}

@@ -1,0 +1,52 @@
+{
+ "arxiv": "2610.38864",
+ "version": "v1",
+ "title": "All-even sets in $\\mathbb{R}^2$ and $\\mathbb{R}^3$",
+ "authors": [
+  "Daniel Kalmanovich",
+  "Gabriel Nivasch"
+ ],
+ "date": "2026-10-28",
+ "category": "cs.CG",
+ "area": "Geometry & Topology",
+ "abstract": "Call a finite nonempty point set $S\\subset\\mathbb{R}^d$ all-even if for every direction $\\ell \\in \\mathbb{P}(\\mathbb{R}^d)$, the number of hyperplanes perpendicular to $\\ell$ that intersect $S$ is even. In 2026, Francisco Santos presented a question of Juan Benigno Seoane-Sepúlveda on the existence of all-even sets in dimensions $3$ and higher, together with examples of such sets in dimension $2$. Call a set $S\\in\\mathbb{R}^d$ line-all-even if for every direction $\\ell \\in \\mathbb{P}(\\mathbb{R}^d)$ the number of lines parallel to $\\ell$ that intersect $S$ is even. As Santos pointed out, every all-even set in $\\mathbb{R}^3$ is line-all-even. We conjecture that there exist no line-all-even sets in $\\mathbb{R}^3$ that affinely span $\\mathbb{R}^3$ We show that our conjecture is equivalent to the statement that every planar all-even set satisfies a certain property, which we call height-rigidity. This property has a natural interpretation in linear algebra terms. Furthermore, we present a hierarchy of properties of planar point sets that imply height-rigidity. We construct several all-even sets in the plane, including some infinite families, and show that all the sets we constructed are height-rigid. In addition, we prove that every all-even set in the plane that can be covered by six or fewer parallel lines is height-rigid.",
+ "problems": [
+  {
+   "id": "2610.38864-01",
+   "label": "conj:wpc",
+   "attribution": "weak conjecture",
+   "statement": "For a finite nonempty set $S\\subset\\mathbb{R}^d$ and a direction $\\ell\\in\\mathbb{P}(\\mathbb{R}^d)$ (a 1-dimensional linear subspace, $\\ell=\\operatorname{span}(u)$, $u\\neq 0$), define\n$$m_S(\\ell)=\\bigl|\\{\\langle p,u\\rangle : p\\in S\\}\\bigr|,$$\nthe number of affine hyperplanes perpendicular to $\\ell$ that meet $S$. This does not depend on the choice of $u$. Call $S$ \\emph{all-even} if $m_S(\\ell)$ is even for every $\\ell\\in\\mathbb{P}(\\mathbb{R}^d)$.\n\n**Conjecture (weak form; a positive answer to Seoane-Sepúlveda's question).** There is no all-even set in $\\mathbb{R}^3$. That is, for every finite nonempty $S\\subset\\mathbb{R}^3$ there is a direction $\\ell\\in\\mathbb{P}(\\mathbb{R}^3)$ such that $m_S(\\ell)$ is odd.\n\nKnown remarks from the paper:\n- An all-even set must have even size, must affinely span $\\mathbb{R}^3$, and cannot be centrally symmetric.\n- All-even sets do exist in $\\mathbb{R}^2$.\n- Every all-even set in $\\mathbb{R}^3$ is line-all-even: for every direction $d$, the number of lines parallel to $d$ that meet $S$ is even.\n- The paper's stronger conjecture says there is no line-all-even set in $\\mathbb{R}^3$ that affinely spans $\\mathbb{R}^3$. The paper shows this stronger conjecture is equivalent to every planar all-even set being \"height-rigid\".",
+   "source_tex": "\\label{conj:wpc}\nThere exists no all-even set in $\\R^3$: For every finite nonempty set $S\\subset\\R^3$ there exists a direction $\\ell\\in\\mathbb P(\\R^3)$ with $m_S(\\ell)$ odd.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2610.38864-02",
+   "label": "conj:slc",
+   "attribution": "strong conjecture",
+   "statement": "Let $S\\subset\\mathbb{R}^3$ be a finite nonempty point set. For a direction $\\ell\\in\\mathbb{P}(\\mathbb{R}^3)$ (a 1-dimensional linear subspace), let $\\pi_\\ell:\\mathbb{R}^3\\to\\mathbb{R}^3/\\ell$ be the quotient map and define $n_S(\\ell)=|\\pi_\\ell(S)|$, i.e. the number of distinct affine lines parallel to $\\ell$ that meet $S$. Call $S$ line-all-even if $n_S(\\ell)$ is even for every $\\ell\\in\\mathbb{P}(\\mathbb{R}^3)$.\n\nConjecture (strong conjecture, Kalmanovich–Nivasch): If $S\\subset\\mathbb{R}^3$ is finite and affinely spans $\\mathbb{R}^3$ (i.e. is not contained in any plane), then there is a direction $\\ell$ with $n_S(\\ell)$ odd. Equivalently, no line-all-even set in $\\mathbb{R}^3$ is non-coplanar.\n\nRemarks: if $\\ell$ is not a secant direction (not parallel to $p-q$ for any distinct $p,q\\in S$), then $n_S(\\ell)=|S|$. So a line-all-even set has $|S|$ even, and checking the property only requires checking the finitely many secant directions, where $n_S(\\ell)=|S|-\\sum_{L}(|L\\cap S|-1)$, with the sum over lines $L$ parallel to $\\ell$ meeting $S$ in at least 2 points. Planar all-even sets (which are line-all-even) do exist, so the spanning hypothesis is essential. The paper shows the conjecture is equivalent to: every planar all-even set $P$ is height-rigid, i.e. every height function $h:P\\to\\mathbb{R}$ such that the lifted set $\\{(p,h(p))\\}$ keeps parallel secants parallel (secant classes preserved) is the restriction of an affine function. The strong conjecture implies the weak one (no all-even sets in $\\mathbb{R}^3$, Seoane-Sepúlveda's question).",
+   "source_tex": "\\label{conj:slc}\nLet $S\\subset\\R^3$ be a finite set that affinely spans $\\R^3$. Then there exists a direction $\\ell\\in\\mathbb P(\\R^3)$ such\nthat $n_S(\\ell)$ is odd.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2610.38864-03",
+   "label": null,
+   "attribution": null,
+   "statement": "**Definitions.** A finite nonempty set $A\\subset\\mathbb{R}^2$ is *all-even* if for every direction $\\ell\\in\\mathbb{P}(\\mathbb{R}^2)$, the number of lines perpendicular to $\\ell$ that meet $A$ is even. Equivalently, for every direction, the number of distinct lines in that direction that meet $A$ is even.\n\n**Heights and parallel relations (reconstruction from the abstract and context).** A *height function* is a map $h:A\\to\\mathbb{R}$, which lifts $A$ to $\\hat A=\\{(p,h(p))\\}\\subset\\mathbb{R}^3$. Suppose two secants of $A$ are parallel, say $q-p=c\\,(s-r)$ with $p,q,r,s\\in A$ and $c\\in\\mathbb{R}\\setminus\\{0\\}$. The lift preserves this parallelism exactly when $h(q)-h(p)=c\\,(h(s)-h(r))$. $A$ is *height-rigid* if every $h$ that respects all such parallelisms among secants of $A$ is the restriction of an affine function. The paper's exact definition, which may restrict which parallel pairs count, is not given in the excerpt.\n\n**Monotonically contagious triangle (reconstruction from the paper's description).** Let $T=\\{a,b,c\\}\\subseteq A$ be three non-collinear points. Call $T$ *monotonically contagious* if $A$ can be ordered as $a,b,c,p_4,\\dots,p_n$ so that each $p_k$ lies on a secant $p_kx$ that is parallel to a secant $yz$ of $A$, with $x,y,z\\in\\{a,b,c,p_4,\\dots,p_{k-1}\\}$. Such a relation determines $h(p_k)$ from heights already fixed, so $T$ certifies height-rigidity. In the paper's words: starting from three non-collinear points, the remaining points can be added one at a time using parallelisms with previously determined secants.\n\n**Conjecture.** Every planar all-even set $A$ has a monotonically contagious triangle.\n\n**Ambiguity.** The precise definition of \"monotonically contagious\" (Section \"contagion\", with the hierarchy $P_k$, $C$, etc.) is not in the excerpt. The rule above is a reconstruction. In particular, it is unclear whether one new point may use several parallelisms at once, or whether the relation must be a single parallelism of the form $p_kx\\parallel yz$.\n\n**Context.** If true, every planar all-even set is height-rigid. By the paper's main theorem this is equivalent to: no line-all-even set in $\\mathbb{R}^3$ affinely spans $\\mathbb{R}^3$. That would answer Seoane-Sepúlveda's question.",
+   "source_tex": "Every planar all-even set $A$ has a monotonically contagious triangle.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Computational Geometry"
+}

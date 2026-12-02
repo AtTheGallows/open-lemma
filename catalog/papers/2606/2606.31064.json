@@ -1,0 +1,29 @@
+{
+ "arxiv": "2606.31064",
+ "version": "v1",
+ "title": "Spectral extremal problems for fractional $ID$-$[a,b]$-factor-critical graphs",
+ "authors": [
+  "Zengzhao Xu",
+  "Ligong Wang",
+  "Weige Xi"
+ ],
+ "date": "2026-06-30",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "A factor of a graph is essentially a specific type spanning subgraph. In recent years, the spectral extremal problem of characterizing the existence of graph factors via eigenvalues has been widely studied. This paper focuses on fractional $ID$-$[a, b]$-factor-critical graphs, which are a natural generalization of fractional $[a,b]$-factors. Let $r \\ge 1$ be an integer. A graph $G$ is fractional $ID$-$[a, b]$-factor-critical if for every independent set $I$ of $G$ with $|I| = r$, $G - I$ has a fractional $[a, b]$-factor. In 2026, Jia, Fan and Liu posed the spectral version conjecture for a graph to be fractional $ID$-$[a, b]$-factor-critical [Linear Algebra Appl. 732 (2026) 1-17]. In this paper, we first prove the conjecture holds for connected graphs when $b\\ge 2r+2$. Furthermore, for minimum degree $δ(G)\\ge a+r$, we present spectral radius and size conditions that ensure a graph is fractional $ID$-$[a, b]$-factor-critical, which improve the results of Jia, Fan and Liu.",
+ "problems": [
+  {
+   "id": "2606.31064-01",
+   "label": "c1",
+   "attribution": null,
+   "statement": "All graphs are finite, simple and undirected; they need not be connected. $\\lambda(G)$ is the largest eigenvalue of the adjacency matrix of $G$. Let $a\\le b$ be positive integers. A fractional $[a,b]$-factor of $H$ is a function $h:E(H)\\to[0,1]$ with $a\\le\\sum_{e\\ni v}h(e)\\le b$ for every $v\\in V(H)$. Fix an integer $r\\ge1$. A graph $G$ is fractional $ID$-$[a,b]$-factor-critical if, for every independent set $I\\subseteq V(G)$ with $|I|=r$, $G-I$ has a fractional $[a,b]$-factor. If $G$ has no independent set of size $r$, the condition holds vacuously. By Anstee's theorem, an equivalent condition is: for every such $I$ and every $S\\subseteq V(G)\\setminus I$, $b|S|-a|T|+\\sum_{v\\in T}d_{G-I-S}(v)\\ge0$, where $T=\\{v\\notin S\\cup I: d_{G-I-S}(v)\\le a-1\\}$.\n\nNotation: $I_r=\\overline{K_r}$, $\\vee$ denotes the join, $\\cup$ the disjoint union and $K_0$ the empty graph. Let $H^*_{n}=I_r\\vee\\bigl(K_{a-1}\\vee(K_{n-a-r}\\cup K_1)\\bigr)$.\n\nConjecture (Jia–Fan–Liu, LAA 732 (2026)). Let $a\\le b$ be positive integers, let $r\\ge1$, and let $G$ be a graph of order $n\\ge a+r+1$. If $\\lambda(G)\\ge\\lambda(H^*_n)$, then $G$ is fractional $ID$-$[a,b]$-factor-critical unless $G\\cong H^*_n$.\n\nNotes:\n- The statement places no lower bound on $n$ other than $n\\ge a+r+1$. It also has no minimum-degree or connectivity hypothesis.\n- Xu–Wang–Xi prove the conjecture for connected $G$ when $b\\ge 2r+2$. It is unclear from the excerpt whether they need $n$ to be large. So the cases $b\\le 2r+1$, and possibly small $n$, remain open.",
+   "source_tex": "\\label{c1}(\\cite{JFL})\n\tLet $a, b$ be two positive integers with $a \\leq b$, and let $G$ be a graph of order $n \\geq a + r + 1$, where $r \\geq 1$ is a given integer. If\n\t$\\lambda(G) \\geq \\lambda\\left(I_r \\vee \\left(K_{a-1} \\vee \\left(K_{n-a-r} \\cup K_1\\right)\\right)\\right),$\n\tthen $G$ is fractional $ID$-$[a,b]$-factor critical unless $G \\cong I_r \\vee \\left(K_{a-1} \\vee \\left(K_{n-a-r} \\cup K_1\\right)\\right)$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Spectral Graph Theory"
+}

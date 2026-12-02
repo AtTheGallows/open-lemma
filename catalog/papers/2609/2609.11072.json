@@ -1,0 +1,40 @@
+{
+ "arxiv": "2609.11072",
+ "version": "v1",
+ "title": "Rational Approximations for Reciprocals of Multiple Zeta Values and Trivariate Cauchy Numbers",
+ "authors": [
+  "Ce Xu",
+  "Jianqiang Zhao"
+ ],
+ "date": "2026-09-10",
+ "category": "math.NT",
+ "area": "Number Theory",
+ "abstract": "In this paper, we will study a trivariate extension of the Cauchy numbers of both the first kind (also called Gregory coefficients) and the second kind (also called Nörlund numbers) via the Laurent expansion of the reciprocal of any positive integer power (which is called the order) of multiple polylogarithms. In the case of logarithm, we will show by the WZ method that for each order $\\ell>1$ some Gregory coefficient of order $\\ell$ must vanish, in contrast to the fact that all classical Gregory coefficients are nonzero. We also prove in this higher order logarithm case that the sequence is eventually alternating for each fixed order, a property enjoyed by the classical Gregory coefficients. In the most general setting, we conjecture that these new sequences are all eventually positive, which is supported by strong numerical evidence. Finally, we confirm this conjecture in the special case of polylogarithms and double polylogarithms. As a by product, for each zeta value and double zeta value, we find an infinite family of identities expressing its reciprocal as a sum of a rational number and an improper integral.",
+ "problems": [
+  {
+   "id": "2609.11072-01",
+   "label": "conj:Trivar",
+   "attribution": null,
+   "statement": "For a composition $\\mathbf k=(k_1,\\dots,k_d)\\in\\mathbb N^d$ (all $k_i\\ge1$, depth $d=\\mathrm{dep}(\\mathbf k)$) let\n$$\\mathrm{Li}_{\\mathbf k}(x)=\\sum_{n_1>n_2>\\dots>n_d>0}\\frac{x^{n_1}}{n_1^{k_1}\\cdots n_d^{k_d}},\\qquad |x|<1 .$$\nSince $\\mathrm{Li}_{\\mathbf k}(x)=x^d\\big/\\prod_{m=1}^d (d+1-m)^{k_m}+O(x^{d+1})$, the function $x^d/\\mathrm{Li}_{\\mathbf k}(x)$ is analytic at $0$. For integers $j\\ge0$, $\\ell\\ge1$ define rational numbers $C_n^{j;\\mathbf k;\\ell}$ by\n$$\\frac{1}{(1-x)^j}\\left(\\frac{x^{d}}{\\mathrm{Li}_{\\mathbf k}(x)}\\right)^{\\ell}=\\sum_{n\\ge0}C_n^{j;\\mathbf k;\\ell}x^n,\\qquad C_0^{j;\\mathbf k;\\ell}=\\Big(\\prod_{m=1}^d(d+1-m)^{k_m}\\Big)^{\\ell}.$$\n(For $\\mathbf k=(1)$: $G_n^{(\\ell)}=(-1)^nC_n^{0;1;\\ell}$ are the higher-order Gregory coefficients and $N_n^{j,\\ell}=(-1)^nC_n^{j;1;\\ell}$ higher-order Nörlund-type numbers.)\n\nConjecture. For all integers $j\\ge1$, $\\ell\\ge1$ and every composition $\\mathbf k$ (admissible or not):\n(i) $C_n^{0;\\mathbf k;\\ell}<0$ for all sufficiently large $n$;\n(ii) $C_n^{j;\\mathbf k;\\ell}>0$ for all sufficiently large $n$.\n(iii) If moreover $\\mathbf k$ is admissible ($k_1\\ge2$), with $\\zeta(\\mathbf k)=\\mathrm{Li}_{\\mathbf k}(1)$, then\n$$C_n^{j;\\mathbf k;\\ell}>\\binom{n+j-1}{n}\\,\\zeta(\\mathbf k)^{-\\ell}\\quad\\text{for all sufficiently large }n.$$\nEquivalently, $-(x^d/\\mathrm{Li}_{\\mathbf k}(x))^\\ell$ and $(1-x)^{-j}(x^d/\\mathrm{Li}_{\\mathbf k}(x))^\\ell$ have eventually positive Maclaurin coefficients. (The threshold for \"sufficiently large\" may depend on $j,\\ell,\\mathbf k$.) The paper proves the cases $\\mathbf k=(1,\\dots,1)$, depth 1 and depth 2; the general case (depth $\\ge3$, not all ones) is open.",
+   "source_tex": "\\label{conj:Trivar}\nFor any fixed integers $j,\\ell\\ge 1$ and composition $\\bfk$, we have\n\\begin{equation*}\nC_{n}^{0;\\bfk;\\ell}<0 \\qquad\\text{and}\\qquad C_{n}^{j;\\bfk;\\ell}>0 \\quad \\forall n\\gg 0.\n\\end{equation*}\nMoreover, if $j,\\ell\\ge 1$ and $\\bfk$ is admissible then\n\\begin{equation*}\n C_{n}^{j;\\bfk;\\ell}>\\binom{n+j-1}{n}\\frac{1}{\\zeta(\\bfk)^{\\ell}} \\quad \\forall n\\gg 0.\n\\end{equation*}\nHence, the Maclaurin series\n\\begin{equation*}\n -\\left(\\frac{x^{\\dep(\\bfk)}}{\\Li_\\bfk(x)}\\right)^\\ell  \\quad\\text{and}\\quad\n\\frac{1}{(1-x)^j}\\cdot \\left(\\frac{x^{\\dep(\\bfk)}}{\\Li_\\bfk(x)}\\right)^\\ell\n\\end{equation*}\nboth have \\emph{eventually} positive coefficients.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2609.11072-02",
+   "label": null,
+   "attribution": null,
+   "statement": "For an integer $\\ell\\ge 1$, define the Gregory coefficients of order $\\ell$, $G_n^{(\\ell)}\\in\\mathbb{Q}$, through the Laurent expansion\n$$\\frac{1}{\\log(1+x)^{\\ell}}=\\sum_{n\\ge 0} G_n^{(\\ell)}\\,x^{n-\\ell},\\qquad\\text{equivalently}\\qquad \\Big(\\frac{x}{\\log(1+x)}\\Big)^{\\ell}=\\sum_{n\\ge 0}G_n^{(\\ell)}x^n .$$\n(Reconstructed convention: the excerpt does not show the definition. The paper's indexing could differ by a shift, for instance a sign or log(1-x) convention, and such a shift would change $\\Gr(\\ell)$ by a constant.) The paper proves that for each fixed $\\ell$ the sequence is eventually alternating, i.e. $(-1)^{n-1}G_n^{(\\ell)}>0$ for all sufficiently large $n$. Let $\\Gr(\\ell)$ be the least integer $N$ such that $(-1)^{n-1}G_n^{(\\ell)}>0$ for every $n\\ge N$. (This is also reconstructed: the excerpt only shows that $n_2(\\ell)\\ge\\Gr(\\ell)$ whenever the sign condition holds for all $n\\ge n_2(\\ell)$.) The paper reports $\\Gr(3)=11$, $\\Gr(4)=36$, $\\Gr(5)=113$, $\\Gr(6)=346$ and $\\Gr(7)=1030$.\n\nConjecture: for all $\\ell\\ge5$, $0.47\\cdot3^{\\ell}<\\Gr(\\ell)<0.477\\cdot 3^{\\ell}$.\n\nWarning: under the paper's own values the case $\\ell=5$ already fails, since $0.47\\cdot 243=114.21>113=\\Gr(5)$. Either the intended range is $\\ell\\ge 6$ or there is a typo.",
+   "source_tex": "For all $\\ell\\ge 5$ we have $0.47\\cdot 3^\\ell<\\Gr(\\ell)<0.477\\cdot 3^\\ell.$",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Multiple Zeta Values & Periods"
+}

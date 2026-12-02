@@ -1,0 +1,41 @@
+{
+ "arxiv": "2611.24948",
+ "version": "v1",
+ "title": "Character-Twisted Sums of Real Quadratic Class Numbers and a Selberg-Type Conjecture",
+ "authors": [
+  "Chul-hee Lee",
+  "Kyu-Hwan Lee",
+  "Jinsung Park"
+ ],
+ "date": "2026-11-07",
+ "category": "math.NT",
+ "area": "Number Theory",
+ "abstract": "Extending the arithmetic Selberg-zeta function framework studied by Sarnak \\cite{Sarnak1982} and Hashimoto \\cite{Hashimoto2007}, we study Dirichlet-character weighted sums of narrow class numbers of real quadratic orders and derive explicit formulas according to the scalar, split, ramified, and inert reductions of primitive hyperbolic classes. Our first main result establishes asymptotic formulas for the class number sums associated with the three noninert reduction types and shows that, after multiplication by the corresponding nontrivial even-character weights, their leading terms cancel exactly for every fixed prime $p\\ge 5$. Computational experiments across the sampled ranges of levels and geodesic lengths support a substantially stronger bound for the sum over nontrivial even-characters and exhibit systematic cancellation among the scalar, split, and ramified contributions. If this conjectural bound persists over arbitrarily long polynomial ranges, the resulting exceptional eigenvalues-free regions approach the Selberg threshold $1/4$, providing a possible arithmetic route toward a Selberg-type spectral gap.",
+ "problems": [
+  {
+   "id": "2611.24948-01",
+   "label": "conj:ap-experimental",
+   "attribution": null,
+   "statement": "Setting (partly reconstructed; the source excerpt omits key definitions). Let $\\mathcal D$ be the set of (non-square) discriminants $d>0$ of real quadratic orders. For $d\\in\\mathcal D$, let $(t_d,u_d)$ be the fundamental solution of the Pell equation $t^2-du^2=4$, so that a primitive hyperbolic $\\gamma\\in\\Gamma(1)=\\mathrm{SL}_2(\\mathbb Z)$ attached to $d$ has characteristic polynomial $x^2-t_dx+1$ with discriminant $t_d^2-4=du_d^2$. Let $h(d)$ be the narrow class number of the order of discriminant $d$. For an odd prime $p$, the reduction $\\tilde\\gamma\\in\\mathrm{SL}_2(\\mathbb F_p)$ is called scalar if $p\\mid u_d$, split if $p\\nmid u_d$ and $(d/p)=1$, ramified if $p\\nmid u_d$ and $p\\mid d$, and inert if $p\\nmid u_d$ and $(d/p)=-1$. For a Dirichlet character $\\chi$ mod $p$ (viewed as a character of the diagonal torus $H_p$ of $G_p=\\mathrm{SL}_2(\\mathbb F_p)$, extended to the Borel subgroup $B_p$), let $\\rho_\\chi=\\mathrm{Ind}_{B_p}^{G_p}\\chi$. Let $A_{p,\\chi}(x)$ be the class-number sum from eq. (def-A-p-chi) of the paper. **That definition is not in the excerpt.** Presumably $A_{p,\\chi}(x)=\\sum_{d\\in\\mathcal D,\\ \\varepsilon_d\\le x} h(d)\\,\\mathrm{tr}\\,\\rho_\\chi(\\tilde\\gamma_d)$ (possibly with extra weights such as $\\log\\varepsilon_d$ or a sum over powers), where $\\varepsilon_d=(t_d+u_d\\sqrt d)/2$ and the cutoff is normalized so that the untwisted sum has main term $\\mathrm{Li}(x^2)$. Define\n$$A_p^+(x)=\\sum_{\\substack{\\chi \\bmod p\\\\ \\chi(-1)=1,\\ \\chi\\ne\\mathbf 1}} A_{p,\\chi}(x).$$\nBy the paper's formulas, this is an explicit combination of the scalar-, split- and ramified-type sums of $h(d)$; the inert type has weight $0$.\n\n**Conjecture.** For every $\\epsilon>0$ there is a constant $C_\\epsilon$ such that, for all odd primes $p$ and all $x\\ge2$,\n$$|A_p^+(x)|\\le C_\\epsilon\\,(px)^{1+\\epsilon}.$$\n\n(Note that the trivial size of each type sum is about $x^2/\\log x$. The paper proves that the leading terms cancel for each fixed $p\\ge5$.)",
+   "source_tex": "\\label{conj:ap-experimental}\nFor every \\(\\epsilon>0\\),\n\\[\n   A_p^+(x)\\ll_{\\epsilon} (p x)^{1+\\epsilon},\n\\]\nuniformly for odd primes \\(p\\) and \\(x\\geq 2\\).",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2611.24948-02",
+   "label": "conj:Dirichlet-Selberg",
+   "attribution": null,
+   "statement": "Let $p$ be an odd prime and $\\Gamma_0(p)=\\{\\begin{pmatrix}a&b\\\\c&d\\end{pmatrix}\\in SL_2(\\mathbb Z): c\\equiv 0 \\pmod p\\}$, acting on the upper half-plane $\\mathbb H$. For a Dirichlet character $\\chi \\bmod p$ with $\\chi(-1)=1$ and $\\chi\\neq\\mathbf 1$, let $\\mathcal H_\\chi = L^2_{\\mathrm{cusp}}(\\Gamma_0(p)\\backslash\\mathbb H,\\chi)$ be the Hilbert space of square-integrable cuspidal functions $f:\\mathbb H\\to\\mathbb C$ with $f(\\gamma z)=\\chi(a \\bmod p) f(z)$ for all $\\gamma\\in\\Gamma_0(p)$ (weight 0, nebentypus $\\chi$). Let $\\lambda_{\\chi,j}$ be the eigenvalues of the hyperbolic Laplacian $\\Delta=-y^2(\\partial_x^2+\\partial_y^2)$ on $\\mathcal H_\\chi$, counted with multiplicity. For $0<r<1/2$ define\n$$N_{\\mathrm{Dir}}(r;p)=\\sum_{\\substack{\\chi \\bmod p\\\\ \\chi(-1)=1,\\ \\chi\\neq\\mathbf 1}} \\#\\{j: 0<\\lambda_{\\chi,j}\\le \\tfrac14-r^2\\}.$$\nConjecture: for every $0<r<1/2$ there is $p_0=p_0(r)$ such that $N_{\\mathrm{Dir}}(r;p)=0$ for every odd prime $p\\ge p_0$. Equivalently: for each $\\delta>0$, for all sufficiently large primes $p$, every cuspidal Laplace eigenvalue in the nontrivial even nebentypus sectors of level $p$ satisfies $\\lambda> 1/4-\\delta$ (no exceptional eigenvalue with $s-1/2\\ge\\sqrt\\delta$). Remarks: it is implied by Selberg's eigenvalue conjecture ($\\lambda\\ge1/4$) for these spaces; by the Kim–Sarnak bound $\\lambda\\ge 1/4-(7/64)^2$ (valid for nebentypus forms via functoriality), it is already known for $r>7/64$, so the content lies in $0<r\\le 7/64$.",
+   "source_tex": "\\label{conj:Dirichlet-Selberg}\nFor every $0<r<1/2$, there exists $p_0=p_0(r)$ such that\n\\[\nN_{\\mathrm{Dir}}(r;p)=0\n\\]\nfor every odd prime $p\\ge p_0$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Modular & Automorphic Forms"
+}

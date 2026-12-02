@@ -1,0 +1,77 @@
+{
+ "arxiv": "2611.26570",
+ "version": "v1",
+ "title": "On Romik's rationality conjectures for critical percolation",
+ "authors": [
+  "Melda Akyazi-Zavadski",
+  "Nathanaël Berestycki",
+  "Sunil Chhita"
+ ],
+ "date": "2026-11-19",
+ "category": "math.PR",
+ "area": "Probability & Statistics",
+ "abstract": "The completely packed $O(1)$ loop model can be viewed as an interface representation of critical bond percolation on the square lattice. We consider submatching events, which prescribe how these interfaces pair finitely many consecutive boundary points. Romik's rationality conjectures predict that the probabilities of these events on the semi-infinite cylinder are given by specific rational functions, which even become dyadic rationals in the half-plane limit. We derive explicit Pfaffian formulae for the probability of $k$ nested arches on the semi-infinite cylinder of circumference $2N$, valid for $k<N$. We deduce that these probabilities are rational functions of $N$ and, by taking the limit $N\\to\\infty$, that the corresponding half-plane probabilities remain rational. This establishes key aspects of Romik's conjectures. Our proof uses identities of Fonseca and Zinn-Justin, derived through the qKZ formalism, which express these probabilities as ratios of enumeration numbers for totally symmetric self-complementary plane partitions (TSSCPPs). These plane partitions admit a dimer representation, allowing us to apply Kasteleyn theory. We evaluate the resulting hypergeometric sum using Zeilberger's and Gosper's algorithms and then take the half-plane limit $N\\to\\infty$. Along the way, we derive a somewhat simplified expression for the inverse Kasteleyn matrix entries (encoding correlations in TSSCPPs) of Ayyer and Chhita, which might be of independent interest.",
+ "problems": [
+  {
+   "id": "2611.26570-01",
+   "label": "conj:cylinder-boundary",
+   "attribution": null,
+   "statement": "Setting. Consider the completely packed O(1) loop model (interface representation of critical bond percolation on the square lattice) on the semi-infinite cylinder $\\mathcal{C}_N$ of circumference $2N$, whose boundary has $2N$ marked points. For $k\\ge 1$, let $F_k$ be the submatching event that the interfaces pair $2k$ consecutive boundary points by $k$ nested arches (the $i$-th of the $2k$ consecutive points is paired with the $(2k+1-i)$-th). Theorem (proved in the paper): for each $k\\ge1$ there is a rational function $R_k\\in\\mathbb{Q}(N)$ such that $\\mathbb{P}_{\\mathcal{C}_N}(F_k)=R_k(N)$ for all integers $N>k$ (given via an explicit Pfaffian formula using Fonseca–Zinn-Justin identities, TSSCPP enumeration and Kasteleyn theory). For $N=k$, $F_k$ is the fully nested matching, whose probability is $1/A_k$ where $A_k$ is the number of $k\\times k$ alternating-sign matrices; moreover $R_{k-1}(k)=1/A_k$ for $k\\ge2$ (by rotational invariance). Conjecture: for every integer $k\\ge 2$, the rational function $R_k$ satisfies $R_k(k)=R_{k-1}(k)$ (equivalently $R_k(k)=1/A_k$, i.e. the rational-function formula extends to the boundary case $N=k$). It was verified with exact symbolic computation for $2\\le k\\le 8$. Note: $R_k$ is defined as a rational function by analytic continuation of the formula valid for $N>k$, so the evaluation at $N=k$ requires that $R_k$ has no pole at $N=k$.",
+   "source_tex": "\\label{conj:cylinder-boundary}\nFor every $k\\geq 2$, the rational function $R_k$ from \\cref{thm:cylinder-rationality} satisfies\n\\begin{equation}\n    R_k(k)=R_{k-1}(k).\n\\end{equation}",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2611.26570-02",
+   "label": "conj:half-plane",
+   "attribution": null,
+   "statement": "Consider critical bond percolation on the square lattice, in its interface representation as the completely packed O(1) loop model. Let $F_k$ denote the nested-arch submatching event: among $2k$ consecutive boundary points, the interfaces pair them as $k$ nested arches (point $i$ is paired with point $2k+1-i$, for $i=1,\\dots,k$). Let $\\mathbb{P}_{\\mathbb{H}}(F_k)$ be its probability in the half-plane limit, i.e. the limit as $N\\to\\infty$ of the probability on the semi-infinite cylinder of circumference $2N$ (a rational function of $N$ for $k<N$, shown in the paper). Known values: $\\mathbb{P}_{\\mathbb{H}}(F_1)=3/2^3$, $\\mathbb{P}_{\\mathbb{H}}(F_2)=59/2^{10}$, $\\mathbb{P}_{\\mathbb{H}}(F_3)=7737/2^{21}$, $\\mathbb{P}_{\\mathbb{H}}(F_4)=6803145/2^{36}$, and so on up to $k=8$, plus $k=17$ verified.\n\nConjecture: for every integer $k\\ge 1$ there exists an odd integer $a_k$ such that $\\mathbb{P}_{\\mathbb{H}}(F_k)=a_k/2^{2k^2+k}$. Equivalently, $\\mathbb{P}_{\\mathbb{H}}(F_k)$ is a dyadic rational whose reduced denominator is exactly $2^{2k^2+k}$. The precise definition of $F_k$ (which boundary points, and the orientation of the arches) should be taken from the paper; the restatement above is a summary.",
+   "source_tex": "\\label{conj:half-plane}\nFor every $k\\geq 1$, there exists an odd integer $a_k$ such that\n\\begin{equation}\n    \\mathbb{P}_{\\mathbb{H}}(F_k)= \\frac{a_k}{2^{2k^2+k}}.\n\\end{equation}",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2611.26570-03",
+   "label": "conj:Romik-finite-n",
+   "attribution": "Romik",
+   "statement": "Setting. Consider critical bond percolation on the square lattice, represented by the completely packed O(1) loop model. On the semi-infinite cylinder $\\mathcal{C}_N$ of circumference $2N$ (with $2N$ boundary points labelled $1,\\dots,2N$ cyclically), the interfaces pair up all boundary points in a noncrossing way, giving a random link pattern $\\Pi_\\omega$ of order $N$ (a noncrossing perfect matching of $2N$ points), whose law is the stationary distribution of the Markov chain obtained by adding independent rows of plaquettes (Romik 2014, Sect. 1.4; plaquettes are independent, each with probability 1/2 of either of the two loop configurations). A link pattern $\\Pi'$ of order $k$ is a submatching of $\\Pi$ (order $N\\ge k$ or infinite) if $\\pi_\\Pi(i)=\\pi_{\\Pi'}(i)$ for $i=1,\\dots,2k$, where $\\pi$ denotes the associated involution (partner of the point).\n\nConjecture (Romik, Conjecture 1.12). Let $\\Pi'$ be a link pattern of order $k$. Then there exists an even polynomial $Q_{\\Pi'}$ of degree $k(k+1)$ with dyadic rational coefficients (i.e. in $\\mathbb{Z}[1/2]$) such that for all $N\\ge k$,\n$$\\mathbb{P}_{\\mathcal{C}_N}(\\Pi'\\text{ is a submatching of }\\Pi_\\omega)=\\frac{Q_{\\Pi'}(N)}{\\prod_{j=1}^{k}(4N^2-j^2)^{k+1-j}}.$$\n(Ambiguity: the exact normalization of the cylinder measure and of the indexing of boundary points should be taken from Romik's paper. The paper proves the case of $k$ nested arches, $k<N$, only partially: rationality in $N$ but not necessarily the exact denominator/degree/dyadic form. The general $\\Pi'$ remains open.) Consequence: the half-plane probabilities are in $\\mathbb{Z}[1/2]$.",
+   "source_tex": "{romikConnectivityPatternsLoop2014}}]\n\\label{conj:Romik-finite-n}\nLet $\\Pi'$ be a link pattern of order $k$. Then there exists an even polynomial $Q_{\\Pi'}$ of degree $k(k+1)$ with dyadic rational coefficients such that, for all $N\\geq k$,\n\\begin{equation}\n    \\mathbb{P}_{\\mathcal{C}_N} \\left( \\Pi' \\text{ is a submatching of } \\Pi_\\omega \\right) = \\frac{Q_{\\Pi'}(N)}{\\prod_{j=1}^{k}(4N^2-j^2)^{k+1-j}}.\n\\end{equation}",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2611.26570-04",
+   "label": "conj:dyadic-rat",
+   "attribution": "Romik",
+   "statement": "Consider critical bond percolation on the square lattice, in its completely packed O(1) loop model representation (interfaces), on the upper half-plane $\\mathbb H$. The boundary points are labelled $1,2,3,\\dots$ consecutively, and the interfaces induce an infinite link pattern $\\Pi_\\omega$ (an involution $\\pi_\\omega$ pairing boundary points, in the half-plane limit of the finite-cylinder/strip patterns of order $N$ as $N\\to\\infty$; see Romik 2014, arXiv, \"Connectivity patterns in loop percolation I: the rationality phenomenon and constant term identities\"). A link pattern $\\Pi'$ of order $\\ell$ is a non-crossing perfect matching of $\\{1,\\dots,2\\ell\\}$ with involution $\\pi_{\\Pi'}$. We say $\\Pi'$ is a submatching of $\\Pi_\\omega$ if $\\pi_{\\Pi_\\omega}(i)=\\pi_{\\Pi'}(i)$ for $i=1,\\dots,2\\ell$. Conjecture (Romik, rationality assertion of Conj. 1.3): for every finite link pattern $\\Pi'$, $\\mathbb P_{\\mathbb H}(\\Pi' \\text{ is a submatching of } \\Pi_\\omega)\\in\\mathbb Z[1/2]$, i.e. is a dyadic rational. (It would follow from Romik's finite-N conjecture: for $\\Pi'$ of order $k$, the probability on the semi-infinite cylinder of circumference $2N$ equals $Q_{\\Pi'}(N)/\\prod_{j=1}^k(4N^2-j^2)^{k+1-j}$ with $Q_{\\Pi'}$ an even polynomial of degree $k(k+1)$ with dyadic rational coefficients, for all $N\\ge k$.) The paper proves the case of $k$ nested arches (rationality; dyadic-ness of the coefficients is not clearly stated as proved here) for $k<N$; the general $\\Pi'$ remains open.",
+   "source_tex": "{romikConnectivityPatternsLoop2014}}, rationality assertion]\n\\label{conj:dyadic-rat}\nLet $\\Pi'$ be a finite link pattern. Then\n\\begin{equation}\n     \\mathbb{P}_{\\mathbb H} \\left(\\Pi' \\text{ is a submatching of } \\Pi_\\omega\\right) \\in \\mathbb{Z}[1/2].\n\\end{equation}",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2611.26570-05",
+   "label": "conj:weak-dyadicity",
+   "attribution": null,
+   "statement": "Let $H_\\infty(c_1,c_2)$ be the quantity defined in the paper (Akyazi-Zavadski–Berestycki–Chhita, \"On Romik's rationality conjectures for critical percolation\") as the limit $N\\to\\infty$ of the $H$-part of the inverse Kasteleyn matrix entries for TSSCPP dimer models (equation \\eqref{eq:lim-H}, an explicit hypergeometric-type sum in $c_1,c_2$ involving factorials and a product $\\prod_{k} k$; the full explicit formula is only partially visible in the supplied text, so the exact definition cannot be reconstructed from this excerpt alone). It is antisymmetric: $H_\\infty(c_2,c_1)=-H_\\infty(c_1,c_2)$, and $H_\\infty(c,c)=0$.\n\nConjecture: for all integers $1\\le c_2<c_1$,\n$$H_\\infty(c_1,c_2)\\in 2^{-2c_1-2c_2+2}\\,\\mathbb{Z}.$$\nSupported by symbolic Mathematica computations. If true, it would imply $f^{\\epsilon_i,\\epsilon_j}_\\infty(r,s)\\in 2^{-4r-4s-6}\\mathbb{Z}$, and hence $\\mathbb{P}_{\\mathbb{H}}(F_k)\\in 2^{-4k^2-2k}\\mathbb{Z}$ (a weak dyadic rationality for nested-arch events in the half-plane).",
+   "source_tex": "\\label{conj:weak-dyadicity}\n    For integers $1\\le c_2 < c_1$,\n    \\begin{equation}\n        H_{\\infty}(c_1,c_2) \\in 2^{-2c_1-2c_2+2} \\, \\mathbb{Z}.\n    \\end{equation}",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Probability"
+}

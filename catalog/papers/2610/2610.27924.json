@@ -1,0 +1,40 @@
+{
+ "arxiv": "2610.27924",
+ "version": "v1",
+ "title": "Supercuspidal blocks and the local Langlands correspondence",
+ "authors": [
+  "Noriyuki Abe",
+  "Kazuma Ohara"
+ ],
+ "date": "2026-10-20",
+ "category": "math.RT",
+ "area": "Algebra",
+ "abstract": "Let $G$ be a connected reductive group defined over a non-archimedean local field $F$, and let $\\mathrm{Rep}^{\\mathfrak{s}}(G(F))$ be a supercuspidal Bernstein block. In this paper, we define a cohomology class $[μ_{\\mathfrak{s}}]$ represented by a 2-cocycle that encodes the equivalence class of $\\mathrm{Rep}^{\\mathfrak{s}}(G(F))$. We then formulate a conjecture describing $[μ_{\\mathfrak{s}}]$ in terms of the enhanced $L$-parameter $(\\varphi, ρ)$ attached to an irreducible representation in $\\mathrm{Rep}^{\\mathfrak{s}}(G(F))$ via the conjectural local Langlands correspondence. Finally, we verify this conjecture for the local Langlands correspondence for non-singular supercuspidal representations constructed by Kaletha.",
+ "problems": [
+  {
+   "id": "2610.27924-01",
+   "label": "conjectureinIntro",
+   "attribution": null,
+   "statement": "Let $F$ be a non-archimedean local field, $G$ a connected reductive group over $F$, $\\widehat G$ its dual group, and $\\mathrm{Rep}^{\\mathfrak s}(G(F))$ a supercuspidal Bernstein block. Let $X_{\\mathrm{unr}}(G)$ be the group of unramified characters of $G(F)$, and for an irreducible $\\pi\\in\\mathrm{Rep}^{\\mathfrak s}(G(F))$ let $X_{\\mathrm{unr}}(G)_\\pi=\\{\\chi : \\pi\\otimes\\chi\\cong\\pi\\}$. Abe–Ohara attach to the block a class $[\\mu_{\\mathfrak s}]\\in H^2(X_{\\mathrm{unr}}(G)_\\pi,\\mathbb C^\\times)$ represented by a 2-cocycle encoding the equivalence class of the category $\\mathrm{Rep}^{\\mathfrak s}(G(F))$. (The precise definition of $\\mu_{\\mathfrak s}$ is in the body of the paper and is NOT reproduced in the given excerpt.)\n\nSpectral side: for an enhanced $L$-parameter $(\\varphi,\\rho)$, with $\\rho$ an irreducible representation of the $S$-group $S_\\varphi^+$ (in the simplified setting $S^+_\\varphi=\\mathrm{Cent}_{\\widehat G}(\\varphi)$), let $X_{\\mathrm{unr}}(G_{F^{\\mathrm{unr}}})$ act on enhanced parameters via the Kottwitz homomorphism, and set $N^+_{\\varphi,\\rho}=\\{g\\in\\widehat G : {}^g(\\varphi,\\rho)=\\chi\\cdot(\\varphi,\\rho)\\text{ for some }\\chi\\in X_{\\mathrm{unr}}(G_{F^{\\mathrm{unr}}})\\}$. There is an exact sequence $1\\to S^+_\\varphi\\to N^+_{\\varphi,\\rho}\\to X_{\\mathrm{unr}}(G_{F^{\\mathrm{unr}}})_{[(\\varphi,\\rho)]}\\to 1$. Extending $\\rho$ to a projective representation of $N^+_{\\varphi,\\rho}$ gives a 2-cocycle $\\mu_{(\\varphi,\\rho)}$ on $X_{\\mathrm{unr}}(G_{F^{\\mathrm{unr}}})_{[(\\varphi,\\rho)]}$, whose class lies in the image of the (injective) inflation from $H^2(X_{\\mathrm{unr}}(G)_{[(\\varphi,\\rho)]},\\mathbb C^\\times)$, where $X_{\\mathrm{unr}}(G)_{[(\\varphi,\\rho)]}$ is the image under restriction $X_{\\mathrm{unr}}(G_{F^{\\mathrm{unr}}})\\twoheadrightarrow X_{\\mathrm{unr}}(G)$.\n\nConjecture: Assume a local Langlands correspondence for the irreducible representations in $\\mathrm{Rep}^{\\mathfrak s}(G(F))$ exists and is compatible with unramified twists. Let $\\pi\\in\\mathrm{Rep}^{\\mathfrak s}(G(F))$ be irreducible and let $(\\varphi,\\rho)$ be an enhanced $L$-parameter whose $\\widehat G$-conjugacy class corresponds to $\\pi$ (so that $X_{\\mathrm{unr}}(G)_\\pi=X_{\\mathrm{unr}}(G)_{[(\\varphi,\\rho)]}$). Then $[\\mu_{\\mathfrak s}]=[\\mu_{(\\varphi,\\rho)}]$ in $H^2(X_{\\mathrm{unr}}(G)_\\pi,\\mathbb C^\\times)$.\n\nAmbiguity note: the statement depends on the definition of $\\mu_{\\mathfrak s}$ and on the general (non-simplified) definition of $S^+_\\varphi$ (rigid/extended inner forms), neither of which is fully given in the excerpt; it also depends on which LLC is used.",
+   "source_tex": "\\label{conjectureinIntro}\nAssume that there exists a local Langlands correspondence for irreducible representations in $\\Rep^{\\mathfrak{s}}(G(F))$ that is compatible with unramified twists.\nFix an irreducible representation $\\pi\\in \\Rep^{\\mathfrak{s}}(G(F))$ and let $(\\varphi,\\rho)$ be an enhanced $L$-parameter whose $\\widehat{G}$-conjugacy class corresponds to $\\pi$.\nThe compatibility with unramified twists implies $X_{\\unr}(G)_{\\pi} = X_{\\unr}(G)_{[(\\varphi, \\rho)]}$.\nThen we have $[\\mu_{\\mathfrak{s}}] = [\\mu_{(\\varphi, \\rho)}]$ as elements of $H^2\\left(\nX_{\\unr}(G)_{\\pi}, \\mathbb{C}^{\\times}\n\\right) = H^2\\left(\nX_{\\unr}(G)_{[(\\varphi, \\rho)]}, \\mathbb{C}^{\\times}\n\\right)$.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2610.27924-02",
+   "label": "conjecture:comparisonoftwococycles",
+   "attribution": null,
+   "statement": "Let $F$ be a non-archimedean local field, $G$ a connected reductive group over $F$, and $\\mathrm{Rep}^{\\mathfrak{s}}(G(F))$ a supercuspidal Bernstein block, where $\\mathfrak{s}$ is the inertial class, i.e. the set of irreducible supercuspidal representations $\\pi\\otimes\\chi$, $\\chi\\in X_{\\mathrm{unr}}(G)$ (the unramified characters of $G(F)$). For $\\pi\\in\\mathfrak{s}$, let $X_{\\mathrm{unr}}(G)_\\pi=\\{\\chi:\\pi\\otimes\\chi\\simeq\\pi\\}$ (a finite group). Abe–Ohara attach to the block a class $[\\mu_{\\mathfrak{s}}]\\in H^2(X_{\\mathrm{unr}}(G)_\\pi,\\mathbb{C}^\\times)$, represented by a 2-cocycle built from a family of isomorphisms $\\pi\\otimes\\chi\\simeq\\pi$, $\\chi\\in X_{\\mathrm{unr}}(G)_\\pi$; this class encodes the equivalence class of the block (via an associated Azumaya algebra). On the Galois side, for an enhanced $L$-parameter $(\\varphi,\\rho)$ of $G$ (with $\\rho$ an irreducible representation of $S^+_\\varphi$), and $X_{\\mathrm{unr}}({}^LG)\\simeq X_{\\mathrm{unr}}(G)$ acting via $z\\cdot\\varphi$, they define $[\\mu_{(\\varphi,\\rho)}]\\in H^2(X_{\\mathrm{unr}}({}^LG)_{[(\\varphi,\\rho)]},\\mathbb{C}^\\times)$, which depends only on the inertial class of $[(\\varphi,\\rho)]$ (precise definitions are in the paper and are not reproduced in the excerpt).\nWorking assumption: there is an injective map $\\mathrm{LLC}^{\\mathfrak{s}}:\\mathfrak{s}\\to\\Phi_e(G)$ with $\\mathrm{LLC}^{\\mathfrak{s}}(\\pi\\otimes\\chi)=z_\\chi\\cdot\\mathrm{LLC}^{\\mathfrak{s}}(\\pi)$ for all $\\chi\\in X_{\\mathrm{unr}}(G)$. Let $\\mathfrak{s}^\\vee$ be its image and $[\\mu_{\\mathfrak{s}^\\vee}]:=[\\mu_{(\\varphi,\\rho)}]$ for any $[(\\varphi,\\rho)]\\in\\mathfrak{s}^\\vee$. Then $X_{\\mathrm{unr}}(G)_\\pi=X_{\\mathrm{unr}}({}^LG)_{[(\\varphi,\\rho)]}$.\nConjecture: as elements of $H^2(X_{\\mathrm{unr}}(G)_\\pi,\\mathbb{C}^\\times)=H^2(X_{\\mathrm{unr}}({}^LG)_{[(\\varphi,\\rho)]},\\mathbb{C}^\\times)$, one has $[\\mu_{\\mathfrak{s}}]=[\\mu_{\\mathfrak{s}^\\vee}]$.\n(A 'meta-conjecture': its content depends on which local Langlands correspondence is used; the precise cocycle definitions are given in earlier sections of the paper and are not in the excerpt.)",
+   "source_tex": "\\label{conjecture:comparisonoftwococycles}\nAs elements of $H^2\\left(\nX_{\\unr}(G)_{\\pi}, \\mathbb{C}^{\\times}\n\\right) = H^2\\left(\nX_{\\unr}(^LG)_{[(\\varphi, \\rho)]}, \\mathbb{C}^{\\times}\n\\right)$, we have\n$[\\mu_{\\mathfrak{s}}] = [\\mu_{\\mathfrak{s}^{\\vee}}]$.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Representation Theory"
+}

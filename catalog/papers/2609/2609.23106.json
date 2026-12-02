@@ -1,0 +1,28 @@
+{
+ "arxiv": "2609.23106",
+ "version": "v2",
+ "title": "Improved upper bound on the number of distinct k-decks for any k and alphabet size by counting the independent parameters",
+ "authors": [
+  "Arman Nilforoushan",
+  "Farzad Parvaresh"
+ ],
+ "date": "2026-09-19",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "Data stored in synthetic DNA is retrieved by shotgun sequencing, which returns short subsequences rather than the stored word itself. A natural abstraction of this readout is the $k$-deck of a word: the vector recording how often each word of length $k$ occurs as a subsequence. Two stored words are distinguishable from their readouts exactly when their $k$-decks differ, so the number $D_{q,k}(n)$ of distinct $k$-decks of words of length $n$ over an alphabet of size $q$ measures what a length-$k$ readout retains. We analyse the degrees of freedom remaining in a $k$-deck once all shorter decks are fixed. Within each class of words having prescribed letter multiplicities, the length-$k$ entries are confined to an affine subspace whose dimension is exactly the number of Lyndon words with the same multiplicities, which we give in closed form as a Möbius sum. Writing $L_q(j)$ for the number of Lyndon words of length $j$ over an alphabet of size $q$, we deduce the improved upper bound \\[ D_{q,k}(n)=O\\!\\left(n^{E_q(k)}\\right),\\qquad E_q(k)=\\sum_{j=1}^{k}j\\,L_q(j)-1 . \\] In the case of a binary alphabet this bound satisfies $D_{2,k}(n)=O\\!\\left(n^{4\\cdot 2^{k-1}}\\right)$. We then prove matching lower bounds in the first two nontrivial cases: $D_{q,2}(n)=Θ\\!\\left(n^{q^2-1}\\right)$ for every alphabet size $q$, and $D_{2,3}(n)=Θ(n^{9})$ for the binary alphabet. The latter confirms, for $q=2$ and $k=3$, our conjecture that the upper bound has the correct degree for every $q$ and $k$.",
+ "problems": [
+  {
+   "id": "2609.23106-01",
+   "label": "conj:main",
+   "attribution": null,
+   "statement": "Let $\\Sigma$ be an alphabet of size $q\\ge 2$. For words $u$ (length $k$) and $x$ (length $n$) over $\\Sigma$, let $\\binom{x}{u}$ denote the number of occurrences of $u$ as a (not necessarily contiguous) subsequence of $x$, i.e. the number of index tuples $i_1<\\dots<i_k$ with $x_{i_1}\\cdots x_{i_k}=u$. The $k$-deck of $x$ is the vector $\\big(\\binom{x}{u}\\big)_{u\\in\\Sigma^k}$. Let $D_{q,k}(n)$ be the number of distinct $k$-decks among all $q^n$ words of length $n$. Let $L_q(j)=\\frac1j\\sum_{d\\mid j}\\mu(d)q^{j/d}$ be the number of Lyndon words of length $j$ over $\\Sigma$, and set $E_q(k)=\\sum_{j=1}^{k} j\\,L_q(j)-1$. The paper proves $D_{q,k}(n)=O(n^{E_q(k)})$ as $n\\to\\infty$ (with $q,k$ fixed).\n\nConjecture: for every fixed $q\\ge 2$ and $k\\ge 1$, $D_{q,k}(n)=\\Theta(n^{E_q(k)})$ as $n\\to\\infty$; equivalently (given the upper bound), $D_{q,k}(n)=\\Omega(n^{E_q(k)})$.\n\nKnown cases (per the paper): $k=1$ (where $D_{q,1}(n)=\\binom{n+q-1}{q-1}$), $k=2$ for all $q$ ($\\Theta(n^{q^2-1})$), and $(q,k)=(2,3)$ ($\\Theta(n^9)$). Open beyond these, e.g. $(q,k)=(3,3)$ or $(2,4)$ (where $E_2(4)=2+2+6+12-1=21$).",
+   "source_tex": "\\label{conj:main}\n$D_{q,k}(n)=\\Theta\\!\\left(n^{E_q(k)}\\right)$ for every fixed $q\\ge2$, $k\\ge1$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Permutations & Patterns"
+}

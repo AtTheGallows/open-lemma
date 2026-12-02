@@ -1,0 +1,29 @@
+{
+ "arxiv": "2606.26512",
+ "version": "v1",
+ "title": "On the sum of the two largest eigenvalues of the curl-curl operator on graphs",
+ "authors": [
+  "Yueli Han",
+  "Lu Lu",
+  "Jianfeng Wang"
+ ],
+ "date": "2026-06-25",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "The Grone--Merris conjecture, proved by Bai in~2011, states that the spectrum of the graph Laplacian $Δ_0 = -\\operatorname{div}\\operatorname{grad}$ is majorized by the conjugate of the vertex degree sequence. Duval and Reiner proposed a simplicial complex analogue of this statement. On a graph, where triangles serve as $2$-simplices, their conjecture reduces to the assertion that the spectrum of $\\operatorname{curl}^*\\operatorname{curl}$ is majorized by the conjugate of the second-order degree sequence, which records the number of triangles containing each vertex. We prove that the sum of the two largest eigenvalues of $\\operatorname{curl}^*\\operatorname{curl}$ does not exceed the sum of the first two entries of that conjugate sequence. This confirms the first two majorization inequalities predicted by Duval and Reiner for $\\operatorname{curl}^*\\operatorname{curl}$. As a corollary, we obtain upper bounds for the two largest eigenvalues of the full graph Helmholtzian $Δ_1 = -\\operatorname{grad}\\operatorname{div} + \\operatorname{curl}^*\\operatorname{curl}$. The same result extends to the up-Laplacian of any $3$-family, yielding a concrete step towards the Duval--Reiner conjecture in dimension~$1$.",
+ "problems": [
+  {
+   "id": "2606.26512-01",
+   "label": "conj-1",
+   "attribution": null,
+   "statement": "Let $V=\\{1,\\dots,n\\}$ be a finite vertex set and let $k\\ge 1$. A $k$-family $K$ is a set of $k$-element subsets of $V$ (equivalently, the facets of a pure $(k-1)$-dimensional simplicial complex). Fix an orientation of every subset by the order of $V$. Let $\\partial_{k-1}: \\mathbb{R}^{K}\\to\\mathbb{R}^{\\binom{V}{k-1}}$ be the simplicial boundary map, $\\partial_{k-1}[v_0<\\dots<v_{k-1}]=\\sum_{j}(-1)^j[v_0,\\dots,\\widehat{v_j},\\dots,v_{k-1}]$, and $\\partial_{k-1}^*$ its adjoint with respect to the standard inner products. Let $\\mathbf{s}=(s_1\\ge s_2\\ge\\cdots)$ be the nonzero eigenvalues of the positive semidefinite operator $\\partial_{k-1}\\partial_{k-1}^*$ (counted with multiplicity; these coincide with the nonzero eigenvalues of $\\partial_{k-1}^*\\partial_{k-1}$, the up-Laplacian on $(k-2)$-faces / Gram matrix on $K$). For $v\\in V$ let $d_v=|\\{F\\in K: v\\in F\\}|$ be its degree, $\\mathbf{d}$ the nonincreasing degree sequence, and $\\mathbf{d}^\\top$ the conjugate partition, $d^\\top_i=|\\{v: d_v\\ge i\\}|$. Conjecture (Duval–Reiner 2002): $\\mathbf{s}\\prec\\mathbf{d}^\\top$, i.e. after padding with zeros, $\\sum_{i\\le m}s_i\\le\\sum_{i\\le m}d^\\top_i$ for all $m$, with equality of total sums (the total-sum equality $\\sum s_i=k|K|=\\sum d_v$ holds automatically). For $k=2$ this is the Grone–Merris theorem (Bai 2011). For $K=T(G)$, the triangles of a simple graph $G$ ($k=3$), it states that the spectrum of $\\mathrm{curl}^*\\mathrm{curl}$ is majorized by the conjugate of the triangle-degree sequence; the paper proves only the cases $m=1,2$ of these inequalities (for any 3-family).",
+   "source_tex": "{DR2002}}]\\label{conj-1}\nLet $K$ be a $k$-family on vertex set $V(K)$ and let $\\mathbf{s}=(s_1\\ge s_2\\ge\\cdots)$ be the nonincreasing sequence of nonzero eigenvalues of $\\partial_{k-1}\\partial_{k-1}^*$. Let $\\mathbf{d}=(d_1\\ge d_2\\ge\\cdots)$ be the vertex degree sequence of $K$.\nThen $\\mathbf{s}\\prec \\mathbf{d}^\\top$, where $\\prec$ denotes majorization.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Spectral Graph Theory"
+}

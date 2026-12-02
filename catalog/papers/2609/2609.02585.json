@@ -1,0 +1,27 @@
+{
+ "arxiv": "2609.02585",
+ "version": "v1",
+ "title": "Extremal Asymmetric Depth of Planar Graphs and Hidden Near-Mirror Symmetries of IPR Fullerenes",
+ "authors": [
+  "Ján Pastorek"
+ ],
+ "date": "2026-09-02",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "Although almost all graphs are asymmetric -- having no nontrivial global automorphisms -- they may still possess local symmetries in the form of isomorphisms between induced subgraphs, i.e., partial automorphisms. We study such local symmetries via asymmetric depth, defined in terms of the maximum rank of a nontrivial partial automorphism. We prove a tight upper bound on asymmetric depth in the class of planar graphs and identify the extremal graphs: duals of IPR fullerenes attain the maximum already on $47$ vertices. Our main structural result concerns the IPR fullerenes that are neither maximally asymmetric nor symmetric. In such a cage no purely local action realises a low asymmetric depth, and we show that the map which does realise it cannot be confined to a small part of the cage either: neither to a single face, nor behind an interface of at most $5-k$ edges, $k \\le 3$ being the deficiency. A cage of asymmetric depth $2$ or $3$ is therefore not asymmetric in one place; it carries a broken symmetry invisible to its automorphism group. Such cages are rare -- under $2\\%$ of the asymmetric IPR fullerenes at $n = 118$. In all $727$ of them the largest partial automorphism is a near-mirror reflection, which we state as an explicit conjecture. We also extend the asymmetric depth bound to graphs of higher genus.",
+ "problems": [
+  {
+   "id": "2609.02585-01",
+   "label": "conj:mirror",
+   "attribution": null,
+   "statement": "**Objects.** A *fullerene* $F$ is a finite simple 3-connected cubic planar graph whose faces, in its essentially unique embedding in the sphere, are all pentagons or hexagons. There are then exactly 12 pentagons. $F$ is *IPR* (isolated pentagon rule) if no two pentagonal faces share an edge. Let $n=|V(F)|$.\n\n**Partial automorphisms.** A *partial automorphism* of a graph $G$ is a bijection $\\varphi: D\\to R$ with $D,R\\subseteq V(G)$ that is an isomorphism of induced subgraphs $G[D]\\cong G[R]$. Its *rank* is $|D|$ and its *deficiency* is $k=n-|D|$. It is *nontrivial* if it is not the identity on $D$.\n\n**Asymmetric depth.** $d(F)$ is the minimum deficiency of a nontrivial partial automorphism of $F$, i.e. $n$ minus the maximum rank of a nontrivial partial automorphism. So $d(F)=0$ iff $\\mathrm{Aut}(F)\\neq 1$. The source defines this only as \"in terms of the maximum rank of a nontrivial partial automorphism\". This reading agrees with \"symmetric $\\Rightarrow d=0$\" and with \"deficiency $k$\", but the exact definition is not in the excerpt. In particular, the precise meaning of \"nontrivial\" should be checked against the paper.\n\n**Asymmetric.** $F$ is *asymmetric* if $\\mathrm{Aut}(F)$ is trivial.\n\n**Near-mirror.** Fix the rotation system of the spherical embedding of $F$ (unique up to global reversal). For a partial automorphism $\\varphi$ with domain $D$, a vertex $x\\in D$ is *interior* if $N(x)\\subseteq D$. Then $\\varphi$ maps $N(x)$ bijectively onto $N(\\varphi(x))$, and this map of 3-element sets either preserves or reverses the cyclic orders given by the rotation system. $\\varphi$ is a *near-mirror* if both of the following hold:\n- (i) it is self-inverse: $\\varphi(\\varphi(x))=x$ whenever $x,\\varphi(x)\\in D$;\n- (ii) at every interior vertex it reverses the cyclic order.\n\n**Conjecture.** Let $F$ be an asymmetric IPR fullerene with $d(F)\\in\\{2,3\\}$. Then there is a nontrivial near-mirror partial automorphism of $F$ with deficiency exactly $d(F)$.\n\nThe authors report it verified for all 727 such fullerenes with $n\\le 118$ (147 of depth 2 and 580 of depth 3).",
+   "source_tex": "\\label{conj:mirror}\nLet $F$ be an \\emph{asymmetric} IPR fullerene with $d(F) \\in \\{2,3\\}$. Then $d(F)$ is realised by a near-mirror partial automorphism.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Structural Graph Theory"
+}

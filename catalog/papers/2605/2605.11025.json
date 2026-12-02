@@ -1,0 +1,40 @@
+{
+ "arxiv": "2605.11025",
+ "version": "v1",
+ "title": "State Canonization and Early Pruning in Width-Based Automated Theorem Proving",
+ "authors": [
+  "Mateus de Oliveira Oliveira",
+  "Sam Urmian"
+ ],
+ "date": "2026-05-10",
+ "category": "cs.DS",
+ "area": "Computer Science",
+ "abstract": "Width-based automated theorem proving is a framework where counterexamples to graph-theoretic conjectures are searched width-wise relative to some graph width measure, such as treewidth or pathwidth. In a recent work it has been shown that dynamic programming algorithms operating on tree decompositions can be combined together with the purpose of width-based theorem proving. This approach can be used to show that several long-standing conjectures in graph theory can be tested in time \\(2^{2^{k^{O(1)}}}\\) on the class of graphs of treewidth at most \\(k\\). In this work, we give the first steps towards evaluating the viability of this framework from a practical standpoint. At the same time, we advance the framework in two directions. First, we introduce a state-canonization technique that significantly reduces the number of states evaluated during the search for a counterexample of the conjecture. Second, we introduce an early-pruning technique that can be applied in the study of conjectures of the form \\(\\mathcal{P}_1 \\rightarrow \\mathcal{P}_2\\), for graph properties \\(\\mathcal{P}_1\\) and \\(\\mathcal{P}_2\\), where \\(\\mathcal{P}_1\\) is a property closed under subgraphs. As a concrete application, we use our framework in the study of graph-theoretic conjectures related to coloring triangle-free graphs. In particular, our algorithm is able to show that Reed's conjecture for triangle-free graphs is valid on the class of graphs of pathwidth at most 5, and on graphs of treewidth at most 3. Perhaps more interestingly, our algorithm is able to construct in a completely automated way counterexamples to invalid strengthenings of Reed's conjecture. These are the first results showing that width-based automated theorem proving is a promising avenue in the study of graph-theoretic conjectures.",
+ "problems": [
+  {
+   "id": "2605.11025-01",
+   "label": "conjecture:ReedGeneral",
+   "attribution": null,
+   "statement": "Let $G$ be a finite, simple, undirected graph (no loops, no multiple edges; not necessarily connected). Let $\\chi(G)$ be its chromatic number, $\\omega(G)$ its clique number (size of a largest complete subgraph) and $\\Delta(G)$ its maximum degree. Conjecture (Reed, 1998): for every such $G$,\n$$\\chi(G) \\le \\left\\lceil \\frac{\\Delta(G)+\\omega(G)+1}{2} \\right\\rceil .$$\nThat is, $\\chi$ is at most the rounded-up average of the trivial lower bound $\\omega$ and the Brooks-type upper bound $\\Delta+1$.\nNote on the source: in the paper this general statement appears inside a \\begin{comment} block. The version the paper actually states and studies is the triangle-free special case ($\\omega(G)\\le 2$): $\\chi(G)\\le\\lceil(\\Delta(G)+3)/2\\rceil$. The paper only verifies that special case on graphs of pathwidth $\\le 5$ and of treewidth $\\le 3$.",
+   "source_tex": "{Reed \\cite{reed1998omega}}\n\\label{conjecture:ReedGeneral}\nFor any simple undirected graph $\\agraph$,\\;  $\\chromaticnumber(\\agraph) \\leq \\left\\lceil\\frac{\\maxDegree(\\agraph) + \\cliquenumber(\\agraph) +1}{2} \\right\\rceil.$",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2605.11025-02",
+   "label": "conjecture:Reed-triangle-free",
+   "attribution": null,
+   "statement": "Let $G$ be a finite, simple, undirected graph that is triangle-free, i.e. contains no $K_3$ (so its clique number satisfies $\\omega(G)\\le 2$). Let $\\chi(G)$ denote its chromatic number (the least $k$ such that $V(G)$ admits a proper vertex $k$-coloring) and $\\Delta(G)$ its maximum degree. Conjecture (Reed's $\\omega,\\Delta,\\chi$ conjecture, specialized to $\\omega=2$): for every such $G$,\n$$\\chi(G)\\le \\left\\lceil \\frac{\\Delta(G)+3}{2}\\right\\rceil .$$\nRemarks: (i) the general Reed conjecture says $\\chi(G)\\le\\lceil(\\Delta(G)+\\omega(G)+1)/2\\rceil$ for every simple graph; this is the case $\\omega=2$ (graphs with $\\omega\\le1$ are edgeless and trivial). (ii) For $\\Delta\\le 4$ the statement follows from Brooks' theorem, and for very large $\\Delta$ it follows from Johansson/Molloy-type bounds $\\chi=O(\\Delta/\\log\\Delta)$, so the open content is an intermediate (but not explicitly bounded) range of $\\Delta$, starting at $\\Delta=5$ (where it asks whether every triangle-free graph of maximum degree 5 is 4-colorable). The paper does not prove it; it only verifies it for graphs of pathwidth $\\le5$ and treewidth $\\le3$.",
+   "source_tex": "\\label{conjecture:Reed-triangle-free}\nFor any simple, triangle-free, undirected graph $\\agraph$,\n\n$\\chromaticnumber(\\agraph)\\leq \\left\\lceil \\frac{\\maxDegree(\\agraph) + 3}{2}\\right\\rceil. $",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Algorithms"
+}

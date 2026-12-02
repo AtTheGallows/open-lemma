@@ -1,0 +1,28 @@
+{
+ "arxiv": "2610.36127",
+ "version": "v1",
+ "title": "Trace-minimal graphs maximizing the number of spanning trees",
+ "authors": [
+  "Pablo Romero",
+  "Louis Petingi"
+ ],
+ "date": "2026-10-26",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "A classical problem in spectral graph theory is to determine, among all simple graphs with a fixed number of vertices and edges, those that maximize the number of spanning trees. Such graphs are called $t$-optimal. Petingi and Rodríguez [Discr. Math. 244 (2002), 351-373] reduced the construction of infinitely many $t$-optimal graphs to the determination of almost-regular graphs with a minimum number of induced $3$-paths, known as almost-regular $ν$-min graphs. They conjectured that the class of $d$-regular $ν$-min graphs is invariant under the addition or deletion of copies of the complete graph $K_{d+1}$, which would provide a method to construct large families of $t$-optimal graphs. This conjecture was recently verified for $d\\in \\{1,2,3,4,5\\}$ by Gong et al. [Discr. Math. 349(4), 2026]. In this work, we establish an asymptotic version of this conjecture. We prove that the class of $d$-regular $ν$-min graphs on at least $n$ vertices is invariant under the addition or deletion of copies of $K_{d+1}$ whenever $d\\geq 3$ and $n\\geq d^3$. In addition, we introduce a new method to construct $t$-optimal graphs based on the concept of trace-minimal graphs, originally introduced by Ábrego et al. [Linear Algebra Appl. 412 (2006), 161-221]. As a consequence, we obtain infinitely many graphs that are both trace-minimal and $t$-optimal.",
+ "problems": [
+  {
+   "id": "2610.36127-02",
+   "label": "conjecture:Saegusa",
+   "attribution": "Saegusa",
+   "statement": "All graphs are finite and simple. $\\mathcal{R}_d(N)$ is the set of $d$-regular graphs on $N$ vertices, and $A_G$ is the adjacency matrix. **Trace-minimality** (after Ábrego, Fernández-Merchant, Neubauer and Watkins, LAA 412 (2006)): $G\\in\\mathcal{R}_d(N)$ is trace-minimal if for every $H\\in\\mathcal{R}_d(N)$ the sequence $(\\operatorname{tr}A_G^k)_{k\\ge 1}$ is lexicographically $\\le (\\operatorname{tr}A_H^k)_{k\\ge1}$. For $k=1,2$ the traces are fixed (0 and $Nd$), so the first comparison is the number of triangles, then closed 4-walks, and so on. Equivalently, the first $k$ where the traces differ has $\\operatorname{tr}A_G^k<\\operatorname{tr}A_H^k$. $E_m$ is the edgeless graph on $m$ vertices and $G\\wedge H$ is the join (disjoint union plus all edges between the two parts). $S(m,r)$ is an $r$-regular graph on $m$ vertices, so $E_{n-k}\\wedge S(n+k,2k)$ is $(n+k)$-regular on $2n$ vertices.\n\n**Conjecture (Saegusa).** For integers $n$ and $k\\in\\{2,\\dots,n-1\\}$ with $\\mathcal{R}_{n+k}(2n)\\neq\\emptyset$, the graph $E_{n-k}\\wedge S(n+k,2k)$ is trace-minimal in $\\mathcal{R}_{n+k}(2n)$. The case $k=1$ is Saegusa's theorem: $E_{n-1}\\wedge C_{n+1}$ is the unique trace-minimal graph in $\\mathcal{R}_{n+1}(2n)$.\n\n**Ambiguity:** the excerpt does not define the family $S(m,r)$. It only shows $S(11,4)$, $S(12,4)$ and $S(13,6)$ as the trace-minimal graphs of $\\mathcal{R}_4(11)$, $\\mathcal{R}_4(12)$ and $\\mathcal{R}_6(13)$, and $C_{n+1}$ plays the role of $S(n+1,2)$. The natural reading is that $S(m,r)$ denotes a (specific, or any) trace-minimal graph of $\\mathcal{R}_r(m)$, but the exact definition in the paper (possibly an explicit construction) must be checked. The definition of trace-minimality is also taken from Ábrego et al., not from the excerpt.",
+   "source_tex": "\\label{conjecture:Saegusa}\nIn each nonempty set $\\mathcal{R}_{n+k}(2n)$ where $k\\in \\{2,\\ldots,n-1\\}$,\nthe graph $E_{n-k}\\wedge S(n+k,2k)$ is trace-minimal.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Spectral Graph Theory"
+}

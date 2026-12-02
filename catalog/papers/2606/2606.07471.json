@@ -1,0 +1,42 @@
+{
+ "arxiv": "2606.07471",
+ "version": "v1",
+ "title": "Dirac subgraphs of powers of cycles are Hamiltonian",
+ "authors": [
+  "Richard Lang",
+  "Alp Müyesser",
+  "Mathias Schacht",
+  "Carl Schildkraut"
+ ],
+ "date": "2026-06-05",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "We show that, for every $\\varepsilon>0$ and all sufficiently large $k$, any spanning subgraph of the $k$th power of a cycle with minimum degree at least $(1+\\varepsilon)k$ contains a Hamilton cycle. This asymptotically settles a conjecture of Espuny Díaz, Lichev, and Wesolek.",
+ "problems": [
+  {
+   "id": "2606.07471-01",
+   "label": "conj:mainconj",
+   "attribution": null,
+   "statement": "Let $n\\ge 3$ and $k\\ge 1$ be integers. Let $C_n^k$ denote the $k$th power of the cycle on vertex set $\\mathbb{Z}/n\\mathbb{Z}$: the simple graph (Cayley graph of $\\mathbb{Z}/n\\mathbb{Z}$ with generating set $\\{\\pm1,\\dots,\\pm k\\}$) in which $i\\sim j$ iff $0<\\mathrm{dist}_{C_n}(i,j)\\le k$, where $\\mathrm{dist}_{C_n}(i,j)=\\min(|i-j| \\bmod n,\\ n-|i-j| \\bmod n)$. (For $n\\le 2k+1$ this is $K_n$; for $n\\ge 2k+1$ it is $2k$-regular.)\n\nConjecture (Espuny Díaz–Lichev–Wesolek). Every spanning subgraph $H\\subseteq C_n^k$ with minimum degree $\\delta(H)\\ge k+1$ contains a Hamilton cycle.\n\nEquivalently, for $n\\ge 2k+1$: every $\\beta$-subgraph of $C_n^k$ with $\\beta>1/2$ (i.e. $d_H(v)>d_{C_n^k}(v)/2=k$ for all $v$) is Hamiltonian. Remarks on interpretation: \"subgraph\" is taken to mean spanning subgraph (same vertex set); the statement is for all $n,k$ (no largeness assumption). When $n\\le 2k+1$ it reduces to Dirac's theorem. The source paper proves only the asymptotic version (min degree $(1+\\varepsilon)k$, $k$ large); the exact statement for all $k$, in particular small $k$, remains open.",
+   "source_tex": "\\label{conj:mainconj}\n    Consider the Cayley graph on $\\ZZ/n\\ZZ$ with generating set $\\{-k,\\ldots, k\\}\\setminus\\{0\\}$.\n    Any subgraph of this Cayley graph with minimum degree $k+1$ has a Hamilton cycle.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2606.07471-03",
+   "label": null,
+   "attribution": null,
+   "statement": "Notation: $C_n^k$ is the $k$-th power of the $n$-cycle, i.e. vertex set $\\mathbb{Z}_n$ with $i\\sim j$ iff $1\\le |i-j|_{\\bmod n}\\le k$ (so it is $2k$-regular when $n>2k+1$, and complete when $n\\le 2k+1$). For a graph $G$ and $\\alpha\\in(0,1)$, an $\\alpha$-subgraph of $G$ is a spanning subgraph $H\\subseteq G$ with $\\deg_H(v)\\ge \\alpha\\,\\deg_G(v)$ for every vertex $v$ (local-resilience convention of Sudakov–Vu / Lee–Sudakov; for $G=C_n^k$ this means $\\delta(H)\\ge 2\\alpha k$). Let $C_n^k(p)$ be the random spanning subgraph obtained by keeping each edge of $C_n^k$ independently with probability $p$.\n\nConjecture (Lang–Müyesser–Schacht–Schildkraut). For every $\\varepsilon>0$ there is $k_0$ such that for every $k\\ge k_0$ and every $n\\ge k$, if $p\\gg \\log n/k$, then with high probability (as $n\\to\\infty$) every $(1/2+\\varepsilon)$-subgraph of $G=C_n^k(p)$ is Hamiltonian.\n\nAmbiguities, not resolved in the source: (i) \"$p\\gg\\log n/k$\" presumably means $p\\ge C\\log n/k$ for a large constant $C=C(\\varepsilon)$, or $pk/\\log n\\to\\infty$. (ii) Since the statement allows $n\\ge k$ and also says \"with high probability\", it is unclear whether $k$ is fixed while $n\\to\\infty$, or whether $k$ may grow with $n$. (iii) \"$\\alpha$-subgraph\" is read here as relative to the degrees in the sampled graph $G$. An alternative reading is $\\delta(H)\\ge(1/2+\\varepsilon)\\cdot 2pk$, which is asymptotically equivalent because degrees concentrate. The case $k\\ge n/2$, i.e. $G(n,p)$, is the Lee–Sudakov theorem, and the case $p=1$ is the asymptotic main theorem of the paper (with threshold $1/2$ rather than the paper's own constant).",
+   "source_tex": "Let $\\eps>0$. There exists $k$ large enough so that for any $n\\geq k$, independently sampling each edge of $C_n^k$ with probability $\\gg \\log n/k$ yields, with high probability, a graph all of whose $(1/2+\\eps)$-subgraphs are Hamiltonian.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Structural Graph Theory"
+}

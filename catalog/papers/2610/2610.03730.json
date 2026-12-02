@@ -1,0 +1,63 @@
+{
+ "arxiv": "2610.03730",
+ "version": "v1",
+ "title": "Uniform meandric systems as percolation on planar maps: conjectures and a numerical study",
+ "authors": [
+  "David Wei"
+ ],
+ "date": "2026-09-09",
+ "category": "cond-mat.stat-mech",
+ "area": "Mathematical Physics",
+ "abstract": "We perform a numerical study of uniform meandric systems via their encoding by pairs of simple random walks and their interpretation as a model of critical percolation on random planar maps. We investigate certain natural box-crossing events and provide numerical evidence for a strong negative association between opposite open crossings and formulate conjectures on their asymptotic behavior. Our second contribution is a simple law-preserving dynamics on meandric systems, by local peak/valley flips in the walk encoding. Our simulations suggest that the percolation structure decorrelates much faster than the underlying random planar map.",
+ "problems": [
+  {
+   "id": "2610.03730-01",
+   "label": "conj-a",
+   "attribution": null,
+   "statement": "Setting (partially reconstructed; the defining section of the paper is not quoted here). A uniform open (infinite) meandric system is encoded by two independent two-sided simple random walks $X=(X_k)_{k\\in\\mathbb Z}$, $Y=(Y_k)_{k\\in\\mathbb Z}$ with i.i.d. uniform steps in $\\{-1,+1\\}$. Each walk encodes a non-crossing arc system, one above and one below the real line, by matching up-steps with down-steps (Dyck-type matching). The superposition of the two arc systems gives a collection of loops and infinite paths, i.e. the meandric system. In the paper's percolation interpretation, this is critical percolation on the associated random planar map. For $n\\ge1$ and $x\\in\\mathbb Z+1/2$, the paper defines a box $B_n(x)$, presumably determined by the $2n$ steps of the walks in a window around $x$. Inside the box it defines \"green crossings\" from the top-left corner/side to the bottom-right one and from the bottom-left to the top-right one (\\S \"box crossing\" of the paper; eq. (1/2-proba) shows that each of these crossings has probability exactly $1/2$).\n\nConjecture A. For every $n\\ge1$ and every $x\\in\\mathbb Z+1/2$,\n$$\\mathbb P\\big(\\exists\\text{ TL}\\to\\text{BR green crossing of }B_n(x)\\ \\text{and}\\ \\exists\\text{ BL}\\to\\text{TR green crossing of }B_n(x)\\big)\\le \\tfrac14,$$\ni.e. the two crossing events are negatively correlated (non-positively, since each has probability $1/2$).\n\nAMBIGUITY: the exact definitions of $B_n(x)$, \"green\" (which colour or class of arcs or regions is open), and the corner-to-side crossing events are not in the quoted text. They must be taken from the box-crossing section of arXiv paper (Wei, 2026). Because the event depends on finitely many steps (the paper mentions enumerating $2^{2n-1}\\cdot\\ldots$ configurations), the probability for each $n$ is an exact rational number.",
+   "source_tex": "\\label{conj-a}\nFor every $n\\geq 1$ and $x\\in \\mathbb{Z}+1/2$, given a box $B_n(x)$ and a uniform open meandric system, the probability that there exists both a top-left to bottom-right green crossing and a bottom-left to top-right green crossing is bounded above by $1/4$.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2610.03730-02",
+   "label": "conj-b",
+   "attribution": null,
+   "statement": "Setting (as far as it can be reconstructed from the excerpt; several definitions are only given in earlier sections of the paper and are NOT reproduced here). A uniform (open) meandric system is encoded by a pair of independent simple random walks (equivalently, two arc systems above/below the real line glued along $\\mathbb{Z}$). For $n\\ge1$ and $x\\in\\mathbb{Z}+1/2$, the paper defines a \"box\" $B_n(x)$ in this encoding and, for each box, four boundary arcs (top-left, top-right, bottom-left, bottom-right) and the notion of a \"green crossing\" (a crossing by the open/green percolation clusters of the planar-map interpretation) from one corner side to the opposite one. Restricted to the box, the configuration is determined by a pair of simple walk segments of $2n-1$ steps each, so there are $2^{4n-2}$ equally likely configurations. It is known (eq. (1/2-proba) in the paper) that each of the two diagonal green crossings (top-left$\\to$bottom-right, bottom-left$\\to$top-right) has probability exactly $1/2$.\n\nLet $p_n = \\mathbb{P}(\\text{both a TL}\\to\\text{BR green crossing and a BL}\\to\\text{TR green crossing exist in } B_n(x))$ (independent of $x$ by translation invariance). Exact values: $p_1=1/4$, $p_2=14/64$, $p_3=208/1024$, $p_4=3158/16384$, $p_5=48520/262144$, $p_6=751112/4194304$.\n\nConjecture: $(p_n)_{n\\ge1}$ is monotonically decreasing (presumably non-increasing; strictness is not specified) and $\\lim_{n\\to\\infty} p_n = 0$.\n\nAmbiguities: the precise definitions of $B_n(x)$, of \"open\" meandric system, and of \"green crossing\" are not contained in the excerpt; whether \"monotonically decreases\" means strictly or weakly is unspecified.",
+   "source_tex": "\\label{conj-b}\nConsider a box $B_n(x)$ with $x\\in \\mathbb{Z}+1/2$ and a uniform open meandric system. The probability that there exists both a top-left to bottom-right green crossing and a bottom-left to top-right green crossing monotonically decreases to zero as $n$ tends to infinity.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2610.03730-03",
+   "label": "conj1",
+   "attribution": null,
+   "statement": "Setting. A uniform open meandric system $m$ of size $n$ is encoded by a pair $(S_{\\rm top},S_{\\rm bot})$ of independent simple random walks of length $2n$ (steps $\\pm1$, $S(0)=0$). The paper's bijection, not restated here, turns the pair into the meandric system. It also views the system as critical percolation on a random planar map. Let $A=A(m)$ be the event that $m$ has a \"top-left to bottom-right green box crossing\" (an open crossing of a box in this percolation picture; the precise definition is given earlier in the paper and is not reproduced in the excerpt). The paper asserts $\\mathbb P(A)=1/2$.\n\nDynamics. At each step, pick $p\\in\\{1,\\dots,2n\\}$ uniformly and one of the two walks uniformly. If $p$ is a peak (resp. valley) of the chosen walk, turn it into a valley (resp. peak); otherwise do nothing. Let $(S^t_{\\rm top},S^t_{\\rm bot})$ be the walks after $t$ steps, $m^t$ the corresponding meandric system and $A^t=A(m^t)$. This chain is reversible with respect to the uniform measure, so it preserves the law.\n\nConjecture. There exists $t=t(n)$ such that\n$$c_n(t):=\\frac{1}{2n}\\,\\mathbb E\\big[S_{\\rm top}(2n)\\,S^t_{\\rm top}(2n)\\big]\\xrightarrow[n\\to\\infty]{}1\n\\quad\\text{and}\\quad\np_n(t):=\\mathbb P(A\\cap A^t)\\xrightarrow[n\\to\\infty]{}\\mathbb P(A)\\,\\mathbb P(A^t)=\\tfrac14 .$$\n\nAmbiguities. (i) Flipping a peak or valley at an interior position $1\\le p\\le 2n-1$ swaps two consecutive steps and leaves $S(2n)$ unchanged. Whether $p=2n$ can be a \"peak/valley\", i.e. whether the last step can be flipped, is not specified. If it cannot, $S_{\\rm top}(2n)$ is invariant, $c_n(t)\\equiv1$, and the first condition is trivial (while the companion Conjecture 2, which requires $c_n\\to0$ for $t=n^{\\beta+\\varepsilon}$, would be false). (ii) The definition of the green box crossing, including the box geometry and its scaling with $n$, is not in the excerpt.",
+   "source_tex": "\\label{conj1}\n    There exists some $t=t(n)$ such that\n    \\[c_n(t):=\\frac{1}{2n}\\mathbb{E}[S_\\text{top}(2n) \\cdot S^t_\\text{top}(2n)]\\xrightarrow[n\\to \\infty]{}1\\]\n    but\n    \\[p_n(t):=\\mathbb{P}(A\\cap A^t)\\xrightarrow[n\\to \\infty]{}\\mathbb{P}(A)\\cdot\\mathbb{P}(A^t)=1/4,\\]\n    that is, after $t=t(n)$ steps of the dynamics, the final value of the top random walk remains highly correlated with its original final value, while the box crossing events before and after the dynamics become asymptotically independent.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2610.03730-04",
+   "label": "conj2",
+   "attribution": null,
+   "statement": "Let $n\\ge1$. A uniform open meandric system of size $n$ is encoded by a pair $(S_{top},S_{bot})$ of independent simple random walks of length $2n$ started at $0$ (steps i.i.d. uniform in $\\{\\pm1\\}$); it is interpreted as critical percolation on a random planar map, with open (\"green\") clusters. Let $A$ be the event that the system $m$ has a top-left to bottom-right green box crossing (as defined in the paper; by symmetry $\\mathbb P(A)=1/2$).\n\nDynamics: at each step choose $p\\in\\{1,\\dots,2n\\}$ uniformly and one of the two walks uniformly; if $p$ is a peak (resp. valley) of the chosen walk, turn it into a valley (resp. peak), i.e. swap the steps on both sides of $p$; otherwise do nothing. Write $(S^t_{top},S^t_{bot})$, $m^t$, $A^t$ for the state after $t$ steps started from stationarity. Define $c_n(t)=\\frac1{2n}\\mathbb E[S_{top}(2n)S^t_{top}(2n)]$ and $p_n(t)=\\mathbb P(A\\cap A^t)$.\n\nConjecture: there exist $0<\\alpha<\\beta$ such that for every $0<\\varepsilon<\\alpha$:\n(i) if $t=n^{\\beta-\\varepsilon}$ then $c_n(t)\\to1$, and if $t=n^{\\beta+\\varepsilon}$ then $c_n(t)\\to0$;\n(ii) if $t=n^{\\alpha-\\varepsilon}$ then $p_n(t)\\to1/2$, and if $t=n^{\\alpha+\\varepsilon}$ then $p_n(t)\\to1/4$.\n\nAMBIGUITY: a peak/valley flip at an interior position $p<2n$ swaps two consecutive steps, so it does not change $S_{top}(2n)$. If position $2n$ can never be a peak or valley, then $S^t_{top}(2n)=S_{top}(2n)$ for all $t$, so $c_n(t)\\equiv1$ and the second half of (i) is false. The conjecture only makes sense with some boundary convention under which the last step can be flipped, for example by treating $p=2n$ as a peak/valley through a phantom step, or by toggling the last step. The paper does not state this convention. The precise definition of the box-crossing event $A$ is also only given in the paper's earlier sections.",
+   "source_tex": "\\label{conj2}\n    There exists $\\alpha,\\beta>0$ with $\\alpha<\\beta$ such that for all $0<\\varepsilon<\\min\\{\\alpha,\\beta\\}$:\n    \\begin{itemize}\n    \\item If $t=t(n)=n^{\\beta-\\varepsilon}$,\n    \\[c_n(t):=\\frac{1}{2n}\\mathbb{E}[S_\\text{top}(2n) \\cdot S^t_\\text{top}(2n)]\\xrightarrow[n\\to \\infty]{}1,\\]\n    but if $t=t(n)=n^{\\beta+\\varepsilon}$,\n    \\[c_n(t):=\\frac{1}{2n}\\mathbb{E}[S_\\text{top}(2n) \\cdot S^t_\\text{top}(2n)]\\xrightarrow[n\\to \\infty]{}0.\\]\n    \\item If $t=t(n)=n^{\\alpha-\\varepsilon}$,\n    \\[p_n(t)=\\mathbb{P}(A\\cap A^t)\\xrightarrow[n\\to \\infty]{}\\mathbb{P}(A)=1/2,\\]\n    but if $t=t(n)=n^{\\alpha+\\varepsilon}$,\n    \\[p_n(t)=\\mathbb{P}(A\\cap A^t)\\xrightarrow[n\\to \\infty]{}\\mathbb{P}(A)\\cdot\\mathbb{P}(A^t)=1/4,\\]\n    \\end{itemize}\n    that is, the decorrelation time for the ending point of the walk is of order $n^{\\beta}$ but the decorrelation time for the crossing events is of order $n^{\\alpha}$, that is, crossing events decorrelate much faster.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Statistical Mechanics"
+}

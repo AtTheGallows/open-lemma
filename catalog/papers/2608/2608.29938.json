@@ -1,0 +1,30 @@
+{
+ "arxiv": "2608.29938",
+ "version": "v1",
+ "title": "Average twin prime conjecture for elliptic curves in arithmetic progressions",
+ "authors": [
+  "Ahmet M. Güloğlu",
+  "Asimina S. Hamakiotes",
+  "Sung Min Lee",
+  "Tian Wang"
+ ],
+ "date": "2026-08-30",
+ "category": "math.NT",
+ "area": "Number Theory",
+ "abstract": "In 1988, Koblitz conjectured an asymptotic formula for the number of primes $p \\le x$ for which the reduction of an elliptic curve over $\\mathbb{Q}$ has prime order. Building on the work of Balog, Cojocaru, and David, who proved this conjecture on average in 2011, we extend the result to primes $p$ lying in arithmetic progressions. Our asymptotic formula holds uniformly for moduli up to a fixed power of $\\log x$. We also show that the resulting average constant matches the theoretical constant predicted by Lee, Mayle, and Wang in 2025 using Galois representations.",
+ "problems": [
+  {
+   "id": "2608.29938-01",
+   "label": "conj:LMW",
+   "attribution": "Lee–Mayle–Wang, 2025",
+   "statement": "Let $E/\\mathbb{Q}$ be an elliptic curve with conductor $N_E$. For coprime positive integers $n,k$ define\n$$\\pi_E^{\\mathrm{prime}}(x;n,k) := \\#\\{p \\le x \\text{ prime} : p \\nmid N_E,\\ p \\equiv k \\pmod n,\\ |E(\\mathbb{F}_p)| \\text{ is prime}\\}.$$\nConjecture (Lee–Mayle–Wang 2025, Conj. 1.6): there exists a constant $C^{\\mathrm{prime}}_{E,n,k} \\ge 0$, given explicitly in Lee–Mayle–Wang (2025), eq. (35), in terms of the image of the adelic Galois representation of $E$ (in Zywina's style), such that\n$$\\pi_E^{\\mathrm{prime}}(x;n,k) \\sim C^{\\mathrm{prime}}_{E,n,k}\\,\\frac{x}{\\log^2 x} \\quad (x\\to\\infty).$$\n(If $C^{\\mathrm{prime}}_{E,n,k}=0$, read this as $\\pi_E^{\\mathrm{prime}}(x;n,k)=o(x/\\log^2 x)$, or as the count being bounded, depending on the convention of the source.) Ambiguity: the exact definition of the constant (eq. (35) of the cited paper) is not reproduced in this text. For context, its average over the family $Y^2=X^3+aX+b$ is\n$$C_{n,k}^{\\mathrm{prime}}=\\frac{1}{\\varphi(n)}\\prod_{q\\mid (n,k-1)}\\Bigl(1-\\tfrac{1}{(q-1)^2(q+1)}\\Bigr)\\prod_{q\\mid n,\\,q\\nmid k-1}\\Bigl(1-\\tfrac{1}{(q-1)^2}\\Bigr)\\prod_{q\\nmid n}\\Bigl(1-\\tfrac{q^2-q-1}{(q-1)^3(q+1)}\\Bigr).$$\nFor $n=1$ the statement is the Koblitz conjecture in Zywina's refined form.",
+   "source_tex": "\\label{conj:LMW}\nIf $E/\\mathbb{Q}$ is an elliptic curve, then there exists a constant $C_{E,n,k}^{\\Prime}\\ge 0$, defined in \\cite[(35)]{Lee_Mayle_Wang_2025}, for which\n\\eqs{\n   \\pi_E^{\\Prime}(x;n,k) \\sim C_{E,n,k}^{\\Prime} \\frac{x}{\\log^2 x} \\quad \\text{as } x \\to \\infty.\n}",
+   "self_contained": false,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Arithmetic Geometry"
+}

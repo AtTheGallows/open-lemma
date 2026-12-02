@@ -1,0 +1,39 @@
+{
+ "arxiv": "2604.10914",
+ "version": "v1",
+ "title": "Cusp Form Dimensions, Lattice Uniqueness, and LP Sharpness for Sphere Packing in Dimensions 8 and 24",
+ "authors": [
+  "Jian Zhou"
+ ],
+ "date": "2026-04-13",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "The Cohn-Elkies linear programming (LP) bound for sphere packing is known to be sharp in dimensions 8 and 24 but in no other dimension above 2. We investigate why by examining three independent necessary conditions for LP sharpness, drawn from number theory, lattice theory, and conformal field theory. The first condition, dim S_{d/2}(SL_2(Z)) <= 1, bounds the freedom in theta series and rules out all d >= 48. The second, derived from Cohn and Triantafillou's dual LP obstruction via cusp forms for the congruence subgroup Gamma_0(2), explains why LP sharpness fails in dimensions 16 and 32 despite the first condition being satisfied. The third, via the Hartman-Mazac-Rastelli correspondence between LP bounds and the modular bootstrap for Narain conformal field theories, reinterprets LP sharpness as the existence of an extremal CFT. We formulate a conjecture that these three conditions are equivalent for d congruent to 0 mod 8, and observe that the Bost-Connes quantum statistical system provides a natural algebraic framework in which all three perspectives are connected through the Hecke algebra.",
+ "problems": [
+  {
+   "id": "2604.10914-01",
+   "label": "conj:primal",
+   "attribution": null,
+   "statement": "**Cohn–Elkies LP bound.** For $d\\ge1$, let $f:\\mathbb{R}^d\\to\\mathbb{R}$ be a Schwartz function (or, more generally, an admissible function) with $f(0)=\\hat f(0)>0$ and Fourier transform $\\hat f(\\xi)=\\int f(x)e^{-2\\pi i\\langle x,\\xi\\rangle}dx$. Suppose also that $f(x)\\le 0$ for $|x|\\ge r$ and $\\hat f\\ge 0$ everywhere. Then every sphere packing in $\\mathbb{R}^d$ has density at most $\\mathrm{vol}(B^d_{r/2})$. The *LP bound* $\\Delta_{LP}(d)$ is the infimum of $\\mathrm{vol}(B^d_{r/2})$ over all such pairs $(f,r)$. The bound is called *sharp in dimension $d$* if $\\Delta_{LP}(d)$ equals the optimal sphere packing density $\\Delta(d)$ in $\\mathbb{R}^d$. This is known to hold for $d=1,2,8,24$.\n\n**Modular forms.** Let $S_k(\\mathrm{SL}_2(\\mathbb{Z}))$ be the space of holomorphic cusp forms of weight $k$ for the full modular group. For even $k\\ge 4$, $\\dim S_k=\\lfloor k/12\\rfloor-1$ if $k\\equiv 2\\pmod{12}$, and $\\lfloor k/12\\rfloor$ otherwise.\n\n**Conjecture (Zhou, 2026).** Let $d\\equiv 0\\pmod 8$. If the Cohn–Elkies LP bound is sharp in dimension $d$, then $\\dim S_{d/2}(\\mathrm{SL}_2(\\mathbb{Z}))\\le 1$.\n\n**Equivalent form.** $\\dim S_{d/2}\\le 1$ for $d\\equiv0 \\pmod 8$ holds exactly when $d\\in\\{8,16,24,32,40\\}$ (at $d=48$ we have $\\dim S_{24}=2$, and the dimension is non-decreasing from there on, staying $\\ge 2$ for every larger $d\\equiv 0\\pmod 8$). The conjecture is therefore equivalent to: for every $d\\equiv 0\\pmod 8$ with $d\\ge 48$, $\\Delta_{LP}(d)>\\Delta(d)$.\n\n**Ambiguity.** The paper does not say whether \"sharp\" means equality with the true optimal density $\\Delta(d)$, which is unknown for $d\\ge48$, or equality with the density of some known packing. The surrounding text uses both readings interchangeably.",
+   "source_tex": "\\label{conj:primal}\nIf the Cohn--Elkies LP bound is sharp in dimension~$d$ (with $d \\equiv 0 \\pmod{8}$), then $\\dim S_{d/2}(\\SL_2(\\Z)) \\leq 1$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2604.10914-02",
+   "label": "conj:main",
+   "attribution": "Three-Way Equivalence",
+   "statement": "Let $d\\equiv 0\\pmod 8$, $d\\ge 8$. The Cohn–Elkies linear programming bound in $\\mathbb{R}^d$ is $\\inf_f \\frac{f(0)}{\\hat f(0)}\\cdot\\mathrm{vol}(B^d_{1/2})$ over admissible (e.g. Schwartz) radial $f:\\mathbb{R}^d\\to\\mathbb{R}$, $f\\not\\equiv0$, with $f(x)\\le 0$ for $|x|\\ge 1$ and $\\hat f\\ge 0$; it is called *sharp* in dimension $d$ if it equals the maximal sphere packing density $\\Delta_d$. Conjecture: the following are equivalent.\n(a) The Cohn–Elkies LP bound is sharp in dimension $d$.\n(b) Both (b1) $\\dim S_{d/2}(\\mathrm{SL}_2(\\mathbb{Z}))\\le 1$ (space of weight-$d/2$ cusp forms of level 1), and (b2) there is an even unimodular lattice $\\Lambda\\subset\\mathbb{R}^d$ that is either the unique even unimodular lattice of rank $d$, or the unique rootless (no vectors of norm 2) even unimodular lattice of rank $d$.\n(c) There exists an extremal Narain CFT with $U(1)^{d/2}\\times U(1)^{d/2}$ symmetry and $c=\\bar c=d/2$ saturating the Hartman–Mazáč–Rastelli modular bootstrap bound.\nRemarks/ambiguities: (c) is not given a precise mathematical definition in the source; by the HMR theorem (LP bound = bootstrap bound, Narain lattice ↔ packing lattice), (c) is essentially a reformulation of (a) for lattice packings. Since $\\dim S_{d/2}$ is $0,0,1,1,1,2,\\dots$ for $d=8,16,24,32,40,48,\\dots$ and rootless even unimodular lattices are non-unique for $d=32,40$, condition (b) holds exactly for $d\\in\\{8,24\\}$. Hence the substantive content is: the Cohn–Elkies LP bound is not sharp for any $d\\equiv0\\pmod 8$ with $d\\ge 16$, $d\\ne 24$.",
+   "source_tex": "\\label{conj:main}\nFor $d \\equiv 0 \\pmod{8}$, $d \\geq 8$, the following are equivalent:\n\\begin{enumerate}[(a)]\n\\item The Cohn--Elkies LP bound is sharp in dimension~$d$.\n\\item The following two sub-conditions both hold:\n  \\begin{enumerate}[(b1)]\n  \\item $\\dim S_{d/2}(\\SL_2(\\Z)) \\leq 1$;\n  \\item there exists an even unimodular lattice $\\Lambda$ in $\\R^d$ that is \\emph{distinguished} in the following sense: either $\\Lambda$ is the \\emph{unique} even unimodular lattice of rank~$d$ (as for $d = 8$), or $\\Lambda$ is the \\emph{unique rootless} (no vectors of squared norm~2) even unimodular lattice of rank~$d$ (as for $d = 24$).\n  \\end{enumerate}\n\\item There exists an extremal Narain CFT with $U(1)^{d/2} \\times U(1)^{d/2}$ symmetry and central charge $c = \\bar{c} = d/2$ that saturates the modular bootstrap bound of Hartman--Maz\\'a\\v{c}--Rastelli~\\cite{HartmanMazacRastelli2019}.\n\\end{enumerate}",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Other Combinatorics"
+}

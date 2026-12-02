@@ -1,0 +1,29 @@
+{
+ "arxiv": "2609.27253",
+ "version": "v2",
+ "title": "Bounded joins of biclosed sets",
+ "authors": [
+  "Yibo Gao",
+  "Yulin Peng",
+  "Hanlin Xu"
+ ],
+ "date": "2026-09-23",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "Dyer conjectured that the join of two biclosed sets of positive roots can be described by increasing Bruhat paths whose reflection labels belong to their union. We give a type-uniform proof of this conjecture for all finite Coxeter groups. More generally, for a $2$-coclosed set $C$ of positive roots contained in an inversion set, we show that its $2$-closure is an inversion set $I(w)$ and that the elements reachable from the identity using reflections labeled by roots in $C$ form exactly the set $[e,w]_B w^{-1}$. The proof combines Dyer's closure criteria with a root-selection argument.",
+ "problems": [
+  {
+   "id": "2609.27253-01",
+   "label": "conj:dyer",
+   "attribution": "Dyer",
+   "statement": "Let $(W,S)$ be a Coxeter system (possibly infinite) with its standard real root system $\\Phi$ and positive roots $\\Phi^+$. For $\\alpha\\in\\Phi^+$ let $t_\\alpha$ be the corresponding reflection, $\\ell$ the Coxeter length, and $I(w)=\\{\\alpha\\in\\Phi^+: \\ell(w t_\\alpha)<\\ell(w)\\}$ the (right) inversion set of $w$ (with the paper's convention $I(u\\vee_R v)=\\mathrm{cl}_2(I(u)\\cup I(v))$ for the right weak order).\n\nA subset $A\\subseteq\\Phi^+$ is *2-closed* if for all $\\beta,\\gamma\\in A$, every positive root in $\\mathbb R_{\\ge0}\\beta+\\mathbb R_{\\ge0}\\gamma$ lies in $A$; $\\mathrm{cl}_2(A)$ is the smallest 2-closed set containing $A$. $A$ is *2-coclosed* if $\\Phi^+\\setminus A$ is 2-closed, and *2-biclosed* if it is both. Let $\\mathscr B(\\Phi^+)$ be the poset of all 2-biclosed subsets of $\\Phi^+$ ordered by inclusion (the extended weak order).\n\nFor $C\\subseteq\\Phi^+$, let $\\mathcal R(C)\\subseteq W$ be the set of endpoints of finite paths $e=u_0\\to u_1\\to\\cdots\\to u_k$ with $u_{i}=u_{i-1}t_{\\alpha_i}$, $\\alpha_i\\in C$ and $\\ell(u_i)>\\ell(u_{i-1})$. The *Bruhat preclosure* of $C$ is $\\overline C=\\{\\alpha\\in\\Phi^+: t_\\alpha\\in\\mathcal R(C)\\}$.\n\n**Conjecture (Dyer, 2019, §2.8).** For all $E,F\\in\\mathscr B(\\Phi^+)$, the set $\\overline{E\\cup F}$ is the join (least upper bound) of $E$ and $F$ in $\\mathscr B(\\Phi^+)$. (Implicitly this asserts that the join exists and is $2$-biclosed; existence of joins is itself part of Dyer's separate conjecture that $\\mathscr B(\\Phi^+)$ is a complete lattice with join $\\mathrm{cl}_2$ of the union, known in affine types and for the rank-3 universal Coxeter group.)\n\nStatus in the source: proved whenever $E\\cup F\\subseteq I(x)$ for some $x\\in W$ (in particular for all finite $W$). The remaining open case is when $E\\cup F$ is not contained in any finite inversion set, which forces $W$ infinite and $E$ or $F$ infinite.",
+   "source_tex": "{dyerWeakOrderCoxeter2019}}]\\label{conj:dyer}\nFor $E,F\\in\\BC(\\pp)$, the set $\\overline{E\\cup F}$ is the join of $E$ and $F$ in $\\BC(\\pp)$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Coxeter & Lie Combinatorics"
+}

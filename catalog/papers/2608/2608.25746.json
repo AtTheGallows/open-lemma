@@ -1,0 +1,28 @@
+{
+ "arxiv": "2608.25746",
+ "version": "v2",
+ "title": "Exact Clique Counts in Graphs with a Forbidden Tree",
+ "authors": [
+  "XiaoJun Zhao",
+  "YueJian Peng"
+ ],
+ "date": "2026-08-26",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "For a fixed tree $T$ on $t$ vertices, let $\\ex(n,K_r,T)$ denote the maximum number of $r$-cliques in an $n$-vertex $T$-free graph. Write $n=α(t-1)+β$ with $0\\leβ<t-1$. A conjecture proposed in extremal-graph form by Alon and Shikhelman~\\cite{alon2016}, later stated explicitly as an exact clique-counting formula by Gerbner and Palmer~\\cite{GP2026}, asserts that \\[ \\ex(n,K_r,T)=α\\binom{t-1}{r}+\\binomβr, \\] with the extremal construction given by the vertex disjoint union of $α$ copies of $K_{t-1}$ and a graph with $β$ vertices. This paper proves this conjecture for every $n$ and for every tree $T$ whenever $C\\log t\\le r\\le t-1$ and $t$ is sufficiently large, where $C$ is an absolute constant. This lowers the previously known general threshold $r\\ge\\lceil(2t-1)/3\\rceil$, which is linear in $t$ to logarithmic order. The paper also proves the conjecture for every $3\\le r\\le t-1$ when at least $\\lceil(t-3)/2\\rceil$ leaves of $T$ have a common neighbor, and this extends the known results for stars and double stars.",
+ "problems": [
+  {
+   "id": "2608.25746-01",
+   "label": "C1",
+   "attribution": "Alon–Shikhelman; see also Gerbner–Palmer",
+   "statement": "All graphs are finite, simple and undirected. For a fixed graph $F$ and integers $n\\ge 0$, $r\\ge 3$, let $\\mathrm{ex}(n,K_r,F)$ be the maximum number of (not necessarily induced) copies of $K_r$, i.e. the number of $r$-element vertex subsets spanning a complete graph, over all $n$-vertex graphs $G$ that contain no subgraph isomorphic to $F$ (subgraph, not necessarily induced).\n\nFor integers $M\\ge r\\ge 3$ and $n\\ge 0$, write $n=\\alpha M+\\beta$ with $\\alpha\\ge 0$ and $0\\le\\beta<M$, and set\n$$F_{M,r}(n)=\\alpha\\binom{M}{r}+\\binom{\\beta}{r},$$\nwith the convention $\\binom{x}{j}=0$ if $j<0$ or $j>x$. This is the number of $K_r$'s in $\\alpha K_M\\,\\dot\\cup\\,K_\\beta$, which contains no tree on $M+1$ vertices.\n\nConjecture (Alon–Shikhelman; stated exactly as Gerbner–Palmer, Conjecture 6.5). Let $T$ be any tree on $t$ vertices and let $3\\le r\\le t-2$, so $t\\ge 5$. Then for every $n\\ge 0$,\n$$\\mathrm{ex}(n,K_r,T)=F_{t-1,r}(n).$$\n\nKnown cases: paths (Luo; Chakraborti–Chen), stars (Chase; Chao–Dong), double stars (Gerbner), $r=t-2$ and $r=t-3\\ge 5$ for every tree (Zhou–Yuan), $r=t-d$ with $t\\ge d^2-d+3$ (Zhao–Peng, earlier version), and, in this paper, $C\\log t\\le r\\le t-1$ for sufficiently large $t$, together with trees in which at least $\\lceil (t-3)/2\\rceil$ leaves share a common neighbour. The case of small $r$ (for example $r=3$) with general $T$ remains open.",
+   "source_tex": "\\label{C1}\nLet $T$ be a tree on $t$ vertices and let $3\\le r\\le t-2$. Then, for every $n\\ge0$,\n\\[\n\\ex(n,K_r,T)=F_{t-1,r}(n).\n\\]",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Extremal Graph Theory"
+}

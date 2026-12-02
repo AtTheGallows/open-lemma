@@ -1,0 +1,41 @@
+{
+ "arxiv": "2611.13676",
+ "version": "v1",
+ "title": "An automated approach to structure theorems for minimally repetitive rich words",
+ "authors": [
+  "Lubomíra Dvořáková",
+  "Lucas Mol",
+  "Edita Pelantová"
+ ],
+ "date": "2026-11-10",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "Recent work on repetitions in rich words has led to the intensive study of the family of infinite rich words $\\{{\\mathbf u}_d:d\\geq 2\\}$, where ${\\mathbf u}_d$ is the fixed point of the morphism $\\varphi_d:Σ_d^*\\rightarrow Σ_d^*$ defined by $\\varphi_d(i)=\\tt{0}(i+1)$ for $i\\in\\{\\tt{0},\\ldots,d-2\\}$ and $\\varphi_d(d-1)=\\tt{0}(d-1)(d-1)$. For $d=2$ and $d=3$, it is known that the repetition threshold for infinite $d$-ary rich words is equal to the asymptotic critical exponent $E^*({\\mathbf u}_{2d-1})$. Moreover, the structure of ${\\mathbf u}_{2d-1}$ underlies the structure of all ``minimally repetitive'' $d$-ary rich words: there is a real number $t_d>E^*({\\mathbf u}_{2d-1})$ such that every infinite $t_d$-power-free $d$-ary rich word contains the language of $π({\\mathbf u}_{2d-1})$ for one of finitely many morphisms $π:Σ_{2d-1}^*\\rightarrow Σ_d^*$. We conjecture that a similar situation holds for all $d\\geq 2$, and prove this for the first unknown case $d=4$. To do this, we develop a new approach for proving such structure theorems. Two key new concepts are ``compatibility'' of return words to palindromes in recurrent rich words, and ``$t$-persistent repetitions''. They facilitate the automation of several aspects of the proofs which were previously done laboriously by hand. We first demonstrate our approach by giving a much shorter proof of the known structure theorem for infinite $\\tfrac{16}{7}$-power-free ternary rich words. Then we prove a new structure theorem: every infinite $2.12$-power-free quaternary rich word contains the language of one of seven distinct words of the form $π({\\mathbf u}_7)$, up to permutation of the letters. We prove that all seven words are rich and have critical exponent $E^*({\\mathbf u}_7)$, so the repetition threshold for quaternary rich words is $E^*({\\mathbf u}_7)\\doteq 2.1197196907$.",
+ "problems": [
+  {
+   "id": "2611.13676-01",
+   "label": "con:opet",
+   "attribution": null,
+   "statement": "Let $\\Sigma_d=\\{0,1,\\dots,d-1\\}$. A finite word $w$ is \\emph{rich} if it contains exactly $|w|+1$ distinct palindromic factors (counting the empty word); an infinite word is rich if all its finite factors are rich. For a finite nonempty word $w$ with smallest period $p$, its exponent is $|w|/p$; an infinite word $\\mathbf{u}$ contains an $e$-power if it has a factor of exponent $e$. The \\emph{critical exponent} is $E(\\mathbf{u})=\\sup\\{e\\in\\mathbb{Q}: \\mathbf{u}$ contains a factor of exponent $e\\}$, and the \\emph{asymptotic critical exponent} is $E^*(\\mathbf{u})=\\lim_{n\\to\\infty}\\sup\\{|w|/p : w$ a factor of $\\mathbf{u}$ with a period $p\\ge n\\}$. Let $\\mathcal{C}_d$ be the class of infinite rich words over the $d$-letter alphabet $\\Sigma_d$, and $\\mathrm{RT}(\\mathcal{C}_d)=\\inf\\{E(\\mathbf{u}):\\mathbf{u}\\in\\mathcal{C}_d\\}$ (the repetition threshold for $d$-ary rich words). For $d\\ge2$ let $\\varphi_d:\\Sigma_d^*\\to\\Sigma_d^*$ be given by $\\varphi_d(i)=0\\,(i+1)$ for $0\\le i\\le d-2$ and $\\varphi_d(d-1)=0\\,(d-1)(d-1)$, and let $\\mathbf{u}_d=\\lim_n\\varphi_d^n(0)$ be its fixed point. It is known that $E^*(\\mathbf{u}_d)=1+\\frac{1}{3-\\Lambda_d}$, where $\\Lambda_d$ is the spectral radius of the incidence matrix of $\\varphi_d$.\n\n\\textbf{Conjecture.} For every integer $d\\ge 2$, $\\mathrm{RT}(\\mathcal{C}_d)=E^*(\\mathbf{u}_{2d-1})$.\n\n(Known for $d=2$: value $\\approx2.70710678$; $d=3$: $\\approx2.25876324$; the paper proves $d=4$: $\\approx2.1197196907$. Open for all $d\\ge5$. Small ambiguity: \"$d$-ary\" is read as words over a $d$-letter alphabet; it does not matter since words using fewer letters have larger thresholds in the known cases.)",
+   "source_tex": "\\label{con:opet}\n    For every integer $d\\geq 2$, we have $\\RT(\\mathcal{C}_{d}) = E^*(\\uu_{2d-1})$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2611.13676-02",
+   "label": "con:structure",
+   "attribution": null,
+   "statement": "Notation. For $d\\ge 2$ let $\\Sigma_d=\\{0,1,\\dots,d-1\\}$. Let $\\varphi_d:\\Sigma_d^*\\to\\Sigma_d^*$ be the morphism $\\varphi_d(i)=0(i+1)$ for $0\\le i\\le d-2$ and $\\varphi_d(d-1)=0(d-1)(d-1)$, and let $\\mathbf u_d=\\varphi_d^\\omega(0)$ be its fixed point. A finite or infinite word is *rich* if every finite factor $w$ contains exactly $|w|+1$ distinct palindromic factors (counting the empty word), i.e. the maximum possible. For a finite nonempty word $w$ with smallest period $p$, its exponent is $|w|/p$. The critical exponent $\\mathrm{ce}(\\mathbf x)$ of an infinite word is the supremum of exponents of its factors; the asymptotic critical exponent is $E^*(\\mathbf x)=\\lim_{n\\to\\infty}\\sup\\{|w|/p : w \\text{ a factor of } \\mathbf x \\text{ with period } p\\ge n\\}$ (standard definition; with value $+\\infty$ allowed). For real $t>1$, $\\mathbf z$ is *$t$-power-free* if it has no factor of exponent $\\ge t$ (standard convention; the paper's exact convention for $\\ge$ vs $>$ is not reproduced in the excerpt, but it is immaterial for the existence statement since $t_d$ is existentially quantified). A *projection* $\\pi:\\Sigma_{2d-1}^*\\to\\Sigma_d^*$ means a (non-erasing) morphism; the excerpt does not define the term precisely (in the paper's examples these are morphisms whose images share a common prefix, such as $\\pi_1,\\pi_2,\\pi$ for $d=2,3$). *$G$-rich* is in the sense of Pelantová–Starosta (2013): for a finite group $G$ of morphisms and antimorphisms of $\\Sigma_d^*$, containing at least one antimorphism, $\\mathbf x$ is $G$-rich if it is closed under $G$ and every factor $w$ contains $|w|+1$ distinct $G$-palindromic factors (factors fixed by some antimorphism in $G$), counted up to the action of $G$, which is the maximum possible.\n\nConjecture. For every integer $d\\ge2$ there exist a real $t_d>E^*(\\mathbf u_{2d-1})$ and a finite set $\\mathcal P_d$ of projections $\\Sigma_{2d-1}^*\\to\\Sigma_d^*$ such that:\n(i) every infinite $t_d$-power-free rich word $\\mathbf z$ over $d$ letters contains every factor of $\\pi(\\mathbf u_{2d-1})$ for some $\\pi\\in\\mathcal P_d$ (in the theorems for $d=3,4$ this holds up to a permutation of the letters; one can make the set $\\mathcal P_d$ closed under letter permutations);\n(ii) for every $\\pi\\in\\mathcal P_d$, $\\pi(\\mathbf u_{2d-1})$ is rich, has critical exponent exactly $E^*(\\mathbf u_{2d-1})$, and is $G$-rich for some group $G$ generated by two involutive antimorphisms.\nStatus: known for $d=2,3$; the paper proves it for $d=4$ (with $t_4=53/25$ and 7 projections up to permutation). It is open for every $d\\ge5$. As a consequence, the repetition threshold of $d$-ary rich words would equal $E^*(\\mathbf u_{2d-1})$.",
+   "source_tex": "\\label{con:structure}\n    For every integer $d\\geq 2$, there is some real number $t_d>E^*(\\uu_{2d-1})$ and some finite set $\\mathcal{P}_d$ of projections from $\\Sigma_{2d-1}^*$ to $\\Sigma_d^*$ such that if $\\zz$ is an infinite $t_d$-power-free rich word over $d$ letters, then\n\n    $\\zz$ contains every factor of $\\pi(\\uu_{2d-1})$ for some $\\pi\\in\\mathcal{P}_d$.  Moreover, for each projection $\\pi\\in\\mathcal{P}_d$, the word $\\pi(\\uu_{2d-1})$ is rich and has critical exponent $E^*(\\uu_{2d-1})$, and is $G$-rich for some group $G$ generated by two involutive antimorphisms.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Permutations & Patterns"
+}

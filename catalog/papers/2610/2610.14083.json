@@ -1,0 +1,40 @@
+{
+ "arxiv": "2610.14083",
+ "version": "v1",
+ "title": "Analytic Criteria for Detecting Bernstein-Sato Roots",
+ "authors": [
+  "Yifan Chen",
+  "Huaiqing Zuo"
+ ],
+ "date": "2026-10-08",
+ "category": "math.AG",
+ "area": "Algebraic Geometry",
+ "abstract": "We study roots of Bernstein-Sato polynomials of ideals. Our first main result gives a general partial differential equation criterion for detecting roots of the Bernstein-Sato polynomial of an ideal. For homogeneous case, we recast this criterion as an analytic condition, connecting the algebraic problem of locating roots with analytic properties of the defining data. As an application, we give a series of roots for the general determinantal ideal prove the strong monodromy conjecture for them. Keywords. Bernstein-Sato polynomial, determinantal variety, monodromy conjecture.",
+ "problems": [
+  {
+   "id": "2610.14083-01",
+   "label": "mc",
+   "attribution": "Monodromy Conjecture",
+   "statement": "Let $X$ be a smooth complex algebraic variety and $f\\in\\Gamma(X,\\mathcal O_X)$ a nonconstant regular function. For $x\\in f^{-1}(0)$ let $F_x$ be the local Milnor fiber of $f$ at $x$. Let $E(f)\\subset\\mathbb C^*$ be the set of eigenvalues of the monodromy acting on $H^i(F_x,\\mathbb C)$, over all $i$ and all $x\\in f^{-1}(0)$. Let $\\mu:Y\\to X$ be a log resolution of $f$ (or of the ideal $(f)$), with irreducible components $E_i$, $i\\in S$, of $\\operatorname{div}(f\\circ\\mu)$ or $K_{Y/X}$, where $\\operatorname{div}(f\\circ\\mu)=\\sum N_iE_i$ and $K_{Y/X}=\\sum(\\nu_i-1)E_i$. The motivic zeta function is\n$$Z^{\\mathrm{mot}}_f(s)=\\sum_{J\\subseteq S}[\\mathring E_J]\\prod_{i\\in J}\\frac{\\mathbb L-1}{\\mathbb L^{N_is+\\nu_i}-1},\\qquad \\mathring E_J=\\bigcap_{i\\in J}E_i\\setminus\\bigcup_{j\\notin J}E_j,$$\nwhich is independent of the resolution (Denef–Loeser). **Conjecture (monodromy conjecture):** if $s_0$ is a pole of $Z^{\\mathrm{mot}}_f(s)$, then $e^{2\\pi\\sqrt{-1}s_0}\\in E(f)$. (By Kashiwara–Malgrange, this is equivalent to: $e^{2\\pi i s_0}=e^{2\\pi i r}$ for some root $r$ of the Bernstein–Sato polynomial $b_f(s)$.) Ambiguity: the source does not define precisely what a \"pole\" of a motivic zeta function is. Candidate poles are the values $-\\nu_i/N_i$, and a pole is usually defined in the sense of Rodrigues–Veys (or Denef–Loeser), i.e. in a suitable localization of the Grothendieck ring; this convention is not fixed in the text.",
+   "source_tex": "\\label{mc}\n\tLet $X$ be a smooth complex algebraic variety and let $f\\in\\Gamma(X,\\mathcal O_X)$ be a nonconstant regular function. If $s_0$ is a pole of $Z_{f}^{\\mathrm{mot}}(s)$, then $e^{s_0\\cdot 2\\pi \\sqrt{-1}} \\in E(f)$.",
+   "self_contained": false,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2610.14083-02",
+   "label": "smc",
+   "attribution": "Strong Monodromy Conjecture",
+   "statement": "Let $X$ be a smooth complex algebraic variety and $f\\in\\Gamma(X,\\mathcal O_X)$ a nonconstant regular function. Let $\\mu:Y\\to X$ be a log resolution of $f$ (equivalently of the ideal $(f)$), with $E_i$ ($i\\in S$) the irreducible components of $\\operatorname{div}(\\mu^*f)$ and of $K_{Y/X}$, $\\operatorname{div}(\\mu^*f)=\\sum N_iE_i$, $K_{Y/X}=\\sum(\\nu_i-1)E_i$. The motivic zeta function is\n$$Z^{\\mathrm{mot}}_f(s)=\\sum_{J\\subseteq S}[\\mathring E_J]\\prod_{i\\in J}\\frac{\\mathbb L-1}{\\mathbb L^{N_is+\\nu_i}-1},\\qquad \\mathring E_J=\\bigcap_{i\\in J}E_i\\setminus\\bigcup_{j\\notin J}E_j,$$\nan element of a localization of the Grothendieck ring of varieties (independent of the resolution). Let $b_f(s)$ be the Bernstein–Sato polynomial of $f$: the monic polynomial of least degree such that $b_f(s)f^s=P(s)\\cdot f^{s+1}$ for some $P(s)\\in\\mathcal D_X[s]$ (globally on $X$, i.e. the lcm of local ones). Conjecture (Strong Monodromy Conjecture): if $s_0$ is a pole of $Z^{\\mathrm{mot}}_f(s)$, then $b_f(s_0)=0$.\nRemark: the notion of \"pole\" of the motivic zeta function requires a convention (e.g. poles in the sense of Rodrigues–Veys, or $s_0=-\\nu_i/N_i$ candidates that do not cancel); the source does not specify it. Common weaker variants use the topological zeta function $Z^{\\mathrm{top}}_f(s)=\\sum_J\\chi(\\mathring E_J)\\prod_{i\\in J}(N_is+\\nu_i)^{-1}$ or Igusa's $p$-adic zeta function. The paper also mentions an ideal version replacing $f$ by an ideal $\\mathfrak a$ and $b_f$ by the Budur–Mustaţă–Saito polynomial $b_{\\mathfrak a}$.",
+   "source_tex": "\\label{smc}\n\tLet $X$ be a smooth complex algebraic variety and let $f\\in\\Gamma(X,\\mathcal O_X)$ be a nonconstant regular function. If $s_0$ is a pole of $Z_{f}^{\\mathrm{mot}}(s)$, then $s_{0}$ is a root of $b_{f}(s)$.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Derived & Homological"
+}

@@ -1,0 +1,29 @@
+{
+ "arxiv": "2607.09624",
+ "version": "v1",
+ "title": "The maximum number of odd cycles in planar graphs forbidding shorter odd cycles",
+ "authors": [
+  "Yichen Wang",
+  "Ervin Győri",
+  "Zhen He"
+ ],
+ "date": "2026-07-10",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "Given a graph $H$ and a family of graphs $\\mathcal{F}$, the generalized planar Turán number $\\mathrm{ex}_\\mathcal{P}(n, H, \\mathcal{F})$ is the maximum number of copies of $H$ in an $n$-vertex planar graph that contains no graph $F \\in \\mathcal{F}$ as a subgraph. When only induced copies of $H$ are counted, we denote the corresponding generalized planar Turán number by $\\mathrm{ex}_\\mathcal{P}(n, H^{\\mathrm{ind}}, \\mathcal{F})$. Győri and Karim determined $\\mathrm{ex}_\\mathcal{P}(n, C_{5}, \\{C_3\\})$. In this paper, we determine the exact value of $\\mathrm{ex}_\\mathcal{P}(n, C_{2k+1}, \\{C_3,C_5,\\ldots,C_{2k-1}\\})$ for every $k \\ge 3$. Since all shorter odd cycles are forbidden, every $C_{2k+1}$ is induced. This problem is closely related to the inducibility of odd cycles in planar graphs. Ghosh, Győri, Janzer, Paulos, Salia and Zamora~(and independently Savery) determined the exact value of $\\mathrm{ex}_\\mathcal{P}(n, C_5^{\\mathrm{ind}}, \\emptyset)$. Moreover, they established a conjecture for all odd cycles $C_{2k+1}$ with $k \\ge 3$. Our result confirms their conjecture under the additional assumption that all shorter odd cycles are forbidden.",
+ "problems": [
+  {
+   "id": "2607.09624-01",
+   "label": "conj: induced odd cycle",
+   "attribution": null,
+   "statement": "All graphs are finite and simple. For a graph $G$ and $k\\ge 3$, let $\\mathscr H(G,C_{2k+1})$ be the number of vertex subsets $S\\subseteq V(G)$ such that $G[S]\\cong C_{2k+1}$ (induced copies). Let $f_I(n,C_{2k+1})=\\max\\{\\mathscr H(G,C_{2k+1}) : G \\text{ planar}, |V(G)|=n\\}$.\n\nConstruction: take the cycle $v_1v_2\\cdots v_{2k+1}$ and the $k$ pairwise non-adjacent vertices $v_1,v_3,\\dots,v_{2k-1}$. Replace each $v_{2i-1}$ ($i=1,\\dots,k$) by an independent set $A_i$ of size $a_i\\ge 1$, with every vertex of $A_i$ adjacent to both cycle-neighbours of $v_{2i-1}$. The other $k+1$ vertices $v_2,v_4,\\dots,v_{2k},v_{2k+1}$ are kept. Here $\\sum_i a_i=n-k-1$ and the $a_i$ are as equal as possible. The resulting graph is planar. Its induced $C_{2k+1}$'s are exactly the choices of one vertex from each $A_i$, so it has $\\prod_{i=1}^k a_i$ of them.\n\nConjecture (Ghosh–Győri–Janzer–Paulos–Salia–Zamora; Savery; restated by Wang–Győri–He): for every $k\\ge 3$ (and every $n\\ge 2k+1$), $f_I(n,C_{2k+1})=h_k(n)$, where $h_k(n)$ is the value attained by this balanced blow-up, i.e. $h_k(n)=\\max\\{\\prod_{i=1}^k a_i : a_i\\in\\mathbb Z_{\\ge1},\\ \\sum a_i=n-k-1\\}$.\n\nAmbiguity: the excerpt does not define $h_k(n)$ explicitly. I reconstructed it from the phrase \"attained by evenly blowing up $k$ pairwise non-adjacent vertices of $C_{2k+1}$\". The source does not say whether the claim is meant for all $n$ or only for sufficiently large $n$. The source paper proves the statement only under the extra hypothesis that $G$ has no $C_3,C_5,\\dots,C_{2k-1}$.",
+   "source_tex": "\\label{conj: induced odd cycle}\n    For $k \\ge 3$, the maximum number of induced copies of $C_{2k+1}$ in a planar graph on $n$ vertices is $h_k(n)$.\n    This value can be attained by evenly blowing up $k$ pairwise non-adjacent vertices in a $C_{2k+1}$.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Extremal Graph Theory"
+}

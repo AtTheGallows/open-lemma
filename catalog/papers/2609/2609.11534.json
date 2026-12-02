@@ -1,0 +1,41 @@
+{
+ "arxiv": "2609.11534",
+ "version": "v1",
+ "title": "Kriesell's conjecture for infinite graphs",
+ "authors": [
+  "Leandro Aurichi",
+  "Paulo Magalhães Júnior",
+  "Rodrigo Santos Monteiro"
+ ],
+ "date": "2026-09-10",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "Let $G$ be a graph and $S\\subseteq V(G)$ be a subset of vertices. An $S$-Steiner tree $T$ of $G$ is a tree of $G$ which contains $S$ in its vertex set $V(T)$. Kriesell conjectured that for every $2k$-edge-connected subset $S\\subseteq V(G)$ in a finite connected graph $G$, there exist $k$ pairwise edge-disjoint $S$-Steiner trees. This conjecture is false for infinite graphs. We present a version of Kriesell's conjecture with topological $S$-Steiner trees for countable finitely edge-separable graphs and a version with $F$-limits of trees for rayless graphs. We show that if Kriesell's conjecture holds for finite graphs, then it holds for every connected, rayless and finitely edge-separable graph. We also show that every $2k$-edge-connected rayless and finitely edge-separable graph contains $k$ pairwise edge-disjoint spanning trees.",
+ "problems": [
+  {
+   "id": "2609.11534-01",
+   "label": "kriesell",
+   "attribution": null,
+   "statement": "Let $G$ be a finite connected graph (in Kriesell's original setting multiple edges are allowed; loops are irrelevant). For $S \\subseteq V(G)$, $S$ is called $2k$-edge-connected in $G$ if for any two distinct vertices $s,t \\in S$ there are $2k$ pairwise edge-disjoint $s$–$t$ paths in $G$. Equivalently, every edge cut $\\delta(X)$ with $X \\subseteq V(G)$, $X\\cap S \\neq \\emptyset$, $S \\not\\subseteq X$, has at least $2k$ edges. An $S$-Steiner tree is a subtree $T$ of $G$ with $S \\subseteq V(T)$. It may use vertices outside $S$.\n\nConjecture (Kriesell, 2003): for every integer $k \\ge 1$, every finite connected graph $G$ and every $2k$-edge-connected set $S \\subseteq V(G)$, $G$ contains $k$ pairwise edge-disjoint $S$-Steiner trees.\n\n(For $S = V(G)$ this is the Nash-Williams–Tutte corollary, which says a $2k$-edge-connected graph has $k$ edge-disjoint spanning trees. Known partial results: the conjecture holds when every vertex of $V(G)\\setminus S$ has even degree (Kriesell). The conclusion holds when $S$ is $(5k+4)$-edge-connected, by Lau, West–Wu and DeVos–McDonald–Pivotto. Frank–Király–Kriesell handled the case $3k$ with $V\\setminus S$ independent.)",
+   "source_tex": "\\label{kriesell}\n\t\tLet $G$ be a connected finite graph and let $S \\subseteq V(G)$ be a $2k$-edge-connected subset. Then $G$ contains $k$ pairwise edge-disjoint $S$-Steiner trees.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2609.11534-02",
+   "label": "conj",
+   "attribution": null,
+   "statement": "Let $k\\ge 1$ be an integer. Let $G$ be a connected, locally finite, infinite graph (parallel edges are presumably allowed, as in Kriesell's original setting; the excerpt does not say explicitly). A set $S\\subseteq V(G)$ is \\emph{$2k$-edge-connected} (in $G$) if for any two vertices $u,v\\in S$ there are $2k$ pairwise edge-disjoint $u$–$v$ paths in $G$. Equivalently, every edge cut of $G$ with vertices of $S$ on both sides has at least $2k$ edges. Let $|G|=\\textsc{Etop}(G)$ be the usual topological space of $G$: the 1-complex of $G$ with its ends added, i.e. the Freudenthal compactification when $G$ is locally finite. A \\emph{topological tree} is a path-connected subspace $T\\subseteq |G|$ that contains no topological circle, i.e. no subspace homeomorphic to $\\mathbb S^1$. It is a \\emph{topological $S$-Steiner tree} if $S\\subseteq V(T)$. Two such trees are \\emph{edge-disjoint} if no edge of $G$ lies in both (we read this as: no edge interior point lies in both).\n\nConjecture: under these hypotheses, $|G|$ contains $k$ pairwise edge-disjoint topological $S$-Steiner trees.\n\nNote: the same paper proves that this conjecture is equivalent to Kriesell's finite conjecture (2003). That conjecture says that if $G$ is a connected finite graph and $S\\subseteq V(G)$ is $2k$-edge-connected, then $G$ contains $k$ pairwise edge-disjoint trees, each containing $S$.",
+   "source_tex": "\\label{conj}\n\tLet $G$ be a connected, locally finite infinite graph and $S\\subseteq V(G)$ be a $2k$-edge-connected subset. Then $G$ with $\\textsc{Etop}(G)$ contains $k$ pairwise edge-disjoint topological $S$-Steiner trees.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Structural Graph Theory"
+}

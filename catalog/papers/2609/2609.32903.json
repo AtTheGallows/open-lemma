@@ -1,0 +1,51 @@
+{
+ "arxiv": "2609.32903",
+ "version": "v1",
+ "title": "On the Minimum Possible Maximum Degree of Induced Subgraphs of Product Graphs",
+ "authors": [
+  "Elizaveta Popova"
+ ],
+ "date": "2026-09-26",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "The following is a natural and fundamental question for a graph $G$: if an induced subgraph $H$ of $G$ has $x$ more vertices than a maximum independent set, what can be said about the maximum degree of $H$ as a function of $x$? The case $x=1$ is already of considerable interest. For example, in his celebrated proof of the sensitivity conjecture, Hao Huang showed that every induced subgraph of the hypercube $Q_n$ on more than $2^{n-1}$ vertices has maximum degree at least $\\sqrt{n}$. Chung, Fúredi, Graham, and Seymour proved that this bound is tight. In this paper, we study this question when $G$ is either the $n$-fold Hamming product or the $n$-fold tensor product of a triangle. For both graphs, we determine the exact minimum possible average degree of an induced subgraph of a prescribed size. We also prove that the tensor product exhibits several Huang-like phenomena. For the Hamming product, we show that, for several size densities and large $n$, the minimum possible maximum degree is asymptotically equal to the minimum possible average degree. Finally, we extend several of the results from the triangle to an arbitrary complete graph $K_k$.",
+ "problems": [
+  {
+   "id": "2609.32903-01",
+   "label": null,
+   "attribution": null,
+   "statement": "Let $K_3^{\\Box n}$ be the $n$-fold Cartesian (Hamming) product of the triangle: vertex set $\\{0,1,2\\}^n$, with $x\\sim y$ iff $x,y$ differ in exactly one coordinate (the Hamming graph $H(n,3)$, which is $2n$-regular). For $F\\subseteq\\{0,1,2\\}^n$, write $K_3^{\\Box n}[F]$ for the induced subgraph, $\\Delta(\\cdot)$ for its maximum degree and $\\bar d(\\cdot)$ for its average degree. For $\\alpha\\in[0,1]$ and $m=m_n(\\alpha)\\approx\\alpha 3^n$, define\n$$\\Delta_\\Box(n,m)=\\min_{|F|=m}\\Delta(K_3^{\\Box n}[F]),\\qquad a_\\Box(n,m)=\\min_{|F|=m}\\bar d(K_3^{\\Box n}[F]),$$\nand the normalized asymptotic quantities\n$$\\bar\\Delta_\\Box(\\alpha)=\\lim_{n\\to\\infty}\\frac{\\Delta_\\Box(n,\\lceil\\alpha3^n\\rceil)}{2n},\\qquad \\bar a_\\Box(\\alpha)=\\lim_{n\\to\\infty}\\frac{a_\\Box(n,\\lceil\\alpha3^n\\rceil)}{2n}$$\n(with lim sup/lim inf if the limits do not exist). The paper determines $\\bar a_\\Box(\\alpha)$ exactly for all $\\alpha$ and proves equality with the max-degree analogue for several specific densities (e.g. $\\alpha=1/2$).\n\nConjecture: $\\bar\\Delta_\\Box(\\alpha)=\\bar a_\\Box(\\alpha)$ for every $\\alpha\\in[0,1]$.\n\nAmbiguity: the excerpt does not give the precise definitions of $\\bar\\Delta_\\Box$, $\\bar\\Delta^*_\\Box$ and $\\bar a_\\Box$. The paper also uses a variant $\\bar\\Delta^*_\\Box$ (probably allowing $|F|\\ge(1-o(1))\\alpha3^n$, or a limsup/liminf variant) and the sentence motivating the conjecture refers to $\\bar\\Delta^*_\\Box=\\bar a_\\Box$, while the displayed conjecture uses $\\bar\\Delta_\\Box$. The exact normalization (division by $2n$) and the convention for $m$ (exact size $\\lceil\\alpha3^n\\rceil$ vs. at least $\\alpha3^n$) are reconstructed and should be checked against the paper.",
+   "source_tex": "$\\bar \\Delta_{\\Box}(\\alpha) = \\bar a_{\\Box}(\\alpha)$ for all values $\\alpha \\in [0,1]$.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2609.32903-02",
+   "label": null,
+   "attribution": null,
+   "statement": "Let $K_3^{\\Box n}$ be the $n$-fold Hamming (Cartesian) product of the triangle: vertex set $\\mathbb{Z}_3^n$, with $x\\sim y$ iff $x,y$ differ in exactly one coordinate (so it is $2n$-regular and its independence number is $3^{n-1}$). Let $K_3^{\\otimes n}$ be the $n$-fold tensor product: $x\\sim y$ iff $x_i\\neq y_i$ for every $i$. For a graph $G$ and an integer $m$, let $\\Delta_G(m)=\\min\\{\\Delta(G[S]) : S\\subseteq V(G),\\ |S|=m\\}$ (minimum possible maximum degree of an induced subgraph on $m$ vertices) and $a_G(m)$ the analogous minimum possible average degree.\n\nSpeculative conjecture (stated by the author as a possibility, in the Open Questions section): For $G_n=K_3^{\\Box n}$ (and, apparently, also for $K_3^{\\otimes n}$), the function $m\\mapsto\\Delta_{G_n}(m)$ has a \"jump\" at $m=2\\cdot 3^{n-1}$ whose size is unbounded as $n\\to\\infty$; in the Hamming-product case the jump is moreover $o(n)$. Presumably: $J_n:=\\Delta_{G_n}(2\\cdot3^{n-1}+1)-\\Delta_{G_n}(2\\cdot3^{n-1})\\to\\infty$ and, for $G_n=K_3^{\\Box n}$, $J_n=o(n)$. (Note: $\\Delta_{K_3^{\\Box n}}(2\\cdot 3^{n-1})=n$, attained by the complement of a maximum independent set; so the conjecture says $\\Delta(2\\cdot3^{n-1}+1)=n+\\omega(1)$ but $n+o(n)$.)\n\nAmbiguities: (i) the paper does not define \"jump\" precisely in the visible text (difference of consecutive values vs. discontinuity of the normalized limit function $\\bar\\Delta(\\alpha)$ at $\\alpha=2/3$; an $o(n)$ jump would be invisible in the normalized limit); (ii) it is unclear whether the \"unbounded\" part is asserted for both products or only the Hamming one; the following sentence says the authors cannot rule out that there are no jumps at all.",
+   "source_tex": "There is a jump at $m=2\\cdot3^{n-1}$ that is unbounded as a function of $n$, although it is $o(n)$ in the Hamming-product case.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2609.32903-03",
+   "label": null,
+   "attribution": null,
+   "statement": "Let $K_3^{\\otimes n}$ be the $n$-fold tensor (categorical/direct) product of the triangle: vertex set $\\mathbb{Z}_3^n$, with $x\\sim y$ iff $x_i\\neq y_i$ for every coordinate $i=1,\\dots,n$. It is a simple $2^n$-regular graph on $3^n$ vertices, with independence number $3^{n-1}$. For a graph $G$ and an integer $1\\le m\\le |V(G)|$, define\n$$\\Delta_G(m)=\\min\\{\\Delta(G[S]) : S\\subseteq V(G),\\ |S|=m\\},\\qquad a_G(m)=\\min\\Big\\{\\tfrac{2|E(G[S])|}{|S|} : S\\subseteq V(G),\\ |S|=m\\Big\\},$$\ni.e. the minimum possible maximum degree and the minimum possible average degree of an $m$-vertex induced subgraph. (We take $a_G$ to be the minimum average degree; the paper says it determines $a_{K_3^{\\otimes n}}(m)$ exactly, but that formula is not reproduced in the excerpt.) Always $\\Delta_G(m)\\ge a_G(m)$. Call a pair $(n,m)$ *perfect* if $\\Delta_{K_3^{\\otimes n}}(m)=a_{K_3^{\\otimes n}}(m)$. That forces an $m$-set whose induced subgraph is regular and has the minimum average degree.\n\nConjecture: the set $\\{\\alpha\\in[1/3,1] : \\exists\\, n,m\\in\\mathbb{Z}_{>0}\\text{ with } m=\\alpha 3^n \\text{ and } (n,m)\\text{ perfect}\\}$ is finite.\n\n(Trivially $\\alpha=1/3$ (independent sets) and $\\alpha=1$ (the whole graph) are in this set. To disprove the conjecture one needs infinitely many distinct densities, which is an infinite family, not a single finite object.)",
+   "source_tex": "There are only finitely many values $\\alpha \\in [\\frac13, 1]$ such that there exists $n, m\\in \\Z_{>0}$ with $m = \\alpha \\cdot 3^{n}$ and $\\Delta_{K_3^{\\otimes n}}(m) = a_{K_3^{\\otimes n}}(m)$.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Extremal Graph Theory"
+}

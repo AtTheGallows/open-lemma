@@ -1,0 +1,29 @@
+{
+ "arxiv": "2605.26707",
+ "version": "v2",
+ "title": "Sum of the $k$ Largest Eigenvalues of Symmetric Matrices: Theory and Applications",
+ "authors": [
+  "Shaowei Sun",
+  "Yaping Min",
+  "Kinkar Chandra Das"
+ ],
+ "date": "2026-05-26",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "This paper establishes new upper bounds for the sum of the $k$ largest eigenvalues of symmetric matrices. When applied to the adjacency matrix of a graph, our results improve upon a related bound due to Mohar {\\bf [On the sum of k largest eigenvalues of graphs and symmetric matrices, J. Combin. Theory Ser. B 99 (2009) 306--313]}. Furthermore, in the case of the Laplacian matrix, we prove that the well-known Brouwer's conjecture {\\bf [Spectra of Graphs, Springer, New York, 2012]} holds for small values of $k$ for almost all graphs, thereby taking a significant step toward its complete resolution.",
+ "problems": [
+  {
+   "id": "2605.26707-01",
+   "label": "conj1",
+   "attribution": null,
+   "statement": "Let $G$ be a finite simple undirected graph (no loops, no multiple edges, not necessarily connected) with $n$ vertices and $m$ edges. Let $L(G)=D(G)-A(G)$ be its Laplacian matrix, where $D(G)$ is the diagonal degree matrix and $A(G)$ the adjacency matrix. Let $\\mu_1\\ge \\mu_2\\ge\\cdots\\ge\\mu_n=0$ be the eigenvalues of $L(G)$. Conjecture (Brouwer): for every $k\\in\\{1,2,\\dots,n-1\\}$,\n$$\\sum_{i=1}^{k}\\mu_i\\;\\le\\; m+\\binom{k+1}{2}.$$\n(The source text does not say \"simple\" explicitly, but the conjecture is standardly stated for simple graphs and the paper's setting is simple graphs; for $k=n$ the inequality also holds trivially since $\\sum_i\\mu_i=2m\\le m+\\binom{n+1}{2}$.)",
+   "source_tex": "\\label{conj1} {\\rm (Brouwer's conjecture) \\cite{E}}\n Let $G$ be a graph with order $n$ and size $m$. For each $k\\in\\{1,2,\\dots,n-1\\}$,\n  $$\\sum_{i=1}^{k}\\mu_i\\leq m+\\binom{k+1}{2}.$$",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Spectral Graph Theory"
+}

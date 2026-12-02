@@ -1,0 +1,29 @@
+{
+ "arxiv": "2610.30654",
+ "version": "v1",
+ "title": "NP-Hardness of Generalized-Turán Graph Modification Problems",
+ "authors": [
+  "Lior Gishboliner",
+  "Yevgeny Levanzov",
+  "Asaf Shapira"
+ ],
+ "date": "2026-10-22",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "For graphs $G, T$ and a graph-family $\\mathcal{H}$, let $ex(G,T,\\mathcal{H})$ denote the maximum possible number of copies of $T$ in an $\\mathcal{H}$-free subgraph of $G$. Alon and Shikhelman conjectured that for every family of graphs $\\mathcal{H}$ with $χ(H) > s$ for every $H \\in \\mathcal{H}$, it is NP-hard to compute $ex(G,K_s,\\mathcal{H})$, and even to approximate it up to additive error $n^{s-δ}$ on $n$-vertex graphs, for any fixed $δ> 0$. The case $s=2$ was established in a breakthrough result of Alon, Shapira and Sudakov. We prove the Alon-Shikhelman conjecture for finite families $\\mathcal{H}$. In particular, we obtain an elementary proof of the Alon-Shapira-Sudakov result when $\\mathcal{H}$ is finite.",
+ "problems": [
+  {
+   "id": "2610.30654-01",
+   "label": "conj:Alon-Shi",
+   "attribution": null,
+   "statement": "All graphs are finite, simple and undirected. For graphs $G, T$ and a (possibly infinite) family of graphs $\\mathcal{H}$, a subgraph $G'\\subseteq G$ is $\\mathcal{H}$-free if it contains no (not necessarily induced) subgraph isomorphic to a member of $\\mathcal{H}$. Define $\\mathrm{ex}(G,T,\\mathcal{H})$ as the maximum, over all $\\mathcal{H}$-free spanning subgraphs $G'$ of $G$, of the number of (not necessarily induced) copies of $T$ in $G'$. A graph $H$ is homomorphic to $T$ if there is a map $V(H)\\to V(T)$ sending edges to edges.\n\nConjecture (Alon–Shikhelman). Let $T$ be a fixed graph with $e(T)>0$ and let $\\mathcal{H}$ be a fixed graph family such that no $H\\in\\mathcal{H}$ is homomorphic to $T$. Then computing $\\mathrm{ex}(G,T,\\mathcal{H})$ for an input graph $G$ is NP-hard. Moreover, for every fixed $\\delta>0$ it is NP-hard to approximate $\\mathrm{ex}(G,T,\\mathcal{H})$ within an additive error of $n^{v(T)-\\delta}$, where $n=|V(G)|$.\n\nKnown cases: $T=K_2$ (Alon–Shapira–Sudakov, any family of non-bipartite graphs); $T=K_s$, $\\mathcal{H}=\\{K_r\\}$ with $s<r$ (Alon–Shikhelman); and, in this paper, $T=K_s$ with $\\mathcal{H}$ any finite family with $\\chi(H)>s$ for all $H\\in\\mathcal{H}$. The remaining open part concerns general (non-complete) $T$ and/or infinite families $\\mathcal{H}$ for $T=K_s$, $s\\ge3$. Unstated conventions (assumed): NP-hardness is under polynomial-time reductions; whether $\\mathcal{H}$ must be finite or decidable/recursive is not specified in the conjecture as quoted.",
+   "source_tex": "\\label{conj:Alon-Shi}\n\t\tLet $T$ be a graph with $e(T) > 0$ and let $\\mathcal{H}$ be a graph-family such that no $H \\in \\mathcal{H}$ is homomorphic to $T$. Then it is NP-hard to compute $\\ex(G,T,\\mathcal{H})$. Moreover, it is even NP-hard to approximate $\\ex(G,T,\\mathcal{H})$ up to an additive error of $n^{v(T)-\\delta}$\n\t\tfor input graphs $G$ on $n$ vertices, for every fixed $\\delta > 0$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Extremal Graph Theory"
+}

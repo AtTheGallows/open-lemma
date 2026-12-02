@@ -1,0 +1,39 @@
+{
+ "arxiv": "2606.24339",
+ "version": "v2",
+ "title": "Tropical Regularity",
+ "authors": [
+  "Linxuan Li"
+ ],
+ "date": "2026-06-23",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "We introduce the notion of tropical regularity as a generalization of tropical smoothness and present a geometric classification conjecture for tropical regular cycles. Roughly, the conjecture predicts that every regular tuple either forms a regular fibration or descends via a lattice projection to one of finitely many minimal-model cycles. Our main results establish this conjecture in three fundamental cases:unmixed regular tuples $(T,\\ldots,T,[F])$ with $L(T)=\\{0\\}$ and $[F]$ spanning its ambient space; regular tropicalizations of complete intersections with generic coefficients; and regular tropical $2$-cycles satisfying the Hodge index inequality and spanning their ambient space.",
+ "problems": [
+  {
+   "id": "2606.24339-01",
+   "label": "trop",
+   "attribution": "A.Esterov",
+   "statement": "Setting (definitions only partially available from the excerpt). A tropical $k$-cycle $[F]$ in $\\mathbb R^n$ is a balanced, integer-weighted rational polyhedral $k$-dimensional fan (up to refinement); $|F|$ is its support. For tropical fans/functions $T_1,\\dots,T_k$ (e.g. tropical polynomials / piecewise-linear convex functions, or fans of complementary codimension), $(T_1,\\dots,T_k,[F])$ is called a *regular tuple* when, roughly, the stable intersection $T_1\\cdots T_k\\cdot[F]$ is a point of weight (intersection number) one, generalising tropical smoothness. The paper's precise definition of 'regular tuple', 'regular $k$-cycle' (a cycle that admits some regular tuple), 'regular fibration' (Definition 'fibration') and the 'Hodge index inequality' (Definition 'Hodgeindex') is NOT included in the excerpt. A $\\mathbb Z$-linear projection $\\pi:\\mathbb R^n\\to\\mathbb R^m$ is saturated if it maps $\\mathbb Z^n$ onto $\\mathbb Z^m$; $\\pi_*$ is pushforward of cycles and $\\pi^*$ pullback of tropical functions.\n\nConjecture (A. Esterov). For each $n$ there is a finite class $\\mathcal{MD}_n$ of 'minimal model' cycles such that for every regular $k$-cycle $[F]$ in $\\mathbb R^n$ that satisfies the Hodge index inequality and has $\\mathrm{span}_{\\mathbb R}|F|=\\mathbb R^n$, and for every regular tuple $(T_1,\\dots,T_k,[F])$, at least one holds:\n(I) $(T_1,\\dots,T_k,[F])$ is a regular fibration; or\n(II) there is a saturated $\\mathbb Z$-linear surjection $\\pi:\\mathbb R^n\\to\\mathbb R^m$ with $\\pi_*[F]\\in\\mathcal{MD}_n$, and a regular tuple $(M_1,\\dots,M_k,\\pi_*[F])$ with $T_i=\\pi^*M_i$ for all $i$.\n\nAmbiguities: (a) the key notions (regular tuple, regular fibration, Hodge index inequality) are only referenced, not defined, in the excerpt; (b) the quantifier order in the source ('is one of the following: for any regular tuple ...') is ambiguous as to whether the dichotomy is per tuple or per cycle; (c) $\\mathcal{MD}_n$ is indexed by $n$ only, although $k$ and $m$ vary—presumably it is finite for each fixed $n$ (and all $k\\le n$), and 'finite' presumably means up to lattice isomorphism.",
+   "source_tex": "\\label{trop}\n     There exists a finite class $\\mathcal{MD}_n$ of {\\it minimal model} $k$-cycles, such that every regular $k$-cycle $[F]$ in $\\R^n$ satisfying the Hodge index inequality and $\\mathrm{span}_{\\R}|F|=\\R^n$, is one of the following: for any regular tuple $(T_1,\\dots,T_k,[F])$,\n\n\\begin{itemize}\n    \\item[\\textbf{I}:] either the regular tuple $(T_1,\\dots,T_k,[F])$ forms a regular fibration (cf. Definition \\ref{fibration}),\n\n    \\item[\\textbf{II}:] or there exists a saturated $\\Z$-linear projection $\\pi\\colon\\R^n\\twoheadrightarrow\\R^m$ such that $\\pi_*[F]\\in\\mathcal{MD}_n$. Moreover, there exists a regular tuple $(M_1,\\dots,M_k,\\pi_*[F])$ such that\n    $$T_i=\\pi^*M_i$$\n    for all $1\\le i\\le k$.\\\\\n\\end{itemize}",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2606.24339-02",
+   "label": "trop",
+   "attribution": "A.Esterov",
+   "statement": "Setting (definitions only partially available in the excerpt). Let $[F]$ be a balanced rational polyhedral fan (tropical $k$-cycle) in $\\mathbb R^n$ with integer weights, and let $|F|$ be its support. A *tropical regular function* is a tropical polynomial (a convex piecewise-linear function with integer slopes, i.e. the support function of a lattice polytope); this is presumably what the paper means, but the excerpt does not define it. A tuple $(T_1,\\dots,T_k,[F])$ is called *regular* if (presumably) the tropical intersection number satisfies $\\deg(T_1\\cdots T_k\\cdot[F])=1$. This generalizes tropical smoothness and mixed volume $1$, but the exact definition is not given in the excerpt. $[F]$ is a *regular $k$-cycle* if (presumably) at least one regular tuple $(T_1,\\dots,T_k,[F])$ exists. $[F]$ satisfies the *Hodge index inequality* if $\\deg(T_1T_2[F])^2\\ge \\deg(T_1T_1[F])\\deg(T_2T_2[F])$ for all regular functions $T_1,T_2$. Examples include tropicalizations of irreducible subvarieties of tori and Bergman fans of matroids.\n\nRegular fibration: a regular tuple $(T_1,\\dots,T_k,[F])$ forms a regular fibration if there is a $\\mathbb Z$-linear projection $p:\\mathbb R^n\\to\\mathbb R^m$ such that the following hold:\n(1) $p(|F|)$ is the support of a regular tropical $r$-fan $G$ in $\\mathbb R^m$ with $0<r<k$;\n(2) there is a subset $S=\\{s_1,\\dots,s_r\\}\\subseteq\\{1,\\dots,k\\}$ with $T_{s_i}=p^*M_{s_i}$ for regular functions $M_{s_i}$ on $\\mathbb R^m$ satisfying $\\deg(M_{s_1}\\cdots M_{s_r}\\cdot[G])=1$.\n\nConjecture (A. Esterov). For each $n$ (and $k$) there is a finite class $\\mathcal{MD}_n$ of \"minimal model\" $k$-cycles, possibly living in different ambient spaces, with the following property. Let $[F]$ be any regular $k$-cycle in $\\mathbb R^n$ that satisfies the Hodge index inequality and has $\\mathrm{span}_{\\mathbb R}|F|=\\mathbb R^n$. Then every regular tuple $(T_1,\\dots,T_k,[F])$ satisfies one of these:\n(I) it forms a regular fibration; or\n(II) there is a saturated surjective $\\mathbb Z$-linear projection $\\pi:\\mathbb R^n\\to\\mathbb R^m$ with $\\pi_*[F]\\in\\mathcal{MD}_n$, together with a regular tuple $(M_1,\\dots,M_k,\\pi_*[F])$ such that $T_i=\\pi^*M_i$ for all $i$.\n\nAmbiguities:\n- The exact definitions of \"tropical regular function\", \"regular tuple\" and \"regular cycle\" are not in the excerpt.\n- It is unclear whether $\\mathcal{MD}_n$ depends on $k$, and whether \"finite\" means up to $GL_n(\\mathbb Z)$-equivalence.\n- The order of quantifiers (\"is one of the following: for any regular tuple\") is awkwardly worded.",
+   "source_tex": "\\label{trop}\n     There exists a finite class $\\mathcal{MD}_n$ of {\\it minimal model} $k$-cycles, such that every regular $k$-cycle $[F]$ in $\\R^n$ satisfying the Hodge index inequality and $\\mathrm{span}_{\\R}|F|=\\R^n$, is one of the following: for any regular tuple $(T_1,\\dots,T_k,[F])$,\n\n\\begin{itemize}\n    \\item[\\textbf{I}:] either the regular tuple $(T_1,\\dots,T_k,[F])$ forms a regular fibration,\n\n    \\item[\\textbf{II}:] or there exists a saturated $\\Z$-linear projection $\\pi\\colon\\R^n\\twoheadrightarrow\\R^m$ such that $\\pi_*[F]\\in\\mathcal{MD}_n$. Moreover, there exists a regular tuple $(M_1,\\dots,M_k,\\pi_*[F])$ such that\n    $$T_i=\\pi^*M_i$$\n    for all $1\\le i\\le k$.\\\\\n\\end{itemize}",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Polytopes & Discrete Geometry"
+}

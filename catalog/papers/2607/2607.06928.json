@@ -1,0 +1,64 @@
+{
+ "arxiv": "2607.06928",
+ "version": "v1",
+ "title": "Coloring digraphs with $Δ-b$ colors",
+ "authors": [
+  "Ken-ichi Kawarabayashi",
+  "Lucas Picasarri-Arrieta"
+ ],
+ "date": "2026-07-08",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "The dichromatic number of a digraph is the minimum number of colors needed to partition its vertex set into acyclic subdigraphs. A biclique is a set of vertices inducing all possible pairs of opposite arcs. For a digraph $D$, define $Δ(D) = \\max_{v\\in V(D)} \\sqrt{d^+(v) \\cdot d^-(v)}$. We prove that, for every fixed integer $b\\in\\mathbb{N}$, every digraph $D$ with $Δ(D) = Δ$ being sufficiently large with respect to $b$ either contains a biclique whose size exceeds $Δ-2b$ or has dichromatic number at most $Δ-b$. This extends a classical result of Reed to the directed setting and supports a conjecture of the present authors. Furthermore, the theorem is tight, as for all integers $b$ and $Δ\\geq 3b$ there exists a digraph $D$ with $Δ(D)= Δ$, dichromatic number $Δ-b+1$, and whose largest biclique has size $Δ-2b+1$.",
+ "problems": [
+  {
+   "id": "2607.06928-01",
+   "label": "conj:reed",
+   "attribution": null,
+   "statement": "Let $G$ be a finite simple undirected graph, with chromatic number $\\chi(G)$, maximum degree $\\Delta(G)$ and clique number $\\omega(G)$ (the size of a largest complete subgraph). Reed's conjecture (1998): every such graph satisfies\n$$\\chi(G) \\le \\left\\lceil \\tfrac{1}{2}\\big(\\Delta(G) + 1 + \\omega(G)\\big) \\right\\rceil.$$\n(No connectivity assumption is needed, since all three parameters are determined componentwise by max/min. The paper only cites this conjecture as motivation and does not prove it.)",
+   "source_tex": "\\label{conj:reed}\n    Every graph $G$ satisfies $\\chi(G) \\leq \\lceil \\frac{1}{2}(\\Delta(G)+1 + \\omega(G))\\rceil$.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2607.06928-02",
+   "label": "conj:reed_bis",
+   "attribution": null,
+   "statement": "Let $G$ be a finite simple undirected graph with maximum degree $\\Delta=\\Delta(G)$, clique number $\\omega(G)$ and chromatic number $\\chi(G)$. Conjecture: for every integer $b\\in\\mathbb{Z}$ and every graph $G$, if $\\omega(G)\\le \\Delta(G)-2b-1$ then $\\chi(G)\\le \\Delta(G)-b$.\n\nEquivalently (as the paper notes), this is Reed's $\\omega,\\Delta,\\chi$ conjecture: every graph $G$ satisfies $\\chi(G)\\le\\left\\lceil \\tfrac12\\bigl(\\Delta(G)+1+\\omega(G)\\bigr)\\right\\rceil$. There is no lower bound on $\\Delta$; it must hold for all graphs. For $b\\le 0$ the statement follows from the greedy bound $\\chi\\le\\Delta+1$ together with Brooks' theorem; the real content is for $b\\ge 1$.",
+   "source_tex": "\\label{conj:reed_bis}\n    For every $b\\in \\mathbb{Z}$ and every graph $G$, if $\\omega(G) \\leq \\Delta-2b-1$ then $\\chi(G) \\leq \\Delta-b$.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2607.06928-03",
+   "label": "conj:kpa",
+   "attribution": null,
+   "statement": "Let $D$ be a finite digraph: loopless, no parallel arcs in the same direction, but digons are allowed (both $uv$ and $vu$ may be arcs). For $v\\in V(D)$, $d^+(v)$ and $d^-(v)$ are its out- and in-degree. Define\n- $\\tilde\\Delta(D)=\\max_{v\\in V(D)}\\sqrt{d^+(v)\\,d^-(v)}$, which need not be an integer;\n- a biclique is a set $S\\subseteq V(D)$ such that $uv\\in A(D)$ for all distinct $u,v\\in S$, and the biclique number $\\overleftrightarrow{\\omega}(D)$ is the size of a largest biclique (so it is $1$ for any nonempty oriented graph);\n- the dichromatic number $\\vec\\chi(D)$ is the least $k$ such that $V(D)$ can be partitioned into $V_1,\\dots,V_k$ with every $D[V_i]$ acyclic, i.e. containing no directed cycle; digons count as directed cycles of length 2.\n\nConjecture (Kawarabayashi–Picasarri-Arrieta, SODA 2025): every digraph $D$ satisfies\n$$\\vec\\chi(D)\\le \\Big\\lceil \\tfrac12\\big(\\tilde\\Delta(D)+1+\\overleftrightarrow{\\omega}(D)\\big)\\Big\\rceil.$$\nWhen $D$ is symmetric, this is exactly Reed's conjecture $\\chi(G)\\le\\lceil(\\Delta(G)+1+\\omega(G))/2\\rceil$ for the underlying graph $G$, so the conjecture implies Reed's conjecture. It also implies a conjecture of Harutyunyan and Mohar on oriented graphs.",
+   "source_tex": "\\label{conj:kpa}\n    Every digraph $D$ satisfies $\\dic(D) \\leq \\lceil \\tfrac{1}{2}(\\deltil(D) + 1 + \\bic(D))\\rceil$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2607.06928-04",
+   "label": null,
+   "attribution": null,
+   "statement": "An oriented graph is a digraph with no loops, no parallel arcs and no digons (for each pair of distinct vertices $u,v$, at most one of the arcs $uv$, $vu$ is present). The dichromatic number $\\vec\\chi(D)$ of a digraph $D$ is the minimum $k$ such that $V(D)$ can be partitioned into $k$ sets, each inducing an acyclic subdigraph (no directed cycle). Let $\\Delta(D)$ be the maximum degree of the underlying simple undirected graph of $D$, i.e. $\\max_v (d^+(v)+d^-(v))$.\n\nConjecture (Erdős–Neumann-Lara, 1979): there is an absolute constant $C>0$ such that every oriented graph $D$ with $\\Delta = \\Delta(D) \\ge 2$ satisfies $\\vec\\chi(D) \\le C\\,\\Delta/\\log \\Delta$.\n\n(Related variant of McDiarmid–Mohar: the same bound with $\\Delta$ replaced by $\\tilde\\Delta(D)=\\max_v \\sqrt{d^+(v)d^-(v)}$.)",
+   "source_tex": "Every oriented graph $D$ satisfies $\\dic(D) = O(\\Delta/ \\log \\Delta)$, where $\\Delta$ is the maximum degree of the underlying graph of $D$.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Graph Colouring"
+}

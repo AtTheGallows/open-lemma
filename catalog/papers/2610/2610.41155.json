@@ -1,0 +1,54 @@
+{
+ "arxiv": "2610.41155",
+ "version": "v1",
+ "title": "Changing parameters in Hall-Littlewood functions",
+ "authors": [
+  "Aritra Bhattacharya",
+  "Ziyi Dai",
+  "Qilin Hou",
+  "Edward Tong"
+ ],
+ "date": "2026-10-30",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "We study the transition coefficients $b_{λ,μ}(q,t)$ of the Hall--Littlewood $P$-functions $P_λ(t)$ expanded in the basis $P_μ(q)$. We find a tableaux formula when $λ$ is a hook shape which generalizes term-by-term Lascoux-Schutzenberger's charge formula as well as Macdonald's monomial expansion formula for Hall-Littlewood functions. We conjecture that $b_{λ,μ}(t+1,t)\\in\\mathbb{Z}_{\\ge0}[t]$ and prove it when $λ$ is a hook shape, when $λ$ has two-columns and some more simple cases. We prove that $b_{λ,μ}(t+n,n)\\in\\mathbb{Z}_{\\ge0}[t]$ for every $n\\in\\mathbb{Z}_{\\ge0}$, extending work of Alexandersson, and we record a stability property and some reduction principles.",
+ "problems": [
+  {
+   "id": "2610.41155-01",
+   "label": "conj:B",
+   "attribution": null,
+   "statement": "Let $\\Lambda$ be the ring of symmetric functions over $\\mathbb{Q}(q,t)$. For a partition $\\lambda$ and a parameter $t$, let $P_\\lambda(x;t)$ be the Hall–Littlewood $P$-function (Macdonald, Symmetric Functions and Hall Polynomials, Ch. III): in $n \\ge \\ell(\\lambda)$ variables,\n$$P_\\lambda(x_1,\\dots,x_n;t)=\\frac{1}{v_\\lambda(t)}\\sum_{w\\in S_n} w\\Big(x^\\lambda\\prod_{i<j}\\frac{x_i-t x_j}{x_i-x_j}\\Big),$$\nwith $v_\\lambda(t)=\\prod_{i\\ge0}\\prod_{j=1}^{m_i}\\frac{1-t^j}{1-t}$, where $m_i$ is the multiplicity of $i$ in $\\lambda$ (padding with zeros up to length $n$). This gives $P_\\lambda(t)=s_\\lambda$ at $t=0$ and $P_\\lambda(t)=m_\\lambda$ at $t=1$. For each $n$, $\\{P_\\mu(q)\\}_{\\mu\\vdash n}$ is a basis of the degree-$n$ symmetric functions over $\\mathbb{Q}(q)$. Define the transition coefficients $b_{\\lambda,\\mu}(q,t)$ by\n$$P_\\lambda(x;t)=\\sum_{\\mu\\vdash|\\lambda|} b_{\\lambda,\\mu}(q,t)\\,P_\\mu(x;q).$$\nThe matrix is unitriangular with respect to dominance order: $b_{\\lambda,\\lambda}=1$, and $b_{\\lambda,\\mu}=0$ unless $\\mu\\le\\lambda$. The paper shows that $b_{\\lambda,\\mu}(q,t)\\in\\mathbb{Z}[q,t]$ (it gives an explicit tableau formula when $\\lambda$ is a hook).\n\nConjecture: for all partitions $\\lambda,\\mu$, substituting $q=t+1$ gives $b_{\\lambda,\\mu}(t+1,t)\\in\\mathbb{Z}_{\\ge0}[t]$, i.e. a polynomial in $t$ with nonnegative integer coefficients.\n\n(At $t=0$ this reduces to the monomial positivity of Schur functions, since $P_\\mu(1)=m_\\mu$. The paper proves the conjecture when $\\lambda$ is a hook, when $\\lambda_1\\le2$, and in a few other cases. It also proves $b_{\\lambda,\\mu}(t+n,n)\\in\\mathbb{Z}_{\\ge0}[t]$ for every $n\\in\\mathbb{Z}_{\\ge0}$, and reports a SageMath verification for $|\\lambda|\\le 26$.)",
+   "source_tex": "\\label{conj:B}\n\t\tFor $\\lambda,\\mu \\in \\Par$, $b_{\\lambda,\\mu}(t+1,t) \\in \\ZZ_{\\geq 0}[t]$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2610.41155-02",
+   "label": "conj:ownconj",
+   "attribution": null,
+   "statement": "Let $\\Lambda$ be the ring of symmetric functions over $\\mathbb{Q}(q,t)$. For a partition $\\lambda$, let $P_\\lambda(x;q,t)$ be the Macdonald $P$-function (Macdonald, *Symmetric Functions and Hall Polynomials*, Ch. VI): it is the unique symmetric function of the form $m_\\lambda+\\sum_{\\mu<\\lambda}c_{\\lambda\\mu}m_\\mu$ (dominance order) that is orthogonal for the $q,t$-Hall scalar product $\\langle p_\\lambda,p_\\mu\\rangle_{q,t}=\\delta_{\\lambda\\mu}z_\\lambda\\prod_i\\frac{1-q^{\\lambda_i}}{1-t^{\\lambda_i}}$. The integral form is $J_\\lambda(x;q,t)=c_\\lambda(q,t)P_\\lambda(x;q,t)$ with $c_\\lambda(q,t)=\\prod_{s\\in\\lambda}(1-q^{a(s)}t^{\\ell(s)+1})$, where $a(s)$ and $\\ell(s)$ are the arm and leg lengths of the cell $s$. Let $P_\\mu(t)=P_\\mu(x;0,t)$ denote the Hall–Littlewood $P$-function. These form a $\\mathbb{Z}[t]$-basis of $\\Lambda_{\\mathbb{Z}[t]}$.\n\n**Conjecture** (Bhattacharya, thesis, Conj. 5). For every partition $\\lambda$ and every integer $k\\ge 1$, if we specialize $q=t^k$ and write\n$$\\frac{J_\\lambda(x;t^k,t)}{(1-t)^{|\\lambda|}}=\\sum_{\\mu\\vdash|\\lambda|}a_{\\lambda\\mu}^{(k)}(t)\\,P_\\mu(x;t),$$\nthen every coefficient $a^{(k)}_{\\lambda\\mu}(t)$ lies in $\\mathbb{Z}_{\\ge0}[t]$, i.e. it is a polynomial in $t$ with nonnegative integer coefficients.\n\nRemarks: for $k=1$, $J_\\lambda(t,t)/(1-t)^{|\\lambda|}=\\prod_{s\\in\\lambda}[h(s)]_t\\, s_\\lambda$, and this is positive by the positivity of the Kostka–Foulkes polynomials. So the content of the conjecture is in $k\\ge2$. The authors report verification in SageMath for $|\\lambda|\\le14$ and $1\\le k\\le10$.",
+   "source_tex": "\\label{conj:ownconj}{\\textup{\\cite[Conjecture 5]{Bhattacharya_Thesis}}}\n\t\tThe normalized integral form Macdonald polynomials expand positively in the Hall--Littlewood $P$ basis: for $k \\in \\ZZ_{\\geq 1}$, $$\\dfrac{{J_{\\lambda}(t^k,t)}}{(1-t)^{|\\lambda|}} \\in \\mathbb{Z}_{\\geq 0}[t]\\{ P_\\mu(t) : \\mu \\in \\Par \\}.$$",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2610.41155-03",
+   "label": "conj:B-body",
+   "attribution": null,
+   "statement": "Let $\\Par$ be the set of integer partitions, and $\\Lambda$ the ring of symmetric functions over $\\mathbb{Q}(q,t)$ with Hall scalar product $\\langle s_\\lambda,s_\\mu\\rangle=\\delta_{\\lambda\\mu}$. For a parameter $u$, let $P_\\lambda(x;u)$ be the Hall–Littlewood $P$-function and $K_{\\lambda\\mu}(u)$ the Kostka–Foulkes polynomials, so that $s_\\lambda=\\sum_{\\mu} K_{\\lambda\\mu}(u)P_\\mu(x;u)$ (sum over $\\mu\\le\\lambda$ in dominance order, $K_{\\lambda\\lambda}=1$). Let $Q'_\\mu(x;u)=\\sum_\\lambda K_{\\lambda\\mu}(u)s_\\lambda$ be the modified Hall–Littlewood functions; $(P_\\lambda(u))$ and $(Q'_\\lambda(u))$ are dual bases for the Hall scalar product. Define $b_{\\lambda,\\mu}(q,t)\\in\\mathbb{Z}[q,t]$ by\n$$P_\\lambda(x;t)=\\sum_\\mu b_{\\lambda,\\mu}(q,t)P_\\mu(x;q),$$\nequivalently $b_{\\lambda,\\mu}(q,t)=\\langle P_\\lambda(t),Q'_\\mu(q)\\rangle$, equivalently the matrix identity $b(q,t)=K(t)^{-1}K(q)$ (matrices indexed by partitions of $n$). It is unitriangular in dominance order.\n\nConjecture: for all $\\lambda,\\mu\\in\\Par$ (with $|\\lambda|=|\\mu|$), the polynomial $b_{\\lambda,\\mu}(t+1,t)\\in\\mathbb{Z}[t]$ has all coefficients nonnegative, i.e. $b_{\\lambda,\\mu}(t+1,t)\\in\\mathbb{Z}_{\\ge0}[t]$.\n\n(Known from the paper: verified by computer for $|\\lambda|\\le 26$; proved for $\\lambda$ a hook, for $\\lambda_1\\le 2$, for $\\mu=(n,k,1)$ with $n\\ge k+1\\ge 3$, and a few other cases; also $b_{\\lambda,\\mu}(t+n,n)\\in\\mathbb{Z}_{\\ge0}[t]$ for every integer $n\\ge0$ is proved.)",
+   "source_tex": "\\label{conj:B-body}\n\t\tFor $\\lambda,\\mu \\in \\Par$,\t$b_{\\lambda,\\mu}(t+1,t) \\in \\mathbb{Z}_{\\geq 0}[t]$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Symmetric Functions"
+}

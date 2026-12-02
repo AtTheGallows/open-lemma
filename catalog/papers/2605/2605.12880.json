@@ -1,0 +1,28 @@
+{
+ "arxiv": "2605.12880",
+ "version": "v4",
+ "title": "Temperley-Lieb Immanants of Ribbon Decomposition Matrices",
+ "authors": [
+  "Son Nguyen",
+  "Pavlo Pylyavskyy"
+ ],
+ "date": "2026-05-13",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "Ribbon decomposition matrices give determinantal formulas for skew Schur functions that include as special cases the classical Jacobi-Trudi, Giambelli, and Lascoux-Pragacz formulas. We prove that certain elements of Lusztig's dual canonical basis, called Temperley-Lieb immanants, are Schur-positive when evaluated on ribbon decomposition matrices. We conjecture that this positivity holds for all elements of the dual canonical basis. This is known in the special case of Jacobi-Trudi matrices by a result of Haiman.",
+ "problems": [
+  {
+   "id": "2605.12880-01",
+   "label": "conj:KL",
+   "attribution": null,
+   "statement": "**Inmanantes de Kazhdan–Lusztig.** Para $w\\in S_n$, el inmanante de Kazhdan–Lusztig (Rhoades–Skandera) es el polinomio en las entradas de una matriz $n\\times n$ $x=(x_{ij})$\n$$\\operatorname{Imm}_w(x)=\\sum_{v\\ge w}(-1)^{\\ell(v)-\\ell(w)}P_{w_0v,\\,w_0w}(1)\\;x_{1,v(1)}\\cdots x_{n,v(n)},$$\ndonde $\\le$ es el orden de Bruhat, $P_{u,v}$ son los polinomios de Kazhdan–Lusztig y $w_0$ es la permutación más larga. Estos inmanantes son (en esencia) los elementos de la base canónica dual de Lusztig en el anillo de coordenadas de $\\mathrm{Mat}_n$ que tienen grado 1 en cada fila y en cada columna. Por ejemplo, $\\operatorname{Imm}_{e}=\\det$.\n\n**Matrices de descomposición en cintas** (Definición def:ribbon-mat del artículo; ese texto **no** se reproduce en el extracto, así que lo que sigue es una reconstrucción basada en Hamel–Goulden y Lascoux–Pragacz). Sea $R$ una cinta infinita, es decir, un camino reticular conexo e infinito en ambos sentidos con exactamente una celda en cada diagonal de contenido $c\\in\\mathbb Z$. $R$ fija, para cada contenido $c$, si la celda siguiente está a la derecha o arriba. Un diagrama sesgado $\\lambda/\\mu$ es *compatible* con $R$ si admite una descomposición en cintas disjuntas $\\theta_1,\\dots,\\theta_n$, cada una de ellas una traslación diagonal de un segmento de $R$ (descomposición \"outside\" en el sentido de Hamel–Goulden, con todos los ribbons recortados de la misma $R$). La matriz es $A_{\\lambda/\\mu,R}=(s_{\\theta_i\\#\\theta_j})_{i,j=1}^n$, donde $\\theta_i\\#\\theta_j$ es el segmento de $R$ que va desde el contenido inicial de $\\theta_j$ hasta el contenido final de $\\theta_i$. Las convenciones son $s_{\\varnothing}=1$ si el segmento tiene longitud \"cero\" y $0$ si la longitud es negativa. Cumple $\\det A_{\\lambda/\\mu,R}=s_{\\lambda/\\mu}$. Casos particulares: Jacobi–Trudi (filas), Jacobi–Trudi dual (columnas), Giambelli (ganchos) y Lascoux–Pragacz.\n\n**Conjetura.** Para toda cinta infinita $R$, todo diagrama sesgado $\\lambda/\\mu$ compatible con $R$ (con su descomposición en $n$ cintas) y todo $w\\in S_n$, la función simétrica $\\operatorname{Imm}_w(A_{\\lambda/\\mu,R})$ es Schur-positiva, es decir, una combinación con coeficientes enteros $\\ge0$ de funciones de Schur $s_\\nu$.\n\nNotas: el artículo demuestra el caso en que $w$ corresponde a un inmanante de Temperley–Lieb ($w$ que evita 321). El caso Jacobi–Trudi se sigue de Haiman y Rhoades–Skandera. Ambigüedad: sin la Definición def:ribbon-mat no se puede precisar al cien por cien la noción de compatibilidad ni el orden de filas y columnas.",
+   "source_tex": "\\label{conj:KL}\n        Given an infinite ribbon $R$, a skew shape $\\lambda/\\mu$ compatible with $R$. All Kazhdan--Lusztig immannants of the ribbon decomposition matrix $A_{\\lambda/\\mu,R}$ are Schur positive.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Symmetric Functions"
+}

@@ -1,0 +1,40 @@
+{
+ "arxiv": "2611.17236",
+ "version": "v1",
+ "title": "On the maximum of Poissonian log-correlated fields",
+ "authors": [
+  "Nicholas A. Cook",
+  "Haotian Gu"
+ ],
+ "date": "2026-11-12",
+ "category": "math.PR",
+ "area": "Probability & Statistics",
+ "abstract": "We consider stationary log-correlated random fields of the form \\[ X_n(t):= \\sum_{j\\le n} f(e^{τ_j} t+ v_{j})\\,,\\quad t\\in \\mathbb{R} \\] for a centered 1-periodic analytic function $f:\\mathbb{R}\\to\\mathbb{R}$, where $(τ_j)_{j\\ge1}$ are the arrival times of a rate-1 Poisson process on $\\mathbb{R}_+$ and $(v_j)_{j\\ge1}$ are iid uniform random variables in $[0,1)$. We show that with high probability, \\[ \\max_{t\\in[-1,1]}X_n(t) = c_1 n + c_2 τ_n- (c_3+o(1))\\log n \\] where $c_1,c_2,c_3$ are positive constants depending on $f$. In particular, the random frequency $τ_n$ produces a central limit fluctuation of order $\\sqrt{n}$, together with a logarithmic correction different from the ubiquitous Bramson correction for models with strong comparisons to Gaussian fields, such as homogeneous branching random walks and log-characteristic polynomials of C$β$E matrices. Our proof makes a connection with branching random walks in random time-environment, where coarse-scale fluctuations of the arrival times $τ_j$ play the role of a quenched random environment, and fine-scale fluctuations are leveraged to establish a branching decorrelation structure. We conjecture analogous asymptotics for the characteristic polynomials of random permutation matrices, and expect the same mechanism to arise in other Poissonian fields such as characteristic polynomials of sparse random matrices.",
+ "problems": [
+  {
+   "id": "2611.17236-01",
+   "label": "conj:freq",
+   "attribution": null,
+   "statement": "Let $f:\\mathbb{R}\\to\\mathbb{R}$ be a 1-periodic, real-analytic function with $\\int_0^1 f=0$ (centered), satisfying whatever nondegeneracy assumptions are imposed in the paper's main theorem. Let $(\\tau_j)_{j\\ge1}$ be the arrival times of a rate-1 Poisson process on $\\mathbb{R}_+$ and let $(v_j)_{j\\ge1}$ be i.i.d. Uniform$[0,1)$ variables, independent of the $\\tau_j$. For $N\\ge 1$ define the field\n$$\\mathcal{Y}_N(t)=\\sum_{j\\ge1:\\ e^{\\tau_j}\\le N} f(e^{\\tau_j}t+v_j),\\qquad t\\in\\mathbb{R},$$\nand the random number of terms $Z_N=\\#\\{j: e^{\\tau_j}\\le N\\}$, which is Poisson$(\\log N)$.\nConjecture: with probability tending to $1$ as $N\\to\\infty$,\n$$\\max_{t\\in[-1,1]} \\mathcal{Y}_N(t)= c_1 Z_N + c_2\\log N-(c_3+o(1))\\log\\log N,$$\nwhere $o(1)$ is a term that tends to $0$ in probability, and $c_1,c_2,c_3>0$ are the constants (depending only on $f$) of the paper's main theorem. That theorem says that w.h.p. $\\max_{t\\in[-1,1]}X_n(t)=c_1 n+c_2\\tau_n-(c_3+o(1))\\log n$, where $X_n(t)=\\sum_{j\\le n} f(e^{\\tau_j}t+v_j)$.\nAmbiguity: the source writes $\\max_t \\log \\mathcal{Y}_N(t)$. Since $\\mathcal{Y}_N$ is already the log-type field and can be negative, this is almost certainly a typo for $\\max_t \\mathcal{Y}_N(t)$, and that is the reading used here. The precise definitions of $c_1,c_2,c_3$ (via a rate function and a function $\\gamma$) and the exact hypotheses on $f$ are in the paper and are not reproduced in the excerpt.",
+   "source_tex": "\\label{conj:freq}\n    We have\n    \\begin{equation}    \\label{freq.conj}\n        \\max_{t\\in[-1,1]} \\log\\cY_N(t) = c_1 Z_N  + c_2\\log N - (c_3+\\oop(1))\\log\\log N\n    \\end{equation}\n    where $c_1,c_2,c_3>0$ are as in \\Cref{thm:main}.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2611.17236-02",
+   "label": "conj:perm",
+   "attribution": "Maximum for the permutation model",
+   "statement": "Let $\\pi$ be a uniformly random permutation of $\\{1,\\dots,N\\}$ with permutation matrix $P_\\pi$, and write $e(u)=e^{2\\pi i u}$. Let $C_\\ell(\\pi)$ be the number of cycles of length $\\ell$ in $\\pi$, and let $C(\\pi)=\\sum_{\\ell=1}^N C_\\ell(\\pi)$ be the total number of cycles. Define the characteristic polynomial on the unit circle as $Q_N(t)=\\det(I-e(t)P_\\pi)=\\prod_{\\ell=1}^N (1-e(\\ell t))^{C_\\ell(\\pi)}$, so that $\\log|Q_N(t)|=\\sum_{\\ell} C_\\ell(\\pi)\\log|1-e(\\ell t)|$. (The exact definition in eq. (def:QN) is not reproduced in the excerpt. It may instead use $e(-t)$ or $\\det(zI-P_\\pi)$, but every such variant gives the same modulus up to $t\\mapsto -t$, so the maximum is unaffected.)\n\nTake $f(u)=\\log|1-e(u)|$ and $\\lambda(x)=x\\log 2-\\tfrac12\\log\\pi+\\log\\Gamma(\\tfrac{1+x}{2})-\\log\\Gamma(1+\\tfrac x2)$, which is the log-Laplace transform $\\log\\int_0^1 e^{x f(u)}du$. Let $\\theta_*$ be the parameter defined in the paper, eqs. (def:speed) and (def:phi*); these are not reproduced here, but the stated numerical values are $c_1=\\lambda(\\theta_*)/\\theta_*\\approx0.567$ and $c_2=1/\\theta_*\\approx0.085$. Set $c_4=(\\theta_*\\sqrt{\\lambda''(\\theta_*)})^{-1}\\approx1.478$ and $c_3=(\\tfrac12+2\\gamma(c_4))/\\theta_*>\\tfrac{3}{2\\theta_*}$, where $\\gamma(\\cdot)$ is a function from the paper's main theorem whose value is not explicitly known.\n\n**Conjecture.** As $N\\to\\infty$,\n$$\\max_{t\\in\\mathbb R/\\mathbb Z}\\log|Q_N(t)| = c_1 C(\\pi)+c_2\\log N-(c_3+o_{\\mathbb P}(1))\\log\\log N.$$\n\nRemarks. The statement is asymptotic in probability. The constant $c_3$ depends on an unknown function $\\gamma$. A recent preprint (Lu 2026) claims the result up to an $O_{\\mathbb P}(\\log\\log N)$ error, without the sharp constant.",
+   "source_tex": "\\label{conj:perm}\n    For $Q_N$ as in \\eqref{def:QN},\n    \\begin{equation}    \\label{QN.conj}\n        \\max_{t\\in\\R/\\Z} \\log|Q_N(t)| = c_1C(\\pi) + c_2\\log N - (c_3+\\oop(1))\\log\\log N\n    \\end{equation}\n    where $c_1,c_2,c_3>0$ are as in \\Cref{thm:main} for the case that $f(u)=\\log|1-e(u)|$.\n    For this choice of $f$ we have $\\lambda(x)=x\\log 2-\\frac12\\log\\pi+\\log\\Gamma((1+x)/2)-\\log\\Gamma(1+\\frac x2)$, which, together with \\eqref{def:speed} and \\eqref{def:phi*} give the numerical values\n    $c_1=\\lambda(\\theta_*)/\\theta_*\\approx 0.567, c_2=1/\\theta_*\\approx 0.085,$ and $c_3=(\\frac12+2\\gamma(c_4))/\\theta_*>\\frac{3}{2\\theta_*}$ for $c_4\n    =(\\theta_*\\sqrt{\\lambda''(\\theta_*)})^{-1}\n    \\approx 1.478$ (recall that the function $\\gamma$ is unknown).",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Probability"
+}

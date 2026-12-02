@@ -1,0 +1,29 @@
+{
+ "arxiv": "2611.03956",
+ "version": "v1",
+ "title": "Well-Covered Powers: Cartesian Products and Cayley Graphs",
+ "authors": [
+  "Haobo Ma",
+  "Thanh Vu",
+  "Wenlin Zhang"
+ ],
+ "date": "2026-11-02",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "We study graphs whose powers are well-covered, with an emphasis on Cartesian products and Cayley graphs. We first establish necessary conditions and sufficient criteria for Cartesian products, provide examples showing that a factor need not be well-covered and that two noncomplete factors can have the well-covered powers property, and classify several structured product families. In particular, we construct graphs satisfying the well-covered powers property for arbitrarily large diameters. We then show that the Cartesian square of a connected abelian Cayley graph is well-covered exactly when the graph is complete. We classify the well-covered-power graphs among connected circulant graphs of degree at most four. For Cartesian products of any number of complete graphs, we also prove that the recursive alphabet-size inequalities in the final conjecture are sufficient for all powers to be well-covered, prove partial converses for arbitrarily many factors, and give explicit obstructions for every binary prefix followed by one complete factor.",
+ "problems": [
+  {
+   "id": "2611.03956-01",
+   "label": null,
+   "attribution": null,
+   "statement": "All graphs are finite and simple. A graph is \\emph{well-covered} if all of its maximal independent sets (maximal under inclusion) have the same cardinality. For a connected graph $G$ and an integer $r\\ge1$, the $r$-th power $G^r$ has vertex set $V(G)$, and two distinct vertices are adjacent iff their distance in $G$ is at most $r$. $G$ has the \\emph{well-covered powers property} (WCP) if $G^r$ is well-covered for every $r\\ge1$. (For $r\\ge\\operatorname{diam}G$ the power $G^r$ is complete, so only $1\\le r<\\operatorname{diam}G$ matters. The excerpt does not restate the definition of WCP; this is the standard reading of the paper's title and abstract.) The Cartesian product $G\\,\\square\\,H$ has vertex set $V(G)\\times V(H)$, and $(g,h)\\sim(g',h')$ iff either $g=g'$ and $hh'\\in E(H)$, or $h=h'$ and $gg'\\in E(G)$. So $F=K_{a_1}\\square\\cdots\\square K_{a_t}$ is the mixed-alphabet Hamming graph on $\\prod_i\\{0,\\dots,a_i-1\\}$, and its graph distance is the Hamming distance. Hence $F^r$ joins two words iff their Hamming distance is between $1$ and $r$.\n\n\\textbf{Conjecture.} Let $t\\ge3$, let $2\\le a_1\\le a_2\\le\\cdots\\le a_t$ be integers, and let $F=K_{a_1}\\square\\cdots\\square K_{a_t}$. Then $F$ has WCP if and only if\n$$a_j\\ \\ge\\ 1+\\sum_{i=1}^{j-1}(a_i-1)\\qquad\\text{for every }3\\le j\\le t.$$\n\nStatus according to the paper: the ``if'' direction is proved for every $t$. In that case every maximal independent set of $F^d$ has size $\\prod_{i\\le t-d}a_i$. The full equivalence is proved for $t=3$ and $t=4$. The paper also proves that the inequality with $j=t$ is necessary (otherwise $F=F^1$ is not well-covered), proves further partial converses, and gives explicit obstructions when $a_1=\\cdots=a_{t-1}=2$. The open part is the ``only if'' direction for $t\\ge5$: if some intermediate inequality ($3\\le j<t$) fails, then some power $F^r$ should fail to be well-covered.",
+   "source_tex": "Let $t \\ge 3$ and $2 \\le a_1 \\le a_2 \\le \\cdots \\le a_t$ be a sequence of positive integers, and let $F = K_{a_1} \\Boxprod K_{a_2} \\Boxprod \\cdots \\Boxprod K_{a_t}$. Then $F$ has \\WCP if and only if $a_j \\ge 1 + \\sum_{i=1}^{j-1} (a_i - 1)$ for all $j \\ge 3$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Designs & Codes"
+}

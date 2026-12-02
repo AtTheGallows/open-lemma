@@ -1,0 +1,28 @@
+{
+ "arxiv": "2604.22341",
+ "version": "v1",
+ "title": "Stacking and clearing in graph pebbling",
+ "authors": [
+  "Tamás Csernák",
+  "Lajos Soukup"
+ ],
+ "date": "2026-04-24",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "Suppose that pebbles are distributed on the vertices of a graph G. A pebbling step along an edge uv removes two pebbles from u and places one pebble on v. We introduce two new graph parameters: stack(G): the least integer t such that every configuration with t pebbles can be transformed, by a finite sequence of pebbling steps, into a configuration with all pebbles on a single vertex. clear(G): defined analogously, but requiring that from every configuration with t pebbles, all but one pebble can be removed. We prove that stack(G) is defined exactly for connected graphs, and that clear(G) is defined exactly for connected non-bipartite graphs. We also establish general upper bounds for these parameters; in particular, stack(G), clear(G) <= 2 |V(G)| 2^diam(G), where diam(G) denotes the diameter of G. Among our exact results are the equalities stack(K_n) = clear(K_n) = n + 1, stack(K_{m,n}) = 3 max{m,n} + 1, stack(P_n) = 2^n - 1. We also establish general lower bounds in terms of the independence number and odd closed walks. For cycles, the situation is more delicate. We prove the lower bounds stack(C_{2n}) >= 2^{n+1} - 1, clear(C_{2n+1}) >= 3 * 2^n - 2, and formulate the Almost Stacked Hypothesis, motivated by Sjostrand's cover pebbling theorem. Assuming this hypothesis, we obtain stack(C_{2n}) = 2^{n+1} - 1, clear(C_{2n+1}) = 3 * 2^n - 2. At present, we do not have a conjecture for the exact value of stack(C_{2n+1}). Finally, computational evidence leads us to a conjectural closed formula for the stacking number of a tree in terms of the distances and degrees of the vertices relative to a chosen root.",
+ "problems": [
+  {
+   "id": "2604.22341-01",
+   "label": "conj:tree-equality",
+   "attribution": null,
+   "statement": "Let $G$ be a finite simple graph. A configuration is a function $c:V(G)\\to\\mathbb{Z}_{\\ge 0}$, with size $\\|c\\|=\\sum_v c(v)$. A pebbling step along an edge $uv$ (in either direction) with $c(u)\\ge 2$ removes two pebbles from $u$ and adds one pebble to $v$. A configuration $c$ is stackable (at $r$) if some finite sequence of pebbling steps transforms $c$ into a configuration whose support is contained in a single vertex (namely $\\{r\\}$). $\\operatorname{stack}(G)$ is the least integer $t$ such that every configuration with $t$ pebbles is stackable. (It is not stated in the excerpt whether this means 'exactly $t$' or 'at least $t$' pebbles; monotonicity in $t$ is not obvious.)\n\nFor a tree $T$ and $r\\in V(T)$, let $d(r,v)$ denote distance and $\\deg(v)$ the degree in $T$. The paper defines\n$$\\sigma_T(r)=\\square\\{\\deg(v)\\cdot 2^{d(r,v)} : v\\in V(T),\\ v=r \\text{ or } \\deg(v)>1\\}+1,$$\nwhere the operator $\\square$ is cut off in the excerpt (from the proof of the preceding theorem, which processes support vertices one by one, each costing $\\deg(s)2^{d(r,s)}$ pebbles, it is most likely a sum $\\sum$, but this is not certain), and a quantity $\\operatorname{leaf}(r)$ whose definition is NOT included in the excerpt. Put $\\operatorname{estim}(T)=\\max\\{\\sigma_T(r)+\\operatorname{leaf}(r) : r\\in V(T)\\}$.\n\nConjecture: for every finite tree $T$, $\\operatorname{stack}(T)=\\operatorname{estim}(T)$.\n\n(Context: the paper proves $\\operatorname{stack}(P_n)=2^n-1$. It shows $\\operatorname{stack}(T)\\le\\operatorname{estim}(T)$ only under the unproved 'Almost Stacked Hypothesis' (ASH). The authors checked the equality by computer for all trees with at most 7 vertices. The precise definitions of $\\sigma$ and $\\operatorname{leaf}$ must be taken from the paper.)",
+   "source_tex": "\\label{conj:tree-equality}\nIf $T$ is a finite connected tree, then\n\\begin{equation*}\n\\stack{T}=\\operatorname{estim}(T).\n\\end{equation*}",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Graph Theory"
+}

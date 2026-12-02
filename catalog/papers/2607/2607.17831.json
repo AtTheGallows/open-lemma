@@ -1,0 +1,29 @@
+{
+ "arxiv": "2607.17831",
+ "version": "v1",
+ "title": "A note on tree-cycle Ramsey numbers",
+ "authors": [
+  "Ting Huang",
+  "Yanbo Zhang",
+  "Yaojun Chen"
+ ],
+ "date": "2026-07-20",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "Let $R(T_n,C_m)$ denote the Ramsey number of a tree $T_n$ on $n$ vertices versus a cycle $C_m$ of length $m$. Burr, Erdős, Faudree, Rousseau, and Schelp (1982) asked for the least function $f(m)$ such that $R(T_n,C_m)=2n-1$ for every odd $m\\ge 3$ whenever $n\\ge f(m)$. They proved that $f(m)\\le 756m^{10}$. This bound was later improved to $25m$ by Brennan (2016) and to $4m-8$ by Fan and Lin (2025). In this note, we show that $f(m)\\le 2m-4$ by using a different method and conjecture that $f(m)=\\lceil (2m-1)/3\\rceil$.",
+ "problems": [
+  {
+   "id": "2607.17831-01",
+   "label": null,
+   "attribution": null,
+   "statement": "All graphs are finite and simple. For graphs $G,H$, the Ramsey number $R(G,H)$ is the least $N$ such that every red/blue colouring of the edges of $K_N$ contains a red copy of $G$ or a blue copy of $H$ (copies need not be induced). Let $C_m$ be the cycle on $m$ vertices, and let $T_n$ be any tree on $n$ vertices.\n\nConjecture (Huang–Zhang–Chen, 2026). For every odd $m\\ge 5$, every $n\\ge \\lceil (2m-1)/3\\rceil$ and every tree $T_n$ on $n$ vertices,\n$$R(T_n,C_m)=2n-1.$$\n\nContext. The lower bound $R(T_n,C_m)\\ge 2n-1$ always holds: colour two disjoint red $K_{n-1}$ and make every edge between them blue. The paper proves the statement for $n\\ge 2m-4$. The threshold is sharp because of paths. For odd $m\\ge n$, $R(P_n,C_m)=\\max\\{2n-1,\\,m+\\lfloor n/2\\rfloor-1\\}$, and the second term is larger when $n\\le 2(m-1)/3$. So the conjecture says that the least $f(m)$ in the Burr et al. problem is exactly $\\lceil(2m-1)/3\\rceil$. The quantifier is \"for all trees $T_n$\". A counterexample consists of an odd $m\\ge5$, some $n$ with $\\lceil(2m-1)/3\\rceil\\le n<2m-4$, a tree $T_n$, and a red/blue colouring of $K_{2n-1}$ with no red $T_n$ and no blue $C_m$.",
+   "source_tex": "$R(T_{n},C_{m})=2n-1$ for odd $m\\geq 5$ and $n\\geq \\lceil (2m-1)/3 \\rceil$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Ramsey Theory"
+}

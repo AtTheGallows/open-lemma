@@ -1,0 +1,41 @@
+{
+ "arxiv": "2604.22219",
+ "version": "v1",
+ "title": "Jaeger-type orientations of random regular graphs",
+ "authors": [
+  "Catherine Greenhill",
+  "Mikhail Isaev",
+  "Charles Lewis"
+ ],
+ "date": "2026-04-24",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "We consider $p$-orientations, which are defined to be orientations of $d$-regular graphs such that every vertex either has in-degree $p$ or out-degree $p$. These generalise the orientations considered in Jaeger's conjecture, where $d=4p+1$. Working with random $d$-regular graphs using the small subgraph conditioning method, we prove that a $d$-regular graph has a $p$-orientation with high probability for several values of $(d,p)$, including the $p=3,4$ cases of Jaeger's conjecture (known to be deterministically false). Some negative results are obtained by exploiting a connection with maximum bisection size.",
+ "problems": [
+  {
+   "id": "2604.22219-02",
+   "label": "c:jaeger-aas",
+   "attribution": null,
+   "statement": "Let $p\\ge 1$ be a fixed integer and $d=4p+1$. For a (simple) $d$-regular graph $G$, a \\emph{Jaeger orientation} (equivalently, a $p$-orientation with $d=4p+1$) is an orientation of all edges of $G$ such that every vertex has in-degree exactly $p$ or exactly $3p+1$ (i.e. in-degree $p$ or out-degree $p$). Let $\\mathcal{G}_{n,d}$ be the uniform distribution on simple $d$-regular graphs on vertex set $[n]$. Since a graph with a $p$-orientation must have an even number of vertices, $n\\to\\infty$ along even integers (for $d$ odd, $n$ is necessarily even anyway).\n\nConjecture: for every fixed $p\\ge 1$, $\\lim_{n\\to\\infty}\\Pr\\big[G\\in\\mathcal{G}_{n,4p+1}\\text{ has a Jaeger orientation}\\big]=1$.\n\nKnown status: true for $p=1$ (Prałat–Wormald), $p=2$ (Delcourt–Huq–Prałat), $p=3,4$ (this paper, via small subgraph conditioning; their sufficient condition $(d^2-4dp+4p^2-d)^2<d^2(d-1)$ reduces for $d=4p+1$ to $4p^3<(4p+1)^2$, i.e. $p\\le 4$), and $p\\ge p_0$ for some unspecified large $p_0$ (Alon–Prałat). The open range is $5\\le p<p_0$. Note that the deterministic Jaeger conjecture is false for every $p\\ge 3$ (Han et al.), so the statement is purely probabilistic/asymptotic.",
+   "source_tex": "\\label{c:jaeger-aas}\nFor all $p\\geq 1$, Jaeger's conjecture a.a.s.\\ holds. That is, for any fixed $p\\geq 1$, a.a.s.\\ $\\mathcal{G}_{n,4p+1}$ has a Jaeger orientation.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2604.22219-03",
+   "label": "our-conjecture",
+   "attribution": null,
+   "statement": "Let $\\mathcal{G}_{n,d}$ denote the uniformly random (simple) $d$-regular graph on $n$ vertices ($n\\to\\infty$, with $nd$ even). For an integer $p\\ge 1$, a \\emph{$p$-orientation} of a $d$-regular graph is an orientation of its edges such that every vertex has in-degree exactly $p$ or out-degree exactly $p$. (Jaeger's conjecture concerns the case $d=4p+1$.) A \\emph{bisection} is a partition $V=A\\cup B$ with $|A|=|B|$ (or $\\lfloor n/2\\rfloor,\\lceil n/2\\rceil$); its size is the number of edges between $A$ and $B$. \"A.a.s.\" means with probability $\\to 1$ as $n\\to\\infty$.\nDefine\n$$p^*(d)=\\min\\{p\\in\\{1,\\dots,\\lfloor d/2\\rfloor\\} : \\mathcal{G}_{n,d}\\text{ a.a.s. has a }p\\text{-orientation}\\},$$\n$$p_{\\mathrm{bis}}(d)=\\min\\{p : 1\\le p<d/2 \\text{ and } \\mathcal{G}_{n,d}\\text{ a.a.s. has a bisection of size}\\ge (d-2p)n/2\\}.$$\nConjecture (Greenhill–Isaev–Lewis): for all $d\\ge 3$, $p^*(d)\\in\\{p_{\\mathrm{bis}}(d),\\,p_{\\mathrm{bis}}(d)+1\\}$.\nRemarks: the paper notes that a $p$-orientation with $p<d/2$ yields a bisection of size $\\ge nd/2-pn$, so the content is essentially $p^*(d)\\le p_{\\mathrm{bis}}(d)+1$ (given the minima are attained on the same range). Implicitly the definitions assume these a.a.s. properties behave monotonically/with thresholds; that the minima are well defined (e.g. that some $p$ in range works a.a.s.) is assumed but not stated explicitly. There is also a mismatch in ranges ($p\\le\\lfloor d/2\\rfloor$ vs $p<d/2$) for even $d$.",
+   "source_tex": "\\label{our-conjecture}\nFor all $d\\geq 3$ we have $p^*(d)\\in \\{ p_{\\text{\\emph{bis}}}(d),\\, p_{\\text{\\emph{bis}}}(d) + 1\\}$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Directed Graphs"
+}

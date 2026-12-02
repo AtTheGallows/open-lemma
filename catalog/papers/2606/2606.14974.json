@@ -1,0 +1,41 @@
+{
+ "arxiv": "2606.14974",
+ "version": "v2",
+ "title": "Coarse Balanced Separators in Biclique-Induced-Minor-Free Graphs",
+ "authors": [
+  "Maria Chudnovsky",
+  "Julien Codsi",
+  "Claire Kaneshiro"
+ ],
+ "date": "2026-06-12",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "It is a classical theorem of Robertson and Seymour (1986) that the treewidth of a graph is linearly related to its separation number: the smallest integer $k$ such that, for every weight function on the vertices, the graph admits a balanced separator of size at most $k$. Motivated by recent progress on coarse treewidth, Abrishami, Czyżewska, Kluk, Pilipczuk, Pilipczuk, and Rzażewski (2025) conjectured the following coarse analogue: for every $r\\in \\mathbb{N}$ there exists an $r'\\in \\mathbb{N}$ such that every graph that admits balanced separators that can be covered by a bounded number of balls of bounded radius $r$ admits a tree decomposition where every bag can be covered by a bounded number of balls of radius $r'$. We verify a stronger variant of this conjecture for all $r \\in \\mathbb{N}$ for the hereditary class of $K_{t,t}$-induced-minor-free graphs of bounded clique number. A key step in the proof is the following result, which we expect to be of independent interest. In $K_{t,t}$-induced-minor-free graphs with clique number bounded by $s$, given a large subset of vertices $Y \\subseteq V(G)$, there is a set $Z$ whose size is bounded by a function polynomial in $s$, such that no ball of radius $r$ in $G- Z$ covers a large proportion of $Y$.",
+ "problems": [
+  {
+   "id": "2606.14974-01",
+   "label": "conj: coarse bal sep and tw",
+   "attribution": "Conjecture 1.1 in",
+   "statement": "All graphs are finite and simple, not necessarily connected. $\\operatorname{dist}_G$ is the shortest-path distance in $G$, which is $\\infty$ between different components. For $S\\subseteq V(G)$, $N^r_G[S]=\\{v: \\operatorname{dist}_G(v,S)\\le r\\}$. A set $\\hat S\\subseteq V(G)$ is an $r$-cover of $S$ if $S\\subseteq N^r_G[\\hat S]$. The set $S$ is $(k,r)$-coverable (in $G$) if it has an $r$-cover of size at most $k$. Distances are measured in $G$ itself, not in $G[S]$.\n\nFor a weight function $w:V(G)\\to\\mathbb R_{\\ge 0}$, a set $X\\subseteq V(G)$ is a $w$-balanced separator if every connected component $C$ of $G\\setminus X$ satisfies $w(C)\\le \\tfrac12 w(V(G))$. The graph $G$ admits $(k,r)$-balanced separators if for every $w:V(G)\\to\\mathbb R_{\\ge0}$ there is a $w$-balanced separator that is $(k,r)$-coverable in $G$. A tree decomposition $(T,\\beta)$ of $G$ is $(k,r)$-coverable if every bag $\\beta(t)$ is $(k,r)$-coverable in $G$.\n\n**Conjecture** (Abrishami, Czyżewska, Kluk, Pilipczuk, Pilipczuk, Rzążewski 2025, Conj. 1.1). For all $k,r\\in\\mathbb N$ there exist $k',r'\\in\\mathbb N$ such that every graph $G$ that admits $(k,r)$-balanced separators has a $(k',r')$-coverable tree decomposition.\n\nRemarks. The hypothesis is placed on $G$ itself and is not hereditary. The converse implication is standard. A stronger variant, Conjecture 1.2, asks for $r'=r$. The source reduces the conjecture to the case $r=1$. The present paper proves a stronger variant for $K_{t,t}$-induced-minor-free graphs of bounded clique number. Here $k',r'$ may depend only on $k,r$ and must be uniform over all graphs.",
+   "source_tex": "\\label{conj: coarse bal sep and tw}\n For every $k,r \\in \\N$, there exist $k',r' \\in \\N$ such that if $G$ admits $(k,r)$-balanced separators, then $G$ admits a $(k',r')$-coverable tree decomposition.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2606.14974-02",
+   "label": "conj: coarse bal sep and tw constant radius",
+   "attribution": null,
+   "statement": "All graphs are finite and simple (not necessarily connected). For a graph $G$, $S\\subseteq V(G)$ and $r\\in\\mathbb{N}$, let $N^r_G[S]$ be the set of vertices at distance at most $r$ in $G$ from some vertex of $S$. A set $\\hat S$ is an $r$-cover of $S$ if $S\\subseteq N^r_G[\\hat S]$. $S$ is $(k,r)$-coverable if it has an $r$-cover of size at most $k$. Distances are measured in $G$, not in $G[S]$. Given a weight function $w:V(G)\\to\\mathbb{R}_{\\ge 0}$, a set $X\\subseteq V(G)$ is a $w$-balanced separator if every connected component $C$ of $G-X$ satisfies $w(C)\\le w(V(G))/2$. This is the standard convention; the excerpt truncates the exact definition. $G$ admits $(k,r)$-balanced separators if for every $w:V(G)\\to\\mathbb{R}_{\\ge0}$ there is a $(k,r)$-coverable $w$-balanced separator. A tree decomposition of $G$ is $(k,r)$-coverable if every bag is $(k,r)$-coverable in $G$.\n\n**Conjecture** (the constant-radius strengthening of Conjecture 1.1 of Abrishami–Czyżewska–Kluk–Pilipczuk–Pilipczuk–Rzążewski 2025). For every $k,r\\in\\mathbb{N}$ there exists $k'\\in\\mathbb{N}$ such that every graph $G$ that admits $(k,r)$-balanced separators admits a $(k',r)$-coverable tree decomposition. The radius $r$ is kept, and only the number of balls may grow.",
+   "source_tex": "\\label{conj: coarse bal sep and tw constant radius}\n For every $k,r \\in \\N$, there exists $k' \\in \\N$ such that if $G$ admits $(k,r)$-balanced separators, then $G$ admits a $(k',r)$-coverable tree decomposition.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Structural Graph Theory"
+}

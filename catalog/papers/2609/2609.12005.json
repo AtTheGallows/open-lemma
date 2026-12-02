@@ -1,0 +1,27 @@
+{
+ "arxiv": "2609.12005",
+ "version": "v2",
+ "title": "Fixed-Perimeter Franklin Statistics and an Eventual Inequality",
+ "authors": [
+  "Marcus McCrea"
+ ],
+ "date": "2026-09-10",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "Gray, Payne, Swisher, and Watson conjectured that, for fixed integers $j \\geq 0$ and $k \\geq 2$, the number $FD_{j,k}(n)$ of partitions of perimeter $n$ having exactly $j$ part sizes of multiplicity at least $k$ is eventually at least the number $FO_{j,k}(n)$ having exactly $j$ distinct occurring part sizes divisible by $k$. We derive bivariate generating functions for both statistics using the profile-word encoding of a partition. For $k \\geq 3$, coefficient extraction shows that fixing $j$ changes the order of the dominant pole but not its location. The corresponding dominant singularities are positive real numbers $ρ_k$ and $σ_k$, where $ρ_k$ satisfies $ρ_k+ρ_k^2+\\cdots+ρ_k^k=1$ and $σ_k$ satisfies $σ_k^k=(1-σ_k)^{k-1}$. We prove that $ρ_k<σ_k$ for every $k \\geq 3$. Consequently, $FD_{j,k}(n)/FO_{j,k}(n) \\to \\infty$ as $n \\to \\infty$, proving the conjecture and yielding a strict eventual inequality for $k \\geq 3$. The case $k=2$ recovers the known exact identity.",
+ "problems": [
+  {
+   "id": "2609.12005-02",
+   "label": "conj:cross",
+   "attribution": "Linear-density single-crossover conjecture",
+   "statement": "Let $\\pi$ be an integer partition with largest part $\\ell(\\pi)$ and number of parts $m(\\pi)$. Its perimeter is $\\Gamma(\\pi)=\\ell(\\pi)+m(\\pi)-1$ (the number of cells in the hook of the (1,1) cell of the Ferrers diagram); there are $2^{n-1}$ partitions of perimeter $n\\ge1$. For integers $j\\ge0$, $k\\ge2$, $n\\ge1$ define\n- $\\mathrm{FD}_{j,k}(n)$ = the number of partitions of perimeter $n$ having exactly $j$ distinct part sizes that occur with multiplicity $\\ge k$;\n- $\\mathrm{FO}_{j,k}(n)$ = the number of partitions of perimeter $n$ having exactly $j$ distinct part sizes that occur (multiplicity $\\ge1$) and are divisible by $k$.\n\nFor $k\\ge3$ put $a_k=2^{-k-1}$ and $b_k=1/(4k)$, so $a_k<b_k$. (The paper shows that $a_k n$ and $b_k n$ are the asymptotic means of the two statistics under the uniform distribution on partitions of perimeter $n$.)\n\nConjecture. For every fixed integer $k\\ge3$ there is a unique $c_k\\in(a_k,b_k)$ such that for every fixed real $x\\in(a_k,b_k)\\setminus\\{c_k\\}$ there is $N=N(k,x)$ with, for all $n\\ge N$:\n$\\mathrm{FD}_{\\lfloor xn\\rfloor,k}(n)>\\mathrm{FO}_{\\lfloor xn\\rfloor,k}(n)$ if $a_k<x<c_k$, and $\\mathrm{FD}_{\\lfloor xn\\rfloor,k}(n)<\\mathrm{FO}_{\\lfloor xn\\rfloor,k}(n)$ if $c_k<x<b_k$.\nNothing is claimed at $x=c_k$ or outside $(a_k,b_k)$.\n\nContext: with $z$ marking the statistic and $q$ the perimeter, the paper states that the dominant singularities of the bivariate generating functions are the smallest positive roots $\\rho_D(z)$ of $1-2q+(1-z)q^{k+1}$ and $\\rho_O(z)$ of $(1-q)^k-q^k(1-(1-z)q)$. The heuristic rate functions are $\\varphi_D(x)=\\min_{t\\in\\mathbb R}[-\\log\\rho_D(e^t)-xt]$, and likewise $\\varphi_O(x)$. The natural candidate is $c_k$ = the root of $\\varphi_D=\\varphi_O$.",
+   "source_tex": "\\label{conj:cross}\nFor every fixed integer $k\\ge3$, there is a unique transition density $c_k\\in(a_k,b_k)$ with the following property. For each fixed $x\\in(a_k,b_k)\\setminus\\{c_k\\}$, there exists $N=N(k,x)$ such that, for all $n\\ge N$,\n\\[\n\\begin{cases}\n\\FD_{\\lfloor xn\\rfloor,k}(n)>\\FO_{\\lfloor xn\\rfloor,k}(n), & a_k<x<c_k,\\\\[2pt]\n\\FD_{\\lfloor xn\\rfloor,k}(n)<\\FO_{\\lfloor xn\\rfloor,k}(n), & c_k<x<b_k.\n\\end{cases}\n\\]",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Partitions & q-Series"
+}

@@ -1,0 +1,28 @@
+{
+ "arxiv": "2604.19183",
+ "version": "v2",
+ "title": "Counting sunflowers in hypergraphs with bounded matching number and Erdős Matching Conjecture in the $(t,k)$-norm",
+ "authors": [
+  "Junpeng Zhou",
+  "Xiying Yuan"
+ ],
+ "date": "2026-04-21",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "It is well known that Erdős Matching Conjecture concerns the maximum number of hyperedges in an $r$-uniform hypergraph with bounded matching number. As a generalization, it is natural to ask for the maximum number of copies of subhypergraphs. Given integers $r\\geq2$ and $k\\ge 1$, let $S_{r-1,k}^r$ denote the $r$-uniform hypergraph with hyperedges $\\{e_1, \\dots, e_k\\}$ such that there exists an $(r-1)$-set $T$ with $e_i \\cap e_j = T$ for $1\\le i < j \\le k$. We determine the maximum number of copies of $S_{r-1,k}^r$ in an $r$-uniform hypergraph with bounded matching number, and characterize all extremal hypergraphs. An interesting phenomenon is that the extremal numbers and extremal hypergraphs are exactly the same for all $k\\ge 1$. Our main tool is the shifting method. By establishing an injection, we prove that the shifting operation does not decrease the number of copies of $S_{r-1,k}^r$ for all $k\\geq1$, thereby answering a question raised by Wang and Peng (2026). Moreover, we present a counting method for estimating the number of copies of $S_{r-1,k}^r$ in arbitrary $r$-uniform hypergraphs. Counting the number of copies of $S_{r-1,k}^r$ in $r$-uniform hypergraphs is closely related to Turán problems in the $(r-1,k)$-norm proposed by Chen, Il'kovič, León, Liu and Pikhurko. The $(r-1,k)$-norm of an $r$-uniform hypergraph $\\mathcal{H}$ is the sum of the $k$-th power of the degrees $d_{\\mathcal{H}}(T)$ over all $(r-1)$-subsets $T \\subseteq V(\\mathcal{H})$. Combining our established result with that of Frankl (2013), and utilizing the Newton expansion of powers and Stirling numbers of the second kind, we show that Erdős Matching Conjecture in the $(r-1,k)$-norm holds, which generalizes the result of Brooks and Linz concerning the $(r-1,2)$-norm case. As a consequence, we obtain a version of the classical Erdős--Ko--Rado theorem in the $(r-1,k)$-norm.",
+ "problems": [
+  {
+   "id": "2604.19183-01",
+   "label": "con1",
+   "attribution": "Erdős Matching Conjecture",
+   "statement": "An $r$-uniform hypergraph ($r$-graph) on vertex set $[n]$ is a family $\\mathcal{H}\\subseteq\\binom{[n]}{r}$ of $r$-element subsets (no repeated edges). Let $M_s^r$ denote the $r$-graph consisting of $s$ pairwise disjoint edges (a matching of size $s$), and let $\\mathrm{ex}_r(n,M_s^r)$ be the maximum number of edges in an $r$-graph on $n$ vertices containing no $s$ pairwise disjoint edges, i.e. with matching number at most $s-1$.\n\n**Conjecture (Erdős, 1965).** Let $s,r\\ge 2$ be integers and $n\\ge sr-1$. Then\n$$\\mathrm{ex}_r(n,M_s^r)\\le \\max\\left\\{\\binom{sr-1}{r},\\ \\binom{n}{r}-\\binom{n-s+1}{r}\\right\\}.$$\nThe two terms are attained by the clique $\\binom{[sr-1]}{r}$ and by the family of all $r$-sets that meet a fixed $(s-1)$-set. Known cases: $r=2$ (Erdős–Gallai), $r=3$ (Frankl; Łuczak–Mieczkowska for large $n$), $n\\ge(2s-1)r-s+1$ (Frankl 2013), and $n\\le 3(s+1)$ (Kupavskii–Sokolov). The paper only restates it as background; it does not prove it.",
+   "source_tex": "\\label{con1}\nLet integers $s,r\\geq2$ and $n\\geq sr-1$. Then $$\\ex_r(n,M_{s}^r)\\leq \\max\\left\\{ \\binom{sr-1}{r}, \\binom{n}{r} - \\binom{n-s+1}{r} \\right\\}.$$",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Hypergraphs & Set Systems"
+}

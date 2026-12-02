@@ -1,0 +1,28 @@
+{
+ "arxiv": "2609.38243",
+ "version": "v1",
+ "title": "Approximate Uniformity in Finite Convolution Models",
+ "authors": [
+  "Nilava Metya",
+  "Satyaki Mukherjee"
+ ],
+ "date": "2026-09-29",
+ "category": "cs.IT",
+ "area": "Computer Science",
+ "abstract": "The problem of the uniform law being a sum of two independent distributions has been well studied. Here, we study the approximation of the uniform law to a sum of two distributions with fixed support, under the following discrepancies: the Manhattan distance, the Euclidean distance, the forward Kullback--Leibler divergence and the Wasserstein-one distance based on the line metric. The problem of membership of the uniform law in this model has been well studied. Explicit results are obtained in two models, one where one of the distributions is a Bernoulli and the other when both distributions have the same support, including one conjecture. Finally, we show an application of our reconstruction method to a recent conjecture about the coding capacity of an additive noise channel.",
+ "problems": [
+  {
+   "id": "2609.38243-01",
+   "label": null,
+   "attribution": null,
+   "statement": "Let $n\\ge 3$ and $\\Delta_{n-1}=\\{\\mathbf p\\in\\mathbb R_{\\ge 0}^n:\\sum_{i=0}^{n-1}p_i=1\\}$ (probability vectors on $\\{0,1,\\dots,n-1\\}$). For $\\mathbf p,\\mathbf q\\in\\Delta_{n-1}$ let $\\mathbf p*\\mathbf q\\in\\Delta_{2n-2}$ be the convolution, $(\\mathbf p*\\mathbf q)_k=\\sum_{i+j=k}p_iq_j$ for $k=0,\\dots,2n-2$ (the law of $X+Y$ with $X\\sim\\mathbf p$, $Y\\sim\\mathbf q$ independent). Let $\\mathcal M_{n,n}=\\{\\mathbf p*\\mathbf q:\\mathbf p,\\mathbf q\\in\\Delta_{n-1}\\}$ and let $\\mathbf u=\\frac{1}{2n-1}(1,\\dots,1)\\in\\Delta_{2n-2}$ be the uniform law on $\\{0,\\dots,2n-2\\}$.\nConjecture: for every $n\\ge 3$,\n$$\\min_{\\mathbf r\\in\\mathcal M_{n,n}}\\|\\mathbf r-\\mathbf u\\|_1=\\frac{1}{2n-1}.$$\nThe upper bound is attained, e.g. by $\\mathbf p=\\tfrac12(1,0,\\dots,0,1)$ and $\\mathbf q=\\tfrac{1}{2n-1}(t,2,\\dots,2,3-t)$ with $1\\le t\\le 2$; what remains open is the lower bound $\\|\\mathbf p*\\mathbf q-\\mathbf u\\|_1\\ge 1/(2n-1)$ for all $\\mathbf p,\\mathbf q\\in\\Delta_{n-1}$.",
+   "source_tex": "The optimal value of \\eqref{eq:l1-diagonal-problem} is $(2n-1)^{-1}$ for $n\\ge 3$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Information & Coding Theory"
+}

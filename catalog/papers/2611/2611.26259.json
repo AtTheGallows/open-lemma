@@ -1,0 +1,27 @@
+{
+ "arxiv": "2611.26259",
+ "version": "v1",
+ "title": "An asymptotic bound for Yuster's independent transversal factor conjecture",
+ "authors": [
+  "Xin Zhang"
+ ],
+ "date": "2026-11-19",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "An $[r,n,1]$-graph has $r$ independent parts of size $n$, with a matching between each pair of parts. Yuster conjectured in 2021 that every such graph has a partition into independent transversals whenever $n\\ge 2\\lceil r/2\\rceil$. We prove that there is an absolute constant $A>0$ such that, for all sufficiently large $r$, this partition exists whenever $n\\ge\\lceil r+A r^{20/21}\\rceil$. Thus $f(r)\\le r+O(r^{20/21})$, where $f(r)$ is the least $n_0$ such that every $[r,n,1]$-graph has such a partition whenever $n\\ge n_0$. In particular, $f(r)/r\\to1$, giving an asymptotic form of the conjecture.",
+ "problems": [
+  {
+   "id": "2611.26259-01",
+   "label": "conj:yuster",
+   "attribution": "Yuster",
+   "statement": "Definitions. An $[r,n,1]$-graph is a finite simple graph $G$ whose vertex set is partitioned into $r$ parts $V_1,\\dots,V_r$, each of size exactly $n$, such that each part is an independent set and, for every two distinct parts $V_i,V_j$, the edges between $V_i$ and $V_j$ form a matching (every vertex has at most one neighbor in each other part; the matching may be partial, i.e. not perfect). An independent transversal of $G$ is an independent set containing exactly one vertex from each part. A factor of independent transversals is a partition of $V(G)$ into $n$ independent transversals (equivalently a perfect $K_r$-packing in the multipartite complement). Let $f(r)$ be the least integer $n_0$ such that every $[r,n,1]$-graph with $n\\ge n_0$ has a factor of independent transversals.\n\nConjecture (Yuster 2021). For every integer $r\\ge 2$, $f(r)=2\\lceil r/2\\rceil$. Equivalently: every $[r,n,1]$-graph with $n\\ge 2\\lceil r/2\\rceil$ has a factor of independent transversals, and this is sharp (known lower bounds: $f(r)\\ge r$ from $r-1$ disjoint copies of $K_r$; $f(r)\\ge r+1$ for odd $r$). Note: the definition of $f(r)$ as a least threshold over all $n\\ge n_0$ presupposes monotonicity in the sense that the property holds for all $n\\ge n_0$. The paper proves only $f(r)\\le r+O(r^{20/21})$ for large $r$; the exact conjecture remains open.",
+   "source_tex": "\\label{conj:yuster}\nFor every integer $r\\ge2$,\n\\[\n f(r)=2\\lceil r/2\\rceil.\n\\]",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Extremal Graph Theory"
+}

@@ -1,0 +1,27 @@
+{
+ "arxiv": "2609.14945",
+ "version": "v2",
+ "title": "Long-range expanders: construction and cutoff",
+ "authors": [
+  "Dylan J. Altschuler"
+ ],
+ "date": "2026-09-14",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "Long-range expansion is a combinatorial graph property introduced to construct metric spaces with strong quantitative obstructions to low-distortion embeddings. Such extremal constructions are motivated by fundamental questions in metric geometry and nonlinear functional analysis. However, the only known constructions of long-range expander sequences are random regular graphs; the problem of constructing explicit sequences, especially with logarithmic girth, remains open. We resolve this question in strong form by proving that the Ramanujan condition implies long-range expansion. In particular, classical Ramanujan constructions (such as LPS graphs) give explicit long-range expander sequences with logarithmic girth. We also clarify that long-range expansion implies spectral expansion, and both implications are strict. While long-range expansion, the Ramanujan property, and spectral expansion are strictly separated, it is \\textit{a priori} not clear how robust these gaps are. We next compare them from a dynamics perspective: how do the different notions of expansion affect the mixing rate of random walks? Our second main result is that, from a dynamics perspective, LRE and the Ramanujan property are equivalent. We show that the random walk on any LRE sequence has the same cutoff location and Gaussian limit profile as on a Ramanujan graph. This incidentally offers intermediate progress between cutoff for Ramanujan graphs---proven by Lubetzky and Peres---and the long-standing conjecture of cutoff for transitive spectral expanders.",
+ "problems": [
+  {
+   "id": "2609.14945-01",
+   "label": "conj:transitive",
+   "attribution": "Peres, 2004",
+   "statement": "Fix an integer $d\\ge 3$. Let $(G_n)$ be a sequence of finite, connected, simple $d$-regular vertex-transitive graphs with $|V(G_n)|=N_n\\to\\infty$, forming an expander sequence: there is $\\gamma>0$ such that the spectral gap $1-\\lambda_2(A_n/d)\\ge\\gamma$ for all $n$ (equivalently, by Cheeger, edge expansion uniformly bounded below), where $A_n$ is the adjacency matrix. Let $P_n=\\tfrac12(I+A_n/d)$ be the lazy random walk, with uniform stationary distribution $\\pi_n$. Define $d_n(t)=\\max_{x\\in V_n}\\|P_n^t(x,\\cdot)-\\pi_n\\|_{\\mathrm{TV}}$ and $t_{\\mathrm{mix}}^{(n)}(\\varepsilon)=\\min\\{t: d_n(t)\\le\\varepsilon\\}$. Conjecture (Peres, 2004): the sequence exhibits cutoff, i.e. for every fixed $\\varepsilon\\in(0,1)$, $t_{\\mathrm{mix}}^{(n)}(\\varepsilon)/t_{\\mathrm{mix}}^{(n)}(1-\\varepsilon)\\to 1$ as $n\\to\\infty$. (Since vertex-transitive, the max over starting points is attained at any vertex. The precise form of the expander hypothesis—spectral vs. edge expansion—is equivalent for bounded degree by Cheeger.)",
+   "source_tex": "\\label{conj:transitive}\n    Lazy random walk on every fixed-degree vertex-transitive\n    expander sequence exhibits cutoff.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Random & Probabilistic"
+}

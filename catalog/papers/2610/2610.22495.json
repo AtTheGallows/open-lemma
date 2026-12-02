@@ -1,0 +1,30 @@
+{
+ "arxiv": "2610.22495",
+ "version": "v1",
+ "title": "Asymptotic dimension of graphs excluding an induced or fat minor",
+ "authors": [
+  "Robert Hickingbotham",
+  "Freddie Illingworth",
+  "Piotr Micek",
+  "Bartosz Walczak"
+ ],
+ "date": "2026-10-15",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "Asymptotic dimension is a large-scale invariant of metric spaces that was introduced by Gromov (1993). A major open problem in coarse graph theory asks whether, for every fixed graph $H$, the class of graphs excluding $H$ as a fat minor has bounded asymptotic dimension. A weaker conjecture asserts the same conclusion for graphs excluding $H$ as an induced minor. We substantially expand the range of graphs $H$ for which these conjectures are known to hold. Specifically, we prove bounded asymptotic dimension for the following classes of graphs: graphs excluding a fixed planar graph as a fat minor; and graphs excluding a fixed string graph as an induced minor. All of our results also hold for the stronger notion of Assouad--Nagata dimension, a refinement of asymptotic dimension. These results have a number of applications, two of which we mention here. First they imply that an induced minor-closed class is $χ$-bounded if and only if it does not contain some Burling graph. Second they imply that, in graph classes excluding a fixed planar graph as an induced minor, treewidth is polynomial in maximum degree.",
+ "problems": [
+  {
+   "id": "2610.22495-01",
+   "label": "MainQues",
+   "attribution": null,
+   "statement": "All graphs are finite and simple. Each graph $G$ carries its shortest-path metric $\\mathrm{dist}_G$; for disconnected graphs, vertices in different components are at distance $\\infty$. For $X,Y\\subseteq V(G)$, $\\mathrm{dist}_G(X,Y)=\\min_{x\\in X,y\\in Y}\\mathrm{dist}_G(x,y)$. The weak diameter of $X\\subseteq V(G)$ is $\\max_{x,y\\in X}\\mathrm{dist}_G(x,y)$.\n\n**Fat minors.** Let $H$ be a finite graph and $d\\ge 1$ an integer. $G$ contains $H$ as a $d$-fat minor if there are connected subgraphs $(B_v)_{v\\in V(H)}$ of $G$ (branch sets) and paths $(P_e)_{e\\in E(H)}$ of $G$ with the following properties. For each $e=uv$, $P_e$ has one end in $B_u$ and the other in $B_v$. Moreover, any two distinct members of $\\{B_v\\}\\cup\\{P_e\\}$ are at distance at least $d$ in $G$, except for pairs $(P_e,B_v)$ with $v$ an endpoint of $e$. (This is the standard definition of Chepoi et al., Bonamy et al. and Georgakopoulos–Papasoglu. Some sources use \"$>d$\" instead of \"$\\ge d$\". Since $d$ ranges over all positive integers, this does not change the statement.)\n\n**Assouad–Nagata dimension.** A class $\\mathcal G$ of graphs has Assouad–Nagata dimension at most $n$ if there is a constant $c>0$ with the following property. For every $r>0$ and every $G\\in\\mathcal G$, $V(G)$ can be coloured with $n+1$ colours so that each colour class is a union of sets that pairwise have distance $>r$ in $G$, each of weak diameter at most $cr$. (Equivalently, the \"$r$-components\" of each colour class have weak diameter $\\le cr$.)\n\n**Conjecture (coarse Hadwiger conjecture, Georgakopoulos–Papasoglu).** For every finite graph $H$ there is a constant $c(H)$ such that, for every positive integer $d$, the class $\\mathcal G_{H,d}$ of all graphs not containing $H$ as a $d$-fat minor has Assouad–Nagata dimension at most $c(H)$. Here the dimension bound $c(H)$ must not depend on $d$, while the dilation constant $c$ in the definition may depend on both $H$ and $d$.\n\n(The paper proves this for planar $H$, with bound $2^{|V(H)|}-1$. It was previously known for $K_{2,t}$, cycles, $K_4$ and forests. Bonamy et al. ask a stronger question: whether an absolute constant bounds the asymptotic dimension for all $H$.)",
+   "source_tex": "\\label{MainQues}\nFor every graph $H$, there exists a constant $c(H)$ such that, for all positive integers $d$, the class of graphs excluding $H$ as a $d$-fat minor has Assouad--Nagata dimension at most $c(H)$.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Polytopes & Discrete Geometry"
+}

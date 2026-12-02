@@ -1,0 +1,39 @@
+{
+ "arxiv": "2610.41843",
+ "version": "v1",
+ "title": "A conjecture on Galois groups and large fields",
+ "authors": [
+  "Will Johnson"
+ ],
+ "date": "2026-10-30",
+ "category": "math.NT",
+ "area": "Number Theory",
+ "abstract": "Let $p$ be a prime number and let $K$ be a field such that $p$ is prime to the absolute Galois group $\\operatorname{Gal}(K)$, in the sense that $p$ does not divide the degree of any finite Galois extension of $K$. We conjecture that $K$ is large in the sense of Pop: any smooth algebraic curve $C$ over $K$ with a $K$-rational point has infinitely many $K$-rational points. This conjecture would have some consequences in mathematical logic. For instance, it would imply the expected classification of stable fields of positive characteristic. We give some weak evidence for this conjecture. Specifically, suppose that $K$ is a perfect field and $\\operatorname{Gal}(K)$ is prime to $p$. Then every abelian variety $A$ over $K$ has Zariski dense $K$-rational points, and if $C$ is a smooth curve of genus less than $7-p$ with at least one $K$-rational point, then $C$ has infinitely many $K$-rational points.",
+ "problems": [
+  {
+   "id": "2610.41843-01",
+   "label": "main-conj",
+   "attribution": null,
+   "statement": "Let $p$ be a prime number (unrelated to $\\operatorname{char} K$, which may be $0$, $p$, or any other prime). Let $K$ be a field and $\\operatorname{Gal}(K)=\\operatorname{Gal}(K^{\\mathrm{sep}}/K)$ its absolute Galois group. Say that $\\operatorname{Gal}(K)$ is *prime-to-$p$* if for every finite Galois extension $L/K$ the degree $[L:K]$ is not divisible by $p$ (equivalently, $p$ does not divide the order of any finite continuous quotient of $\\operatorname{Gal}(K)$). Recall that $K$ is *large* (= ample, in the sense of Pop) if every smooth algebraic curve $C$ over $K$ with $C(K)\\neq\\varnothing$ has infinitely many $K$-rational points; equivalently, for every smooth geometrically integral $K$-variety $V$ with $V(K)\\neq\\varnothing$, $V(K)$ is Zariski dense in $V$.\n\n**Conjecture.** If $\\operatorname{Gal}(K)$ is prime-to-$p$ for some prime $p$, then $K$ is large.\n\n(Known evidence from the same paper: for perfect $K$ with $\\operatorname{Gal}(K)$ prime-to-$p$, abelian varieties have Zariski-dense $K$-points, and pointed smooth projective curves of genus $g<7-p$ have infinitely many $K$-points. The complementary statement for pro-$p$ $\\operatorname{Gal}(K)$ is a theorem of Jarden.)",
+   "source_tex": "\\label{main-conj}\n  Let $K$ be a field and $p$ be a prime number.  Suppose that\n  $\\Gal(K)$ is prime-to-$p$, in the sense that for every finite Galois\n  extension $L/K$, the degree $[L : K]$ is prime to $p$.  Then $K$ is\n  large.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2610.41843-02",
+   "label": "sfc",
+   "attribution": "Stable Fields Conjecture",
+   "statement": "Let $K$ be a field, viewed as a first-order structure $(K,+,\\cdot)$ in the language of rings $\\{+,-,\\cdot,0,1\\}$. $K$ is called \\emph{stable} if its complete first-order theory $\\mathrm{Th}(K,+,\\cdot)$ is stable, i.e. there is no formula $\\varphi(\\bar x;\\bar y)$ (with parameters allowed) and sequences $(\\bar a_i)_{i<\\omega},(\\bar b_j)_{j<\\omega}$ in an elementary extension (equivalently in $K$ itself, by compactness one may use arbitrarily long finite sequences in $K$) such that $\\models\\varphi(\\bar a_i,\\bar b_j)\\iff i<j$ (no formula has the order property). \\textbf{Stable Fields Conjecture:} if $(K,+,\\cdot)$ is stable, then $K$ is finite or separably closed. (Here separably closed means $K$ has no proper finite separable extension. The conjecture is known for superstable fields (Macintyre, Cherlin–Shelah) and other special cases; it is open in general, in every characteristic. In this paper it serves only as motivation: the author shows that his main conjecture — if every finite Galois extension of $K$ has degree prime to a fixed prime $p$, then $K$ is large in Pop's sense — would imply the positive-characteristic case, via Kaplan–Scanlon–Wagner and the theorem that large stable fields are separably closed.)",
+   "source_tex": "\\label{sfc}\n  If $(K,+,\\cdot)$ is stable, then $K$ is finite or separably closed.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Arithmetic Geometry"
+}

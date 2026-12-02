@@ -1,0 +1,27 @@
+{
+ "arxiv": "2604.09176",
+ "version": "v1",
+ "title": "Sharp threshold for reconstructing points on the line",
+ "authors": [
+  "Georgii Zakharov"
+ ],
+ "date": "2026-04-10",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "For a set of $n$ points $V \\subseteq \\mathbb{R}$ let $G(V, p)$ be the random graph on $V$ where each possible edge is present independently with probability $p$. We call a subset $U \\subseteq V$ {\\emph {reconstructible}} if every injection $\\varphi:V\\to \\mathbb{R}$ that preserves the distances along the edges of $G(V, p)$ also preserves all pairwise distances in $U$. How large is the size $\\mathsf{R}$ of a largest reconstructible subset? Girão, Illingworth, Michel, Powierski and Scott conjectured that the answer is linear whp when $p = (1+\\varepsilon)/n$ for every $\\varepsilon > 0$. In this paper, we show that for every $\\varepsilon>0$ whp there exists a reconstructible subset $U$ of the largest component $\\mathcal{C}$ of the 2-core satisfying $|U| = |V(\\mathcal{C})|(1-o(1))$, proving a stronger form of the conjecture. The bound is asymptotically best possible, since for $V \\subseteq \\mathbb{R}$ linearly independent over $\\mathbb{Q}$ it is straightforward to verify that $\\mathsf{R} \\leq \\max(2, |V(\\mathcal{C})|)$. Furthermore, we extend these results to every $\\varepsilon:= \\varepsilon(n)$ satisfying $\\varepsilon = ω(1/\\ln n)$.",
+ "problems": [
+  {
+   "id": "2604.09176-01",
+   "label": null,
+   "attribution": null,
+   "statement": "Let $V\\subseteq\\mathbb{R}$ with $|V|=n$. Let $G(V,p)$ be the random graph on vertex set $V$ in which each of the $\\binom n2$ pairs is an edge independently with probability $p$. A subset $U\\subseteq V$ is called *reconstructible* (with respect to $G=G(V,p)$) if every injection $\\varphi:V\\to\\mathbb{R}$ with $|\\varphi(x)-\\varphi(y)|=|x-y|$ for every edge $xy$ of $G$ also satisfies $|\\varphi(x)-\\varphi(y)|=|x-y|$ for all $x,y\\in U$. Let $\\mathsf R$ be the size of a largest reconstructible subset. \"Whp\" means with probability $\\to1$ as $n\\to\\infty$.\n\nConjecture (Zakharov, 2026). Take $p=\\lambda/n$. There exists a constant $C>0$ such that for every $\\varepsilon>0$:\n(i) if $\\lambda=1+\\frac{C+\\varepsilon}{\\ln n}$, then whp there is a reconstructible subset of size $\\Omega_\\varepsilon(n/\\ln^2 n)$;\n(ii) if $\\lambda=1+\\frac{C-\\varepsilon}{\\ln n}$, then whp every reconstructible subset has size $o(n/\\ln^2 n)$.\n\n(Context: in this regime the largest component of the 2-core has order $\\Theta(n/\\ln^2 n)$, so the conjecture says that reconstructing a constant fraction of the core has a sharp threshold at $C$.)\n\nAmbiguity: the source does not say how $V$ is quantified (for all sequences $V=V_n$? for $V$ linearly independent over $\\mathbb{Q}$/generic? may $C$ depend on $V$?). Part (ii) is presumably meant for generic $V$ (e.g. $\\mathbb{Q}$-linearly independent), since special configurations can make reconstruction easier. Whether $C$ is meant to be universal or to depend on $V$ is also not specified.",
+   "source_tex": "Let $V \\subseteq \\mathbb{R}$ with $|V|=n$ and let the set of known distances be distributed as in $G(V, \\lambda/n)$ for some parameter $\\lambda>0$.\n    There exists $C>0$ such that, for every $\\varepsilon > 0$,\n    \\begin{itemize}\n        \\item for $\\lambda = 1 +\\frac{C+\\varepsilon}{\\ln n}$, whp there exists a reconstructible subset of size $\\Omega_{\\varepsilon}\\left(\\frac{n}{\\ln^2n}\\right)$;\n        \\item  for $\\lambda = 1 +\\frac{C-\\varepsilon}{\\ln n}$, whp every reconstructible subset has size at most $o\\left(\\frac{n}{\\ln^2n}\\right)$.\n    \\end{itemize}",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Random & Probabilistic"
+}

@@ -1,0 +1,29 @@
+{
+ "arxiv": "2610.41984",
+ "version": "v1",
+ "title": "Hilton-Zhao vertex-splitting conjecture for triangle-free graphs",
+ "authors": [
+  "Xuli Qi",
+  "Xin Tian",
+  "Gregory Gutin"
+ ],
+ "date": "2026-10-30",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "Every graph obtained from a regular Class $1$ graph by a vertex-splitting is overfull and hence is of Class $2$; the central question is whether the resulting graph is edge-chromatic critical. We consider a revised version of the Hilton-Zhao vertex-splitting conjecture for triangle-free base graphs, excluding the known cubic exception that arises from the Wagner graph. Let $G$ be a connected $n$-vertex triangle-free $Δ$-regular Class $1$ graph, and let $G^{*}$ be obtained from $G$ by splitting one vertex into two adjacent vertices. We first show that any non-extreme vertex-splitting produces a $Δ$-critical graph provided $Δ>\\frac{n-1}{3}$. Consequently, for non-extreme vertex-splittings, the revised version of the conjecture is valid across its entire conjectured degree range, and indeed even under a slightly weaker degree condition. We next turn to arbitrary vertex-splittings, extreme ones included. It is shown that $G^*$ is $Δ$-critical provided $n \\ge 10$ and $Δ>\\frac{2n-3}{5}$. In addition, for $n>24$, the non-strict condition $Δ\\ge \\frac{2n-3}{5}$ is already sufficient. This extends the bipartite range $Δ>\\frac{2n}{5}$ to the boundary range that the bipartite argument does not cover. In particular, our arguments give a complete treatment of the case of triangle-free $6$-regular base graphs in the conjectured range. The proofs bring together structural properties of full-deficiency pairs, homomorphism theorems for dense triangle-free graphs, and Hamilton decompositions built via graph detachment.",
+ "problems": [
+  {
+   "id": "2610.41984-01",
+   "label": null,
+   "attribution": "Vertex-splitting conjecture",
+   "statement": "All graphs are finite and simple. $\\chi'(G)$ is the chromatic index; $G$ is Class 1 if $\\chi'(G)=\\Delta(G)$ and Class 2 if $\\chi'(G)=\\Delta(G)+1$. A Class 2 graph $G$ is $\\Delta$-critical if $\\chi'(H)<\\chi'(G)$ for every proper subgraph $H$. For a connected graph with no isolated vertices, this is equivalent to $\\chi'(G-e)=\\Delta(G)$ for every edge $e$.\n\nVertex-splitting: given $G$ and $v\\in V(G)$, form $G^*$ by replacing $v$ with two new adjacent vertices $v_1,v_2$ and partitioning $N_G(v)$ into two nonempty sets $A_1,A_2$, with $N_{G^*}(v_i)=A_i\\cup\\{v_{3-i}\\}$. If $G$ is $\\Delta$-regular of even order, then $G^*$ is overfull ($|E(G^*)|>\\Delta\\lfloor |V(G^*)|/2\\rfloor$) and so is Class 2.\n\nLet $\\Gamma$ be the Wagner graph (Möbius ladder) on $x_0,\\dots,x_7$ with $N(x_i)=\\{x_{i-1},x_{i+1},x_{i+4}\\}$ (indices mod 8). Let $W^*$ be the graph obtained from $\\Gamma$ by subdividing one chord $x_ix_{i+4}$. Up to isomorphism, $W^*$ arises from a vertex-splitting of $\\Gamma$.\n\nConjecture (revised Hilton–Zhao, 1997): Let $G$ be a connected $n$-vertex $\\Delta$-regular Class 1 graph with $\\Delta>n/3$, and let $G^*$ be obtained from $G$ by any vertex-splitting. If $G^*\\not\\cong W^*$, then $G^*$ is $\\Delta$-critical.\n\nNote on ambiguity: the displayed conjecture in the source omits 'connected', but the abstract and the literature assume it. Without connectedness the statement is trivially false. Take $G=K_4\\cup K_4$, with $n=8$ and $\\Delta=3>8/3$, which is Class 1. Split a vertex of one copy. The edges of the untouched $K_4$ are not critical. So connectedness must be assumed.",
+   "source_tex": "Let $G$ be an $n$-vertex $\\Delta$-regular Class~$1$\ngraph satisfying $\\Delta>\\frac{n}{3}$,\nand let $G^{*}$ be obtained from $G$ by a vertex-splitting. If $G^{*}$ is not isomorphic to the graph obtained from the\nWagner graph $\\Gamma$ by subdividing one of its four opposite chords, then $G^{*}$ is $\\Delta$-critical.",
+   "self_contained": false,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Graph Colouring"
+}

@@ -1,0 +1,27 @@
+{
+ "arxiv": "2603.29938",
+ "version": "v2",
+ "title": "Probabilistic counting lemma for $K_4$",
+ "authors": [
+  "Warach Veeranonchai"
+ ],
+ "date": "2026-03-31",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "The sparse analogue of Szemerédi's regularity method has played a central role in the development of extremal results for random graphs. While the sparse embedding lemma (the KLR conjecture) has been resolved, the corresponding sparse counting lemma remains widely open. The conjecture, formulated by Gerke, Marciniszyn, and Steger, states that for every fixed graph $H$ and any $β>0$, there exists $\\varepsilon>0$ such that the following holds. Consider a balanced blow-up of $H$ with vertex classes of size $n$, where each pair corresponding to an edge of $H$ forms an $(\\varepsilon)$-regular bipartite graph with exactly $m$ edges. Assume that $m$ is above the natural threshold $m \\gg n^{2-1/m_2(H)}$, then all but a $β^m$ proportion of such graphs contain at least $(1-δ)$ times the expected number of copies of $H$. In this paper, we establish the $H=K_4$ case of the conjecture.",
+ "problems": [
+  {
+   "id": "2603.29938-01",
+   "label": "conj: count",
+   "attribution": "Counting Lemma",
+   "statement": "Fix a finite simple graph $H$ (with at least one edge; in practice $|V(H)|\\ge 3$). For a bipartite graph between disjoint sets $V_1,V_2$ write $d(V_1',V_2')=e(V_1',V_2')/(|V_1'||V_2'|)$. The pair $(V_1,V_2)$ is \\emph{$(\\varepsilon)$-regular} if for all $V_1'\\subseteq V_1$, $V_2'\\subseteq V_2$ with $|V_1'|\\ge\\varepsilon|V_1|$, $|V_2'|\\ge\\varepsilon|V_2|$ we have $|d(V_1',V_2')-d(V_1,V_2)|\\le \\varepsilon\\, d(V_1,V_2)$. (This is the relative, sparse notion of regularity; the beginning of the definition is truncated in the excerpt, but the visible part matches this reading.)\n\nLet $\\mathcal G(H,n,m)$ be the family of graphs on $V=\\bigsqcup_{x\\in V(H)}V_x$ with $|V_x|=n$, whose edge set is $\\bigcup_{\\{x,y\\}\\in E(H)}E_{xy}$ with $E_{xy}\\subseteq V_x\\times V_y$ and $|E_{xy}|=m$. So $|\\mathcal G(H,n,m)|=\\binom{n^2}{m}^{|E(H)|}$. Let $\\mathcal G(H,n,m,\\varepsilon)$ be the subfamily in which every pair $(V_x\\cup V_y,E_{xy})$, $\\{x,y\\}\\in E(H)$, is $(\\varepsilon)$-regular. A copy of $H$ is \\emph{canonical} if every $x\\in V(H)$ is mapped into $V_x$. Let $\\mathcal F(H,n,m,\\delta)$ be the set of $G\\in\\mathcal G(H,n,m)$ with fewer than $(1-\\delta)\\,n^{|V(H)|}(m/n^2)^{|E(H)|}$ canonical copies of $H$. Let $m_2(H)=\\max\\{(|E(H')|-1)/(|V(H')|-2): H'\\subseteq H,\\ |V(H')|\\ge 3\\}$.\n\nConjecture (Gerke–Marciniszyn–Steger, the sparse probabilistic counting lemma): for every $H$ and every $\\beta>0$, $\\delta>0$ there exist $\\varepsilon>0$, $C>0$, $n_0$ such that for all $n\\ge n_0$ and all $m\\ge C n^{2-1/m_2(H)}$,\n\\[ |\\mathcal F(H,n,m,\\delta)\\cap \\mathcal G(H,n,m,\\varepsilon)| \\le \\beta^m \\binom{n^2}{m}^{|E(H)|}. \\]\nThe cited paper proves the case $H=K_4$. The conjecture remains open for general $H$; known cases include cycles, $K_3$ and now $K_4$.",
+   "source_tex": "\\label{conj: count}\nLet $H$ be a fixed graph. For any $\\beta > 0$ and $\\delta>0$, there exist constants $\\eps > 0$, $C>0$, and~$n_0 >0$ such that for all $m \\geq Cn^{2-1/m_2(H)}$ and~$n\\geq n_0$, we have\n\\[\n|\\F(H,n,m,\\delta) \\cap \\G(H, n, m, \\eps)| \\leq \\beta^m {n^2 \\choose m}^{|E(H)|}.\n\\]",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Random & Probabilistic"
+}

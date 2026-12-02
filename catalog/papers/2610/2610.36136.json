@@ -1,0 +1,53 @@
+{
+ "arxiv": "2610.36136",
+ "version": "v1",
+ "title": "Computations in weight 3 of higher Bloch groups",
+ "authors": [
+  "Herbert Gangl",
+  "Paul E. Gunnells",
+  "Dan Yasaki"
+ ],
+ "date": "2026-10-26",
+ "category": "math.NT",
+ "area": "Number Theory",
+ "abstract": "We computationally investigate a weight 3 analogue of the relationship between higher Bloch groups, algebraic K-theory, higher regulators, and special values of Dedekind zeta functions. In particular, for F a number field F, we define the pruned Bloch group B _3(F) and compare the covolume of its regulator lattice with zeta_F(3). We define a quantity kappa_3(F), which is conjecturally an integer, that is expected to be closely related to the order of K_4(O_F).",
+ "problems": [
+  {
+   "id": "2610.36136-01",
+   "label": "conj:kappa",
+   "attribution": null,
+   "statement": "Let $F$ be a number field of signature $(r_1,r_2)$, degree $n=r_1+2r_2$ and discriminant $\\Delta_F$. Let $\\zeta_F$ be its Dedekind zeta function. Let $w_3(F)$ be the integer defined in the paper (Corollary \"w3F\"). It is described as equal to $|K_5(\\mathcal O_F)_{\\mathrm{tors}}|$ up to a possible factor of 2; its exact definition is not given in the excerpt. Let $\\mathcal B_3(F)$ be the \"pruned\" third Bloch group of $F$ (paper's Definition def:working-bloch-group3). This is a variant of Zagier's $B_3(F)$, built as a subquotient of $\\mathbb Z[F]$ in which an element is treated as trivial when its single-valued trilogarithm vanishes. Its precise definition is not given in the excerpt. Let $\\mathcal L_3$ be the single-valued (Zagier) trilogarithm. Applying $\\mathcal L_3$ at the $r_2$ pairwise non-conjugate complex embeddings sends $\\mathcal B_3(F)$ to a lattice in $\\mathbb R^{r_2}$. Let $\\mathrm{reg}^{\\mathrm{Bl}}_3(F)$ be the covolume of that lattice; the normalization of the regulator map is fixed in the paper. Define\n$$\\kappa_3(F)=\\frac{\\sqrt{|\\Delta_F|}^{\\,5}}{2^{3r_1+5r_2}\\,3^{r_1+r_2}\\,\\pi^{3r_2}}\\cdot\\frac{w_3(F)\\,\\zeta_F(3)}{\\mathrm{reg}^{\\mathrm{Bl}}_3(F)}.$$\nConjecture: for every number field $F$, $\\kappa_3(F)\\in\\mathbb Z_{\\ge 1}$.\n\nRemarks: (i) The statement is not fully self-contained, because $w_3(F)$, $\\mathcal B_3(F)$ and the exact normalization of the regulator are defined only in the full paper. (ii) The case $r_2=0$ (totally real fields) is implicitly included; there the lattice lies in $\\mathbb R^0$ and the covolume is 1 by convention. (iii) The authors expect $\\kappa_3(F)$ to be closely related to $|K_4(\\mathcal O_F)|$, and sometimes equal to it, but not always.",
+   "source_tex": "\\label{conj:kappa}\nLet $F$ be a number field with signature $(r_1, r_2)$, degree $n = r_1 + 2r_2$, and discriminant $\\Delta_F$.  Define $\\kappa_3(F)$ to be the real number\n\\[\\kappa_3(F) = \\frac{\\sqrt{|\\Delta_F|}^{\\,5} }{2^{3 r_1+5 r_2}3^{r_1+r_2}\\pi^{3 r_2}}\\frac{w_3(F) \\zeta_F(3)}{\\reg^{\\bloch}_3(F)}.\\]\nThen $\\kappa_3(F) \\in \\ZZ_{\\geq 1}$.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2610.36136-02",
+   "label": "conj:liza",
+   "attribution": null,
+   "statement": "Let $F$ be a number field of signature $(r_1,r_2)$, degree $n=r_1+2r_2$, discriminant $\\Delta_F$. Let $\\zeta_F$ be its Dedekind zeta function and $\\zeta_F^*(-2)$ the leading nonzero Taylor coefficient of $\\zeta_F(s)$ at $s=-2$. Let $w_3(F)$ be the integer defined in the paper (Corollary \"w3F\"). It agrees with $|K_5(\\mathcal O_F)_{\\mathrm{tors}}|$ up to a possible factor of 2; the source text does not give its exact definition. Let $\\mathcal B_3(F)$ be the \"pruned\" third Bloch group of Zagier type (Definition \"working-bloch-group3\" of the paper; not reproduced in the given text). Let $\\mathrm{reg}_3^{\\mathrm{Bl}}(F)$ be the covolume of the lattice obtained by applying the single-valued trilogarithm $\\mathcal L_3$, at the $r_1+r_2$ inequivalent embeddings, to elements of $\\mathcal B_3(F)$. Define the real number\n$$\\kappa_3(F)=\\frac{\\sqrt{|\\Delta_F|}^{\\,5}}{2^{3r_1+5r_2}\\,3^{r_1+r_2}\\,\\pi^{3r_2}}\\cdot\\frac{w_3(F)\\,\\zeta_F(3)}{\\mathrm{reg}_3^{\\mathrm{Bl}}(F)}.$$\nConjecture: $\\kappa_3(F)\\in\\mathbb Z_{\\ge1}$, and\n$$\\pi^{2(r_1+r_2)}\\,\\zeta_F^*(-2)=q_{r_1,r_2}\\,\\frac{\\kappa_3(F)}{w_3(F)}\\,\\mathrm{reg}_3^{\\mathrm{Bl}}(F),\\qquad q_{r_1,r_2}=(-1)^{r_1}2^{r_1+2r_2}3^{r_1+r_2}.$$\nRemark: because $\\kappa_3(F)$ is defined as a real number through $\\zeta_F(3)$, the displayed identity follows formally from the functional equation of $\\zeta_F$ (up to checking the constants). Its real content is therefore the integrality conjecture for $\\kappa_3(F)$ (Conjecture \"conj:kappa\"), together with the implicit claim that $\\mathrm{reg}_3^{\\mathrm{Bl}}(F)$ is well defined, i.e. that $\\mathcal L_3(\\mathcal B_3(F))$ is a full-rank lattice of rank $r_1+r_2$. The definitions of $w_3(F)$ and $\\mathcal B_3(F)$ are not included in the given excerpt.",
+   "source_tex": "\\label{conj:liza} For a number field $F$ with signature $(r_1, r_2)$ we have\n\\[\\pi^{2(r_1+r_2)} \\zeta_F^*(-2) = q_{r_1,r_2}\\cdot \\frac{\\kappa_3(F)}{w_3(F)}{{\\reg}^{\\bloch}_3(F)}\\]\nwith $q_{r_1,r_2}={(-1)^{r_1}}{2^{r_1+2 r_2} 3^{r_1+r_2}}$.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2610.36136-03",
+   "label": "conj:kappa_revisit",
+   "attribution": null,
+   "statement": "Let $F$ be a number field of signature $(r_1,r_2)$, degree $n=r_1+2r_2$, discriminant $\\Delta_F$ and Dedekind zeta function $\\zeta_F$. Let $w_3(F)$ be the usual Borel/Harder number: the largest integer $N$ such that $\\mathrm{Gal}(F(\\mu_N)/F)$ has exponent dividing $3$ (by the paper's corollary, $w_3(F)=|K_5(\\mathcal O_F)_{\\rm tors}|$ if $r_1=0$ and $w_3(F)=2$ if $r_1>0$). Let $\\mathrm{reg}^{\\mathrm{Bl}}_3(F)$ be the covolume in $\\mathbb R^{r_1+r_2}$ of the lattice $\\Lambda_3(F)$ obtained as the image of the paper's \"pruned\" weight-3 Bloch group $\\widetilde{\\mathcal B}_3(F)$ (more precisely of $\\tilde A_3(F)=\\ker\\beta\\cap\\ldots\\subset\\mathbb Z[\\mathbb P^1(F^\\times)]$) under the (modified) single-valued trilogarithm $\\tilde{\\mathcal L}_3$, evaluated at one embedding from each pair of archimedean places. (The exact definition of the pruned Bloch group, of the map $\\beta$ to $F^\\times\\otimes\\tilde\\wedge^2F^\\times$, and of the normalization of $\\tilde{\\mathcal L}_3$ is given in the paper and is NOT reproduced in the supplied excerpt; the statement depends on these normalizations.) Define\n$$\\kappa_3(F)=\\frac{\\sqrt{|\\Delta_F|}^{\\,5}}{2^{3r_1+5r_2}\\,3^{r_1+r_2}\\,\\pi^{3r_2}}\\cdot\\frac{w_3(F)\\,\\zeta_F(3)}{\\mathrm{reg}^{\\mathrm{Bl}}_3(F)}=(-1)^{r_1}\\frac{\\zeta(2)^{r_1+r_2}}{2^{r_2}}\\frac{w_3(F)\\,\\zeta_F^*(-2)}{\\mathrm{reg}^{\\mathrm{Bl}}_3(F)},$$\nwhere $\\zeta_F^*(-2)$ is the leading Taylor coefficient of $\\zeta_F$ at $s=-2$ (order of vanishing $r_1+r_2$). Conjecture: for every number field $F$, $\\kappa_3(F)\\in\\mathbb Z_{\\ge 1}$. (Expected to be closely related to $|K_4(\\mathcal O_F)|$, in the spirit of the Lichtenbaum and Zagier conjectures.)",
+   "source_tex": "\\label{conj:kappa_revisit}\nFor a number field $F$ we have  $$\\kappa_3(F) \\in \\Z_{\\geq 1}.$$",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Algebraic Number Theory"
+}

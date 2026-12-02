@@ -1,0 +1,40 @@
+{
+ "arxiv": "2605.16921",
+ "version": "v1",
+ "title": "${\\mathrm{ASL}_n}(\\mathbb Z)$ invariant random subsets of $\\mathbb Z^n$",
+ "authors": [
+  "Mikołaj Frączyk",
+  "Simon Machado"
+ ],
+ "date": "2026-05-16",
+ "category": "math.PR",
+ "area": "Probability & Statistics",
+ "abstract": "We classify measures on $\\{0,1\\}^{\\mathbb{Z}^d}$, $d \\geq 3$, the space of subsets of $\\mathbb{Z}^d$, which are invariant under all affine special linear transformations. In other words, we classify simple point processes on $\\mathbb{Z}^d$ whose law is invariant under affine special linear transformations. We show that every such process is built from a random equivariant polynomial together with independent random sampling, a higher-order generalisation of the cut-and-project method: a random polynomial map is drawn from a distribution invariant under a natural action of $\\mathrm{SL}_d(\\mathbb{Z})$, each site is then retained independently with a probability determined by a measurable function of the polynomial's value, and the classical cut-and-project construction is recovered in the degree-one case. As a corollary, when the underlying $\\mathbb{Z}^d$-action is weakly mixing the measure must be a convex combination of Bernoulli shifts, in the spirit of de Finetti's theorem on exchangeable processes. Our theorem also makes precise how the Howe--Moore theorem fails for the pair $(\\mathrm{ASL}_d(\\mathbb{Z}), \\mathrm{SL}_d(\\mathbb{Z}))$. Motivated by this classification, we formulate a conjecture for $\\mathrm{ASL}_d(\\mathbb{R})$-invariant point processes on $\\mathbb{R}^d$, predicting that any such set decomposes into a Poisson part and a quasicrystal part. The proofs rely on the interaction between the Host--Kra theory of characteristic factors, Zimmer's theory of dynamical cocycles of simple Lie groups, and the dynamics of $\\mathrm{SL}_d(\\mathbb{Z})$-actions on homogeneous spaces.",
+ "problems": [
+  {
+   "id": "2605.16921-01",
+   "label": "conj-hard",
+   "attribution": null,
+   "statement": "Fix $d\\ge 2$. The source does not state the range of $d$ explicitly; the discrete theorem that motivates it is for $d\\ge 3$, so $d\\ge 3$ may be intended. Let $\\mathrm{ASL}_d(\\mathbb R)=\\mathrm{SL}_d(\\mathbb R)\\ltimes\\mathbb R^d$ act on $\\mathbb R^d$ by $x\\mapsto gx+v$. A point process on $\\mathbb R^d$ is a random locally finite (simple) subset $\\Lambda\\subset\\mathbb R^d$. It is $\\mathrm{ASL}_d(\\mathbb R)$-invariant if, for every $h\\in\\mathrm{ASL}_d(\\mathbb R)$, the set $h\\Lambda$ has the same law as $\\Lambda$.\n\nThe Poisson point process $\\Pi_\\eta$ of intensity $\\eta>0$ is the point process in which $|\\Pi_\\eta\\cap A|$ has mean $\\eta\\,\\mathrm{vol}(A)$ and the counts in disjoint sets are independent.\n\nTo define cut-and-project sets, take $m\\ge d$, write $\\mathbb R^m=\\mathbb R^d\\oplus\\mathbb R^{m-d}$, and fix a compact window $W\\subset\\mathbb R^{m-d}$ of positive Lebesgue measure. For a translate $\\mathcal L$ of a lattice in $\\mathbb R^m$, let $\\Lambda(\\mathcal L,W)$ be the projection to $\\mathbb R^d$ of $\\mathcal L\\cap(\\mathbb R^d\\times W)$. Suppose $\\mathrm{ASL}_d(\\mathbb R)$ acts on $\\mathbb R^m$, preserves the decomposition, and acts on the $\\mathbb R^d$ factor in the standard way. If $\\mathcal L$ is a random lattice translate whose law is invariant under this action, then $\\mathcal S=\\Lambda(\\mathcal L,W)$ is an $\\mathrm{ASL}_d(\\mathbb R)$-invariant random cut-and-project set.\n\nConjecture: Let $\\Lambda$ be an $\\mathrm{ASL}_d(\\mathbb R)$-invariant point process on $\\mathbb R^d$. Then at least one of the following holds:\n(i) $\\Lambda$ is a Poisson point process.\n(ii) There exist an $\\mathrm{ASL}_d(\\mathbb R)$-invariant random cut-and-project set $\\mathcal S$ and a coupling of $(\\Lambda,\\mathcal S)$ whose joint law is invariant under the diagonal action of $\\mathrm{ASL}_d(\\mathbb R)$, such that $\\Lambda\\cap\\mathcal S\\neq\\emptyset$ almost surely.\n\nAmbiguities not resolved by the source:\n- In (i), it is unclear whether \"Poisson\" also allows mixtures of Poisson processes with random intensity, or the trivial empty process. Mixtures are natural by the de Finetti analogy with the discrete case.\n- The range of $d$ is not given.\n- The precise allowed actions on $\\mathbb R^{m-d}$ follow Rühr–Smilansky–Weiss.",
+   "source_tex": "\\label{conj-hard}\nLet $\\Lambda$ be an $\\ASL_d(\\mathbb R)$-invariant point process. Then, either $\\Lambda$ is a Poisson point process, or there exists an $\\ASL_d(\\mathbb R)$-invariant random cut-and-project set $\\mathcal{S}$ and an $\\ASL_d(\\mathbb R)$-invariant coupling $(\\Lambda,\\mathcal{S})$, such that $\\Lambda\\cap \\mathcal{S}\\neq \\emptyset$ almost surely.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2605.16921-02",
+   "label": null,
+   "attribution": null,
+   "statement": "Let $d\\ge 2$ (the paper does not state the range of $d$ for this conjecture explicitly; its discrete main theorem assumes $d\\ge 3$, so the intended range may be $d\\ge 3$). Let $\\mathcal M(\\mathbb R^d)$ be the space of locally finite (simple) point configurations, i.e. locally finite subsets of $\\mathbb R^d$ (equivalently, locally finite counting measures), with the standard vague / Borel structure. A point process is a random element $\\Lambda$ of $\\mathcal M(\\mathbb R^d)$ with law $\\mu$. The affine special linear group $\\mathrm{ASL}_d(\\mathbb R)=\\mathrm{SL}_d(\\mathbb R)\\ltimes\\mathbb R^d$ acts on $\\mathbb R^d$ by $x\\mapsto gx+v$, and hence on $\\mathcal M(\\mathbb R^d)$. Suppose that $\\mu$ is $\\mathrm{ASL}_d(\\mathbb R)$-invariant, and that the measure-preserving action of the translation subgroup $\\mathbb R^d$ on $(\\mathcal M(\\mathbb R^d),\\mu)$ is weakly mixing. Conjecture: $\\Lambda$ is a Poisson point process (necessarily homogeneous, with a deterministic intensity $\\lambda\\in[0,\\infty)$; the case $\\lambda=0$, i.e. $\\Lambda=\\emptyset$ a.s., counts as trivially Poisson). Whether the process is required to have finite intensity is not stated in the source.",
+   "source_tex": "Let $\\Lambda$ be an $\\ASL_d(\\mathbb R)$-invariant point process with distribution $\\mu$. Suppose that $(\\mathcal M(\\mathbb R^d),\\mu)$ is weakly mixing as an action of $\\mathbb R^d$. Then $\\Lambda$ is a Poisson point process.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Probability"
+}

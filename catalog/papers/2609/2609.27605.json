@@ -1,0 +1,41 @@
+{
+ "arxiv": "2609.27605",
+ "version": "v1",
+ "title": "Symmetric polyhedral scenes and parallel redrawings",
+ "authors": [
+  "Signe Lundqvist",
+  "Bernd Schulze",
+  "Klara Stokes"
+ ],
+ "date": "2026-09-23",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "Liftings and parallel redrawings are classical topics in applied discrete geometry, concerned respectively with vertically lifting a $(d-1)$-picture -- a realisation of a vertex-hyperplane incidence geometry in $\\mathbb{R}^{d-1}$ -- to a $d$-dimensional polyhedral scene, and with redrawing a $d$-picture (or hyperplane arrangement) within $\\mathbb{R}^d$ while preserving prescribed hyperplane normals. In this paper, we develop a unified framework for the analysis of forced-symmetric liftings and forced-symmetric parallel redrawings. In particular, we show that the classical duality for these theories also appears in the forced-symmetric setting. We establish the orbit lifting matrix and the orbit concurrence geometry matrix, and show that they are the appropriate symmetry-adapted analogues of the standard lifting matrix and concurrence geometry (or parallel redrawing) matrix. We also make explicit the relationship with the orbit version of Whiteley's parallel design matrix for graphs. Using these tools, we derive necessary conditions for symmetric pictures to be forced-symmetric flat, and for symmetric hyperplane arrangements to be forced-symmetric robust, expressed as sparsity counts on the group-labelled quotient graphs associated with the symmetric incidence geometries. Finally, we discuss conjectures regarding the sufficiency of these conditions for generic configurations.",
+ "problems": [
+  {
+   "id": "2609.27605-01",
+   "label": "conj:sufficient",
+   "attribution": null,
+   "statement": "Setting. An incidence geometry is $S=(V,F;I)$ with $I\\subseteq V\\times F$ (vertices/points and faces/hyperplanes). A $(d-1)$-picture realizes $V$ as points of $\\mathbb{R}^{d-1}$ (faces as hyperplanes containing their incident points); a lifting assigns heights so that every face lifts to a non-vertical hyperplane of $\\mathbb{R}^d$ that contains its incident lifted points. A picture is *flat* if its only liftings are the trivial ones (a single hyperplane). Dually, a $d$-picture / hyperplane arrangement has *parallel redrawings*: positions of points and hyperplanes that keep every hyperplane normal fixed and preserve incidences; it is *robust* if the only parallel redrawings are trivial (translations and dilations). Let $\\Gamma$ be a finite group acting **freely** on $V$ and on $F$, preserving $I$, together with a faithful representation $\\tau:\\Gamma\\to O(d-1)$ (resp. $O(d)$); the picture/arrangement is $\\Gamma$-symmetric if positions are $\\tau$-equivariant. *Forced-symmetric flat* (resp. *robust*) means that every $\\Gamma$-symmetric lifting (resp. parallel redrawing) is trivial. The quotient is a group-labelled (gain) bipartite incidence graph on vertex orbits and face orbits. $\\Gamma$-generic: the coordinates of the orbit representatives are algebraically independent over $\\mathbb{Q}$ (subject to the symmetry constraints).\n\nConjecture (Lundqvist–Schulze–Stokes 2026). The necessary conditions of their Corollary 'sym_flat_nec' (gain-sparsity counts on the quotient gain graph, required for forced-symmetric flatness of a $\\Gamma$-symmetric picture) and of Corollary 'sym_robust_nec' (gain-sparsity counts required for forced-symmetric robustness of a $\\Gamma$-symmetric hyperplane arrangement) are also sufficient for $\\Gamma$-generic pictures and hyperplane arrangements.\n\nAMBIGUITY / MISSING DATA: the exact sparsity counts in those corollaries are not reproduced in the excerpt. They are symmetric analogues of Whiteley's picture-theorem count (roughly $|I'|\\le |V'|+d|F'|-d$ over nonempty subsets, modified depending on whether the subset's gain group is balanced or not, and on the dimension of the trivial motions fixed by $\\tau$). Without the original corollaries the precise statement cannot be fixed, nor can it be said for which dimensions $d$ and groups $\\Gamma$ it is claimed (implicitly: every $d$ and every finite group acting freely, with any $\\tau$). Tanigawa already proved the case of graphs in the plane (symmetric parallel designs).",
+   "source_tex": "The necessary conditions of Corollary \\ref{cor:sym_flat_nec} and Corollary \\ref{cor:sym_robust_nec} are sufficient for $\\Gamma$-generic pictures and hyperplane arrangements.\n    \\label{conj:sufficient}",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2609.27605-02",
+   "label": "conj:sufficient_alternative",
+   "attribution": null,
+   "statement": "Setting (as far as it can be reconstructed from the excerpt). Let $\\Gamma$ be a finite group acting freely or not on an incidence geometry $S=(P,H;I)$ (points $P$, hyperplanes/hyperedges $H$, incidences $I$), and let $\\tau:\\Gamma\\to GL(\\mathbb{R}^{d-1})$ be a representation. A $(d-1)$-picture is a map $x:P\\to\\mathbb{R}^{d-1}$ (together with hyperplanes containing the incident points); it is $\\Gamma$-symmetric if $x(\\gamma p)=\\tau(\\gamma)x(p)$. A forced-symmetric lifting with respect to a character $\\chi:\\Gamma\\to\\{\\pm1\\}$ assigns heights $y:P\\to\\mathbb{R}$ with $y(\\gamma p)=\\chi(\\gamma)y(p)$ such that, for each hyperedge, the lifted points $(x(p),y(p))\\in\\mathbb{R}^d$ are co-hyperplanar. The picture is forced-symmetric flat if the only such liftings are the trivial ones (those coming from a single hyperplane, restricted to the symmetry). Dually, a $\\Gamma$-symmetric hyperplane arrangement / $d$-picture is forced-symmetric robust if every forced-symmetric parallel redrawing (preserving all hyperplane normals) is trivial (translation/dilation compatible with the symmetry). The paper introduces an orbit lifting matrix and an orbit concurrence geometry matrix and, in Corollaries \"cor:sym_flat_nec\" and \"cor:sym_robust_nec\", derives necessary conditions for forced-symmetric flatness / robustness, given as sparsity counts (of the form $|I'|\\le a|P'|+b|H'|-c$ for all sub-incidence structures of the $\\Gamma$-labelled quotient (gain) graph, with constants depending on $d$, $\\Gamma$, $\\tau$, $\\chi$). THE EXACT COUNTS ARE NOT GIVEN IN THE EXCERPT.\n\nFor $(d+1)$-uniform hypergraphs (each hyperedge contains $d+1$ points), a representative hyperedge $e=\\{\\gamma_1p_1,\\dots,\\gamma_{d+1}p_{d+1}\\}$ of a hyperedge orbit yields the equation\n$$\\det\\begin{pmatrix}\\tau(\\gamma_1)x(p_1)&\\cdots&\\tau(\\gamma_{d+1})x(p_{d+1})\\\\ \\chi(\\gamma_1)y(p_1)&\\cdots&\\chi(\\gamma_{d+1})y(p_{d+1})\\\\ 1&\\cdots&1\\end{pmatrix}=0. \\quad (*)$$\n\nConjecture. For $\\Gamma$-generic pictures (resp. $\\Gamma$-generic hyperplane arrangements), the necessary sparsity conditions of the two corollaries are also sufficient for forced-symmetric flatness (resp. forced-symmetric robustness), provided that no hyperedge orbit $e$ has its equation $(*)$ identically satisfied in the variables $y(p_i)$ (e.g. this degeneracy occurs when all $d+1$ points of $e$ lie in one vertex orbit and $\\chi$ is trivial).\n\nAmbiguities: the precise sparsity counts, the class of groups/representations (the text says any subgroup of $GL$ is allowed for the determinant formulation, but the corollaries may assume orthogonal groups), whether the conjecture is restricted to $(d+1)$-uniform hypergraphs, and the exact meaning of \"$\\Gamma$-generic\" are not fixed by the excerpt.",
+   "source_tex": "The necessary conditions of Corollary \\ref{cor:sym_flat_nec} and Corollary \\ref{cor:sym_robust_nec} are sufficent for $\\Gamma$-generic pictures and hyperplane arrangements, provided that equation \\eqref{eq:scenes_determinant_orbit} is not satisfied for all choices of $y(p_i)$ for some orbit of edges $e=\\{\\gamma_1p_1,\\ldots,\\gamma_{d+1}p_{d+1}\\}$.\n    \\label{conj:sufficient_alternative}",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Matroids"
+}

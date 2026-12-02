@@ -1,0 +1,30 @@
+{
+ "arxiv": "2606.24763",
+ "version": "v1",
+ "title": "Asymmetric induced saturation",
+ "authors": [
+  "Xinyue Fan",
+  "Sahab Hajebi",
+  "Sepehr Hajebi",
+  "Sophie Spirkl"
+ ],
+ "date": "2026-06-23",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "For which graphs $H$ does there exist a graph $G$ with at least one edge and no induced subgraph isomorphic to $H$, such that deleting any edge of $G$ creates an induced copy of $H$? We call such a graph \"$H$-deletion-saturated\". This version of the well-studied notion of \"$H$-induced-saturated\" graphs -- where both adding and deleting any edge creates an induced copy of $H$ -- appears more tractable. For example, while it remains wide open whether $H$-induced-saturated graphs exist for every even cycle $H$, we proved recently that deletion-saturated graphs exist for all even cycles. In fact, apart from complete graphs, no graph $H$ is known for which $H$-deletion-saturated graphs do not exist. We conjecture that $H$-deletion-saturated graphs exist for every non-complete graph $H$, and prove this conjecture for several types of graphs, including: complete bipartite graphs with parts of unequal size, triangle-free graphs with one cycle, graphs with two leaves at distance at most three, and line graphs of trees. In fact, in all cases, we prove the conjecture for substantially more general families. We also verify our conjecture for every graph $H$ on at most six vertices.",
+ "problems": [
+  {
+   "id": "2606.24763-01",
+   "label": "conj:maindeletion",
+   "attribution": null,
+   "statement": "All graphs are finite and simple. For graphs $G,H$, say $G$ is $H$-free if $G$ has no induced subgraph isomorphic to $H$. A graph $G$ is \\emph{$H$-deletion-saturated} if (i) $G$ is $H$-free, (ii) $E(G)\\neq\\varnothing$, and (iii) for every edge $e\\in E(G)$, the graph $G-e$ (same vertex set, edge $e$ removed) contains an induced copy of $H$. $H$ is \\emph{deletion-normal} if some $H$-deletion-saturated graph $G$ exists. Similarly, $G$ is \\emph{$H$-addition-saturated} if $G$ is $H$-free, $G$ is not complete ($E(\\overline G)\\neq\\varnothing$), and for every non-edge $e$ of $G$, $G+e$ contains an induced copy of $H$; $H$ is \\emph{addition-normal} if such a $G$ exists.\n\nConjecture. Every non-complete graph $H$ (so $H$ has at least two vertices and at least one non-edge) is deletion-normal. Equivalently (by taking complements: $G$ is $H$-deletion-saturated iff $\\overline G$ is $\\overline H$-addition-saturated), every graph $H$ with at least one edge is addition-normal.\n\n(Complete graphs $K_n$, $n\\ge 2$, are not deletion-normal, since deleting an edge can never create an induced $K_n$. The authors prove the conjecture for all $H$ on at most 6 vertices and for several infinite families: complete multipartite graphs with a unique largest part, certain balanced complete multipartite graphs, graphs with two leaves at distance $\\le 3$, line graphs of trees, even cycles, etc.)",
+   "source_tex": "\\label{conj:maindeletion}\nEvery non-complete graph $H$ is deletion-normal. Equivalently, every non-edgeless graph $H$ is addition-normal.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Graph Theory"
+}

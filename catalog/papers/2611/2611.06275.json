@@ -1,0 +1,30 @@
+{
+ "arxiv": "2611.06275",
+ "version": "v1",
+ "title": "On generalized $k$-token graphs with distinguishable tokens and a maximum capacity of $s$ tokens per vertex",
+ "authors": [
+  "Yiting Cai",
+  "Cristina Dalfó",
+  "Blas Fernández",
+  "Miquel Àngel Fiol"
+ ],
+ "date": "2026-11-04",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "Supertoken graphs \\(F^s_{k\\times1}(G)\\), also known as generalized token graphs, model configurations of \\(k\\) distinguishable tokens on a graph \\(G\\), with at most \\(s\\) tokens at each vertex. We study structural and metric properties of these graphs in terms of the base graph. For regular \\(G\\), we characterize when \\(F^s_{k\\times1}(G)\\) is regular. We show that bipartiteness is inherited from \\(G\\) and characterize it for complete base graphs. For \\(s\\ge2\\), we characterize connectedness and show that \\(t\\)-vertex-connectivity of \\(G\\) implies \\(t\\)-vertex-connectivity of the supertoken graph. We obtain exact diameter formulas in several regimes, including complete graphs and stars, and derive lower bounds and a conjectured formula for odd cycles. We also determine the clique number, give bounds and equality conditions for the chromatic number, and characterize planarity for complete base graphs.",
+ "problems": [
+  {
+   "id": "2611.06275-01",
+   "label": "conj:odd-cycle-diam",
+   "attribution": null,
+   "statement": "Let $G$ be a simple graph and let $k,s\\ge1$ be integers. The supertoken graph (generalized $k$-token graph with distinguishable tokens and capacity $s$) $F^s_{k\\times1}(G)$ is the graph whose vertices are the $k$-tuples $\\mathbf{x}=(x_1,\\dots,x_k)\\in V(G)^k$ such that every vertex of $G$ appears at most $s$ times among $x_1,\\dots,x_k$ (token $i$ sits at vertex $x_i$). Two configurations $\\mathbf{x},\\mathbf{y}$ are adjacent if and only if they differ in exactly one coordinate $i$ and $x_iy_i\\in E(G)$. In words, a single token moves along an edge of $G$ to a vertex that holds fewer than $s$ tokens. (This adjacency rule is the standard one implied by the abstract; the excerpt itself does not restate it.) Let $C_n$ be the cycle with vertex set $\\mathbb{Z}_n$.\n\nConjecture. Let $n=2m+1\\ge3$ and let $s,k$ be integers with $2\\le s<k<(2m+1)s$. Then\n$$\\operatorname{diam}\\bigl(F^s_{k\\times1}(C_{2m+1})\\bigr)=\\begin{cases} km+\\left\\lfloor \\frac{k}{2s}\\right\\rfloor, & s<k\\le 2ms,\\\\ km, & 2ms<k<(2m+1)s.\\end{cases}$$\n\nThe paper proves the lower bound (that $\\operatorname{diam}$ is at least the right-hand side) for all these parameters. It proves equality when $s<k<2s$ and when $n=3$. It also checks equality by computer for $(n,s)=(5,2)$ with $k=3..9$, $(5,3)$ with $k=4..14$, $(5,4)$ with $k\\in\\{8,12,16,17\\}$, $(7,2)$ with $k=3..13$, $(7,3)$ with $k=6,7,8$, and $(9,2)$ with $k=3..6$. The open part is the matching upper bound.",
+   "source_tex": "\\label{conj:odd-cycle-diam}\nLet $n=2m+1\\ge3$ and $2\\le s<k<(2m+1)s$. Then\n$$\n\\operatorname{diam}(F^s_{k\\times1}(C_{2m+1}))=\n\\begin{cases}\nkm+\\left\\lfloor\\dfrac{k}{2s}\\right\\rfloor,\n &s<k\\le2ms,\\\\[2mm]\nkm,&2ms<k<(2m+1)s.\n\\end{cases}\n$$",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Structural Graph Theory"
+}

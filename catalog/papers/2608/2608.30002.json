@@ -1,0 +1,63 @@
+{
+ "arxiv": "2608.30002",
+ "version": "v2",
+ "title": "Avoiding patterns with three distinct letters in Canon permutations",
+ "authors": [
+  "Umesh Shankar"
+ ],
+ "date": "2026-08-30",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "We study avoidance of patterns of length $3$ with three distinct letters in canon permutations. We reduce the problem to studying pattern avoidance in lattice words and show that there are $6$ such pattern avoiding classes. This shows that there are $12$ classes for the original Canon permutation pattern avoidance problem. We also give descent refinements for these classes and classify the patterns for which the descent enumeration gives palindromic and $γ$-positive polynomials. When the polynomials are $γ$-positive, we explain the $γ$-positivity through a group action analogous to Foata-Strehl valley hopping. Additionally, we study the avoidance of patterns in the relabelling orbit of $1213, 12112, 1231$ after a conjecture about their cardinalities by Laudone and give bijective proofs for the results.",
+ "problems": [
+  {
+   "id": "2608.30002-01",
+   "label": "conj:B-real-rooted",
+   "attribution": null,
+   "statement": "Context (Shankar, \"Avoiding patterns with three distinct letters in Canon permutations\", 2026). Canon permutations are words in which each letter of [n] appears k times and the subword of the first copies of the letters has the same relative order as the subword of the second copies, and so on. Pattern avoidance in canon permutations with patterns of length 3 with three distinct letters is reduced to pattern avoidance in lattice (Yamanouchi/ballot) words. One of the resulting enumeration sequences is called $(B_k)_{k\\ge 0}$, and $\\mathsf{B}_k(x)$ is its descent refinement: $\\mathsf{B}_k(x)=\\sum_w x^{\\operatorname{des}(w)}$, where the sum runs over the lattice words in the corresponding pattern-avoiding class of size parameter $k$, and $\\operatorname{des}$ is the number of descents. **Ambiguity:** the excerpt does not give the exact definition of $\\mathsf{B}_k(x)$: which pattern class, which size parameter, and which descent convention. You must recover it from Sections 3–5 of the paper.\n\nConjecture. For every $k\\ge 1$, the polynomial $\\mathsf{B}_k(x)\\in\\mathbb{Z}_{\\ge0}[x]$ has only real roots.",
+   "source_tex": "\\label{conj:B-real-rooted}\nFor every \\(k\\geq1\\), the polynomial \\(\\Bsf_k(x)\\) is real-rooted.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2608.30002-02",
+   "label": "conj:Q-nonalgebraic",
+   "attribution": null,
+   "statement": "Context (Shankar, \"Avoiding patterns with three distinct letters in Canon permutations\"): canon permutations are reduced to lattice words, and for one of the length-3 patterns with three distinct letters the avoiding lattice words are counted by a sequence $(Q_k)_{k\\ge0}$, with descent refinement $\\mathsf{Q}_k(x)$. The paper gives a multisum formula for it (Theorem \"Q-multisum\", with parameters $(b,c,r)$). Let $Q(z)=\\sum_{k\\ge0} Q_k z^k$. The paper says $Q(z)$ is D-finite, meaning it satisfies a linear ODE with polynomial coefficients.\n\nConjecture: $Q(z)$ is transcendental over $\\mathbb{Q}(z)$, i.e., there is no nonzero polynomial $P(z,y)\\in\\mathbb{Q}[z,y]$ with $P(z,Q(z))=0$.\n\nAMBIGUITY: the excerpt does not define $Q_k$. It does not say which pattern, the exact lattice-word convention (the alphabet, how many times each letter appears, the role of $k$), or the multisum formula. The statement cannot be fixed without the full paper.",
+   "source_tex": "\\label{conj:Q-nonalgebraic}\nThe D-finite series \\(Q(z)\\) is transcendental over \\(\\Q(z)\\).",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2608.30002-03",
+   "label": "conj:Q-logconcave",
+   "attribution": null,
+   "statement": "Context (Shankar, \"Avoiding patterns with three distinct letters in Canon permutations\"): pattern avoidance of length-3 patterns with three distinct letters in canon permutations is reduced to pattern avoidance in lattice words (Yamanouchi-type words in which, for each prefix, letter i occurs at least as often as letter i+1, each letter appearing a fixed number of times). Among the resulting classes, one yields an integer sequence $(Q_k)_{k\\ge0}$, which has a D-finite generating function $Q(z)=\\sum_k Q_k z^k$ and an explicit multisum formula in parameters $(b,c,r)$ (the paper's Theorem \"Q-multisum\"). $\\mathsf{Q}_k(x)$ is the descent refinement: $\\mathsf{Q}_k(x)=\\sum_{w} x^{\\operatorname{des}(w)}$, summed over the words $w$ of size $k$ in that class, so $\\mathsf{Q}_k(1)=Q_k$.\n\nConjecture: for every $k\\ge1$, the coefficient sequence of $\\mathsf{Q}_k(x)$ is log-concave, i.e. $q_{k,i}^2\\ge q_{k,i-1}q_{k,i+1}$ for all $i$, and therefore unimodal (it has no internal zeros).\n\nAMBIGUITY / MISSING DEFINITIONS: the excerpt does not say which lattice-word class (which pattern, which alphabet size or multiplicity, and how the index $k$ is defined) defines $Q_k$. It also does not give the exact definition of descent used for $\\mathsf{Q}_k(x)$ or the multisum formula. These must be taken from earlier sections of the paper before the statement is fully pinned down.",
+   "source_tex": "\\label{conj:Q-logconcave}\nFor every \\(k\\geq1\\), the coefficients of \\(\\Qsf_k(x)\\) are log-concave and\ntherefore unimodal.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2608.30002-04",
+   "label": "conj:moment-property",
+   "attribution": null,
+   "statement": "Context (from Shankar, \"Avoiding patterns with three distinct letters in Canon permutations\"): the paper classifies the avoidance classes of patterns of length 3 with three distinct letters in Canon permutations, reducing the problem to pattern avoidance in lattice words. Two of the resulting enumerating sequences are denoted $(B_k)_{k\\ge0}$ and $(Q_k)_{k\\ge0}$. Their descent refinements are $\\mathsf{B}_k(x)$ and $\\mathsf{Q}_k(x)$. $Q(z)=\\sum_k Q_k z^k$ is D-finite and has a multisum formula (Theorem thm:Q-multisum). **The exact combinatorial definitions of $B_k$ and $Q_k$, meaning which forbidden pattern set, which alphabet size and what the index $k$ counts, are NOT given in the excerpt. They must be taken from the body of the paper.** Ambiguity: it is not stated whether $k$ is the number of copies of each letter or the alphabet size.\n\nConjecture. Each of the sequences $(B_k)_{k\\ge0}$ and $(Q_k)_{k\\ge0}$ is a Stieltjes moment sequence. That is, for each sequence $(a_k)$ there is a positive Borel measure $\\mu$ on $[0,\\infty)$ with $a_k=\\int x^k\\,d\\mu(x)$ for all $k\\ge0$. Equivalently, the infinite Hankel matrix $(a_{i+j})_{i,j\\ge0}$ is totally nonnegative: every minor is $\\ge 0$. Another equivalent form: the ordinary generating function $\\sum_k a_k z^k$ has an S-fraction $\\cfrac{a_0}{1-\\cfrac{\\alpha_1 z}{1-\\cfrac{\\alpha_2 z}{1-\\cdots}}}$ with all $\\alpha_i\\ge0$. The paper verifies that all 3431 minors of the leading $7\\times7$ Hankel matrix are positive for both sequences.",
+   "source_tex": "\\label{conj:moment-property}\nBoth $(B_k)_{k\\geq0}$ and $(Q_k)_{k\\geq0}$ are Stieltjes moment sequences;\nequivalently, their infinite Hankel matrices are totally nonnegative.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Permutations & Patterns"
+}

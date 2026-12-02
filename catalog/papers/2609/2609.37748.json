@@ -1,0 +1,28 @@
+{
+ "arxiv": "2609.37748",
+ "version": "v1",
+ "title": "Forbidden subposet problems in the linear lattice",
+ "authors": [
+  "Balázs Patkós",
+  "Casey Tompkins"
+ ],
+ "date": "2026-09-29",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "We study weak and strong forbidden subposet problems in the linear lattice $L_n(q)$. We show that the $q$-analogues of the Bukh--Griggs--Lu conjecture fail for every prime power $q$. If $q\\ge 3$ and $n$ and $d$ have opposite parity, then $La_q(n,L_d(q))=La_q^*(n,L_d(q))=Σ_q(n,d)$. We also show that $La_q(n,D_s)=La_q^*(n,D_s)=Σ_q(n,2)$ for $2\\le s\\le q$ and all $n$, and for $s=q+1$ when $n$ is odd. For $n$ even, a maximum strong $D_{q+1}$-free family can be contained from the three middle layers. The case $s=2$ settles the $q$-analog of the diamond conjecture in the affirmative.",
+ "problems": [
+  {
+   "id": "2609.37748-01",
+   "label": "conj",
+   "attribution": null,
+   "statement": "Let $q$ be a prime power and let $L_n(q)$ be the poset of all linear subspaces of $\\mathbb F_q^n$ ordered by inclusion. For a finite poset $P$, a family $\\mathcal F\\subseteq L_n(q)$ is *strong (induced) $P$-free* if there is no subfamily $\\mathcal G\\subseteq\\mathcal F$ such that $(\\mathcal G,\\subseteq)$ is isomorphic to $P$ as a poset (an induced copy). Let $\\operatorname{La}_q^*(n,P)$ be the maximum size of such a family. (The weak version $\\operatorname{La}_q(n,P)$ forbids non-induced copies too, i.e. injections $f:P\\to\\mathcal F$ with $x<y\\Rightarrow f(x)\\subsetneq f(y)$; then $\\operatorname{La}_q(n,P)\\le\\operatorname{La}_q^*(n,P)$.) Let $L_d(q)$ be the subspace lattice of $\\mathbb F_q^d$, viewed as a poset. Let $\\Sigma_q(n,d)$ be the sum of the $d$ largest Gaussian binomial coefficients $\\binom{n}{k}_q$, $0\\le k\\le n$ (these are the sizes of the $d$ middle layers).\nConjecture: for every fixed prime power $q$ and fixed integer $d\\ge 2$,\n$$\\operatorname{La}_q^*(n,L_d(q))=(1+o(1))\\,\\Sigma_q(n,d)\\quad (n\\to\\infty).$$\nNote: the union of the $d$ largest layers contains no chain of length $d+1$ and hence no (even weak) copy of $L_d(q)$, whose height is $d+1$, so the lower bound $\\ge\\Sigma_q(n,d)$ is trivial; the content is the upper bound. The paper proves exact equality $\\operatorname{La}_q^*=\\operatorname{La}_q=\\Sigma_q(n,d)$ when $q\\ge 3$ and $n,d$ have opposite parity; the open cases are $q=2$ (any parity) and $q\\ge3$ with $n\\equiv d \\pmod 2$. The precise meaning of \"strong\" is inferred from standard terminology (La^* = induced version), and is not spelled out in the given excerpt.",
+   "source_tex": "\\label{conj}\nFor every fixed prime power $q$ and every fixed integer $d\\ge 2$, if $n$ tends to infinity, then\n\\[\n\\operatorname{La}_q^*(n,L_d(q))\n  = (1+o(1))\\Sigma_q(n,d).\n\\]",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Partitions & q-Series"
+}

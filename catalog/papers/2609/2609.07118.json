@@ -1,0 +1,27 @@
+{
+ "arxiv": "2609.07118",
+ "version": "v1",
+ "title": "A note on near alternating sign matrices with prescribed row and column weights",
+ "authors": [
+  "Tommaso Traetta"
+ ],
+ "date": "2026-09-07",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "We study near alternating sign matrices with prescribed row and column weights. After recalling the basic definitions and the necessary conditions coming from the Gale--Ryser theorem, we give a graph-theoretic characterization of the existence problem. More precisely, we show that a near alternating sign matrix with prescribed row and column weight sequences exists if and only if there exists a binary array with the same weights whose associated adjacency graph is bipartite. This reformulation shows that the Gale--Ryser conditions are not sufficient in general. We then formulate a natural conjecture up to permutations of the row and column weight sequences, and present some positive results, based on convex binary arrays and composition constructions.",
+ "problems": [
+  {
+   "id": "2609.07118-01",
+   "label": "conj:main",
+   "attribution": null,
+   "statement": "**Definitions.** Let $\\Psi(m,n)$ be the set of $m\\times n$ arrays with entries in $\\{0,1,-1\\}$. The *weight* of a row or column is its number of nonzero entries. A *near alternating sign matrix* $\\mathrm{NASM}(m,n;\\mathbf h,\\mathbf k)$ is an array $A\\in\\Psi(m,n)$ such that:\n- the nonzero entries alternate in sign along every row and every column (reading left to right and top to bottom, skipping zeros), with no condition on the first or last nonzero entry or on the row and column sums;\n- row $i$ has weight $h_i$ and column $j$ has weight $k_j$, where $\\mathbf h=(h_1,\\dots,h_m)$ and $\\mathbf k=(k_1,\\dots,k_n)$.\n\n$\\mathrm{NASM}(m,n;[\\mathbf h],[\\mathbf k])$ means a NASM whose row-weight sequence is some permutation of $\\mathbf h$ and whose column-weight sequence is some permutation of $\\mathbf k$.\n\n**Equivalent form (Theorem in the paper).** Let $\\Phi(m,n;\\mathbf h,\\mathbf k)$ be the set of $0/1$ arrays with row sums $\\mathbf h$ and column sums $\\mathbf k$. For such an array $A$, let $\\Gamma(A)$ be the graph whose vertices are the cells containing a 1. Two cells are adjacent when they lie in the same row or the same column and no other 1 lies between them. A $\\mathrm{NASM}(m,n;\\mathbf h,\\mathbf k)$ exists if and only if some $A\\in\\Phi(m,n;\\mathbf h,\\mathbf k)$ has $\\Gamma(A)$ bipartite.\n\n**Necessary conditions (Lemma \"nec\", by Gale–Ryser).** Let $h_i,k_j$ be positive integers with\n- $1\\le h_i\\le n$ and $1\\le k_j\\le m$;\n- $\\sum_i h_i=\\sum_j k_j$;\n- the dominance condition $\\sum_{i=1}^{t} h^{\\downarrow}_i\\le\\sum_{j=1}^{n}\\min(k_j,t)$ for all $t$, where $h^{\\downarrow}$ is $\\mathbf h$ sorted in nonincreasing order.\n\nEquivalently, $\\Phi(m,n;\\mathbf h,\\mathbf k)\\neq\\emptyset$. The exact wording of Lemma nec is not given in the excerpt. It is presumably exactly the Gale–Ryser conditions; this is an ambiguity to confirm.\n\n**Conjecture.** If $\\mathbf h,\\mathbf k$ satisfy these conditions, then a $\\mathrm{NASM}(m,n;[\\mathbf h],[\\mathbf k])$ exists. Equivalently, for suitable permutations $\\sigma,\\tau$ there is a 0/1 array with row sums $\\mathbf h^\\sigma$ and column sums $\\mathbf k^\\tau$ whose graph $\\Gamma$ is bipartite.\n\nThe paper notes this fails without permuting (for example, $\\mathbf h=\\mathbf k=(3,2,3)$), but holds for $(3,3,2)$.",
+   "source_tex": "\\label{conj:main}\nLet $\\h$ and $\\k$ be two sequences of positive integers  satisfying the conditions of Lemma \\ref{nec}. Then there exists a \\NASM$(m,n;[\\h],[\\k])$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Other Combinatorics"
+}

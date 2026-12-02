@@ -1,0 +1,42 @@
+{
+ "arxiv": "2604.01143",
+ "version": "v2",
+ "title": "Inversion monotonicity in subclasses of the 1324-avoiders",
+ "authors": [
+  "Anders Claesson",
+  "Svante Linusson",
+  "Henning Ulfarsson",
+  "Emil Verkama"
+ ],
+ "date": "2026-04-01",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "We prove injectively that the pattern-avoiding permutation classes $\\mathrm{Av}(1324, 231)$ and $\\mathrm{Av}(1324, 2314, 3214, 4213)$ are inversion monotone: for every $k$, the number of length-$n$ permutations with $k$ inversions in either class is weakly increasing in $n$. These are the first known nontrivial examples of the phenomenon. The latter is a special case of a general construction. We also characterize the finitely based permutation classes in which the number of length-$n$ members with a fixed number of inversions stabilizes as $n$ grows, and determine the limiting values for all classes $\\mathrm{Av}(1324, p)$ with $p \\in S_4$. Connections to several nice families of integer partitions are revealed. Lastly, we show that for asymptotically almost every pattern $p \\in \\mathrm{Av}(1324)$, the class $\\mathrm{Av}(1324, p)$ is inversion monotone in the region $n \\geq \\frac{k+7}{2}$, expanding on the work of Linusson and Verkama. This work is motivated by the conjectures of Claesson, Jelínek and Steingrímsson that $\\mathrm{Av}(1324)$, and more generally $\\mathrm{Av}(p)$ for every nonidentity pattern $p$, is inversion monotone.",
+ "problems": [
+  {
+   "id": "2604.01143-01",
+   "label": "conj:invomono",
+   "attribution": "Conjecture 20 in",
+   "statement": "For a permutation pattern $p$ (a permutation of $[m]$, $m\\ge 1$), let $\\mathrm{Av}_n^k(p)$ denote the set of permutations $\\sigma\\in S_n$ that avoid $p$ (no subsequence of $\\sigma$ is order-isomorphic to $p$) and have exactly $k$ inversions, i.e. $|\\{(i,j): i<j,\\ \\sigma(i)>\\sigma(j)\\}| = k$. Let $\\mathrm{av}_n^k(p)=|\\mathrm{Av}_n^k(p)|$. The pattern $p$ is called inversion monotone if $\\mathrm{av}_n^k(p)\\le \\mathrm{av}_{n+1}^k(p)$ for all $n\\ge 0$ and all $k\\ge 0$.\n\nConjecture (Claesson–Jelínek–Steingrímsson 2012, Conj. 20): every pattern $p$ that is not an identity permutation $12\\cdots m$ is inversion monotone.\n\nRemarks: the identity patterns fail (for fixed $k$, $\\mathrm{av}_n^k(12\\cdots m)=0$ for $n$ large). If $p$ does not start with $1$ or does not end with its maximum, the statement is trivial (append $n+1$ at the end, or the symmetric construction). So the open content concerns non-identity patterns $p$ with $p(1)=1$ and $p(m)=m$, the smallest being $1324$. The special case $p=1324$ would imply that the Stanley–Wilf limit of $\\mathrm{Av}(1324)$ is below $13.002$.",
+   "source_tex": "\\label{conj:invomono}\n  All patterns, except for the identity patterns, are inversion monotone.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2604.01143-02",
+   "label": "conj:building bases",
+   "attribution": null,
+   "statement": "For a finite set $B$ of permutations (patterns), let $\\mathrm{Av}_n(B)$ be the set of permutations of $[n]$ that contain no pattern from $B$ (classical containment: no subsequence order-isomorphic to some $p\\in B$). Let $\\mathrm{inv}(\\pi)=\\#\\{i<j:\\pi_i>\\pi_j\\}$ and $\\mathrm{av}_n^k(B)=\\#\\{\\pi\\in\\mathrm{Av}_n(B):\\mathrm{inv}(\\pi)=k\\}$. Call $B$ inversion monotone if $\\mathrm{av}_n^k(B)\\le \\mathrm{av}_{n+1}^k(B)$ for all $n\\ge 0$, $k\\ge 0$.\n\nFor $B\\subseteq S_m$, define $B^{\\ell}\\subseteq S_{m+1}$ as the set of all $q\\in S_{m+1}$ such that removing the first entry $q_1$ and standardizing yields a pattern in $B$ (e.g. $\\{213\\}^{\\ell}=\\{1324,2314,3214,4213\\}$). Let $B_0=\\{213\\}$ and $B_{i+1}=B_i^{\\ell}$; thus $B_i$ is the set of all $q\\in S_{3+i}$ whose last three entries form the pattern $213$ ($|B_i|=(3+i)!/6$).\n\nConjecture: for every $i\\ge 0$, the collection $\\{1324\\}\\cup B_i$ is inversion monotone. In particular (since $\\mathrm{Av}_n(\\{1324\\}\\cup B_i)=\\mathrm{Av}_n(1324)$ for $n<3+i$, so taking $i$ large gives each instance), $\\{1324\\}$ is inversion monotone, i.e. $\\mathrm{av}_n^k(1324)\\le\\mathrm{av}_{n+1}^k(1324)$ for all $n,k$ (a conjecture of Claesson–Jelínek–Steingrímsson).",
+   "source_tex": "\\label{conj:building bases}\n  Let \\(B_0 = \\{213\\}\\) and \\(B_{i+1} = B_i^{\\ell}\\) for all \\(i \\geq 0\\). The collection \\(\\{1324\\} \\cup B_i\\) is inversion monotone for all \\(i\\). In particular, \\(1324\\) is inversion monotone.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Permutations & Patterns"
+}

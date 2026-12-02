@@ -1,0 +1,27 @@
+{
+ "arxiv": "2609.10795",
+ "version": "v2",
+ "title": "Settling the total domination-annihilation conjecture for graphs with minimum degree two",
+ "authors": [
+  "Marko Jakovac"
+ ],
+ "date": "2026-09-09",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "The total domination number $γ_t(G)$ of a graph $G$ is the minimum cardinality of a set $D\\subseteq V(G)$ such that every vertex of $G$ has a neighbor in $D$. The annihilation number $a(G)$ is the largest integer $k$ for which the sum of the $k$ smallest degrees of $G$ is at most $|E(G)|$. A well-known conjecture, originating from Graffiti.pc and later formulated explicitly by Desormeaux, Haynes, and Henning, asserts that $γ_t(G)\\le a(G)+1$ for every connected nontrivial graph $G$. The conjecture is known for graphs of minimum degree at least three and for several classes of graphs having vertices of degree one or two. In this paper we settle the minimum-degree-two case. More precisely, we prove $γ_t(G)\\le a(G)+1$ for every connected graph $G$ with $δ(G)=2$. The proof combines two sharp bounds on the total domination number with an estimate for the annihilation number. Moreover, in some specific cases, the stronger inequality $γ_t(G)\\le a(G)$ holds.",
+ "problems": [
+  {
+   "id": "2609.10795-01",
+   "label": "conj:main",
+   "attribution": null,
+   "statement": "Let $G$ be a finite, simple, undirected, connected graph with $n=n(G)\\ge 2$ vertices and $m=m(G)$ edges. A set $D\\subseteq V(G)$ is a total dominating set if every vertex of $G$ (including those in $D$) has a neighbor in $D$; $\\gamma_t(G)$ is the minimum size of such a set (it exists because $G$ is connected and has no isolated vertices). Let $d_1\\le d_2\\le\\cdots\\le d_n$ be the degree sequence of $G$ in nondecreasing order. The annihilation number is $a(G)=\\max\\{k\\in\\{0,\\dots,n\\} : \\sum_{i=1}^k d_i\\le m\\}$. Conjecture (Graffiti.pc; Desormeaux–Haynes–Henning 2013): for every connected graph $G$ with $n\\ge 2$, $$\\gamma_t(G)\\le a(G)+1.$$ Status: the case $\\delta(G)\\ge 3$ follows from $\\gamma_t\\le\\lfloor n/2\\rfloor\\le a(G)$. The source paper proves the case $\\delta(G)=2$. The conjecture is also known for trees, cactus graphs, block graphs and several other tree-like classes. The general conjecture remains open only for connected graphs with $\\delta(G)=1$ (graphs with at least one leaf) outside those classes. Equality holds, for example, for $K_2$, where $\\gamma_t=2$ and $a=1$.",
+   "source_tex": "\\label{conj:main}\nIf $G$ is a connected nontrivial graph, then\n$$\\gamma_t(G)\\le a(G)+1.$$",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Structural Graph Theory"
+}

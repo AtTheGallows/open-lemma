@@ -1,0 +1,52 @@
+{
+ "arxiv": "2609.18522",
+ "version": "v1",
+ "title": "Periodicity conjectures for all 2-sumfree sequences",
+ "authors": [
+  "Daan van Berkel",
+  "Wieb Bosma"
+ ],
+ "date": "2026-09-16",
+ "category": "math.NT",
+ "area": "Number Theory",
+ "abstract": "Complementing an earlier paper, which focused on $3$-sumfree sequences, we here consider only $2$-sumfree sequences: starting with positive integers $f$ and $g>f$, the infinite, increasing 2-sumfree sequence $S_{f,g}$ is constructed as follows. After any initial segment, the next entry is the smallest positive integer exceeding all previous ones that differs from all sums of distinct pairs in the sequence. It follows from a theorem in the previous paper that for every $f\\geq 1$ and all $f+1\\leq g<2f$ the sequence $S_{f,g}$ exhibits ultimately periodic behaviour. In this paper we state precise conjectures that, if true, would imply that every $2$-sumfree sequence is ultimately periodic. Here periodicity of an increasing sequence is understood to mean periodicity of the sequence of first differences, or, equivalently, of its characteristic sequence. We supply much computational evidence to support the conjectures.",
+ "problems": [
+  {
+   "id": "2609.18522-01",
+   "label": "conj:main",
+   "attribution": null,
+   "statement": "For positive integers $f<g$, define the 2-sumfree sequence $S_{f,g}=(s_1,s_2,\\dots)$ by $s_1=f$, $s_2=g$, and for $n\\ge 2$, $s_{n+1}$ is the smallest integer $x>s_n$ such that $x\\neq s_i+s_j$ for all $1\\le i<j\\le n$, i.e. $x$ is not a sum of two distinct terms already in the sequence. Let $D_{f,g}=(s_{n+1}-s_n)_{n\\ge1}$ be its sequence of first differences. Equivalently, let $C_{f,g}=(c_i)_{i\\ge1}$ be its characteristic sequence, with $c_i=1$ iff $i\\in S_{f,g}$. $S_{f,g}$ is called eventually periodic if $D_{f,g}$ is ultimately periodic, which is equivalent to $C_{f,g}$ being ultimately periodic.\n\nConjecture: for every pair of integers $1\\le f<g$, the sequence $S_{f,g}$ is eventually periodic.\n\n(The paper shows this holds for all $f\\ge1$ and $f+1\\le g\\le 2f$, and it verifies many small cases computationally. The general statement is open.)",
+   "source_tex": "\\label{conj:main}\nEvery 2-sumfree sequence is eventually periodic.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2609.18522-02",
+   "label": "conj:per",
+   "attribution": null,
+   "statement": "For integers $g>f\\ge 1$ define the strict greedy 2-sumfree sequence $S_{f,g}=(s_1,s_2,\\dots)$ by $s_1=f$, $s_2=g$, and for $n\\ge 2$, $s_{n+1}$ is the smallest integer $x>s_n$ such that $x\\neq s_i+s_j$ for all $1\\le i<j\\le n$ (sums of two distinct terms). The sequence is called ultimately periodic if its sequence of first differences $(s_{n+1}-s_n)$ is ultimately periodic (equivalently, if its characteristic sequence is). Write $d=g-f$ and $\\mathcal P(d,f)$ for the least period length of the difference sequence.\n\nConjecture: for all $f\\ge1$, $d\\ge1$, $S_{f,f+d}$ is ultimately periodic and $\\mathcal P(d,f)=\\mathcal L_f(d)$, where $\\mathcal L_f(d)$ is an explicit piecewise function defined in the paper (Definition before Conjecture conj:per). That definition uses $q_-=\\lfloor (f-1)/2\\rfloor$, $q^+=\\lceil f/2\\rceil$-type quantities and a block structure in $d$ of length $2f$ (e.g. for $f=19$: $\\mathcal L_{19}(d)=19$ for $1\\le d\\le 18$, $\\mathcal L_{19}[19..28]=[20,\\dots,29]$, $\\mathcal L_{19}(29)=10$, $\\mathcal L_{19}[30..40]=40$, ... with listed corrections), plus ad hoc exceptions for $f\\le 4$ (e.g. $\\mathcal L_4(5)=2$, $\\mathcal L_4(36)=5$, add $(d+44)/8$ for $d\\equiv4\\pmod 8$, $d\\ge44$). AMBIGUITY: the full general definition of $\\mathcal L_f(d)$ is truncated in the provided excerpt, so the exact conjectured period formula cannot be reconstructed from this text alone; only the qualitative part (ultimate periodicity for all $f,d$) is fully specified. Sample conjectured values: $\\mathcal P[1..25,1]=[1,1,4,1,3,1,11,1,13,1,15,1,17,\\dots]$, $\\mathcal P[1..25,2]=[2,1,5,7,6,2,9,11,9,9,13,15,12,\\dots]$.",
+   "source_tex": "\\label{conj:per}\nFor all $f, d=g-f\\geq 1$ the strict, greedy 2-sum sequence\n$S_{f,g}$ is ultimately periodic with length of the period $\\PP(d,f)=\\LL_f(d)$.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2609.18522-03",
+   "label": "conj:pre",
+   "attribution": null,
+   "statement": "**Definitions.** Fix integers $f\\ge1$ and $g>f$, and put $d=g-f\\ge1$. The strict greedy 2-sumfree sequence $S_{f,g}=(s_1,s_2,\\dots)$ has $s_1=f$ and $s_2=g$. For $n\\ge2$, $s_{n+1}$ is the smallest integer $>s_n$ that is not of the form $s_i+s_j$ with $i<j\\le n$, i.e. not a sum of two distinct terms. An increasing sequence is *ultimately periodic* if its sequence of first differences $(s_{n+1}-s_n)$ is ultimately periodic; equivalently, its characteristic sequence is ultimately periodic. $\\mathcal Q(d,f)$ denotes the length of the preperiod.\n\n**Ambiguity in the convention.** The excerpt does not say exactly how the preperiod is counted: in terms of the difference sequence, the sequence indices, or the characteristic sequence. The listed values (e.g. $\\mathcal Q(2,1)=0$, $\\mathcal Q(1,1)=2$) have to be used to calibrate the convention.\n\n**Conjecture.** For all $f,d\\ge1$, $S_{f,g}$ is ultimately periodic with $\\mathcal Q(d,f)=\\mathcal K_r(d,f)$, where $r\\equiv d \\pmod{2f}$ and $r\\in\\{1,\\dots,2f\\}$. The functions $\\mathcal K_r$ are given explicitly in the paper; the following are visible in the excerpt (write $d=r+2fh$, $h\\ge0$):\n\n- $f=2$:\n  - $\\mathcal K_2$ is $2,5,7$ for $h=0,1,2$ and $5h+11$ for $h\\ge3$. The source says \"$h\\ge0$\", but this is clearly a typo for $h\\ge3$; the listed data confirm it, e.g. $\\mathcal Q(14,2)=26$.\n  - $\\mathcal K_3=2h+5$ and $\\mathcal K_4=2h+6$.\n  - $\\mathcal K_1$ is truncated in the excerpt.\n- $f=3$:\n  - $\\mathcal K_1$: $4,5,8$ for $h=0,1,2$; then $7h+13$.\n  - $\\mathcal K_2$: $4,5$ for $h=0,1$; then $6h+13$.\n  - $\\mathcal K_3$: $4,19,36,81$ for $h=0,\\dots,3$; then $10h+19$.\n  - $\\mathcal K_4$: $4$ for $h=0$; then $9h+14$.\n  - $\\mathcal K_5$: $9,26$ for $h=0,1$; then $\\tfrac{21}{2}h^2+\\tfrac{27}{2}h$.\n  - $\\mathcal K_6=3h+5$.\n- $f=4$:\n  - $\\mathcal K_1$: $5,6,10$ for $h=0,1,2$; then $9h+15$.\n  - $\\mathcal K_2$: $5,6$ for $h=0,1$; then $8h+15$.\n  - $\\mathcal K_3$: $5,6,43$ for $h=0,1,2$; then $5h+16$.\n  - $\\mathcal K_4$: $5,12,116,112,193$ for $h=0,\\dots,4$; then $32h+40$.\n  - $\\mathcal K_5$: $5,13$ for $h=0,1$; then $11h+15$.\n  - $\\mathcal K_6$: $5,14,20,51$ for $h=0,\\dots,3$; then $\\tfrac{25}{4}h^2-7$ for even $h\\ge4$ and $\\tfrac{25}{4}h^2-\\tfrac{29}{4}$ for odd $h\\ge5$.\n  - $\\mathcal K_7$: $11$ for $h=0$; then $4h+9$.\n  - $\\mathcal K_8=4h+6$.\n- $f=1$ and part of $f=2$: truncated in the excerpt. According to the paper's list, $\\mathcal Q(\\cdot,1)=[2,0,4,1,5,1,7,1,8,1,\\dots]$.\n\n**Ambiguity in the scope.** The conjecture says \"for all $f$\", but the excerpt defines $\\mathcal K_r$ only for $f\\le4$. For $f=9$ the authors themselves say there is \"no obvious pattern\". So the precise content is clear only for $f\\le4$. For general $f$ only the qualitative part remains: every $S_{f,g}$ is ultimately periodic. For $f+1\\le g<2f$ periodicity was already proved in a previous paper.",
+   "source_tex": "\\label{conj:pre}\nFor all $f, d=g-f\\geq 1$ the strict, greedy 2-sum sequence\n$S_{f,g}$ is ultimately periodic with preperiod length\n\t$\\QQ(d,f)=\\KK_{r}(d,f)$, where $r\\equiv d\\bmod 2f$.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Additive & Combinatorial Number Theory"
+}

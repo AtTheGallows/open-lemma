@@ -1,0 +1,39 @@
+{
+ "arxiv": "2610.33990",
+ "version": "v1",
+ "title": "Fine points of the moduli space of cubic rational maps",
+ "authors": [
+  "Tanush Shaska"
+ ],
+ "date": "2026-10-25",
+ "category": "math.AG",
+ "area": "Algebraic Geometry",
+ "abstract": "A rational point of the moduli space $\\mathcal{M}_3$ of cubic rational maps is fine if its conjugacy class contains a map defined over $\\mathbb{Q}$, and coarse otherwise. In the invariants $ξ_0,\\dots,ξ_5$ that embed $\\mathcal{M}_3$ in $\\mathbb{P}(2,2,3,3,4,6)$, we prove that a point with trivial automorphism group is fine if and only if the quaternion algebra $(-m_{12},-2ξ_0)_{\\mathbb{Q}}$ splits, where $m_{12}=\\frac{1}{3}ξ_0^2ξ_1+ξ_0ξ_4-ξ_3^2$; we give the analogous criterion on the locus $\\mathcal{L}_2$ of maps with an involution and show that all other strata are fine. The proof is constructive and yields an explicit descent. We prove that the obstruction class is unramified along every divisor of the compactification, that a prime $p\\ge 5$ obstructs only if the point reduces modulo $p$ into the closure of one of the two codimension-two loci $\\mathcal{L}_1$, $\\mathcal{L}_2$ of maps with an involution, and that $\\mathcal{M}_3$ has transverse $A_1$-singularities along both, above which the class ramifies; local densities predict that $\\mathcal{L}_2$ is met modulo $p$ with probability $\\asymp 1/p$, so that it carries the obstruction. A census of all 214,260,288 rational points of weighted moduli height at most 7 agrees with this mechanism and supports the conjecture that the proportion of fine points tends to zero like $(\\log B)^{-1/2}$.",
+ "problems": [
+  {
+   "id": "2610.33990-01",
+   "label": "conj:density",
+   "attribution": null,
+   "statement": "Let $\\mathcal{M}_3$ be the moduli space of degree-3 rational maps $\\phi:\\mathbb{P}^1\\to\\mathbb{P}^1$ modulo conjugation by $\\mathrm{PGL}_2$. Using the invariants $\\xi_0,\\dots,\\xi_5$ of the paper (of weights $2,2,3,3,4,6$), $\\mathcal{M}_3$ embeds in the weighted projective space $\\mathbb{P}(2,2,3,3,4,6)$. A rational point $P\\in\\mathcal{M}_3(\\mathbb{Q})$ is *fine* if its conjugacy class contains a map defined over $\\mathbb{Q}$, and *coarse* otherwise. (For points with trivial automorphism group the paper shows that $P$ is fine iff the quaternion algebra $(-m_{12},-2\\xi_0)_{\\mathbb{Q}}$ splits, where $m_{12}=\\tfrac13\\xi_0^2\\xi_1+\\xi_0\\xi_4-\\xi_3^2$.) Let $N(B)$ be the number of points of $\\mathcal{M}_3(\\mathbb{Q})$ with weighted moduli height at most $B$. This is presumably the weighted height on $\\mathbb{P}(2,2,3,3,4,6)$ of the canonical (reduced) integral representative, e.g. $\\max_i|\\xi_i|^{1/w_i}$, but the excerpt does not give the exact definition. Let $N_{\\mathrm{fine}}(B)$ be the number of fine points among them.\n\nConjecture: $N_{\\mathrm{fine}}(B)/N(B)\\to 0$ as $B\\to\\infty$. More precisely, $N_{\\mathrm{fine}}(B)/N(B)\\asymp(\\log B)^{-1/2}$, meaning that it is bounded above and below by positive constants times $(\\log B)^{-1/2}$.\n\nAmbiguities: the excerpt does not give the explicit formulas for the invariants $\\xi_i$, the exact normalisation of the height, or the convention for the canonical representative.",
+   "source_tex": "\\label{conj:density}\nLet $N(B)$ and $\\Nf(B)$ be the numbers of points, respectively fine points, of $\\M_3(\\Q)$ of height at most $B$. Then\n$\\Nf(B)/N(B)\\to0$; more precisely $\\Nf(B)/N(B)\\asymp(\\log B)^{-1/2}$.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2610.33990-02",
+   "label": "conj:integral-orbits",
+   "attribution": null,
+   "statement": "Let $\\mathrm{Rat}_3(\\mathbb{Q})$ be the set of rational maps $\\phi\\in\\mathbb{Q}(z)$ of degree $3$, and $\\mathcal{M}_3=\\mathrm{Rat}_3/\\mathrm{PGL}_2$ the moduli space of cubic rational maps up to conjugation. Embed it in $\\mathbb{P}(2,2,3,3,4,6)$ via the invariants $\\xi_0,\\dots,\\xi_5$ (Shaska), and let $H(P)$ be the weighted moduli height of $P\\in\\mathcal{M}_3(\\mathbb{Q})$. Write $\\phi=F/G$ with $F,G\\in\\mathbb{Z}[X,Y]$ coprime homogeneous forms of degree 3 and $R(\\phi)=|\\mathrm{Res}(F,G)|$. Call $\\phi$ resultant-minimal if $R(\\phi)$ is minimal among all $\\mathrm{PGL}_2(\\mathbb{Q})$-conjugates of $\\phi$ (equivalently, by Bruin–Molnar Prop. 2.10, among affine conjugates $z\\mapsto az+b$). For $\\alpha\\in\\mathbb{Q}$ let $\\mathcal{O}_\\phi(\\alpha)=\\{\\phi^n(\\alpha):n\\ge0\\}$ and $N_\\mathbb{Z}(\\phi,\\alpha)=\\#(\\mathcal{O}_\\phi(\\alpha)\\cap\\mathbb{Z})$; $\\alpha$ is wandering if its orbit is infinite. For $P\\in\\mathcal{M}_3(\\mathbb{Q})$ let $\\mathcal{R}(P)$ be the set of resultant-minimal $\\phi\\in\\mathrm{Rat}_3(\\mathbb{Q})$ whose conjugacy class (over $\\overline{\\mathbb{Q}}$) is $P$ (this includes minimal models of all rational twists when $P$ has automorphisms). Define\n$$\\mathcal{I}_3(P)=\\sup\\{N_\\mathbb{Z}(\\phi,\\alpha):\\ \\phi\\in\\mathcal{R}(P),\\ \\phi^2\\notin\\mathbb{Q}[z],\\ \\alpha\\in\\mathbb{Q}\\text{ wandering for }\\phi\\}$$\n(with $\\sup\\varnothing=0$, e.g. at coarse points), and $M_3(B)=\\sup\\{\\mathcal{I}_3(P): P\\in\\mathcal{M}_3(\\mathbb{Q}),\\ H(P)\\le B\\}$.\n\nConjecture: there is an absolute constant $C_3$ such that $M_3(B)\\le C_3$ for all $B\\ge1$. Equivalently: there is $C_3$ such that for every resultant-minimal cubic $\\phi\\in\\mathbb{Q}(z)$ with $\\phi^2\\notin\\mathbb{Q}[z]$ and every wandering $\\alpha\\in\\mathbb{Q}$, $\\#(\\mathcal{O}_\\phi(\\alpha)\\cap\\mathbb{Z})\\le C_3$. This is exactly the degree-3 case of Silverman's Conjecture 3.47 (Arithmetic of Dynamical Systems). Known: $C_3\\ge 10$ (Bruin–Molnar).",
+   "source_tex": "\\label{conj:integral-orbits}\nThere is a constant $C_3$ such that $M_3(B)\\le C_3$ for every $B\\ge1$.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Arithmetic"
+}

@@ -1,0 +1,66 @@
+{
+ "arxiv": "2609.23710",
+ "version": "v1",
+ "title": "Sylvester simplices: Triangulations and Ehrhart-theoretic aspects",
+ "authors": [
+  "Jhon B. Caicedo",
+  "Federico Castillo",
+  "Martina Juhnke",
+  "Germain Poullot"
+ ],
+ "date": "2026-09-20",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "The Sylvester simplex $\\mathsf{Sylv}_d^k$ is a $d$-dimensional lattice simplex with exactly $k$ interior lattice points. Sylvester simplices are conjectured to be the volume maximizers among all $d$-dimensional lattice polytopes with exactly $k$ interior lattice points for any $k\\geq 1$. Even stronger, it is conjectured that they maximize (entry-wise) the $h^\\ast$-vector among all $d$-dimensional lattice polytopes with exactly $k$ interior lattice points. Yet, Sylvester simplices seem to be rarely studied in their own right. In particular, their Ehrhart-theoretic properties are far from being well understood. In the present article, we tackle this problem. We describe flag, regular and unimodular triangulations for the Sylvester simplices, and prove that their $h^\\ast$-vectors are unimodal. Moreover, we explicitly determine the values of some entries of their $f^\\ast$-vectors, and prove that they are Ehrhart magic positive up to dimension $6$ but not in dimension $7$. We conclude by detailing tables of Ehrhart-theoretic quantities (numbers of lattice points, Ehrhart polynomials, local and boundary $h^\\ast$-vectors, $f^\\ast$-vectors) for Sylvester simplices of dimensions 7 and lower.",
+ "problems": [
+  {
+   "id": "2609.23710-01",
+   "label": "conj:volume",
+   "attribution": null,
+   "statement": "Let $(s_n)_{n\\ge0}$ be the Sylvester sequence: $s_0=1$, $s_i = 1+\\prod_{j=0}^{i-1}s_j$ for $i\\ge1$ (so $1,2,3,7,43,1807,\\dots$). For $d\\ge 1$ and $k\\ge1$, define the Sylvester (Zaks–Perles–Wills / Hensley) simplex\n$$\\mathsf{Sylv}_d^k = \\operatorname{conv}\\big(\\mathbf 0,\\ s_1 e_1,\\ \\dots,\\ s_{d-1}e_{d-1},\\ (k+1)(s_d-1)e_d\\big)\\subset\\mathbb R^d,$$\na $d$-dimensional lattice simplex whose interior lattice points are exactly $(1,\\dots,1,i)$ for $i=1,\\dots,k$, with Euclidean volume $\\operatorname{Vol}(\\mathsf{Sylv}_d^k)=\\frac{(k+1)(s_d-1)^2}{d!}$.\nA lattice polytope is the convex hull of finitely many points of $\\mathbb Z^d$. Let $\\mathscr P_d(k)$ be the family of all $d$-dimensional lattice polytopes in $\\mathbb R^d$ having exactly $k$ lattice points in their interior.\n\nConjecture (Balletti–Kasprzyk). Let $d\\ge3$ and $k\\ge1$. Then every $P\\in\\mathscr P_d(k)$ satisfies $\\operatorname{Vol}(P)\\le \\operatorname{Vol}(\\mathsf{Sylv}_d^k)$. Moreover, except when $(d,k)=(3,1)$, $\\mathsf{Sylv}_d^k$ is the only polytope attaining equality. (Uniqueness is implicitly up to unimodular equivalence, i.e. affine maps $x\\mapsto Ax+b$ with $A\\in GL_d(\\mathbb Z)$, $b\\in\\mathbb Z^d$; the source does not state this explicitly.)\n\nKnown: for $k=1$ it holds for simplices (Averkov–Krümpelmann–Nill) and for reflexive polytopes (Balletti–Kasprzyk–Nill); it holds in $d=3$ for $k=1$ via Kasprzyk's classification of canonical Fano 3-topes; for simplices in general there is a bound of $(d+1)\\operatorname{Vol}(\\mathsf{Sylv}_d^k)$. Open for arbitrary lattice polytopes in $d\\ge4$.",
+   "source_tex": "{balletti2016three}}]\\label{conj:volume}\nLet $d\\geq 3$ and $k\\geq 1$.\nThen for every $\\pol\\in\\mathscr{P}_d(k)$\n$$ \\vol(\\pol) \\leq \\vol(\\Sylv).\n$$\nMoreover, $\\Sylv$ is the \\emph{only} polytope achieving this upper bound except when $d = 3$ and $k = 1$.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2609.23710-02",
+   "label": "conj:hstar",
+   "attribution": null,
+   "statement": "**Sylvester sequence.** $s_1=2$ and $s_{j+1}=s_j^2-s_j+1$, so $s=2,3,7,43,1807,\\dots$. Then $\\prod_{j<d}s_j=s_d-1$.\n\n**Sylvester simplex.** For $d\\ge1$ and $k\\ge1$,\n$$\\mathsf{Sylv}_d^k=\\operatorname{conv}\\bigl(\\mathbf 0,\\ s_1\\mathbf e_1,\\dots,s_{d-1}\\mathbf e_{d-1},\\ (k+1)(s_d-1)\\,\\mathbf e_d\\bigr)\\subset\\mathbb R^d.$$\nThis is the definition reconstructed from the source. For $d=2$ it gives the paper's triangle $\\operatorname{conv}\\{(0,0),(2,0),(0,2(k+1))\\}$, and it matches the stated volume $\\frac{1}{d!}(k+1)(s_d-1)^2$. Its interior lattice points are exactly $(1,\\dots,1,i)$ for $i=1,\\dots,k$.\n\n**$h^*$-vector.** Let $P$ be a $d$-dimensional lattice polytope in $\\mathbb R^d$ with $L_P(t)=\\#(tP\\cap\\mathbb Z^d)$. Then $h^*(P)=(h^*_0,\\dots,h^*_d)$ is defined by\n$$\\sum_{t\\ge0}L_P(t)z^t=\\frac{\\sum_{i=0}^d h^*_i z^i}{(1-z)^{d+1}}.$$\nStandard facts: $h^*_1=|P\\cap\\mathbb Z^d|-d-1$, $h^*_d=|\\operatorname{int}(P)\\cap\\mathbb Z^d|$, and $\\sum_i h^*_i=d!\\,\\mathrm{Vol}(P)$.\n\n**$\\mathscr P_d(k)$.** The set of $d$-dimensional lattice polytopes in $\\mathbb R^d$ with exactly $k$ interior lattice points, considered up to unimodular equivalence (affine maps $x\\mapsto Ux+b$ with $U\\in GL_d(\\mathbb Z)$ and $b\\in\\mathbb Z^d$).\n\n**Conjecture.** Let $d\\ge3$ and $k\\ge1$. Then for every $P\\in\\mathscr P_d(k)$,\n$$h^*_i(P)\\le h^*_i(\\mathsf{Sylv}_d^k)\\quad\\text{for all } i=1,\\dots,d.$$\nMoreover, unless $(d,k)=(3,1)$, $\\mathsf{Sylv}_d^k$ is the only polytope, up to unimodular equivalence, that attains all these bounds simultaneously.\n\nRemarks:\n- The case $i=d$ is trivial because both sides equal $k$.\n- The conjecture implies the Balletti–Kasprzyk volume conjecture, $\\mathrm{Vol}(P)\\le\\mathrm{Vol}(\\mathsf{Sylv}_d^k)$.\n- The case $d=2$ is deliberately excluded: there the maximizer is not unique, and for $k=1$ the triangle $\\operatorname{conv}\\{(0,0),(3,0),(0,3)\\}$ gives the larger value $h^*_1=7$.",
+   "source_tex": "\\label{conj:hstar}\nFor $d\\geq 3$ and $k\\geq 1$, all $\\pol\\in\\mathscr{P}_d(k)$ satisfy\n$$h^\\ast_i(\\pol) \\leq h^\\ast_i(\\Sylv) ~~ \\text{ for all }~~ i=1,\\dots,d.$$\nMoreover, $\\Sylv$ is the \\emph{only} polytope achieving these upper bounds at once except if $d = 3$, $k = 1$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2609.23710-03",
+   "label": "conj:MagicPositive",
+   "attribution": null,
+   "statement": "Let $(s_i)_{i\\ge1}$ be Sylvester's sequence: $s_1=2$, $s_{i+1}=s_i^2-s_i+1$ (so $2,3,7,43,1807,\\dots$). For $d\\ge1$ and $k\\ge0$, the Sylvester simplex is the $d$-dimensional lattice simplex\n$$\\mathsf{Sylv}_d^k=\\operatorname{conv}\\bigl(0,\\ s_1e_1,\\ \\dots,\\ s_{d-1}e_{d-1},\\ (k+1)(s_d-1)\\,e_d\\bigr)\\subset\\mathbb R^d,$$\nwhich has exactly $k$ interior lattice points (the points $(1,\\dots,1,j)$, $1\\le j\\le k$). [Caveat: the excerpt does not give the paper's definition. This is the standard Zaks–Perles–Wills / Sylvester simplex, and it is assumed here up to unimodular equivalence. The paper's exact normalization should be checked.] Its Ehrhart polynomial $\\operatorname{Ehr}(\\mathsf{Sylv}_d^k;t)=\\#\\bigl(t\\,\\mathsf{Sylv}_d^k\\cap\\mathbb Z^d\\bigr)$, $t\\in\\mathbb Z_{\\ge0}$, is a polynomial in $t$ of degree $d$. A lattice polytope is Ehrhart positive if all coefficients of its Ehrhart polynomial, in the monomial basis $1,t,\\dots,t^d$, are nonnegative.\n\nConjecture: for every $d\\ge7$ and every $k\\ge0$, $\\operatorname{Ehr}(\\mathsf{Sylv}_d^k;t)$ has at least one strictly negative coefficient, i.e. $\\mathsf{Sylv}_d^k$ is not Ehrhart positive.\n\n(Stronger experimental pattern stated by the authors, based on $k=0$ and $d\\le16$: the coefficient of $t^i$ is negative if and only if $1\\le i\\le d-6$ and $d-i\\equiv 2$ or $3 \\pmod 4$.)",
+   "source_tex": "\\label{conj:MagicPositive}\nFor $d\\geq 7$ and any $k\\geq 0$, the Ehrhart polynomial $\\Ehr(\\Sylv; t)$ is not Ehrhart positive.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2609.23710-04",
+   "label": "conj:hStarRealRooted",
+   "attribution": null,
+   "statement": "Let $(s_i)_{i\\ge1}$ be Sylvester's sequence: $s_1=2$, $s_{i+1}=s_i^2-s_i+1$ (so $2,3,7,43,1807,\\dots$). For $d\\ge1$ and $k\\ge0$, the Sylvester simplex is the $d$-dimensional lattice simplex\n$$\\mathsf{Sylv}_d^k=\\operatorname{conv}\\bigl(0,\\ s_1e_1,\\ s_2e_2,\\dots,s_{d-1}e_{d-1},\\ (k+1)(s_d-1)\\,e_d\\bigr)\\subset\\mathbb R^d,$$\nwhich has exactly $k$ interior lattice points (for $k\\ge1$ it is the conjectured maximizer of volume and of $h^*$ among $d$-polytopes with $k$ interior lattice points). This is the standard definition (Zaks–Perles–Wills / Averkov–Krümpelmann–Nill). The excerpt does not reproduce the paper's own definition, so the paper might use a unimodularly equivalent model. Unimodular equivalence does not change $h^*$. For a lattice $d$-polytope $P$, write $\\operatorname{Ehr}(P;t)=|tP\\cap\\mathbb Z^d|$. The $h^*$-polynomial is defined by $\\sum_{t\\ge0}\\operatorname{Ehr}(P;t)z^t=h^*(P;z)/(1-z)^{d+1}$. For a simplex, $h^*_i$ is the number of lattice points at height $i$ in the half-open fundamental parallelepiped of the cone over $P\\times\\{1\\}$.\n\nConjecture: for every $d\\ge1$ and every $k\\ge0$, the polynomial $h^*(\\mathsf{Sylv}_d^k;z)$ has only real roots.\n\nThe authors report a computational check for $d\\le16$. The excerpt does not make clear whether this covers all $k$ or only some values.",
+   "source_tex": "\\label{conj:hStarRealRooted}\nThe polynomial $h^\\ast(\\Sylv; t)$ is real-rooted for every $k\\geq 0$ and $d \\geq 1$.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Polytopes & Discrete Geometry"
+}

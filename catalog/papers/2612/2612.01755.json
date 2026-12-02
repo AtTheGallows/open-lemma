@@ -1,0 +1,27 @@
+{
+ "arxiv": "2612.01755",
+ "version": "v1",
+ "title": "When Positivity Matters II: Reuleaux Triangle",
+ "authors": [
+  "Steven Finch"
+ ],
+ "date": "2026-12-01",
+ "category": "math.MG",
+ "area": "Geometry & Topology",
+ "abstract": "How far apart, on average, can two random points of a Reuleaux triangle be? Let $R$ be the boundary of the Reuleaux triangle of width $1$. We study the two versions of this question from Part I: the maximal energy $M^{+}(R)$ of the distance kernel over probability measures, and its signed cousin $M(R)$ over signed measures of total mass one. Numerically, $M^{+}(R)=0.667527736432367$, with an estimated error of at most $2\\times10^{-15}$. The optimal probability measure $μ_0$ puts an atom of mass $0.29938106$ at each of the three corners and spreads the rest thinly along the arcs. It leaves six tiny gaps empty, each about $4\\times10^{-4}$ long, one on each side of each corner. Inside these gaps the potential of $μ_0$ dips below $M^{+}(R)$ by about $1.2\\times10^{-11}$. Hence, numerically, ${\\rm supp}\\,μ_0 \\ne R$ and $M^{+}(R)<M(R)$, even though $R$ contains no three collinear points. The difference is astonishingly small: numerically, $M-M^{+}\\approx6.1\\times10^{-18}$. This contradicts, numerically, the full-support conjecture of Larcher, Schmid and Wolf. Along the way we show that $M(X)\\leπD/4$ for every compact planar set of diameter $D$, with equality for the solid disk, and that the corresponding problem for $M^{+}$ reduces to curves of constant width.",
+ "problems": [
+  {
+   "id": "2612.01755-01",
+   "label": "conj:reuleaux",
+   "attribution": null,
+   "statement": "For a compact set $X\\subset\\mathbb{R}^2$ and a finite signed Borel measure $\\nu$ on $X$, let $I(\\nu)=\\int_X\\int_X |x-y|\\,d\\nu(x)\\,d\\nu(y)$ (Euclidean distance). Define\n$$M^+(X)=\\sup\\{I(\\mu):\\ \\mu \\text{ a Borel probability measure on } X\\},$$\nand let $D(X)$ be the diameter of $X$. Set $\\Gamma^+=\\sup\\{M^+(X)/D(X):\\ X\\subset\\mathbb{R}^2 \\text{ compact},\\ D(X)>0\\}$. The paper proves (Proposition prop:cw) that $\\Gamma^+=\\max\\{M^+(\\partial K): K \\text{ a planar convex body of constant width } 1\\}$ and that this maximum is attained. It also states that $M^+(K)=M^+(\\partial K)$ for every convex body $K$.\n\nConjecture. Let $\\mathcal{R}$ be the Reuleaux triangle of width $1$. Then\n$$\\Gamma^+=M^+(\\mathcal R)=M^+(\\partial\\mathcal R)=0.6675277364\\ldots,$$\nand the Reuleaux triangle is the only shape attaining $\\Gamma^+$.\n\nPart (i), the value, is equivalent to: every compact $X\\subset\\mathbb{R}^2$ satisfies $M^+(X)\\le M^+(\\mathcal R)\\,D(X)$. This equivalence covers the value only, not the uniqueness.\n\nPart (ii), uniqueness. Interpretation (the source only says \"attained only by the Reuleaux triangle\"): if $K$ is a planar convex body of constant width $1$ with $M^+(\\partial K)=\\Gamma^+$, then $K$ is congruent to $\\mathcal R$.\n\nNote: uniqueness cannot be meant literally among all compact $X$, since $\\partial\\mathcal R$, and every $X$ with $\\partial\\mathcal R\\subseteq X\\subseteq\\mathcal R$, also attains $M^+(X)/D(X)=\\Gamma^+$ whenever (i) holds.",
+   "source_tex": "\\label{conj:reuleaux}\n$\\Gamma^+=\\Mp(\\Rc)=0.6675277364\\ldots$, attained only by the Reuleaux\ntriangle.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Metric & Discrete Geometry"
+}

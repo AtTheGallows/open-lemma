@@ -1,0 +1,40 @@
+{
+ "arxiv": "2611.13066",
+ "version": "v1",
+ "title": "Monochromatic or rainbow triangles in the triangular lattice",
+ "authors": [
+  "Till Rauch-Müller",
+  "Arsenii Sagdeev"
+ ],
+ "date": "2026-11-09",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "Erdős, Graham, Montgomery, Rothschild, Spencer, and Straus conjectured that for each non-equilateral triangle $\\operatorname{T}$, every 2-coloring of the plane contains a congruent copy of $\\operatorname{T}$ with monochromatic vertex set. We confirm this conjecture for triangles with a ratio $\\sqrt{7/3}$ between two side lengths. We further prove that every coloring of the plane, regardless of the number of colors used, contains congruent copies of 36 specific triangles with monochromatic or rainbow vertex sets, partially answering a question of Gehér, Sagdeev, and Tóth. Both these results were obtained by considering finite configurations on the triangular lattice.",
+ "problems": [
+  {
+   "id": "2611.13066-01",
+   "label": "con:chromLB",
+   "attribution": null,
+   "statement": "For a set $S\\subset\\mathbb{R}^2$ and a positive integer $r$, write $\\mathbb{R}^2 \\xrightarrow{r} S$ if for every coloring $\\chi:\\mathbb{R}^2\\to\\{1,\\dots,r\\}$ (arbitrary, no measurability or other regularity assumed) there is a set $S'\\subset\\mathbb{R}^2$ congruent to $S$ (image of $S$ under an isometry of the plane) on which $\\chi$ is constant. A triangle $T(a,b,c)$ is a set of three points with pairwise distances $a,b,c>0$ (satisfying the triangle inequality; the statement of the paper does not explicitly say whether degenerate, i.e. collinear, triples with equality in the triangle inequality are included — the classical EGMRSS conjecture is usually stated for genuine, non-degenerate triangles, and for collinear triples it is known to be true anyway). Conjecture (Erdős, Graham, Montgomery, Rothschild, Spencer, Straus, 1973): if $T$ is a triangle that is not equilateral, then $\\mathbb{R}^2 \\xrightarrow{2} T$, i.e. every 2-coloring of the plane contains a monochromatic congruent copy of $T$. (For an equilateral triangle the statement is false: alternating half-open strips of width $\\sqrt3/2$ times the side give a counterexample.)",
+   "source_tex": "\\label{con:chromLB}\n    If $\\TrO$ is a non-equilateral triangle, then $\\R^2 \\xrightarrow{2} \\TrO$.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2611.13066-02",
+   "label": "con:MR",
+   "attribution": null,
+   "statement": "A triangle $T$ is a set of three non-collinear points in $\\mathbb{R}^2$; a congruent copy of $T$ is its image under an isometry of $\\mathbb{R}^2$. A coloring of $\\mathbb{R}^2$ is an arbitrary map $c:\\mathbb{R}^2\\to C$, where $C$ is any set of colors (finite or infinite, with no measurability or other regularity assumptions). A copy $T'$ is monochromatic if $c$ is constant on $T'$, and rainbow if $c$ takes three pairwise distinct values on $T'$. Write $\\mathbb{R}^2 \\to_{MR} T$ if every coloring of $\\mathbb{R}^2$, with any number of colors, contains a congruent copy of $T$ that is monochromatic or rainbow.\n\nConjecture (Gehér–Sagdeev–Tóth question; Rauch-Müller–Sagdeev): for every non-equilateral triangle $T$, $\\mathbb{R}^2 \\to_{MR} T$.\n\nRemarks: For 2-colorings no rainbow copy can exist, so the conjecture implies the Erdős–Graham–Montgomery–Rothschild–Spencer–Straus conjecture that every 2-coloring of the plane contains a monochromatic congruent copy of each non-equilateral triangle. The equilateral triangle is excluded because there is a 2-coloring of the plane (half-open parallel strips of width $\\sqrt3/2$ times the side) with no monochromatic copy of it. The analogous statement is known in $\\mathbb{R}^3$ for acute and right triangles and in $\\mathbb{R}^4$ for obtuse triangles. The paper proves it for 36 specific triangles whose vertices lie on the triangular lattice.",
+   "source_tex": "\\label{con:MR}\n    If $\\TrO$ is a non-equilateral triangle, then $\\R^2 \\MRarrows \\TrO$.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Ramsey Theory"
+}

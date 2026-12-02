@@ -1,0 +1,53 @@
+{
+ "arxiv": "2611.26277",
+ "version": "v1",
+ "title": "Dense induced bipartite subgraphs under local sparsity",
+ "authors": [
+  "Peiru Kuang",
+  "Jing Lin",
+  "Yan Wang"
+ ],
+ "date": "2026-11-19",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "The study of dense induced bipartite subgraphs dates back to the work of Erdős, Faudree, Pach, and Spencer on triangle-free graphs. In this paper, we study this problem under different local sparsity conditions. First, we prove that for every fixed integer $t\\ge 2$ and all sufficiently large $d$, every $K_{t,t}$-free graph of minimum degree at least $d$ contains an induced bipartite subgraph of average degree at least $\\log d-16t\\log\\log d$. This follows from our bound $χ_f(G)\\le d/(\\log d-16t\\log\\log d)$ for every $d$-degenerate $K_{t,t}$-free graph $G$, which answers a problem of Allen, Dhawan, and Noel. For triangle-free $d$-degenerate graphs $G$, we prove that $χ_f(G)\\le(2.85+o(1))d/\\log d$, improving the leading constant 4 in the bound of Martinsson and Steiner. So every triangle-free graph of minimum degree at least $d$ contains an induced bipartite subgraph of average degree at least $(20/57-o(1))\\log d$. We also extend the study of a conjecture of Esperet, Kang, and Thomassé to graphs containing triangles. We prove that if $G$ has minimum degree at least $d$ and each edge belongs to at most $d/k^2$ triangles, where $k=\\lfloor\\log d/\\log\\log d\\rfloor$, then $G$ contains an induced bipartite subgraph of average degree $Ω(\\log d/\\log\\log d)$.",
+ "problems": [
+  {
+   "id": "2611.26277-01",
+   "label": "conj:MS-sharp",
+   "attribution": "Martinsson–Steiner",
+   "statement": "Notation: all graphs are finite, simple, undirected. A graph G is d-degenerate if every subgraph of G has a vertex of degree at most d. \\chi_f(G) is the fractional chromatic number. \\log is the natural logarithm. Conjecture (Martinsson–Steiner). For every sufficiently large d, the following hold, where o(1) denotes a quantity tending to 0 as d \\to \\infty (uniform over graphs):\n1. For every triangle-free d-degenerate graph G, \\chi_f(G) \\le (1+o(1)) d/\\log d.\n2. There exists a triangle-free d-degenerate graph G with \\chi_f(G) \\ge (1-o(1)) d/\\log d.\nPart 2 is already proved by Allen–Dhawan–Noel (they construct d-degenerate graphs of arbitrarily large girth with this property). Part 1 remains open: the best known bound is (2.85+o(1)) d/\\log d (Kuang–Lin–Wang), improving the constant 4 of Martinsson–Steiner. The open task is therefore Part 1, i.e. to prove the constant 1.",
+   "source_tex": "\\label{conj:MS-sharp}\nThe following holds for any sufficiently large $d$.\n\\begin{enumerate}\n\\item[1.] $\\chi_f(G)\\le(1+o(1))\\frac{d}{\\log d}$ for all $d$-degenerate triangle-free graphs $G$.\n\\item[2.] There exists a $d$-degenerate triangle-free graph $G$ such that $\\chi_f(G)\\ge(1-o(1))\\frac{d}{\\log d}$.\n\\end{enumerate}",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2611.26277-03",
+   "label": null,
+   "attribution": null,
+   "statement": "Let $\\log$ denote the natural logarithm. All graphs are finite, simple, undirected. A graph $G$ is $d$-degenerate if every subgraph has a vertex of degree at most $d$ (equivalently, there is a vertex ordering in which each vertex has at most $d$ neighbors earlier in the ordering). $\\chi_f(G)$ is the fractional chromatic number of $G$. Conjecture (Martinsson–Steiner, restated in the paper): there is a function $\\varepsilon(d)\\to 0$ as $d\\to\\infty$ such that every triangle-free $d$-degenerate graph $G$ satisfies $\\chi_f(G)\\le (1+\\varepsilon(d))\\,d/\\log d$. Equivalently, $\\chi_f(G)\\le(1+o(1))d/\\log d$ as $d\\to\\infty$, uniformly over all triangle-free $d$-degenerate graphs. Known: the bound with constant 4 (Martinsson–Steiner) and $2.85$ (this paper); the constant 1 is attained for $K_{t,t}$-free graphs with fixed $t$, and is optimal by Allen–Dhawan–Noel (girth $\\ge5$ examples with $\\chi_f\\ge(1-o(1))d/\\log d$).",
+   "source_tex": "Every triangle-free $d$-degenerate graph $G$ satisfies\n\\[\n\\chi_f(G)\\le (1+o(1))\\frac{d}{\\log d}.\n\\]",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2611.26277-04",
+   "label": "conj:triangle-free-ordered-codegree",
+   "attribution": null,
+   "statement": "All graphs are finite, simple, undirected. A graph G is d-degenerate if its vertices admit a linear order (a d-degeneracy ordering) in which every vertex has at most d neighbors earlier in the order. For a fixed such ordering and a vertex v, let N_L(v) be the set of neighbors of v that precede v (\"left neighbors\") and N_R(v) the set of neighbors of v that follow v (\"right neighbors\"). \\chi_f(G) denotes the fractional chromatic number. Logarithms are natural (the paper's convention for log d; in the asymptotic statement the base matters for the constant, and the source does not state it explicitly, presumably natural log as in the bound d/log d).\n\nConjecture (precise form, as stated): Let G be a triangle-free d-degenerate graph admitting a d-degeneracy ordering such that |N_L(u) \\cap N_R(v)| \\le d^{1-o(1)} for all u,v \\in V(G). Then \\chi_f(G) \\le (1+o(1)) d/\\log d.\nInterpretation: for every function \\eta(d)\\to 0 (the o(1) in the exponent), there exists a function \\epsilon(d)\\to 0 depending only on \\eta such that every such G with parameter d satisfies |N_L(u)\\cap N_R(v)|\\le d^{1-\\eta(d)} for all u,v implies \\chi_f(G)\\le(1+\\epsilon(d)) d/\\log d. The quantifier order is ambiguous in the source. Note that the intersection N_L(u)∩N_R(v) involves vertices w with w<u, w>v, adjacent to both u and v.",
+   "source_tex": "\\label{conj:triangle-free-ordered-codegree}\nLet $G$ be a triangle-free $d$-degenerate graph admitting a $d$-degeneracy ordering such that $|\\NL(u)\\cap\\NR(v)|\\le d^{1-o(1)}$ for all $u,v\\in V(G)$. Then $\\chif(G)\\le(1+o(1))d/\\log d$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Graph Colouring"
+}

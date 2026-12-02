@@ -1,0 +1,41 @@
+{
+ "arxiv": "2611.17706",
+ "version": "v1",
+ "title": "Refined random matrix conjectures for zeros of $p$-adic $L$-functions",
+ "authors": [
+  "Heiko Knospe",
+  "Jiahe Shen",
+  "Roger Van Peski"
+ ],
+ "date": "2026-11-13",
+ "category": "math.NT",
+ "area": "Number Theory",
+ "abstract": "We make and test the conjecture that for $p$-adic $L$-functions associated to quadratic Dirichlet characters and their Teichmüller twists, all local statistics of zeros in the unit disk match those of $p$-adic random matrix eigenvalues. This generalizes the case of the number of zeros in the unit disk previously conjectured by Ellenberg-Jain-Venkatesh, which was well-supported by numerics, as well as the case of the discriminant, where their numerics were more ambiguous. Using recent random matrix results on local statistics of eigenvalues, we make the random matrix prediction explicit for many statistics, analogous to local densities and pair-correlations in the complex setting. To test these, we compute data on $p$-adic $L$-functions for characters of conductor up to $10^7$, and for certain statistics in windows above $10^{10}$. We find good agreement with the new random matrix predictions for these statistics, as well as for the discriminant.",
+ "problems": [
+  {
+   "id": "2611.17706-01",
+   "label": "conj:distinguished_polynomial_intro",
+   "attribution": null,
+   "statement": "Fix an odd prime $p$ (the source treats $p$ as fixed; whether $p=2$ is allowed is not stated in the excerpt). Let $\\omega$ be the Teichmüller character mod $p$. For an even Dirichlet character $\\chi$, let $L_p(s,\\chi)$ be the Kubota–Leopoldt $p$-adic $L$-function and $F_\\chi\\in\\mathbb{Z}_p[[T]]$ (or $\\mathcal{O}[[T]]$) its Iwasawa power series, normalized so that $L_p(s,\\chi)=F_\\chi(u^{s}-1)$ for a fixed topological generator $u$ of $1+p\\mathbb{Z}_p$ (the exact normalization is fixed in Section 2 of the paper and is not reproduced in the excerpt). $F_\\chi$ has finitely many zeros in the open unit disk $B_1(0)\\subset\\mathbb{C}_p$; let $P_\\chi(T)\\in\\mathbb{Z}_p[T]$ be the monic polynomial with exactly these zeros (counted with multiplicity), i.e. the distinguished polynomial from the Weierstrass preparation of $F_\\chi$.\n\nFor $d\\ge 0$ let $\\mathscr{P}_d=\\{x^d+a_{d-1}x^{d-1}+\\dots+a_0 : a_j\\in p\\mathbb{Z}_p\\}$ ($\\mathscr{P}_0=\\{1\\}$), topologized as $(p\\mathbb{Z}_p)^d$, and $\\mathscr{P}=\\bigsqcup_{d\\ge0}\\mathscr{P}_d$ with the disjoint-union topology.\n\nRandom matrix side: let $A_n\\in\\mathrm{Mat}_n(\\mathbb{Z}_p)$ have i.i.d. additive-Haar entries, and $P_{A_n}$ the distinguished part of its characteristic polynomial (the monic factor whose roots lie in the open unit disk). Then $P_{A_n}$ converges in distribution in $\\mathscr{P}$ to a random element $P_{A_\\infty}$.\n\n$L$-function side: for a twist $i\\in\\{0,1,\\dots,p-2\\}$, let $X_i$ be the set of Dirichlet characters $\\chi=\\theta\\omega^i$ such that (1) $\\theta$ is a nontrivial quadratic character with primitive conductor coprime to $p$; (2) $\\chi$ is even; and, if $i=1$, additionally $\\theta(p)\\ne1$. Let $X_i(D)$ be the subset with conductor of $\\theta$ at most $D$.\n\nConjecture: for each fixed $i$, if $\\chi_D$ is uniform on $X_i(D)$, then $P_{\\chi_D}\\to P_{A_\\infty}$ weakly as $D\\to\\infty$, i.e. for every bounded continuous $\\Phi:\\mathscr{P}\\to\\mathbb{R}$,\n$$\\lim_{D\\to\\infty}\\frac{1}{|X_i(D)|}\\sum_{\\chi\\in X_i(D)}\\Phi(P_\\chi)=\\mathbb{E}[\\Phi(P_{A_\\infty})].$$\n(This contains the Ellenberg–Jain–Venkatesh conjecture on the number of zeros $\\deg P_\\chi=\\lambda$-invariant as the special case $\\Phi=\\mathbf{1}_{\\deg=d}$.)",
+   "source_tex": "\\label{conj:distinguished_polynomial_intro}\nFix a twist $i\\in\\{0,\\ldots,p-2\\}$. Then if $\\chi_D$ is chosen uniformly at random from $X_i(D)$ and $P_{\\chi_D}$ is the corresponding distinguished polynomial, then $P_{\\chi_D}$ converges weakly to $P_{A_\\infty}$ as $D \\to \\infty$. In other words, for any continuous bounded function $\\Phi: \\mathscr{P} \\to \\R$,\n\\begin{equation}\n    \\label{eq:Lfn_rmt_intro}\n    \\lim_{D \\to \\infty} \\E[\\Phi(P_{\\chi_D})]\n=\\mathbb{E}\\left[\\Phi(P_{A_\\infty})\\right].\n\\end{equation}",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2611.17706-02",
+   "label": "conj:bad_sets_don't_effect_averages_intro",
+   "attribution": null,
+   "statement": "Fix an odd prime $p$ and a twist index $i\\in\\{0,\\dots,p-2\\}$. Let $X_i$ be the family of Dirichlet characters $\\chi=\\theta\\,\\omega^{i}$, where $\\theta$ runs over quadratic Dirichlet characters and $\\omega$ is the Teichmüller character. The precise admissibility conditions (parity of $\\theta\\omega^i$, whether $p\\nmid$ conductor, fundamental discriminants, sign) are fixed in the source paper and are not fully reproduced in the excerpt. $X_i$ is ordered by the conductor of $\\theta$, and $X_i(D)$ denotes the finite set of $\\chi\\in X_i$ whose $\\theta$ has conductor $\\le D$ (the exact meaning of $X_i(D)$, e.g. $\\le D$ versus a dyadic window, is also taken from the source). For each $\\chi$, let $F_\\chi\\in\\mathbb{Z}_p[[T]]$ (or $\\mathcal{O}[[T]]$) be the Iwasawa power series of the associated Kubota–Leopoldt $p$-adic $L$-function. By the Ferrero–Washington theorem ($\\mu=0$) and Weierstrass preparation, $F_\\chi=P_\\chi\\cdot u_\\chi$ with $u_\\chi$ a unit and $P_\\chi$ a distinguished polynomial, so $\\deg P_\\chi$ is the Iwasawa $\\lambda$-invariant, i.e. the number of zeros of $F_\\chi$ in the open unit disk.\n\nConjecture: let $B\\subset X_i$ be any subset with $\\lim_{D\\to\\infty}|B\\cap X_i(D)|/|X_i(D)|=0$. Then for every fixed $k\\ge 0$,\n$$\\lim_{D\\to\\infty}\\frac{1}{|X_i(D)|}\\sum_{\\chi\\in X_i(D)\\cap B}\\deg(P_\\chi)^k=0.$$\nThis is equivalent to uniform integrability of every moment of $\\deg(P_{\\chi_D})$ for $\\chi_D$ uniform in $X_i(D)$. Together with the main distributional conjecture, it is equivalent to $\\lim_D\\mathbb{E}[\\deg(P_{\\chi_D})^k]=\\mathbb{E}[\\deg(P_{A_\\infty})^k]$, where the right-hand side is the moment for the $p$-adic random matrix model.",
+   "source_tex": "\\label{conj:bad_sets_don't_effect_averages_intro}\n    Fix a twist $i \\in \\{0,\\ldots,p-2\\}$, and let $B \\subset X_i$ be any subset with asymptotically negligible density,\n    \\begin{equation*}\n        \\lim_{D \\to \\infty} \\frac{|B \\cap X_i(D)|}{|X_i(D)|} = 0.\n    \\end{equation*}\n    Then, for any fixed $k \\geq 0$,\n    \\begin{equation*}\n        \\lim_{D \\to \\infty} \\frac{1}{|X_i(D)|} \\sum_{\\chi \\in X_i(D) \\cap B}\\deg(P_{\\chi})^k = 0.\n    \\end{equation*}",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Algebraic Number Theory"
+}

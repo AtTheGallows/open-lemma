@@ -1,0 +1,28 @@
+{
+ "arxiv": "2606.23469",
+ "version": "v1",
+ "title": "Beating the Ahlswede--Khachatrian bound for the Erdős--Frankl--Pach problem",
+ "authors": [
+  "Tuan Tran",
+  "Zixiang Xu"
+ ],
+ "date": "2026-06-22",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "In the 1980s, Erdős and, independently, Frankl and Pach conjectured that, for sufficiently large $n$, every $(d+1)$-uniform family on $\\{1,\\ldots,n\\}$ with VC-dimension $d$ has size at most $\\binom{n-1}{d}$, the size of a star. Ahlswede and Khachatrian disproved this conjecture in 1997 by giving a family of size $\\binom{n-1}{d}+\\binom{n-4}{d-2}$. This value has since been widely believed to be best possible, and Mubayi and Zhao explicitly conjectured its optimality in 2007. Very recently, Wang, Xu and Zhang proved their conjecture for $d=2$ and $n\\ge 7$, providing further support for this belief. Surprisingly, we show that the Mubayi-Zhao conjecture is false for every $d\\ge 3$ by constructing families larger than the Ahlswede--Khachatrian bound. Our constructions suggest that the answer to the Erdős--Frankl--Pach problem depends delicately on both $n$ and $d$.",
+ "problems": [
+  {
+   "id": "2606.23469-01",
+   "label": "conj:d=3",
+   "attribution": null,
+   "statement": "For a family $\\mathcal F$ of subsets of $[n]=\\{1,\\dots,n\\}$ and $S\\subseteq[n]$, the trace is $\\mathrm{Tr}_{\\mathcal F}(S)=\\{F\\cap S: F\\in\\mathcal F\\}$; $S$ is shattered if $\\mathrm{Tr}_{\\mathcal F}(S)=2^S$, and $\\mathrm{VC}(\\mathcal F)$ is the largest size of a shattered set. For integers $d\\ge1$, $n\\ge d+1$, let $M_d(n)$ be the maximum of $|\\mathcal F|$ over all $(d+1)$-uniform families $\\mathcal F\\subseteq\\binom{[n]}{d+1}$ with $\\mathrm{VC}(\\mathcal F)\\le d$ (equivalently, no $(d+1)$-subset of $[n]$ is shattered). Known: a star gives $\\binom{n-1}{d}$; Ahlswede–Khachatrian give $\\binom{n-1}{d}+\\binom{n-4}{d-2}$; Tran–Xu show $M_3(n)\\ge\\binom{n-1}{3}+n-3$ for all $n\\ge6$, and $M_3(8)\\ge45>\\binom{7}{3}+5$ is known. Conjecture (Tran–Xu): there exists $n_0$ such that for all $n\\ge n_0$,\n$$M_3(n)=\\binom{n-1}{3}+n-3.$$\n(Note: the paper mentions that Ge and Zhao independently obtained another lower bound beating Ahlswede–Khachatrian; its value is not stated in the text and could conceivably bear on this conjecture.)",
+   "source_tex": "\\label{conj:d=3}\nFor all sufficiently large \\(n\\),\n\\(\n        M_3(n)=\\binom{n-1}{3}+n-3.\n\\)",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Hypergraphs & Set Systems"
+}

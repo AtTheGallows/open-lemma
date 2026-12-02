@@ -1,0 +1,40 @@
+{
+ "arxiv": "2609.28848",
+ "version": "v2",
+ "title": "Recurrence and transience of random walks in monotonically changing environments",
+ "authors": [
+  "Rupert Li",
+  "Jiyun Park"
+ ],
+ "date": "2026-09-23",
+ "category": "math.PR",
+ "area": "Probability & Statistics",
+ "abstract": "Let $(c_t)_{t\\geq 0}$ be a deterministic family of edge conductances on a countable vertex set, monotone in $t$, and let $(X_t)$ be the random walk that takes its $t$-th step using the conductances $c_t$. We prove that if $c_t\\uparrow c_\\infty$ and $c_\\infty$ is recurrent (respectively, $c_0$ is transient), then $(X_t)$ is almost surely recurrent (respectively, transient), i.e., visits every vertex infinitely (respectively, finitely) often. We also establish the analogous results in continuous time. This proves conjectures of Amir, Benjamini, Gurel-Gurevich, and Kozma, and the special case of $\\{ 0, 1 \\}$-valued conductances corresponds to simple random walk on a growing graph, and in this special case our results prove a conjecture of Dembo, Huang, and Sidoravicius. In addition, we provide counterexamples to the corresponding conjectures when $(c_t)$ is monotone non-increasing: if $c_t\\downarrow c_\\infty$ and $c_\\infty$ is transient, $(X_t)$ need not be transient, and similarly if $c_0$ is recurrent, $(X_t)$ need not be recurrent, even if $c_\\infty\\geqαc_0$ for some $α>0$.",
+ "problems": [
+  {
+   "id": "2609.28848-06",
+   "label": "conj:monotone_trans",
+   "attribution": null,
+   "statement": "Let $V$ be a countable vertex set and $v_0\\in V$. Let $(G_t)_{t\\ge 0}$ and $(G'_t)_{t\\ge0}$ be two deterministic sequences of (simple, undirected) graphs on $V$ such that: (i) each sequence is non-decreasing, $E(G_t)\\subseteq E(G_{t+1})$ and $E(G'_t)\\subseteq E(G'_{t+1})$ for all $t$; (ii) $G_t\\subseteq G'_t$ (as edge sets) for all $t$; (iii) there is $D<\\infty$ with $\\deg_{G_t}(v),\\deg_{G'_t}(v)\\le D$ for all $t$ and $v$ (equivalently, $\\deg_{G'_t}(v)\\le D$). Let $(X_t)_{t\\ge0}$ be the time-inhomogeneous simple random walk with $X_0=v_0$ which takes its $t$-th step (from $X_t$ to $X_{t+1}$) as a simple random walk step on $G_t$, i.e. to a uniformly chosen $G_t$-neighbour of $X_t$; define $(Y_t)$ analogously on $(G'_t)$, also with $Y_0=v_0$. Call such a walk transient if almost surely it visits $v_0$ only finitely many times. Conjecture: if $(X_t)$ is transient, then $(Y_t)$ is transient.\n\nConventions/ambiguities not fixed by the text: the behaviour at vertices isolated in $G_t$ (presumably the walk stays put, or the graphs are assumed connected with no isolated vertices, as in DHS2014), and whether graphs are required to be connected/locally finite at each time. Since the walks are time-inhomogeneous there is no 0-1 law, so \"transient\" means probability 1 of finitely many returns to $v_0$ (not merely positive probability). The bounded-degree hypothesis is necessary (DHS2014, Remark 1.9; the paper gives a $\\mathbb{Z}^3$ example with growing conductances on a plane). The case $G_t\\equiv G_0$ / $G'_t$ with recurrent limit is covered by the paper's theorems (which prove Conjecture 1.7 of DHS), but this two-environment comparison remains open.",
+   "source_tex": "{DHS2014}}]\\label{conj:monotone_trans}\n    Let $(G_t)_{t\\geq0}$ and $(G_t')_{t\\geq0}$ be two deterministic sequences of non-decreasing graphs of uniformly bounded degrees on the same countable vertex set $V$, with $G_t \\subseteq G_t'$ for all $t$.\n    Let $(X_t)_{t\\geq0}$ and $(Y_t)_{t\\geq0}$ be the corresponding walks on $(G_t)_{t\\geq0}$ and $(G_t')_{t\\geq0}$, respectively, both starting at $v_0$.\n    Then if $(X_t)_{t\\geq0}$ is transient, in the sense that it almost surely returns to $v_0$ finitely often, then so is $(Y_t)_{t\\geq0}$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2609.28848-07",
+   "label": "conj:monotone_rec",
+   "attribution": null,
+   "statement": "Let $V$ be a countable vertex set and $v_0\\in V$. Let $(G_t)_{t\\ge0}$ and $(G'_t)_{t\\ge0}$ be two deterministic sequences of (simple, undirected) graphs on vertex set $V$ such that:\n(i) each sequence is non-decreasing: $G_t\\subseteq G_{t+1}$ and $G'_t\\subseteq G'_{t+1}$ (edge sets increasing);\n(ii) degrees are uniformly bounded: there is $D<\\infty$ with $\\deg_{G_t}(v)\\le D$ and $\\deg_{G'_t}(v)\\le D$ for all $t$ and $v$;\n(iii) $G_t\\subseteq G'_t$ for every $t$.\nThe random walk $(X_t)_{t\\ge0}$ in the changing environment $(G_t)$ starts at $X_0=v_0$ and, given $X_t$, takes its $t$-th step to a uniformly random neighbour of $X_t$ in $G_t$ (i.e. simple random walk using the graph $G_t$ at time $t$); $(Y_t)$ is defined analogously on $(G'_t)$, also from $v_0$. (Implicitly the graphs must be such that the walks are well defined, e.g. no vertex the walk can reach is isolated in the current graph; the source does not spell out this convention, nor whether graphs are required to be connected.)\nConjecture: if $(Y_t)$ is recurrent in the sense that almost surely it visits $v_0$ infinitely often, then $(X_t)$ also almost surely visits $v_0$ infinitely often.\n(Remark: there is no 0-1 law in general for walks in changing environments, so this is not equivalent to the companion transience-monotonicity conjecture. Without the bounded-degree assumption the analogous conductance statement fails.)",
+   "source_tex": "\\label{conj:monotone_rec}\n    Let $(G_t)_{t\\geq0}$ and $(G_t')_{t\\geq0}$ be two deterministic sequences of non-decreasing graphs of uniformly bounded degrees on the same countable vertex set $V$, with $G_t \\subseteq G_t'$ for all $t$.\n    Let $(X_t)_{t\\geq0}$ and $(Y_t)_{t\\geq0}$ be the corresponding walks on $(G_t)_{t\\geq0}$ and $(G_t')_{t\\geq0}$, respectively, both starting at $v_0$.\n    Then if $(Y_t)_{t\\geq0}$ is recurrent, in the sense that it almost surely visits $v_0$ infinitely often, then so is $(X_t)_{t\\geq0}$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Probability"
+}

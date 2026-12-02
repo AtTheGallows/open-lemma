@@ -1,0 +1,27 @@
+{
+ "arxiv": "2612.01878",
+ "version": "v1",
+ "title": "Triple quantum $K$-theoretic Schubert calculus",
+ "authors": [
+  "Matthew J. Samuel"
+ ],
+ "date": "2026-12-01",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "We give positive Pieri formulas and a computationally efficient multiplication algorithm for quantum double Grothendieck polynomials with independent coefficient alphabets. The Pieri rules describe multiplication by one-column factorial Grothendieck polynomials and their quantizations, with terms indexed by classical or quantum Bruhat chains. Each coefficient is a monomial in the quantum parameters times a polynomial with nonnegative integer coefficients in $β$ and the formal differences $(z_j-y_i)/(1+βy_i)$. This proves the Pieri case of Gao and Xiong's triple Grothendieck positivity conjecture and of a quantum extension, which we formulate for arbitrary products. To multiply arbitrary factors, we re-express the second factor as an explicit prefactor times a sum of double Schubert polynomials, then use their known transition expansion to obtain a signed sum of products of factorial elementary layer polynomials. The first factor is multiplied by these layers one at a time using the Pieri formulas, with intermediate results aggregated by dynamic programming. We prove correctness and a $2^{O(n\\log n)}$ running-time bound in a unit-cost algebraic RAM model for factors indexed by $S_n$, and describe its implementation in $\\texttt{schubmult}$, including the simplifications available when quantization or coefficient alphabets are omitted. We also extend Kato's equivariant parabolic reduction to independent coefficient alphabets using the classical Grothendieck Cauchy identity.",
+ "problems": [
+  {
+   "id": "2612.01878-01",
+   "label": "conj:quantum-triple-positive",
+   "attribution": null,
+   "statement": "Notation (following Samuel, \"Triple quantum K-theoretic Schubert calculus\"). Let $\\beta$ be a formal parameter, $x=(x_1,x_2,\\dots)$, $y=(y_1,y_2,\\dots)$, $z=(z_1,z_2,\\dots)$ independent alphabets and $q=(q_1,q_2,\\dots)$ quantum parameters. For $w\\in S_\\infty$ let $\\mathfrak G_w(x;y)$ be the $\\beta$-double Grothendieck polynomial and $\\mathfrak G^q_w(x;y)$ its quantization (the quantum double Grothendieck polynomial in the Lenart–Maeno sense, obtained via the quantization map $\\mathcal Q$ of the paper, with conventions such that $\\mathbf G^q_w=\\beta^{\\ell(w)}\\mathfrak G^q_w$ and $\\tilde q_i=\\beta^2 q_i$). Put $a\\oplus b=a+b+\\beta ab$ and $\\overline{b}=-b/(1+\\beta b)$, so that\n$$R_{ja}:=z_j\\oplus\\overline{y_a}=\\frac{z_j-y_a}{1+\\beta y_a}.$$\nLet $\\mathcal S_\\beta(y,z)$ denote the set of all polynomials with nonnegative integer coefficients in $\\beta$ and the $R_{ja}$ ($j,a\\ge1$), i.e. elements admitting at least one subtraction-free expression in these quantities.\n\nDefine the stabilized triple quantum Grothendieck coefficients by\n$$\\mathfrak G^q_u(x;y)\\,\\mathfrak G^q_v(x;z)=\\sum_{w,\\eta} q^\\eta\\, C^{w,\\eta}_{u,v}(y,z;\\beta)\\,\\mathfrak G^q_w(x;y),$$\nwhere $\\eta$ ranges over finitely supported vectors of nonnegative integers and $q^\\eta=\\prod q_i^{\\eta_i}$ (the expansion is finite).\n\nConjecture: for all $u,v,w\\in S_\\infty$ and all $\\eta$, $C^{w,\\eta}_{u,v}(y,z;\\beta)\\in\\mathcal S_\\beta(y,z)$. Equivalently, the full coefficient of each $\\mathfrak G^q_w(x;y)$ is a polynomial with nonnegative integer coefficients in $\\beta$, the $q_i$ and the $R_{ja}$.\n\nKnown cases: $q=0$ is the Gao–Xiong triple Grothendieck positivity conjecture (open); $\\beta=0$ is quantum triple Schubert positivity (proved by Xiao–Yue, up to $(y,z)\\mapsto(-y,-z)$); $v=c[p,k]$ (Pieri case) is proved in the paper. Caveat: the exact normalization of $\\mathfrak G^q_w$ (sign of $\\beta$, convention for quantum parameters) is fixed in the paper and not fully reproduced here; the statement also requires the existence of some positive expression, since the $R_{ja}$ are not algebraically independent.",
+   "source_tex": "\\label{conj:quantum-triple-positive}\nDefine the stabilized triple quantum Grothendieck coefficients by\n\\begin{equation}\\label{eq:quantum-triple-coefficients}\n\\groth^q_u(x;y)\\,\\groth^q_v(x;z)\n=\\sum_{w,\\eta}q^\\eta C_{u,v}^{w,\\eta}(y,z;\\beta)\\,\\groth^q_w(x;y),\n\\end{equation}\nwhere $\\eta$ ranges over finitely supported vectors of nonnegative\nintegers. For all $u,v,w\\in S_\\infty$ and all $\\eta$,\n\\[\nC_{u,v}^{w,\\eta}(y,z;\\beta)\\in\\mathcal S_\\beta(y,z).\n\\]\nEquivalently, every full coefficient of $\\groth^q_w(x;y)$ is a\npolynomial with nonnegative integer coefficients in\n$\\beta$, the $q_i$, and the $z_j\\fgn\\overline{y_a}$.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Symmetric Functions"
+}

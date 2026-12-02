@@ -1,0 +1,40 @@
+{
+ "arxiv": "2606.30588",
+ "version": "v2",
+ "title": "Locating a Seymour vertex in oriented graphs having minimum outdegree at most 7",
+ "authors": [
+  "Arpan Sadhukhan",
+  "Sagnik Sen"
+ ],
+ "date": "2026-06-29",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "A vertex $v$ of an oriented graph $D$ is a Seymour vertex if the number of outneighbors of $v$ is less than or equal to the number of second outneighbors of $v$ (vertices at directed distance exactly $2$ from $v$). Seymour's Second Neighborhood Conjecture claims that every oriented graph contains a Seymour vertex. We propose the following stronger conjecture (Conjecture 1.4): given any oriented graphs $D$, there exists a minimum outdegree vertex $s$, and a Seymour vertex $v^*$ such that the directed distance from $s$ to $v^*$ is at most $\\lfloor\\frac{δ^+(D)}{3} \\rfloor$, where $δ^+(D)$ denotes the minimum outdegree of $D$. The main contribution of this article is to show that Conjecture 1.4 is true for all oriented graphs having minimum outdegree at most $7$. This, in particular, improves the results of Kaneko and Locke (2001) which (implicitly) proved Conjecture 1.4 for all oriented graphs having minimum outdegree at most $6$. In particular, this yields Seymour's Second Neighborhood Conjecture for this class of oriented graphs. We also construct a family of digraphs attaining the proposed distance bound, showing that it cannot be improved in general. Finally, by adapting existing arguments, we show that if Seymour's Second Neighborhood Conjecture is true then given any oriented graph $D$ and any vertex $v$, it is always possible to find a Seymour vertex $v^*$ such that the directed distance from $v$ to $v^*$ is at most the outdegree of $v$.",
+ "problems": [
+  {
+   "id": "2606.30588-02",
+   "label": "conj: strong",
+   "attribution": null,
+   "statement": "Let $D=(V,A)$ be a finite oriented graph, i.e. a finite digraph with no loops, no parallel arcs and no directed 2-cycles (for every pair $u\\neq w$ at most one of $uw, wu$ is an arc). For $u\\in V$ let $N^+(u)=\\{w : uw\\in A\\}$, $d^+(u)=|N^+(u)|$, and let $N^{++}(u)$ be the set of vertices at directed distance exactly $2$ from $u$ (vertices $w\\notin N^+(u)\\cup\\{u\\}$ such that $xw\\in A$ for some $x\\in N^+(u)$). A vertex $u$ is a *Seymour vertex* if $|N^+(u)|\\le |N^{++}(u)|$. Let $\\delta^+(D)=\\min_{u\\in V} d^+(u)$, and let $d^+(v,w)$ be the directed distance from $v$ to $w$ (length of a shortest directed $v\\to w$ path; $d^+(v,v)=0$; $+\\infty$ if $w$ is unreachable).\n\n**Conjecture (Sadhukhan–Sen, Conj. 1.4).** For every (nonempty) oriented graph $D$ there exist a vertex $v$ with $d^+(v)=\\delta^+(D)$ and a Seymour vertex $v^*$ with $d^+(v,v^*)\\le \\lfloor \\delta^+(D)/3\\rfloor$.\n\nNotes: The conjecture implies Seymour's Second Neighbourhood Conjecture. The paper proves it when $\\delta^+(D)\\le 7$ (Kaneko–Locke implicitly for $\\le 6$), so a counterexample must have $\\delta^+(D)\\ge 8$; the bound $\\lfloor\\delta^+/3\\rfloor$ is shown tight by a family $D_{q,r}$. A stronger version (Conj. 1.5) asks the same for every minimum out-degree vertex $v$.",
+   "source_tex": "\\label{conj: strong}\nLet $D$ be an oriented graph.\nThen there exists a minimum out-degree vertex $v$ and a Seymour vertex $v^*$ in $D$ satisfying\n$d^+(v,v^*) \\leq \\lfloor \\frac{\\delta^+(D)}{3} \\rfloor$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2606.30588-03",
+   "label": "conj: strong 2",
+   "attribution": null,
+   "statement": "Let $D$ be a finite oriented graph: a loopless digraph with no multiple arcs and no 2-cycles, so for distinct $u,v$ at most one of $(u,v),(v,u)$ is an arc. For a vertex $v$, let $N^+(v)$ be its out-neighbourhood, $d^+(v)=|N^+(v)|$ and $\\delta^+(D)=\\min_v d^+(v)$. The second out-neighbourhood $N^{++}(v)$ is the set of vertices at directed distance exactly $2$ from $v$. A vertex $v$ is a Seymour vertex if $|N^+(v)|\\le |N^{++}(v)|$. Let $d^+(u,w)$ denote the directed distance (length of a shortest directed path) from $u$ to $w$; $d^+(u,u)=0$, and the distance is $\\infty$ if no such path exists.\n\nConjecture (Sadhukhan–Sen, Conj. 1.5): For every oriented graph $D$ and every vertex $v$ with $d^+(v)=\\delta^+(D)$, there exists a Seymour vertex $v^*$ with $d^+(v,v^*)\\le \\lfloor \\delta^+(D)/3\\rfloor$.\n\nRemarks. (i) This strengthens the paper's Conjecture 1.4, which only asks for some minimum-outdegree vertex. The paper proves Conjecture 1.4 for $\\delta^+\\le 7$ but does not prove the \"for all\" version. (ii) The statement implies Seymour's Second Neighbourhood Conjecture. (iii) For $\\delta^+\\le 2$ it says every minimum-outdegree vertex is itself a Seymour vertex, which is easy to check. The first nontrivial cases are $\\delta^+\\in\\{3,4,5\\}$, where one needs a Seymour vertex in $\\{v\\}\\cup N^+(v)$.",
+   "source_tex": "\\label{conj: strong 2}\nLet $D$ be an oriented graph.\nThen for all minimum out-degree vertex $v$, there exists a Seymour vertex $v^*$ in $D$ satisfying\n$d^+(v,v^*) \\leq \\lfloor \\frac{\\delta^+(D)}{3} \\rfloor$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Directed Graphs"
+}

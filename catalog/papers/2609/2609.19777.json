@@ -1,0 +1,39 @@
+{
+ "arxiv": "2609.19777",
+ "version": "v1",
+ "title": "Nearly Spanning Regular Subgraphs",
+ "authors": [
+  "Varun Sivashankar"
+ ],
+ "date": "2026-09-17",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "Alon and Mubayi asked whether, for every integer $k\\ge1$ and every $\\varepsilon>0$, there exists $r_0=r_0(k,\\varepsilon)$ such that every $r$-regular graph on $n$ vertices with $r\\ge r_0$ contains a $k$-regular subgraph covering at least $(1-\\varepsilon)n$ vertices. Previously, the conjecture was known for $k\\in\\{1,2\\}$ and for $k$ and $r$ both even. We answer this question affirmatively for general $k$ and $r$ with $\\varepsilon=O_k(r^{-1/2})$. For $k=2$ and every odd $r\\ge3$, we show that $\\varepsilon=1/(r^2-3)$ suffices which is best possible.",
+ "problems": [
+  {
+   "id": "2609.19777-01",
+   "label": "conj:even",
+   "attribution": null,
+   "statement": "All graphs are finite and simple. For a graph $G$ and an integer $k\\ge 1$, let $f_k(G)$ be the maximum number of vertices of a $k$-regular subgraph of $G$, i.e. a subgraph $H$ in which every vertex of $V(H)$ has degree exactly $k$ in $H$ ($f_k(G)=0$ if there is none). For integers $1\\le k\\le r$ define\n$$\\delta_k(r)=\\sup\\Big\\{\\,1-\\tfrac{f_k(G)}{|V(G)|}\\;:\\; G \\text{ a finite simple } r\\text{-regular graph}\\Big\\},$$\nthe worst-case fraction of vertices that a largest $k$-regular subgraph must leave uncovered. (This is the natural reading of the paper's notation; the exact definition of $\\delta_k(r)$ is not in the excerpt. It could also be a limsup as $|V(G)|\\to\\infty$, and the asymptotic statement is unlikely to depend on which is meant.) Known: if $r$ is even and $k$ is even, Petersen's 2-factor theorem gives $\\delta_k(r)=0$. The paper shows $\\delta_2(r)=1/(r^2-3)$ for odd $r$, and $\\delta_k(r)\\ge 1/(r^2-3)$ for every even $k$ and odd $r$, using a tree of degree-$r$ vertices with gadgets $L_r$ (an $(r+2)$-vertex graph) attached at the leaves. Its general upper bound is $\\delta_k(r)=O(k/\\sqrt r)$, and for fixed even $k$ it claims $O_k(\\log r/r)$.\n\nConjecture: for every fixed even integer $k\\ge4$, $\\delta_k(r)=\\Theta_k(r^{-2})$ as $r\\to\\infty$ through odd integers. Since the lower bound is already known, this amounts to the upper bound: there is $C_k$ such that every $r$-regular graph with $r$ odd and large has a $k$-regular subgraph covering at least $(1-C_k r^{-2})|V(G)|$ vertices.",
+   "source_tex": "\\label{conj:even}\nFor every fixed even integer $k\\ge4$, we have $\\delta_k(r)=\\Theta_k(r^{-2})$ as $r\\to\\infty$ through odd integers.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2609.19777-02",
+   "label": "conj:odd",
+   "attribution": null,
+   "statement": "All graphs are finite and simple. For a graph $G$ and an integer $k\\ge 1$, let $f_k(G)$ be the maximum number of vertices of a $k$-regular subgraph of $G$ (0 if there is none). For integers $1\\le k\\le r$, define\n$$\\delta_k(r)=\\sup\\Big\\{1-\\frac{f_k(G)}{|V(G)|}\\;:\\; G \\text{ an } r\\text{-regular graph}\\Big\\},$$\ni.e. the worst-case fraction of vertices that a largest $k$-regular subgraph of an $r$-regular graph must miss. (The excerpt does not restate the definition of $\\delta_k(r)$; this reading as a supremum over all $r$-regular graphs of every order is the one consistent with the lower bound the paper derives from a single fixed graph $G_1$. A $\\limsup_{n\\to\\infty}$ variant would be a different quantity; this is flagged as an ambiguity.)\n\nConjecture. For every fixed odd integer $k\\ge 3$ there are constants $c_k,C_k>0$ such that $c_k/r\\le\\delta_k(r)\\le C_k/r$ for all sufficiently large $r$ (both parities of $r$).\n\nKnown context: the lower bound $\\delta_k(r)=\\Omega_k(1/r)$ is essentially known. For odd $r$ the paper's construction gives $\\delta_k(r)\\ge (r-k)/(r+1)^2$. For even $r$, $K_{r+1}$ has an odd number of vertices, so it cannot have a spanning odd-regular subgraph, which gives $\\delta_k(r)\\ge 1/(r+1)$. The open part is the upper bound $\\delta_k(r)=O_k(1/r)$. The paper proves only $O(k/\\sqrt r)$ and sketches $O(\\sqrt{k/r})$.",
+   "source_tex": "\\label{conj:odd}\nFor every fixed odd integer $k\\ge3$, we have $\\delta_k(r)=\\Theta_k(r^{-1})$ as $r\\to\\infty$.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Extremal Graph Theory"
+}

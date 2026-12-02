@@ -1,0 +1,41 @@
+{
+ "arxiv": "2611.12199",
+ "version": "v1",
+ "title": "Hilton's Conjecture on Uncomplemented Incomparable Families",
+ "authors": [
+  "Yuejian Peng",
+  "Zilong Yan",
+  "Cheng Zhao"
+ ],
+ "date": "2026-11-09",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "A family ${\\mathcal A}\\subseteq 2^{[n]}$ is \\emph{uncomplemented} if it contains no set together with its complement. Families ${\\mathcal A}_1,\\ldots,{\\mathcal A}_t$ are \\emph{strongly incomparable} if every set in one family is incomparable with every set in another family. In 1976, Hilton conjectured that if ${\\mathcal A}_1,\\ldots,{\\mathcal A}_t\\subseteq 2^{[n]}$ are uncomplemented and strongly incomparable, then $$\\sum_{i=1}^t |{\\mathcal A}_i|\\le 2^{n-1}.$$ We confirm this conjecture by a matrix rank argument that encodes incomparability and uncomplementedness in the same matrix, which is quite different from the earlier methods on this problem. We also study weak incomparability, in which the same set may occur in different families. Goldwasser, Hilton and Zheng conjectured an upper bound in this setting and claimed that their conjecture is equivalent to Hilton's conjecture. We give counterexamples to their conjecture for every $t\\ge3$ and identify the error in the claimed equivalence. We then propose a replacement conjecture and confirm it when $t$ is large. The upper bound $2^{n-1}$ in Hilton's conjecture can be attained if some families are allowed to by empty. It is natural to consider the maximum size of $\\sum_{i=1}^t |{\\mathcal A}_i|$ for uncomplemented and strongly incomparable families ${\\mathcal A}_1,\\ldots,{\\mathcal A}_t\\subseteq 2^{[n]}$ when all families are required to be non-empty. Denote this maximum number by $M(n,t)$. We show that \\[ 2^{n-1}-1\\le M(n,t)\\le 2^{n-1} \\] for $n\\ge3$ and $3\\le t\\le n$.",
+ "problems": [
+  {
+   "id": "2611.12199-03",
+   "label": "conj:weak",
+   "attribution": null,
+   "statement": "Let $n\\ge 2$ and $t\\ge 2$ be integers and $[n]=\\{1,\\dots,n\\}$. For $X\\subseteq[n]$ write $\\overline X=[n]\\setminus X$. A family $\\mathcal A\\subseteq 2^{[n]}$ is *uncomplemented* if there is no $X$ with both $X\\in\\mathcal A$ and $\\overline X\\in\\mathcal A$. Each family must satisfy this on its own; the condition is not imposed on the union. This is the reading forced by Construction A in the paper, where $\\mathcal A_1\\cup\\mathcal A_2$ may contain complementary pairs. Families $\\mathcal A_1,\\dots,\\mathcal A_t\\subseteq 2^{[n]}$ are *weakly incomparable* if for all $i\\ne j$, all $X\\in\\mathcal A_i$ and all $Y\\in\\mathcal A_j$, either $X=Y$ or $X$ and $Y$ are incomparable ($X\\not\\subseteq Y$ and $Y\\not\\subseteq X$). So the same set may appear in several families, but no set in one family may be a proper subset of a set in a different family. Nothing is required of comparability inside a single family. Families may be empty.\n\n**Conjecture.** If $\\mathcal A_1,\\dots,\\mathcal A_t$ are uncomplemented and weakly incomparable, then\n$$\\sum_{i=1}^t|\\mathcal A_i|\\le \\max\\Big\\{\\max_{1\\le h\\le n-1}\\Big(2^{n-1}-\\sum_{i=0}^{h-1}\\binom{n-1}{i}+(t-1)\\binom{n-1}{h-1}\\Big),\\; t\\binom{n}{\\lfloor n/2\\rfloor+1}\\Big\\}.$$\n\nThe first term comes from Construction A: $\\mathcal A_1=\\{X\\ni 1: |X|\\le n-h\\}$ and $\\mathcal A_2=\\dots=\\mathcal A_t=\\binom{[n]\\setminus\\{1\\}}{n-h}$. The second comes from Construction B: every $\\mathcal A_i=\\binom{[n]}{\\lfloor n/2\\rfloor+1}$. The paper proves the conjecture whenever $t\\binom{n}{\\lfloor n/2\\rfloor+1}\\ge 2^n-2$, in which case the bound equals $t\\binom{n}{\\lfloor n/2\\rfloor+1}$. The open range is the remaining $(n,t)$, for example $n=4$ with $t\\in\\{2,3\\}$, and larger $n$ with moderate $t$.",
+   "source_tex": "\\label{conj:weak}\nLet $n\\ge2$ and $t\\ge2$. If ${\\mathcal A}_1,\\dots,{\\mathcal A}_t\\subseteq 2^{[n]}$ are uncomplemented and weakly incomparable, then\n\\[\n\\sum_{i=1}^t |{\\mathcal A}_i| \\le\n\\max_{1\\le h\\le n-1}\\left\\{2^{n-1}-\\sum_{i=0}^{h-1}\\binom{n-1}{i}+(t-1)\\binom{n-1}{h-1},\\,\n t\\binom{n}{\\lfloor\\frac{n}{2}\\rfloor+1}\\right\\}.\n\\]",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2611.12199-04",
+   "label": "conj:nonempty",
+   "attribution": null,
+   "statement": "Let $n\\ge 1$ and $[n]=\\{1,\\dots,n\\}$. A family $\\mathcal A\\subseteq 2^{[n]}$ is *uncomplemented* if there is no $X$ with both $X\\in\\mathcal A$ and $[n]\\setminus X\\in\\mathcal A$. Families $\\mathcal A_1,\\dots,\\mathcal A_t\\subseteq 2^{[n]}$ are *strongly incomparable* if for all $i\\ne j$, every $A\\in\\mathcal A_i$ and every $B\\in\\mathcal A_j$ satisfy $A\\not\\subseteq B$ and $B\\not\\subseteq A$. In particular, different families are disjoint. Inside a single family, sets may be comparable. Uncomplementedness is required of each family separately, so a set and its complement may lie in different families. Let $M(n,t)$ be the maximum of $\\sum_{i=1}^t|\\mathcal A_i|$ over all $t$-tuples of **non-empty**, uncomplemented, strongly incomparable families in $2^{[n]}$. Hilton's theorem (proved in the source paper) gives $\\sum_i|\\mathcal A_i|\\le 2^{n-1}$ for any uncomplemented, strongly incomparable families. An explicit construction gives $M(n,t)\\ge 2^{n-1}-1$ for $n\\ge3$ and $3\\le t\\le n$.\n\n**Conjecture.** For $n\\ge 3$ and $3\\le t\\le n$, $M(n,t)=2^{n-1}-1$. Equivalently, no $t\\ge3$ non-empty, uncomplemented, strongly incomparable families in $2^{[n]}$ have total size exactly $2^{n-1}$.",
+   "source_tex": "\\label{conj:nonempty}\nIf $n\\ge3$ and $3\\le t\\le n$, then\n\\[\n  M(n,t)=2^{n-1}-1.\n\\]",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Hypergraphs & Set Systems"
+}

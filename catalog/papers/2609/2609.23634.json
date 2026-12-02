@@ -1,0 +1,30 @@
+{
+ "arxiv": "2609.23634",
+ "version": "v1",
+ "title": "Connectivity keeping pendant extensions of paths in $k$-connected graphs and triangle-free graphs",
+ "authors": [
+  "Menghan Ma",
+  "Qinghai Liu",
+  "Liping Zhang",
+  "Yanmei Hong"
+ ],
+ "date": "2026-09-20",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "Motivated by Mader's conjecture on connectivity keeping trees, we study trees obtained from paths by adding one pendant vertex, as well as related problems in triangle-free graphs. For an integer $m$ and $1\\leq i\\leq m-1$, let $P_m^+(i)$ denote the tree obtained from a path of order $m-1$ by adding one pendant vertex adjacent to its $i$th vertex. We prove that, for positive integers $k,m,1\\leq i\\leq m-1$, every $k$-connected graph $G$ with $δ(G)\\geq \\lfloor \\frac{3k}{2}\\rfloor+m-1$ contains a subgraph $T\\cong P_m^+(i)$ such that $κ(G-V(T))\\geq k$. This confirms Mader's conjecture for all pendant extensions of paths. For highly connected triangle-free graphs, a connectivity keeping result for paths was obtained in [J. Combin. Theory Ser. B, 174 (2025), 190-206]. Let $(X,Y)$ be the bipartition of $P_m^+(i)$. We further prove that every $k$-connected triangle-free graph $G$ with $δ(G)\\geq k+\\max\\{|X|,|Y|\\}+[P_m^+(i)\\text{ is bad}]$ contains a subgraph $T\\cong P_m^+(i)$ such that $κ(G-V(T))\\geq k$, where we use Iverson's convention for $[P_m^+(i)\\text{ is bad}]$. This extends the corresponding result for paths to pendant extensions of paths.",
+ "problems": [
+  {
+   "id": "2609.23634-02",
+   "label": "Mad",
+   "attribution": null,
+   "statement": "All graphs are finite, simple and undirected. For a graph $G$, $\\delta(G)$ is its minimum degree and $\\kappa(G)$ is its vertex connectivity: the minimum size of a set $S\\subseteq V(G)$ such that $G-S$ is disconnected or has exactly one vertex (so $\\kappa(K_n)=n-1$). $G$ is $k$-connected if $\\kappa(G)\\ge k$.\n\n**Conjecture (Mader, 2010).** Let $k\\ge 1$ and $m\\ge 1$ be integers and let $T$ be any tree on $m$ vertices. Let $G$ be a $k$-connected graph with $\\delta(G)\\ge \\lfloor 3k/2\\rfloor + m - 1$. Then $G$ contains a subgraph $T'\\cong T$ (not necessarily induced) such that $\\kappa(G - V(T'))\\ge k$.\n\nNotes. The source says \"any integer $k$\"; we read this as any positive integer $k$. Known cases: the statement holds when $T$ is a path (Mader 2010), for all trees when $k\\le 3$ (Diwan–Tholiya for $k=1$; Hong–Liu for $k\\le 3$), and for all trees under the stronger hypothesis $\\delta(G)\\ge 3k+4m-6$ (Liu–Ying–Hong). The present paper proves it for every tree $P_m^+(i)$ obtained from a path by adding one pendant vertex. The general case, for $k\\ge 4$ and arbitrary trees, remains open.",
+   "source_tex": "\\label{Mad}\nFor any tree $T$ of order $m$ and any integer $k$, every $k$-connected graph $G$ with $\\delta(G)\\ge\\left\\lfloor\\frac{3k}{2}\\right\\rfloor+m-1$ contains a subtree $T'\\cong T$ such that $\\kappa(G-V(T'))\\geq k$.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Structural Graph Theory"
+}

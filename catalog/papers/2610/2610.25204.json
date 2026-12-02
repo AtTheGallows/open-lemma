@@ -1,0 +1,45 @@
+{
+ "arxiv": "2610.25204",
+ "version": "v1",
+ "title": "Crossing numbers of complete bipartite graphs",
+ "authors": [
+  "József Balogh",
+  "Nicholas Layman",
+  "Bernard Lidický",
+  "Florian Pfender",
+  "Gelasio Salazar",
+  "Sam Spiro",
+  "Jan Volec"
+ ],
+ "date": "2026-10-18",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "Zarankiewicz's long standing conjecture states that the crossing number $cr(K_{m,n})$ of the complete bipartite graph is \\[ Z(m,n):=\\bigg\\lfloor{\\frac{m}{2}}\\bigg\\rfloor \\bigg\\lfloor{\\frac{m-1}{2}}\\bigg\\rfloor \\bigg\\lfloor{\\frac{n}{2}}\\bigg\\rfloor \\bigg\\lfloor{\\frac{n-1}{2}}\\bigg\\rfloor. \\] Using flag algebras, we show that $cr(K_{n,n}) \\geq 0.96936 \\cdot Z(n,n) + o(n^4)$. We also show that the rectilinear crossing number $\\overline{cr}(K_{n,n})$ of $K_{n,n}$ is at least $0.987\\cdot Z(n,n) + o(n^4)$. Additionally, we prove the following for complete bipartite graphs: if a drawing of $K_{n,n}$ contains no induced subdrawing of $K_{3,4}$ with exactly two crossings whose endpoints intersect in exactly one vertex, then it has at least $Z(n,n)+o(n^4)$ crossings. This is a local restriction inspired by Turán-type problems that gives an asymptotically tight result. A closely related conjecture is Hill's conjecture stating that the crossing number $cr(K_{n})$ of the complete graph $K_n$ is \\[ H(n):= \\frac14 \\left\\lfloor \\frac{n}{2} \\right\\rfloor \\left\\lfloor \\frac{n-1}{2} \\right\\rfloor \\left\\lfloor \\frac{n-2}{2} \\right\\rfloor \\left\\lfloor \\frac{n-3}{2} \\right\\rfloor \\] for all $n \\geq 3$. By an averaging argument, the asymptotic Zarankiewicz conjecture implies the asymptotic Hill conjecture. We improve the lower bound on $cr(K_{n})$ from $(0.985+o(1)) H(n)$ to $(0.9899+o(1)) H(n)$. Both conjectures were claimed to be true in manuscripts by OpenAI dated Sep 23, 2026 and made public on Oct 6, 2026. This paper represents the state of knowledge before those publications and shows how far we can push the flag algebra method.",
+ "problems": [
+  {
+   "id": "2610.25204-01",
+   "label": "conj:Z",
+   "attribution": null,
+   "statement": "Let $K_{n,n}$ be the complete bipartite graph with both parts of size $n$. A drawing of a graph in the plane maps vertices to distinct points and edges to simple arcs joining their endpoints, with no arc passing through a vertex. Any two arcs meet in finitely many points, and every common interior point is a proper crossing. The crossing number $\\mathrm{cr}(G)$ is the minimum number of crossings over all such drawings (counting pairs of edges that cross, which gives the same minimum as counting crossing points, since optimal drawings are good drawings). Zarankiewicz's number is $Z(m,n)=\\lfloor m/2\\rfloor\\lfloor (m-1)/2\\rfloor\\lfloor n/2\\rfloor\\lfloor (n-1)/2\\rfloor$, and $\\mathrm{cr}(K_{n,n})\\le Z(n,n)$ is known. **Conjecture (asymptotic Zarankiewicz, diagonal case):** $\\mathrm{cr}(K_{n,n}) = n^4/16 + o(n^4)$ as $n\\to\\infty$. Equivalently, $L:=\\lim_{n\\to\\infty}\\mathrm{cr}(K_{n,n})/Z(n,n)=1$. (The limit exists by a standard averaging/monotonicity argument.) Known before this paper: $L\\ge 0.8$ (Kleitman), improved via SDP to roughly $0.8878$ and then by Brosch–Pikhurko. This paper proves $L\\ge 0.96936$. A full proof of Zarankiewicz's conjecture was claimed in an OpenAI manuscript (Sep/Oct 2026), not yet independently verified as far as this paper reports.",
+   "source_tex": "\\label{conj:Z}\n$ \\ucr{K_{n,n}}=n^4/16\\, + o(n^4)$.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2610.25204-02",
+   "label": "conj:h",
+   "attribution": "Hill's conjecture",
+   "statement": "A (good) drawing of a graph $G$ in the plane (equivalently the sphere) maps vertices to distinct points and edges to simple arcs joining their endpoints, such that no arc passes through a vertex other than its endpoints, any two arcs share finitely many points, and every common interior point is a proper crossing (not a tangency). The crossing number $\\mathrm{cr}(G)$ is the minimum, over all drawings of $G$, of the number of crossing pairs of edges (the minimum is attained by good drawings, in which adjacent edges do not cross and two edges cross at most once). Conjecture (Hill, also Guy): for every integer $n \\ge 3$,\n$$\\mathrm{cr}(K_n) = H(n) := \\frac14 \\left\\lfloor \\frac{n}{2} \\right\\rfloor \\left\\lfloor \\frac{n-1}{2} \\right\\rfloor \\left\\lfloor \\frac{n-2}{2} \\right\\rfloor \\left\\lfloor \\frac{n-3}{2} \\right\\rfloor .$$\nThe upper bound $\\mathrm{cr}(K_n) \\le H(n)$ is known (Hill's / Blažek–Koman cylindrical drawings), so the content is the lower bound $\\mathrm{cr}(K_n) \\ge H(n)$. It is known for $n \\le 12$ (Pan–Richter). Asymptotically $H(n) = n^4/64 + O(n^3)$; the paper proves $\\mathrm{cr}(K_n) \\ge 0.9899\\,H(n) + o(n^4)$. Note: the paper reports that OpenAI manuscripts (made public on Oct 6, 2026) claim a proof; this paper does not prove it.",
+   "source_tex": "\\label{conj:h}\n\\[\n\\ucr{K_n} = H(n):=\n\\frac14\n\\left\\lfloor \\frac{n}{2} \\right\\rfloor\n\\left\\lfloor \\frac{n-1}{2} \\right\\rfloor\n\\left\\lfloor \\frac{n-2}{2} \\right\\rfloor\n\\left\\lfloor \\frac{n-3}{2} \\right\\rfloor.\n\\]",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Polytopes & Discrete Geometry"
+}

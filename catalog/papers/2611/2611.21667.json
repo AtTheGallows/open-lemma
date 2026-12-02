@@ -1,0 +1,28 @@
+{
+ "arxiv": "2611.21667",
+ "version": "v1",
+ "title": "Michelson and Logarithmic Operator Contrasts Spectral Geometry, Tracial Extensions, and Random Products",
+ "authors": [
+  "Andrej Novikov",
+  "Irina Nikolaeva"
+ ],
+ "date": "2026-11-11",
+ "category": "math.OA",
+ "area": "Analysis & Dynamics",
+ "abstract": "The Michelson contrast of a positive invertible operator is a bounded coordinate for its condition number. Its logarithmic lift, $\\operatorname{OLC}(A)=\\frac12\\log(\\|A\\|\\|A^{-1}\\|)$, connects spectral spread with projective Thompson geometry. This preprint collects the Novikov--Nikolaeva series and the associated single-author extensions by Novikov into one treatment. We develop the equality criterion for product subadditivity, its dimension and Jordan-rank thresholds, quantum-state examples, and contrasts associated with unitarily invariant norms. The latter have a sharp additive defect, while the full Schatten family records a logarithmic spectral profile up to homometry. Tracial extensions give characterisations of traces, dimension-sensitive defects, and spectral-edge asymptotics. Unbounded operators are described through critical exponents and finite sections. Tensor, matrix and free independence lead to distinct growth laws for products. Finally, symmetric cones provide a setting for the equality criterion, Lorentz boosts, and Jordan products. Classical ingredients are distinguished from the refinements developed in the series; conjectural asymptotic statements remain explicitly labelled.",
+ "problems": [
+  {
+   "id": "2611.21667-01",
+   "label": "random:conj:free",
+   "attribution": null,
+   "statement": "Setting (reconstructed from context; the exact construction of $A_N$ is not in the excerpt). Let $(\\mathcal M,\\tau)$ be a tracial W*-probability space and $X\\in\\mathcal M$ an invertible element whose distribution $\\mu$ of $X^*X$ is compactly supported in $(0,\\infty)$ and is not a point mass. Let $X_1,\\dots,X_N$ be $*$-free copies of $X$ and $A_N=X_1X_2\\cdots X_N$, so that the distribution of $|A_N|^2=A_N^*A_N$ is the free multiplicative convolution power $\\mu^{\\boxtimes N}$. Put $m=\\tau(X^*X)=\\int x\\,d\\mu$, $m'=\\int x^{-1}d\\mu$, and let $v=\\operatorname{Var}(\\mu)/m^2$ (so that for $m=1$, $\\int x^2\\,d\\mu^{\\boxtimes N}=1+vN$), and $v'$ the analogous quantity for the pushforward $\\mu^{-1}$ of $\\mu$ under $x\\mapsto 1/x$ (the distribution of $|A_N^{-1}|^2$ up to free-product conventions). For $p>0$, let $\\|A\\|_p=\\tau(|A|^p)^{1/p}$ and define the Schatten contrast $C_p(A)=\\tfrac12\\bigl(\\ln\\|A\\|_p+\\ln\\|A^{-1}\\|_p\\bigr)$, so $C_2(X)=\\tfrac14(\\ln m+\\ln m')$.\n\nConjecture. Let $Y_N=|A_N|^2/m^N$ and $Y_N'=|A_N^{-1}|^2/m'^N$. For every real $s>0$, as $N\\to\\infty$,\n$$\\ln\\tau(Y_N^s)=(s-1)\\ln(vsN)-\\ln\\Gamma(s+1)+o(1),$$\nand the same holds for $Y_N'$ with $v'$ in place of $v$. Consequently, for every $p\\in(0,\\infty)$,\n$$C_p(A_N)=N\\,C_2(X)+\\Bigl(\\tfrac12-\\tfrac1p\\Bigr)\\ln N+\\kappa_p+o(1),$$\nwhere $\\kappa_p$ is the constant of the paper's Theorem (b). Inserting the first formula with $s=p/2$ gives\n$\\kappa_p=\\tfrac12\\bigl(\\tfrac12-\\tfrac1p\\bigr)\\ln\\!\\bigl(vv'p^2/4\\bigr)-\\tfrac1p\\ln\\Gamma\\bigl(\\tfrac p2+1\\bigr)$. This satisfies $\\kappa_2=0$ and $\\kappa_p\\to\\tfrac12+\\tfrac14\\ln(vv')$ as $p\\to\\infty$, as the paper states. The paper proves the case $s\\in\\mathbb N$ (i.e. $p\\in2\\mathbb N$). The open part is non-integer $s$, especially $s<1$ (i.e. $p<2$).\n\nAmbiguities: the excerpt does not define $A_N$, $v$, $v'$ or $\\kappa_p$ explicitly. The definitions above are inferred from the moment identity $m_2=1+vN$ and from the stated limits of $\\kappa_p$.",
+   "source_tex": "\\label{random:conj:free}\nLet $\\mu$ be compactly supported in $(0,\\infty)$ and not a point mass. For every $s>0$,\nwith $Y_N=|A_N|^2/m^N$ and $Y_N'=|A_N^{-1}|^2/m'^N$,\n\\[\n\\ln\\tau(Y_N^s)=(s-1)\\ln(vsN)-\\ln\\Gamma(s+1)+o(1),\n\\]\nand the same for $Y_N'$ with $v'$ in place of $v$.\nConsequently, for every $p\\in(0,\\infty)$,\n\\[\nC_p(A_N)=N\\,C_2(X)+\\Bigl(\\frac12-\\frac1p\\Bigr)\\ln N+\\kappa_p+o(1),\n\\]\nwith $\\kappa_p$ as in Theorem~\\ref{random:thm:free}(b).",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Operator Algebras"
+}

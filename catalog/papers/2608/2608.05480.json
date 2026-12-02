@@ -1,0 +1,28 @@
+{
+ "arxiv": "2608.05480",
+ "version": "v1",
+ "title": "Modularity of Point Counts for the Curves $X^a=Y^b$: New Rogers--Ramanujan Identities",
+ "authors": [
+  "Kenny Lau",
+  "Ken Ono"
+ ],
+ "date": "2026-08-06",
+ "category": "math.NT",
+ "area": "Number Theory",
+ "abstract": "For coprime $1<a<b$, let $M_n^{a,b}(\\mathbb{F}_q)$ be the set of commuting pairs of nilpotent $n\\times n$ matrices over $\\mathbb{F}_q$ with $X^a=Y^b$. Huang, Jiang, and Oblomkov assembled their orders as an Eulerian $q$-series $Z_{a,b}(q)$. They conjectured that it is an explicit product $P_{a,b}(q)$ involving Jacobi's theta function and Dedekind's eta-function, implying the threefold equality $$\\underbrace{\\prod_{n\\ge1}(1-q^n)\\cdot\\Biggl(\\sum_{n=0}^{\\infty}\\frac{|M_n^{a,b}(\\mathbb{F}_q)|}{|\\mathrm{GL}_n(\\mathbb{F}_q)|}\\Biggr)\\Biggr|_{q\\mapsto q^{-1}}}_{\\text{point count}}\\;=\\;\\underbrace{Z_{a,b}(q)}_{q\\text{-series}}\\;=\\;\\underbrace{P_{a,b}(q)}_{\\text{theta quotient}}$$ If true, the point count on $X^a=Y^b$ is essentially a modular function on $Γ(a+b)$. The conjecture is layered in $a$, with an identity for each $b$. The $a=2$ layer is classical, including identities of Rogers--Ramanujan and Andrews--Gordon. For $a\\geq3,$ nothing was known. We prove the $a=3$ layer in full: a new infinite family of Rogers--Ramanujan identities, and a geometric origin for Warnaar's products. AxiomProver verified these new identities in Lean assuming existing literature.",
+ "problems": [
+  {
+   "id": "2608.05480-01",
+   "label": null,
+   "attribution": "HJO",
+   "statement": "Let $1<a<b$ be coprime integers. For a prime power $q$ let $\\mathrm{Nilp}_n(\\mathbb F_q)$ be the set of nilpotent $n\\times n$ matrices over $\\mathbb F_q$ (with $|\\mathrm{Nilp}_0|=|\\mathrm{GL}_0|=1$), and\n$$M_n^{a,b}(\\mathbb F_q)=\\{(X,Y)\\in \\mathrm{Nilp}_n(\\mathbb F_q)^2:\\ XY=YX,\\ X^a=Y^b\\}, \\qquad S_q=\\sum_{n\\ge0}\\frac{|M_n^{a,b}(\\mathbb F_q)|}{|\\mathrm{GL}_n(\\mathbb F_q)|}.$$\nHuang–Jiang–Oblomkov proved $S_q=Z_{a,b}(q^{-1})\\prod_{n\\ge1}(1-q^{-n})^{-1}$, where $Z_{a,b}(q)\\in\\mathbb Z[[q]]$ is an explicit Eulerian multisum $\\sum_{\\mathbf n\\in\\mathbb Z^{\\mathcal G}\\cap\\mathcal C_{a,b}} q^{Q_{a,b}(\\mathbf n)}\\prod_{i\\in\\mathcal G}\\frac{(q)_{n_i-n_{i-a-b}}}{(q)_{n_i-n_{i-a}}(q)_{n_i-n_{i-b}}}$ indexed by the gap set $\\mathcal G$ of the numerical semigroup $\\langle a,b\\rangle$, with a quadratic form $Q_{a,b}$ and a cone $\\mathcal C_{a,b}$ defined in HJO (their precise definitions are NOT given in the excerpt; see Huang–Jiang–Oblomkov / Lau–Ono). Define the charge\n$$r_{a,b}(i)=\\min\\{a,b,\\operatorname{dist}(ai,(a+b)\\mathbb Z)\\}-1+\\mathbf 1_{(a+b)\\mathbb Z}(i),\\qquad \\operatorname{dist}(m,L\\mathbb Z)=\\min_{t\\in\\mathbb Z}|m-Lt|,$$\nand $P_{a,b}(q)=\\prod_{i\\ge1}(1-q^i)^{-r_{a,b}(i)}$.\n\nConjecture (HJO): for all coprime $a,b>1$, $Z_{a,b}(q)=P_{a,b}(q)$ as formal power series. Equivalently (via HJO's theorem), for every prime power $q$,\n$$\\prod_{n\\ge1}(1-q^{-n})\\cdot S_q = P_{a,b}(q^{-1}).$$\nStatus: the case $a=2$ is the Andrews–Gordon identities; the case $a=3$ (all $b$ coprime to 3) is proved by Lau–Ono. The open content is $a\\ge4$ (e.g. $(a,b)=(4,5),(4,7),(5,6),\\dots$).",
+   "source_tex": "For coprime \\(a,b>1\\), we have $Z_{a,b}(q)=P_{a,b}(q)$.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Partitions & q-Series"
+}

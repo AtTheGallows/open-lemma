@@ -1,0 +1,29 @@
+{
+ "arxiv": "2609.31843",
+ "version": "v1",
+ "title": "Stationary activated random walk: regularity, heavy tails, and remixing",
+ "authors": [
+  "Tobias Johnson",
+  "Matthew Junge",
+  "Josh Meisel"
+ ],
+ "date": "2026-09-25",
+ "category": "math.PR",
+ "area": "Probability & Statistics",
+ "abstract": "We study the stationary state of driven-dissipative activated random walk on an interval of length $n$ and prove that subintervals down to size $\\log n$ have particle density near the critical value. We then deduce that the avalanche area is heavy-tailed and that the process forgets an initial stationary state after $o(n)$ steps. We conjecture that the density fluctuations, avalanche area, and remixing time from stationarity are governed by the same critical exponent.",
+ "problems": [
+  {
+   "id": "2609.31843-01",
+   "label": null,
+   "attribution": null,
+   "statement": "Setting. Activated random walk (ARW) with sleep rate $\\lambda>0$ on the interval $[\\![1,n]\\!]$ with absorbing (dissipative) boundary: particles are active or sleeping; an active particle jumps to a uniform nearest neighbour at rate 1 (killed when it leaves $[\\![1,n]\\!]$) and falls asleep at rate $\\lambda$ if it is alone; a sleeping particle becomes active when another particle arrives at its site. The driven-dissipative Markov chain on stable configurations $\\sigma$ evolves as follows: at each step one particle is added at a site chosen by the driving rule (uniform on $[\\![1,n]\\!]$, or central, i.e. at the midpoint $x_{\\mathsf{mid}}$), and the configuration is then stabilized. Let $\\pi_n$ be its stationary distribution and $\\rho_{\\mathtt{FE}}=\\rho_{\\mathtt{FE}}(\\lambda)$ the critical density (fixed-energy critical density). $|\\sigma|$ denotes the number of particles.\n\nExponents, defined informally in the paper:\n(i) Fluctuation exponent $\\alpha$: the infimum of all $\\alpha'$ such that $\\big||\\sigma|-\\rho_{\\mathtt{FE}}n\\big|\\le n^{\\alpha'}$ with high probability as $n\\to\\infty$, for $\\sigma\\sim\\pi_n$.\n(ii) Avalanche-area exponent $\\beta$: the avalanche area $X_n'(\\sigma)$ (number of distinct sites visited during the stabilization after one added particle, starting from $\\sigma\\sim\\pi_n$) is expected to satisfy $\\mathbf P_{\\pi_n}(X_n'(\\sigma)>k)\\asymp k^{-\\beta}$.\n(iii) Remixing exponent $\\gamma$: with bulk driving (uniform or central), the mixing time of the chain started from $\\sigma\\sim\\pi_n$ (in the sense of $\\mathbf E_{\\pi_n}\\|\\mathrm P^{\\sigma}(\\sigma_t\\in\\cdot)-\\pi_n\\|_{TV}$ being small) is of order $n^{\\gamma}$.\n\nConjecture. The exponents $\\alpha,\\beta,\\gamma$ can be defined rigorously (they exist in a suitable precise sense) and $\\alpha=\\beta=\\gamma$.\n\nAmbiguities: the precise sense in which the exponents exist is left open by the authors (part of the conjecture); the range of $\\beta$ in $k$ (e.g. $k\\le n$) and the TV threshold that defines the mixing time are not specified; dependence on $\\lambda$ and on the driving rule is implicitly assumed to be absent (universality). The paper proves all three are essentially at most 1.",
+   "source_tex": "The critical exponents $\\alpha$, $\\beta$, and $\\gamma$ can be defined rigorously\n  and satisfy $\\alpha=\\beta=\\gamma$.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Probability"
+}

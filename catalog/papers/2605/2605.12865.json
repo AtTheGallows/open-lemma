@@ -1,0 +1,40 @@
+{
+ "arxiv": "2605.12865",
+ "version": "v1",
+ "title": "Eventual sign coherence",
+ "authors": [
+  "Amanda Burcroff",
+  "Scott Neville"
+ ],
+ "date": "2026-05-13",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "The sign coherence of $c$-vectors is one of the fundamental theorems of cluster algebras with principal coefficients. In 2019, Gekhtman and Nakanishi posed the asymptotic sign coherence conjecture for arbitrary cluster algebras of geometric type, which says sign coherence should eventually hold in any sufficiently generic infinite mutation sequence. We prove that their conjecture holds almost always for skew-symmetric cluster algebras of arbitrary rank. That is, we prove that with probability $1$, the sequence of $c$-vectors obtained by random mutation of an arbitrary quiver eventually becomes sign-coherent. Our results also establish the conjecture in full generality for many families of quivers by studying a new class of brog quivers.",
+ "problems": [
+  {
+   "id": "2605.12865-01",
+   "label": "conj: asymptotic sign coherence",
+   "attribution": null,
+   "statement": "Setting. A quiver $Q$ on mutable vertices $\\{1,\\dots,n\\}$ has no loops and no oriented 2-cycles. It is encoded by a skew-symmetric integer exchange matrix $B=(b_{ij})$, where $b_{ij}>0$ means there are $b_{ij}$ arrows $i\\to j$. Frozen vertices may be added; arrows between frozen vertices are ignored. Mutation $\\mu_k$ at a mutable vertex $k$ acts by the usual rule: $b'_{ij}=-b_{ij}$ if $k\\in\\{i,j\\}$, and otherwise $b'_{ij}=b_{ij}+\\operatorname{sgn}(b_{ik})\\max(b_{ik}b_{kj},0)$. A mutation sequence $\\mathbf M=(k_1,k_2,\\dots)$ is an infinite sequence of mutable vertices. Write $Q^{(k)}_{\\mathbf M}=\\mu_{k_k}\\cdots\\mu_{k_1}(Q)$.\n\nGiven $\\vec a\\in\\mathbb Z^n$, let $\\widehat Q$ be $Q$ with one extra frozen vertex $u$ and $a_i$ arrows $i\\to u$ (a negative $a_i$ means $|a_i|$ arrows $u\\to i$). Define $\\sigma^{(k)}_{\\mathbf M}(\\vec a)=(\\operatorname{sign}\\widehat b_{1u},\\dots,\\operatorname{sign}\\widehat b_{nu})\\in\\{+,0,-\\}^n$, where $\\widehat B$ is the exchange matrix of $\\widehat Q^{(k)}_{\\mathbf M}$.\n\nConjecture (Gekhtman–Nakanishi 2019, Conj. 2.3, restricted to quivers). Let $Q$ be a connected quiver with no frozen vertices. Let $\\mathbf M$ be a mutation sequence that is \"monotone\" and \"(weakly) balanced\" for the principal framing of $Q$. Then for all $\\vec a,\\vec b\\in\\mathbb Z^n$ there is $T$ such that $\\sigma^{(k)}_{\\mathbf M}(\\vec a)=\\sigma^{(k)}_{\\mathbf M}(\\vec b)$ for all $k>T$. Equivalently, there is a sequence $\\sigma_{\\rm reg}^{(k)}$ such that for each $\\vec a$ the sign vector $\\sigma^{(k)}_{\\mathbf M}(\\vec a)$ eventually equals $\\sigma^{(k)}_{\\mathbf M}(\\vec a)=\\sigma_{\\rm reg}^{(k)}$.\n\nAMBIGUITY: the excerpt does not define \"monotone\" or \"(weakly) balanced\". These refer to genericity conditions in Gekhtman–Nakanishi / Burcroff–Neville, roughly: the mutation sequence eventually grows the $c$-/$g$-vectors monotonically along the principal framing, and every vertex is mutated with bounded relative frequency. The exact definitions must be taken from the source. The original conjecture is also stated for skew-symmetrizable matrices.",
+   "source_tex": "{GekhtmanNakanishi}, Asymptotic Sign Coherence}]\\label{conj: asymptotic sign coherence}\nLet $Q$ be a connected quiver with no frozen vertices and $\\mathbf M$ be a monotone and (weakly) balanced mutation sequence for the principal framing of $Q$.  For any pair of vector $\\vec{a}, \\vec{b} \\in \\Z^n$, there exists $T \\in \\N$ such that for all $k > T$, we have\n$$\\sigma_{\\mathbf M}^{(k)}\\big(\\,\\vec{a}\\,\\big) = \\sigma_{\\mathbf M}^{(k)}\\big(\\,\\vec{b}\\,\\big)\\,.$$",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2605.12865-02",
+   "label": "conj: eventual sign coherence",
+   "attribution": "Eventual sign coherence, equivalent to",
+   "statement": "Setting. A quiver $Q$ is a finite directed multigraph with no loops and no oriented 2-cycles. Its vertex set is split into mutable vertices $[n]=\\{1,\\dots,n\\}$ and frozen vertices. It is encoded by a skew-symmetric integer matrix $B=(b_{ij})$, where $b_{ij}$ is the number of arrows $i\\to j$ minus the number of arrows $j\\to i$. Arrows between two frozen vertices are ignored. For a mutable vertex $k$, the mutation $\\mu_k$ is the Fomin–Zelevinsky mutation: $b'_{ij}=-b_{ij}$ if $k\\in\\{i,j\\}$, and $b'_{ij}=b_{ij}+\\operatorname{sgn}(b_{ik})\\max(b_{ik}b_{kj},0)$ otherwise. A mutation sequence $\\mathbf M=(k_1,k_2,\\dots)$ is an infinite sequence of mutable vertices. We write $Q^{(j)}_{\\mathbf M}=\\mu_{k_j}\\cdots\\mu_{k_1}(Q)$. A quiver is sign-coherent if, for every frozen vertex $u$, all arrows between $u$ and the mutable vertices point the same way: either all $b_{iu}\\ge 0$ for $i\\in[n]$, or all $b_{iu}\\le 0$.\n\nConjecture (Burcroff–Neville; they state it is equivalent to Gekhtman–Nakanishi, Conjecture 2.3, restricted to the skew-symmetric case). Let $Q$ be a connected quiver with at least one frozen vertex, and let $\\mathbf M$ be an infinite mutation sequence that is reduced, (weakly) balanced and monotone. Then there is a $T$ such that $Q^{(j)}_{\\mathbf M}$ is sign-coherent for all $j>T$. When there is exactly one frozen vertex $u$, this says that eventually every mutable vertex is adjacent to $u$.\n\nAmbiguity / missing definitions. The excerpt does not define \"reduced\", \"(weakly) balanced\" or \"monotone\". They come from Gekhtman–Nakanishi, *Asymptotic sign coherence conjecture*, and from Section 2 of the source paper. The intended meanings are probably:\n- reduced: no immediate repetition $k_{j+1}\\ne k_j$;\n- balanced: every mutable vertex is mutated infinitely often, with weakly balanced a relaxed version;\n- monotone: a growth condition on the mutable part, e.g. each mutation is at a vertex that is a sink or source with respect to the previously mutated vertices, or makes the exchange matrix grow.\n\nThese definitions must be checked against the original source before anyone works on the statement. A further point: in the proof of equivalence, monotonicity is a property of the mutable part $Q^{\\mathrm{mut}}$ and is preserved under framing.",
+   "source_tex": "{GekhtmanNakanishi}}]\n\\label{conj: eventual sign coherence}\nLet $Q$ be a connected quiver with at least one frozen vertex and $\\mathbf M$ a reduced (weakly) balanced and monotone mutation sequence. There exists $T$ such that $Q^{(j)}_{\\mathbf M}$ is sign-coherent for all $j>T$.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Coxeter & Lie Combinatorics"
+}

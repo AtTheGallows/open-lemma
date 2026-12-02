@@ -1,0 +1,27 @@
+{
+ "arxiv": "2611.03515",
+ "version": "v2",
+ "title": "The proof of the Harary--Hill conjecture: a detailed exposition and an extension to rotation systems",
+ "authors": [
+  "Gelasio Salazar"
+ ],
+ "date": "2026-11-02",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "The Harary--Hill conjecture states that the crossing number $\\ucr{K_n}$ of the complete graph $K_n$ is $Z(n):=\\frac{1}{4}\\lfloor\\frac{n}{2}\\rfloor\\lfloor\\frac{n-1}{2}\\rfloor\\lfloor\\frac{n-2}{2}\\rfloor\\lfloor\\frac{n-3}{2}\\rfloor$ for all $n\\ge 3$. In October 2026 OpenAI uploaded to GitHub a proof of this conjecture. The proof is very short, but it relies on polynomial methods that are not part of the standard techniques used by many combinatorialists, and it is written with very little motivation or explanation. Since we found the proof very hard to follow, we decided to write this paper, which contains a complete proof of the conjecture written for mathematicians who are more familiar with combinatorics than with polynomial methods. In fact we prove a more general result on rotation systems of $K_n$, from which the Harary--Hill conjecture easily follows. Namely, we show that for every rotation system $Π$ of $K_n$ the number of $4$-vertex subsystems of $Π$ realizable as drawings of $K_4$ with one crossing, plus three times the number of non-realizable $4$-vertex subsystems of $Π$, is at least $Z(n)$. The statement and proof of our result are purely combinatorial and do not involve drawings at all.",
+ "problems": [
+  {
+   "id": "2611.03515-02",
+   "label": "con:archdeacon",
+   "attribution": "Archdeacon",
+   "statement": "Let $n\\ge 3$ and $Z(n)=\\frac14\\lfloor\\frac n2\\rfloor\\lfloor\\frac{n-1}2\\rfloor\\lfloor\\frac{n-2}2\\rfloor\\lfloor\\frac{n-3}2\\rfloor$.\n\nA rotation system $\\Pi$ of $K_n$ (vertex set $[n]$) assigns to each vertex $v$ a cyclic permutation $\\pi_v$ of $[n]\\setminus\\{v\\}$. For a 4-set $S\\subseteq[n]$, the induced subsystem $\\Pi|_S$ assigns to each $v\\in S$ the cyclic order on $S\\setminus\\{v\\}$ induced by $\\pi_v$; there are $2^4=16$ labelled rotation systems of $K_4$. $\\Pi|_S$ is called realizable if it is the rotation system of some good (simple) drawing of $K_4$ in the plane (equivalently, on the sphere). Here good means: edges are Jordan arcs; adjacent edges do not cross; non-adjacent edges meet at most once, in a proper crossing; no three edges pass through one crossing; and the rotation at a vertex is the clockwise cyclic order of its incident edges. Every good drawing of $K_4$ has either 0 or 1 crossing, and the number of crossings is determined by the rotation system. Of the 16 labelled systems, 2 come from planar drawings, 6 from one-crossing drawings, and the other 8 are non-realizable.\n\nDefine $\\boxtimes(\\Pi)$ as the number of 4-sets $S$ such that $\\Pi|_S$ is realizable by a drawing of $K_4$ with exactly one crossing. Define $\\mathrm{nr}(\\Pi)$ as the number of 4-sets $S$ such that $\\Pi|_S$ is non-realizable.\n\nConjecture (Archdeacon): for every $n\\ge 3$ and every rotation system $\\Pi$ of $K_n$,\n$$\\boxtimes(\\Pi)+\\mathrm{nr}(\\Pi)\\ \\ge\\ Z(n).$$\n\nContext: Salazar (2026) proves the weaker inequality $\\boxtimes(\\Pi)+3\\,\\mathrm{nr}(\\Pi)\\ge Z(n)$, and this implies the Harary–Hill conjecture. If $\\Pi$ is realizable, then $\\mathrm{nr}(\\Pi)=0$ and $\\boxtimes(\\Pi)$ is the crossing number of the drawing, so the conjecture holds in that case. Chikkatur and Zeng verified the conjecture by computer for $n\\le 10$ and proved $\\boxtimes(\\Pi)+\\mathrm{nr}(\\Pi)\\ge(8/9-o(1))Z(n)$.",
+   "source_tex": "\\label{con:archdeacon}\nIf $\\Pi$ is any rotation system of $K_n$ then\n$$\n\\crq{\\Pi}+\\nr(\\Pi)\\ge Z(n).\n$$",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Polytopes & Discrete Geometry"
+}

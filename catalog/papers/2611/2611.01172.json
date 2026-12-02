@@ -1,0 +1,27 @@
+{
+ "arxiv": "2611.01172",
+ "version": "v1",
+ "title": "Coefficientwise Hankel-total positivity from a universal cumulant lifting",
+ "authors": [
+  "Bao-Xuan Zhu"
+ ],
+ "date": "2026-10-31",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "Using probabilistic methods, we establish universal cumulant lifting criteria for Stieltjes and Hamburger moment sequences. In the Stieltjes case, we characterize coefficientwise Hankel total positivity after convolution with every initial moment sequence by requiring each once-shifted cumulant sequence to be Stieltjes. We also prove equivalence with the numerical moment property at every nonnegative intensity. In the Hamburger case, we use twice-shifted cumulants to obtain coefficientwise-positive leading Hankel determinants, a degree bound, an explicit highest-degree component, and drift invariance. We work with formal series and require neither exponential moments nor moment determinacy. We establish composition, binomial-convolution, and substitution results, and apply them to implicit equations and autonomous differential equations, tree and forest families, and lognormal compound-Poisson moments in a unified approach. From known moment sequences, we obtain general coefficientwise Hankel-totally positive families containing the classical Bessel, Lah, and Laguerre polynomials. We not only give new proofs of coefficientwise Hankel-total positivity of many combinatorial polynomials, but also prove coefficientwise Hankel total positivity for the component polynomials of functional digraphs confirming a conjecture of Sokal and establish fixed-shape Schläfli--Gessel--Seo polynomials positivity supporting another conjecture of Sokal.",
+ "problems": [
+  {
+   "id": "2611.01172-02",
+   "label": "conj:sgs-joint",
+   "attribution": "Sokal, Conjecture 6.1(b),(c) in",
+   "statement": "Define polynomials $P_n(x;a,b)\\in\\mathbb Z[x,a,b]$ by $P_0=1$ and, for $n\\ge1$,\n$$P_n(x;a,b)=x\\prod_{h=1}^{n-1}\\bigl(x+ha+(n-h)b\\bigr).$$\nCombinatorially, $P_n(x;a,b)=\\sum_F x^{k(F)}a^{n-p(F)}b^{p(F)-k(F)}$, where the sum runs over the rooted labeled forests $F$ on $[n]$, $k(F)$ is the number of components, and $p(F)$ is the number of proper vertices. A vertex is proper if every other vertex in its descendant subtree has a larger label. Equivalently, $\\sum_n P_n t^n/n! = e^{xG_{a,b}(t)}$, where $G_{a,b}$ is the compositional inverse of $(e^{-bu}-e^{-au})/(a-b)$. Write $P_{n,k}(a,b)=[x^k]P_n(x;a,b)$, so that $P_{n+1,1}(a,b)=\\prod_{h=1}^{n}(ha+(n+1-h)b)$.\n\nA sequence $(s_n)_{n\\ge0}$ in a polynomial ring $\\mathbb R[\\mathbf y]$ is *coefficientwise Hankel-totally positive* if every minor (of every order, with arbitrary row and column index sets) of the infinite Hankel matrix $H=(s_{i+j})_{i,j\\ge0}$ is a polynomial in $\\mathbf y$ with all coefficients nonnegative.\n\nConjecture (Sokal 2023, Conj. 6.1(b),(c)):\n(b) $(P_n(x;a,b))_{n\\ge0}$ is coefficientwise Hankel-totally positive in $\\mathbb R[x,a,b]$, jointly in the three indeterminates.\n(c) $(P_{n+1,1}(a,b))_{n\\ge0}$ is coefficientwise Hankel-totally positive in $\\mathbb R[a,b]$, jointly in $a$ and $b$.\n\nThe paper proves only the weaker version with $a,b\\ge0$ fixed as real numbers and coefficientwise positivity in $x$, plus extra component intensities. The joint statement remains open.",
+   "source_tex": "\\label{conj:sgs-joint}\nThe sequence \\((P_n(x;a,b))_{n\\ge0}\\) is coefficientwise\nHankel-totally positive jointly in \\(x,a,b\\). Moreover, the sequence\n\\((P_{n+1,1}(a,b))_{n\\ge0}\\) is coefficientwise Hankel-totally\npositive jointly in \\(a,b\\).",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Enumerative Combinatorics"
+}

@@ -1,0 +1,41 @@
+{
+ "arxiv": "2606.30486",
+ "version": "v1",
+ "title": "An entropic analogue of the MMS conjecture",
+ "authors": [
+  "Jianhang Ai",
+  "Ondřej Kuželka",
+  "Christos Pelekis"
+ ],
+ "date": "2026-06-29",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "Let $P=\\{x_1,\\ldots,x_n\\}$ be a multiset consisting of $n\\ge 2$ real numbers such that $\\sum_{i=1}^{n}x_i=0$ and $\\sum_{i=1}^{n}|x_i|>0$, and let $k <n$ be a positive integer. We sample $k$ elements from $P$ without replacement and set $X_P$ be the sum of the elements in our sample. It is shown that the Shannon entropy of $X_P$ satisfies \\[ \\mathbf{H}(X_P) \\ge \\mathbf{H}(\\text{Ber}(k/n)) \\, , \\] where $\\text{Ber}(k/n)$ is a Bernoulli random variable of mean $k/n$. The result is sharp, and may be seen as an entropic analogue of the Manickam-Miklós-Singhi (MMS) conjecture.",
+ "problems": [
+  {
+   "id": "2606.30486-01",
+   "label": "mms_conj",
+   "attribution": null,
+   "statement": "Let $n$ and $k$ be positive integers with $n \\ge 4k$. Let $P=\\{x_1,\\ldots,x_n\\}$ be any multiset of $n$ real numbers with $\\sum_{i=1}^n x_i = 0$. Choose a $k$-subset $\\mathbb{I}\\subseteq[n]$ uniformly at random among all $\\binom{n}{k}$ such subsets, and let $X_P=\\sum_{i\\in\\mathbb{I}} x_i$. Conjecture (Manickam–Miklós 1987, Manickam–Singhi 1988):\n$$\\Pr(X_P \\ge 0) \\ge \\frac{k}{n}.$$\nEquivalently, at least $\\binom{n-1}{k-1}$ of the $k$-subsets of $P$ have nonnegative sum. The bound is tight, e.g. for $P=\\{1,-\\tfrac{1}{n-1},\\ldots,-\\tfrac{1}{n-1}\\}$. The hypothesis $n\\ge 4k$ cannot be dropped entirely: for $n=3k+1$ there are counterexamples, e.g. $3k-2$ copies of $\\tfrac{1}{3k-2}$ together with three copies of $-\\tfrac13$. (The paper states this as the classical open MMS conjecture. The paper itself proves only an entropic analogue, $\\mathbf H(X_P)\\ge h(k/n)$ under the extra hypothesis $\\sum|x_i|>0$, and does not prove MMS. Known partial results: the conjecture holds for $n\\ge 10^{46}k$ (Pokrovskiy), and also for small $k$ and in several other special ranges.)",
+   "source_tex": "\\label{mms_conj}\nIf $n\\ge 4k$, then for any $P\\in\\mathcal{N}_n$ it holds that\n\\[\n\\Prb(X_P \\ge 0) \\,\\ge\\, \\frac{k}{n} \\, .\n\\]",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2606.30486-02",
+   "label": "AB_conj",
+   "attribution": null,
+   "statement": "Let $n\\ge 2$ and $k\\in\\{1,\\dots,n-1\\}$. Let $P=\\{x_1,\\dots,x_n\\}$ be a multiset of $n$ real numbers with $\\sum_{i=1}^n x_i=0$ (the zero multiset is allowed; then the statement is trivial). Choose $\\mathbb I$ uniformly at random among the $\\binom{n}{k}$ $k$-subsets of $[n]$, and let $X_P=\\sum_{i\\in\\mathbb I}x_i$. Equivalently, $\\Pr(X_P\\ge 0)=\\#\\{S\\in\\binom{[n]}{k}:\\sum_{i\\in S}x_i\\ge 0\\}/\\binom nk$. For $i\\in[n-1]$ let $H_i\\sim\\mathrm{Hyp}(n,i,k)$ be hypergeometric: the number of marked items in a uniform $k$-subset of an $n$-set containing $i$ marked items, so $\\Pr(H_i=j)=\\binom ij\\binom{n-i}{k-j}/\\binom nk$. Conjecture (Aydinian–Blinovsky, 2012): for every such $n,k,P$,\n$$\\Pr(X_P\\ge 0)\\;\\ge\\;\\min_{i\\in[n-1]}\\Pr\\big(H_i\\ge ik/n\\big).$$\nThe right-hand side is attained by the two-valued populations $P_i$ with $i$ copies of $1/i$ and $n-i$ copies of $-1/(n-i)$. Equivalently: among all real zero-sum weightings of $[n]$, the minimum number of $k$-subsets with nonnegative sum is attained by a two-valued weighting.",
+   "source_tex": "\\label{AB_conj}\nLet $n\\ge 2$ be an integer. Then\nfor any $k\\in [n-1]$ and any $P\\in\\mathcal{N}_n$ it holds  that\n\\[\n\\Prb(X_P \\ge 0) \\,\\ge\\, \\min_{i\\in [n-1]} \\Prb(H_i \\ge ik/n) \\, ,\n\\]\nwhere $H_i\\sim\\text{Hyp}(n,i,k)$.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Random & Probabilistic"
+}

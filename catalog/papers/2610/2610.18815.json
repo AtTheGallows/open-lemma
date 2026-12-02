@@ -1,0 +1,39 @@
+{
+ "arxiv": "2610.18815",
+ "version": "v1",
+ "title": "Counting quaternion extensions by multi-heights",
+ "authors": [
+  "Willem Hansen"
+ ],
+ "date": "2026-10-13",
+ "category": "math.NT",
+ "area": "Number Theory",
+ "abstract": "We prove a case of a conjecture of Gundlach on the number of Galois extensions over $\\QQ$ with bounded multi-invariants for the group $G=Q_8$. We also obtain results when imposing local conditions at the wildly ramified place. As an application, we prove asymptotics for the number of $Q_8$-extensions with bounded product of ramified primes.",
+ "problems": [
+  {
+   "id": "2610.18815-01",
+   "label": null,
+   "attribution": null,
+   "statement": "Let $K$ be a number field with a fixed algebraic closure $\\overline{K}$, and let $G\\subset S_n$ be a non-trivial transitive permutation group. For a finite extension $M/K$ inside $\\overline{K}$ with $[M:K]=n$, write $\\mathrm{Gal}(M/K)=G$ if the Galois group of the Galois closure $\\tilde M/K$, acting on the $n$ embeddings $M\\hookrightarrow \\tilde M$, is permutation-isomorphic to $G$. Define\n$$N_{K,G}(X)=\\#\\{M/K\\subset\\overline K:\\ \\mathrm{Gal}(M/K)=G,\\ [M:K]=n,\\ |N_{K/\\mathbb{Q}}(\\mathrm{Disc}(M/K))|\\le X\\}.$$\nConjecture (Malle 2002/2004): there is a constant $c_{K,G}>0$ such that\n$$N_{K,G}(X)\\sim c_{K,G}\\,X^{a_G}(\\log X)^{b_{K,G}-1}\\qquad (X\\to\\infty),$$\nwith Malle's explicit constants: for $g\\in G$ let $\\mathrm{ind}(g)=n-\\#\\{\\text{orbits of }\\langle g\\rangle\\text{ on }\\{1,\\dots,n\\}\\}$; then $a_G=\\bigl(\\min_{g\\ne 1}\\mathrm{ind}(g)\\bigr)^{-1}$, and $b_{K,G}$ is the number of orbits of $\\mathrm{Gal}(\\overline K/K)$, acting via the cyclotomic character on the conjugacy classes of $G$ (by $C\\mapsto C^{\\chi(\\sigma)}$), contained in the set of classes of minimal index. (The source only says \"$a_G>0$ and $b_{K,G}\\ge 1$ are explicit constants\" without defining them; the definitions above are Malle's. Note: with this $b_{K,G}$ the conjecture is known to be FALSE in general — Klüners (2005) gave a counterexample for $G=C_3\\wr C_2\\subset S_6$ over $\\mathbb{Q}$, where the true log-exponent is larger due to cyclotomic subfields. The weak form, $X^{a_G}\\ll N_{K,G}(X)\\ll_\\epsilon X^{a_G+\\epsilon}$, and corrected versions of $b$ remain open in general.) In the paper this conjecture is cited only as background; the paper itself works on Gundlach's multi-invariant version for $G=Q_8$.",
+   "source_tex": "{malle2004}}{}]\n    Let $G\\subset S_n$ be a non-trivial transitive permutation group and let $K$ be a number field. Then there exists a\nconstant $c_{K,G} > 0$ such that\n\\[\n\\#\\{M/K: \\Gal(M/K) = G , [M:K] = n,  |N_{K/\\QQ} (\\operatorname{Disc}({M/K}))| \\leq X\\} \\sim c_{K,G} X^{a_G} (\\log X)^{b_{K,G}-1}\n\\]\nwhere $a_G>0$ and $b_{K,G}\\geq 1$ are explicit constants.",
+   "self_contained": false,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2610.18815-02",
+   "label": "conj_gund",
+   "attribution": "Conjecture 1.5",
+   "statement": "Let $K$ be a number field and $G$ a nontrivial finite group. A $G$-extension of $K$ is a continuous homomorphism $\\pi:\\mathrm{Gal}(\\overline K/K)\\to G$ (an étale $G$-algebra); it is a field when $\\pi$ is surjective. Following Gundlach (arXiv 2022, \"Malle's conjecture with multiple invariants\"), let $C_1,\\dots,C_m$ be the $K$-conjugacy classes of nontrivial elements of $G$ (orbits of the conjugacy classes under the cyclotomic action $g\\mapsto g^{a}$, $a\\in\\mathrm{Gal}(K(\\zeta_{|G|})/K)\\subset(\\mathbb Z/|G|)^\\times$). For a tamely ramified prime $\\mathfrak p$ of $K$, a generator of inertia of $M$ at $\\mathfrak p$ lies in a well-defined class $C_i$. Each invariant $\\mathrm{inv}_i(M)$ is essentially $\\prod N(\\mathfrak p)$ over the tamely ramified primes whose inertia generator lies in $C_i$, multiplied by some contribution from the wildly ramified primes as prescribed in Gundlach's paper. (Ambiguity: the source excerpt does not say exactly how wild primes contribute. Gundlach's definition is needed to fix this. The exponents of the main term can also depend on the normalisation of the $\\mathrm{inv}_i$.)\n\nConjecture (Gundlach, Conj. 1.5). Fix $0<\\delta<1$. There is a constant $C=C(K,G,\\delta)>0$ such that, as $X_i\\to\\infty$ for all $i=1,\\dots,m$,\n$$\\#\\{M/K:\\ \\mathrm{Gal}(M/K)\\simeq G,\\ \\delta X_i<\\mathrm{inv}_i(M)\\le X_i\\ \\forall i\\}\\sim C\\prod_{i=1}^m X_i.$$\nGundlach's paper proves this for abelian $G$. Shankar–Thorne prove a version for $S_3$, and Hansen–Zanoli prove one for $D_4$ when the $X_i$ grow at comparable rates. The present paper proves it for $G=Q_8$ over $\\mathbb Q$. It remains open for general $G$ and $K$.",
+   "source_tex": "\\label{conj_gund}\n     Fix some number $0<\\delta<1$. There is a constant $C>0$ such that if the $X_i \\to \\infty$ for all $i=1, \\dots m$, then $$\\#\\{ M/K: \\Gal(M/K)\\simeq G, \\delta X_i< \\inv_i(M)\\leq X_i \\ \\forall i  \\}\\sim C\\cdot \\prod_i X_i.$$",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Algebraic Number Theory"
+}

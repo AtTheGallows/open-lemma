@@ -1,0 +1,27 @@
+{
+ "arxiv": "2611.02280",
+ "version": "v1",
+ "title": "Deterministic Polynomial-Time Primality Testing with a Single Binomial Congruence",
+ "authors": [
+  "Joseph M. Shunia"
+ ],
+ "date": "2026-11-01",
+ "category": "math.NT",
+ "area": "Number Theory",
+ "abstract": "We give a deterministic polynomial-time primality test whose main verification is the congruence $(1+X)^n=1+X^n$ in $C_n[X]/(X^r-b(Y))$, where $C_n=(\\mathbb{Z}/n\\mathbb{Z})[Y]/(Φ_r(Y))$. Two identities in the coefficient ring normalize $b$ and ensure compatibility with the main congruence. A finite-field root count and a lattice bound show that an accepted input is a prime power; elementary preprocessing excludes nontrivial perfect powers. We construct $b$ deterministically using Jacobi sums and the uniform Dedekind-zeta zero-free theorem of Cureton and Thorner, which extends OpenAI's Hecke zero-free theorem. The total bit complexity is $L^{32+o(1)}$, where $L=\\lceil\\log_2 n\\rceil$, and verification after constructing $b$ costs $L^{6+o(1)}$. More generally, for a fixed real algebraic $1/2\\leθ<1$, a common zero-free boundary $\\Re s>θ$ for the relevant Dedekind zeta functions gives $L^{\\max\\{6,(1-θ)^{-1}\\}+o(1)}$. This bound reaches $L^{6+o(1)}$ at $θ=5/6$, and hence under GRH. We state a fixed-base modification of Agrawal's conjecture for odd integers passing the base-$2$ Fermat test, using the modulus $X^r-2$ with $r$ the least positive integer not dividing $n(n-1)$.",
+ "problems": [
+  {
+   "id": "2611.02280-01",
+   "label": "conj:fixed",
+   "attribution": "Fixed-base test",
+   "statement": "Let $n>3$ be an odd integer and let $r=r(n)$ be the least positive integer that does not divide $n(n-1)$. (Since $n$ is odd, $r\\ge 3$, and $r$ is necessarily a prime power.) Suppose that\n(1) $2^{n-1}\\equiv 1 \\pmod n$ (that is, $n$ passes the base-2 Fermat test), and\n(2) $(1+X)^n = 1+X^n$ holds in the ring $(\\mathbb{Z}/n\\mathbb{Z})[X]/(X^r-2)$, i.e. $(1+X)^n\\equiv 1+X^n \\pmod{n,\\,X^r-2}$.\nConjecture: then $n$ is prime.\nEquivalently: there is no odd composite base-2 Fermat pseudoprime $n$ satisfying (2) with $r$ the least non-divisor of $n(n-1)$. Every prime satisfies (1) and (2) (Fermat's little theorem and Frobenius), so the content is that the test rejects every composite $n$. Here $X^n$ means its reduction modulo $X^r-2$, so $X^n = 2^{\\lfloor n/r\\rfloor}X^{n \\bmod r}$.",
+   "source_tex": "\\label{conj:fixed}\nLet $n>3$ be odd, and let $r$ be the least positive integer not\ndividing $n(n-1)$. If\n\\begin{gather}\n 2^{n-1}\\equiv1\\pmod n,\\label{eq:fixed-fermat}\\\\\n (1+X)^n\\equiv1+X^n\\pmod{n,X^r-2},\\label{eq:fixed-conjecture}\n\\end{gather}\nthen $n$ is prime.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Elementary Number Theory"
+}

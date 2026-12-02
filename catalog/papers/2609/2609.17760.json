@@ -1,0 +1,29 @@
+{
+ "arxiv": "2609.17760",
+ "version": "v1",
+ "title": "Every graph with no $K_7^=$ minor is 6-colorable",
+ "authors": [
+  "Zdeněk Dvořák",
+  "Sergey Norin",
+  "Neil Rahman"
+ ],
+ "date": "2026-09-15",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "The first open case of Hadwiger's conjecture states that every $K_7$-minor-free graph is 6-colorable. We prove that this is the case for $K_7^=$-minor-free graphs, where $K_7^=$ denotes the graph obtained from $K_7$ by deleting two independent edges. The proof is based on an independently interesting density result: Every 5-connected $K_7^=$-minor-free graph with $n\\ge 6$ vertices has at most $4n-8$ edges.",
+ "problems": [
+  {
+   "id": "2609.17760-02",
+   "label": "conj:k7minus",
+   "attribution": null,
+   "statement": "All graphs are finite and simple. $K_7^-$ denotes the graph obtained from the complete graph $K_7$ by deleting exactly one edge (7 vertices, 20 edges). A graph $H$ is a minor of $G$ if $H$ can be obtained from a subgraph of $G$ by contracting edges; equivalently, there are pairwise disjoint vertex sets $B_v\\subseteq V(G)$ ($v\\in V(H)$), each inducing a connected subgraph, such that for every edge $uv\\in E(H)$ there is an edge of $G$ between $B_u$ and $B_v$. A graph is $5$-connected if it has more than 5 vertices and stays connected after deleting any set of at most 4 vertices.\n\n**Conjecture (Dvořák–Norin–Rahman).** Every $5$-connected graph $G$ with $n=|V(G)|\\ge 6$ vertices and $|E(G)|\\ge 4n-2$ edges contains $K_7^-$ as a minor.\n\nRemarks: for $n\\le 9$ the statement is vacuous or trivial (for $n\\le 8$, $\\binom n2<4n-2$; for $n=9$, $G$ is $K_9$ minus at most 2 edges). The authors note that it may hold even with $2$ replaced by a slightly larger constant. Together with their Theorem (a $K_7^-$-minor-free, minor-minimal non-6-colorable graph is $7$-connected and has at least $4n-2$ edges), the conjecture would imply that every $K_7^-$-minor-free graph is $6$-colorable.",
+   "source_tex": "\\label{conj:k7minus}\nEvery $5$-connected graph with $n\\ge 6$ vertices and at least $4n-2$ edges contains $K_7^-$ as a minor.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Extremal Graph Theory"
+}

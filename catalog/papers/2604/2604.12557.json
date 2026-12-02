@@ -1,0 +1,53 @@
+{
+ "arxiv": "2604.12557",
+ "version": "v1",
+ "title": "On the number of missing integers in partitions",
+ "authors": [
+  "Subhash Chand Bhoria",
+  "Pramod Eyyunni",
+  "Subhrangsu Santra"
+ ],
+ "date": "2026-04-14",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "In the preceding decade, Andrews and Newman resurrected the concept of a `minimal excludant' of a partition ($mex$, for short), namely, the least positive missing integer in a partition. Subsequently, several authors have not only studied its generalizations, analogues and the like but also connected the mex to several important partition statistics. In the present paper, we study the set of missing positive integers as a whole, in two different classes of partitions, namely, unrestricted partitions and overpartitions. To be precise, a $missing \\ integer$ is a positive integer that is less than the largest part of a partition and which does not occur as a part. In particular, we examine the number of partitions with a given number of missing integers, determine congruences for two pairs of functions associated to them, and propose three bias type inequality conjectures for these functions.",
+ "problems": [
+  {
+   "id": "2604.12557-01",
+   "label": null,
+   "attribution": null,
+   "statement": "Let $\\lambda$ be an integer partition of $n\\ge1$ with largest part $\\ell(\\lambda)$. A \\emph{missing integer} of $\\lambda$ is a positive integer $j<\\ell(\\lambda)$ that does not occur as a part of $\\lambda$. Let $P(n,m)$ be the number of partitions of $n$ with exactly $m$ missing integers. Define\n$$\\mathcal M_e(n)=\\sum_{k\\ge0}P(n,2k),\\qquad \\mathcal M_o(n)=\\sum_{k\\ge1}P(n,2k-1),$$\nthe numbers of partitions of $n$ with an even, respectively odd, number of missing integers. The paper proves that\n$$\\sum_{n\\ge0}(\\mathcal M_e(n)-\\mathcal M_o(n))q^n=\\frac{(-2q;q)_\\infty}{(-q;q)_\\infty}=\\prod_{n\\ge1}\\frac{1+2q^n}{1+q^n}$$\n(OEIS A268498). \\textbf{Conjecture:} for every integer $n>34$, $\\mathcal M_e(n)>\\mathcal M_o(n)$. Equivalently, the coefficient of $q^n$ in $\\prod_{n\\ge1}(1+2q^n)/(1+q^n)$ is strictly positive for all $n>34$.",
+   "source_tex": "For $n>34$, we have\n\\begin{align*}\n\\mathcal{M}_e(n)>\\mathcal{M}_o(n).\n\\end{align*}",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2604.12557-02",
+   "label": null,
+   "attribution": null,
+   "statement": "For a partition $\\lambda$ of $n$ with largest part $\\ell$, a \\emph{missing integer} of $\\lambda$ is a positive integer $m<\\ell$ that does not occur as a part of $\\lambda$. The empty partition of $0$ has no missing integers. Let $\\mathcal{M}_e(n)$ (resp. $\\mathcal{M}_o(n)$) be the number of partitions of $n$ with an even (resp. odd) number of missing integers. The paper proves that\n$$\\sum_{n\\ge0}(\\mathcal{M}_e(n)-\\mathcal{M}_o(n))q^n=\\frac{(-2q;q)_\\infty}{(-q;q)_\\infty}=\\prod_{k\\ge1}\\frac{1+2q^k}{1+q^k}.$$\nLet $q(n)$ be the number of partitions of $n$ into distinct parts, so $\\sum_n q(n)q^n=\\prod_{k\\ge1}(1+q^k)$.\nConjecture: for every integer $n>10$,\n$$\\mathcal{M}_e(n)-\\mathcal{M}_o(n)<q(n).$$\nEquivalently, for all $n>10$, the $n$-th coefficient of $\\prod_{k\\ge1}(1+2q^k)/(1+q^k)$ is strictly less than the $n$-th coefficient of $\\prod_{k\\ge1}(1+q^k)$.",
+   "source_tex": "Let $n>10$. Then\n\\begin{align*}\n\\mathcal{M}_e(n)-\\mathcal{M}_o(n)<q(n),\n\\end{align*}\nwhere $q(n)$ is the number of partitions of $n$ into distinct parts.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2604.12557-03",
+   "label": null,
+   "attribution": null,
+   "statement": "An overpartition of $n$ is a partition of $n$ in which the first occurrence of each distinct part size may be overlined. For an overpartition $\\lambda$ with largest part $\\ell(\\lambda)$, a *missing integer* is a positive integer $j<\\ell(\\lambda)$ that does not occur as a part of $\\lambda$, either overlined or non-overlined. Let $\\overline{\\mathcal M}_e(n)$ and $\\overline{\\mathcal M}_o(n)$ be the numbers of overpartitions of $n$ with an even and an odd number of missing integers, respectively. The paper proves\n$$\\sum_{n\\ge0}\\big(\\overline{\\mathcal M}_e(n)-\\overline{\\mathcal M}_o(n)\\big)q^n=\\frac{(-3q;q)_\\infty}{(-q;q)_\\infty}=\\prod_{k\\ge1}\\frac{1+3q^k}{1+q^k},$$\nwhich is OEIS A268499. **Conjecture:** for every integer $n>27$, $\\overline{\\mathcal M}_e(n)>\\overline{\\mathcal M}_o(n)$. Equivalently, the $q^n$-coefficient of $\\prod_{k\\ge1}(1+3q^k)/(1+q^k)$ is strictly positive for all $n>27$.",
+   "source_tex": "For any positive integer $n>27$, we have\n\\begin{align*}\n\\overline{\\mathcal{M}}_e(n)>\\overline{\\mathcal{M}}_o(n).\n\\end{align*}\nIn other words, the number of overpartitions of $n$ with an even number of missing integers is always more than the number of overpartitions of $n$ with an odd number of missing integers for $n>27$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Partitions & q-Series"
+}

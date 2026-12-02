@@ -1,0 +1,39 @@
+{
+ "arxiv": "2611.29782",
+ "version": null,
+ "title": "Commutative bishuffle algebras and Pattern Avoidance",
+ "authors": [
+  "Anton Khoroshkin"
+ ],
+ "date": "2026-11-22",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "This paper introduces the notion of a commutative bishuffle algebra, that linearizes classical pattern avoidance. The free commutative bishuffle algebra on one generator has a basis of permutations, divisibility of monomials is pattern containment, and the classes of permutations avoiding given patterns are the monomial bases of its quotients by monomial ideals. This free algebra is not Noetherian, but we show that its quotient by the antisymmetrizer $e_k$ is Noetherian for every $k$, and we conjecture that the same holds for its quotient by any nonzero ideal stable under the symmetric groups, in analogy with the Specht problem. We develop Gröbner bases for ideals of the free algebra and prove that the elements $e_k\\oplusτ$, with $τ$ ranging over any set of permutations, form a Gröbner basis for the lexicographic ordering and for its opposite. This gives an algebraic form of the theorem of Backelin, West and Xin: the permutations avoiding all $k\\cdots21\\oplusτ$ and those avoiding all $12\\cdots k\\oplusτ$ are two monomial bases of one and the same quotient.",
+ "problems": [
+  {
+   "id": "2611.29782-01",
+   "label": "introconj:noeth",
+   "attribution": null,
+   "statement": "Setting (from Khoroshkin, \"Commutative bishuffle algebras and pattern avoidance\"; the full axioms of a commutative bishuffle algebra are not given in the excerpt and must be taken from the paper). Let $\\Bbbk$ be a field (presumably of characteristic 0, as Schur–Weyl and super Schur–Weyl duality are used). The free commutative bishuffle algebra on one generator is $\\mathcal S=\\bigoplus_{n\\ge0}\\Bbbk\\mathbb S_n$. It has a basis of all permutations, and its $n$-th component is the group algebra $\\Bbbk\\mathbb S_n$, which has commuting left and right $\\mathbb S_n$-actions (on values and on positions). Its bishuffle product of $\\sigma\\in\\mathbb S_m$ and $\\tau\\in\\mathbb S_n$ is built from all ways of shuffling the positions and the values of $\\sigma$ and $\\tau$ together. Monomials are permutations, and a monomial $\\sigma$ divides $\\pi$ iff $\\pi$ contains $\\sigma$ as a classical pattern. An ideal $\\mathcal I=\\bigoplus_n \\mathcal I_n\\subseteq\\mathcal S$ is an ideal for the bishuffle operations. It is called $\\mathbb S$-symmetric if every component $\\mathcal I_n$ is a two-sided ideal of $\\Bbbk\\mathbb S_n$, i.e. a sum of isotypic components indexed by a set of partitions of $n$. By Prop. symideals of the paper, $\\mathbb S$-symmetric ideals correspond to upper sets of Young's lattice. A commutative bishuffle algebra is Noetherian if every ideal of it is finitely generated.\n\nConjecture: if $\\mathcal I\\neq 0$ is an $\\mathbb S$-symmetric ideal of $\\mathcal S$, then $\\mathcal S/\\mathcal I$ is Noetherian.\n\nEquivalent form stated in the paper: every such quotient is a quotient of some $\\mathcal A_{k,l}$, which is the quotient of $\\mathcal S$ by the $\\mathbb S$-symmetric ideal of all isotypic components whose Young diagrams do not fit in the $(k,l)$-hook. By super Schur–Weyl duality, $\\mathcal A_{k,l}$ is the algebra of $\\mathfrak{gl}(k|l)$-invariants in $\\mathcal B_V=\\bigoplus_n\\operatorname{End}(V^{\\otimes n})$ with $V=\\Bbbk^{k|l}$. The conjecture is therefore equivalent to: $\\mathcal A_{k,l}$ is Noetherian for all $k,l\\ge0$. The paper proves the case $l=0$, i.e. that $\\mathcal S/(e_k)$ is Noetherian, where $e_k=\\sum_{\\sigma\\in\\mathbb S_k}\\operatorname{sgn}(\\sigma)\\sigma$. The first open case is $\\mathcal A_{1,1}$.\n\nAmbiguity: the precise bishuffle axioms and the exact definition of the hook ideal are only paraphrased here.",
+   "source_tex": "\\label{introconj:noeth}\nEvery $\\bS$-symmetric commutative bishuffle algebra other than $\\cS$ itself is Noetherian.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2611.29782-02",
+   "label": "conj:noeth-hooks",
+   "attribution": null,
+   "statement": "Setting (as in Khoroshkin, \"Commutative bishuffle algebras and Pattern Avoidance\"). Let $\\Bbbk$ be a field of characteristic 0. Let $\\mathcal S=\\bigoplus_{n\\ge0}\\mathcal S(n)$, with $\\mathcal S(n)=\\Bbbk[S_n]$ (basis: permutations of $[n]$), be the free commutative bishuffle algebra on one generator. Its product of $\\sigma\\in S_m$ and $\\tau\\in S_n$ is (as far as can be reconstructed from the abstract) the sum of all permutations $\\pi\\in S_{m+n}$ obtained by choosing an $m$-subset $I$ of positions and an $m$-subset $J$ of values, placing a copy of $\\sigma$ on $I\\times J$ and a copy of $\\tau$ on the complementary positions and values. Under this product, divisibility of monomials is pattern containment. An ideal is a graded subspace closed under multiplication by $\\mathcal S$. Each component $\\mathcal S(n)=\\Bbbk[S_n]$ carries an $S_n\\times S_n$-action (permuting positions and permuting values). By Wedderburn it decomposes as $\\bigoplus_{\\lambda\\vdash n}\\mathrm{End}(V_\\lambda)$. An ideal is called symmetric if it is stable under all these actions. Symmetric ideals correspond exactly to upper sets $\\Lambda$ of Young's lattice: $\\mathcal J_\\Lambda=\\bigoplus_{\\lambda\\in\\Lambda}\\mathrm{End}(V_\\lambda)$. For $k,l\\ge0$ let $\\mathcal J_{k,l}$ be the symmetric ideal of the upper set of partitions containing the rectangle $\\rho_{k,l}=((l+1)^{k+1})$. Then $\\mathcal A_{k,l}=\\mathcal S/\\mathcal J_{k,l}$ has components $\\bigoplus\\mathrm{End}(V_\\lambda)$ over the partitions $\\lambda$ lying in the $(k,l)$-hook, i.e. those with $\\lambda_{k+1}\\le l$.\n\nConjecture. For all $k,l\\ge0$ the commutative bishuffle algebra $\\mathcal A_{k,l}$ is Noetherian: every ideal (not necessarily symmetric) is finitely generated, equivalently every ascending chain of ideals stabilizes. Equivalently, $\\mathcal S/\\mathcal J$ is Noetherian for every nonzero symmetric ideal $\\mathcal J$.\n\nKnown: the cases $l=0$ ($\\mathcal J_{k,0}=(e_{k+1})$, the antisymmetrizer) and $k=0$ ($\\mathcal J_{0,l}=(s_{l+1})$) are proved in the paper. The first open case is $\\mathcal A_{1,1}$. Caveat: the precise definition of the bishuffle product and of the ideal notion are only reconstructed here. The source text does not include them explicitly.",
+   "source_tex": "\\label{conj:noeth-hooks}\nFor all $k,l\\ge0$ the algebra $\\cA_{k,l}=\\cS/\\cJ_{k,l}$ is Noetherian. Equivalently, by Lemma~\\ref{lem:sym-in-hook}, every $\\bS$-symmetric commutative bishuffle algebra other than $\\cS$ itself is Noetherian.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Permutations & Patterns"
+}

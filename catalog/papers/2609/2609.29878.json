@@ -1,0 +1,27 @@
+{
+ "arxiv": "2609.29878",
+ "version": "v5",
+ "title": "Disproving Conjectures on the Davenport and Narkiewicz Constants",
+ "authors": [
+  "Guoqing Wang"
+ ],
+ "date": "2026-09-24",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "The Davenport constant $\\DD(G)$ of a finite abelian group $G$ is a classical invariant arising from the arithmetic of ideal class groups of number fields. Closely related to the Davenport constant is the first Narkiewicz constant $\\Nark_1(G)$, which arises in the quantitative study of algebraic integers and their factorizations. Gao and Geroldinger conjectured in 2006 that $\\DD(G)\\leq \\sum_{i=1}^r n_i,$ while Narkiewicz and Śliwa conjectured in 1982 that $\\Nark_1(G)=\\sum_{i=1}^r n_i,$ where $n_1,\\ldots,n_r$ are the invariant factors of $G$. Both are central conjectures concerning arithmetic invariants arising from the theory of number fields. In this paper, we disprove both conjectures. Moreover, we show that, for every fixed $r\\geq5$, both $\\DD(G)-\\sum_{i=1}^r n_i$ and $\\Nark_1(G)-\\sum_{i=1}^r n_i$ are unbounded over finite abelian groups of rank $r$. We develop a probabilistic representation technique to establish a uniform upper bound for the Davenport constant: $$ \\DD(G)\\leq\\frac{16}{5}\\,\\rr(G)\\exp(G). $$ Our bound gives the first improvement of the classical van Emde Boas--Kruyswijk estimate: $\\DD(G)\\leq\\exp(G) \\left(1+\\log\\frac{|G|}{\\exp(G)}\\right) \\leq\\exp(G)\\bigl(1+(\\rr(G)-1)\\log\\exp(G)\\bigr)$, by removing the logarithmic dependence on the exponent from this classical estimate, replacing it with the absolute constant $16/5$. Their bound stood unimproved since its establishment in 1969. The existence of $C=16/5$ also brings us closer to the most challenging conjecture on the Davenport constant, namely the Emde Boas--Kruyswijk Conjecture in 1969, which predicts that $\\DD(C_n^r)=r(n-1)+1.$ As a further application of our results, we disprove a conjecture of Girard in 2008 concerning cross numbers, an invariant with deep roots in the arithmetic of number fields and Krull monoids.",
+ "problems": [
+  {
+   "id": "2609.29878-03",
+   "label": "Con:EmdeKry",
+   "attribution": "Emde Boas–Kruyswijk Conjecture, 1969",
+   "statement": "Let $G$ be a finite abelian group (written additively). A sequence over $G$ is a finite unordered list of elements of $G$ with repetitions allowed. A sequence is zero-sum if its terms add up to $0$. The Davenport constant $\\mathsf D(G)$ is the smallest integer $\\ell$ such that every sequence of length $\\ell$ over $G$ has a nonempty zero-sum subsequence. Equivalently, it is the maximal length of a minimal zero-sum sequence over $G$. Let $C_n$ be the cyclic group of order $n$, and $C_n^r = C_n\\oplus\\cdots\\oplus C_n$ ($r$ copies).\n\nConjecture (van Emde Boas–Kruyswijk, 1969): for all integers $n,r\\ge 1$,\n$$\\mathsf D(C_n^r) = r(n-1)+1.$$\n\nRemarks. The lower bound $\\mathsf D(C_n^r)\\ge r(n-1)+1$ always holds: take the sequence $e_1^{n-1}\\cdots e_r^{n-1}$, where $e_1,\\dots,e_r$ is a basis. The content of the conjecture is therefore the upper bound. It is known when $n$ is a prime power (Olson) and when $r\\le 2$, and also for some further special cases. It is open in general, for example for $r\\ge 3$ with $n$ not a prime power. In the source paper this conjecture is mentioned only as an open motivating problem. The paper proves the general bound $\\mathsf D(G)\\le \\frac{16}{5}\\,\\mathsf r(G)\\exp(G)$ and disproves $\\mathsf D(G)\\le\\sum n_i$ for general groups $G$ of rank $\\ge 5$, but it does not claim to settle this conjecture for the groups $C_n^r$.",
+   "source_tex": "\\label{Con:EmdeKry}\nFor all integers $n,r\\ge1$,\n$$\n\\DD(C_n^r)=r(n-1)+1.\n$$",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Additive Combinatorics"
+}

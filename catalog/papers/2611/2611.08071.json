@@ -1,0 +1,28 @@
+{
+ "arxiv": "2611.08071",
+ "version": "v1",
+ "title": "Diameter bounds for complexes that are close to flag or close to normal",
+ "authors": [
+  "Bruno Benedetti",
+  "Giuliamaria Menara"
+ ],
+ "date": "2026-11-05",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "The Hirsch problem asks how large the diameter of the dual graph of a simplicial complex can be, in terms of its number of vertices. For normal complexes, the classical bounds are the Larman-Barnette bound, which is linear for fixed dimension, the Kalai-Kleitman bound, which is quasi-polynomial, and the Adiprasito-Benedetti bound n-d, which however holds only for flag complexes. After sharpening the Larman-Barnette and the Kalai-Kleitman bounds, we study how the three bounds deteriorate when flagness or normality is weakened. We give three ways to quantify the distance from flagness, and in each case we bound the diameter in a way that interpolates between the Adiprasito-Benedetti and the Larman-Barnette bounds. We also quantify the distance from normality by a parameter q, and obtain a bound that is a polynomial of degree q in n. Finally, we conjecture a statement on flag layered families that would imply an interpolation between the Adiprasito-Benedetti and the Kalai-Kleitman bounds.",
+ "problems": [
+  {
+   "id": "2611.08071-01",
+   "label": "conj:flag",
+   "attribution": null,
+   "statement": "Fix integers $m\\ge r\\ge 1$. A *layered family* of $r$-subsets of an $m$-set $V$ is a sequence $\\mathcal F=(L_1,\\dots,L_t)$ of nonempty, pairwise disjoint collections of $r$-subsets of $V$ (the *layers*). It must satisfy the Kalai–Kleitman / Eisenbrand–Hähnle–Razborov–Rothvoss convexity condition: for all $i<j<k$, $F\\in L_i$ and $H\\in L_k$, there is $G\\in L_j$ with $F\\cap H\\subseteq G$. The paper's notion of a **$1$-layered** family is defined earlier in the paper and is NOT in the excerpt. Presumably the \"1\" means that layers are steps of distance one in the dual graph (for example, every set of $L_{i+1}$ shares $r-1$ elements with some set of $L_i$), but this is an assumption that must be checked against the source. Let $\\Gamma(\\mathcal F)$ be the graph on $V$ whose edges are the pairs $\\{u,v\\}$ contained in some member of $\\bigcup_i L_i$. $\\mathcal F$ is **flag** if no member of $\\mathcal F$ is contained in an $(r+1)$-clique of $\\Gamma(\\mathcal F)$.\n\n**Conjecture.** If $\\mathcal F$ is a flag $1$-layered family of $r$-subsets of an $m$-set, then $t\\le m-r+1$.\n\nRemarks:\n- For $r=2$ the condition is that $\\Gamma$ is triangle-free, and convexity says that for each vertex $v$ the set of layers containing an edge at $v$ is an interval. The conjectured bound is then $m-1$; the Larman–Barnette bound gives only $2m-3$.\n- The case $r=1$ is trivial.\n- For distance layerings of normal flag complexes the statement is the Adiprasito–Benedetti theorem.\n- Without flagness the bound fails already for $r=2$.",
+   "source_tex": "\\label{conj:flag}\nLet $\\mathcal F$ be a flag $1$-layered family of $r$-subsets of an $m$-set. Then $\\mathcal F$ has at most $m-r+1$ layers.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Polytopes & Discrete Geometry"
+}

@@ -1,0 +1,30 @@
+{
+ "arxiv": "2606.00420",
+ "version": "v3",
+ "title": "Counterexamples regarding elementary symmetric partitions",
+ "authors": [
+  "Vixail Hadelyn",
+  "Harper Niergarth",
+  "Weiyou Li",
+  "Wenhui Li"
+ ],
+ "date": "2026-05-29",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "Ballantine, Beck, and Merca defined the elementary symmetric partition map pre$_j$ that sends a partition $λ$ to a larger partition whose parts are the summands appearing in the evaluation of the $j$-th elementary symmetric polynomial on $λ$. They conjectured that pre$_j$ is injective on the set of partitions of $n$ with length $\\ell \\geq j$. The $\\ell = j$ case was disproved by Devnani and Eyyunni; they instead conjectured the statement to be true for $\\ell > j$. In this article, we answer this refined conjecture in the negative by proving that pre$_j$ is not injective on partitions of $n$ with length $2j$ for $j \\geq 3$. We also prove that the analogous map prh$_j$ defined via the complete homogenous symmetric polynomial is injective on the set of all partitions.",
+ "problems": [
+  {
+   "id": "2606.00420-02",
+   "label": "conj:our conjecture",
+   "attribution": null,
+   "statement": "A partition of length $\\ell$ is a weakly decreasing sequence $\\lambda=(\\lambda_1\\ge\\dots\\ge\\lambda_\\ell)$ of positive integers. For $j\\le \\ell$, the elementary symmetric partition $\\mathrm{pre}_j(\\lambda)$ is the partition whose parts are the $\\binom{\\ell}{j}$ products $\\prod_{i\\in S}\\lambda_i$, over all $j$-subsets $S\\subseteq\\{1,\\dots,\\ell\\}$ (i.e. the summands of $e_j(\\lambda_1,\\dots,\\lambda_\\ell)$), sorted, counted with multiplicity.\n\nConjecture: Let $\\lambda\\neq\\mu$ be partitions of the same length $\\ell$ (no condition on $|\\lambda|,|\\mu|$). Then for every $\\ell>j\\ge 2$: $\\mathrm{pre}_j(\\lambda)=\\mathrm{pre}_j(\\mu)$ if and only if $\\ell=2j$ and $\\mathrm{flip}_j(\\lambda)=\\mu$.\n\nCaveat: $\\mathrm{flip}_j$ is defined in the paper (Def. \"flip\") but its definition is not in the excerpt. The natural guess, consistent with \"flip preserves pre_j when the length is $2j$\", is $\\mathrm{flip}_j(\\lambda)=(c/\\lambda_{2j},\\dots,c/\\lambda_1)$ with $c=(\\lambda_1\\cdots\\lambda_{2j})^{1/j}$, when this is an integer partition. In particular, the conjecture implies that $\\mathrm{pre}_j$ is injective on partitions of length $\\ell$ for every $\\ell>j$ with $\\ell\\neq 2j$. That consequence does not depend on how $\\mathrm{flip}_j$ is defined.",
+   "source_tex": "\\label{conj:our conjecture}\n    Let $\\lambda$ and $\\mu$ be distinct partitions of length $\\ell$. Then for any $\\ell > j \\geq 2$, $\\pre_j(\\lambda) = \\pre_j(\\mu)$ if and only if $\\ell = 2j$ and $\\flip_j(\\lambda) = \\mu$.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Symmetric Functions"
+}

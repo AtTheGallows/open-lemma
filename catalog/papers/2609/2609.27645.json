@@ -1,0 +1,30 @@
+{
+ "arxiv": "2609.27645",
+ "version": "v1",
+ "title": "Continuous auction models",
+ "authors": [
+  "Gioia Carinci",
+  "Pablo A. Ferrari",
+  "Chiara Franceschini",
+  "Nicola Manelli"
+ ],
+ "date": "2026-09-23",
+ "category": "math.PR",
+ "area": "Probability & Statistics",
+ "abstract": "We study a discrete-time auction model in which multiple sellers update their bids according to their performance in the preceding round. Bidders aim to maximize their profits and adjust their bids solely based on their most recent outcome (myopic behavior). In each round, the auctioneer purchases the lowest-priced $p$-fraction of the total quantity offered by the bidders. We find a system of differential equations governing the macroscopic dynamics and derive it as a scaling limit of the microscopic model. We find an explicit solution for the max-price evolution $q_t$ and show that, in the long run, bidders coordinate, i.e., their bids converge to a common value depending only on their initial distribution and the fraction $p$. For Poisson-distributed initial bids, we establish hydrodynamic limits for the empirical bid distribution and the max-price trajectory and conjecture the corresponding Gaussian fluctuations for $q_t$. Finally, we generalize the model to allow for heterogeneous bid-update velocities: in this case, the max-price velocity becomes proportional to the harmonic mean of the update velocities of bidders at the max-price.",
+ "problems": [
+  {
+   "id": "2609.27645-01",
+   "label": "conj:covariance_chentsov",
+   "attribution": "Limit Fluctuation Field",
+   "statement": "Setting (reconstructed from the paper; several objects are not fully defined in the excerpt). Bids live in $[0,1]$. At scale $\\epsilon>0$ the initial bids form a Poisson point process with intensity $\\epsilon^{-1}\\mu$, where $\\mu$ is a finite measure on $[0,1]$. In each round the auctioneer buys the lowest-priced $p$-fraction ($p\\in(0,1)$) of the total offered quantity. Bidders update their bids myopically according to their last outcome: winners raise their bid, losers lower it, with speeds bounded by $\\nu_+$. As $\\epsilon\\to0$ (time rescaled), the normalized empirical distribution function $F^\\epsilon_t(x)$ of bids at time $t$ converges to a deterministic profile $H(x,t)=\\mathcal{T}_t H(\\cdot,0)(x)$. Here $\\mathcal{T}_t$ is the deterministic transport flow given by the paper's ODE system (eqs. h_t / init_cond, not reproduced in the excerpt). The max-price curve $q_t$ is defined by $H(q_t,t)=p$. Particles aggregate at $q_t$, so $H$ has a discontinuity along $x=q_t$.\n\nConjecture. Let $\\mathcal{C}$ be an exceptional set (presumably the max-price curve $\\{(q_t,t)\\}$ and/or the collision/aggregation times; the paper does not define it precisely). Then the fluctuation field\n$$\\zeta^{F^\\epsilon}(x,t)=\\epsilon^{-1/2}\\big(F^\\epsilon_t(x)-H(x,t)\\big)$$\nconverges weakly (presumably in a Skorokhod-type space $D$) on $([0,1]\\times[0,T])\\setminus\\mathcal{C}$ to a centered Gaussian field $\\zeta^F$ with covariance\n$$\\operatorname{Cov}(\\zeta^F(x,s),\\zeta^F(y,t))=\\mu\\big(\\mathcal{T}_s^{-1}([0,x])\\cap\\mathcal{T}_t^{-1}([0,y])\\big),\\qquad 0\\le s\\le t\\le T,\\ s,t\\notin\\mathcal{C}.$$\nHere $\\mathcal{T}_t^{-1}([0,x])$ is the set of initial positions whose deterministic trajectory lies in $[0,x]$ at time $t$.\n\nAmbiguities. (i) $\\mathcal{C}$ is not defined. The excerpt treats it both as a subset of space-time and as a set of times. (ii) $\\mathcal{T}_t$ is not injective, because particles merge at $q_t$, so the preimage is ill-defined for particles that are stuck at $q_t$. Those particles' outcomes depend on random fluctuations of $q_t$ itself, and the proposed formula ignores this feedback. (iii) The topology of convergence is not specified. (iv) The discussion for $p\\in\\{0,1\\}$ suggests a different covariance (zero when the segment crosses $q_t$), which seems inconsistent with the conjectured formula.",
+   "source_tex": "\\label{conj:covariance_chentsov}\nLet $\\zeta^F(x,t)$ denote the centered Gaussian limit process of the empirical fluctuation field\n\\[\n\\zeta^{F^\\epsilon}(x,t) = \\epsilon^{-1/2} \\left( F^\\epsilon_t(x) - H(x,t) \\right)\n\\]\non $[0,1] \\times [0,T] \\setminus \\mathcal{C}$, with covariance\n    \\[\n    \\operatorname{Cov}\\left( \\zeta^F(x,s), \\zeta^F(y,t) \\right) = \\mu \\left( \\mathcal{T}_s^{-1}\\big([0,x]\\big) \\cap \\mathcal{T}_t^{-1}\\big([0,y]\\big) \\right).\n    \\]\nfor all $(x,s)$, $(y,t)$ with $0 \\le s \\le t \\le T$ and $s, t \\notin \\mathcal{C}$.\nHere $\\mathcal{T}_t$ is the deterministic transport dynamics defined by \\eqref{eq:h_t}-\\eqref{eq:init_cond}, and $\\mu$ is the initial spatial intensity measure of the Poisson process.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Probability"
+}

@@ -1,0 +1,52 @@
+{
+ "arxiv": "2610.34424",
+ "version": "v1",
+ "title": "Graham's rearrangement conjecture in finite abelian groups",
+ "authors": [
+  "Peiru Kuang",
+  "Yan Wang"
+ ],
+ "date": "2026-10-25",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "Graham conjectured in 1971 that every subset of the nonzero elements of a prime cyclic group admits an ordering with pairwise distinct nonempty partial sums. Recently, the work of Pham and Sauermann, together with earlier results, settled this conjecture for all sufficiently large primes. In this paper, we prove that there is an absolute integer $n_0$ such that every subset $S\\subseteq G\\setminus\\{0\\}$ of a finite abelian group with $|S|\\ge n_0$ admits such an ordering, which also solves a conjecture of Alspach and Liversidge for all sufficiently large sets. A key ingredient of our proof is a sufficient condition via additive dimension: If $|S|=n$ and $S$ contains a dissociated subset of size at least $Ω((\\log n)^2/\\log\\log n)$, then $S$ has an ordering in which no proper nonempty interval of consecutive terms sums to zero. This bound is within a factor of $O(\\log n/\\log\\log n)$ of the smallest possible additive dimension of an $n$-element set.",
+ "problems": [
+  {
+   "id": "2610.34424-01",
+   "label": "conj:graham",
+   "attribution": "Graham",
+   "statement": "Let $p$ be a prime and $\\mathbb Z_p=\\mathbb Z/p\\mathbb Z$. For a set $S\\subseteq \\mathbb Z_p\\setminus\\{0\\}$ with $|S|=n$, an ordering $s_1,\\dots,s_n$ of the elements of $S$ (each element used exactly once) is called \\emph{valid} if the $n$ nonempty partial sums $s_1,\\ s_1+s_2,\\ \\dots,\\ s_1+\\cdots+s_n$ (computed in $\\mathbb Z_p$) are pairwise distinct. Equivalently, no interval $s_{i+1}+\\cdots+s_j$ with $1\\le i<j\\le n$ sums to $0$. $S$ is \\emph{rearrangeable} if it admits a valid ordering.\n\nConjecture (Graham, 1971; restated by Erdős–Graham): for every prime $p$, every subset $S\\subseteq\\mathbb Z_p\\setminus\\{0\\}$ is rearrangeable.\n\nStatus according to the source: by work of Pham and Sauermann together with earlier results, the conjecture holds for all sufficiently large primes $p$ (with an ineffective or very large threshold). This paper proves the analogous statement in any finite abelian group $G$ for all $S\\subseteq G\\setminus\\{0\\}$ with $|S|\\ge n_0$, for some absolute constant $n_0$. The full conjecture, for every prime, stays open in the remaining finite range of primes.",
+   "source_tex": "\\label{conj:graham}\nIf $p$ is prime, then every $S\\subseteq\\mathbb Z_p\\setminus\\{0\\}$ is rearrangeable.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2610.34424-02",
+   "label": "conj:Arch",
+   "attribution": "Archdeacon, Dinitz, Mattern and Stinson",
+   "statement": "Let $n\\ge 1$ be an integer and $\\mathbb Z_n$ the cyclic group of order $n$, written additively. For a subset $S\\subseteq \\mathbb Z_n\\setminus\\{0\\}$ with $|S|=k$, an ordering $s_1,\\dots,s_k$ of the elements of $S$ (each element used exactly once) is called valid if its $k$ nonempty partial sums $s_1,\\ s_1+s_2,\\ \\dots,\\ s_1+\\cdots+s_k$ are pairwise distinct in $\\mathbb Z_n$. Equivalently, no interval $s_{i+1}+\\cdots+s_j$ with $1\\le i<j\\le k$ sums to $0$ (the full prefix sum $s_1+\\cdots+s_j$ may be $0$). $S$ is called rearrangeable if it admits a valid ordering.\n\nConjecture (Archdeacon, Dinitz, Mattern, Stinson): for every positive integer $n$, every subset $S\\subseteq\\mathbb Z_n\\setminus\\{0\\}$ is rearrangeable.\n\n(Known status, from the source: the stronger Alspach–Liversidge conjecture, which asks the same for every finite abelian group $G$, is proved in this paper for all $S$ with $|S|\\ge n_0$, where $n_0$ is an absolute but non-explicit constant. Small $|S|$ (up to about 12, mostly for prime $n$) has been handled by Combinatorial Nullstellensatz methods. So the open part is sets of bounded but unspecified size in arbitrary $\\mathbb Z_n$.)",
+   "source_tex": "\\label{conj:Arch}\nFor every positive integer $n$, every subset $S \\subseteq \\mathbb{Z}_n \\setminus \\{0\\}$ is rearrangeable.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2610.34424-03",
+   "label": "conj:abelian",
+   "attribution": "Alspach and Liversidge",
+   "statement": "Let $G$ be a finite abelian group, written additively, and let $S=\\{s_1,\\dots,s_n\\}\\subseteq G\\setminus\\{0\\}$ be a set of $n$ distinct nonzero elements. An ordering $(x_1,\\dots,x_n)$ of $S$ is called *valid* if its nonempty partial sums $x_1,\\ x_1+x_2,\\ \\dots,\\ x_1+\\cdots+x_n$ are pairwise distinct. Equivalently, for every $1\\le i<j\\le n$, $x_{i+1}+\\cdots+x_j\\neq 0$. $S$ is *rearrangeable* if it has a valid ordering.\n\nConjecture (Alspach–Liversidge): for every finite abelian group $G$, every subset $S\\subseteq G\\setminus\\{0\\}$ is rearrangeable.\n\nRemarks. (i) The source passage cuts off just before the formal definition of \"valid ordering\". The definition used here (pairwise distinct nonempty partial sums) is taken from the abstract and from the sentence explaining that partial sums $i<j$ coincide exactly when $s_{i+1}+\\cdots+s_j=0$. Under this reading, the total sum $x_1+\\cdots+x_n$ may equal $0$; it only has to differ from the other partial sums. Some versions of the Alspach–Liversidge conjecture in the literature are phrased with extra conditions tied to whether $\\sum S=0$; the paper presents this version as slightly stronger than the cyclic case of Archdeacon–Dinitz–Mattern–Stinson (it covers all finite abelian groups). (ii) For $G=\\mathbb Z_p$ with $p$ prime this is Graham's 1971 conjecture. That case is now settled for all sufficiently large $p$ (Pham–Sauermann together with earlier work). The present paper proves the conjecture for every abelian $G$ whenever $|S|\\ge n_0$, for an absolute constant $n_0$ that is not made explicit. The conjecture remains open for sets of bounded size in arbitrary finite abelian groups.",
+   "source_tex": "\\label{conj:abelian}\nLet $G$ be a finite abelian group. Every $S\\subseteq G\\setminus\\{0\\}$ is rearrangeable.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Additive Combinatorics"
+}

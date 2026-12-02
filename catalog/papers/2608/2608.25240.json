@@ -1,0 +1,41 @@
+{
+ "arxiv": "2608.25240",
+ "version": "v1",
+ "title": "Connectivity keeping paths in digraphs",
+ "authors": [
+  "Hojin Chu",
+  "Boram Park",
+  "Homoon Ryu"
+ ],
+ "date": "2026-08-25",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "Mader conjectured that every $k$-strong digraph $D$ with minimum semidegree $δ^0(D)\\ge 2k+m-1$ contains a dipath $P$ of order $m$ such that $D-V(P)$ remains $k$-strong. For $k=1$, he obtained the weaker bound $δ^0(D)\\ge 2m$. We confirm the conjecture for $k=1$ by showing that the sharp bound $δ^0(D)\\ge m+1$ suffices. As a consequence, we show that for every integer $m\\ge2$, every strongly connected digraph $D$ with $δ^0(D)\\ge\\max\\{2,m-1\\}$ contains a dipath $P$ of order $m$ such that $D-A(P)$ is strongly connected.",
+ "problems": [
+  {
+   "id": "2608.25240-01",
+   "label": "conj:mader-digraph",
+   "attribution": "Mader",
+   "statement": "Digraphs are finite, without loops and without parallel arcs (opposite arcs $uv$ and $vu$ are allowed). A digraph $D$ is \\emph{$k$-strong} if $|V(D)|\\ge k+1$ and $D-S$ is strongly connected for every $S\\subseteq V(D)$ with $|S|\\le k-1$. The minimum semidegree is $\\delta^0(D)=\\min_{v}\\min\\{d^+(v),d^-(v)\\}$. A dipath of order $m$ is a directed path $v_1\\to v_2\\to\\cdots\\to v_m$ on $m$ distinct vertices.\n\nConjecture (Mader, 2012). Let $k,m$ be positive integers. Every $k$-strong digraph $D$ with $\\delta^0(D)\\ge 2k+m-1$ contains a dipath $P$ of order $m$ such that $D-V(P)$ is $k$-strong.\n\nKnown: the case $m=1$ (all $k$; Mader 1991), the case $(k,m)=(1,2)$ (Mader), and the whole case $k=1$ (all $m$; proved in this paper, Chu–Park–Ryu). The bound $2k+m-1$ is best possible. The open part is $k\\ge 2$, $m\\ge 2$.",
+   "source_tex": "{Mader12}}]\\label{conj:mader-digraph}\nLet $k$ and $m$ be positive integers.\nEvery $k$-strong digraph $D$ with $\\delta^0(D)\\ge 2k+m-1$ contains a dipath $P$ of order $m$ such that $D-V(P)$ remains $k$-strong.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2608.25240-02",
+   "label": "conj:arc-deletion",
+   "attribution": null,
+   "statement": "Conventions: a digraph $D$ is finite, with no loops and no parallel arcs; opposite arcs $uv, vu$ (2-cycles) are allowed. $\\delta^0(D)=\\min\\{\\delta^+(D),\\delta^-(D)\\}$ is the minimum semidegree. $D$ is $k$-strong if $|V(D)|\\ge k+1$ and $D-S$ is strongly connected for every $S\\subseteq V(D)$ with $|S|<k$. A dipath of order $m$ is a directed path $v_1v_2\\cdots v_m$ on $m$ distinct vertices, and $A(P)$ is its set of $m-1$ arcs. $D-A(P)$ is the spanning subdigraph obtained by deleting these arcs (all vertices are kept).\n\nConjecture (Chu–Park–Ryu 2026). Let $k\\ge1$ and $m\\ge2$ be integers. Every $k$-strong digraph $D$ with $\\delta^0(D)\\ge\\max\\{k+1,m-1\\}$ contains a dipath $P$ of order $m$ such that $D-A(P)$ is $k$-strong.\n\nKnown: the case $m=2$ follows from Mader (1985), and the case $k=1$ (all $m\\ge2$) is proved in the paper. The bound is sharp: $\\overleftrightarrow{K}_{k+1}$ shows this for $m\\le k+1$, and $\\overleftrightarrow{K}_{m-1}$ for $m\\ge k+2$. The open cases are $k\\ge2$, $m\\ge3$. The paper does not state the simplicity convention explicitly; the standard one (no loops or parallel arcs) is assumed here.",
+   "source_tex": "\\label{conj:arc-deletion}\nLet $k\\ge1$ and $m\\ge2$ be integers.\nEvery $k$-strong digraph $D$ with $\\delta^0(D)\\ge\\max\\{k+1,m-1\\}$ contains a dipath $P$ of order $m$ such that $D-A(P)$ is $k$-strong.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Directed Graphs"
+}

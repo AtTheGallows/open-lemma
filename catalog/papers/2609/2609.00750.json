@@ -1,0 +1,88 @@
+{
+ "arxiv": "2609.00750",
+ "version": "v1",
+ "title": "Two-photon quantum Rabi models - Spectral degeneracy and symmetries",
+ "authors": [
+  "Cid Reyes-Bustos",
+  "Masato Wakayama"
+ ],
+ "date": "2026-09-01",
+ "category": "math-ph",
+ "area": "Mathematical Physics",
+ "abstract": "The quantum Rabi model occupies a distinguished role in the study of quantum light and matter, describing the most fundamental interactions. Elucidation of its spectral properties, along with those of its generalizations, is necessary for quantum optics and applications in areas such as quantum information technologies. In this paper, we explore a precise description of energy degeneracy of the two-photon asymmetric quantum Rabi model and the nature of the system's symmetries; as a result, we demonstrate that these have significant relationships with the structure of certain algebraic curves (hyperelliptic curves) and number theory. Concretely, we first prove the existence of degenerate eigenvalues using the monodromy data of the Fuchsian ODE, which draws the eigenvalue problem of the system, and the existence of associated symmetry operators, previously discovered and studied heuristically in physics. Subsequently, we give a complete characterization of spectral degeneracies and present a series of conjectures showing that the degeneracy may determine the entire energy spectral structure. More precisely, for sufficiently strong interaction, we obtain an excellent approximation of the energy curves by the zero locus of a two-variable polynomial associated to degenerate eigenstates. In addition, we postulate an explicit description of the relation between the missing symmetry at the Hamiltonian level (hidden symmetry) and the degeneracy of the two-photon quantum Rabi model.",
+ "problems": [
+  {
+   "id": "2609.00750-01",
+   "label": null,
+   "attribution": null,
+   "statement": "Consider the two-photon asymmetric quantum Rabi model (2pAQRM)\n$$H = \\omega a^\\dagger a + \\Delta\\sigma_z + g\\,\\sigma_x\\big(a^2+(a^\\dagger)^2\\big) + \\varepsilon\\sigma_x$$\n(normalization as in Reyes-Bustos–Wakayama; with $\\omega=1$ the model is well defined/bounded below for $|g|<1/2$), with real parameters $g$ (coupling), $\\Delta$, $\\varepsilon$ (bias). The Hilbert space splits into two invariant subspaces labelled by the parity $\\rho\\in\\{0,1\\}$ (Bargmann/Bogoliubov sectors). A *Juddian solution* is an exceptional eigenvalue (of the form $N + $ const, a quasi-polynomial eigenfunction) with an integer $N\\ge 0$. It occurs in sector $\\rho$ exactly when the constraint polynomial $P_N^{(N,\\rho,\\varepsilon)}(x,y)\\in\\mathbb{Q}[x,y]$ (defined in the paper by a three-term recursion; it is **not defined in the excerpt**) vanishes at $x=(2g)^2$, $y=\\Delta^2$.\n\nConjecture: (i) for every fixed $(g,\\Delta,\\varepsilon)$ with $|g|<1/2$, the set of pairs $(N,\\rho)$, $N\\in\\mathbb{Z}_{\\ge0}$, $\\rho\\in\\{0,1\\}$, with $P_N^{(N,\\rho,\\varepsilon)}((2g)^2,\\Delta^2)=0$ is finite; (ii) moreover there is a constant $C$ independent of $(g,\\Delta,\\varepsilon)$ bounding its cardinality.\n\nAmbiguities: the exact recursion for $P_N^{(N,\\rho,\\varepsilon)}$ and the precise Hamiltonian normalization are not given in the excerpt; it is unclear whether both parities are counted together, how degenerate (integer $\\varepsilon$, multiplicity) cases are counted, and whether trivial parameter values (e.g. $g=0$ or $\\Delta=0$) are excluded.",
+   "source_tex": "For fixed $g,\\Delta,\\e$, the number of Juddian solutions of the 2pAQRM is finite. Moreover, it is uniformly bounded with respect to parameters $g,\\Delta,\\e$.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2609.00750-02",
+   "label": null,
+   "attribution": null,
+   "statement": "Setting: the two-photon asymmetric quantum Rabi model (2pAQRM) with coupling $g$, level splitting $2\\Delta$ (or $\\Delta$, per the paper's normalization) and asymmetry/bias parameter $\\varepsilon$, restricted to $|g|<1/2$, where the spectrum is purely discrete. For integers $N\\ge 0$, parity/sector index $\\rho\\in\\{0,1\\}$ and bias $\\varepsilon$, the paper defines constraint polynomials $P_N^{(N,\\rho,\\varepsilon)}(x,y)\\in\\mathbb{Z}[\\ldots][x,y]$, through a three-term recurrence coming from the Fuchsian ODE of the eigenvalue problem; these definitions are NOT reproduced in the excerpt. Setting $x=(2g)^2$ and $y=\\Delta^2$, the vanishing $P_N^{(N,\\rho,\\varepsilon)}((2g)^2,\\Delta^2)=0$ is the condition for a Juddian (quasi-exact, degenerate-type) eigenvalue tied to the level $N$, at least when $\\varepsilon$ is suitably related to $N$.\nConjecture: Fix $\\rho\\in\\{0,1\\}$ (and presumably a fixed $\\varepsilon$; in the paper's figure $\\varepsilon=1$). Then the union over $N\\ge 1$ of the real plane curves $\\{(g,\\Delta)\\in\\mathbb{R}^2 : P_N^{(N,\\rho,\\varepsilon)}((2g)^2,\\Delta^2)=0\\}$ is dense in the strip $\\{(g,\\Delta): |g|<1/2\\}$.\nAmbiguities: (i) the exact recurrence defining $P_N^{(N,\\rho,\\varepsilon)}$ is not given in the excerpt; (ii) it is unclear whether $\\varepsilon$ is fixed arbitrary real, fixed integer, or allowed to vary; (iii) it is unclear whether density is meant for all $\\Delta\\in\\mathbb{R}$ or for $\\Delta\\ge0$ (by symmetry $\\Delta\\mapsto-\\Delta$ it is equivalent).",
+   "source_tex": "For fixed $\\rho \\in \\{0,1\\}$, the family of $(g,\\Delta)$-plane curves\n  \\[\n    P_{N}^{(N,\\rho,\\e)}((2g)^2,\\Delta^2)=0,\n  \\]\n  is dense in the strip $|g|<1/2$.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2609.00750-03",
+   "label": null,
+   "attribution": null,
+   "statement": "Setting: two-photon asymmetric quantum Rabi model (2pAQRM) with coupling $g$, level splitting $\\Delta$, asymmetry parameter $\\varepsilon$, and parity/sector parameter $\\rho\\in\\{0,1\\}$. For integers $N\\ge 0$ the paper defines the constraint polynomials $P_k^{(N,\\rho,\\varepsilon)}(x,y)$, $0\\le k\\le N$, through a three-term recurrence (equation (eq:defConsP) in the source). Equivalently they are given by a tridiagonal determinant in the variables $x=(2g)^2$ and $y=\\Delta^2$. Juddian (degenerate) eigenvalues correspond to zeros of $P_N^{(N,\\rho,\\varepsilon)}((2g)^2,\\Delta^2)$. **The recurrence is NOT reproduced in the excerpt, so the statement cannot be pinned down from the given text alone.** It has to be taken from the paper.\n\nConjecture. For $\\rho\\in\\{0,1\\}$, all $N\\ge 1$ and all $\\varepsilon$:\n(a) $P_N^{(N,\\rho,\\varepsilon)}(1,y)=\\prod_{n=1}^{N}\\bigl(y+2n(2n+2\\rho-1)\\bigr)$. (The paper proves that $P_N^{(N,\\rho,\\pm\\varepsilon)}(1,y)$ does not depend on $\\varepsilon$.)\n(b) For every real $x>1$, $P_N^{(N,\\rho,\\varepsilon)}(x,y)$, viewed as a polynomial in $y$, has all coefficients positive. In particular it has no positive roots $y$.\n\nDiscrepancy to report: the paper's own example gives $P_5^{(5,1,\\varepsilon)}(1,y)=(y+2)(y+12)(y+30)(y+56)(y+90)$, i.e. the factors $y+2n(2n-1)$. That matches the formula for $\\rho=0$, whereas the conjectured formula for $\\rho=1$ gives $(y+6)(y+20)(y+42)(y+72)(y+110)$. The examples for $N=1,2$ agree with the formula. So either the example is mislabeled or the formula is wrong for odd/larger $N$. Other unresolved points: the exact normalization of the polynomials (leading coefficient, which affects (a)), and whether \"positive coefficients\" in (b) means coefficients in $y$ at a fixed $x>1$, or the polynomial in $(x-1,y)$, or something else.",
+   "source_tex": "We have\n  \\[\n    P_{N}^{(N,\\rho,\\e)}(1,y) = \\prod_{n=1}^{N} (y + 2n(2n + 2\\rho - 1 )),\n  \\]\n  Moreover, for $x>1$, the polynomial $P_{N}^{(N,\\rho,\\e)}(x,y)$ has positive coefficients, and therefore, no positive roots for $y$.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2609.00750-04",
+   "label": "eq:Helliptic",
+   "attribution": null,
+   "statement": "Setting: the two-photon asymmetric quantum Rabi model (2pAQRM) with coupling $g>0$, level splitting $\\Delta>0$ and fixed bias. For each $\\ell\\in\\mathbb{N}$ the paper attaches to the degenerate eigenstates a polynomial $A^{(\\ell)}(z)=A^{(\\ell)}(z;g)$ (also depending on $\\Delta$). It is a polynomial in $z^2$ (Prop. \"evenpow\" of the paper), so in $x=(2gz)^2$ it has degree $\\ell$. **The explicit definition of $A^{(\\ell)}$ (probably via a recursion / constraint-type polynomial) is NOT included in the excerpt.** The only explicit data given is for $\\ell=3$: in $x=(2gz)^2$,\n$A^{(3)}\\propto x^3+a_2x^2+a_4x+a_6$ with $a_2=3\\Delta^2-35g^2$, $a_4=3\\Delta^4+16\\Delta^2+259g^4-70\\Delta^2g^2$, $a_6=\\Delta^6+16\\Delta^4+64\\Delta^2-225g^6+259\\Delta^2g^4-35\\Delta^4g^2-272\\Delta^2g^2$. (At $\\Delta=0$ this is $(x-g^2)(x-9g^2)(x-25g^2)$.)\n\nConjecture (fixed $\\Delta>0$, each $\\ell$):\n(i) For all sufficiently large $g$, the equation $A^{(\\ell)}(x;g)=0$ has exactly $\\ell$ real roots. **Ambiguity:** since $A^{(\\ell)}$ is even in $z$, \"exactly $\\ell$ real roots\" makes sense only when counted in $x=(2gz)^2$ (equivalently as $\\ell$ positive roots in $z$, i.e. $2\\ell$ real roots in $z$); the $\\ell=3$ example supports this reading.\n(ii) Consequently, $y^2=A^{(\\ell)}(x;g)$ defines a hyperelliptic curve (for $\\ell=3$ an elliptic curve; i.e. the polynomial is squarefree for generic parameters).\n(iii) There are exactly $\\lfloor \\ell/2\\rfloor$ points at which $A^{(\\ell)}(x;g)=0$ has a multiple real root. **Ambiguity:** not specified whether these are values of $g>0$ for fixed $\\Delta$ (zeros of the discriminant in $g$ yielding a real double root), points in the $(g,\\Delta)$-plane, or points in the $(g,E)$-plane; and it conflicts with \"sufficiently large $g$\" in (i), where roots are simple. Most likely reading: for fixed $\\Delta>0$, there are exactly $\\lfloor\\ell/2\\rfloor$ values $g>0$ at which $A^{(\\ell)}(\\cdot;g)$ has a repeated real root.",
+   "source_tex": "For sufficiently large $g$, there are exactly $\\ell$ real roots of $A^{(\\ell)}(x;g)=0$. Particularly, the algebraic curve\n  \\begin{align}\n    \\label{eq:Helliptic}\n    y^2= A^{(\\ell)}(x;g)\n  \\end{align}\n  defines a hyperelliptic curve. Moreover, there are exactly $[\\ell/2]$-points, where the polynomial\n  $A^{(\\ell)}(x,g)=0$ has multiple real roots.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2609.00750-05",
+   "label": "conj:symDeg",
+   "attribution": null,
+   "statement": "Setting (definitions NOT fully given in the excerpt): consider the two-photon asymmetric quantum Rabi model (2pAQRM) Hamiltonian $H_\\ell$ (eq. (tpHamilt) of the paper; roughly $H=a^\\dagger a+\\Delta\\sigma_z+g(a^2+a^{\\dagger 2})\\sigma_x+\\varepsilon\\sigma_x$ with $0<g<1/2$, $\\tau$ a parameter depending on $g$, e.g. $\\tau=\\sqrt{1-4g^2}$, and $H_\\ell$ the specialization of the bias $\\varepsilon$ to the value associated with $\\ell\\in\\mathbb{Z}_{\\ge0}$ at which degenerate eigenvalues appear). For each $\\ell$ there is a 'hidden symmetry' operator $J_\\ell$ commuting with $H_\\ell$ (constructed in the paper, explicitly only for small $\\ell$; normalized so that the coefficient of $a^{2\\ell}$ in a certain component $B$ is $(1+\\tau)^2$), and it is shown that $J_\\ell^2=p_\\ell(H_\\ell;g,\\Delta)\\,e^{\\pi i a^\\dagger a}$ for a polynomial $p_\\ell(x;g,\\Delta)$, even in $x$, of degree $2\\ell$. Separately, $A^{(\\ell)}(z)$ denotes the inter-constraint polynomial of the 2pAQRM (defined in the paper via a determinant/recurrence expression; its zeros in $z$ describe degenerate (exceptional) eigenvalues). Examples: $p_1(x)=4x^2+\\frac{\\tau^2}{g^2}(\\Delta^2-g^2)$, $p_2(x)=16x^4+\\frac{\\tau^2(8\\Delta^2g^2-40g^4)}{g^4}x^2+\\frac{\\tau^4(\\Delta^4+4\\Delta^2+9g^4-10\\Delta^2g^2)}{g^4}$ (the paper's displayed $p_2$ has an inconsistent constant term, apparently a typo).\n\nConjecture: For every $\\ell\\ge0$ there is a constant $c=c(g,\\Delta)$ (depending only on the parameters and the normalization of $J_\\ell$) such that $p_\\ell(x;g,\\Delta)=c\\,A^{(\\ell)}(x/\\tau)$; with the stated normalization, $p_\\ell(x;g,\\Delta)=(\\tau/g)^{2\\ell}A^{(\\ell)}(x/\\tau)$. Verified by the authors for $\\ell\\le6$.\n\nAmbiguity: the statement depends on the precise (non-canonical) construction of $J_\\ell$ for general $\\ell$, on the exact Hamiltonian convention and on the definition of $A^{(\\ell)}$, none of which are given in the excerpt.",
+   "source_tex": "\\label{conj:symDeg}\n  For $\\ell\\geq 0$, the polynomials $p_\\ell(x;g,\\Delta)$ and $A^{(\\ell)}(\\tfrac{x}{\\tau})$ are equal up to a constant, that is,\n  \\begin{align}\n    \\label{eq:conject2eq}\n    p_\\ell(x;g,\\Delta) = c A^{(\\ell)}\\left(\\frac{x}{\\tau}\\right).\n  \\end{align}\n  for $c = c(g,\\Delta)$ depending only on the system parameter and determined by the normalization chosen for $J_\\ell.$",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2609.00750-06",
+   "label": "conj:symDeg2",
+   "attribution": null,
+   "statement": "Setting (reconstructed; the excerpt does not define everything). Consider the two-photon asymmetric quantum Rabi model (2pAQRM) on $L^2(\\mathbb{R})\\otimes\\mathbb{C}^2$,\n$$H^{(2,\\varepsilon)}_{\\ell} = a^\\dagger a + \\Delta\\sigma_z + g\\,\\sigma_x\\,(a^2 + (a^\\dagger)^2) + \\varepsilon\\,\\sigma_x,$$\nwith coupling $0<g<1/2$, $\\Delta>0$, and the bias $\\varepsilon$ fixed at the special value associated with the integer (or half-integer, depending on the paper's convention) parameter $\\ell\\ge 0$ for which a hidden symmetry exists; set $\\tau = \\sqrt{1-4g^2}$ (the paper's notation; the exact definition of $\\tau$ and of the special bias must be taken from the source). For such $\\ell$ there is an operator $J_\\ell$ (the hidden symmetry operator, given by the recurrence (eq:recQ) of the paper and normalized up to a scalar) commuting with $H$ and satisfying an operator relation of the form $J_\\ell^2 = p_\\ell(H;g,\\Delta)$ (eq:J4), where $p_\\ell(x;g,\\Delta)$ is a polynomial in $x$ (of degree $2\\ell$ in the cases checked) whose coefficients depend on $g,\\Delta$.\n\nConjecture. For every $\\ell\\ge 0$ there is a constant $c=c(g,\\Delta)$ (depending on the normalization of $J_\\ell$) such that\n$$p_\\ell(x;g,\\Delta) = c\\,\\Big(\\tfrac{x}{2\\tau}+\\tfrac14-\\tfrac{\\ell}{2}\\Big)_\\ell\\Big(\\tfrac{x}{2\\tau}+\\tfrac34-\\tfrac{\\ell}{2}\\Big)_\\ell\\;\\det\\!\\big(2(8g^2-1)\\mathbf I_\\ell + \\Delta^2\\mathbf D_\\ell + \\mathbf V_\\ell\\big),$$\nwhere $(y)_\\ell$ is the rising Pochhammer symbol, $\\mathbf D_\\ell=\\mathrm{Diag}\\{4\\tau^2/(x^2-\\tau^2(\\ell+\\tfrac12-2i)^2)\\}_{1\\le i\\le\\ell}$ and $\\mathbf V_\\ell$ is the $\\ell\\times\\ell$ tridiagonal matrix whose diagonal, upper/lower off-diagonal entries (row index $i$) are, in the order given by the paper's macro $\\mathrm{tridiag}[\\,a\\ \\ b;\\ c\\,]$,\n$a_i = \\frac{1-4\\ell^2}{2(\\ell-2i-\\frac12)(\\ell-2i+\\frac32)}$, $b_i=\\frac{(-2i)(-2i-1)}{(\\ell-2i-\\frac12)(\\ell-2i+\\frac12)}$, $c_i=\\frac{2(\\ell-i)(2(\\ell-i)-1)}{(\\ell-2i-\\frac12)(\\ell-2i-\\frac32)}$.\nEquivalently (Conjecture conj:symDeg), $p_\\ell(x;g,\\Delta)=c\\,A^{(\\ell)}(x/\\tau)$ with $A^{(\\ell)}$ the inter-constraint polynomial of the model (degenerate eigenvalues). Ambiguities: the excerpt does not define $p_\\ell$, $J_\\ell$, $\\tau$, the special bias, nor fix which of the three tridiag arguments is the diagonal vs. super/sub-diagonal; these must be taken from the source. Verified by the authors for $\\ell\\le 6$.",
+   "source_tex": "\\label{conj:symDeg2}\n  For $\\ell\\geq 0$, the polynomial $p_\\ell(x;g,\\Delta)$ is, up to a factor depending only on the system parameters, given\n  by the determinant expression\n  \\[\n    (\\tfrac{x}{2\\tau} + \\tfrac{1}4 - \\tfrac{\\ell}{2})_\\ell (\\tfrac{x}{2\\tau} + \\tfrac{3}4 - \\tfrac{\\ell}{2})_\\ell\n    \\det \\left(2 \\bm{I}_\\ell (8g^2-1) + \\bm{D}_\\ell \\Delta^2 + \\bm{V}_\\ell \\right),\n  \\]\nwhere $\\bm{D}_\\ell  = \\Diag\\left\\{ \\frac{4 \\tau ^2}{x^2- \\tau ^2 (\\ell+\\frac{1}{2} -2 i)^2} \\right\\}_{1\\leq i \\leq \\ell}$ and\n\\[\n  \\bm{V}_\\ell =  \\Tridiag{\\frac{1-4 \\ell^2}{2 \\left(-2 i+\\ell -\\frac{1}{2}\\right)\\left(-2 i+\\ell +\\frac{3}{2}\\right)}}{\\frac{(-2 i )(-2 i-1)}{\\left(\\ell-2 i -\\frac{1}{2}\\right)\\left(\\ell-2 i +\\frac{1}{2}\\right)  }}{\\frac{ (2 (\\ell-i)) (2 (\\ell-i)-1 )}{\\left(\\ell -2 i-\\frac{1}{2}\\right) \\left(\\ell -2 i -\\frac{3}{2}\\right) }}{1\\le i\\le \\ell}.\n\\]",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Mathematical Physics"
+}

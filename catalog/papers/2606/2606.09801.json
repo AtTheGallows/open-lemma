@@ -1,0 +1,29 @@
+{
+ "arxiv": "2606.09801",
+ "version": "v1",
+ "title": "On the generalized Turán number of complete bipartite graphs",
+ "authors": [
+  "Oliver Janzer",
+  "Sean Longbrake",
+  "Liana Yepremyan"
+ ],
+ "date": "2026-06-08",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "For graphs $F$ and $H$, the generalized Turán number $\\mathrm{ex}(n,F,H)$ denotes the maximum number of copies of $F$ in an $H$-free graph on $n$ vertices. We prove that if $s\\in \\{2,3\\}$, $s< a\\leq b$ and $t$ is sufficiently large, then $\\mathrm{ex}(n,K_{a,b},K_{s,t})=Θ(n^s)$. The $s=2$, $a=b=3$ case of this result answers a question of Spiro. Proving another conjecture of Spiro, we show that for every graph $F$ with at least one edge, there exist infinitely many real numbers $r$ such that $\\mathrm{ex}(n,F,H)=Θ(n^r)$ holds for some graph $H$.",
+ "problems": [
+  {
+   "id": "2606.09801-01",
+   "label": null,
+   "attribution": null,
+   "statement": "All graphs are finite and simple. For graphs $F$ and $H$, $\\mathrm{ex}(n,F,H)$ denotes the maximum number of (unlabeled) subgraph copies of $F$ in an $n$-vertex graph containing no subgraph isomorphic to $H$. $K_{a,b}$ is the complete bipartite graph with part sizes $a$ and $b$.\n\nConjecture (Janzer–Longbrake–Yepremyan). For all positive integers $s<a\\le b$ there exists $t_0=t_0(s,a,b)$ such that for every $t\\ge t_0$,\n$$\\mathrm{ex}(n,K_{a,b},K_{s,t})=\\Theta_{s,t,a,b}(n^s)\\quad (n\\to\\infty),$$\ni.e. there are constants $c,C>0$ depending only on $s,t,a,b$ with $c\\,n^s\\le \\mathrm{ex}(n,K_{a,b},K_{s,t})\\le C\\,n^s$ for all sufficiently large $n$.\n\nContext: the paper proves this for $s\\in\\{2,3\\}$. (The case $s=1$ is trivial in spirit since $K_{1,t}$-free graphs have bounded degree.) The upper bound $O(n^s)$ is the expected easy direction (in a $K_{s,t}$-free graph each $s$-set has fewer than $t$ common neighbours); the substance is the matching lower bound via a construction, which for $s\\ge 4$ the authors' algebraic approach (points/hyperplanes in $\\mathbb{F}_q^{2s-1}$) does not directly give.",
+   "source_tex": "For any $s<a\\leq b$, there exists some $t_0$ such that for all $t\\geq t_0$, we have\n    $$\\ex(n,K_{a,b},K_{s,t})=\\Theta_{s,t,a,b}(n^s).$$",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Extremal Graph Theory"
+}

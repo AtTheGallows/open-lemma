@@ -1,0 +1,41 @@
+{
+ "arxiv": "2610.21017",
+ "version": "v1",
+ "title": "Crossing numbers of simplicial complexes",
+ "authors": [
+  "Alfredo Hubard",
+  "Cheikh Saliou Ndiaye",
+  "Oriol Solé-Pi"
+ ],
+ "date": "2026-10-14",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "This paper studies crossing numbers of $d$-dimensional simplicial complexes drawn in $\\mathbb R^{2d}$ or $\\mathbb S^{2d}$. We clarify and generalize a number of known results and conjectures from the graph case to higher dimensions: the crossing lemma (including the exceptional case of two-dimensional complexes drawn in dimension $4$), a generalized Harary-Hill conjecture (and evidence for it), existence of a midrange crossing constant (in a weak sense), and upper bound constructions based on stochastic geometry (related to Sylvester's problem) and the cyclic polytope. Some of our results are new even in the case of graphs: we give a simple proof of the Harary-Hill conjecture for antipodal drawings, and sharpen the threshold above which the rectilinear and spherical crossing numbers of the Erdős-Rényi random graph behave like those of the complete graph.",
+ "problems": [
+  {
+   "id": "2610.21017-01",
+   "label": "gubt",
+   "attribution": "Linhart-Eckhoff-Welzl",
+   "statement": "Let $m\\ge 1$ and $n\\ge m+1$. A finite vector configuration $V\\subset\\mathbb R^m$ with $|V|=n$ is in linear general position if every $m$ of its vectors are linearly independent. For $v\\in V$ let $H(v)=\\{x\\in\\mathbb S^{m-1}:\\langle x,v\\rangle\\le 0\\}$, and consider the arrangement $\\mathcal A(V)$ on $\\mathbb S^{m-1}$. Its faces are the maximal sets of points $x\\in\\mathbb S^{m-1}$ sharing the same sign vector $(\\operatorname{sign}\\langle x,v\\rangle)_{v\\in V}\\in\\{-,0,+\\}^V$, restricted to the realized nonempty sign vectors. For a face $\\sigma$ let $s(\\sigma)=\\#\\{v:\\langle x,v\\rangle=0\\}$; then $\\dim\\sigma=(m-1)-s$. Let $t(\\sigma)=\\#\\{v:\\langle x,v\\rangle<0\\}$ be its level. Let $f_{s,t}(V)$ be the number of faces of dimension $(m-1)-s$ and level $t$, and let $f_{s,\\le t}(V)=\\sum_{i=0}^t f_{s,i}(V)$. Define the cyclic configuration $V_{n,m}=\\{(i,i^2,\\dots,i^m):i=1,\\dots,n\\}\\subset\\mathbb R^m$. Up to positive rescaling, this is the same configuration as $\\{(1,i,\\dots,i^{m-1})\\}$, i.e. the vertex set of the cyclic polytope in affine dimension $m-1$. It is in linear general position.\n\nConjecture (Linhart; Eckhoff; Welzl): for every $V\\subset\\mathbb R^m$ in linear general position with $|V|=n$, every integer $t$ with $0\\le t\\le \\frac{n-m-1}{2}$ and every integer $s$ with $0\\le s\\le m-1$,\n$$f_{s,\\le t}(V)\\le f_{s,\\le t}(V_{n,m}).$$\n\nThe case $t=0$ is equivalent to McMullen's Upper Bound Theorem. The statement depends only on the (uniform, realizable) oriented matroid of $V$. A natural strengthening asks for it over all uniform oriented matroids of rank $m$. The source states only the realizable version.",
+   "source_tex": "\\label{gubt} Let $V\\subset \\mathbb R^m$ be a vector configuration in linear general position with $|V|=n$. For every integer $0\\leq t \\leq \\frac{n-m-1}{2}$ and every integer $s$ with $0\\leq s \\leq m-1$, we have\n\\[f_{s,\\leq t}(V)\\leq f_{s,\\leq t}(V_{n,m}).\\]",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2610.21017-02",
+   "label": "higher_hill",
+   "attribution": null,
+   "statement": "Let $\\Delta^{m-1}_{(d)}$ denote the $d$-skeleton of the $(m-1)$-dimensional simplex: the simplicial complex on $m$ vertices whose faces are all subsets of size at most $d+1$. A drawing of a $d$-dimensional complex $X$ in $\\mathbb S^{2d}$ is a continuous map $f\\colon X\\to\\mathbb S^{2d}$ in general position. The number of crossings $\\Cr(f)$ is the number of transversal intersection points between images of pairs of vertex-disjoint $d$-faces. The crossing number is $\\Cr(X)=\\min_f \\Cr(f)$. (Since $\\mathbb S^{2d}$ minus a point is $\\mathbb R^{2d}$, this is the same as the crossing number in $\\mathbb R^{2d}$.)\n$\\Cr^{\\mathbb Z_2}(\\Delta^{m-1}_{(d)})$ is the minimum of $\\Cr(f)$ over antipodal drawings. For $m=2n$, a drawing is antipodal when the vertex set is split into $n$ pairs, each pair of vertices is sent to antipodal points $\\pm v_i$, and the drawing commutes with the antipodal map $x\\mapsto -x$ on faces: the face spanned by the antipodes of the vertices of a face $\\sigma$ is drawn as $-f(\\sigma)$. The paper phrases this through antipodal random fillings and the join $(\\mathbb S^0)^{*n}$. The source text does not say exactly how $\\Cr^{\\mathbb Z_2}$ is defined for odd $m$. The construction given for $d=1$ suggests deleting one vertex from an antipodal drawing with $m+1$ vertices. That convention is ambiguous here.\nConjecture: for all positive integers $m,d$, $\\Cr^{\\mathbb Z_2}(\\Delta^{m-1}_{(d)})=\\Cr(\\Delta^{m-1}_{(d)})$, i.e., some (near-)antipodal drawing is optimal. For $d=1$ the paper proves $\\Cr^{\\mathbb Z_2}(K_m)=\\tfrac14\\lfloor m/2\\rfloor\\lfloor (m-1)/2\\rfloor\\lfloor (m-2)/2\\rfloor\\lfloor (m-3)/2\\rfloor$. In that case the conjecture is therefore equivalent to the Harary-Hill conjecture.",
+   "source_tex": "\\label{higher_hill} For any two positive integers $m$ and $d$,\n\\[\\Cr^{\\mathbb Z_2}(\\Delta_{(d)}^{m-1})=\\Cr(\\Delta_{(d)}^{m-1}).\\]",
+   "self_contained": false,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Matroids"
+}

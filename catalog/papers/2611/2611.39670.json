@@ -1,0 +1,42 @@
+{
+ "arxiv": "2611.39670",
+ "version": "v1",
+ "title": "A uniform additive bound for rainbow girth in Aharoni's conjecture",
+ "authors": [
+  "Yiming Hao",
+  "Hui Lei",
+  "Jianing Liu",
+  "Zhijun Xu"
+ ],
+ "date": "2026-11-29",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "The rainbow girth of an edge-colored graph is the minimum length of a cycle whose edges have pairwise distinct colors. Aharoni's generalization of the Caccetta--Häggkvist conjecture asserts that a simple $n$-vertex graph with $n$ color classes, each of size at least $r$, has rainbow girth at most $\\lceil n/r\\rceil$. Hompe and Huynh proved the upper bound $n/r+α_r$, where $α_r=O(r^5\\log^2 r)$. We answer their question about the dependence of the additive term on $r$ by proving that the rainbow girth is at most $n/r+5000$ for all $n$ and $r$.",
+ "problems": [
+  {
+   "id": "2611.39670-01",
+   "label": "conj:CH",
+   "attribution": "Caccetta and Häggkvist",
+   "statement": "Let $n, r$ be positive integers. A simple digraph is loopless and has at most one arc from $u$ to $v$ for each ordered pair of distinct vertices $u,v$; antiparallel arcs $u\\to v$ and $v\\to u$ are allowed, and together they form a directed 2-cycle. Conjecture (Caccetta–Häggkvist, 1978): if $D$ is a simple digraph on $n$ vertices in which every vertex has out-degree at least $r$, then $D$ contains a directed cycle of length at most $\\lceil n/r \\rceil$. (The paper only states this as background. Its main result concerns Aharoni's rainbow generalization: a simple graph on $n$ vertices whose edges are colored with $n$ color classes, each of size at least $r$, has a rainbow cycle of length at most $n/r+5000$. The CH conjecture itself remains open.)",
+   "source_tex": "\\label{conj:CH}\nLet $D$ be a simple $n$-vertex digraph with minimum out-degree at least $r$.\nThen $D$ contains a directed cycle of length at most $\\lceil n/r\\rceil$.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2611.39670-02",
+   "label": "conj:aharoni",
+   "attribution": "Aharoni",
+   "statement": "Let $n,r$ be positive integers. Let $G$ be a finite simple undirected graph (no loops, no parallel edges) on $n$ vertices, with an edge-coloring (an arbitrary assignment of colors to edges; adjacent edges may share a color) that uses exactly $n$ colors, i.e. $E(G)$ is partitioned into $n$ color classes $E_1,\\dots,E_n$, and suppose $|E_i|\\ge r$ for every $i$. A cycle in $G$ is rainbow if its edges have pairwise distinct colors; the rainbow girth $\\mathrm{rg}(G)$ is the length of a shortest rainbow cycle ($\\infty$ if none exists). Conjecture (Aharoni, 2017): $\\mathrm{rg}(G)\\le\\lceil n/r\\rceil$. (Cycles have length at least 3 since $G$ is simple. Taking each color class to be the out-arcs of a vertex recovers the Caccetta–Häggkvist conjecture. The bound is attained by the circulant digraph on $\\mathbb Z_n$ with arcs $i\\to i+1,\\dots,i+r$, colored by tails, for $n>2r$.)",
+   "source_tex": "\\label{conj:aharoni}\nIf an $n$-vertex simple graph has $n$ color classes, each of size at least $r\\ge1$, then\n$\\rg(G)\\le\\lceil n/r\\rceil$.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Directed Graphs"
+}

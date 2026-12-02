@@ -1,0 +1,52 @@
+{
+ "arxiv": "2606.03627",
+ "version": "v6",
+ "title": "On the finite field spherical restriction conjecture in four dimensions: the sharp endpoint and applications",
+ "authors": [
+  "Thang Pham",
+  "Boqing Xue"
+ ],
+ "date": "2026-06-02",
+ "category": "math.CA",
+ "area": "Analysis & Dynamics",
+ "abstract": "Let $p$ be an odd prime. We prove the sharp extension estimate $R_{S_j}^*(2\\to r)\\lesssim_r 1$ for every sphere of nonzero radius $S_j\\subseteq\\mathbb{F}_p^4$ and every $r\\geq3$, uniformly in $p$ and $j$. The proof combines arithmetic Hecke operator bounds with a refined fourth moment and an orthogonal decomposition. We also formulate a localized spherical restriction/extension conjecture that predicts the sharp dependence on the size of the physical support. This conjecture remains open and would yield distance estimates for almost every pin at the conjectured Erdős--Falconer exponent in four dimensions, with an arbitrarily small power loss in the size hypothesis. Unconditionally, our localized estimates imply that, for every $\\varepsilon>0$, sets of size at least $p^{7/3+\\varepsilon}$ determine $(1+o_\\varepsilon(1))p$ distances from almost every pin, together with asymmetric two-set versions.",
+ "problems": [
+  {
+   "id": "2606.03627-01",
+   "label": "conj_main",
+   "attribution": "Localized Spherical Restriction/Extension Conjecture",
+   "statement": "Let $p$ be an odd prime, $\\mathbb{F}=\\mathbb{F}_p$, $\\chi(t)=e^{2\\pi i t/p}$. For $j\\in\\mathbb{F}^\\times$ let $S_j=\\{x\\in\\mathbb{F}^4: x_1^2+x_2^2+x_3^2+x_4^2=j\\}$. Conventions (standard in finite-field restriction theory; the excerpt does not restate them, but they are consistent with the stated fact $\\Lambda_{\\mathbb{F}^4}\\equiv 0$): physical space $\\mathbb{F}^4$ carries counting measure, $\\|g\\|_{L^2(\\mathbb{F}^4)}^2=\\sum_x|g(x)|^2$, $\\widehat g(\\xi)=p^{-4}\\sum_x g(x)\\chi(-x\\cdot\\xi)$; a variety $V$ carries the normalized surface measure, $\\|f\\|_{L^2(V,d\\sigma)}^2=|V|^{-1}\\sum_{\\xi\\in V}|f(\\xi)|^2$, $\\|\\widehat g\\|_{L^2(V,d\\sigma)}^2=|V|^{-1}\\sum_{\\xi\\in V}|\\widehat g(\\xi)|^2$ ... (up to the paper's exact normalization of $\\widehat{\\ }$, which must be the one making $\\Lambda_{\\mathbb{F}^4}\\equiv0$), and $(f\\,d\\sigma)^\\vee(x)=|V|^{-1}\\sum_{\\xi\\in V}f(\\xi)\\chi(x\\cdot\\xi)$.\n\nFor $0\\le\\vartheta\\le4$, let $\\Lambda_V(\\vartheta)$ be the least $\\lambda\\ge0$ such that for every $E\\subseteq\\mathbb{F}^4$ with $1\\le|E|\\le p^{\\vartheta}$ and every $f:V\\to\\mathbb{C}$,\n$$\\|(f\\,d\\sigma)^\\vee\\|_{L^2(E)}\\le p^{\\lambda}\\|f\\|_{L^2(V,d\\sigma)}$$\n(equivalently, by duality, $\\|\\widehat g\\|_{L^2(V,d\\sigma)}\\le p^\\lambda\\|g\\|_{L^2}$ for all $g$ supported on $E$).\n\nConjecture: as $p\\to\\infty$ over odd primes,\n$$\\sup_{j\\in\\mathbb{F}_p^\\times}\\Lambda_{S_j}(\\vartheta)\\to\\Lambda_\\flat(\\vartheta)\\quad\\text{uniformly in }\\vartheta\\in[0,4],$$\nwhere $\\Lambda_\\flat(\\vartheta)=0$ for $0\\le\\vartheta<2$, $=(\\vartheta-2)/2$ for $2\\le\\vartheta\\le3$, $=1/2$ for $3<\\vartheta\\le4$.\n\nKnown (in the paper): the lower bound $\\sup_j\\Lambda_{S_j}\\ge\\Lambda_\\flat$ holds always; the conjecture is equivalent to $\\sup_j\\Lambda_{S_j}(2)\\to0$, i.e. for all $|E|\\le p^2$ the restriction to $E$ costs only $p^{o(1)}$; unconditionally $\\sup_j\\Lambda_{S_j}(\\vartheta)\\le\\Lambda_\\sharp(\\vartheta)+\\varepsilon$ with $\\Lambda_\\sharp(2)=1/4$. Note: the exact Fourier normalization is not given in the excerpt; it is fixed by the requirement $\\Lambda_{\\mathbb{F}^4}\\equiv0$ (Plancherel).",
+   "source_tex": "\\label{conj_main}\nAs $p\\rightarrow \\infty$ through the odd primes,\n\\[\n\\sup_{j\\in \\F^\\times}\\Lambda_{S_j}(\\vartheta)\\rightarrow \\Lambda_\\flat(\\vartheta)\n\\]\nuniformly for $0\\leq \\vartheta\\leq 4$, where\n\\[\n\\Lambda_\\flat(\\vartheta):=\n\\begin{cases}\n0,&0\\le\\vartheta<2,\\\\[1mm]\n\\dfrac{\\vartheta-2}{2},&2\\leq \\vartheta\\leq 3,\\\\[2mm]\n\\dfrac{1}{2},&3<\\vartheta\\le4.\n\\end{cases}\n\\]",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2606.03627-02",
+   "label": "conj_pin_distance",
+   "attribution": null,
+   "statement": "Let $p$ be an odd prime and $\\mathbb{F}=\\mathbb{F}_p$ (the source writes $\\mathbb{F}$; from context and the abstract it is the prime field $\\mathbb{F}_p$, $p$ odd). For $z=(z_1,\\dots,z_4)\\in\\mathbb{F}^4$ let $Q_4(z)=z_1^2+z_2^2+z_3^2+z_4^2$. For $E,F\\subseteq\\mathbb{F}^4$ define the distance set $\\Delta(E,F)=\\{Q_4(x-y): x\\in E,\\ y\\in F\\}\\subseteq\\mathbb{F}$.\n\nConjecture. For every $\\varepsilon>0$ the following holds. For all $E,F\\subseteq\\mathbb{F}_p^4$ with $|F|\\le|E|$ and $|E|\\,|F|\\ge p^{4+\\varepsilon}$,\n$$|\\Delta(E,F)|=(1+o_\\varepsilon(1))\\,p,$$\nwhere $o_\\varepsilon(1)$ is a quantity, which may depend on $\\varepsilon$ and $p$, that tends to $0$ as $p\\to\\infty$ for each fixed $\\varepsilon$, uniformly over all pairs $(E,F)$ satisfying the hypotheses. Equivalently: for every $\\varepsilon,\\delta>0$ there is $p_0(\\varepsilon,\\delta)$ such that for every prime $p\\ge p_0$ and all such $E,F$, $|\\Delta(E,F)|\\ge(1-\\delta)p$. (Note that $|\\Delta(E,F)|\\le p$ trivially. The condition $|F|\\le|E|$ involves no loss of generality because $\\Delta(E,F)=\\Delta(F,E)$.)\n\nWith $E=F$ this contains the 4-dimensional Erdős–Falconer conjecture over prime fields, in the strong \"almost all distances\" form: $|E|\\ge p^{2+\\varepsilon}$ implies $|\\Delta(E)|=(1+o_\\varepsilon(1))p$. The power loss $p^{\\varepsilon}$ cannot be replaced by a constant factor (Ford's multiplication-table construction).",
+   "source_tex": "\\label{conj_pin_distance}\nLet $\\varepsilon>0$. For any subsets \\(E,F\\subseteq\\F^4\\) with\\footnote{ Since $\\Delta(E,F)=\\Delta(F,E)$, the ordering $|F|\\leq|E|$ entails no loss of generality in this unpinned statement.} $|F|\\le |E|$ and $|E||F|\\geq p^{4+\\varepsilon}$, we have\n\\[\n|\\Delta(E, F)|=(1+o_\\varepsilon(1))p.\n\\]",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2606.03627-03",
+   "label": "conj:higher-even-dimensional-localized",
+   "attribution": null,
+   "statement": "Let $d=2m\\ge 2$ be a fixed even integer, $p$ an odd prime, $\\mathbb F=\\mathbb F_p$, and $Q_d(\\xi)=\\xi_1^2+\\dots+\\xi_d^2$. For $j\\in\\mathbb F^\\times$ let $S_j^{(d)}=\\{\\xi\\in\\mathbb F^d: Q_d(\\xi)=j\\}$, with normalized surface measure $d\\sigma_j^{(d)}$, so that $\\|h\\|_{L^2(S_j,d\\sigma_j)}^2=|S_j|^{-1}\\sum_{\\xi\\in S_j}|h(\\xi)|^2$. For $g:\\mathbb F^d\\to\\mathbb C$ use counting measure, $\\|g\\|_{L^2(\\mathbb F^d)}^2=\\sum_x|g(x)|^2$, and $\\widehat g(\\xi)=\\sum_{x\\in\\mathbb F^d}g(x)\\chi(-x\\cdot\\xi)$, where $\\chi$ is a nontrivial additive character. (The paper uses these as its standard conventions but does not restate them in the conjecture. They are consistent with the predicted values: $\\vartheta=0$ gives exponent $0$, and $\\vartheta=d$ gives $1/2$ by Plancherel, since $|S_j|\\asymp p^{d-1}$.)\nFor $0\\le\\vartheta\\le d$, let $\\Lambda_{S_j^{(d)}}(\\vartheta)=\\Lambda_{S_j^{(d)}}(\\vartheta;p)$ be the infimum of all $\\lambda\\ge0$ such that, for every $E\\subseteq\\mathbb F^d$ with $|E|\\le p^{\\vartheta}$ and every $g$ supported on $E$, we have $\\|\\widehat g\\|_{L^2(S_j^{(d)},d\\sigma_j^{(d)})}\\le p^{\\lambda}\\|g\\|_{L^2(\\mathbb F^d)}$.\nDefine $\\Lambda_\\flat^{(d)}(\\vartheta)=0$ for $0\\le\\vartheta\\le m$, $(\\vartheta-m)/2$ for $m\\le\\vartheta\\le m+1$, and $1/2$ for $m+1\\le\\vartheta\\le 2m$.\nConjecture: for every fixed even $d=2m\\ge2$,\n$$\\sup_{j\\in\\mathbb F_p^\\times}\\Lambda_{S_j^{(d)}}(\\vartheta;p)\\to\\Lambda_\\flat^{(d)}(\\vartheta)\\quad(p\\to\\infty),$$\nuniformly in $\\vartheta\\in[0,2m]$. Equivalently, for every $\\varepsilon>0$ and all sufficiently large $p$, every sphere of nonzero radius and every $g$ supported on a set of size at most $p^\\vartheta$ satisfy $\\|\\widehat g\\|_{L^2(d\\sigma_j)}\\le p^{\\Lambda_\\flat(\\vartheta)+\\varepsilon}\\|g\\|_2$. The paper states that the matching lower bounds are known from its examples, so the real content is this upper bound.",
+   "source_tex": "\\label{conj:higher-even-dimensional-localized}\nFor every fixed even integer \\(d=2m\\geq 2\\), we have\n\\[\n\\sup_{j\\in \\F^\\times}\\Lambda_{S_j^{(d)}}(\\vartheta)\\rightarrow \\Lambda_\\flat^{(d)}(\\vartheta),\\qquad p\\rightarrow \\infty,\n\\]\nuniformly for all $0\\leq \\vartheta\\leq 2m$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Classical Analysis"
+}

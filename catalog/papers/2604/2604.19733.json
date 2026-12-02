@@ -1,0 +1,27 @@
+{
+ "arxiv": "2604.19733",
+ "version": "v1",
+ "title": "Greedy Routing in a Sequentially Grown One-Dimensional Random Graph",
+ "authors": [
+  "Alexander Ponomarenko"
+ ],
+ "date": "2026-04-21",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "We analyze greedy routing in a random graph G_n constructed on the vertex set V = {1, 2, ..., n} embedded in Z. Vertices are inserted according to a uniform random permutation pi, and each newly inserted vertex connects to its nearest already-inserted neighbors on the left and right (if they exist). This work addresses a conjecture originating from empirical studies (Ponomarenko et al., 2011; Malkov et al., 2012), which observed through simulations that greedy search in sequentially grown graphs exhibits logarithmic routing complexity across various dimensions. While the original claim was based on experiments and geometric intuition, a rigorous mathematical foundation remained open. Here, we formalize and resolve this conjecture for the one-dimensional case. For a greedy walk GW starting at vertex 1 targeting vertex n -- which at each step moves to the neighbor closest to n -- we prove that the number of steps S_n required to reach n satisfies S_n = Theta(log n) with high probability. Precisely, S_n = L_n + R_n - 2, where L_n and R_n are the numbers of left-to-right and right-to-left minima in the insertion-time permutation. Consequently, E[S_n] = 2H_n - 2 ~ 2 log n and P(S_n >= (2+c) log n) <= n^(-h(c/2) + o(1)) for any constant c > 0, with an analogous lower tail bound for 0 < c < 2, where h(u) = (1+u) ln(1+u) - u is the Bennett rate function. Furthermore, we establish that this logarithmic scaling is robust: for arbitrary or uniformly random start-target pairs, the expected routing complexity remains E[S_{s,t}] = 2 log n + O(1), closely mirroring decentralized routing scenarios in real-world networks where endpoints are chosen dynamically rather than fixed a priori.",
+ "problems": [
+  {
+   "id": "2604.19733-01",
+   "label": "conj:continuous-knn",
+   "attribution": null,
+   "statement": "Let $x_1,\\dots,x_n$ be i.i.d. uniform points on the circle $\\mathbb{S}^1=\\mathbb{R}/\\mathbb{Z}$ with geodesic distance $d(x,y)=\\min(|x-y|,1-|x-y|)$. (The source also allows \"$[0,1]$ with periodic boundary conditions\", which is the same space.) The points are inserted in the order $x_1,x_2,\\dots,x_n$; since the points are i.i.d., this order is a uniform random order. When $x_i$ is inserted, it gets an undirected edge to each of its $K$ nearest points (in $d$) among $\\{x_1,\\dots,x_{i-1}\\}$, or to all of them if $i-1<K$. Ties have probability zero. Call the resulting simple undirected graph $G_{n,K}$.\n\nGreedy walk from $s$ to $t$: start at $v_0=s$. If $v_j=t$, stop with success. Otherwise let $v_{j+1}$ be the neighbor of $v_j$ minimizing $d(\\cdot,t)$. If $d(v_{j+1},t)\\ge d(v_j,t)$, the walk is stuck at a local minimum and fails. The source does not give this definition explicitly; we take it from the 1D model in the paper.\n\nConjecture: for every $\\varepsilon>0$ there are constants $K_0(\\varepsilon)$ and $C(\\varepsilon)$ such that for every $K\\ge K_0$ and all sufficiently large $n$ (the threshold may depend on $K$ and $\\varepsilon$), if $s,t$ are chosen uniformly at random among the $n$ points, then with probability at least $1-\\varepsilon$ (over the points, the order and $s,t$): (i) the greedy walk from $s$ reaches $t$, and (ii) it does so in at most $C(\\varepsilon)\\log n$ steps.\n\nAmbiguities:\n- Whether $s=t$ is allowed. This is irrelevant asymptotically.\n- Whether $C$ may depend on $K$. As written it depends only on $\\varepsilon$.\n- The exact definition of the greedy walk and its stopping rule, which is assumed above.",
+   "source_tex": "\\label{conj:continuous-knn}\nLet $n$ points be drawn i.i.d. uniformly from the unit circle $\\mathbb{S}^1$ (or the interval $[0,1]$ with periodic boundary conditions). Construct a graph by sequentially inserting the points and connecting each new point to its $K$ nearest already-inserted neighbors. For every $\\varepsilon > 0$, there exists a constant $K_0 = K_0(\\varepsilon)$ such that for all $K \\geq K_0$ and sufficiently large $n$, if $s$ and $t$ are chosen uniformly at random from the $n$ points, then with probability at least $1 - \\varepsilon$:\n\\begin{enumerate}[label=(\\roman*)]\n\\item the greedy walk from $s$ successfully reaches $t$, and\n\\item the walk completes in at most $C(\\varepsilon) \\log n$ steps, where $C(\\varepsilon)$ is a constant depending only on $\\varepsilon$.\n\\end{enumerate}",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Random & Probabilistic"
+}

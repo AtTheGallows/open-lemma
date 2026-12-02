@@ -1,0 +1,77 @@
+{
+ "arxiv": "2609.14295",
+ "version": "v2",
+ "title": "The Jensen--Pólya program and inequalities for arithmetic sequences",
+ "authors": [
+  "Koustav Banerjee",
+  "Kathrin Bringmann",
+  "Larry Rolen"
+ ],
+ "date": "2026-09-13",
+ "category": "math.NT",
+ "area": "Number Theory",
+ "abstract": "We develop an analytic framework to study hyperbolicity of Jensen polynomials and related inequalities for arithmetic sequences with general asymptotic growth. Our results provide partial converses to the Hermite--Jensen phenomenon of Griffin, Ono, Zagier, and the third author. As applications we prove several conjectures concerning log-concavity, higher-order Turan inequalities, Laguerre inequalities, infinite log-concavity, and Toeplitz determinants for partition-type functions.",
+ "problems": [
+  {
+   "id": "2609.14295-06",
+   "label": "brokenLagconj1",
+   "attribution": null,
+   "statement": "For $k\\in\\{1,2\\}$ let $b_k(n)$ be the sequence defined by eq. (genfunc2) of the paper. That equation is not included in the excerpt. Based on Yang's paper and on the exponential growth rate in Theorem brokenLagthm1, it is most likely the number $\\Delta_k(n)$ of broken $k$-diamond partitions:\n$$\\sum_{n\\ge0} b_k(n)q^n=\\prod_{n\\ge1}\\frac{1+q^n}{(1-q^n)^3\\,(1+q^{(2k+1)n})}=\\frac{(q^2;q^2)_\\infty (q^{2k+1};q^{2k+1})_\\infty}{(q;q)_\\infty^4\\,(q^{4k+2};q^{4k+2})_\\infty}.$$\nThis product has $\\log$-singularity $\\frac{\\pi^2(5k+2)}{6(2k+1)t}$ at $q=e^{-t}$, which matches the growth $e^{2\\pi\\sqrt{2(5k+2)n/(3(2k+1))}}$. For $r\\in\\mathbb N$, define the Laguerre expression of order $r$ as\n$$L_r(a)(n)=\\tfrac12\\sum_{m=0}^{2r}(-1)^{m+r}\\binom{2r}{m}a(n+m)a(n+2r-m).$$\nConjecture (Yang, Conjecture 6.2): for each $k\\in\\{1,2\\}$ and each $1\\le r\\le 14$ there is an explicit threshold $N_{b_k}(r)$ such that $L_r(b_k)(n)\\ge 0$ for all $n\\ge N_{b_k}(r)$. The excerpt does not give the numerical values of $N_{b_k}(r)$; they are listed only in Yang's paper. The paper proves the asymptotic $L_r(b_k)(n)\\sim C_{k,r}\\,e^{2\\pi\\sqrt{\\frac{2(5k+2)}{3(2k+1)}n}}\\,n^{-\\frac{3r+5}{2}}>0$, which gives the inequality only for $n$ sufficiently large, with no effective bound.",
+   "source_tex": "\\label{brokenLagconj1}\n{\\it For $k\\in\\{1,2\\}$ and $1\\le r\\le 14$, $\\{b_k(n)\\}_{n\\ge N_{b_k}(r)}$ satisfies}\\footnote{The values of $N_{b_k}(r)$  for $k\\in\\{1,2\\}$, $1\\le r\\le 14$ were stated in \\cite[Conjecture 6.2]{Yang1}.} \\eqref{Lagineq}.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2609.14295-07",
+   "label": "Yangconj",
+   "attribution": null,
+   "statement": "Let $p(n)$ be the number of integer partitions of $n$ and $\\overline{p}(n)$ the number of overpartitions of $n$ (with $p(n)=\\overline{p}(n)=0$ for $n<0$). For a sequence $a$, define the backward difference $\\Delta^{[1]}(a)(n)=a(n)-a(n-1)$ and $\\Delta^{[r]}(a)(n)=\\Delta^{[1]}(\\Delta^{[r-1]}(a))(n)$ for $r\\ge2$. A sequence $\\{a(n)\\}_{n\\ge N}$ satisfies the higher-order Turán inequality if, for all $n\\ge N+1$,\n$$4\\bigl(a(n)^2-a(n-1)a(n+1)\\bigr)\\bigl(a(n+1)^2-a(n)a(n+2)\\bigr) > \\bigl(a(n)a(n+1)-a(n-1)a(n+2)\\bigr)^2 .$$\n(The paper's \\eqref{HigherOrderTuranDef} is not reproduced in the source excerpt; this is the standard form, and whether the inequality is strict and from which index $n$ the window starts should be checked against the source.)\nConjecture (Yang, Conj. 5.2(1)): for each $1\\le r\\le 5$ there are explicit thresholds $T_p(r)$ and $T_{\\overline{p}}(r)$, listed in Yang's Table 5 and NOT given in this excerpt, such that $\\{\\Delta^{[r]}(p)(n)\\}_{n\\ge T_p(r)}$ and $\\{\\Delta^{[r]}(\\overline{p})(n)\\}_{n\\ge T_{\\overline{p}}(r)}$ satisfy the higher-order Turán inequality. The present paper proves only that it holds for all sufficiently large $n$ (no effective bound).",
+   "source_tex": "\\label{Yangconj}\n{\\it For $1\\le r\\le 5$, $\\{\\Delta^{[r]}(p)(n)\\}_{n\\ge T_p(r)}$ and $\\{\\Delta^{[r]}(\\overline{p})(n)\\}_{n\\ge T_{\\overline{p}}(r)}$ satisfy}\\footnote{The values of $T_p(r)$ and  $T_{\\overline{p}}(r)$ were given in \\cite[Table 5]{Yang}.} \\eqref{HigherOrderTuranDef}.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2609.14295-08",
+   "label": "Yangconj1",
+   "attribution": null,
+   "statement": "Let $p(n)$ be the number of integer partitions of $n$ and $\\overline{p}(n)$ the number of overpartitions of $n$ (with $p(n)=\\overline{p}(n)=0$ for $n<0$, presumably). For a sequence $a$ define $\\Delta^{[1]}(a)(n)=a(n)-a(n-1)$ and $\\Delta^{[r]}(a)=\\Delta^{[1]}(\\Delta^{[r-1]}(a))$ for $r\\ge 2$. The Laguerre inequality of order $m$ for a sequence $a$ at $n$ is (in the standard discrete form of Wang–Yang / Wagner; the source refers to an equation \\eqref{Lagineq} that is not reproduced here, so the exact normalization is assumed)\n$$L_m(a)(n):=\\frac12\\sum_{k=0}^{2m}(-1)^{k+m}\\binom{2m}{k}\\,a(n+k)\\,a(n+2m-k)\\ \\ge 0 .$$\nConjecture (Yang, Conjecture 5.1(1)): for every $1\\le m\\le 11$ and $1\\le r\\le 5$, the sequence $b(n)=\\Delta^{[r]}(p)(n)$ satisfies $L_m(b)(n)\\ge 0$ for all $n\\ge L_p(r,m)$, and $\\overline b(n)=\\Delta^{[r]}(\\overline p)(n)$ satisfies $L_m(\\overline b)(n)\\ge 0$ for all $n\\ge L_{\\overline p}(r,m)$, where the explicit thresholds $L_p(r,m)$, $L_{\\overline p}(r,m)$ are those listed in Tables 1 and 2 of Yang's paper (not reproduced in the source text; they are presumably the minimal thresholds found numerically). Ambiguities: the exact form of \\eqref{Lagineq} (indexing, possible shift $n-m$ vs. $n$) and the threshold values are not given in the excerpt.",
+   "source_tex": "\\label{Yangconj1}\n{\\it For $1\\le m\\le 11$ and $1\\le r\\le 5$, $\\{\\Delta^{[r]}(p)(n)\\}_{n\\ge L_p(r,m)}$ and}\\ \\ $\\{\\Delta^{[r]}(\\overline{p})(n)\\}_{n\\ge L_{\\overline{p}}(r,m)}$ {\\it satisfy}\\footnote{The values for $(L_{p}(r,m))_{\\substack{1\\le m\\le 11\\\\1\\le r\\le 5}}$ and $(L_{\\overline{p}}(r,m))_{\\substack{1\\le m\\le 11\\\\1\\le r\\le 5}}$ were stated in \\cite[Table 1 and 2]{Yang}.} \\eqref{Lagineq}.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2609.14295-11",
+   "label": "Detconj3",
+   "attribution": null,
+   "statement": "For a sequence $\\{a(n)\\}_{n\\ge0}$ and $r\\in\\mathbb N$, define the shifted Toeplitz determinant $T^{[r]}_a(n):=\\det\\big(a(n-k+\\ell)\\big)_{1\\le k,\\ell\\le r}$. Let $b_1(n), b_2(n)$ be the partition-type sequences from Yang [Conjecture 6.3, ref. Yang1]. (AMBIGUITY: the excerpt does not define $b_k$; the paper's asymptotic shows $\\log b_k(n)\\sim \\pi\\sqrt{\\tfrac{2(5k+2)}{3(2k+1)}n}$, but the exact generating function must be taken from Yang's paper.) Conjecture (Yang): for $k\\in\\{1,2\\}$ and $1\\le r\\le 14$, $T^{[r]}_{b_k}(n)>0$ for all $n\\ge N_{b_k}(r)$, where the explicit thresholds $N_{b_k}(r)$ are tabulated in Yang [Conjecture 6.3] (not reproduced in the source excerpt). The present paper proves an asymptotic formula $T^{[r]}_{b_k}(n)\\sim C_{k,r}\\,e^{\\pi r\\sqrt{2(5k+2)n/(3(2k+1))}}\\,n^{-3r^2/4-r/2}$ with $C_{k,r}>0$, hence positivity for $n\\gg1$, but not with the explicit thresholds.",
+   "source_tex": "\\cite[Conjecture 6.3]{Yang1}\\label{Detconj3}\n{\\it For $k\\!\\in\\!\\{1,2\\}$ and $1\\!\\le\\!r\\!\\le\\!14$, $\\operatorname{T}^{[r]}_{b_k}(n)>0$ for}\\hspace{0.05 cm}\\footnote{The values of $(N_{b_k}(r))_{\\substack{1\\le k\\le 2\\\\1\\le r\\le 14}}$ were given in \\cite[Conjecture 6.3]{Yang1}.} $n\\ge N_{b_k}(r)$.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2609.14295-12",
+   "label": "Detconj4",
+   "attribution": null,
+   "statement": "Let $p(n)$ be the number of integer partitions of $n$ and $\\overline{p}(n)$ the number of overpartitions of $n$, with $p(n)=\\overline{p}(n)=0$ for $n<0$. For a sequence $a$, define the difference operator $\\Delta$ by $\\Delta^{[0]}(a)=a$ and $\\Delta^{[k]}(a)=\\Delta(\\Delta^{[k-1]}(a))$, with $\\Delta(a)(n)=a(n)-a(n-1)$. AMBIGUITY: the source excerpt does not define $\\Delta$. The backward difference above is the standard convention in Yang's papers, but the forward difference $a(n+1)-a(n)$ would only shift indices. For $r\\ge 1$, define the Toeplitz determinant with shifted entries\n$$\\operatorname{T}^{[r]}_a(n)=\\det\\big(a(n-i+j)\\big)_{1\\le i,j\\le r}.$$\nConjecture (Yang, Conj. 5.1(2)): for $1\\le r\\le 11$ and $1\\le k\\le 5$, excluding the cases where $k\\ge 3$ and $r$ is odd,\n$$\\operatorname{T}^{[r]}_{\\Delta^{[k]}(p)}(n)>0\\ \\text{ for all } n\\ge D_p(k,r),\\qquad \\operatorname{T}^{[r]}_{\\Delta^{[k]}(\\overline{p})}(n)>0\\ \\text{ for all } n\\ge D_{\\overline{p}}(k,r).$$\nThe explicit thresholds $D_p(k,r)$ and $D_{\\overline{p}}(k,r)$ come from Tables 3 and 4 of Yang's paper and are NOT given in this text. Without them the statement is fixed only up to these constants. The weaker statement, positivity for all sufficiently large $n$, follows from the asymptotic formulas proved in the present paper (the leading constants are positive for every $r$ and $k$). What remains open is positivity from the explicit thresholds onward.",
+   "source_tex": "\\cite[Conjecture 5.1 (2)]{Yang}\\label{Detconj4}\n{\\it For $1\\le r\\le 11$ and $1\\le k\\le 5$, $\\operatorname{T}^{[r]}_{\\Delta^{[k]}(p)}(n), \\operatorname{T}^{[r]}_{\\Delta^{[k]}(\\overline{p})}(n)>0$ for}\\footnote{The values of $(D_p(k,r))_{\\substack{1\\le r\\le 11\\\\1\\le k\\le 5}}$ and $(D_{\\overline{p}}(k,r))_{\\substack{1\\le r\\le 11\\\\1\\le k\\le 5}}$ were given in \\cite[Table 3 and Table 4]{Yang}.} {\\it $n\\ge D_p(k,r)$ and $n\\ge D_{\\overline{p}}(k,r)$, respectively, except if both $k\\ge 3$ and $r$ are odd}.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Partitions & q-Series"
+}

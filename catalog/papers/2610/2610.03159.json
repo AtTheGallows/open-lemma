@@ -1,0 +1,28 @@
+{
+ "arxiv": "2610.03159",
+ "version": "v1",
+ "title": "The Genus of Bipartite Kneser Graphs",
+ "authors": [
+  "Austin Ulrigg",
+  "Alexander Metzger"
+ ],
+ "date": "2026-10-02",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "We determine the orientable genus of an infinite family of bipartite Kneser graphs. The graph $H(h,2)$ has two copies of the two-element subsets of $[h]$, with opposite-class vertices adjacent when the corresponding subsets are disjoint. For every prime $h>3$ with $h\\equiv3\\pmod8$, we prove $$ γ(H(h,2))=1-\\frac{h(h-1)}{2} +\\frac{h(h-1)(h-2)(h-3)}{16}. $$ Euler's formula gives this lower bound, with equality for a quadrangulation. We construct a vertex-transitive orientable quadrangulation using an odd-order affine group that acts simply transitively on the two-element subsets. This gives an infinite family satisfying Pisanski's conjecture on quadrilateral embeddings of regular bipartite graphs.",
+ "problems": [
+  {
+   "id": "2610.03159-01",
+   "label": "conj:eulerbound",
+   "attribution": null,
+   "statement": "For $n\\ge 3$ let $H(n,2)$ be the bipartite Kneser graph: its vertex set consists of two disjoint copies $A=\\{a_S\\}$ and $B=\\{b_S\\}$ of the family $\\binom{[n]}{2}$ of 2-element subsets of $[n]=\\{1,\\dots,n\\}$, and $a_S$ is adjacent to $b_T$ iff $S\\cap T=\\emptyset$. There are no edges inside $A$ or inside $B$. So $H(n,2)$ is a simple, connected (for $n\\ge 5$), $\\binom{n-2}{2}$-regular bipartite graph with $2\\binom n2$ vertices and $\\binom n2\\binom{n-2}{2}$ edges. Let $\\gamma(G)$ be the orientable genus, i.e. the minimum $g$ such that $G$ embeds in the closed orientable surface of genus $g$ (equivalently, cellular embeddings in the sense of rotation systems). Since $G$ is bipartite, every face has length $\\ge 4$, and Euler's formula gives $\\gamma(H(n,2))\\ge 1+\\frac14\\binom n2\\left(\\binom{n-2}{2}-4\\right)$.\n\nConjecture: for every $n\\ge 7$,\n$$\\gamma(H(n,2))=\\left\\lceil 1+\\frac14\\binom n2\\left(\\binom{n-2}{2}-4\\right)\\right\\rceil .$$\nEquivalently: for $n\\equiv 0,1,2,3 \\pmod 8$, $H(n,2)$ has an orientable quadrangular embedding. For $n\\equiv 4,5,6,7\\pmod 8$, it has an orientable embedding whose faces are all quadrilaterals except either two hexagons or one octagon.\n\nKnown: the paper proves the case of primes $n>3$ with $n\\equiv 3\\pmod 8$. It also reports computer verification (PAGE) for $7\\le n\\le 20$. The conjecture fails for $n=6$, where the bound is 9 but $\\gamma\\ge 10$.",
+   "source_tex": "\\label{conj:eulerbound}\nFor every $n\\geq 7$,\n$$\n\\gamma(H(n,2))=\\left\\lceil 1+\\frac14\\binom n2\\left(\\binom{n-2}{2}-4\\right)\\right\\rceil .\n$$",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Polytopes & Discrete Geometry"
+}

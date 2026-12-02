@@ -1,0 +1,28 @@
+{
+ "arxiv": "2609.14809",
+ "version": "v1",
+ "title": "On Correspondences between the Alexander Polynomials of Special Alternating Links and MOY Graphs",
+ "authors": [
+  "Leonardo Rodrigues de Medeiros",
+  "Arker Oke Soe"
+ ],
+ "date": "2026-09-13",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "Fox's conjecture famously asserts that the absolute values of the coefficients of the Alexander polynomial of alternating links are trapezoidal. In the setting of MOY graphs, where a different notion of Alexander polynomial appears, the equivalent result to Fox's conjecture is known to hold. In this paper, we relate the two polynomials in the case of special alternating links. More precisely, we show that their degrees, first, and last coefficient agree, and that the MOY polynomial coefficients always dominate the classical Alexander polynomial.",
+ "problems": [
+  {
+   "id": "2609.14809-01",
+   "label": null,
+   "attribution": null,
+   "statement": "Let $L$ be an alternating link and $P$ a (connected) alternating projection of $L$, viewed as a 4-valent plane graph. Two Laurent polynomials in $t$ are attached to $P$:\n\n(a) $\\Delta_{(P,o)}(t)$: the Alexander polynomial of $L$ computed from Crowell's model. Here $P$ is turned into a directed graph with orientation $o$ (Crowell's orientation of the edges of the alternating diagram), whose edges carry weights $\\kappa$ (powers of $t$, with sign conventions as in Crowell). Then $\\Delta_{(P,o)}(t)=\\sum_{T\\in\\mathcal{T}(o,r)} \\mathrm{wt}_\\kappa(T)$, a weighted count of the arborescences rooted at a fixed vertex $r$. This is the classical Alexander polynomial up to units $\\pm t^k$.\n\n(b) $\\Delta_{(P,O)}(t)$: the Alexander polynomial of the MOY graph associated with $P$ (in the sense of Ozsváth–Szabó / Bao–Wu). Here $P$ is given a different orientation $O$ with edge weights $\\mu$. The paper expresses it in the same way, as a weighted sum over arborescences $\\mathcal{T}(O,r)$.\n\nWrite $\\Delta_{(P,O)}(t)=\\sum_{i=m_1}^{d_1} a_i t^i$ and $\\Delta_{(P,o)}(t)=\\sum_{i=m_2}^{d_2} b_i t^i$, normalized as in the paper (both palindromic, with a common choice of the factor $\\pm t^k$). Conjecture: for every alternating link $L$ and every alternating projection $P$:\n1. $m_1=m_2$ and $d_1=d_2$;\n2. $b_i\\le a_i$ for all $m_1\\le i\\le d_1$ (in absolute value / with the sign normalization of the paper);\n3. $a_{m_1}=a_{d_1}=b_{m_2}=b_{d_2}$.\n\nThe paper proves this when $L$ is special alternating; there the weightings $\\mu$ and $\\kappa$ agree.\n\nAMBIGUITY: the excerpt does not define the orientations $o$ and $O$, the weightings $\\kappa$ and $\\mu$, or the normalization. It is not clear whether the inequality is meant for absolute values or for signed coefficients (for alternating links the coefficients alternate in sign), nor how the factor $\\pm t^k$ is fixed. All of these must be taken from the body of the article.",
+   "source_tex": "Let $L$ be an alternating link with alternating projection $P$, and let\n\\[\n    \\Delta_{(P,O)}(t) = \\sum_{i=m_1}^{d_1} a_i t^i\n    \\qquad \\text{and} \\qquad\n    \\Delta_{(P,o)}(t) = \\sum_{i=m_2}^{d_2} b_i t^i\n\\]\nwhere $\\crow(t)$ is the Alexander polynomial of a link coming from Crowell's model, and by $\\moy(t)$ is the associated MOY graph Alexander polynomial of the link. Then,\n\\begin{enumerate}\n    \\item $m_1 = m_2$ and $d_1 = d_2$,\n    \\item $b_i \\leq a_i$ for every $m_1 \\leq i \\leq d_1$,\n    \\item $a_{d_1} = a_{m_1} = b_{m_2} = b_{d_2}$.\n\\end{enumerate}",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Graph Theory"
+}

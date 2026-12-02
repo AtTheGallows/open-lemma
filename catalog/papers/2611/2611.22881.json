@@ -1,0 +1,39 @@
+{
+ "arxiv": "2611.22881",
+ "version": "v1",
+ "title": "Equivalence of Small and Large Quasi-kernels",
+ "authors": [
+  "Sam Spiro"
+ ],
+ "date": "2026-11-17",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "A quasi-kernel of a digraph $D$ is an independent set which can reach every vertex of $D$ by a directed path of length at most 2. The Small Quasi-kernel Conjecture states that every $n$-vertex source-free digraph $D$ contains a quasi-kernel $Q$ with $|Q|\\le n/2$, and the Large Quasi-kernel Conjecture states that every $n$-vertex digraph $D$ contains a quasi-kernel $Q$ with $|N^+[Q]|\\ge n/2$. Our main result shows for any $\\frac{1}{2}<β<1$ an equivalence between the following two statements: \\[\\textrm{Every }n\\textrm{-vertex source-free digraph contains a quasi-kernel with } |Q|\\le n-Ω(n^β).\\] \\[\\textrm{Every }n\\textrm{-vertex digraph contains a quasi-kernel with } |N^+[Q]|\\ge Ω(n^{2-\\frac{1}β}).\\] That is, any sublinear bound for one problem is equivalent to a corresponding sublinear bound for the other. This combined with previous work establishing an equivalence for linear bounds shows that the two problems are largely equivalent to each other. We additionally give a slight refinement to the recent breakthrough of Rutschmann for these problems which, together with the result above, gives the best known bounds of $n-Ω(n^{3/4})$ and $Ω(n^{2/3})$ for the Small and Large Quasi-kernel Conjectures, respectively. Our proofs are due to ChatGPT's Astra 6; the writing is all our own.",
+ "problems": [
+  {
+   "id": "2611.22881-01",
+   "label": "conj:smallquasi",
+   "attribution": "Small Quasi-kernel Conjecture",
+   "statement": "All digraphs are finite, with no loops and no parallel arcs in the same direction (2-cycles, i.e. arcs uv and vu, are allowed, as is standard; the source text does not state this explicitly). For vertices u,v let dist(u,v) be the length of a shortest directed path from u to v, and for a set S let dist(S,v)=min_{u in S} dist(u,v). A set S of vertices is independent if there is no arc between two vertices of S (in either direction). A quasi-kernel of a digraph D is an independent set Q such that dist(Q,x) <= 2 for every vertex x of D (every vertex is reachable from Q by a directed path of length at most 2; vertices of Q have distance 0). A digraph is source-free if every vertex has in-degree at least 1.\n\nSmall Quasi-kernel Conjecture (P. L. Erdős and Székely, 1976): Every n-vertex source-free digraph D contains a quasi-kernel Q with |Q| <= n/2.\n\nKnown: every digraph has a quasi-kernel (Chvátal–Lovász). The conjecture is open; the best known bound is |Q| <= n - Omega(n^{3/4}) (Spiro, building on Rutschmann).",
+   "source_tex": "\\label{conj:smallquasi}\n\tEvery $n$-vertex source-free digraph $D$ contains a quasi-kernel $Q$ with $|Q|\\le\\half n$.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2611.22881-02",
+   "label": null,
+   "attribution": "Large Quasi-kernel Conjecture",
+   "statement": "Let $D=(V,E)$ be a finite digraph (directed graph, no loops; each ordered pair is an arc at most once; 2-cycles $uv, vu$ allowed; not necessarily connected or source-free) with $n=|V|$ vertices. For $S\\subseteq V$ let $N^+(S)=\\{v\\in V\\setminus S:\\exists u\\in S,\\ uv\\in E\\}$ and $N^+[S]=S\\cup N^+(S)$. A set $Q\\subseteq V$ is a quasi-kernel if (1) $Q$ is independent (no arc between two vertices of $Q$ in either direction) and (2) for every $x\\in V$ there is a directed path from some vertex of $Q$ to $x$ of length at most 2 (length 0 allowed, i.e. $x\\in Q$). Large Quasi-kernel Conjecture: every $n$-vertex digraph $D$ contains a quasi-kernel $Q$ with $|N^+[Q]|\\ge \\tfrac12 n$. (Note: since $Q$ is a quasi-kernel, every vertex is within distance 2 of $Q$; $N^+[Q]$ counts only vertices at distance $\\le 1$ from $Q$. The paper's definitions as quoted are consistent with this reading.)",
+   "source_tex": "Every $n$-vertex digraph $D$ contains a quasi-kernel $Q$ with $|N^+[Q]|\\ge \\half n$.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Directed Graphs"
+}

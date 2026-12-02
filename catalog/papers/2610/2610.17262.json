@@ -1,0 +1,40 @@
+{
+ "arxiv": "2610.17262",
+ "version": "v1",
+ "title": "Likely and unlikely ramification of algebraic points on curves",
+ "authors": [
+  "Bianca Viray",
+  "Isabel Vogt"
+ ],
+ "date": "2026-10-12",
+ "category": "math.NT",
+ "area": "Number Theory",
+ "abstract": "This paper initiates the study of arithmetic properties of closed points of arbitrary degree on curves. We show that a pointless curve of rank $0$ can have only finitely many cyclic degree $\\ell$ points for all sufficiently large primes $\\ell$. More generally, we show that the residue fields of points on curves of genus at least $2$ and rank $0$ are often biased away from total ramification. The proof technique illuminates a natural intermediate conjecture between the Manin--Mumford conjecture and the Zilber--Pink conjecture for self-products of abelian varieties. This intermediate conjecture implies analogous results for other splitting profiles.",
+ "problems": [
+  {
+   "id": "2610.17262-01",
+   "label": "conj:GeneralizedMM",
+   "attribution": "Follows from the Zilber–Pink Conjecture; see Section for details",
+   "statement": "Work over $\\mathbb{C}$. Let $A$ be an abelian variety and $r\\ge 1$. For $\\mathbf{e}=(e_1,\\dots,e_r)\\in\\mathbb{Z}^r$, let $[\\mathbf{e}]\\colon A^r\\to A$ be the homomorphism $(x_1,\\dots,x_r)\\mapsto \\sum_i e_i x_i$, and set $A^r[\\mathbf{e}] := \\ker[\\mathbf{e}]$. This is an algebraic subgroup of $A^r$; e.g. for $r=1$ it is the torsion subgroup $A[e_1]$. (The paper defines $A^r[\\mathbf e]$ just before the excerpt; this is the definition implied by the phrase \"the kernel of the morphism $[\\mathbf e]\\colon A^r\\to A$\".) For an integral closed subvariety $Z\\subset A^r$, let $\\langle Z\\rangle$ be the smallest algebraic subgroup of $A^r$ containing $Z$, and define\n$$\\mathcal{E}_Z := \\{\\mathbf{e}\\in\\mathbb{Z}^r : \\dim(\\langle Z\\rangle\\cap A^r[\\mathbf{e}]) \\ge \\dim\\langle Z\\rangle - \\dim Z\\} = \\{\\mathbf{e}\\in\\mathbb{Z}^r : \\dim Z \\ge \\dim [\\mathbf{e}]\\langle Z\\rangle\\}.$$\n**Conjecture.** For every abelian variety $A$, every $r\\ge1$ and every integral subvariety $Z\\subset A^r$, the set\n$$Z\\cap \\bigcup_{\\mathbf{e}\\in\\mathbb{Z}^r\\setminus\\mathcal{E}_Z} A^r[\\mathbf{e}]$$\nis not Zariski dense in $Z$.\nFor $r=1$ this reduces to the Manin–Mumford conjecture (Raynaud's theorem). The authors say it follows from the Zilber–Pink conjecture for $A^r$.",
+   "source_tex": "\\label{conj:GeneralizedMM}\n    Let \\(A\\) be an abelian variety and let \\(Z \\subset A^r\\) be an integral subvariety.    Then\n    \\[Z \\cap \\left(\\bigcup_{\\be \\in \\Z^r \\smallsetminus \\calE_Z} A^r[\\be]  \\right) \\]\n    is not Zariski dense in \\(Z\\).",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2610.17262-02",
+   "label": "conj:ZilberPink",
+   "attribution": "Zilber–Pink",
+   "statement": "Let $B$ be an abelian variety over an algebraically closed field of characteristic $0$. The source does not name the base field; the standard setting is $\\overline{\\mathbb{Q}}$ or $\\mathbb{C}$. Let $V \\subset B$ be a closed (irreducible) subvariety that is not contained in any proper algebraic subgroup of $B$. An algebraic subgroup $H \\subset B$ is any closed subgroup scheme. It need not be connected, so it may be a finite union of torsion translates of an abelian subvariety. Then the set\n$$V \\cap \\bigcup_{\\substack{H \\subset B \\text{ algebraic subgroup} \\\\ \\dim H + \\dim V < \\dim B}} H$$\nis not Zariski dense in $V$.\n\n(Notes. The hypothesis is that $V$ lies in no proper algebraic subgroup. It does not say that $V$ lies in no translate of a proper subgroup, so some authors' \"weakly special\"/\"anomalous\" variants differ slightly. This is the form Viray–Vogt use. In the paper it is stated as a known open conjecture, Pink's version of Zilber–Pink for abelian varieties. It is not proved there; it is only used to motivate an intermediate conjecture between Manin–Mumford and Zilber–Pink.)",
+   "source_tex": "\\label{conj:ZilberPink}\n    Let \\(B\\) be an abelian variety.  Let \\(V \\subset B\\) be a subvariety that is not contained in a proper algebraic subgroup of \\(B\\).  Then the intersection\n    \\[V \\cap \\left(\\bigcup_{\\substack{H \\subset B \\textup{ alg.~subgroup} \\\\ \\dim H + \\dim V < \\dim B}} H \\right) \\]\n    is not Zariski dense in \\(V\\).",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Arithmetic Geometry"
+}

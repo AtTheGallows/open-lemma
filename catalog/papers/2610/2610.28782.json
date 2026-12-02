@@ -1,0 +1,51 @@
+{
+ "arxiv": "2610.28782",
+ "version": "v1",
+ "title": "A relative Schinzel-Zassenhaus bound for the polynomial $T^2 - 1$",
+ "authors": [
+  "Alessio Cangini"
+ ],
+ "date": "2026-10-20",
+ "category": "math.NT",
+ "area": "Number Theory",
+ "abstract": "For $f(T) = T^2 - 1$, we establish a lower bound for the relative dynamical house of wandering algebraic integers. This bound depends on the degree over the maximal abelian extension of the rationals. Our proof follows Dimitrov's approach to the Schinzel-Zassenhaus Conjecture and its generalization by Habegger-Schmidt.",
+ "problems": [
+  {
+   "id": "2610.28782-01",
+   "label": "conj:dyn-sz",
+   "attribution": "Dynamical Schinzel–Zassenhaus",
+   "statement": "Let $K$ be a number field with ring of integers $O_K$, and let $f\\in O_K[T]$ with $\\deg f = d\\ge 2$. For a field embedding $\\sigma$ and $f$ as above, write $\\sigma(f)$ for the polynomial obtained by applying $\\sigma$ to the coefficients of $f$. For a polynomial $g\\in\\mathbb{C}[T]$ of degree $d\\ge 2$, the local (Archimedean) canonical height is\n$$\\hat\\lambda_g(z)=\\lim_{n\\to\\infty} d^{-n}\\log\\max\\{1,|g^{\\circ n}(z)|\\},\\qquad z\\in\\mathbb{C}.$$\nIt vanishes exactly on the filled Julia set $K_g$ (the set of $z$ with bounded orbit). An algebraic number $\\alpha$ is called $f$-wandering if its forward orbit $\\{f^{\\circ n}(\\alpha)\\}_{n\\ge0}$ is infinite, i.e. if $\\alpha$ is not $f$-preperiodic.\n\n**Conjecture (dynamical Schinzel–Zassenhaus).** There is a constant $C=C(K,f)>0$ such that for every $f$-wandering algebraic integer $\\alpha\\in\\overline{\\mathbb{Q}}$,\n$$\\max_{\\sigma: K(\\alpha)\\hookrightarrow\\mathbb{C}} \\hat\\lambda_{\\sigma(f)}(\\sigma(\\alpha)) \\;\\ge\\; \\frac{C}{[K(\\alpha):K]}.$$\nThe maximum runs over all field embeddings of $K(\\alpha)$ into $\\mathbb{C}$.\n\nRemarks:\n- The case $K=\\mathbb{Q}$, $f=T^2$ is the classical Schinzel–Zassenhaus conjecture, proved by Dimitrov.\n- Habegger–Schmidt proved the conjecture for certain postcritically finite unicritical polynomials of prime degree.\n- The source does not require $f$ to be monic. The later discussion of the Call–Silverman height assumes monic $f$.",
+   "source_tex": "\\label{conj:dyn-sz}\nLet $K$ be a number field with ring of integers $O_K$. Let $f \\in O_K[T]$\nhave degree at least $2$. There exists a constant $C = C(K, f) > 0$\nsuch that\n\\[\n    \\max_{\\sigma \\colon K(\\alpha) \\rightarrow \\CC}\n    \\hat \\lambda_{\\sigma(f)}(\\sigma(\\alpha))\n    \\ge\n    \\frac{C}{[K(\\alpha) \\colon K]}\n\\]\nfor all $f$-wandering algebraic integers $\\alpha \\in \\overline \\QQ$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2610.28782-02",
+   "label": "conj:dyn-l",
+   "attribution": "Dynamical Lehmer Conjecture",
+   "statement": "Let $K$ be a number field with ring of integers $O_K$, and let $f \\in O_K[T]$ be monic of degree $d \\ge 2$. For a number field $L \\supseteq K$ and an embedding $\\sigma: L \\to \\mathbb{C}$, let $\\hat\\lambda_{\\sigma(f)}(z) = \\lim_{n\\to\\infty} d^{-n}\\log\\max\\{1, |\\sigma(f)^{\\circ n}(z)|\\}$ be the archimedean local canonical height (escape-rate / Green function) of the polynomial $\\sigma(f)$ at $z \\in \\mathbb{C}$. For an algebraic integer $\\alpha \\in \\overline{\\mathbb{Q}}$, the Call–Silverman height is\n$$\\hat h_f(\\alpha) = \\frac{1}{[K(\\alpha):\\mathbb{Q}]} \\sum_{\\sigma: K(\\alpha) \\to \\mathbb{C}} \\hat\\lambda_{\\sigma(f)}(\\sigma(\\alpha))$$\n(for algebraic integers the non-archimedean local heights vanish since $f$ is monic with integral coefficients). $\\alpha$ is called $f$-wandering if its forward orbit $\\{f^{\\circ n}(\\alpha)\\}_{n \\ge 0}$ is infinite (equivalently, $\\alpha$ is not $f$-preperiodic, equivalently $\\hat h_f(\\alpha) > 0$).\n\nConjecture (Dynamical Lehmer, integral version): there exists a constant $C = C(K, f) > 0$ such that $\\hat h_f(\\alpha) \\ge C / [K(\\alpha):K]$ for every $f$-wandering algebraic integer $\\alpha \\in \\overline{\\mathbb{Q}}$.\n\nFor $f(T) = T^2$, $K = \\mathbb{Q}$, this is exactly the classical Lehmer conjecture for algebraic integers that are not roots of unity (and not $0$).",
+   "source_tex": "\\label{conj:dyn-l}\nLet $K$ be a number field with ring of integers $O_K$. Let $f\n\\in O_K[T]$ be monic and with degree at least $2$. There exists a\nconstant $C = C(K, f) > 0$ such that $\\hat h_f(\\alpha) \\ge C / [K(\\alpha) \\colon K]$\nfor all wandering algebraic integers $\\alpha \\in \\overline \\QQ$.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2610.28782-03",
+   "label": "conj:dyn-rel-sz",
+   "attribution": "Relative Dynamical Schinzel–Zassenhaus",
+   "statement": "Fix an embedding $\\overline{\\mathbb{Q}}\\subset\\mathbb{C}$. Let $\\mathbb{Q}^{ab}$ be the maximal abelian extension of $\\mathbb{Q}$, $G_{\\mathbb{Q}}=\\mathrm{Gal}(\\overline{\\mathbb{Q}}/\\mathbb{Q})$, $G_{\\mathbb{Q}^{ab}}=\\mathrm{Gal}(\\overline{\\mathbb{Q}}/\\mathbb{Q}^{ab})$ (normal in $G_{\\mathbb{Q}}$), and $G^{ab}_{\\mathbb{Q}}=G_{\\mathbb{Q}}/G_{\\mathbb{Q}^{ab}}\\cong\\mathrm{Gal}(\\mathbb{Q}^{ab}/\\mathbb{Q})$.\n\nLet $f\\in\\mathbb{Q}^{ab}[T]$ have degree $d\\ge 2$ and coefficients that are algebraic integers. For a polynomial $g$ of degree $d$ with complex coefficients, the (archimedean) local canonical height / escape rate is $\\hat\\lambda_g(\\beta)=\\lim_{n\\to\\infty} d^{-n}\\log\\max(1,|g^{\\circ n}(\\beta)|)$ for $\\beta\\in\\mathbb{C}$. An algebraic number $\\alpha$ is $f$-wandering if its forward orbit $\\{f^{\\circ n}(\\alpha)\\}_{n\\ge0}$ is infinite (i.e. $\\alpha$ is not $f$-preperiodic).\n\nFor $\\alpha\\in\\overline{\\mathbb{Q}}$, let $G_{\\mathbb{Q}^{ab}}\\cdot\\alpha=\\{\\sigma(\\alpha):\\sigma\\in G_{\\mathbb{Q}^{ab}}\\}$ (its conjugates over $\\mathbb{Q}^{ab}$). $G^{ab}_{\\mathbb{Q}}$ acts on pairs $(G_{\\mathbb{Q}^{ab}}\\cdot\\alpha,\\,g)$, with $g$ a Galois conjugate of $f$ (apply the automorphism to the coefficients), via $\\tau\\cdot(\\mathcal{O},g)=(\\tilde\\tau(\\mathcal{O}),\\tilde\\tau(g))$ for any lift $\\tilde\\tau\\in G_{\\mathbb{Q}}$ of $\\tau$ (well defined). Let $\\Gamma_f(\\alpha)$ be the orbit of $(G_{\\mathbb{Q}^{ab}}\\cdot\\alpha, f)$ under this action (a finite set).\n\nConjecture: there is a constant $C=C(f)>0$ such that for every $f$-wandering algebraic integer $\\alpha\\in\\overline{\\mathbb{Q}}$,\n$$\\frac{1}{|\\Gamma_f(\\alpha)|}\\sum_{(\\mathcal{O},g)\\in\\Gamma_f(\\alpha)}\\max_{\\beta\\in\\mathcal{O}}\\hat\\lambda_g(\\beta)\\ \\ge\\ \\frac{C}{[\\mathbb{Q}^{ab}(\\alpha):\\mathbb{Q}^{ab}]}.$$\n\nKnown: Dimitrov proved it for $f=T^2$ (relative Schinzel–Zassenhaus), which implies the case $T^2-2$; the source paper proves it for $f=T^2-1$. The general case is open.",
+   "source_tex": "\\label{conj:dyn-rel-sz}\nLet $f \\in \\QQab[T]$ be a polynomial of degree at least $2$ whose\ncoefficients are algebraic integers. Then, there exists $C = C(f) >\n0$ such that\n\\begin{equation}\\label{eqn:rel-dyn-sz}\n    \\frac{1}{|\\Gamma_f(\\alpha)|}\n    \\sum_{(\\mathcal{O},g) \\in \\Gamma_f(\\alpha)}\n    \\max_{\\beta \\in \\mathcal{O}} \\hat\\lambda_{g}(\\beta)\n    \\ge \\frac{C}{[\\QQab(\\alpha) \\colon \\QQab]}\n\\end{equation}\nfor all $f$-wandering algebraic integers $\\alpha \\in \\overline\\QQ$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Arithmetic Geometry"
+}

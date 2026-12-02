@@ -1,0 +1,41 @@
+{
+ "arxiv": "2609.09215",
+ "version": "v1",
+ "title": "A proof of Hare's $ε$ unfair conjecture",
+ "authors": [
+  "Tho Nguyen Xuan",
+  "Duc Hiep Pham",
+  "Huong Pham Lan"
+ ],
+ "date": "2026-09-06",
+ "category": "math.NT",
+ "area": "Number Theory",
+ "abstract": "In this paper, we prove Hare's $ε$-unfair conjecture in [Computational progress on the unfair 0--1 polynomial conjecture, Experiment. Math. (2025), https://doi.org/10.1080/10586458.2025.2527786].",
+ "problems": [
+  {
+   "id": "2609.09215-01",
+   "label": "C1",
+   "attribution": null,
+   "statement": "A \\emph{0--1 polynomial} is a polynomial $c(x)\\in\\mathbb{R}[x]$ all of whose coefficients lie in $\\{0,1\\}$. \\textbf{Conjecture (unfair 0--1 polynomial conjecture).} Suppose $c(x)$ is a 0--1 polynomial and $c(x)=a(x)\\,b(x)$, where $a(x),b(x)\\in\\mathbb{R}[x]$ are monic and all their coefficients are nonnegative real numbers. Then every coefficient of $a(x)$ and of $b(x)$ is $0$ or $1$.\n\nRemarks on conventions: since $a,b$ are monic, $c$ is monic, i.e. its leading coefficient is $1$. A factor $x^k$ can be removed without loss of generality, so one may assume $c(0)=1$. Then $a(0)b(0)=1$, but $a(0)$ and $b(0)$ need not equal $1$ individually unless additional normalization is imposed. The source states the conjecture exactly as above and does not address this point.\n\nEquivalent probabilistic form (Letac, 1969): let $X,Y$ be independent random variables taking finitely many values in $\\{0,1,2,\\dots\\}$. If $X+Y$ is uniformly distributed on its support, then $X$ and $Y$ are each uniformly distributed on their supports.\n\nA counterexample would be a finite object: an explicit 0--1 polynomial $c$ and a factorization $c=ab$ into monic polynomials with nonnegative real coefficients, at least one of which is not in $\\{0,1\\}$. Such a counterexample could be certified with exact algebraic-number arithmetic.",
+   "source_tex": "\\label{C1} If a 0--1 polynomial $c(x)$ is written as $c(x)=a(x)b(x)$ with $a(x),b(x)$ monic polynomials with nonnegative real coefficients, then all coefficients of $a(x)$ and $b(x)$ are $0$ or $1$.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2609.09215-02",
+   "label": "C2",
+   "attribution": null,
+   "statement": "Let $X$ and $Y$ be independent random variables, each taking only finitely many values, all in $\\{0,1,2,\\dots\\}$. Suppose that $X+Y$ is uniformly distributed on its support, i.e. there is a finite set $S\\subset\\mathbb{Z}_{\\ge 0}$ with $\\Pr(X+Y=s)=1/|S|$ for every $s\\in S$ and $\\Pr(X+Y\\notin S)=0$. (The support $S$ need not be an interval.) Conjecture: then $X$ is uniform on its support and $Y$ is uniform on its support.\n\nEquivalent polynomial form (unfair 0–1 polynomial conjecture): if $c(x)\\in\\{0,1\\}[x]$ (all coefficients in $\\{0,1\\}$) factors as $c(x)=a(x)b(x)$ with $a,b$ monic polynomials with nonnegative real coefficients, then all coefficients of $a$ and $b$ lie in $\\{0,1\\}$. (Equivalence: take generating functions $a(x)=\\sum \\Pr(X=k)x^k$, $b(x)=\\sum\\Pr(Y=k)x^k$, rescaled.)",
+   "source_tex": "\\label{C2}\nLet $X$ and $Y$ be independent random variables taking finitely many values in $\\{0,1,2,\\ldots\\}$. Suppose that $X+Y$ is uniform on the values it takes. Then $X$ and $Y$ are uniform as well.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Additive & Combinatorial Number Theory"
+}

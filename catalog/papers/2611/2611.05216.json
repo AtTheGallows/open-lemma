@@ -1,0 +1,41 @@
+{
+ "arxiv": "2611.05216",
+ "version": "v1",
+ "title": "Two examples in amplituhedron tilings",
+ "authors": [
+  "Evgeniya Akhmedova",
+  "Thomas Lam",
+  "Calvin Yost-Wolff"
+ ],
+ "date": "2026-11-03",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "We give an example of a tiling of the $m=4$ amplituhedron that has fewer cells than that of the magic number conjecture. The tiling uses an injective degree two cell.",
+ "problems": [
+  {
+   "id": "2611.05216-01",
+   "label": null,
+   "attribution": null,
+   "statement": "Fix integers $k\\ge 1$, $m\\ge 2$ even, $n\\ge k+m$, and set $\\ell:=n-k-m$. For $Z\\in \\mathrm{Mat}^{>0}_{n,k+m}$ (all maximal minors positive), the amplituhedron $A_{n,k,m}(Z)\\subset \\mathrm{Gr}(k,k+m)$ is the image of the totally nonnegative Grassmannian $\\mathrm{Gr}(k,n)_{\\ge 0}$ under $\\tilde Z: \\mathrm{span}(C)\\mapsto \\mathrm{span}(CZ)$. For a $(k,n)$-bounded affine permutation $f$, let $\\Pi_f\\subset\\mathrm{Gr}(k,n)$ be the positroid variety and $\\Pi_{f,>0}$ the open positroid cell. A cell $\\Pi_{f,>0}$ of dimension $km$ is $Z$-injective if $\\tilde Z$ restricted to $\\Pi_{f,>0}$ is injective, and injective if this holds for all positive $Z$. The degree $\\deg(f)$ is the degree of the rational map $\\tilde Z:\\Pi_f\\dashrightarrow \\tilde Z(\\Pi_f)$ (complex varieties) for generic $Z$, with $\\deg(f)=0$ if $\\dim \\tilde Z(\\Pi_f)<\\dim\\Pi_f$ for generic $Z$. (By Lam, for $\\dim\\Pi_f=km$ this equals the coefficient $[s_{m^k}]\\tilde F_f$ of the affine Stanley symmetric function, where $m^k$ is the $k\\times m$ rectangle.) A tiling is a finite collection $\\T=\\{\\Pi_{f_1,>0},\\dots,\\Pi_{f_s,>0}\\}$ of injective open positroid cells of dimension $km$ such that, for every $Z\\in\\mathrm{Mat}^{>0}_{n,k+m}$, the images $\\tilde Z(\\Pi_{f_i,>0})$ are pairwise disjoint and their union is dense in $A_{n,k,m}(Z)$. Define $M(a,b,c)=\\prod_{i=1}^a\\prod_{j=1}^b\\prod_{r=1}^c \\frac{i+j+r-1}{i+j+r-2}$. Conjecture (Akhmedova–Lam–Yost-Wolff): for $m$ even and every tiling $\\T$ of $A_{n,k,m}$, $\\sum_{f\\in\\T}\\deg(f)=M(k,\\ell,m/2)$. (Context: the same paper gives an $m=4$, $k=3$, $n=11$-type tiling with $M-1$ tiles using one injective degree-2 cell, refuting the strong magic number conjecture that every tiling has exactly $M(k,\\ell,m/2)$ tiles; this conjecture is the proposed correction.)",
+   "source_tex": "Let $m$ be even. For any tiling $\\T$ of the amplituhedron, we have\n$$\n\\sum_{f \\in \\T} \\deg(f) = M(k,\\ell,m/2).\n$$",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2611.05216-02",
+   "label": null,
+   "attribution": null,
+   "statement": "Setting. Fix integers $k\\ge 1$, $m\\ge 2$ even, and $n\\ge k+m$. Let $\\mathrm{Gr}_{\\ge 0}(k,n)$ be the totally nonnegative Grassmannian with its positroid cell decomposition $\\{\\Pi_{g,>0}\\}$. A matrix $Z\\in\\mathrm{Mat}_{n\\times(k+m)}(\\mathbb R)$ is *positive* if all its maximal minors are $>0$; it induces the map $\\tilde Z:\\mathrm{Gr}_{\\ge0}(k,n)\\to\\mathrm{Gr}(k,k+m)$, $C\\mapsto CZ$, and the amplituhedron is $\\mathcal A_{n,k,m}(Z)=\\tilde Z(\\mathrm{Gr}_{\\ge0}(k,n))$, of dimension $km$. For a positroid cell $\\Pi_{f,>0}$ of dimension $km$, $f$ is *injective* if $\\tilde Z$ is injective on $\\Pi_{f,>0}$ for every positive $Z$; $f$ has *degree 0* if $\\tilde Z(\\Pi_{f,>0})$ has dimension $<km$. Each such cell carries a nonnegative integer $\\deg(f)$ (the paper's notion of degree of a cell; for injective cells of BCFW type $\\deg=1$, degree-0 cells have $\\deg=0$, and the paper exhibits an injective cell of degree $2$). **Caveat: the precise definition of $\\deg(f)$ is not contained in the excerpt; it is presumably defined earlier in the paper (likely an algebraic/combinatorial degree, e.g. of the canonical form or of the map on the positroid variety), and must be taken from the source.**\n\nA positroid cell $\\Pi_{g,>0}$ of dimension $km+1$ is *boundary injective* if each of its facets (codimension-1 boundary cells) $f$ either has degree 0 or is injective. The facets with $\\deg(f)\\neq 0$ split into two *orientation classes* $\\mathcal T_1,\\mathcal T_2$ according to the sign with which $\\tilde Z_*[\\Pi_{f,>0}]$ appears in $\\partial[\\Pi_{g,>0}]$ (well defined via a positive $Z$ and a regular point). $g$ is a *bistellar flip* if it is boundary injective and both $\\{\\tilde Z(\\Pi_{f,>0}):f\\in\\mathcal T_1\\}$ and $\\{\\tilde Z(\\Pi_{f,>0}):f\\in\\mathcal T_2\\}$ are tilings of $\\tilde Z(\\Pi_{g,\\ge0})$ for every positive $Z$.\n\nConjecture. If $m$ is even and $\\Pi_{g,>0}$ is a positroid cell of dimension $km+1$ which is a bistellar flip, then\n$$\\sum_{f\\in\\mathcal T_1}\\deg(f)=\\sum_{f\\in\\mathcal T_2}\\deg(f).$$\n(For $k=1$ this says a bistellar flip of triangulations of a cyclic polytope with even $m$ preserves the number of simplices.)",
+   "source_tex": "\\label[conjecture]{conj:bistellar}\n    Let $m$ be even. Suppose that $\\Pi_{g,>0}$ is a positroid cell of dimension $km+1$ that is a bistellar flip.  Let $\\T_1, \\T_2$ be the two orientation classes of the facets of $g$.  Then\n    $$\n    \\sum_{f \\in \\T_1} \\deg(f) =  \\sum_{f \\in \\T_2} \\deg(f).\n    $$",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Algebraic Combinatorics"
+}

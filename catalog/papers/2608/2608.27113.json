@@ -1,0 +1,66 @@
+{
+ "arxiv": "2608.27113",
+ "version": "v1",
+ "title": "Linear Independence of Polynomial Compositions and Identifiability of Deep Neural Networks",
+ "authors": [
+  "Kathlén Kohn",
+  "Giovanni Luca Marchetti",
+  "Alex Massarenti",
+  "Massimiliano Mella"
+ ],
+ "date": "2026-08-27",
+ "category": "math.AC",
+ "area": "Algebra",
+ "abstract": "Motivated by theoretical problems in deep learning, we conjecture that post-composing a fixed number of pairwise distinct nonconstant polynomials with a generic polynomial of sufficiently large degree yields linearly independent polynomials. This generalizes Newman--Slater's theorem on powers of polynomials. We establish several cases of this conjecture and its origin-passing variant: We prove the result for two polynomials, and for an arbitrary number of polynomials when their degrees are bounded. Furthermore, we show how the conjecture implies a complete understanding of the identifiability (i.e., parameter symmetries) of deep fully connected neural network architectures with generic polynomial activation functions. In particular, for network architectures with layer-specific activations of increasing degree, our established versions of the conjecture fully characterize the set of parameters yielding the same end-to-end network function. As a special case, we fully resolve the identifiability of shallow polynomial networks.",
+ "problems": [
+  {
+   "id": "2608.27113-01",
+   "label": "conj:strong",
+   "attribution": null,
+   "statement": "Let $\\mathbb{K}$ be a field of characteristic zero (the paper states the Newman–Slater context \"over any field $\\mathbb{K}$ of characteristic zero\"; it is not explicitly stated whether $\\mathbb{K}$ must be algebraically closed — we take it as an arbitrary field of characteristic zero). For $r \\ge 0$ let $\\mathbb{K}[z]_{\\le r}$ be the affine space of univariate polynomials of degree at most $r$, with its Zariski topology.\n\nConjecture. For every integer $k \\ge 2$ there is an integer $R(k)$ such that for every $r \\ge R(k)$ there is a nonempty Zariski-open subset $U_{k,r} \\subseteq \\mathbb{K}[z]_{\\le r}$ with the following property: for every $\\sigma \\in U_{k,r}$, every number of variables $n \\ge 1$, and all polynomials $p_1, \\dots, p_k \\in \\mathbb{K}[x_1, \\dots, x_n]$ that are nonconstant and pairwise distinct, the polynomials $\\sigma(p_1), \\dots, \\sigma(p_k)$ are linearly independent over $\\mathbb{K}$.\n\nRemarks. $R(k)$ and $U_{k,r}$ may depend only on $k$ and $r$, not on the degrees of the $p_j$ or on $n$. This generalizes Newman–Slater's theorem (where $\\sigma = z^r$ and the $p_j$ are pairwise nonproportional, $r > k(k-2)$). The paper proves the case $k=2$, and the version in which $R$ is also allowed to depend on $\\max_j \\deg p_j$. The origin-passing variant (relevant to MLPs) adds the restrictions $\\sigma(0)=0$ and $p_j(0)=0$ for all $j$.",
+   "source_tex": "\\label{conj:strong}\n    Let $k \\geq 2$. There is an integer $R(k)$ such that, for every $r \\geq R(k)$, there is a nonempty Zariski open subset $U_{k,r} \\subseteq \\KK[z]_{\\leq r}$ with the following property:\n    For every $\\sigma \\in U_{k,r}$ and all multivariate polynomials $p_1, \\ldots, p_k$ that are nonconstant and pairwise distinct, the polynomials $\\sigma(p_1), \\ldots, \\sigma(p_k)$ are linearly independent.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2608.27113-02",
+   "label": "conj:weak",
+   "attribution": "weak",
+   "statement": "Let $\\mathbb{K}$ be the ground field of the paper (presumably $\\mathbb{R}$ or $\\mathbb{C}$, in any case characteristic $0$; the excerpt does not fix $\\mathbb{K}$ explicitly, which is a minor ambiguity). Let $\\mathbb{K}[z]_{\\le r}$ be the $(r+1)$-dimensional affine space of univariate polynomials of degree at most $r$, with its Zariski topology. For $\\sigma\\in\\mathbb{K}[z]_{\\le r}$ and $p\\in\\mathbb{K}[t]$, write $\\sigma(p)=\\sigma\\circ p\\in\\mathbb{K}[t]$.\n\n**Conjecture (weak version).** For every $k\\ge 2$ there is an integer $R(k)$, depending only on $k$, with the following property. For every $r\\ge R(k)$ and every $m\\ge 1$ there is a nonempty Zariski open subset $U_{k,r,m}\\subseteq \\mathbb{K}[z]_{\\le r}$ such that for every $\\sigma\\in U_{k,r,m}$ and every $k$-tuple $p_1,\\dots,p_k\\in\\mathbb{K}[t]$ of pairwise distinct nonconstant polynomials of degree $\\le m$, the polynomials $\\sigma(p_1),\\dots,\\sigma(p_k)$ are linearly independent over $\\mathbb{K}$.\n\n(The open set may depend on $m$, but the degree threshold $R(k)$ may not. The paper already proves this with a threshold that depends on $m$: $r\\ge \\tfrac{k}{2}(3km+4k-m)$. It also proves the case $k=2$. The strong version, Conj. \"strong\", asks for an open set $U$ that does not depend on $m$.)",
+   "source_tex": "\\label{conj:weak}\n    Let $k \\geq 2$. There is an integer $R(k)$ such that, for every $r \\geq R(k)$ and every $m \\geq 1$, there is a nonempty Zariski open subset $U_{k,r,m} \\subseteq \\KK[z]_{\\leq r}$ with the following property:\n    For every $\\sigma \\in U_{k,r,m}$ and all    $p_1, \\ldots, p_k \\in \\KK[t]$ of degree at most $m$ that are nonconstant and pairwise distinct, the polynomials $\\sigma(p_1), \\ldots, \\sigma(p_k)$ are linearly independent.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2608.27113-03",
+   "label": "conj:goat_swapped",
+   "attribution": "origin-passing",
+   "statement": "Let $\\mathbb{K}$ be the base field of the paper. The excerpt does not fix it; it is presumably $\\mathbb{C}$ or $\\mathbb{R}$, or at least a field of characteristic $0$. This is an ambiguity. Set $\\mathbb{K}[t]^0=\\{p\\in\\mathbb{K}[t]: p(0)=0\\}$ and $\\mathbb{K}[z]^0_{\\le r}=\\{\\sigma\\in\\mathbb{K}[z]:\\deg\\sigma\\le r,\\ \\sigma(0)=0\\}$. The second space is a $\\mathbb{K}$-vector space of dimension $r$, equipped with its Zariski topology.\n\n**Conjecture (strong, origin-passing).** Let $k\\ge 2$. There is an integer $R(k)$ such that for every $r\\ge R(k)$ there is a nonempty Zariski open subset $U_{k,r}\\subseteq \\mathbb{K}[z]^0_{\\le r}$ with the following property. For every $\\sigma\\in U_{k,r}$ and every collection of nonzero, pairwise distinct polynomials $p_1,\\dots,p_k\\in\\mathbb{K}[t]^0$, with no bound on their degrees, the polynomials $\\sigma(p_1),\\dots,\\sigma(p_k)\\in\\mathbb{K}[t]$ are linearly independent over $\\mathbb{K}$.\n\nWhat is known from the paper:\n- The case $k=2$ holds: it suffices that $a_r,a_{r-1}\\neq0$.\n- The weak version, where $\\deg p_i\\le m$ and $U$ may depend on $m$, is proved when the degrees are bounded in a suitable sense.\n- Dropping the openness requirement, a single $\\sigma$ that works for all $p_i$ exists, namely $f^{\\ell}$ with $\\ell>k(k-2)$, by Newman–Slater.\n\nThe key point of the conjecture is that $U_{k,r}$ must be one open set that works uniformly for all degrees of the $p_i$.",
+   "source_tex": "\\label{conj:goat_swapped}\nLet $k \\geq 2$. There is an integer $R(k)$ such that, for every  $r \\geq R(k)$, there exists a nonempty Zariski open subset $U_{k,r} \\subseteq \\KK[z]^0_{\\leq r}$ with the following property:\nFor every $\\sigma \\in U_{k,r}$\nand every collection of nonzero, pairwise distinct\n$p_1,\\dots,p_k \\in \\KK[t]^0$, the polynomials\n$\\sigma(p_1),\\dots,\\sigma(p_k)$ are linearly independent.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2608.27113-04",
+   "label": "conj:weakOrigin",
+   "attribution": "weak, origin-passing",
+   "statement": "Let $\\mathbb{K}$ be the base field of the paper (presumably $\\mathbb{R}$ or $\\mathbb{C}$, characteristic $0$; the excerpt does not fix it, so this is an ambiguity). Let $\\mathbb{K}[t]^0=\\{p\\in\\mathbb{K}[t]: p(0)=0\\}$, $\\mathbb{K}[t]^0_{\\le m}$ the origin-passing polynomials of degree $\\le m$, and likewise $\\mathbb{K}[z]^0_{\\le r}=\\{\\sigma=a_1z+\\dots+a_rz^r\\}$, viewed as an affine space with the Zariski topology.\n\nConjecture (weak, origin-passing). For every integer $k\\ge 2$ there is an integer $R(k)$, depending only on $k$, such that for every $r\\ge R(k)$ and every $m\\ge 1$ there is a nonempty Zariski-open subset $U_{k,r,m}\\subseteq \\mathbb{K}[z]^0_{\\le r}$ with this property: for every $\\sigma\\in U_{k,r,m}$ and all nonzero, pairwise distinct $p_1,\\dots,p_k\\in\\mathbb{K}[t]^0_{\\le m}$, the polynomials $\\sigma(p_1),\\dots,\\sigma(p_k)\\in\\mathbb{K}[t]$ are linearly independent over $\\mathbb{K}$.\n\n(The open set may depend on $m$, but the degree threshold $R(k)$ must not. The paper proves the case $k=2$: for $r\\ge 2$, $a_r a_{r-1}\\neq 0$ is enough. It also proves versions with bounded degrees, where the threshold probably depends on $m$. The excerpt does not say exactly what is proved for bounded degree.)",
+   "source_tex": "\\label{conj:weakOrigin}\n    Let $k \\geq 2$. There is an integer $R(k)$ such that, for every $r \\geq R(k)$ and every $m \\geq 1$, there is a nonempty Zariski open subset $U_{k,r,m} \\subseteq \\KK[z]_{\\leq r}^0$ with the following property:\n    For every $\\sigma \\in U_{k,r,m}$ and all    $p_1, \\ldots, p_k \\in \\KK[t]^0_{\\leq m}$ that are nonzero and pairwise distinct, the polynomials $\\sigma(p_1), \\ldots, \\sigma(p_k)$ are linearly independent.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Commutative Algebra"
+}

@@ -1,0 +1,90 @@
+{
+ "arxiv": "2609.29414",
+ "version": "v1",
+ "title": "The coarse Erdős-Pósa theorem",
+ "authors": [
+  "Sandra Albrechtsen",
+  "Marthe Bonamy",
+  "Romain Bourneuf",
+  "James Davies"
+ ],
+ "date": "2026-09-24",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "We prove the coarse Erdős-Pósa conjecture of Georgakopoulos and Papasoglu. Informally, any graph either contains many fat cycles that are pairwise far apart, or there is a small number of bounded radius balls that together hit all of them. To be more precise, if $G$ is a graph with no $q$-fat model of $k \\cdot K_3$ for some $q, k \\in \\mathbb{N}$, then there is a set $X\\subseteq V(G)$ of $\\mathcal{O}(k\\log k)$ vertices such that every $q$-fat model of $K_3$ in $G$ has distance $\\mathcal{O}(q)$ from $X$. In another form more closely resembling Manning's theorem that characterises quasi-trees: if $G$ is a graph with no $q$-fat model of $k \\cdot K_3$ for some $q, k \\in \\mathbb{N}$, then $G$ is $\\mathcal{O}(q)$-quasi-isometric to a graph $H$ that contains a set $X\\subseteq V(H)$ of $\\mathcal{O}(k\\log k)$ vertices such that $H-X$ is a forest. Bootstrapping this result, we further prove that every graph with no $q$-fat model of $k \\cdot K_3$ is quasi-isometric to a graph with no $k \\cdot K_3$ minor, where the quasi-isometry can be chosen to only have additive distortion. This result also holds for $k = \\infty$. We also obtain an Erdős-Pósa theorem for long induced cycles that are far apart.",
+ "problems": [
+  {
+   "id": "2609.29414-02",
+   "label": "conj:pathwidth",
+   "attribution": null,
+   "statement": "Graphs are simple and may be infinite, with the shortest-path metric $d_G$ on $V(G)$; if $G$ is disconnected, $d_G$ may take the value $\\infty$. Following the convention in this area, a minor of a graph is a graph obtained from a subgraph by contracting edges.\n\n**$q$-fat model.** Let $H$ be a finite graph and $q\\in\\mathbb N$. A $q$-fat model of $H$ in $G$ consists of two families: a connected subgraph $B_v\\subseteq G$ for each $v\\in V(H)$ (the branch sets), and a path $P_e\\subseteq G$ for each edge $e=uv\\in E(H)$ joining $B_u$ to $B_v$. The fatness condition is $d_G(Y,Z)\\ge q$ for every two distinct members $Y,Z$ of $\\{B_v\\}\\cup\\{P_e\\}$, except when one of them is an edge path $P_e$ and the other is a branch set $B_v$ with $v$ an endpoint of $e$. A $1$-fat model is essentially an ordinary minor model. Some sources state the fatness condition with internal vertices of $P_e$ in place of $P_e$; this does not affect the conjecture up to constants.\n\n**Quasi-isometry.** For $M\\ge 1$ and $A\\ge 0$, a map $\\phi:V(G)\\to V(H')$ is an $(M,A)$-quasi-isometry if two conditions hold.\n- For all $x,y\\in V(G)$: $M^{-1}d_G(x,y)-A\\le d_{H'}(\\phi(x),\\phi(y))\\le M d_G(x,y)+A$.\n- Every vertex of $H'$ lies within distance $A$ of $\\phi(V(G))$.\n\n\"$K$-quasi-isometric\" means $(K,K)$-quasi-isometric.\n\n**Conjecture (Albrechtsen–Bonamy–Bourneuf–Davies).** For every finite forest $F$ there is a constant $\\lambda_F$ with the following property. Let $q\\in\\mathbb N$ and let $G$ be any graph with no $q$-fat model of $F$. Then $G$ is $(\\lambda_F q)$-quasi-isometric to some graph $H'$ that has no $F$ minor.\n\nContext: this is the case $H=F$ a forest of the Georgakopoulos–Papasoglu fat minor conjecture, which is false in general. Nguyen–Scott–Seymour proved that such $G$ are quasi-isometric to graphs of bounded path-width. The paper proves the analogous statement for $H=k\\cdot K_3$.",
+   "source_tex": "\\label{conj:pathwidth}\n    For every forest $F$, there exists a constant $\\lambda_F$ such that the following holds.\n    Let $q\\in\\N$ and let $G$ be a graph with no $q$-fat model of $F$.\n    Then $G$ is $(\\lambda_F\\cdot q)$-quasi-isometric to a graph with no $F$ minor.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2609.29414-03",
+   "label": "conj:pathwidth2",
+   "attribution": null,
+   "statement": "**Conventions.** Graphs are simple and undirected. They may be infinite: the paper also treats the case $k=\\infty$ and locally finite or infinite graphs, and the source does not say whether $G$ must be finite. Distances are graph distances $d_G$ in $G$, with $d_G(A,B)=\\min\\{d_G(a,b): a\\in A, b\\in B\\}$ for vertex sets $A,B$. Paths have length at least 0.\n\n**Fat models.** Let $H$ be a graph and $q\\in\\mathbb N$. A *$q$-fat model* of $H$ in $G$ consists of:\n- a connected subgraph $B_v\\subseteq G$ for each $v\\in V(H)$ (the branch sets);\n- for each edge $e=uv\\in E(H)$, a path $P_e$ in $G$ that joins $B_u$ to $B_v$ and is internally disjoint from them.\n\nThese must satisfy the following condition. Take any two distinct members $X,Y$ of $\\{B_v\\}\\cup\\{P_e\\}$ that are not \"incident\", meaning they are not a pair $(P_e,B_v)$ with $v$ an endpoint of $e$. Then $d_G(V(X),V(Y))\\ge q$. A graph contains $H$ as a *minor* exactly when it has a $1$-fat model of $H$ (up to the usual equivalence).\n\n**Quasi-isometries.** Let $M\\ge1$ and $A\\ge0$. A graph $G$ is *$(M,A)$-quasi-isometric* to a graph $H$ if there is a map $\\phi:V(G)\\to V(H)$ such that:\n- for all $x,y\\in V(G)$: $\\tfrac1M d_G(x,y)-A\\le d_H(\\phi(x),\\phi(y))\\le M\\,d_G(x,y)+A$;\n- every vertex of $H$ is within distance $A$ of $\\phi(V(G))$.\n\n**Conjecture (Albrechtsen–Bonamy–Bourneuf–Davies, additive fat minor conjecture for forests).** For every finite forest $F$ there is a function $f_F:\\mathbb N\\to\\mathbb N$ with the following property. Let $q\\in\\mathbb N$ and let $G$ be a graph with no $q$-fat model of $F$. Then $G$ is $(1,f_F(q))$-quasi-isometric to some graph $H'$ that has no $F$ minor.\n\n**Remarks.**\n- This strengthens the multiplicative version (Conjecture conj:pathwidth), which asks only for a $(\\lambda_F q)$-quasi-isometry.\n- Known results:\n  - Nguyen–Scott–Seymour: excluding $F$ as a fat minor gives quasi-isometry to bounded path-width.\n  - Nguyen–Scott–Seymour: a quasi-isometry to bounded path-width can be made $(1,A')$ onto a minor of a subdivision.\n  - This paper: the case $F=k\\cdot K_3$ (which is not a forest).\n- Ambiguity: the source does not say whether $G$ is finite or infinite.",
+   "source_tex": "\\label{conj:pathwidth2}\n    For every forest $F$, there exists a function $f_F:\\N\\to\\N$ such that the following holds.\n    Let $q\\in\\N$ and let $G$ be a graph with no $q$-fat model of $F$.\n    Then $G$ is $(1,f_F(q))$-quasi-isometric to a graph with no $F$ minor.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2609.29414-04",
+   "label": null,
+   "attribution": null,
+   "statement": "All graphs are simple, possibly infinite (the paper's conventions allow arbitrary graphs; the statement should hold for all graphs $G$), with the shortest-path metric $d_G$. For $X\\subseteq V(G)$ and $r\\in\\mathbb N$, $B_G(X,r)=\\{v: d_G(v,X)\\le r\\}$.\n\n**Fat models.** Let $H$ be a finite graph and $q\\in\\mathbb N$. A model of $H$ in $G$ consists of connected subgraphs $(B_v)_{v\\in V(H)}$ (branch sets) and paths $(P_e)_{e\\in E(H)}$ in $G$ such that for $e=uv$, $P_e$ joins $B_u$ to $B_v$ and is internally disjoint from all branch sets. The model is $q$-fat if $d_G(Y,Z)\\ge q$ for every two distinct members $Y,Z$ of $\\{B_v\\}\\cup\\{P_e\\}$, except when one is a path $P_e$ and the other is a branch set $B_v$ with $v$ an endpoint of $e$ (standard Georgakopoulos–Papasoglu definition). $k\\cdot H$ denotes the disjoint union of $k$ copies of $H$. A set $Y$ meets a model if it intersects the union of its branch sets and paths.\n\n**Coarse Erdős–Pósa property.** A graph $H$ has the coarse Erdős–Pósa property if there exist functions $f:\\mathbb N\\to\\mathbb N$ and $g:\\mathbb N\\to\\mathbb N$ such that for every graph $G$ and all $q,k\\in\\mathbb N$, either $G$ contains a $q$-fat model of $k\\cdot H$, or there is $X\\subseteq V(G)$ with $|X|\\le f(k)$ such that $B_G(X,g(q))$ meets every $q$-fat model of $H$ in $G$. (The weak version allows $g=g(q,k)$; it is known for forests via the Nguyen–Scott–Seymour coarse path-width theorem.)\n\n**Conjecture.** Every finite forest $F$ has the coarse Erdős–Pósa property, i.e. the radius $g$ can be chosen depending on $q$ (and $F$) only, not on $k$.",
+   "source_tex": "Every forest has the coarse \\EP\\ property.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2609.29414-05",
+   "label": null,
+   "attribution": null,
+   "statement": "All graphs are simple and may be infinite or disconnected (the source does not say otherwise; the qualitative statement is the same for finite graphs). $d_G$ is the graph distance, and $B_G(X,r)=\\{v : d_G(v,X)\\le r\\}$.\n\n**Fat models.** A model of a graph $H$ in $G$ consists of connected vertex sets $(V_h)_{h\\in V(H)}$ (branch sets) and paths $(P_e)_{e\\in E(H)}$. For $e=hh'$, $P_e$ is a path from $V_h$ to $V_{h'}$ whose interior avoids every branch set. For $q\\in\\mathbb N$, the model is **$q$-fat** if $d_G(Y,Z)\\ge q$ for every two distinct $Y,Z\\in\\{V_h\\}\\cup\\{P_e\\}$, except when $Y=P_e$ and $Z=V_h$ with $h$ an endpoint of $e$. (This is the standard definition of Georgakopoulos–Papasoglu used in the paper.) The graph $k\\cdot H$ is the disjoint union of $k$ copies of $H$. A set $S$ meets a model if $S$ intersects the union of its branch sets and paths.\n\n**Coarse Erdős–Pósa property.** A graph $H$ has the coarse Erdős–Pósa property if there are functions $f:\\mathbb N\\to\\mathbb N$ and $g:\\mathbb N\\to\\mathbb N$ such that for every graph $G$ and all $q,k\\in\\mathbb N$, at least one of the following holds:\n- $G$ contains a $q$-fat model of $k\\cdot H$; or\n- there is a set $X\\subseteq V(G)$ with $|X|\\le f(k)$ such that $B_G(X,g(q))$ meets every $q$-fat model of $H$ in $G$.\n\nThe weak version lets the radius be $g(q,k)$.\n\n**Conjecture.** $K_{2,3}$ has the coarse Erdős–Pósa property.\n\nContext: a graph has no $q$-fat $K_{2,3}$ model if and only if it is quasi-isometric to a cactus (Fujiwara–Papasoglu; Albrechtsen–Jacobs–Knappe–Wollan). Whether $K_{2,3}$ even has the weak property is not stated in the paper.",
+   "source_tex": "$K_{2,3}$ has the coarse \\EP\\ property.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2609.29414-06",
+   "label": null,
+   "attribution": null,
+   "statement": "All graphs are finite and simple (connectedness of $G$ is not assumed). $\\mathbb N=\\{1,2,\\dots\\}$ (convention not specified in the source; whether $0$ is included does not matter in substance). A \\emph{minor model} of a graph $H$ in $G$ is a family $(B_v)_{v\\in V(H)}$ of pairwise disjoint nonempty vertex sets of $G$ (branch sets), each inducing a connected subgraph, such that for every edge $uv\\in E(H)$ some edge of $G$ joins $B_u$ and $B_v$. $G$ has an $H$ minor iff such a model exists. We identify a model with the union $V(\\mathcal M)=\\bigcup_v B_v$. The distance between two models $\\mathcal M,\\mathcal M'$ is $d_G(V(\\mathcal M),V(\\mathcal M'))=\\min\\{d_G(x,y): x\\in V(\\mathcal M),y\\in V(\\mathcal M')\\}$, where $d_G$ is the shortest-path distance in $G$ ($\\infty$ between different components). For $X\\subseteq V(G)$ and $r\\ge 0$, $B_G(X,r)=\\{v: d_G(v,X)\\le r\\}$.\n\nConjecture (Albrechtsen–Davies; stated in this paper as open). For every planar graph $H$ there exist a function $f_H:\\mathbb N\\to\\mathbb N$ and a constant $C_H$ such that for every graph $G$ and all $q,k\\in\\mathbb N$: if $G$ does not contain $k$ minor models of $H$ that are pairwise at distance at least $q$, then there is a set $X\\subseteq V(G)$ with $|X|\\le f_H(k)$ such that $G-B_G(X,C_H\\cdot q)$ has no $H$ minor.\n\nKnown: true for $H=K_3$ (Dujmović–Joret–Micek–Morin) and for every cycle $C_\\ell$ (Chudnovsky et al.); the case $q=2$ (pairwise anticomplete models) is proved for all planar $H$ with radius $1$ (Chudnovsky–Reinald–Thomassé). Planarity is necessary already for $q=1$ (classical Erdős–Pósa / Robertson–Seymour). The weaker version with radius $g(q,k)$ instead of $C_H q$ is also open and of interest.",
+   "source_tex": "For every planar graph $H$, there exist a function $f_H:\\N\\to\\N$ and a constant~$C_H$ such that the following holds for every graph $G$ and all $q,k\\in\\N$.\n    If $G$ does not contain $k$ minor models of $H$ that are pairwise at distance at least $q$, then there is a set $X\\subseteq V(G)$ with $|X|\\le f_H(k)$ such that $G-B_G(X,C_H \\cdot q)$ has no $H$ minor.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2609.29414-07",
+   "label": "conj:InducedEP",
+   "attribution": null,
+   "statement": "All graphs are simple and may be infinite or finite (the paper treats infinite graphs too; the conjecture as stated says \"every graph G\"). For a graph G, $d_G$ is the shortest-path distance (possibly $\\infty$ between components); for $X\\subseteq V(G)$ and $r\\in\\mathbb N$, $B_G(X,r)=\\{v: d_G(v,X)\\le r\\}$. An induced minor model of $H$ in $G$ is a family $(B_x)_{x\\in V(H)}$ of pairwise disjoint, nonempty vertex sets with each $G[B_x]$ connected such that for distinct $x,y\\in V(H)$ there is an edge of $G$ between $B_x$ and $B_y$ if and only if $xy\\in E(H)$. $G$ contains $H$ as an induced minor iff such a model exists. Two models are at distance at least $q$ if the distance in $G$ between the unions of their branch sets is at least $q$.\n\nConjecture. For every planar graph $H$ there exist a function $f_H:\\mathbb N\\to\\mathbb N$ and a constant $C_H$ such that for every graph $G$ and all $q,k\\in\\mathbb N$: if $G$ does not contain $k$ induced minor models of $H$ that are pairwise at distance at least $q$ in $G$, then there is $X\\subseteq V(G)$ with $|X|\\le f_H(k)$ such that $G-B_G(X,C_H\\cdot q)$ has no induced minor isomorphic to $H$.\n\n(Minor ambiguities: whether $0\\in\\mathbb N$ (the cases $q=0$ or $k=0$ are trivial/degenerate), and whether $G$ is allowed to be infinite. The authors note that the weaker version with radius $g(q,k)$ instead of $C_H q$ would already be of interest.)",
+   "source_tex": "\\label{conj:InducedEP}\n    For every planar graph $H$, there exist a function $f_H:\\N\\to\\N$ and a constant~$C_H$ such that the following holds for every graph $G$ and all $q,k\\in\\N$.\n    If $G$ does not contain $k$ induced minor models of $H$ that are pairwise at distance at least $q$, then there is a set $X\\subseteq V(G)$ with $|X|\\le f_H(k)$ such that $G-B_G(X,C_H \\cdot q)$ contains no $H$ induced minor.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Structural Graph Theory"
+}

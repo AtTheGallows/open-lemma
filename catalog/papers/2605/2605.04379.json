@@ -1,0 +1,40 @@
+{
+ "arxiv": "2605.04379",
+ "version": "v1",
+ "title": "More on the Erd\\H os--Kleitman problem on matchings in set families",
+ "authors": [
+  "Andrey Kupavskii",
+  "Georgy Sokolov"
+ ],
+ "date": "2026-05-06",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "Let $e(n,s)$ denote the maximum size of a family $\\mathcal{F}$ of subsets of an $n$-element set that contains no $s$ pairwise disjoint members. In 1968, answering a question of Erdős, Kleitman determined $e(sm-1,s)$ and $e(sm,s)$ for all integers $m,s\\ge 1$. Half a century later, Frankl and Kupavskii determined $e(s(m+1)-\\ell, s)$ for $\\ell \\leq \\frac{s-3}{m+3}$. They showed that the corresponding extremal example is closely connected with the extremal example for the Erdős Matching Conjecture, and conjectured that the same remains true for all $\\ell \\leq s/2$. In this paper, we prove an approximate version of their conjecture for $s\\ge s_0(m)$.",
+ "problems": [
+  {
+   "id": "2605.04379-01",
+   "label": "conj: EMC",
+   "attribution": "Erdős Matching Conjecture",
+   "statement": "Let $[n]=\\{1,\\dots,n\\}$. For a family $\\mathcal F$ of sets, its matching number $\\nu(\\mathcal F)$ is the maximum number of pairwise disjoint members of $\\mathcal F$. For integers $n,k,s\\ge 1$, define\n$$e_k(n,s)=\\max\\Big\\{|\\mathcal F| : \\mathcal F\\subset \\tbinom{[n]}{k},\\ \\nu(\\mathcal F)<s\\Big\\}.$$\nFor $1\\le i\\le k$, define $\\mathcal A_i^{(k)}(n,s)=\\{F\\in\\binom{[n]}{k} : |F\\cap[si-1]|\\ge i\\}$. In particular $\\mathcal A_1^{(k)}(n,s)$ is the family of $k$-sets meeting $[s-1]$, of size $\\binom nk-\\binom{n-s+1}{k}$, and $\\mathcal A_k^{(k)}(n,s)=\\binom{[sk-1]}{k}$, of size $\\binom{sk-1}{k}$.\n\nConjecture (Erdős Matching Conjecture, 1965): for all positive integers $k,s$ (the case $s\\ge 2$ is the nontrivial one) and all $n\\ge sk$,\n$$e_k(n,s)=\\max\\Big\\{\\tbinom nk-\\tbinom{n-s+1}{k},\\ \\tbinom{sk-1}{k}\\Big\\}.$$",
+   "source_tex": "\\label{conj: EMC}\nFor $n\\ge sk$,\n\\begin{equation}\\label{eq: EMC statement}\ne_k(n,s) = \\max\\left\\{|\\mathcal{A}_1^{(k)}(n,s)|,|\\mathcal{A}_k^{(k)}(n,s)|\\right\\}.\n\\end{equation}",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2605.04379-02",
+   "label": "conj: EK",
+   "attribution": null,
+   "statement": "For a family $\\mathcal F\\subseteq 2^{[n]}$ let $\\nu(\\mathcal F)$ be the maximum number of pairwise disjoint members of $\\mathcal F$. Let $e(n,s)=\\max\\{|\\mathcal F|:\\mathcal F\\subseteq 2^{[n]},\\ \\nu(\\mathcal F)\\le s-1\\}$, i.e. the largest family of subsets of an $n$-element set with no $s$ pairwise disjoint members. Fix integers $s\\ge 2$ and $m\\ge 1$, and an integer $\\ell$ with $0<\\ell\\le\\lceil s/2\\rceil$. Put $n=sm+s-\\ell$ and define\n$$\\mathcal P(m,s,\\ell)=\\{P\\subseteq[n]:\\ |P|+|P\\cap[\\ell-1]|\\ge m+1\\},$$\nwhere $[\\ell-1]=\\{1,\\dots,\\ell-1\\}$ (empty if $\\ell=1$). So $\\mathcal P(m,s,\\ell)$ contains every set of size $\\ge m+1$, every $m$-set meeting $[\\ell-1]$, and some smaller sets. One checks that $\\nu(\\mathcal P(m,s,\\ell))<s$.\n**Conjecture (Frankl–Kupavskii).** $e(sm+s-\\ell,s)=|\\mathcal P(m,s,\\ell)|$.\nKnown cases: $\\ell=1$ (Kleitman), $\\ell=2$, $m=1$, $m=2$ (Kupavskii–Sokolov), and $s\\ge \\ell m+3\\ell+3$. The present paper proves an approximate version for $s>s_0(m,\\varepsilon)$ and $\\ell$ in a range that depends on $\\varepsilon$; the end of that statement is cut off in the excerpt.",
+   "source_tex": "\\label{conj: EK}\n    Suppose that $s\\ge 2$, $m\\ge 1$, and $n = sm+s-\\ell$ for some integer $0<\\ell\\le \\lceil \\frac s2\\rceil$. Then\n    \\begin{equation}\\label{eq007}\n        e(sm+s-\\ell,s) = |\\mathcal{P}(m,s,\\ell)|.\n    \\end{equation}",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Hypergraphs & Set Systems"
+}

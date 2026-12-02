@@ -1,0 +1,28 @@
+{
+ "arxiv": "2608.18967",
+ "version": "v1",
+ "title": "Exact random covers of metric trees: balanced rounding, duality, and sharp thresholds",
+ "authors": [
+  "Qi Wu",
+  "Yong Lu"
+ ],
+ "date": "2026-08-19",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "Norin and Turcotte's asymptotically sharp bound for graph burning [J. Combin. Theory Ser. B 168 (2024), 208--235] led them to an exact random-cover conjecture for finite metric trees. Let $U[0,r]$ be the uniform probability measure on $[0,r]$. They conjectured that every finite metric tree $T$ of length $L\\ge2r$ admits a probability measure on $0$-good ball covers whose expected radius measure is at most $(L/r)U[0,r]$. We prove the conjecture for every finite metric tree. We recast the bootstrapping calculation of Norin and Turcotte as a zero-error replacement certificate. The resulting local scale reduction, together with a three-piece decomposition and a macro-recursion, produces a fractional marked-ball cover with the exact radius budget. We then pass from the fractional cover to random finite covers by a compact rounding argument. For metric-tree balls, Tamir's balancedness theorem and standard balanced-matrix ideality provide the finite-dimensional integrality input. We also prove an arbitrary-budget duality criterion. If $0<R\\le L$ and $β$ is a finite positive Borel measure on $[0,R]$, then $β$ dominates the expected radius measure of a random $0$-good cover if and only if $σ(T)\\le\\int_{[0,R]}\\max_{v\\in T}σ(B_T(v,s))\\,dβ(s)$ for every finite positive Borel measure $σ$ on $T$; it is enough to test finite atomic measures. We use this criterion to extend the uniform range to every $r\\le L-\\operatorname{diam}(T)/2$, determine the exact range for equal-arm metric stars, and derive deterministic bounds, interval rigidity, and a diameter-defect stability estimate.",
+ "problems": [
+  {
+   "id": "2608.18967-01",
+   "label": "conj:burning",
+   "attribution": "Burning Number Conjecture",
+   "statement": "Let $G$ be a finite, simple, connected graph on $n\\ge1$ vertices, with shortest-path distance $d_G$. For a vertex $x$ and an integer $t\\ge0$, let $B_G(x,t)=\\{y\\in V(G): d_G(x,y)\\le t\\}$. A sequence of vertices $x_1,\\dots,x_k$ (repetitions allowed; this does not change the minimum) burns $G$ in $k$ rounds if $V(G)=\\bigcup_{i=1}^k B_G(x_i,k-i)$. The burning number $b(G)$ is the least such $k$. Conjecture: for every connected graph $G$ on $n$ vertices, $b(G)\\le\\lceil\\sqrt n\\rceil$. Since $b(G)=\\min_T b(T)$, where $T$ ranges over spanning trees of $G$, it is equivalent to prove the bound for all trees. Paths $P_n$ attain it with equality: $b(P_n)=\\lceil\\sqrt n\\rceil$.",
+   "source_tex": "\\label{conj:burning}\nIf $G$ is a connected graph on $n$ vertices, then $b(G)\\le\\lceil\\sqrt n\\rceil$.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Graph Theory"
+}

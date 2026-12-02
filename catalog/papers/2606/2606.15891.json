@@ -1,0 +1,39 @@
+{
+ "arxiv": "2606.15891",
+ "version": "v1",
+ "title": "On the number of symmetric chain decompositions of the minuscule lattices $L(m,n)$ and $M(n)$",
+ "authors": [
+  "Robert Dorward"
+ ],
+ "date": "2026-06-14",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "We study the problem of enumerating symmetric chain decompositions (SCDs) of the minuscule lattices $L(m,n)$ of partitions in an $m$ by $n$ box and $M(n)$ of partitions into distinct parts at most $n$. We shift the focus from constructing a single SCD to analyzing the global structure of the set of SCDs. Let $\\#SCD(P)$ be the number of symmetric chain decompositions of $P$. We give an explicit formula for $\\#SCD(L(2,n))$ based on inversion sets of permutations and conjecture that for fixed $m>1$ both $\\#SCD(L(m,n))$ and $\\#SCD(M(n))$ grow super-exponentially. These conjectures are supported by data produced by AlphaEvolve, an evolutionary coding agent from Google DeepMind, and are in the same vein as a recent paper of Tomon on the growth rate of $\\#SCD$ for the Boolean lattice and hypergrid. We make connections with crystal bases and show that the Lusztig involution (evacuation) extends to an involution on SCDs, which we use to show that $\\#SCD(M(n))$ is even for $n>2$. We use skew tableaux sequences, which are equivalent to SCDs, and describe a potential path forward for finding SCDs through a notion of tableaux avoidance. We discuss implications of the conjectures for the problem of computing plethysm coefficients and discuss connections to physics and geometry. We end with a list of conjectures, questions and open problems.",
+ "problems": [
+  {
+   "id": "2606.15891-01",
+   "label": "lconj",
+   "attribution": null,
+   "statement": "Let $L(m,n)$ be the poset of integer partitions $\\lambda=(\\lambda_1\\ge\\cdots\\ge\\lambda_m\\ge 0)$ with at most $m$ parts, each at most $n$ (Young diagrams fitting in an $m\\times n$ box), ordered by inclusion of Young diagrams. It is graded by $|\\lambda|$, with ranks $0,\\dots,mn$. A symmetric chain in $L(m,n)$ is a saturated chain $x_1\\lessdot x_2\\lessdot\\cdots\\lessdot x_k$ (each step a cover relation, i.e. adding one box) with $\\operatorname{rank}(x_1)+\\operatorname{rank}(x_k)=mn$. A symmetric chain decomposition (SCD) is a partition of the element set of $L(m,n)$ into symmetric chains. Let $\\#\\mathrm{SCD}(L(m,n))$ be the number of distinct SCDs (as unordered sets of chains).\nConjecture: for every fixed integer $m>1$ and every fixed $k\\in\\mathbb N$,\n$$\\lim_{n\\to\\infty}\\frac{\\#\\mathrm{SCD}(L(m,n))}{k^n}=\\infty,$$\ni.e. $\\#\\mathrm{SCD}(L(m,n))$ grows super-exponentially in $n$ for each fixed $m\\ge 2$.\nNote: for $m\\ge 7$ even the existence of a single SCD of $L(m,n)$ for all $n$ is an open problem (Stanley's question), so the conjecture in particular implies existence of SCDs for all large $n$ at each fixed $m$.",
+   "source_tex": "\\label{lconj}\nFor fixed $m>1$, for all fixed $k\\in\\N$, we have\n$$\\lim_{n\\rightarrow \\infty} \\frac{\\#\\SCD(L(m,n))}{k^n} = \\infty.$$",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2606.15891-02",
+   "label": "mconj",
+   "attribution": null,
+   "statement": "For $n\\ge 1$ let $M(n)$ be the poset of all partitions into distinct parts, each part at most $n$ (equivalently, all subsets of $\\{1,\\dots,n\\}$, the empty partition included). The order is containment of Young diagrams: $\\lambda=(\\lambda_1>\\dots>\\lambda_k)\\le\\mu=(\\mu_1>\\dots>\\mu_j)$ iff $k\\le j$ and $\\lambda_i\\le\\mu_i$ for all $i\\le k$. $M(n)$ is a graded distributive lattice of rank $N=n(n+1)/2$, graded by $|\\lambda|=\\sum\\lambda_i$. It is the minuscule lattice of type $B_n$ (equivalently, of the spin representation). A symmetric chain decomposition (SCD) of a graded poset $P$ of rank $N$ partitions $P$ into chains $x_r\\lessdot x_{r+1}\\lessdot\\dots\\lessdot x_{N-r}$. Each chain is saturated, so consecutive elements are cover relations, and runs from some rank $r$ up to rank $N-r$. Let $\\#\\mathrm{SCD}(P)$ be the number of distinct SCDs of $P$.\n\nConjecture: for every fixed $k\\in\\mathbb N$, $\\lim_{n\\to\\infty}\\#\\mathrm{SCD}(M(n))/k^n=\\infty$. That is, $\\#\\mathrm{SCD}(M(n))$ grows super-exponentially in $n$.\n\nRemark: the conjecture implies that $M(n)$ has an SCD for all sufficiently large $n$. This existence question is itself a long-standing open problem (Stanley 1980 proved that $M(n)$ is Sperner and rank-unimodal, but only by algebraic methods).",
+   "source_tex": "\\label{mconj}\nFor all fixed $k\\in\\N$, we have\n$$\\lim_{n\\rightarrow \\infty} \\frac{\\#\\SCD(M(n))}{k^n} = \\infty.$$",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Posets & Lattices"
+}

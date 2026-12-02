@@ -1,0 +1,40 @@
+{
+ "arxiv": "2611.21013",
+ "version": "v1",
+ "title": "The least Carmichael numbers with $k$ prime factors",
+ "authors": [
+  "Jonathan Webster",
+  "Sylvia Webster"
+ ],
+ "date": "2026-11-16",
+ "category": "math.NT",
+ "area": "Number Theory",
+ "abstract": "Let $S_k$ denote the least Carmichael number with exactly $k$ prime factors. Like the later searches of Pinch, our algorithm builds the prime factors of a candidate in increasing order and stops as soon as the preproduct $P$ satisfies $Pλ(P) > B$. At that point there is at most one possible cofactor, and we recover all of its prime factors at once in polynomial time. We prove an unconditional bound on the number of candidates the search examines, in terms of how far $B$ exceeds the product of the first $k$ primes. When the search is run in doubling passes, this gives a running time of $e^{O(k)} = S_k^{O(1/\\log k)}$ under a natural conjecture on the size of $S_k$. We also show that the constant in the exponent is sharp for the set of square-free numbers that the bound counts. Finally, we compute $S_k$ for every $k \\leq 64$; Pinch had computed it for $k \\leq 35$.",
+ "problems": [
+  {
+   "id": "2611.21013-01",
+   "label": "conj:U",
+   "attribution": null,
+   "statement": "A Carmichael number is a composite positive integer $n$ such that $a^{n-1}\\equiv 1 \\pmod n$ for every integer $a$ with $\\gcd(a,n)=1$. Equivalently (Korselt's criterion), $n$ is composite and square-free, and $p-1\\mid n-1$ for every prime $p\\mid n$. Every Carmichael number is odd and has at least 3 prime factors. For $k\\ge 3$, let $S_k$ be the least Carmichael number with exactly $k$ distinct prime factors. (This is well defined, since such numbers exist for every $k\\ge 3$.) For $k\\ge 3$, let $q=q(k)$ be the least positive real number (equivalently, the least prime) such that the interval $(q/2,q]$ contains at least $k$ primes. Then $(q/2,q]$ contains exactly $k$ primes. Let $U(k)$ be the product of these $k$ primes.\n\nConjecture: $S_k<U(k)$ for all $k\\ge 3$.\n\nExamples: $U(3)=7\\cdot 11\\cdot 13=1001>S_3=561$; $U(4)=11\\cdot13\\cdot17\\cdot19=46189>S_4=41041$; $U(5)=17\\cdot19\\cdot23\\cdot29\\cdot31=6678671>S_5=825265$. The paper says it computed $S_k$ for every $k\\le 64$, which presumably confirms the conjecture in that range.\n\nPossible ambiguity: the text says \"the least number $q$\". Taking $q$ to be the least real number or the least integer with this property gives the same prime $q$ and the same set of $k$ primes, so $U(k)$ is unaffected.",
+   "source_tex": "\\label{conj:U}\n$S_k<U(k)$ for all $k\\ge3$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2611.21013-02",
+   "label": "conj:lpf",
+   "attribution": null,
+   "statement": "A Carmichael number is a composite squarefree $n$ such that $p-1 \\mid n-1$ for every prime $p\\mid n$ (Korselt's criterion). For $k\\ge 3$, let $S_k$ be the least Carmichael number with exactly $k$ prime factors. A cyclic number is a positive integer $n$ with $\\gcd(n,\\varphi(n))=1$. Equivalently, $n$ is squarefree and no prime $q\\mid n$ divides $p-1$ for any prime $p\\mid n$; such prime sets are called \"admissible\". Every Carmichael number is cyclic. Let $C_k$ be the least cyclic number with exactly $k$ prime factors. Let $p_k$ be the $k$-th prime and $\\mathrm{lpf}(n)$ the least prime factor of $n$.\n\nConjecture (Webster–Webster):\n(i) $\\mathrm{lpf}(S_k)\\to\\infty$ as $k\\to\\infty$;\n(ii) $\\mathrm{lpf}(S_k)=o(p_k)$;\n(iii) $\\mathrm{lpf}(S_k)=\\mathrm{lpf}(C_k)$ for all sufficiently large $k$.\n\nData from the paper: the conjecture is consistent with the computed values for $k\\le 64$, where $\\mathrm{lpf}(S_k)=\\mathrm{lpf}(C_k)=19$ for $54\\le k\\le 64$. The statement is purely asymptotic, so no finite computation can confirm or refute it.",
+   "source_tex": "\\label{conj:lpf}\nThe least prime factor of $S_k$ tends to infinity with $k$, and it is $o(p_k)$.\nMoreover, it equals the least prime factor of $C_k$ for all sufficiently large $k$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Elementary Number Theory"
+}

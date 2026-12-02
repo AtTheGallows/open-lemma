@@ -1,0 +1,53 @@
+{
+ "arxiv": "2606.18048",
+ "version": "v5",
+ "title": "List coloring uncrowded hypergraphs at the shattering threshold",
+ "authors": [
+  "Abhishek Dhawan",
+  "Abhishek Methuku",
+  "Minh-Quan Vo"
+ ],
+ "date": "2026-06-16",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "A foundational theorem of Ajtai, Komlós, Pintz, Spencer, and Szemerédi asserts that every $n$-vertex $k$-uniform uncrowded hypergraph (i.e., with girth at least $5$) of maximum degree at most $Δ$ contains an independent set of size $cn(\\logΔ/Δ)^{\\frac{1}{k-1}}$ for some absolute constant $c>0$. Improving an earlier bound of Frieze and Mubayi, Iliopoulos showed that every such hypergraph has list chromatic number at most $(1+o(1))(k-1)(Δ/\\logΔ)^{\\frac{1}{k-1}}$. Determining the optimal leading constant in this bound remains a major open problem. A natural target, suggested by the coupon-collector heuristic, is $(k-1)^{\\frac{1}{k-1}}$, which also corresponds to the shattering threshold for coloring sparse random hypergraphs. Our main result shows that this target is attained: for every integer $k\\ge2$, every $k$-uniform uncrowded hypergraph of maximum degree at most $Δ$ satisfies: $$χ_\\ell(\\mathcal{H})\\le(1+o(1))\\Big((k-1)\\fracΔ{\\logΔ}\\Big)^{\\frac{1}{k-1}}.$$ In particular, this confirms a 2019 conjecture of Molloy for uncrowded hypergraphs. Building on this result, we prove that every $k$-uniform linear hypergraph of maximum degree at most $Δ$ has chromatic number at most $(c_k+o(1))(Δ/\\logΔ)^{\\frac{1}{k-1}}$, where $c_k\\to1$ as $k\\to\\infty$, thereby proving a conjecture of Verstraëte and Wilson on the independence number of linear hypergraphs in the stronger form of colorings. Our techniques also yield a palette sparsification theorem for uncrowded hypergraphs, partially answering a question of Casselgren and Eriksson.",
+ "problems": [
+  {
+   "id": "2606.18048-01",
+   "label": "conj: Molloy",
+   "attribution": "Molloy",
+   "statement": "Let $\\mathcal H$ be a $3$-uniform hypergraph (a finite set of vertices with a family of distinct $3$-element edges). A (Berge) cycle of length $\\ell\\ge 2$ is a sequence $v_1,e_1,v_2,e_2,\\dots,v_\\ell,e_\\ell$ of distinct vertices $v_i$ and distinct edges $e_i$ with $v_i,v_{i+1}\\in e_i$ (indices mod $\\ell$). The girth of $\\mathcal H$ is the length of a shortest cycle. Girth at least $4$ means that $\\mathcal H$ is linear (any two edges share at most one vertex) and has no Berge triangle (three edges pairwise meeting in three distinct vertices). The maximum degree is the largest number of edges containing a vertex. $\\chi(\\mathcal H)$ is the least $q$ such that the vertices can be colored with $q$ colors with no monochromatic edge.\n\nConjecture (Molloy, CanaDAM 2019): For every $\\varepsilon>0$ there exists $\\Delta_0$ such that every $3$-uniform hypergraph $\\mathcal H$ of girth at least $4$ and maximum degree at most $\\Delta\\ge\\Delta_0$ satisfies\n$$\\chi(\\mathcal H)\\le (1+\\varepsilon)\\sqrt{\\frac{2\\Delta}{\\log\\Delta}}.$$\n\nStatus: Dhawan–Methuku–Vo (2026) prove this, and also the list-coloring version, for uncrowded $3$-graphs. The abstract equates \"uncrowded\" with girth at least $5$, but the preceding text defines it in terms of a restricted kind of triangle. This is a source ambiguity: the exact uncrowded class (girth $\\ge5$ versus excluding only a special type of triangle) is not pinned down by the excerpt. The case of general girth-$4$ hypergraphs, which may contain the triangles that uncrowdedness excludes, is not covered by their theorem.",
+   "source_tex": "\\label{conj: Molloy}\nFor every $\\eps>0$, there exists $\\Delta_0 \\in \\N$ such that every $3$-uniform hypergraph $\\cH$ of girth at least $4$ and maximum degree at most $\\Delta \\ge \\Delta_0$ satisfies \\[\n\\chi(\\cH) \\leq (1+\\eps)\\sqrt{\\dfrac{2\\Delta}{\\log \\Delta}}.\n\\]",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2606.18048-02",
+   "label": "conj: linear-shattering",
+   "attribution": null,
+   "statement": "A $k$-uniform hypergraph $\\mathcal H=(V,E)$ is a finite set $V$ with a family $E$ of $k$-element subsets of $V$ (edges). It is \\emph{linear} if any two distinct edges share at most one vertex. The degree of a vertex is the number of edges containing it, and $\\Delta(\\mathcal H)$ is the maximum degree. A proper coloring is a map $c:V\\to[q]$ such that no edge is monochromatic; $\\chi(\\mathcal H)$ is the least such $q$. Here $\\log$ is the natural logarithm.\n\nConjecture (Dhawan–Methuku–Vo). Let $k\\ge 3$ be an integer and $\\varepsilon>0$. There exists $\\Delta_0=\\Delta_0(k,\\varepsilon)$ such that for every $\\Delta\\ge\\Delta_0$, every $k$-uniform linear hypergraph $\\mathcal H$ with maximum degree at most $\\Delta$ satisfies\n\\[\n\\chi(\\mathcal H)\\le (1+\\varepsilon)\\Big((k-1)\\frac{\\Delta}{\\log \\Delta}\\Big)^{\\frac{1}{k-1}}.\n\\]\nContext: the paper proves this (even for list coloring) for uncrowded hypergraphs (girth at least 5, i.e. linear and without 3-cycles of edges), confirming Molloy's 2019 conjecture in that setting, and proves for linear hypergraphs the bound $(c_k+o(1))(\\Delta/\\log\\Delta)^{1/(k-1)}$ with $c_k\\to1$; for $k=3$ (Steiner triple systems of order $N$) the currently known constant is $\\sqrt7$ against the conjectured $1$ (in units of $\\sqrt{N/\\log N}$), while the best known lower bound is $1/\\sqrt3$.",
+   "source_tex": "\\label{conj: linear-shattering}\nLet $k \\ge 3$ be an integer, and let $\\eps > 0$ be arbitrary. There exists $\\Delta_0 \\in \\N$ such that every $k$-uniform linear hypergraph $\\cH$ with maximum degree at most $\\Delta \\ge \\Delta_0$ satisfies\n\\[\n\\chi(\\cH) \\le (1+\\eps)\n{\\left((k-1)\\,\\frac{\\Delta}{\\log\\Delta}\\right)^{\\frac{1}{k-1}}}.\n\\]",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2606.18048-03",
+   "label": "conj: triangle-free-shattering",
+   "attribution": null,
+   "statement": "Let $k\\ge 3$ be an integer. A $k$-uniform hypergraph $\\mathcal H=(V,E)$ is a finite set $V$ together with a set $E$ of $k$-element subsets of $V$ (edges). The degree of a vertex is the number of edges that contain it, and $\\Delta(\\mathcal H)$ is the maximum degree. A (proper) coloring is a map $V\\to[q]$ under which no edge is monochromatic, and $\\chi(\\mathcal H)$ is the least such $q$. A *triangle* in $\\mathcal H$ (following Cooper–Mubayi and Li–Postle) is a choice of three distinct edges $e,f,g$ and three distinct vertices $u,v,w$ such that $\\{u,v\\}\\subseteq e$, $\\{v,w\\}\\subseteq f$, $\\{w,u\\}\\subseteq g$, and $\\{u,v,w\\}\\cap e\\cap f\\cap g=\\varnothing$. The hypergraph $\\mathcal H$ is triangle-free if it contains no triangle. $\\log$ is the natural logarithm.\n\n**Conjecture.** For every integer $k\\ge 3$ and every $\\varepsilon>0$ there exists $\\Delta_0$ such that every $k$-uniform triangle-free hypergraph $\\mathcal H$ with maximum degree at most $\\Delta$, where $\\Delta\\ge\\Delta_0$, satisfies\n$$\\chi(\\mathcal H)\\le (1+\\varepsilon)\\Big((k-1)\\frac{\\Delta}{\\log\\Delta}\\Big)^{\\frac1{k-1}}.$$\n\n(Note: the conjecture is stated for the ordinary chromatic number $\\chi$, not for the list chromatic number. The known bound for triangle-free hypergraphs (Li–Postle) has the same order of magnitude but a worse leading constant. For uncrowded hypergraphs, i.e. girth $\\ge5$, the paper proves this bound, even for list coloring.)",
+   "source_tex": "\\label{conj: triangle-free-shattering}\nLet $k \\ge 3$ be an integer, and let $\\eps > 0$ be arbitrary. There exists $\\Delta_0 \\in \\N$ such that every $k$-uniform triangle-free hypergraph $\\cH$ with maximum degree at most $\\Delta \\ge \\Delta_0$ satisfies\n\\[\n\\chi(\\cH) \\le (1+\\eps)\n{\\left((k-1)\\,\\frac{\\Delta}{\\log\\Delta}\\right)^{\\frac{1}{k-1}}}.\n\\]",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Graph Colouring"
+}

@@ -1,0 +1,28 @@
+{
+ "arxiv": "2607.00934",
+ "version": "v1",
+ "title": "On the Extended 1-2-3 Conjecture of Pilz",
+ "authors": [
+  "Philippa Holdridge",
+  "Péter Pál Pach"
+ ],
+ "date": "2026-07-01",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "We resolve (for all sufficiently large $n$) a conjecture of Pilz on the symmetric difference $AΔ(2A)Δ\\cdotsΔ(nA)$ for finite sets $A\\subseteq \\mathbb{N}$ of positive integers. We show that this set always has cardinality at least $n$ for large $n$.",
+ "problems": [
+  {
+   "id": "2607.00934-01",
+   "label": "pilz_conj",
+   "attribution": null,
+   "statement": "Let $\\mathbb N=\\{1,2,3,\\dots\\}$. For a finite set $A\\subseteq\\mathbb N$ and $k\\in\\mathbb N$ let $k\\cdot A=\\{ka : a\\in A\\}$, and let $\\Delta$ denote symmetric difference. Equivalently, $A\\ast[n]:=A\\,\\Delta\\,(2\\cdot A)\\,\\Delta\\cdots\\Delta\\,(n\\cdot A)$ is the set of $x\\in\\mathbb N$ for which the number of pairs $(a,k)\\in A\\times\\{1,\\dots,n\\}$ with $ak=x$ is odd.\n\nConjecture (Pilz; Huang–Ke–Pilz, \"Extended 1-2-3 Conjecture\"): for every finite **nonempty** $A\\subseteq\\mathbb N$ and every $n\\in\\mathbb N$,\n$$|A\\,\\Delta\\,(2\\cdot A)\\,\\Delta\\cdots\\Delta\\,(n\\cdot A)|\\ge n.$$\n(The source writes \"A finite\" without saying nonempty; for $A=\\emptyset$ the left side is 0, so nonemptiness must be assumed, as in the paper's Theorem.)\n\nEquivalent algebraic form: in the polynomial ring $\\mathbb F_2[x_p : p \\text{ prime}]$ identify $m=\\prod p^{e_p}$ with the monomial $\\prod x_p^{e_p}$. With $g_n=\\sum_{k=1}^n x^{(k)}$, the conjecture says every nonzero multiple $f\\cdot g_n$ has at least $n$ monomials (wlog only variables for primes $\\le n$ matter).\n\nKnown status: true for $n\\le 6$ (Pilz 1992), true for $A=[k]$ (Huang–Ke–Pilz; Pach–Szabó), and true for all $n\\ge N=2(3^{80}-321)\\approx 3\\cdot10^{38}$ (Holdridge–Pach, this paper). Open for $7\\le n< N$.",
+   "source_tex": "\\label{pilz_conj}\nFor any $A\\subseteq \\bN$ finite and $n\\in \\bN$,\n\\[|A\\:\\Delta\\: (2\\cdot A)\\:\\Delta\\cdots \\Delta\\: (n\\cdot A)|\\ge n.\\]",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Designs & Codes"
+}

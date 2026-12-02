@@ -1,0 +1,29 @@
+{
+ "arxiv": "2609.12255",
+ "version": "v1",
+ "title": "Nonvanishing higher Specht polynomials and a construction for three row and hook shape Garsia--Procesi modules",
+ "authors": [
+  "Raymond Chou",
+  "Maria Gillespie",
+  "Mitsuki Hanada"
+ ],
+ "date": "2026-09-10",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "Given a polynomial ring quotient $R=\\mathbb{C}[x_1,\\ldots,x_n]/I$ with an action of the symmetric group induced by permuting the variables, a higher Specht basis is a collection of bases for each irreducible $\\mathfrak{S}_n$-module in its decomposition that mimics the behavior of the classical Specht polynomial construction in the lowest degrees. Higher Specht bases have now been constructed for the coinvariant ring, the full polynomial ring, the rings $R_{n,k}$ appearing in the $t=0$ Delta conjecture, the hook shape Garsia-Haiman modules, and the two-row Garsia-Procesi modules, and more. We establish a general theory for determining when a higher Specht polynomial is nonzero, and give a proof of a conjectural higher Specht basis for all Garsia-Procesi modules in the cases of three row shapes and hook shapes.",
+ "problems": [
+  {
+   "id": "2609.12255-01",
+   "label": "conj: new higher specht",
+   "attribution": null,
+   "statement": "Setup. Let $n\\ge1$ and $\\mu\\vdash n$. Let $I_\\mu\\subseteq\\mathbb{C}[x_1,\\dots,x_n]$ be the Tanisaki ideal. Equivalently (Bergeron–Garsia), $f\\in I_\\mu$ iff $f(\\partial)\\,g_T=0$ for all $T\\in\\mathrm{SYT}(\\mu)$, where $g_T=\\prod_{\\text{columns }c\\text{ of }T}\\prod_{i\\text{ above }j\\text{ in }c}(x_i-x_j)$ is the Specht polynomial. The Garsia–Procesi module is $R_\\mu=\\mathbb{C}[x_1,\\dots,x_n]/I_\\mu$. It is graded, $\\mathfrak S_n$ acts on it by permuting variables, and as an ungraded module it is $\\mathrm{Ind}_{\\mathfrak S_\\mu}^{\\mathfrak S_n}1$. Its graded Frobenius characteristic is $\\sum_\\lambda \\widetilde K_{\\lambda\\mu}(q)s_\\lambda$, so $\\dim R_\\mu=n!/\\prod_i\\mu_i!$. For $\\mu=(1^n)$ this is the coinvariant ring $R_n$.\n\nCoinvariant higher Specht basis (Ariki–Terasoma–Yamada). For $S,T\\in\\mathrm{SYT}(\\lambda)$, $\\lambda\\vdash n$, let $\\mathrm{cc}(S)$ be the cocharge tableau of $S$. This is a filling of $\\lambda$ whose total sum is the cocharge of the reading word of $S$. Set $x_T^{\\mathrm{cc}(S)}=\\prod_{\\text{cells }b\\in\\lambda}x_{T(b)}^{\\mathrm{cc}(S)(b)}$ and $F_T^S=\\varepsilon_T\\,x_T^{\\mathrm{cc}(S)}$. Here $\\varepsilon_T=\\sum_{\\sigma\\in C(T)}\\sum_{\\tau\\in R(T)}\\mathrm{sgn}(\\sigma)\\,\\sigma\\tau$ is the Young symmetrizer, built from the column group $C(T)$ and the row group $R(T)$ of $T$. The set $\\{F_T^S\\}$ over all $\\lambda$ and all $S,T\\in\\mathrm{SYT}(\\lambda)$ is a higher Specht basis of $R_n$.\n\nCatabolizability. For $S\\in\\mathrm{SYT}_n$, $\\mathrm{ctype}(S)$ is the catabolizability type (Shimozono–Weyman / Lascoux). Write $\\mathrm{SYT}^{\\unrhd\\mu}=\\{S\\in\\mathrm{SYT}_n:\\mathrm{ctype}(S)\\unrhd\\mu\\}$, where $\\unrhd$ is dominance order. Lascoux's result gives $\\widetilde K_{\\lambda\\mu}(q)=\\sum_{S\\in\\mathrm{SYT}(\\lambda)\\cap\\mathrm{SYT}^{\\unrhd\\mu}}q^{\\mathrm{cc}(S)}$.\n\nDefinition of a higher Specht basis of $R_\\mu$. This is a basis of $R_\\mu$ made of the images of homogeneous polynomials, indexed as $\\{F_T^S\\}$. For each fixed $S$ of shape $\\lambda$, the elements $\\{F_T^S: T\\in\\mathrm{SYT}(\\lambda)\\}$ span a copy of the irreducible module $V_\\lambda$ and transform like the Specht basis.\n\nConjecture (Chou–Hanada). Let $\\mathcal B_\\mu=\\{F_T^S : S\\in\\mathrm{SYT}^{\\unrhd\\mu},\\ T\\in\\mathrm{SYT}(\\mathrm{sh}(S))\\}$. Then the images of $\\mathcal B_\\mu$ in $R_\\mu$ form a higher Specht basis of $R_\\mu$.\n\nRemark. By Lascoux's formula, $|\\mathcal B_\\mu|=\\dim R_\\mu$, with matching degrees and shapes. So the conjecture is equivalent to the linear independence of the images of $\\mathcal B_\\mu$ modulo $I_\\mu$, and it suffices to check this degree by degree.\n\nPossible ambiguities. Fixing the statement exactly requires the precise conventions for: the cocharge tableau $\\mathrm{cc}(S)$; the order of the row and column factors in $\\varepsilon_T$; and the definition of ctype. The excerpt does not define these, although they follow the cited standard sources.\n\nStatus. The paper proves the conjecture when $\\mu$ has at most three rows and when $\\mu$ is a hook. The two-row case was already known. The general case remains open.",
+   "source_tex": "\\label{conj: new higher specht}\nLet $\\BBB_\\mu:=\\{F_T^S: S\\in \\SYT^{\\unrhd \\mu}, \\sh(S) = \\sh(T)\\}$ be the subset of the higher Specht basis of $R_n$ indexed by $S\\in \\SYT^{\\unrhd\\mu}$.\nThe set $\\BBB_\\mu$ is a higher Specht basis of $R_\\mu$.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Symmetric Functions"
+}

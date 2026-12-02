@@ -1,0 +1,68 @@
+{
+ "arxiv": "2609.18476",
+ "version": "v2",
+ "title": "Finite and infinite barrycades",
+ "authors": [
+  "Michał Dębski",
+  "Jarosław Grytczuk",
+  "Paweł Naroski",
+  "Bartłomiej Pawlik",
+  "Jakub Przybyło",
+  "Małgorzata Śleszyńska-Nowak"
+ ],
+ "date": "2026-09-16",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "An $n$-barrycade of height $h$ is a set of $h$ permutations of $[n]$ such that all the prefix sums are different. This notion was described in 2020 by Richard Guy, together with the central problem to determine for which values of $n$ there exists a break-free $n$-barrycade, that is, one in which every possible prefix sum from $1$ to $\\frac{n(n+1)}{2}-1$ is covered. The height of such barrycade would be $\\frac{n+2}{2}$. We prove that barrycades of linear height exist for infinitely many sizes: there is a constant $c>0$ such that for infinitely many positive integers $n$ there exists an $n$-barrycade of height at least $cn$. We also explore an infinite variant of the problem and propose three constructions -- greedy, grasshopper and precise grasshopper -- that give increasingly more satisfying results. Along the way we encounter new integer sequences and formulate conjectures concerning omitted elements, missing partial sums, and word representations of infinite barrycades, which are firmly supported by computational data.",
+ "problems": [
+  {
+   "id": "2609.18476-01",
+   "label": "Guyc",
+   "attribution": null,
+   "statement": "For a permutation $\\pi=(\\pi(1),\\dots,\\pi(n))$ of $[n]=\\{1,\\dots,n\\}$, let $S_\\pi=\\{\\pi(1),\\ \\pi(1)+\\pi(2),\\ \\dots,\\ \\pi(1)+\\cdots+\\pi(n-1)\\}$ be its set of proper prefix sums. It has exactly $n-1$ elements, all in $[N]$, where $N=\\frac{n(n+1)}{2}-1=\\frac{(n-1)(n+2)}{2}$. An $n$-barrycade of height $h$ is a tuple $(\\pi_1,\\dots,\\pi_h)$ of permutations of $[n]$ whose sets $S_{\\pi_1},\\dots,S_{\\pi_h}$ are pairwise disjoint. It is break-free if $\\bigcup_{i=1}^h S_{\\pi_i}=[N]$. This forces $h(n-1)=N$, so $h=\\frac{n+2}{2}$ and $n$ is even (or $n=1$). Equivalently, a rectangle of length $n(n+1)/2$ and height $(n+2)/2$ can be tiled by rows, each row a sequence of logs of lengths $1,\\dots,n$ in some order, so that no two rows have an interior break at the same position and every position $1,\\dots,N$ is a break in some row.\n\nConjecture (Guy, 2020): for every even $n\\ge 2$ there exists a break-free $n$-barrycade.\n\n(The conjecture is known to hold computationally for all even $n\\le 98$.)",
+   "source_tex": "\\label{Guyc}\nFor every even $n$ there exists a break-free $n$-barrycade.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2609.18476-02",
+   "label": null,
+   "attribution": null,
+   "statement": "**Construction (greedy $\\mathbb{N}$-quasi-barrycade $B_\\varrho$).** Rows $\\varrho_1,\\varrho_2,\\dots$ are infinite sequences of distinct positive integers. They are built one after another, and each row is built term by term. Let $S_{<r}$ be the set of all prefix sums $\\varrho_j(1)+\\dots+\\varrho_j(k)$, for $j<r$ and $k\\ge1$. Suppose a prefix $\\varrho_r(1),\\dots,\\varrho_r(k-1)$ has been built, with sum $s$. Then $\\varrho_r(k)$ is the smallest positive integer $x$ that does not already appear in the prefix and satisfies $s+x\\notin S_{<r}$. (This rule is reconstructed from the data in the paper. The defining proof of the earlier theorem is not in the excerpt. The rule reproduces the listed rows exactly: $\\varrho_1=(1,2,3,\\dots)$, $\\varrho_2=(2,3,4,\\dots)$, $\\varrho_3=(4,3,1,5,6,\\dots)$, $\\varrho_4=(11,1,4,2,5,6,3,7,8,9,12,\\dots)$.) Such an $x$ always exists, because $S_{<r}\\cap[1,M]$ is finite for every $M$. The prefix sums of different rows are therefore pairwise distinct. Note that $\\varrho_r(1)=\\min(\\mathbb{N}\\setminus S_{<r})$.\n\n**Conjecture.**\n(1) For every $r\\ge2$ there is a unique positive integer $N_r$ with $\\mathbb{N}\\setminus\\{\\varrho_r(k):k\\ge1\\}=\\{N_r\\}$. That is, every row except the first omits exactly one positive integer.\n(2) Define A399907$(i)=N_i$ (the omitted number of row $i$; the data give $N_2=1$, $N_3=2$, $N_4=10$, $N_5=16,\\dots$) and A399908$(i)=\\varrho_i(1)$ (values $1,2,4,11,17,30,\\dots$). Then A399908$(i)=$A399907$(i)+1$, i.e. $N_i=\\varrho_i(1)-1$.\n\n**Range ambiguity.** The paper's statement says \"for every $i\\ge3$\". But at $i=3$ we have $\\varrho_3(1)=4$ and $N_3=2$, so the identity fails. The surrounding text says the relation was observed \"for every $i\\ge4$\", so the intended range is presumably $i\\ge4$.",
+   "source_tex": "The following two statements hold.\n\\begin{enumerate}\n\\item Every row of $B_\\varrho$, except the first one, omits exactly one positive integer, that is, for each $r\\geqslant 2$ there exists a unique positive integer $N_r$ such that\n$$\\mathbb{N}\\setminus \\{\\varrho_r(k): k\\geqslant 1\\}=\\{N_r\\}.$$\n\\item $\\oeis{A399908}(i)=\\oeis{A399907}(i)+1$ for every $i\\geqslant 3$.\n\\end{enumerate}",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2609.18476-03",
+   "label": null,
+   "attribution": null,
+   "statement": "**Definitions.** An $\\mathbb N$-barrycade is a family of permutations of $\\mathbb N=\\{1,2,3,\\dots\\}$, called rows, such that no positive integer is a prefix (partial) sum of two different rows.\n\nThe *grasshopper* $\\mathbb N$-barrycade $B_\\psi=\\{\\psi_1,\\psi_2,\\dots\\}$ is built one row at a time. The rule below is reconstructed from the paper's proof sketch and from the listed data; the paper's Algorithm \\ref{alpsi} itself is not reproduced in the excerpt. Let $S_{<i}$ be the set of all partial sums of $\\psi_1,\\dots,\\psi_{i-1}$.\n\n- **Start of row $\\psi_i$.** The first term $K'$ is the least positive integer $K'\\ne 1$ with $K'\\notin S_{<i}$ and $K'+1\\notin S_{<i}$. The row begins $(K',1)$.\n- **Extension step.** Let $P$ be the current prefix, with sum $s_P$. Let $K$ be the least positive integer not yet used in $P$. Let $K'$ be the least unused integer with $K'\\ne K$ such that $s_P+K'\\notin S_{<i}$ and $s_P+K'+K\\notin S_{<i}$. Append $K',K$ in that order.\n\nThe paper shows that such a $K'$ always exists, so each row is a permutation of $\\mathbb N$ and the rows have pairwise disjoint sets of partial sums. This reconstruction reproduces the published rows:\n- $\\psi_1=(2,1,4,3,6,5,\\dots)$\n- $\\psi_2=(4,1,6,2,7,3,9,5,\\dots)$\n- $\\psi_3=(8,1,3,2,10,\\dots)$\n- $\\psi_4=(17,1,7,2,\\dots)$\n\nThe first terms are $a_i=\\psi_i(1)$ (OEIS A399897): $2,4,8,17,30,44,75,\\dots$. This sequence is strictly increasing.\n\nLet A399898 be the set of positive integers that are not a partial sum of any row of $B_\\psi$. It begins $1,6,15,19,22,26,33,41,54,\\dots$. Since $a_i$ is increasing, an integer $x$ is missed exactly when the rows $\\psi_1,\\dots,\\psi_j$ with $a_j\\le x<a_{j+1}$ do not cover it.\n\n**Conjecture.** The set A399898 is infinite. That is, infinitely many positive integers are not partial sums of any row $\\psi_i$ of $B_\\psi$.\n\n(Ambiguity note: the exact tie-breaking rules of the paper's algorithm for $B_\\psi$ are not shown in the excerpt. The rule above is the natural reading of the proof and matches all printed data.)",
+   "source_tex": "The sequence \\oeis{A399898} is infinite.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2609.18476-04",
+   "label": null,
+   "attribution": null,
+   "statement": "An $\\mathbb{N}$-barrycade is a (possibly infinite) family of permutations $\\psi_1,\\psi_2,\\dots$ of $\\mathbb{N}=\\{1,2,\\dots\\}$ such that all prefix sums $\\psi_i(1)+\\dots+\\psi_i(k)$ ($i\\ge1$, $k\\ge1$) are pairwise distinct, both within a row and across rows. Let $P_{r}$ be the set of all prefix sums of rows $\\psi_1,\\dots,\\psi_r$. The greedy grasshopper $\\mathbb{N}$-barrycade $G_\\psi=\\{\\psi_1,\\psi_2,\\dots\\}$ is built row by row by a deterministic algorithm (Algorithm \"alGpsi\" in the paper): each row starts with a first term determined by the \"first available free position\" rule relative to $P_{r-1}$, and is then continued greedily, appending the smallest unused number when admissible and otherwise doing a \"grasshopper jump\" (appending some $K'\\ne K$ followed by the smallest unused $K$), so that every row is a permutation of $\\mathbb{N}$. The first rows are $\\psi_1=(1,2,3,4,\\dots)$, $\\psi_2=(4,1,2,6,3,8,5,10,7,12,9,\\dots)$, $\\psi_3=(8,1,2,3,4,5,9,6,11,7,13,10,\\dots)$, $\\psi_4=(19,1,2,3,5,4,6,7,10,8,9,11,\\dots)$; the first terms of the rows form OEIS A399902: $1,4,8,19,26,42,51,72,102,\\dots$. Let A399903 be the increasing sequence of positive integers that are never a prefix sum of any row of $G_\\psi$; it begins $2,12,17,35,37,62,77,84,90,93,100,113,118,129,151,\\dots$.\nConjecture: A399903 is infinite, i.e. infinitely many positive integers are never covered as prefix sums by $G_\\psi$.\nNote on ambiguity: the precise rules of the algorithm (in particular the exact choice of the first term of each row, since e.g. 2 is the smallest uncovered number after row 1 yet row 2 starts with 4, and the exact grasshopper-jump rule) are given in the paper's Algorithm alGpsi, which is not included in the excerpt; the statement is only pinned down by reference to that algorithm and the listed initial data.",
+   "source_tex": "The sequence \\oeis{A399903} is infinite.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Permutations & Patterns"
+}

@@ -1,0 +1,51 @@
+{
+ "arxiv": "2611.28178",
+ "version": "v2",
+ "title": "The Tate Conjecture in Positive Characteristic",
+ "authors": [
+  "Yunhao Sun"
+ ],
+ "date": "2026-11-20",
+ "category": "math.NT",
+ "area": "Number Theory",
+ "abstract": "Let $\\mathcal{Z}(n)$ be Bloch's cycle complex and $\\mathbb{Z}(n)^c$ be the complex that compute continuous étale cohomology. Kahn observed that the Tate conjecture for a finite field is equivalent to the map $\\mathcal{Z}(n)\\otimes\\mathbb{Z}(0)^c\\to\\mathbb{Z}(n)^c$ being isomorphism. Later, Kahn found that the Tate conjecture for a finite field is equivalent to $Ω_\\ell(\\mathbb{Z}_\\ell)\\in DM^{\\text{eff}}_{\\text{ét}}(k)$, where $Ω_\\ell$ is the right adjoint of the $\\ell$-adic realisation functor. In this note, using the Dwyer-Greenlees equivalence between $\\ell$-completed objects and $\\ell$-torsion objects, we prove that $Ω_\\ell(\\mathbb{Z}_\\ell)\\in DM^{\\text{eff}}_{\\text{ét}}(k)$, and consequently, based on Kahn's early work, the Tate conjecture at positive characteristics.",
+ "problems": [
+  {
+   "id": "2611.28178-01",
+   "label": "cohomological",
+   "attribution": "Tate",
+   "statement": "Let $k$ be a field finitely generated over its prime field, $\\overline{k}$ a separable closure, and $\\ell$ a prime different from $\\operatorname{char}(k)$. Let $X$ be a smooth projective $k$-scheme, $\\overline{X}=X\\times_k\\overline{k}$, and $r\\ge 0$. Let $CH^r(X)$ be the Chow group of codimension-$r$ algebraic cycles on $X$ modulo rational equivalence. Let $\\mathrm{cl}: CH^r(X)\\otimes\\mathbb{Q}_\\ell\\to H^{2r}_{\\text{ét}}(\\overline{X},\\mathbb{Q}_\\ell(r))$ be the $\\ell$-adic cycle class map. It is contravariant, compatible with products, and compatible with degree on $0$-cycles. Its image lies in the $\\mathrm{Gal}(\\overline{k}/k)$-invariants.\n\nConjecture (Tate): the induced map $\\mathrm{cl}: CH^r(X)\\otimes\\mathbb{Q}_\\ell\\to H^{2r}_{\\text{ét}}(\\overline{X},\\mathbb{Q}_\\ell(r))^{\\mathrm{Gal}(\\overline{k}/k)}$ is surjective.\n\nRemarks:\n- The source writes $\\overline{k}$ for the algebraic closure. For non-perfect $k$ one should use the separable closure.\n- The source does not state the condition $\\ell\\neq\\operatorname{char}k$, but it is implicit.\n- The paper claims a proof for finite fields (positive characteristic) through Kahn's motivic reformulations. The statement as posed covers all finitely generated fields, including characteristic $0$.",
+   "source_tex": "\\label{cohomological}\nLet $k$ be a finitely generated field and $X$ a smooth projective scheme over $k$. The $\\ell$-adic cycle class map\n$$\\text{cl}:CH^r(X)\\otimes\\IQ_\\ell\\to H^{2r}_{\\text{\\'et}}(\\overline{X},\\IQ_\\ell(r))^{\\Gal(\\overline{k}/k)}$$ is surjective.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2611.28178-02",
+   "label": null,
+   "attribution": "Tate",
+   "statement": "Let $k$ be a finitely generated field (over its prime field), $\\bar k$ an algebraic closure, $\\ell$ a prime different from $\\operatorname{char}(k)$, and $X$ a smooth projective $k$-scheme with $\\overline{X}=X\\times_k\\bar k$. Let $G_k=\\mathrm{Gal}(\\bar k/k)$ (the absolute Galois group, i.e. $\\mathrm{Gal}(k^{\\mathrm{sep}}/k)$) act continuously on the $\\ell$-adic étale cohomology $H^{2r}_{\\text{ét}}(\\overline{X},\\mathbb{Q}_\\ell(r))$.\n\nConjecture (Tate, semisimplicity). The $G_k$-representation $H^{2r}_{\\text{ét}}(\\overline{X},\\mathbb{Q}_\\ell(r))$ is semisimple. (A weaker standard variant asks only that the action is semisimple at the eigenvalue $1$: the natural map $H^{2r}(\\overline X,\\mathbb{Q}_\\ell(r))^{G_k}\\to H^{2r}(\\overline X,\\mathbb{Q}_\\ell(r))_{G_k}$ from invariants to coinvariants is an isomorphism. Over a finite field this means Frobenius acts semisimply on the generalized eigenspace for the eigenvalue $1$.)\n\nAmbiguity: the source literally says that the invariant subspace $H^{2r}_{\\text{ét}}(\\overline{X},\\mathbb{Q}_\\ell(r))^{\\mathrm{Gal}(\\bar k/k)}$ is a semisimple representation. Read literally this is trivial, since $G_k$ acts trivially on its invariants. The intended statement is almost certainly one of the two versions above, i.e. semisimplicity of the whole module or at the eigenvalue $1$.",
+   "source_tex": "For every $X$ as above, $H^{2r}_{\\text{\\'et}}(\\overline{X},\\IQ_\\ell(r))^{\\Gal(\\overline{k}/k)}$ is a semi-simple representation of $\\Gal(\\overline{k}/k)$.",
+   "self_contained": false,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2611.28178-03",
+   "label": null,
+   "attribution": "Tate",
+   "statement": "Let $k=\\mathbb{F}_q$ be a finite field and $X$ a smooth projective scheme over $k$ of dimension $d$. Let $Z(X,t)=\\exp\\left(\\sum_{m\\ge1}\\#X(\\mathbb{F}_{q^m})\\,t^m/m\\right)$ be its Hasse–Weil zeta function; by Grothendieck–Deligne, $Z(X,t)=\\prod_{i=0}^{2d}P_i(t)^{(-1)^{i+1}}$, where $P_i(t)=\\det(1-F t\\mid H^i_{\\text{ét}}(\\overline{X},\\mathbb{Q}_\\ell))$ and $F$ is the geometric Frobenius. For $0\\le j\\le d$, let $A^j_{\\text{num}}(X)=\\mathcal{Z}^j(X)\\otimes\\mathbb{Q}/\\sim_{\\text{num}}$ be the $\\mathbb{Q}$-vector space of codimension-$j$ algebraic cycles on $X$ with rational coefficients modulo numerical equivalence (it is known to be finite-dimensional). Conjecture (Tate): for each $j$, the order of the pole of $Z(X,t)$ at $t=q^{-j}$ equals $\\dim_{\\mathbb{Q}}A^j_{\\text{num}}(X)$. (By the Weil conjectures, only $P_{2j}$ can vanish at $t=q^{-j}$, so the pole order is the multiplicity of $q^j$ as an eigenvalue of $F$ on $H^{2j}$, counted as a root of the characteristic polynomial, i.e. the dimension of the generalized eigenspace. The statement is known to be equivalent to the conjunction of: the $\\ell$-adic Tate conjecture for $X$ in codimension $j$, semisimplicity of $F$ on the generalized $q^j$-eigenspace, and the coincidence of homological and numerical equivalence in codimension $j$ with $\\mathbb{Q}$-coefficients. The source does not say whether $X$ is assumed geometrically connected; this does not affect the statement.)",
+   "source_tex": "Let $k$ be a finite field and $X$ a smooth projective scheme over $k$. Then the order of the pole of $Z(X,t)$ at $t=q^{-j}$ is $\\dim_\\IQ(A^j_{\\text{num}}(X))$. Here $A^j_{\\text{num}}(X)$ is the group of algebraic cycles modulo numerical equivalence.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Arithmetic Geometry"
+}

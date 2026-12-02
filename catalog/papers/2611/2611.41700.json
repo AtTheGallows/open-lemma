@@ -1,0 +1,29 @@
+{
+ "arxiv": "2611.41700",
+ "version": "v1",
+ "title": "$p$-energy lower bounds for vector chromatic numbers",
+ "authors": [
+  "Clive Elphick",
+  "Abhay Jayarajan",
+  "M. Rajesh Kannan"
+ ],
+ "date": "2026-11-30",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "Let $G$ be a simple graph on $n$ vertices and let $\\mathcal{E}^+_p(G)$ and $\\mathcal{E}^-_p(G)$ denote the positive and negative $p$-energy of $G$ respectively. Elphick, Tang and Zhang proved that for $p \\ge 0$: \\[ χ_f(G) \\ge 1 +\\max\\left \\{ \\frac{\\mathcal{E}_p^+(G)}{\\mathcal{E}_p^-(G)}, \\frac{\\mathcal{E}_p^-(G)}{\\mathcal{E}_p^+(G)} \\right \\}^{\\frac{1}{|p - 1|}}, \\] where $χ_f(G)$ denotes the fractional chromatic number and the right-hand side at $p=1$ is interpreted by continuity. They conjectured that this bound is valid for the vector chromatic number, $χ_v(G)$, for $p \\geq 2$. We prove the analogous bound for the strict vector chromatic number $χ_{sv}(G)$ for every real $p \\geq 2$. We also prove the conjecture for all integers $p \\geq 2$ and reals $p \\geq n-1$. We also extend the range of $p < 2$ for which counterexamples are known.",
+ "problems": [
+  {
+   "id": "2611.41700-01",
+   "label": "con:chi_v_conj",
+   "attribution": null,
+   "statement": "Let $G$ be a finite simple graph on $n$ vertices with at least one edge, and let $\\lambda_1\\ge\\dots\\ge\\lambda_n$ be the eigenvalues of its adjacency matrix $A$. For real $p\\ge 0$ define the positive and negative $p$-energies\n$$\\mathcal{E}_p^+(G)=\\sum_{\\lambda_i>0}\\lambda_i^p,\\qquad \\mathcal{E}_p^-(G)=\\sum_{\\lambda_i<0}|\\lambda_i|^p .$$\nA vector $k$-coloring ($k\\in\\mathbb{R}$, $k\\ge 2$) assigns to each vertex $u$ a unit vector $t_u$ in some Euclidean space such that $\\langle t_u,t_v\\rangle\\le -1/(k-1)$ for every edge $uv$; the vector chromatic number is $\\chi_v(G)=\\inf\\{k\\ge2: G\\text{ has a vector }k\\text{-coloring}\\}$ (equivalently, Schrijver's $\\vartheta'(\\overline G)$). (The strict version, with equality on edges, gives $\\chi_{sv}(G)=\\vartheta(\\overline G)\\ge\\chi_v(G)$.)\n\nConjecture (Elphick–Tang–Zhang, Conj. 6.3): for every real $p\\ge 2$ and every such graph $G$,\n$$\\chi_v(G)\\ \\ge\\ 1+\\max\\left\\{\\frac{\\mathcal{E}_p^+(G)}{\\mathcal{E}_p^-(G)},\\frac{\\mathcal{E}_p^-(G)}{\\mathcal{E}_p^+(G)}\\right\\}^{1/(p-1)}.$$\n\nStatus from the source paper: proved for $\\chi_{sv}$ for all real $p\\ge2$; proved for $\\chi_v$ for all integers $p\\ge2$ and all reals $p\\ge n-1$ (and $p\\to\\infty$ is Hoffman's bound, known). Hence the remaining open part is: non-integer real $p\\in(2,n-1)$, and only for graphs with $\\chi_v(G)<\\chi_{sv}(G)$ (otherwise it follows from the $\\chi_{sv}$ result).",
+   "source_tex": "\\label{con:chi_v_conj}\nFor all $p \\ge 2$, the vector chromatic number of any graph $G$ satisfies\n\\[\n\\chi_v(G) \\ge 1 +\\max\\left \\{ \\frac{\\mathcal{E}_p^+(G)}{\\mathcal{E}_p^-(G)}, \\frac{\\mathcal{E}_p^-(G)}{\\mathcal{E}_p^+(G)} \\right \\}^{\\frac{1}{p - 1}}.\n\\]",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Spectral Graph Theory"
+}

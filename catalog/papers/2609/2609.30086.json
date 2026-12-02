@@ -1,0 +1,27 @@
+{
+ "arxiv": "2609.30086",
+ "version": "v1",
+ "title": "Primality of dilated closed path polyominoes",
+ "authors": [
+  "Niall Larney"
+ ],
+ "date": "2026-09-24",
+ "category": "math.AC",
+ "area": "Algebra",
+ "abstract": "In this paper we define a novel product on polyominoes called the tensor product of polyominoes. Using a special case of this product which we name a dilation, we construct a new class of polyominoes called the dilated closed paths. This class is a ''thick'' generalization of Cisto and Navarra's class of closed paths (arXiv:2006.13935). We prove the Zig-Zag Walk Conjecture for this new class thereby fully characterizing primality for its associated polyomino ideals.",
+ "problems": [
+  {
+   "id": "2609.30086-01",
+   "label": "Conj:ZZW",
+   "attribution": "Zig-Zag Walk Conjecture",
+   "statement": "**Setup.** A cell is a unit square $[a,a+(1,1)]$ with $a\\in\\mathbb Z^2$. A polyomino $\\mathcal P$ is a finite nonempty set of cells such that any two cells are joined by a sequence of cells in $\\mathcal P$ in which consecutive cells share an edge. $V(\\mathcal P)$ is the set of vertices of its cells. For $a=(a_1,a_2)$ and $b=(b_1,b_2)$ in $\\mathbb Z^2$ with $a_1<b_1$ and $a_2<b_2$, the interval $[a,b]$ is the rectangle with diagonal corners $a,b$ and anti-diagonal corners $(a_1,b_2)$ and $(b_1,a_2)$. It is an *inner interval* if every cell inside it belongs to $\\mathcal P$. An *edge interval* of $\\mathcal P$ is a maximal horizontal or vertical lattice segment $[c,d]$ all of whose unit edges are edges of cells of $\\mathcal P$. Let $K$ be a field and $S=K[x_v : v\\in V(\\mathcal P)]$. The *polyomino ideal* is $I_{\\mathcal P}=(x_a x_b - x_c x_d : [a,b] \\text{ an inner interval with anti-diagonal corners } c,d)\\subseteq S$.\n\n**Zig-zag walk** (Mascia–Rinaldo–Romeo 2020). This is a sequence $\\mathcal W: I_1,\\dots,I_n$ of distinct inner intervals such that, for each $i$, $I_i$ has either diagonal corners $v_i,z_i$ and anti-diagonal corners $u_i,v_{i+1}$, or anti-diagonal corners $v_i,z_i$ and diagonal corners $u_i,v_{i+1}$. Indices are cyclic, so $v_{n+1}=v_1$. The sequence must also satisfy:\n- (i) $I_1\\cap I_n=\\{v_1\\}$ and $I_i\\cap I_{i+1}=\\{v_{i+1}\\}$ for $1\\le i\\le n-1$;\n- (ii) $v_i$ and $v_{i+1}$ lie on the same edge interval of $\\mathcal P$ for every $i$;\n- (iii) for all $i\\ne j$, no inner interval $J$ of $\\mathcal P$ contains both $z_i$ and $z_j$.\n\n**Conjecture.** For every polyomino $\\mathcal P$, $I_{\\mathcal P}$ is prime if and only if $\\mathcal P$ contains no zig-zag walk.\n\nThe direction \"prime ⇒ no zig-zag walk\" is known (MRR 2020, Cor. 3.6). The open part is \"no zig-zag walk ⇒ prime\". The cited excerpt does not fix the field $K$; it is usually an arbitrary field, and primality of these binomial ideals is not expected to depend on it. In the excerpt, the first part of the zig-zag walk definition is cut off; it has been restored here from the original source.",
+   "source_tex": "\\label{Conj:ZZW}\n    Let $\\mathcal{P}$ be a polyomino. Then $I_{\\mathcal{P}}$ is prime if and only if $\\mathcal{P}$ contains no zig-zag walks.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Commutative Algebra"
+}

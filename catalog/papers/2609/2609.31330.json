@@ -1,0 +1,40 @@
+{
+ "arxiv": "2609.31330",
+ "version": "v1",
+ "title": "Experiments on $3$-isogeny Selmer groups of elliptic curves with a $3$-torsion point",
+ "authors": [
+  "Ariel Weiss",
+  "Dongchen Zou"
+ ],
+ "date": "2026-09-25",
+ "category": "math.NT",
+ "area": "Number Theory",
+ "abstract": "Let $E_{A,B}\\colon y^2 +Axy + By = x^3$ be an elliptic curve over $\\mathbb{Q}$. The $3$-torsion point $(0,0)$ induces a $3$-isogeny $φ\\colon E_{A,B}\\to E_{A,B}'$. Assuming $E_{A,B}$ has good reduction at $3$, we construct an explicit $(m+t)\\times m$ matrix $M_{A,B}'$ over $\\mathbb{F}_3$, whose kernel encodes the dual isogeny Selmer group $\\operatorname{Sel}_{\\widehatφ}(E_{A,B}')$ modulo the image of the torsion point $(0,0)$. Here, $m = ω(B) - 1$, and $t$ encodes the \\emph{global Selmer ratio} $3^{t-2}$. We compute $M_{A,B}'$ in various regimes for billions of elliptic curves $E_{A,B}$. Based on our data, and motivated by prevalence of random linear algebraic models throughout number theory, we conjecture that, for fixed $m$ and $t$, the matrices $M_{A,B}'$ become uniformly distributed, and we formulate a corresponding conjecture for the distribution of $\\operatorname{Sel}_φ(E_{A,B})$. Our model predicts that, for fixed $t$, the average size of $\\operatorname{Sel}_φ(E_{A,B})$ is $1 + 3^t$.",
+ "problems": [
+  {
+   "id": "2609.31330-01",
+   "label": "conj:intro",
+   "attribution": null,
+   "statement": "Let $\\mathcal{E}$ be the family of elliptic curves over $\\mathbb{Q}$ with a rational point of order $3$. Each $E\\in\\mathcal{E}$ has a unique normalised model $E_{A,B}\\colon y^2+Axy+By=x^3$ with $A,B\\in\\mathbb{Z}$, $B>0$, and $p^3\\nmid B$ for every prime $p\\mid A$. The $3$-torsion point $(0,0)$ generates the kernel of a $3$-isogeny $\\phi\\colon E_{A,B}\\to E'_{A,B}$, with dual isogeny $\\hat\\phi\\colon E'\\to E$. Define the height $H(E_{A,B})=\\max\\{|A|^3,B\\}$. The global Selmer ratio is $c(\\phi,E)=\\prod_{v\\le\\infty}c_v(\\phi,E)$, where $c_v(\\phi,E)=\\#\\operatorname{coker}(E(\\mathbb{Q}_v)\\xrightarrow{\\phi}E'(\\mathbb{Q}_v))/\\#\\ker(E(\\mathbb{Q}_v)\\xrightarrow{\\phi}E'(\\mathbb{Q}_v))$. By Greenberg–Wiles, $\\dim_{\\mathbb{F}_3}\\mathrm{Sel}_\\phi(E)-\\dim_{\\mathbb{F}_3}\\mathrm{Sel}_{\\hat\\phi}(E')=t-1$ when $c(\\phi,E)=3^{t-2}$.\n\nConjecture. Fix $t\\in\\mathbb{Z}$. Let $\\mathcal{E}_t=\\{E\\in\\mathcal{E}: c(\\phi,E)=3^{t-2}\\}$ and $\\mathcal{E}_t(X)=\\{E\\in\\mathcal{E}_t: H(E)\\le X\\}$. Then for every integer $d\\ge\\max(0,-t)$,\n$$\\lim_{X\\to\\infty}\\frac{\\#\\{E\\in\\mathcal{E}_t(X):\\dim_{\\mathbb{F}_3}\\mathrm{Sel}_{\\hat\\phi}(E')=d+1\\}}{\\#\\mathcal{E}_t(X)}=P_t(d),$$\nwhere $P_t(d)=\\lim_{m\\to\\infty}\\Pr[\\text{a uniformly random }(m+t)\\times m\\text{ matrix over }\\mathbb{F}_3\\text{ has nullity }d]$, explicitly $P_t(d)=3^{-d(d+t)}\\dfrac{\\prod_{i\\ge1}(1-3^{-i})}{\\prod_{i=1}^{d}(1-3^{-i})\\prod_{i=1}^{d+t}(1-3^{-i})}$.\n\nRemarks/ambiguities: the \"+1\" accounts for the class of the torsion point $(0,0)$, which is nonzero in $\\mathrm{Sel}_{\\hat\\phi}(E')$ only when $B$ is not a cube; curves with $B$ a cube are presumably of density zero but the statement does not exclude them explicitly. It is implicitly assumed that $\\mathcal{E}_t$ is infinite (nonempty for all large $X$) for each fixed $t$.",
+   "source_tex": "\\label{conj:intro}\n\t\tFix an integer $t$, and let $\\E_t$ denote the set of elliptic curves $E\\in\\E$ with global Selmer ratio $c(\\phi,E)=3^{t-2}$.  Let $\\E_t(X)$ denote the set of elliptic curves $E\\in\\E_t$ with height at most $X$. Then for every integer $d\\ge \\max(0, -t)$\n\t\t\\[\\lim_{X\\to\\infty}\\frac{\\#\\set{E\\in \\E_t(X) :\\dim\\dSelp = d+1}}{\\#\\E_t(X)} = \\P_t(d),\\]\n\t\twhere $\\P_t(d)$ is the limit, as $m\\to \\infty$ of the probability that a random $(m+t)\\times m$ matrix over $\\F_3$ has nullity $d$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2609.31330-02",
+   "label": "conj:componentwise",
+   "attribution": null,
+   "statement": "For integers $A,B$ let $E_{A,B}: y^2+Axy+By=x^3$ over $\\mathbb{Q}$ (with $(0,0)$ a rational 3-torsion point, inducing a 3-isogeny $\\phi: E_{A,B}\\to E'_{A,B}$ with dual $\\hat\\phi$). Let $\\omega(n)$ be the number of distinct prime factors of $n$ and $\\omega_1(n)$ the number of distinct primes $p\\equiv 1\\pmod 3$ dividing $n$. The paper shows the global Selmer ratio $c(\\phi,E_{A,B})$ is a power of 3; write $c(\\phi,E_{A,B})=3^{t-2}$, so that $t = 1-\\omega(B)+\\omega_1(A^3-27B)$ (NOTE: the source text is internally inconsistent here — Prop. 'selmer ratio' is quoted as giving ratio $3^{t_{A,B}}$ with $t_{A,B}=-1-\\omega(B)+\\omega_1(A^3-27B)$, while Section 'conjectures' and the abstract use ratio $3^{t-2}$ and matrices of size $(m+t)\\times m$; the consistent reading is $t=t_{A,B}+2$). Let $\\mathcal{E}_t$ be the paper's family of curves $E_{A,B}$ (with the paper's normalization of $(A,B)$, not reproduced in the excerpt, presumably a minimality condition such as no prime $p$ with $p\\mid A$, $p^3\\mid B$) with that value of $t$, ordered by the paper's height (not specified in the excerpt). Let $\\mathcal{E}^{\\mathrm{mat}}_t\\subset\\mathcal{E}_t$ consist of curves with $B,\\,A^3-27B\\notin\\mathbb{Q}^{\\times3}$ and $3\\nmid AB$ (so good reduction at 3), and $\\mathcal{E}^{\\mathrm{mat}}_{t,m}$ those with $\\omega(B)-1=m$; $\\mathcal{E}^{\\mathrm{mat}}_{t,m}(X)$ those of height $\\le X$. For such curves the paper constructs an explicit matrix $M'_{A,B}\\in M_{(m+t)\\times m}(\\mathbb{F}_3)$ (rows indexed by primes $p\\equiv1\\bmod 3$ dividing $A^3-27B$, columns by all but one prime dividing $B$; entries are local (cubic-residue-type) invariants, with fixed ordering conventions not given in the excerpt) such that $\\mathrm{nullity}(M'_{A,B})+1=\\dim_{\\mathbb{F}_3}\\mathrm{Sel}_{\\hat\\phi}(E'_{A,B})$ and $\\mathrm{nullity}((M'_{A,B})^T)=\\dim_{\\mathbb{F}_3}\\mathrm{Sel}_\\phi(E_{A,B})$.\n\nConjecture: Fix integers $t,m$ with $m\\ge0$, $m+t\\ge0$. For every $M\\in M_{(m+t)\\times m}(\\mathbb{F}_3)$,\n$$\\lim_{X\\to\\infty}\\frac{\\#\\{E_{A,B}\\in\\mathcal{E}^{\\mathrm{mat}}_{t,m}(X): M'_{A,B}=M\\}}{\\#\\mathcal{E}^{\\mathrm{mat}}_{t,m}(X)}=3^{-m(m+t)},$$\ni.e. the matrices become uniformly distributed. (The exact matrix construction, family normalization and height are defined in the paper but not in the provided excerpt.)",
+   "source_tex": "\\label{conj:componentwise}\n\t\tFix integers $t$ and $m$ with $m\\ge 0$ and $m+t\\ge 0$. Then for every matrix $M\\in \\M_{(m+t)\\times m}(\\F_3)$,\n\t\t\\[\\lim_{X\\to\\infty}\\frac{\\#\\set{\\eab\\in\\E_{t,m}^{\\mat}(X) : \\mab' = M}}{\\#\\E_{t,m}^{\\mat}(X)} = 3^{-m(m+t)}.\\]",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Arithmetic Geometry"
+}

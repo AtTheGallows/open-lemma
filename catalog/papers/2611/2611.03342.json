@@ -1,0 +1,57 @@
+{
+ "arxiv": "2611.03342",
+ "version": "v1",
+ "title": "Geometrization of Kottwitz-Shelstad transfer and Vogan's conjecture on local Arthur packets",
+ "authors": [
+  "Clifton Cunningham",
+  "Alexander Hazeltine",
+  "Baiying Liu",
+  "Chi-Heng Lo",
+  "Mishty Ray",
+  "Bin Xu",
+  "Jörg Schürmann"
+ ],
+ "date": "2026-11-02",
+ "category": "math.RT",
+ "area": "Algebra",
+ "abstract": "We give a geometric analogue of Kottwitz-Shelstad transfer for a general class of reductive groups over p-adic fields with cyclic component groups of trivial or prime order. We prove that this geometric transfer coincides with Kottwitz-Shelstad transfer, adapted to the language of disconnected groups, assuming the local Langlands correspondence satisfying certain desiderata, including the Kazhdan-Lusztig hypothesis for the ambient group and its endoscopic groups. As an application of this geometrization, we prove Vogan's conjecture on local Arthur packets over p-adic fields: for quasisplit classical groups and their pure inner forms, all local Arthur packets are ABV-packets, and the distributions attached to these ABV-packets of Arthur type satisfy Arthur's local conjectures on twisted endoscopic character relations. This demonstrates the following general principle: for any reductive group G over a local field, an Arthur packet should be defined as an ABV-packet of Arthur type, equipped with the endoscopic pairing calculated by traces of actions on vanishing cycles or microlocalizations.",
+ "problems": [
+  {
+   "id": "2611.03342-01",
+   "label": "conjecture intro: AZ",
+   "attribution": null,
+   "statement": "Let $F$ be a $p$-adic field and $G$ a reductive group over $F$ (in the paper: possibly disconnected, with component group trivial or cyclic of prime order; e.g. quasisplit classical groups and their pure inner forms), and assume the local Langlands correspondence for $G$ with the desiderata of the paper. Fix an infinitesimal parameter $\\lambda$ and let $V_\\lambda$ be the associated Vogan variety, acted on by $H_\\lambda = Z_{\\widehat G}(\\lambda)$ with finitely many orbits. An L-parameter $\\phi$ with infinitesimal parameter $\\lambda$ corresponds to an $H_\\lambda$-orbit $C_\\phi \\subset V_\\lambda$. For each $\\phi$, the ABV-packet $\\Pi^{ABV}_\\phi(G)$ is the set of irreducible admissible representations $\\pi$ (of all pure inner forms) whose associated simple perverse sheaf $\\mathcal P(\\pi)$ has nonzero microlocal vanishing cycles $\\mathrm{Evs}_{C_\\phi}\\mathcal P(\\pi)$ at the conormal bundle of $C_\\phi$, and $\\eta^{ABV}_\\phi = \\sum_{\\pi} (-1)^{\\dim C_\\phi - \\dim C_\\pi}\\, \\mathrm{rank}\\big(\\mathrm{Evs}_{C_\\phi}\\mathcal P(\\pi)\\big)\\, \\Theta_\\pi$ is the attached distribution (as in Cunningham–Fiori–Moussaoui–Mracek–Xu, CFMMX22). Pyasetskii duality is the bijection $C \\mapsto \\widehat C$ between $H_\\lambda$-orbits in $V_\\lambda$ and in the dual space $V_\\lambda^*$ (identified with $V_{\\hat\\lambda}$), characterized by $\\overline{T^*_C V_\\lambda} = \\overline{T^*_{\\widehat C} V_\\lambda^*}$ under $T^*V_\\lambda \\cong T^*V_\\lambda^*$; write $\\hat\\phi$ for the L-parameter of $\\widehat{C_\\phi}$. Aubert–Zelevinsky duality $\\mathrm{AZ}$ is the involution on the Grothendieck group of finite-length representations (extended to distributions), sending each irreducible $\\pi$ to $\\pm\\widehat\\pi$ with $\\widehat\\pi$ irreducible.\n\nConjecture: for every L-parameter $\\phi$ of $G$, $\\mathrm{AZ}(\\eta^{ABV}_\\phi)$ is a scalar multiple (proportional to) $\\eta^{ABV}_{\\hat\\phi}$. In particular $\\{\\widehat\\pi : \\pi \\in \\Pi^{ABV}_\\phi(G)\\} = \\Pi^{ABV}_{\\hat\\phi}(G)$.\n\n(Caveat: the precise conventions—pure inner forms, normalization of AZ on disconnected groups, the identification $V_\\lambda^* \\cong V_{\\hat\\lambda}$—are fixed in Section \"sec AZ\" of the paper and are not fully reproduced in the given excerpt.)",
+   "source_tex": "\\label{conjecture intro: AZ}\nLet $G$ be a reductive group.\nFor any L-parameter $\\phi$ of $G$, the Aubert-Zelevinsky dual\n$\\AZ (\\etaABV{\\phi}{})$ of $\\etaABV{\\phi}{}$ is proportional to $\\etaABV{\\widehat{\\phi}}{}$, where ${\\hat\\phi}$ is the L-parameter obtained from $\\phi$ by Pyasetskii duality.\nIn particular,\n\\[\n\\{\\widehat{\\pi} \\ | \\ \\pi\\in\\Pi^\\ABV_{\\phi}(G)\\}\n=\n\\Pi^\\ABV_{\\hat\\phi}(G),\n\\]\nwhere $\\widehat{\\pi}$ denotes the Aubert-Zelevinsky dual of $\\pi$. See Section \\ref{sec AZ} for the definitions of these notions of Aubert-Zelevinsky duality.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2611.03342-02",
+   "label": "conj AZ",
+   "attribution": "Aubert duality preserves ABV-packets and distributions",
+   "statement": "Let $F$ be a $p$-adic field and $G$ a connected reductive group over $F$ (in the paper: quasisplit classical groups $\\SO_{2n+1}$, $\\Sp_{2n}$, $\\mathrm{O}_{2n}$ and their pure inner forms, under an assumed local Langlands correspondence). Let $\\Phi(G)$ be the set of $\\widehat G$-conjugacy classes of Langlands parameters $\\phi: W_F\\times \\SL_2(\\mathbb C)\\to {}^L G$. For $\\phi\\in\\Phi(G)$, let $\\Pi^{\\mathrm{ABV}}_\\phi(G)$ be its ABV-packet (Adams–Barbasch–Vogan / Cunningham–Fiori–Moussaoui–Mracek–Xu): the set of irreducible admissible representations $\\pi$ (of $G$ and its pure inner forms) whose associated simple equivariant perverse sheaf $\\mathcal P(\\pi)$ on the Vogan variety $V_\\lambda$ (with infinitesimal parameter $\\lambda=\\lambda_\\phi$) has nonzero microlocal vanishing cycles $\\mathrm{Evs}_{C_\\phi}\\mathcal P(\\pi)$ at the conormal $T^*_{C_\\phi}V_\\lambda$ of the orbit $C_\\phi$ of $\\phi$. Let $\\eta^{\\mathrm{ABV}}_\\phi(G)=\\sum_{\\pi\\in\\Pi^{\\mathrm{ABV}}_\\phi(G)} (-1)^{d(\\pi)-d(\\phi)}\\,\\mathrm{rank}\\,\\mathrm{Evs}_{C_\\phi}\\mathcal P(\\pi)\\;\\pi$ (restricted to $G$) be the associated virtual representation / distribution. For $\\pi$ in the Grothendieck group, define the Aubert–Zelevinsky involution $\\mathsf{AZ}(\\pi)=\\sum_P (-1)^{\\dim A_P}\\,\\mathrm{Ind}_P^G(\\mathrm{Jac}_P\\pi)$ over standard parabolics $P$; for irreducible $\\pi$, $\\mathsf{AZ}(\\pi)=\\pm\\widehat\\pi$ with $\\widehat\\pi$ irreducible (the AZ dual). Let $\\widehat\\phi$ denote the \"dual\" parameter (in the source this should be the parameter whose orbit $C_{\\widehat\\phi}$ is the image of $C_\\phi$ under the Pyasetskii/Fourier-transform duality on $V_\\lambda$, i.e. $T^*_{C_\\phi}V_\\lambda$ and $T^*_{C_{\\widehat\\phi}}V_\\lambda^*$ correspond; the excerpt does not define $\\widehat\\phi$ explicitly — AMBIGUITY).\n\nConjecture: for every $\\phi\\in\\Phi(G)$, (1) $\\Pi^{\\mathrm{ABV}}_{\\widehat\\phi}(G)=\\{\\widehat\\pi : \\pi\\in\\Pi^{\\mathrm{ABV}}_\\phi(G)\\}$; (2) there exists a nonzero $\\epsilon_\\phi\\in\\mathbb C$ with $\\mathsf{AZ}(\\eta^{\\mathrm{ABV}}_\\phi(G))=\\epsilon_\\phi\\,\\eta^{\\mathrm{ABV}}_{\\widehat\\phi}(G)$.",
+   "source_tex": "\\label{conj AZ}\n    For any\n    $\\phi \\in \\Phi(G)$,\n    we have\n    \\[\\Pi_{\\widehat{\\phi}}^{\\ABV}(G)=\\{\\widehat{\\pi}\\ | \\ \\pi \\in \\Pi_{\\phi}^{\\ABV}(G)\\}.\\]\n     Moreover, there exists a non-zero complex number $\\epsilon_{\\phi}$ such that\n     \\[\n\\AZ(\\eta_{\\phi}^{\\ABV}(G))= \\epsilon_{\\phi}\\ \\eta_{\\widehat{\\phi}}^{\\ABV}(G).\n     \\]",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2611.03342-03",
+   "label": "conj alt A-packet",
+   "attribution": null,
+   "statement": "Let $F$ be a $p$-adic field and $G$ a connected reductive group defined and quasisplit over $F$. Let $\\Pi(G)$ be the set of isomorphism classes of irreducible smooth representations of $G(F)$ and $\\Phi(G)$ the set of $\\widehat G$-conjugacy classes of $L$-parameters $\\phi: W_F\\times \\mathrm{SL}_2(\\mathbb C)\\to {}^LG$. Assume a local Langlands correspondence $\\mathrm{LLC}:\\Pi(G)\\to\\Phi(G)$ is given (with the desiderata the paper uses). For $\\phi\\in\\Phi(G)$ let $\\lambda_\\phi$ be its infinitesimal parameter, $\\lambda_\\phi(w)=\\phi(w,\\mathrm{diag}(|w|^{1/2},|w|^{-1/2}))$, and for an infinitesimal parameter $\\lambda$ put $\\Pi_\\lambda(G)=\\{\\pi\\in\\Pi(G): \\lambda_{\\mathrm{LLC}(\\pi)}=\\lambda\\}$. The $L$-parameters with infinitesimal parameter $\\lambda$ correspond to $H_\\lambda$-orbits $C_\\phi$ in the Vogan variety $V_\\lambda$; write $\\phi\\ge\\phi'$ iff $C_{\\phi'}\\subseteq\\overline{C_\\phi}$ (Zariski closure). For a local Arthur parameter $\\psi: W_F\\times\\mathrm{SL}_2(\\mathbb C)\\times\\mathrm{SL}_2(\\mathbb C)\\to{}^LG$, let $\\phi_\\psi(w,x)=\\psi(w,x,\\mathrm{diag}(|w|^{1/2},|w|^{-1/2}))$ and $\\widehat\\psi(w,x,y)=\\psi(w,y,x)$. For $\\pi\\in\\Pi(G)$, $\\widehat\\pi$ denotes its Aubert–Zelevinsky dual (an irreducible representation, up to sign). Conjecture: for every local Arthur parameter $\\psi$ of $G$, the complex vector space of stable distributions (stable virtual characters, i.e. elements of the Grothendieck group $K_{\\mathbb C}\\Pi_{\\lambda_{\\phi_\\psi}}(G)$ whose associated distribution is stable) supported on the finite set\n$$S_\\psi=\\{\\pi\\in\\Pi_{\\lambda_{\\phi_\\psi}}(G):\\ \\mathrm{LLC}(\\pi)\\ge\\phi_\\psi,\\ \\mathrm{LLC}(\\widehat\\pi)\\ge\\phi_{\\widehat\\psi}\\}$$\nis one-dimensional. (Ambiguities: the exact notion of \"stable\" and the precise desiderata on LLC for a general $G$ are only fixed by reference to the paper; for quasisplit classical groups and pure inner forms the paper proves this, under its working hypotheses, as part of Vogan's conjecture.)",
+   "source_tex": "\\label{conj alt A-packet}\nLet $G$ be a connected reductive algebraic group defined and quasisplit over $F$. Suppose that the local Langlands correspondence $\\LLC: \\Pi(G) \\to \\Phi(G)$ is constructed. For any infinitesimal parameter $\\lambda$ of $G$, recall the definition $\\Pi_{\\lambda}(G):= \\{ \\pi \\in \\Pi(G)\\ | \\ \\lambda_{\\LLC(\\pi)}= \\lambda\\}$.\nFor any local Arthur parameter $\\psi$ of $G$, the vector space of stable distributions supported on the set\n\\begin{align}\\label{eq conj alt A-packet}\n    \\{\\pi \\in \\Pi_{\\lambda_{\\phi_{\\psi}}}(G)\\ | \\ \\LLC(\\pi) \\geq \\phi_{\\psi},\\ \\LLC(\\widehat{\\pi}) \\geq \\phi_{\\widehat{\\psi}}\\}\n\\end{align}\nis one dimensional.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Representation Theory"
+}

@@ -1,0 +1,29 @@
+{
+ "arxiv": "2610.32798",
+ "version": "v1",
+ "title": "Proximity Theorem and FPT Algorithm for Minimum Group-labeled Matroid Bases",
+ "authors": [
+  "Siyue Liu",
+  "Taihei Oki",
+  "Chao Xu"
+ ],
+ "date": "2026-10-23",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "Let $M$ be a matroid, let $\\ell:E(M)\\to G$ be a labeling of its elements by an abelian group, and let $F\\subseteq G$ be finite. A base is $F$-avoiding if the label sum of its elements is not in $F$. We prove that, for arbitrary costs, a min-cost $F$-avoiding base can be obtained from any min-cost base using at most $|F|$ exchanges. This resolves the weighted proximity conjecture by Hörsch, Imolay, Mizutani, Oki, and Schwarcz. Our main technical tool is to replace the assumption of Schrijver--Seymour Conjecture in Liu and Xu's earlier work with Kemperman--Scherk Theorem. The proximity theorem combined with approaches in earlier work gives an FPT algorithm that finds a min-cost $F$-avoiding base parameterized by $|G|$. We additionally give an FPT algorithm parameterized by $|F|$, answering a question of Hörsch et al.",
+ "problems": [
+  {
+   "id": "2610.32798-01",
+   "label": "conj:schrijver_seymour",
+   "attribution": "Schrijver–Seymour, see also",
+   "statement": "Let $M=(E,\\mathcal I)$ be a matroid on a finite ground set $E$ with rank function $r$, let $G$ be a finite abelian group (written additively) and let $\\ell:E\\to G$ be any labeling. For $X\\subseteq E$ write $\\ell(X)=\\sum_{e\\in X}\\ell(e)$, and let $\\ell(M)=\\{\\ell(B): B \\text{ a base of } M\\}\\subseteq G$ (nonempty, since $M$ has at least one base). The stabilizer of a set $S\\subseteq G$ is $\\mathrm{stab}(S)=\\{g\\in G: g+S=S\\}$, a subgroup of $G$. Let $H=\\mathrm{stab}(\\ell(M))$, and for each coset $Q\\in G/H$ let $E(Q)=\\{e\\in E:\\ell(e)\\in Q\\}$.\n\nConjecture (Schrijver–Seymour, 1990):\n$$|\\ell(M)|\\ \\ge\\ |H|\\cdot\\min\\Big\\{\\sum_{Q\\in G/H} r(E(Q)) - r(E)+1,\\ \\ \\frac{|G|}{|H|}\\Big\\}.$$\n\nRemarks: for $G=\\mathbb Z_p$ with $p$ prime this is the Schrijver–Seymour theorem. For a partition matroid (direct sum of uniform rank-1 matroids, one per part) it reduces to Kneser's addition theorem. According to the source, it is known when $|G|$ is a product of two primes or when $G=\\mathbb Z_{p^n}$ (DeVos–Goddyn–Mohar 2009); the general case is open.",
+   "source_tex": "\\label{conj:schrijver_seymour}\n    Let $M=(E,\\mathcal{I})$ be a matroid with rank function $r$ and let $\\ell:E\\to G$ for some finite abelian group $G$. Let $H=\\stab(\\ell(M))$ be the stabilizer of $\\ell(M)$. Then, $$|\\ell(M)|\\geq |H|\\cdot \\min\\left\\{\\left(\\sum_{Q\\in G/H} r(E(Q))-r(E)+1\\right),\\frac{|G|}{|H|}\\right\\},$$ where $E(Q)\\coloneqq \\Set{e\\in E}{\\ell(e)\\in Q}$ for $Q  \\in G/H$.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Matroids"
+}

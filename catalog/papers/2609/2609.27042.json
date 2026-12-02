@@ -1,0 +1,27 @@
+{
+ "arxiv": "2609.27042",
+ "version": "v1",
+ "title": "On the inductive Giannelli-McKay condition for sporadic groups",
+ "authors": [
+  "Izan Gómez-Taberner"
+ ],
+ "date": "2026-09-22",
+ "category": "math.GR",
+ "area": "Algebra",
+ "abstract": "We present a computational framework to verify a refinement of the McKay conjecture, proposed by E. Giannelli, for sporadic simple groups and their universal covers. This refinement asserts the existence of a bijection between the $p'$-characters of a finite group and those of the normalizer of its Sylow $p$-subgroup that does not increase character degrees. Our verification enforces stricter conditions, ensuring equivariance under the relevant outer automorphism group, preservation of the $p$-part of the character conductor, and compatibility with central characters. We establish theoretical reductions that limit the relevant outer automorphism action to an order of at most 2, allowing us to leverage Clifford theory and precomputed character tables to circumvent expensive explicit group constructions. Finally, we provide algorithms for classifying characters and constructing bijections that strictly satisfy these conditions.",
+ "problems": [
+  {
+   "id": "2609.27042-01",
+   "label": null,
+   "attribution": "E. Giannelli",
+   "statement": "Let $G$ be a finite group, $p$ a prime, and $P \\in \\mathrm{Syl}_p(G)$. Let $\\mathrm{Irr}_{p'}(H)$ be the set of irreducible complex characters $\\chi$ of a finite group $H$ whose degree $\\chi(1)$ is not divisible by $p$. Let $N_G(P)$ be the normalizer of $P$ in $G$. Conjecture (Giannelli): there is a bijection $\\varepsilon : \\mathrm{Irr}_{p'}(G) \\to \\mathrm{Irr}_{p'}(N_G(P))$ such that $\\varepsilon(\\chi)(1) \\le \\chi(1)$ for every $\\chi \\in \\mathrm{Irr}_{p'}(G)$.\n\nBy the McKay conjecture, now a theorem (Cabanes–Späth), the two sets have the same size. So the statement is equivalent to a Hall-type matching condition on the multisets of degrees: for every $d$, $\\#\\{\\chi \\in \\mathrm{Irr}_{p'}(G) : \\chi(1) \\le d\\} \\le \\#\\{\\psi \\in \\mathrm{Irr}_{p'}(N_G(P)) : \\psi(1) \\le d\\}$. The bijection does not have to be equivariant or related to restriction.\n\nKnown cases: $p$-solvable groups, symmetric and alternating groups, all finite groups when $p = 2$ (Hung–Malle–Maróti, HMN). There is a reduction to an inductive condition on quasisimple groups. The paper verifies that inductive condition for sporadic groups and their covers; it does not settle the general conjecture.",
+   "source_tex": "Let $G$ be a finite group, $p$ a prime and $P$ a Sylow $p$-subgroup of $G$. Then there is a bijection \\[\\varepsilon:\\mathrm{Irr}_{p'}(G)\\rightarrow\\Irr_{p'}(\\N_{G}(P))\\]\nsuch that $\\varepsilon(\\chi)(1)\\leq\\chi(1)$ for all $\\chi\\in\\mathrm{Irr}_{p'}(G)$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Group Theory"
+}

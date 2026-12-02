@@ -1,0 +1,29 @@
+{
+ "arxiv": "2604.15138",
+ "version": "v1",
+ "title": "The 1-2-3 conjecture for polygonal tilings",
+ "authors": [
+  "Alison Charlesworth",
+  "Christopher Ramsey",
+  "Nicolae Strungaru"
+ ],
+ "date": "2026-04-16",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "The 1-2-3 conjecture has been solved positively in 2024 for finite graphs and by extension for infinite graphs which are locally finite. The solution is non-constructive, and finding explicit solutions for large (or infinite) graphs is very hard. By exploiting the extra structure present in many non-periodic tilings, we find explicit solutions for the Chair (all three vertex placements), Non-Pinwheel, Pinwheel, Half-hex, Ammann-Beenker (two versions), Penrose Rhomb, and the Domino tilings. We prove that for any fully periodic tiling of the plane there exists a fully periodic solution, and provide an algorithm for finding such a solution. We give solutions for the fully periodic square, triangle and hexagonal lattices.",
+ "problems": [
+  {
+   "id": "2604.15138-01",
+   "label": "conj:123",
+   "attribution": null,
+   "statement": "**Setting.** Let $\\mathcal T=\\{T_i\\}_{i\\in\\mathbb N}$ be a locally finite tiling of $\\mathbb R^2$ with finitely many polygonal prototiles. The paper does not say whether tiles are congruent or translation-equivalent to prototiles, so rotations may or may not be allowed. Its associated graph $G_{\\mathcal T}=(V,E)$ is defined as follows:\n- $V$ is the set of all vertices of the tiles.\n- $x,y\\in V$ are adjacent iff the segment $[x,y]$ lies in $\\bigcup_i\\partial T_i$ and contains no other vertex. The source literally writes $\\bigcap_i\\partial T_i$, which is evidently a typo for $\\bigcup_i\\partial T_i$.\n\n$G_{\\mathcal T}$ is a locally finite simple graph embedded in the plane.\n\n**The 1-2-3 problem.** A weighting $l:E\\to\\{1,2,3\\}$ solves it if $S_l(u)\\neq S_l(v)$ for every edge $uv$, where $S_l(v)=\\sum_{e\\ni v} l(e)$.\n\n**Conjecture.** There exist:\n- finitely many finite subgraphs $\\mathcal P_1,\\dots,\\mathcal P_N$ of the plane (not necessarily distinct),\n- sets of translation vectors $\\Lambda_1,\\dots,\\Lambda_N\\subset\\mathbb R^2$,\n- weightings $l_k:E(\\mathcal P_k)\\to\\{1,2,3\\}$,\n\nsuch that $G_{\\mathcal T}$ is the disjoint union $\\dot\\bigcup_{k}\\dot\\bigcup_{\\lambda\\in\\Lambda_k}(\\lambda+\\mathcal P_k)$, and the weighting defined by $l(\\lambda+e)=l_k(e)$ solves the 1-2-3 problem on $G_{\\mathcal T}$.\n\n**Ambiguities, stated explicitly:**\n1. **What is partitioned.** It is not said whether the partition is of the edges or of the vertices. If the pieces are vertex-disjoint, the edges between pieces would carry no weight.\n2. **No constraint on the $\\Lambda_k$.** Nothing is required of the sets $\\Lambda_k$ (for example Delone, locally derivable, or model sets). Then, if the tiling has finite local complexity (finitely many edge vectors up to translation), the statement is trivial. Take each $\\mathcal P_k$ to be a single edge type repeated three times with labels 1, 2, 3; any weighting is then realisable, and Keusch's theorem (2024) for locally finite graphs finishes the argument.\n3. **Without finite local complexity the literal statement fails.** For example, take rows of unit squares shifted by generic amounts. There are infinitely many horizontal edge lengths, so no partition into translates of finitely many finite subgraphs exists.\n4. **Rotations.** The Pinwheel tiling, which the paper treats, has infinitely many orientations. This suggests the authors' intended notion differs from pure translations.\n\nThe intended (non-trivial) content presumably requires some regularity or local derivability of the $\\Lambda_k$, but this is not specified.",
+   "source_tex": "\\label{conj:123}\nLet $\\mathcal T$ be a locally finite tiling with a finite number of polygonal prototiles. Then, there exists some partition\n\\[\n\\cT:= \\bigcupdot_{k=1}^N \\left(\\varLambda_k+\\mathcal{P}_k\\right)\n\\]\ninto translations of finitely many (not necessarily distinct) finite subgraphs, and weights\n\\[\nl_k: \\mathcal{P}_k \\to \\{1,2,3\\}\n\\]\nwhich produce a global solution to the 1-2-3 problem.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Graph Theory"
+}

@@ -1,0 +1,75 @@
+{
+ "arxiv": "2610.35794",
+ "version": "v1",
+ "title": "Computational complexity of the $H$-coloring problem in cubic graphs",
+ "authors": [
+  "Vahan Mkrtchyan"
+ ],
+ "date": "2026-10-26",
+ "category": "cs.CC",
+ "area": "Computer Science",
+ "abstract": "If $G$ and $H$ are two cubic graphs, then an $H$-coloring of $G$ is a mapping $f: E(G)\\rightarrow E(H)$, such that for every $v\\in V(G)$ there is a vertex $x\\in V(H)$, such that $f(\\partial_G(v))=\\partial_H(x)$. If $G$ admits an $H$-coloring then it is common to write $H\\prec G$. In this paper, for a fixed connected cubic graph $H$, we consider a decision problem, which we call $H$-coloring. In this problem, on the input one is given a connected cubic graph $G$. The goal is to decide whether $H\\prec G$. A conjecture by Hakobyan and the author states that $H$-coloring is polynomial time solvable, if $H$ does not admit a $P_{12}$-coloring. Here $P_{12}$ is the unique cubic graph obtained from the Petersen graph by expanding one of its vertices into a triangle. In this paper, we disprove this conjecture under $P\\neq NP$, by showing that $S_6$-coloring is NP-complete. Here $S_6$ is the unique cubic graph on six vertices having exactly one bridge. Our second result is an algorithm that solves $H$-coloring problem in time $O^*(c^n)$, where $H$ is a simple connected cubic graph, $n$ is the number of vertices of the input cubic graph $G$ and $c=\\sqrt{8}\\approx 2.8284$.",
+ "problems": [
+  {
+   "id": "2610.35794-01",
+   "label": "conj:BFConjecture",
+   "attribution": null,
+   "statement": "Conventions: graphs are finite and loopless; parallel edges are allowed (multigraphs). A graph is cubic if every vertex has degree 3, and bridgeless if no edge is a cut-edge. A perfect matching of $G$ is a set $M\\subseteq E(G)$ such that every vertex of $G$ is incident with exactly one edge of $M$.\n\nConjecture (Berge–Fulkerson, 1972). Every bridgeless cubic graph $G$ has six perfect matchings $F_1,\\dots,F_6$, not necessarily distinct, such that every edge $e\\in E(G)$ belongs to exactly two of them. Equivalently, there is a multiset of six perfect matchings that covers $E(G)$ with every edge covered exactly twice.\n\nRemarks: the conjecture is trivially true for 3-edge-colourable cubic graphs (take each colour class twice), so a counterexample would have to be a snark-like graph. Assuming the conjecture is stated for all bridgeless cubic graphs, it is enough to consider connected ones, and parallel edges are allowed. The paper cites this conjecture only as a known consequence of Jaeger's Petersen-colouring conjecture ($P_{10}\\prec G$). It does not prove the conjecture or study it.",
+   "source_tex": "\\label{conj:BFConjecture} (Berge-Fulkerson, 1972 \\cite{Fulkerson,Seymour79}) Any bridgeless\ncubic graph $G$ contains six (not necessarily distinct) perfect matchings\n$F_1, \\ldots , F_6$ such that any edge of $G$ belongs to exactly two of them.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2610.35794-02",
+   "label": "conj:5CDC",
+   "attribution": null,
+   "statement": "Let $G$ be a finite undirected graph without loops; parallel edges are allowed (convention of the source paper). $G$ is not required to be cubic or connected. $G$ is \\emph{bridgeless} if no edge is a bridge, i.e. every edge lies on some cycle. An \\emph{even subgraph} of $G$ is a set of edges $C\\subseteq E(G)$ such that every vertex of $G$ is incident to an even number of edges of $C$. Equivalently, $C$ is an edge-disjoint union of cycles; the empty set is allowed.\n\n\\textbf{Conjecture ((5,2)-even-subgraph-cover conjecture; Celmins 1984, Preissmann 1981).} Every bridgeless graph $G$ has five even subgraphs $C_1,\\dots,C_5$, not necessarily distinct, such that every edge $e\\in E(G)$ belongs to exactly two of the $C_i$.\n\nRemarks: this is the classical 5-cycle double cover conjecture. A standard reduction shows it suffices to prove it for bridgeless cubic graphs, and in fact for snarks. The source paper only restates it as a known open conjecture (it would follow from Jaeger's Petersen coloring conjecture, which the paper says has recently been disproved). The paper does not prove or disprove it.",
+   "source_tex": "\\label{conj:5CDC}\n((5, 2)-even-subgraph-cover conjecture, \\cite{Celmins1984,Preiss1981}) Any bridgeless\ngraph $G$ (not necessarily cubic) contains five even subgraphs such that any\nedge of $G$ belongs to exactly\ntwo of them.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2610.35794-03",
+   "label": "conj:7over5",
+   "attribution": null,
+   "statement": "Let $G=(V,E)$ be a finite bridgeless graph (not necessarily cubic; loops and parallel edges allowed or not, it makes no essential difference). A cycle means a circuit, i.e. a connected 2-regular subgraph. Equivalently, one can use even subgraphs (every vertex has even degree), because every even subgraph splits into edge-disjoint circuits. A cycle cover of $G$ is a finite list $C_1,\\dots,C_k$ of cycles such that every edge of $G$ lies in at least one $C_i$. Its length is $\\sum_i |E(C_i)|$. Conjecture (Alon–Tarsi 1985; Jaeger; Jamshy–Tarsi 1992): every bridgeless graph $G$ has a cycle cover of total length at most $\\tfrac{7}{5}|E(G)|$. Standard reductions show it is enough to prove it for cubic graphs, and in fact for snarks. The constant is tight for the Petersen graph, where $21=\\tfrac75\\cdot 15$. Context: this conjecture followed from Jaeger's Petersen coloring conjecture ($P_{10}\\prec G$ for every bridgeless cubic $G$), which, according to the paper, has recently been disproved. The 7/5 conjecture itself is still open.",
+   "source_tex": "\\label{conj:7over5} (\\cite{AlonTarsi1985,JT1992,CQZhangBook1,CQZhangBook2}) Any bridgeless\ngraph $G$ (not necessarily cubic) contains a list of cycles, such that every edge of $G$ lies on at least one of them and the sum of the lengths of these cycles is at most $\\frac{7}{5}\\cdot |E|$.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2610.35794-04",
+   "label": "conj:HcoloringNPcompleteConj",
+   "attribution": null,
+   "statement": "Let $G,H$ be cubic graphs (3-regular; the paper appears to allow multigraphs, e.g. graphs with bridges such as $S_6$ and possibly parallel edges; whether loops or parallel edges are allowed in $H$ and/or in the input $G$ is not fixed by the excerpt). For a vertex $v$ let $\\partial_G(v)$ be the set of edges incident to $v$. An $H$-coloring of $G$ is a map $f:E(G)\\to E(H)$ such that for every $v\\in V(G)$ there is $x\\in V(H)$ with $f(\\partial_G(v))=\\partial_H(x)$; write $H\\prec G$ if such a map exists. For a fixed connected cubic graph $H$, the decision problem $H$-COLORING is: given a connected cubic graph $G$, decide whether $H\\prec G$.\n\nConjecture (Mkrtchyan): for every fixed connected cubic graph $H$, $H$-COLORING is NP-complete.\n\nRemarks/ambiguities: (i) the problem is clearly in NP, so the content is NP-hardness. (ii) Refuting the conjecture means showing that $H$-COLORING is in P for some $H$, which only contradicts NP-completeness under $P\\neq NP$; an unconditional disproof is impossible without settling P vs NP. (iii) If some $H$ colors every connected cubic input graph (e.g. the universal-coloring results/conjectures for $S_{12}$, $S_{10}$ (Sylvester coloring conjecture) or $P_{10}$ on bridgeless graphs), then $H$-COLORING is trivial and the conjecture fails under $P\\neq NP$. So the precise input class (simple or multigraph $G$, with or without bridges) matters a lot, and the excerpt does not settle it.",
+   "source_tex": "\\label{conj:HcoloringNPcompleteConj} $H$-coloring is NP-complete for every fixed connected cubic graph $H$.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2610.35794-05",
+   "label": "conj:2^nAlgorithmHcoloring",
+   "attribution": null,
+   "statement": "Let $G$ and $H$ be cubic graphs (3-regular; multigraphs allowed in the paper's general setting). For a vertex $v$, $\\partial_G(v)$ is the set of edges incident to $v$. An $H$-coloring of $G$ is a map $f:E(G)\\to E(H)$ such that for every $v\\in V(G)$ there exists $x\\in V(H)$ with $f(\\partial_G(v))=\\partial_H(x)$. (So the three edges at $v$ go bijectively onto the three edges at $x$.) Write $H\\prec G$ if $G$ admits an $H$-coloring. For a fixed connected cubic graph $H$, the decision problem $H$-COLORING is: given a connected cubic graph $G$ with $n$ vertices, decide whether $H\\prec G$.\n\nConjecture (Mkrtchyan 2026): there is an algorithm that solves $H$-COLORING in time $O^*(2^n)$, where $O^*$ hides factors polynomial in $n$.\n\nThe paper proves an $O^*(\\sqrt8^{\\,n})=O^*(2^{3n/2})$ algorithm when $H$ is a simple connected cubic graph.\n\nAmbiguities, not settled by the source: (i) whether $H$ ranges over all connected cubic graphs or only simple ones; the theorem being improved assumes $H$ is simple. (ii) Whether the base $2$ must be uniform in $H$ (one algorithm template, with the dependence on $H$ only in the polynomial or constant factors) or may depend on $H$ only through constants. The natural reading is: for every fixed (simple) connected cubic $H$, $H$-COLORING is solvable in time $c_H\\cdot 2^n\\cdot\\mathrm{poly}(n)$.",
+   "source_tex": "\\label{conj:2^nAlgorithmHcoloring} There is an algorithm that solves $H$-coloring in time $O^{*}(2^n)$.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Complexity"
+}

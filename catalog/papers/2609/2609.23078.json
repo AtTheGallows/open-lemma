@@ -1,0 +1,39 @@
+{
+ "arxiv": "2609.23078",
+ "version": "v1",
+ "title": "Maximal proper extremal subset in the crystal basis of a finite-dimensional irreducible module",
+ "authors": [
+  "You Zhou"
+ ],
+ "date": "2026-09-19",
+ "category": "math.RT",
+ "area": "Algebra",
+ "abstract": "The notion of extremal subsets was introduced by Assaf, Dranowski, and González as a natural generalization of Demazure crystals. In this paper, we show that the crystal basis of a finite-dimensional irreducible module over a quantum group of finite type has a unique maximal proper extremal subset, whose complement is the set of elements that generate the whole crystal basis as an extremal subset. We conjecture that this complement consists of all nonzero elements obtained by successively applying the lowering Kashiwara operators to a distinguished element, which is constructed from the lowest element of the crystal basis. We prove this conjecture in type A.",
+ "problems": [
+  {
+   "id": "2609.23078-01",
+   "label": null,
+   "attribution": null,
+   "statement": "Let $\\mathfrak g$ be a finite-dimensional simple Lie algebra with simple-root index set $I$ and Weyl group $W$, with longest element $w_\\circ$. Let $\\lambda$ be a dominant integral weight, and let $\\mathcal B(\\lambda)$ be the crystal basis of the irreducible $U_q(\\mathfrak g)$-module of highest weight $\\lambda$, with Kashiwara operators $\\tilde e_i,\\tilde f_i$ ($i\\in I$). Let $b_{w_\\circ\\lambda}$ be its lowest element.\n\nFor $b\\in\\mathcal B(\\lambda)$ and $i\\in I$, the $i$-string of $b$ is $S^i(b)=\\{\\tilde e_i^{\\max}b,\\dots,\\tilde e_i b,b,\\tilde f_i b,\\dots,\\tilde f_i^{\\max}b\\}\\setminus\\{0\\}$, where $\\tilde e_i^{\\max}b=\\tilde e_i^k b$ for the largest $k\\ge0$ with $\\tilde e_i^k b\\neq0$ (and similarly for $\\tilde f_i^{\\max}$). A subset $E\\subseteq\\mathcal B(\\lambda)$ is extremal if $E\\cap S^i(b)\\in\\{\\varnothing,\\{\\tilde e_i^{\\max}b\\},S^i(b)\\}$ for all $b$ and $i$. Extremal subsets are closed under intersection; $\\langle c\\rangle_{\\mathrm{Ext}}$ is the smallest extremal subset containing $c$. Let $\\Gamma_\\lambda=\\{c\\in\\mathcal B(\\lambda):\\langle c\\rangle_{\\mathrm{Ext}}=\\mathcal B(\\lambda)\\}$. By the paper, this is the complement of the unique maximal proper extremal subset.\n\nChecked operators: $\\check e_i(b)=\\tilde f_i\\,\\tilde e_i^{\\max}(b)$ if $\\tilde e_i b\\neq0$, and $\\check e_i(b)=b$ otherwise. For a reduced word $w_\\circ=s_{i_1}\\cdots s_{i_\\ell}$, set $\\check e_{w_\\circ}=\\check e_{i_1}\\cdots\\check e_{i_\\ell}$; the paper shows this does not depend on the reduced word. Let $\\mathcal C_b=\\{c:\\check e_{w_\\circ}(c)=\\check e_{w_\\circ}(b)\\}$. Let $b_\\star=\\check e_{w_\\circ}(b_{w_\\circ\\lambda})$ and $\\mathcal F(b_\\star)=\\{\\tilde f_{j_1}\\cdots\\tilde f_{j_s}b_\\star: s\\ge0,\\ j_k\\in I\\}\\setminus\\{0\\}$.\n\nConjecture: for every finite type $\\mathfrak g$ and every dominant $\\lambda$, $\\Gamma_\\lambda=\\mathcal F(b_\\star)=\\mathcal C_{b_\\star}$. The paper proves this in type A, so it is open for types B, C, D, E, F, G.",
+   "source_tex": "We have $\\Gl=\\F(\\bstar)=\\mathcal{C}_{\\bstar}$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2609.23078-02",
+   "label": "conj:main1-all-types",
+   "attribution": null,
+   "statement": "Let $\\mathfrak g$ be a finite-dimensional complex simple Lie algebra (finite type) with index set $I$, weight lattice $P$, dominant weights $P^+$, Weyl group $W$ with longest element $w_\\circ$. For $\\lambda\\in P^+$ let $\\mathcal B(\\lambda)$ be the crystal basis of the irreducible $U_q(\\mathfrak g)$-module $V(\\lambda)$, with Kashiwara operators $\\tilde e_i,\\tilde f_i$, string functions $\\varepsilon_i,\\varphi_i$, and lowest element $b_{w_\\circ\\lambda}$. For $b\\in\\mathcal B(\\lambda)$ and $i\\in I$, the $i$-string $S^i(b)$ is the set of nonzero elements $\\tilde e_i^k b,\\tilde f_i^k b$ ($k\\ge0$). Its top element is $\\tilde e_i^{\\max}(b)=\\tilde e_i^{\\varepsilon_i(b)}b$.\n\n**Extremal subsets** (Assaf–Dranowski–González): $X\\subseteq\\mathcal B(\\lambda)$ is extremal if for every $i\\in I$ and every $i$-string $S$, $X\\cap S\\in\\{\\varnothing,\\,S,\\,\\{\\text{top of }S\\}\\}$. For $b\\in\\mathcal B(\\lambda)$, $\\langle b\\rangle_{\\mathrm{Ext}}$ is the smallest extremal subset containing $b$. Set $\\Gamma_\\lambda=\\{b\\in\\mathcal B(\\lambda):\\langle b\\rangle_{\\mathrm{Ext}}=\\mathcal B(\\lambda)\\}$. The paper proves that $\\mathcal B(\\lambda)\\setminus\\Gamma_\\lambda$ is the unique maximal proper extremal subset.\n\n**Checked operators** (my reconstruction, since the definition is not in the excerpt): $\\check e_i(b)=\\tilde e_i^{\\max(\\varepsilon_i(b)-1,0)}(b)$. So $\\check e_i$ sends every non-top element of an $i$-string to the element just below the top, and fixes the top. For a reduced word $w_\\circ=s_{j_1}\\cdots s_{j_\\ell}$, set $\\check e_{w_\\circ}=\\check e_{j_1}\\cdots\\check e_{j_\\ell}$. The paper states that this is well defined and idempotent. Let $\\mathbb T=\\{b:\\check e_{w_\\circ}(b)=b\\}$ and $\\mathcal C_b=\\{c:\\check e_{w_\\circ}(c)=\\check e_{w_\\circ}(b)\\}$. Define $b_\\star:=\\check e_{w_\\circ}(b_{w_\\circ\\lambda})$ and $\\mathcal F(b)=\\{\\tilde f_{i_1}\\cdots\\tilde f_{i_m}b\\ne0:\\ m\\ge0,\\ i_k\\in I\\}$.\n\n**Conjecture.** For every finite type and every $\\lambda\\in P^+$:\n$$\\Gamma_\\lambda=\\mathcal F(b_\\star)=\\mathcal C_{b_\\star}.$$\nEquivalently, $\\mathcal B(\\lambda)\\setminus\\mathcal F(b_\\star)$ is the maximal proper extremal subset. The paper proves this in type A and shows that it suffices to prove $\\mathcal F(\\mathcal C_{b_\\star})\\subseteq\\mathcal C_{b_\\star}$. The conjecture is open for types B, C, D, E, F, G.\n\n(Caveat: the exact definition of $\\check e_i$ is inferred from the surrounding propositions. It must be checked against the paper before computing.)",
+   "source_tex": "\\label{conj:main1-all-types}\n\t\tFor $\\lambda\\in P^+$, we have\n\t\t$\n\t\t\\Gl=\\F(\\bstar)=\\mathcal{C}_{b_{\\star}}.\n\t\t$\n\t\tTherefore, by Proposition~\\ref{prop:max-proper-extremal}, $\\Bl\\setminus\\F(\\bstar)$ is the maximal proper extremal subset\n\t\tof $\\Bl$.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Representation Theory"
+}

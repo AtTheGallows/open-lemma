@@ -1,0 +1,40 @@
+{
+ "arxiv": "2608.05584",
+ "version": "v2",
+ "title": "On the Asymptotic Normality and Unimodality of Genus Distributions of Wheels",
+ "authors": [
+  "Yichao Chen",
+  "Yan Yang"
+ ],
+ "date": "2026-08-06",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "The genus polynomial of a graph is the generating polynomial for the number of nonequivalent embeddings of the graph on each orientable surface. In this paper, we address three questions on genus polynomials for wheel graphs: the computation of genus polynomials, the unimodality and the asymptotic normality of their coefficients. We derive an explicit formula for the genus polynomial of wheel graphs by combining methods of the joint tree model and characters theory, and then prove its real-rootedness. This stronger result implies the log-concavity, unimodality, and asymptotic normality of its coefficients. Thus, we confirm the unimodality conjecture for the genus distribution of wheel graphs and provide a positive answer to the asymptotic normality question posed by Zhang, Peng, and Chen (\\emph{Adv. in Appl. Math.} \\textbf{127} (2021), 102175).",
+ "problems": [
+  {
+   "id": "2608.05584-01",
+   "label": "c1:1",
+   "attribution": null,
+   "statement": "Let $G$ be a finite connected graph (loops and multiple edges allowed). A rotation system for $G$ assigns to each vertex $v$ a cyclic ordering of the darts (half-edges) incident to $v$; there are $\\prod_{v\\in V(G)}(\\deg v-1)!$ rotation systems (a vertex of degree $0$ contributing a factor $1$). Each rotation system determines a cellular embedding of $G$ in a closed orientable surface $S_g$, where $|V|-|E|+F=2-2g$ and $F$ is the number of faces (orbits of the face-tracing permutation). For $i\\ge 0$, let $g_i(G)$ be the number of rotation systems whose associated surface has genus $i$, and let $\\gamma_M(G)$ be the maximum genus of $G$. The genus polynomial is $\\Gamma_G(x)=\\sum_{i=0}^{\\gamma_M(G)} g_i(G)\\,x^i$.\n\nConjecture (Gross–Robbins–Tucker, 1989). For every graph $G$ as above, the genus distribution $(g_0(G),g_1(G),\\dots,g_{\\gamma_M(G)}(G))$ is log-concave, i.e.\n$$g_k(G)^2\\ \\ge\\ g_{k-1}(G)\\,g_{k+1}(G)\\qquad\\text{for all }1\\le k\\le \\gamma_M(G)-1.$$",
+   "source_tex": "\\label{c1:1}\nThe genus distribution of every graph is log-concave.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2608.05584-03",
+   "label": "c1:3",
+   "attribution": null,
+   "statement": "Let $G=(V,E)$ be a finite connected graph; loops and multiple edges are allowed, as in the genus-distribution literature, where bouquets and dipoles count as graphs. A rotation system of $G$ assigns to each vertex $v$ a cyclic order of the darts (half-edges) incident with $v$; a loop contributes two darts at its vertex. Rotation systems correspond bijectively to labelled cellular embeddings of $G$ in closed orientable surfaces, and there are $\\prod_{v\\in V}(\\deg v-1)!$ of them, with the convention that a vertex of degree $0$ admits exactly one rotation (so $K_1$ has one embedding, of genus $0$). For a rotation system $\\rho$, let $F(\\rho)$ be the number of face-boundary walks. Its genus $i$ is determined by $|V|-|E|+F(\\rho)=2-2i$. For $i\\ge 0$, let $g_i(G)$ be the number of rotation systems of genus $i$. The genus distribution of $G$ is the sequence $(g_i(G))_{i\\ge 0}$, and the genus polynomial is $\\Gamma_G(x)=\\sum_i g_i(G)x^i$. Let $M=\\gamma_{\\max}(G)$ be the maximum genus.\n\n**Conjecture (unimodality).** For every finite connected graph $G$ (loops and multiple edges allowed), the sequence $g_0(G),g_1(G),\\dots,g_M(G)$ is unimodal. That is, there exists $j$ with $0\\le j\\le M$ such that $g_0(G)\\le g_1(G)\\le\\cdots\\le g_j(G)\\ge g_{j+1}(G)\\ge\\cdots\\ge g_M(G)$.\n\n(Remark: by Duke's interpolation theorem, $g_i(G)>0$ exactly for $\\gamma_{\\min}(G)\\le i\\le\\gamma_{\\max}(G)$. So the leading zeros are harmless and the claim is equivalent to the unimodality of the positive block. Context: the stronger log-concavity conjecture of Gross–Robbins–Tucker (1989) was disproved by Mohar (2026), and Stahl's real-rootedness conjecture was disproved by Chen–Liu (2010).)",
+   "source_tex": "\\label{c1:3}\nThe genus distribution of every graph is unimodal.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Polytopes & Discrete Geometry"
+}

@@ -1,0 +1,40 @@
+{
+ "arxiv": "2604.26320",
+ "version": "v1",
+ "title": "On a group ring identity related to the Alon-Jaeger-Tarsi conjecture",
+ "authors": [
+  "János Nagy",
+  "Péter Pál Pach"
+ ],
+ "date": "2026-04-29",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "In this note we formulate a conjecture about two group ring identities and prove that it would imply the Alon-Jaeger-Tarsi conjecture.",
+ "problems": [
+  {
+   "id": "2604.26320-01",
+   "label": "conj-AJT",
+   "attribution": "Alon-Jaeger-Tarsi",
+   "statement": "**Alon–Jaeger–Tarsi conjecture (1981).** Let $\\mathbb{F}$ be a field with $|\\mathbb{F}| \\ge 4$, let $n \\ge 1$, and let $M$ be a nonsingular $n \\times n$ matrix over $\\mathbb{F}$. Then there is a vector $x \\in \\mathbb{F}^n$ such that every coordinate of $x$ is nonzero and every coordinate of $Mx$ is nonzero.\n\n**Remarks on status (from the source).**\n- The statement is trivial for infinite fields.\n- Alon and Tarsi proved it when $|\\mathbb{F}| \\ge 4$ is a proper prime power, i.e. $|\\mathbb{F}| = p^k$ with $k \\ge 2$, using the polynomial method.\n- Nagy and Pach proved it for $\\mathbb{F} = \\mathbb{F}_p$ with $p$ prime, $61 < p$ and $p \\ne 79$.\n- So the open cases are $\\mathbb{F} = \\mathbb{F}_p$ with $p$ prime and $5 \\le p \\le 61$, together with $p = 79$.\n\n**Fields of size 2 and 3.** These are excluded because the statement fails there. Over $\\mathbb{F}_2$, $M = \\begin{pmatrix} 1 & 1 \\\\ 0 & 1 \\end{pmatrix}$ is a counterexample: $x = (1,1)$ gives $Mx = (0,1)$. Over $\\mathbb{F}_3$, $M = \\begin{pmatrix} 1 & 1 \\\\ 1 & -1 \\end{pmatrix}$ is a counterexample.\n\n**The paper's own new conjecture.** The paper's main new conjecture is a different statement. It says that for a prime $p > 3$ and a nonsingular matrix $M$ over $\\mathbb{F}_p$ with rows $a_1, \\dots, a_n$, set $G = \\mathbb{F}_p^n$ with standard basis $e_1, \\dots, e_n$, and write $g^v$ for the group element $v$ in the integral group ring $\\mathbb{Z}[G]$. Then the identity\n$$\\prod_i (1 - g^{e_i}) \\cdot \\prod_i (1 - g^{a_i}) = 0 \\quad \\text{in } \\mathbb{Z}[G]$$\nfollows from the same identity holding in $\\mathbb{F}_p[G]$. The excerpt is cut off and does not state this identity in full. The paper proves that its new conjecture implies AJT. The statement triaged here is the AJT conjecture itself, as labelled in the excerpt.",
+   "source_tex": "\\label{conj-AJT}\nFor any field $\\mathbb{F}$ with $|\\mathbb{F}|\\geq 4$ and any nonsingular matrix $M$ over $\\mathbb{F}$, there is a vector $x$ such that both $x$ and $Mx$ have only nonzero entries.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2604.26320-02",
+   "label": "41",
+   "attribution": null,
+   "statement": "Let $p>3$ be a prime, $n\\ge 1$, and $G=\\mathbb{F}_p^n$ (additive group). For a commutative ring $R$, $R[G]$ is the group ring of formal sums $\\sum_{v\\in G} r_v g^v$ with $g^u g^v=g^{u+v}$. Let $e_1,\\dots,e_n$ be the standard basis of $G$ and let $M$ be a nonsingular $n\\times n$ matrix over $\\mathbb{F}_p$ with rows $a_1,\\dots,a_n\\in G$. Put\n$$P_M=\\prod_{i=1}^n (1-g^{e_i})\\cdot\\prod_{i=1}^n(1-g^{a_i}).$$\nConjecture: if $P_M=0$ in $\\mathbb{F}_p[G]$, then $P_M=0$ in $\\mathbb{Z}[G]$.\n\nRemarks (not part of the statement). Applying the characters $\\chi_y(g^v)=\\omega^{\\langle y,v\\rangle}$ ($\\omega=e^{2\\pi i/p}$) shows that $P_M=0$ in $\\mathbb{Z}[G]$ iff there is no $y\\in\\mathbb{F}_p^n$ with both $y$ and $My$ nowhere-zero, i.e. iff $M$ violates the Alon–Jaeger–Tarsi property. So the conjecture says: whenever $M$ has a vector $y$ with $y$ and $My$ nowhere-zero, the product is nonzero mod $p$. Since AJT is believed true, the conjecture effectively predicts that $P_M\\neq 0$ in $\\mathbb{F}_p[G]$ for every nonsingular $M$. Equivalently, in $\\mathbb{F}_p[u_1,\\dots,u_n]/(u_1^p,\\dots,u_n^p)$ (with $g^{e_j}=1-u_j$), $\\prod_i u_i\\cdot\\prod_i\\bigl(1-\\prod_j(1-u_j)^{a_{ij}}\\bigr)\\neq 0$, exponents $a_{ij}\\in\\{0,\\dots,p-1\\}$. Proved by the authors for $p>61$, $p\\neq 79$; open for $5\\le p\\le 61$ and $p=79$.",
+   "source_tex": "\\label{41}\nLet $p > 3$ be a prime and let $M$ be a nonsingular $n \\times n$ matrix over $\\mathbb{F}_p$ with\nrow vectors $a_1, \\dots,a_n$, finally, let the standard basis vectors of $G:=\\mathbb{F}_p^n$ be $e_1,\\dots,e_n$.\n\n\\noindent\nThen the $\\mathbb{Z}$ group ring identity\n$$\\prod_{1 \\leq i \\leq n} (1 - g^{e_i}) \\cdot   \\prod_{1 \\leq i \\leq n} (1 - g^{a_i})  = 0 \\in \\mathbb{Z}[G]$$\nfollows from the mod $p$ group ring identity\n$$\\prod_{1 \\leq i \\leq n} (1 - g^{e_i}) \\cdot   \\prod_{1 \\leq i \\leq n} (1 - g^{a_i})  = 0 \\in \\mathbb{F}_p[G].$$",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Designs & Codes"
+}

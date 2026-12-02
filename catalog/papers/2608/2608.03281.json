@@ -1,0 +1,28 @@
+{
+ "arxiv": "2608.03281",
+ "version": "v1",
+ "title": "On the largest Littlewood--Richardson coefficient",
+ "authors": [
+  "Igor Pak",
+  "Daniel Soskin"
+ ],
+ "date": "2026-08-04",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "We study partitions which attain the largest Littlewood-Richardson coefficient. More precisely, we prove that the largest $c^λ_{μν}$ is attained at partitions such that $μ\\subseteq ν$ and $ν/μ$ is a disjoint union of squares. We conjecture that for $n \\ge 16$, all largest $c^λ_{μν}$ must satisfy this property. We confirm this conjecture numerically, for $16 \\le n \\le 45$.",
+ "problems": [
+  {
+   "id": "2608.03281-01",
+   "label": "conj:main",
+   "attribution": null,
+   "statement": "For partitions $\\lambda\\vdash n$, $\\mu\\vdash k$, $\\nu\\vdash n-k$, let $c^\\lambda_{\\mu\\nu}$ be the Littlewood–Richardson coefficient, i.e. $s_\\mu s_\\nu=\\sum_\\lambda c^\\lambda_{\\mu\\nu}s_\\lambda$ for Schur functions. Define\n$$\\mathrm{C}(n)=\\max_{\\lambda\\vdash n}\\ \\max_{0\\le k\\le n/2}\\ \\max_{\\mu\\vdash k}\\ \\max_{\\nu\\vdash n-k} c^\\lambda_{\\mu\\nu}$$\n(OEIS A387851). Note the convention $|\\mu|\\le|\\nu|$. Write $\\lambda'$ for the conjugate (transpose) partition.\n\nConjecture (Pak–Soskin).\n(a) For every $n\\ge 16$ and every triple $(\\lambda,\\mu,\\nu)$ with $|\\mu|\\le|\\nu|$, $|\\lambda|=|\\mu|+|\\nu|=n$ and $c^\\lambda_{\\mu\\nu}=\\mathrm{C}(n)$, we have $\\mu\\subseteq\\nu\\subseteq\\lambda$ (containment of Young diagrams), and the skew shape $\\nu/\\mu$ is a disjoint union of squares. Here \"disjoint union of squares\" means that its connected components (edge-connectivity of cells) are square $a\\times a$ blocks. Equivalently, $\\mu$ is obtained from $\\nu$ by removing square blocks at some of its corners.\n(b) For every $n\\ge 28$, the maximizing triple is unique up to the symmetries $c^\\lambda_{\\mu\\nu}=c^\\lambda_{\\nu\\mu}=c^{\\lambda'}_{\\mu'\\nu'}=c^{\\lambda'}_{\\nu'\\mu'}$. The swap $\\mu\\leftrightarrow\\nu$ is only relevant when $|\\mu|=|\\nu|=n/2$. So there are at most 4 maximizing triples, related by these symmetries.\n\nKnown: the paper proves that at least one maximizer satisfies (a) for every $n\\ge1$. Both (a) and (b) were verified numerically for $16\\le n\\le 45$ and $28\\le n\\le45$ respectively. (a) fails for some $n<16$, e.g. $n=11$, $\\lambda=(5,3,2,1)$, $\\mu=(4,1)$, $\\nu=(3,2,1)$ gives $c=3=\\mathrm{C}(11)$. Minor ambiguity: the condition is presumably not required in (a) when $\\mu=\\nu$ trivially; empty $\\nu/\\mu$ counts as a union of zero squares.",
+   "source_tex": "\\label{conj:main}\nFor all \\ts $n\\ge 16$, \\underline{\\em every} maximum in \\eqref{eq:C} is achieved on\npartitions \\ts $\\mu \\subseteq \\nu \\subseteq \\la$, such that skew shape\n\\ts $\\nu/\\mu$ \\ts is a disjoint union of squares.  Moreover, for \\ts $n\\ge 28$, this maximum\nis unique up to the transposition\\footnote{In our notation, the transposition\ncan only give the largest LR coefficients, when \\ts $\\mu$ \\ts and \\ts $\\nu$ \\ts have the same size: \\ts\n$|\\mu|=|\\nu|=n/2$.}\nand conjugation of partitions: \\.\n$c^\\la_{\\mu\\nu}  \\, = \\, c^\\la_{\\nu\\mu}  \\, = \\,  c^{\\la'}_{\\mu'\\nu'}\\, = \\,  c^{\\la'}_{\\nu'\\mu'}$\\..",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Symmetric Functions"
+}

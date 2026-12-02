@@ -1,0 +1,39 @@
+{
+ "arxiv": "2611.38718",
+ "version": "v1",
+ "title": "Finite $k$-existentially complete triangle-free graphs for all $k$",
+ "authors": [
+  "Daniel Carter"
+ ],
+ "date": "2026-11-28",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "A graph $G$ is $k$-existentially complete triangle-free ($k$-ECTF) if it is triangle-free and for every pair of disjoint subsets $A,B\\subseteq V(G)$ with $A$ a stable set and $|A| + |B|\\le k$, there is a vertex in $V(G)\\setminus(A\\cup B)$ adjacent to every vertex in $A$ and none in $B$. The question of whether there exist finite $k$-ECTF graphs for all $k$ was originally asked by Cherlin, and it has been conjectured that there are no such graphs for $k$ sufficiently large. On the contrary, we provide a construction of finite $k$-ECTF graphs for all $k$. The construction was originally found by GPT-6.2 Sol; we present a slightly simpler variant. We in fact generalize it to solve the natural extension of the problem where you forbid $K_t$ instead of a triangle.",
+ "problems": [
+  {
+   "id": "2611.38718-01",
+   "label": null,
+   "attribution": null,
+   "statement": "All graphs are finite, simple and undirected. For an integer $k\\ge 1$, a graph $G$ is \\emph{$k$-existentially complete triangle-free} ($k$-ECTF) if $G$ contains no triangle $K_3$ and, for every pair of disjoint subsets $A,B\\subseteq V(G)$ such that $A$ is a stable (independent) set and $|A|+|B|\\le k$, some vertex $v\\in V(G)\\setminus(A\\cup B)$ is adjacent to every vertex of $A$ and to no vertex of $B$. ($A$ or $B$ may be empty.) Carter (2026) showed that finite $k$-ECTF graphs exist for every $k$. Let $f_3(k)$ be the smallest number of vertices of a $k$-ECTF graph.\n\nConjecture (stated tentatively by Carter): $f_3(k)=\\exp(k^{\\Theta(1)})$. That is, there are absolute constants $0<c\\le C$ such that $\\exp(k^{c})\\le f_3(k)\\le \\exp(k^{C})$ for all sufficiently large $k$.\n\nRemarks: the lower bound $f_3(k)\\ge \\exp(\\Omega(k\\log k))$ is already known (Letzter–Sahasrabudhe), so the lower half holds with any $c<1$. The real open content is the upper bound $f_3(k)\\le \\exp(k^{O(1)})$. Carter's construction currently gives only power-tower bounds (through Haight's theorem), and the construction as it stands cannot do better than $\\exp(O(k^3\\log k))$ however small the auxiliary set $W_{k,3}$ is. An unverified claim says Haight's step can be improved, which would give $f_3(k)\\le\\exp(k^{O(\\log\\log k)})$. That bound is still not $\\exp(k^{O(1)})$.",
+   "source_tex": "$f_3(k)=\\exp(k^{\\Theta(1)})$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2611.38718-02",
+   "label": null,
+   "attribution": null,
+   "statement": "All graphs are finite and simple. Fix an integer $t\\ge 3$ and a positive integer $k$. A graph $G$ is \\emph{$(k,t)$-existentially complete $K_t$-free} ($(k,t)$-ECCF) if (i) $G$ contains no $K_t$, and (ii) for every pair of disjoint sets $A,B\\subseteq V(G)$ with $|A|+|B|\\le k$ and $G[A]$ $K_{t-1}$-free, there is a vertex $v\\in V(G)\\setminus(A\\cup B)$ adjacent to every vertex of $A$ and to no vertex of $B$. For $t=3$ this is the notion of a $k$-ECTF ($k$-existentially complete triangle-free) graph, where condition (ii) applies to stable sets $A$. Carter (2026) shows that finite $(k,t)$-ECCF graphs exist for all $k,t$. Let $f_t(k)$ be the minimum number of vertices of a $(k,t)$-ECCF graph.\n\\textbf{Conjecture.} $f_t(k)=\\exp\\big(k^{\\Theta(t)}\\big)$, i.e. there are constants $0<c\\le C$ such that $\\exp(k^{ct})\\le f_t(k)\\le \\exp(k^{Ct})$ (for $k$ large).\n\\textbf{Ambiguity:} the source does not say whether the constants hidden in $\\Theta(t)$ are absolute (uniform in $t$ and $k$) or whether $t$ is fixed and $k\\to\\infty$; nor the exact range of $k$ (for small $k$ relative to $t$ the condition degenerates). The most natural reading is: absolute constants $c,C>0$ with the bounds valid for all $t\\ge 3$ and all $k\\ge k_0(t)$. Known results for $t=3$: $\\exp(\\Omega(k\\log k))\\le f_3(k)$ (Letzter–Sahasrabudhe), and the paper's upper bound is of power-tower type. The paper also conjectures $f_3(k)=\\exp(k^{\\Theta(1)})$ separately.",
+   "source_tex": "$f_t(k)=\\exp(k^{\\Theta(t)})$.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Extremal Graph Theory"
+}

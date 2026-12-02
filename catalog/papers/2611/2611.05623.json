@@ -1,0 +1,64 @@
+{
+ "arxiv": "2611.05623",
+ "version": "v1",
+ "title": "Partitions with designated summands: $k$-tuples and their congruences",
+ "authors": [
+  "Daniel Yaqubi",
+  "Madjid Mirzavziri"
+ ],
+ "date": "2026-11-03",
+ "category": "math.NT",
+ "area": "Number Theory",
+ "abstract": "Let $A_k(n)$ and $B_k(n)$ be the numbers of ordered $k$-tuples of partitions with designated summands, respectively with designated summands and all parts odd, of total size $n$. Using an exact description of the generating function of designated partitions after a $3$-dissection, we classify for every $e$ the values of $k$ for which $A_k(3n+2)$ is divisible by $3^e$: this happens exactly when $k\\equiv0$ or $-5\\pmod{3^e}$ if $e\\le4$, and when $3^e\\mid k$ if $e\\ge5$. We obtain the corresponding exact $3$-adic and several $2$-adic results for $B_k$ and for $A_k$ along the progressions $4n+3$, a recursion for the classes $3^b(3n+s)$, and for $k=2$ the congruences $A_2(12n+10)\\equiv 27f_1^4f_6^3/f_2\\pmod{81}$ in generating-function form. We relate the numbers $A_k(n)$ modulo $3$ and $9$ to overpartitions, sums of squares and triangular numbers, give group-action proofs of some of the congruences, and close with several conjectures supported by computation.",
+ "problems": [
+  {
+   "id": "2611.05623-01",
+   "label": "conj:A2adic",
+   "attribution": null,
+   "statement": "Let $f_j=\\prod_{m\\ge1}(1-q^{jm})$. A partition with designated summands (Andrews–Lewis–Lovejoy) is a partition in which, for each distinct part size, exactly one of the copies of that part is marked. Their number $\\mathrm{PD}(n)$ has generating function $\\sum_{n\\ge0}\\mathrm{PD}(n)q^n=F(q):=\\frac{f_6}{f_1f_2f_3}$. For $k\\ge1$, let $A_k(n)$ be the number of ordered $k$-tuples of such partitions with total size $n$, i.e.\n$$\\sum_{n\\ge0}A_k(n)q^n=\\Big(\\frac{f_6}{f_1f_2f_3}\\Big)^k .$$\nOne has $A_k(3)=k(k+1)(k+14)/6$. Define $g_k=\\gcd\\{A_k(4n+3):n\\ge0\\}$ (a positive integer, since $A_k(3)>0$).\n\n**Conjecture.** For every integer $k\\ge1$:\n- if $k\\not\\equiv 2\\pmod{16}$, then $v_2(g_k)=v_2(A_k(3))=v_2\\big(k(k+1)(k+14)/6\\big)$;\n- if $k\\equiv 2\\pmod{16}$, then $v_2(g_k)=3$, even though $v_2(A_k(3))\\ge4$ here.\n\nEquivalently: $2^{v_2(A_k(3))}$ (resp. $2^3$) divides $A_k(4n+3)$ for all $n\\ge0$, and no higher power of 2 does. The authors report checking $k\\le96$ and the first few hundred $n$; the paper proves only lower bounds for some residue classes of $k$.",
+   "source_tex": "\\label{conj:A2adic}\nFor every $k\\ge1$, the largest power of $2$ dividing all $A_k(4n+3)$ is $2^{v_2(A_k(3))}$ if $k\\not\\equiv2\\pmod{16}$, and exactly $2^3$ if $k\\equiv2\\pmod{16}$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2611.05623-02",
+   "label": "conj:B2adic",
+   "attribution": null,
+   "statement": "Notation: $f_m=\\prod_{j\\ge1}(1-q^{mj})$. A partition with designated summands is a partition in which, for each distinct part size, exactly one occurrence of that part is marked. Let $\\mathrm{PDO}(n)$ be the number of such partitions of $n$ with all parts odd. Its generating function is\n$$F(q)=\\sum_{n\\ge0}\\mathrm{PDO}(n)q^n=\\frac{f_4f_6^2}{f_1f_3f_{12}}.$$\nFor $k\\ge1$, define $B_k(n)$ by $\\sum_{n\\ge0}B_k(n)q^n=F(q)^k$, i.e. $B_k(n)$ counts ordered $k$-tuples of such partitions with total size $n$. Then $B_k(3)=k(k+2)(k+7)/6$. Let $g_k=\\gcd\\{B_k(4n+3):n\\ge0\\}$.\n\nConjecture: for every $k\\ge1$,\n- if $k\\equiv1\\pmod 8$, then $v_2(g_k)=2$;\n- if $k\\equiv6\\pmod 8$, then $v_2(g_k)=3$ (the paper states this case is already proved, Theorem thm:pdo4exact);\n- otherwise $v_2(g_k)=v_2(B_k(3))$.\n\n(Since $B_k(3)$ is one of the terms in the gcd, we always have $v_2(g_k)\\le v_2(B_k(3))$. The content of the conjecture is therefore the lower bound in the generic case, plus the exact drops in the exceptional classes.)",
+   "source_tex": "\\label{conj:B2adic}\nFor every $k\\ge1$, the largest power of $2$ dividing all $B_k(4n+3)$ is $2^{v_2(B_k(3))}$, except when $k\\equiv1\\pmod 8$ (where it is exactly $2^2$) or $k\\equiv6\\pmod 8$ (where it is exactly $2^3$, as established in Theorem~\\ref{thm:pdo4exact}).",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2611.05623-03",
+   "label": "conj:A6",
+   "attribution": null,
+   "statement": "Notation: $f_m := \\prod_{j\\ge1}(1-q^{mj})$. A partition with designated summands (Andrews–Lewis–Lovejoy) is a partition in which, for each distinct part size that occurs, exactly one occurrence of that part is marked. Let $\\mathrm{PD}(n)$ be the number of such partitions of $n$. It is known that $\\sum_{n\\ge0}\\mathrm{PD}(n)q^n = \\dfrac{f_6}{f_1f_2f_3}$. For $k\\ge1$, let $A_k(n)$ be the number of ordered $k$-tuples of partitions with designated summands whose total size is $n$. Equivalently,\n$$\\sum_{n\\ge0}A_k(n)q^n=\\left(\\frac{f_6}{f_1f_2f_3}\\right)^k .$$\nConjecture: for every $n\\ge0$, $A_6(12n+10)\\equiv 0 \\pmod{3^5}$. Moreover $3^5$ is the exact power: $\\min_{n\\ge0} v_3(A_6(12n+10)) = 5$, meaning there is some $n$ with $3^6\\nmid A_6(12n+10)$.",
+   "source_tex": "\\label{conj:A6}\nFor all $n\\ge0$, $A_6(12n+10)\\equiv0\\pmod{3^5}$, and $3^5$ is the exact power of $3$ dividing all of them.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2611.05623-04",
+   "label": "conj:deep",
+   "attribution": null,
+   "statement": "Let $f_m=\\prod_{j\\ge1}(1-q^{mj})$. A partition with designated summands (Andrews–Lewis–Lovejoy) is a partition in which, for each distinct part size, exactly one of the copies of that part is designated. Their number $\\mathrm{PD}(n)$ has generating function $\\sum_{n\\ge0}\\mathrm{PD}(n)q^n = \\frac{f_6}{f_1f_2f_3}$. For $k\\ge1$, $A_k(n)$ is the number of ordered $k$-tuples of such partitions with total size $n$, so\n$$\\sum_{n\\ge0}A_k(n)q^n=\\left(\\frac{f_6}{f_1f_2f_3}\\right)^k.$$\nConjecture: for all $n\\ge0$,\n(a) $A_3(12n+7)\\equiv A_3(12n+11)\\equiv 0 \\pmod{3^4}$;\n(b) $A_4(6n+5)\\equiv 0\\pmod{3^3}$ and $A_7(12n+11)\\equiv0\\pmod{3^3}$;\n(c) $A_8(18n+15)\\equiv 0\\pmod{3^5}$.\n(The conjecture claims only these divisibilities, not that the powers are exact.)",
+   "source_tex": "\\label{conj:deep}\n\\begin{enumerate}\n\\item[\\rm (a)] $A_3(12n+7) \\equiv A_3(12n+11) \\equiv 0 \\pmod{3^4}$.\n\\item[\\rm (b)] $A_4(6n+5) \\equiv 0 \\pmod{3^3}$ and $A_7(12n+11) \\equiv 0 \\pmod{3^3}$.\n\\item[\\rm (c)] $A_8(18n+15) \\equiv 0 \\pmod{3^5}$.\n\\end{enumerate}",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Modular & Automorphic Forms"
+}

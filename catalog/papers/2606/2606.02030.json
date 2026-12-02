@@ -1,0 +1,43 @@
+{
+ "arxiv": "2606.02030",
+ "version": "v1",
+ "title": "A Domatic Analogue of $χ$-Bounded Graph Classes and the Gyárfás-Sumner Conjecture",
+ "authors": [
+  "Quentin Chuet",
+  "Selma Djelloul",
+  "Hoang La",
+  "François Pirot",
+  "Hossein Zaredehabadi"
+ ],
+ "date": "2026-06-01",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "Given a graph $G$, a dominating set is a subset $X\\subseteq V(G)$ such that $N[X]=V(G)$. The \\emph{domatic number} of $G$, denoted ${\\rm dom}(G)$, is the maximum size of a partition of $V(G)$ into dominating sets. In analogy with the lower bound of the chromatic number by the clique number, the domatic number satisfies the upper bound ${\\rm dom}(G)\\le δ(G)+1$ where $δ(G)$ is the minimum degree of $G$. Therefore, as an analogue of the notion of $χ$-bounded graph classes, we say that a class of graphs $\\mathscr{G}$ is \\emph{DOM-bounded} if there exists a positive unbounded function $f_{\\mathscr{G}}$ such that for every $G\\in \\mathscr{G}$, we have ${\\rm dom}(G) \\ge f_{\\mathscr{G}}(δ(G))$. We propose the following conjecture for graphs forbidding a fixed induced subgraph, analogous to the Gyárfás--Sumner Conjecture for $χ$-bounded graph classes: for every connected graph $H$, the class of $H$-free graphs is DOM-bounded if and only if $H$ is a tree of diameter at most $3$. We reduce the case of disconnected graphs to the connected setting and show that the conditions on $H$ are necessary. We show that star-free graphs of minimum degree at least $δ$ have domatic number $Ω(δ/\\log δ)$, which is best possible up to a constant factor. We also identify a subclass of star-free graphs for which the domatic number is linear in $δ$: line graphs of bounded rank hypergraphs. In support of our conjecture in the case of double stars, we prove that $P_4$-free graphs (i.e. cographs) of minimum degree $δ$ have domatic number at least $1 + \\fracδ{2}$, which is best possible.",
+ "problems": [
+  {
+   "id": "2606.02030-01",
+   "label": "conj:gyarfas-sumner",
+   "attribution": "Gyárfás, 1975; Sumner, 1981",
+   "statement": "All graphs are finite and simple. For a graph $H$, a graph $G$ is $H$-free if no induced subgraph of $G$ is isomorphic to $H$; $\\mathrm{Forb}(H)$ is the class of $H$-free graphs. A class $\\mathscr{G}$ is $\\chi$-bounded if there is a function $f:\\mathbb{N}\\to\\mathbb{N}$ such that $\\chi(G)\\le f(\\omega(G))$ for every $G\\in\\mathscr{G}$, where $\\chi$ is the chromatic number and $\\omega$ is the clique number.\n\nConjecture (Gyárfás 1975; Sumner 1981): For every graph $H$, $\\mathrm{Forb}(H)$ is $\\chi$-bounded if and only if $H$ is a forest.\n\n(The \"only if\" direction is classical: Erdős showed there are graphs of arbitrarily large girth and chromatic number. The open part is that $\\mathrm{Forb}(T)$ is $\\chi$-bounded for every tree $T$.)\n\nNote on the source: the block extracted here is the classical Gyárfás–Sumner conjecture, which the paper only quotes as motivation. The paper's own conjecture is the domatic analogue. In that analogue, $\\mathrm{dom}(G)$ is the maximum number of disjoint dominating sets, and a class is DOM-bounded if $\\mathrm{dom}(G)\\ge f(\\delta(G))$ for some positive unbounded $f$. The analogue says: for every connected $H$, $\\mathrm{Forb}(H)$ is DOM-bounded if and only if $H$ is a tree of diameter at most 3, i.e. a star or a double star. The paper proves the cases of stars ($\\Omega(\\delta/\\log\\delta)$) and $P_4$ ($1+\\delta/2$). The general double-star case remains open. This mismatch should be checked; possibly the analogue should be triaged instead.",
+   "source_tex": "\\label{conj:gyarfas-sumner}\n    For every graph $H$, $\\forb(H)$ is $\\chi$-bounded if and only if $H$ is a forest.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2606.02030-02",
+   "label": "conj:main",
+   "attribution": null,
+   "statement": "All graphs are finite and simple. For a graph $G$, a set $X\\subseteq V(G)$ is dominating if $N[X]=V(G)$. The domatic number $\\mathrm{dom}(G)$ is the maximum number of parts in a partition of $V(G)$ into dominating sets; always $\\mathrm{dom}(G)\\le \\delta(G)+1$, where $\\delta(G)$ is the minimum degree. A class $\\mathscr G$ is DOM-bounded if there is a positive unbounded function $f_{\\mathscr G}:\\mathbb N\\to\\mathbb R_{>0}$ such that $\\mathrm{dom}(G)\\ge f_{\\mathscr G}(\\delta(G))$ for every $G\\in\\mathscr G$. (Ambiguity: the paper only says \"positive unbounded\". The intended meaning is almost certainly that $f$ can be taken nondecreasing, i.e. $f(d)\\to\\infty$, meaning that graphs in the class with large minimum degree have large domatic number.) A graph $G$ is $H$-free if it contains no induced subgraph isomorphic to $H$, and $\\mathrm{Forb}(H)$ is the class of $H$-free graphs.\n\nConjecture: for every connected graph $H$, $\\mathrm{Forb}(H)$ is DOM-bounded if and only if $H$ is a tree of diameter at most 3, i.e. a star $K_{1,k}$ or a double star $S_{a,b}$ (two adjacent centres with $a\\ge1$ and $b\\ge1$ pendant leaves respectively).\n\nStatus in the paper: the \"only if\" direction is proved (cycles give graphs of large girth, and diameter $\\ge 4$ gives an induced $P_5$, so the class contains all split graphs). The \"if\" direction is proved for stars, with $\\mathrm{dom}(G)\\ge\\lfloor\\delta/(3\\log\\delta)\\rfloor$, and for $P_4=S_{1,1}$, with $\\mathrm{dom}\\ge 1+\\delta/2$. The open part is: for every double star $S_{a,b}$ with $\\max(a,b)\\ge 2$, there is a function $f(d)\\to\\infty$ with $\\mathrm{dom}(G)\\ge f(\\delta(G))$ for every $S_{a,b}$-free graph $G$.",
+   "source_tex": "\\label{conj:main}\n    For every connected graph $H$, $\\forb(H)$ is DOM-bounded if and only if $H$ is a tree of diameter at most $3$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Graph Theory"
+}

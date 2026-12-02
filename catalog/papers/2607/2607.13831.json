@@ -1,0 +1,41 @@
+{
+ "arxiv": "2607.13831",
+ "version": "v2",
+ "title": "The exact total degree threshold for the square of a Hamilton cycle in digraphs",
+ "authors": [
+  "Zhilan Wang",
+  "Shuo Wei",
+  "Jin Yan"
+ ],
+ "date": "2026-07-15",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "The Pósa-Seymour conjecture establishes the minimum degree threshold required to guarantee the presence of the $k$th power of a Hamilton cycle in a graph. Following numerous partial results, Komlós, Sárközy, and Szemerédi confirmed the conjecture holds for all sufficiently large graphs. Treglown later conjectured the analogous minimum semi-degree threshold for forcing the $k$th power of a Hamilton cycle in a digraph. Subsequently, DeBiasio et al. proposed a conjecture on the minimum total degree threshold for the same problem. In this paper we settle the conjecture of DeBiasio et al. for $k=2$. Specifically, we prove that every sufficiently large $n$-vertex digraph with minimum total degree at least $8n/5-c$ contains the square of a Hamilton cycle, where $c=2$ if $n\\equiv2,4\\pmod 5$, and $c=1$ otherwise.",
+ "problems": [
+  {
+   "id": "2607.13831-01",
+   "label": "c",
+   "attribution": null,
+   "statement": "Let $G$ be a finite simple undirected graph on $n$ vertices. For $k\\ge 1$, the $k$th power of a Hamilton cycle $v_1v_2\\cdots v_nv_1$ is the graph on $\\{v_1,\\dots,v_n\\}$ in which $v_i v_j$ is an edge whenever the cyclic distance between $i$ and $j$ is at most $k$, i.e. $\\min(|i-j|,\\, n-|i-j|)\\le k$. $G$ contains the $k$th power of a Hamilton cycle if some cyclic ordering of $V(G)$ makes all these pairs edges of $G$. (For $n\\le 2k+1$ this graph is $K_n$.)\n\nConjecture (Pósa 1962 for $k=2$; Seymour 1974 in general). Let $n,k$ be positive integers with $k\\ge 2$ and $n\\ge k+1$. If $\\delta(G)\\ge \\frac{k}{k+1}\\,n$, then $G$ contains the $k$th power of a Hamilton cycle.\n\nRemarks: the degree bound is tight. Komlós, Sárközy and Szemerédi proved the conjecture for all $n\\ge n_0(k)$, where $n_0(k)$ is huge and comes from the regularity lemma. The conjecture is still open for all $n$, i.e. for small and intermediate $n$. Here it is quoted only as background: the paper's actual result is about digraphs with total degree $8n/5-c$.",
+   "source_tex": "\\label{c}\nLet $n$ and $k$ be positive integers with $n\\geq k+1$ and $k\\geq2$. If $G$ is a graph on $n$ vertices and the minimum degree $\\delta(G)\\geq\\frac{k}{k+1}n$, then $G$ contains the $k$th power of a Hamilton cycle.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2607.13831-02",
+   "label": "conj2",
+   "attribution": null,
+   "statement": "A digraph $D$ has a finite vertex set and no loops. For each ordered pair $(u,v)$ with $u\\ne v$ there is at most one arc $uv$, so both $uv$ and $vu$ may be present. The total degree of $v$ is $d(v)=d^+(v)+d^-(v)$, and $\\delta(D)=\\min_v d(v)$, so $\\delta(D)\\le 2(n-1)$. For $k\\in\\mathbb{N}$, the $k$th power of a Hamilton cycle in an $n$-vertex digraph $D$ is a cyclic ordering $v_1,\\dots,v_n$ of all vertices such that $v_iv_{i+j}\\in A(D)$ for all $i$ and all $1\\le j\\le k$, with indices taken mod $n$.\n\nConjecture (DeBiasio et al.). Let $k\\in\\mathbb{N}$. There is $n_0(k)$ such that the following holds for every $n\\ge n_0$. Write $n=(k+3)q+r$ with $q\\ge 0$ an integer and $0\\le r\\le k+2$. Every $n$-vertex digraph $D$ with\n$$\\delta(D)\\ \\ge\\ \\begin{cases}2\\lceil(1-\\tfrac{1}{k+3})n\\rceil-3,& r=k+2,\\\\ 2\\lceil(1-\\tfrac{1}{k+3})n\\rceil-2,& r\\in\\{k,k+1\\},\\\\ 2\\lceil(1-\\tfrac{1}{k+3})n\\rceil-1,&\\text{otherwise}\\end{cases}$$\ncontains the $k$th power of a Hamilton cycle.\n\nStatus: $k=1$ follows from Ghouila-Houri's theorem. $k=2$ is proved in the source paper (Wang–Wei–Yan, threshold $8n/5-c$). The conjecture is open for $k\\ge 3$. DeBiasio et al. state that the bound would be tight.",
+   "source_tex": "\\label{conj2} Let $k\\in\\mathbb{N}$ and suppose that $n\\in\\mathbb{N}$ is sufficiently large. Write $n=(k+3)q+r$, where $q$ is a nonnegative integer and $0\\leq r\\leq k+2$. Every $n$-vertex digraph $D$ satisfying \\begin{align*}\n\\delta(D)\\geq\n\\begin{cases}\n2\\lceil(1-\\frac{1}{k+3})n\\rceil-3, & \\text{if }r=k+2,\\\\\n2\\lceil(1-\\frac{1}{k+3})n\\rceil-2, & \\text{if }r\\in\\{k,k+1\\},\\\\\n2\\lceil(1-\\frac{1}{k+3})n\\rceil-1, & \\text{otherwise}, \\end{cases} \\end{align*} contains the $k$th power of a Hamilton cycle.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Extremal Graph Theory"
+}

@@ -1,0 +1,39 @@
+{
+ "arxiv": "2609.16913",
+ "version": "v1",
+ "title": "Further results on non-negativity conjectures for copartition products",
+ "authors": [
+  "Haijun Li"
+ ],
+ "date": "2026-09-15",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "Burson and Eichhorn proposed infinite and finite coefficientwise non-negativity conjectures for products arising from copartitions. We obtain several further results. First, both products admit decompositions into elementary local blocks, and the finite conjecture reduces exactly to its diagonal specialization. The finite conjecture is proved when the first truncation parameter is one or when the two residue parameters are equal. We also prove that every finite product has non-negative coefficients below the third shifted signed exponent. For fixed finite parameters, the coefficient sequence is shown to be eventually quasipolynomial; an explicit period bound, an explicit onset for the quasipolynomial formula, and the leading term on every residue class are obtained. This yields eventual strict positivity, apart from forced odd-degree zeros in one solved diagonal case. For the infinite conjecture, we prove non-negativity under the broader condition $a\\equiv b\\pmod m$, which includes the known case $a=b$. Finally, for arbitrary $b\\mid a$, we improve the uniform initial non-negative range from degrees below $a+m$ to degrees below $a+2m$.",
+ "problems": [
+  {
+   "id": "2609.16913-01",
+   "label": "conj:infinite",
+   "attribution": "c.f",
+   "statement": "Notation: $(x;q)_\\infty=\\prod_{k\\ge0}(1-xq^k)$, viewed as formal power series in $q$. For positive integers $a,b,m$ define\n$$F_{a,b,m}(q)=\\frac{(-q^{a+b};q^m)_\\infty}{(-q^a;q^m)_\\infty\\,(q^b;q^m)_\\infty}=\\prod_{k\\ge0}\\frac{1+q^{a+b+km}}{(1+q^{a+km})(1-q^{b+km})}.$$\nEquivalently, $F_{a,b,m}(q)=\\sum_{n\\ge0}(\\mathrm{cp}^e_{a,b,m}(n)-\\mathrm{cp}^o_{a,b,m}(n))q^n$, the signed count of $(a,b,m)$-copartitions by parity of the number of ground parts.\nConjecture (Burson–Eichhorn, Conj. 5.1): for all $a,b,m\\in\\mathbb N=\\{1,2,\\dots\\}$ with $b\\mid a$, every coefficient of $F_{a,b,m}(q)$ is a non-negative integer, i.e. $F_{a,b,m}(q)\\in\\mathbb N_0[[q]]$.\nKnown: the case $a=b$ (Burson–Eichhorn); the case $(3,1,4)$ (via Craig); the case $a\\equiv b\\pmod m$ (this paper); and for every $b\\mid a$, non-negativity of the coefficients of $q^n$ for $n<a+2m$ (this paper). The statement puts no restriction on $m$ relative to $a,b$ (e.g. $a\\ge m$ is allowed).",
+   "source_tex": "{BursonEichhornPositivity}}]\\label{conj:infinite}\nFor $a,b,m\\in\\bN$, if $b\\mid a$, then\n\\[\nF_{a,b,m}(q)\\in\\bN_0[[q]].\n\\]",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2609.16913-02",
+   "label": "conj:finite",
+   "attribution": "c.f",
+   "statement": "Notation: $\\mathbb{N}=\\{1,2,3,\\dots\\}$, $\\mathbb{N}_0=\\{0,1,2,\\dots\\}$, and for $n\\in\\mathbb{N}_0\\cup\\{\\infty\\}$, $(z;q)_n=\\prod_{i=0}^{n-1}(1-zq^i)$. For $a,b,m,N,M\\in\\mathbb{N}$ define the formal power series\n$$ g_{a,b,m}(N,M;q)=\\frac{(-q^m;q^m)_{N+M-1}}{(-q^a;q^m)_N\\,(q^b;q^m)_M}\\in\\mathbb{Z}[[q]]. $$\n**Conjecture (Burson–Eichhorn, Conj. 5.3).** If $b\\mid a$, $a+b=m$ and $N\\le M$, then every coefficient of $g_{a,b,m}(N,M;q)$ is a nonnegative integer, i.e. $g_{a,b,m}(N,M;q)\\in\\mathbb{N}_0[[q]]$.\n\nEquivalent form (from the paper): put $a=kb$ ($k\\in\\mathbb{N}$), $m=(k+1)b$, $x=q^b$. Then $g=G_{k,N,M}(x)=\\dfrac{(-x^{k+1};x^{k+1})_{N+M-1}}{(-x^{k};x^{k+1})_N\\,(x;x^{k+1})_M}$, and $G_{k,N,M}(x)=D_{k,N}(x)\\prod_{j=N}^{M-1}\\frac{1+x^{(k+1)(N+j)}}{1-x^{(k+1)j+1}}$ with $D_{k,N}=G_{k,N,N}$. So the conjecture is equivalent to: for all $k,N\\in\\mathbb{N}$, $D_{k,N}(x)\\in\\mathbb{N}_0[[x]]$. The paper (Li, 2026) proves the cases $N=1$ and $k=1$ (i.e. $a=b$), nonnegativity of initial coefficients up to an explicit degree, and that for fixed $(k,N)$ the coefficients are eventually a quasipolynomial with explicit onset and positive leading term; the general case remains open.",
+   "source_tex": "{BursonEichhornPositivity}}]\\label{conj:finite}\nFor $a, b, m, N, M\\in \\bN$, if $b\\mid a$, $a+b=m$ and $N\\leq M$, then\n$$\ng_{a, b, m}(N, M, q)\\in \\bN_0[[q]].\n$$",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Partitions & q-Series"
+}

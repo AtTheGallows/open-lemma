@@ -1,0 +1,28 @@
+{
+ "arxiv": "2610.19363",
+ "version": "v1",
+ "title": "Bicolored Eulerian quasisymmetric functions, affine lengths, and Theta operators",
+ "authors": [
+  "Hsin-Chieh Liao",
+  "Hai Zhu"
+ ],
+ "date": "2026-10-14",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "We introduce a $q$-analogue of the bicolored Eulerian quasisymmetric functions by incorporating an additional grading arising from affine length, obtained by interpreting bicolored permutations as affine permutations. We also provide an intrinsic description of this refinement in terms of bicolored permutations by introducing notions of alignments and crossings, together with an explicit bijection identifying these statistics with the alignments and crossings in the existing literature. Finally, we prove that our refinement is symmetric by expressing it in terms of the Theta operators appearing in the Theta coinvariant Conjecture and the modified Macdonald symmetric functions. Assuming the Theta coinvariant conjecture implies the Schur-positivity of our refinement.",
+ "problems": [
+  {
+   "id": "2610.19363-01",
+   "label": "conj:SchurPositive",
+   "attribution": null,
+   "statement": "Notation: $\\widetilde H_\\mu(\\mathbf x;q,t)$ is the modified Macdonald symmetric function; for a symmetric function $f$, $\\Theta_f$ is the Theta operator of D'Adderio–Iraci–Vanden Wyngaerd, defined by $\\Theta_f\\,\\widetilde H_\\mu = \\Pi_\\mu\\,f[B_\\mu - 1/M\\cdots]$, i.e. $\\Theta_f=\\Pi\\, f^*\\,\\Pi^{-1}$ with $f^*[X]=f[X/M]$, $M=(1-q)(1-t)$. $\\omega$ is the standard involution, and $e_j=0$ for $j<0$, so $\\Theta_{e_{-1}}=0$.\n\nFor $n\\ge1$, $0\\le k\\le n$, $0\\le r\\le n-k$, the paper defines quasisymmetric functions $\\Phi^{\\mathrm{unb}}_{n,k,r}(\\mathbf x;q)$, $\\Phi^{\\mathrm{bar}}_{n,k,r}(\\mathbf x;q)$ and $\\Phi_{n,k,r}=\\Phi^{\\mathrm{unb}}_{n,k,r}+\\Phi^{\\mathrm{bar}}_{n,k,r}$. These are generating functions over bicolored permutations of $[n]$ with $k$ bars and excedance-type parameter $r$, weighted by the normalized affine length $\\ell(f_\\pi)-r(n-k-r)$, equivalently by the colored alignment number $\\mathrm{al}^{\\mathsf{col}}(\\pi)=\\delta_{n,k,r}-\\mathrm{cr}^{\\mathsf{col}}(\\pi)$. The superscripts unb/bar indicate whether the value $1$ is unbarred or barred. The paper proves (reduced Theta formula) that\n$$\\Phi^{\\mathrm{unb}}_{n,k,r}(\\mathbf x;q)=q^{\\delta_{n,k,r}}\\,\\omega\\Big(\\big(\\Theta_{e_r}\\Theta_{e_{u-1}}\\widetilde H_{(k+1)}\\big)\\big|_{t=0,\\,q\\mapsto q^{-1}}\\Big),$$\nwhere $u$ is the number of nonexcedance values. Presumably $u=n-k-r$, but this is not stated explicitly in the excerpt. It also proves $\\Phi^{\\mathrm{bar}}_{n,k,r}=q^{u}\\Phi^{\\mathrm{unb}}_{n,k-1,r}$ (up to the stated normalization), and that all three functions are symmetric.\n\nConjecture: for all $n\\ge1$, $0\\le k\\le n$, $0\\le r\\le n-k$, $\\Phi^{\\mathrm{unb}}_{n,k,r}(\\mathbf x;q)$ is Schur-positive: its coefficients in the Schur basis lie in $\\mathbb Z_{\\ge0}[q]$. Consequently $\\Phi^{\\mathrm{bar}}_{n,k,r}$ and $\\Phi_{n,k,r}$ are Schur-positive too.\n\nBecause $\\omega$, $q\\mapsto q^{-1}$ and multiplication by $q^{\\delta}$ preserve Schur-positivity, the conjecture is equivalent to the Schur-positivity of $\\Theta_{e_r}\\Theta_{e_{u-1}}\\widetilde H_{(k+1)}\\big|_{t=0}$. The paper notes that this follows from the Theta coinvariant conjecture.\n\nAmbiguities: the excerpt does not give the precise combinatorial definitions of $\\Phi^{\\mathrm{unb}}$, $\\delta_{n,k,r}$ or $u$.",
+   "source_tex": "\\label{conj:SchurPositive}\nFor $n\\ge 1$, $0\\le k\\le n$, and $0\\le r\\le n-k$, the symmetric function $\\Phi^{\\mathrm{unb}}_{n,k,r}(\\xxx;q)$ is Schur-positive.\nConsequently, so are $\\Phi^{\\mathrm{bar}}_{n,k,r}(\\xxx;q)$ and $\\Phi_{n,k,r}(\\xxx;q)$",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Symmetric Functions"
+}

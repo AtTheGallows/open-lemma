@@ -1,0 +1,40 @@
+{
+ "arxiv": "2610.23633",
+ "version": "v1",
+ "title": "On the Length of Maximum Sum-Rank Distance Codes",
+ "authors": [
+  "Valentina Astore",
+  "Ferdinando Zullo"
+ ],
+ "date": "2026-10-16",
+ "category": "cs.IT",
+ "area": "Computer Science",
+ "abstract": "The classical theory of arcs in finite projective spaces provides a powerful geometric framework for studying maximum distance separable (MDS) codes and their possible lengths. In this paper, we investigate how this perspective extends to maximum sum-rank distance (MSRD) codes, whose geometric description involves systems of linear sets rather than individual projective points. Our main goal is to understand how the block structure of an MSRD code constrains its length. In dimension three, we determine the possible intersection patterns of lines with the associated linear sets and obtain explicit formulas for their characters and the weight distribution of the corresponding codes. These results lead to new length bounds and show that the block structure comes at a cost: the presence of a block of rank at least two reduces the maximum possible total length by at least $q-1$, and sufficiently long MSRD codes must be classical, that is, MDS codes over $\\mathbb F_{q^m}$. We also prove that three-dimensional one-weight MSRD codes do not exist. In arbitrary dimension, we interpret shortening geometrically as projection and establish a general projection bound that extends classical counting arguments for arcs. This yields restrictions depending explicitly on the block profile and, for full-length blocks, identifies parameter ranges in which linearized Reed--Solomon codes attain the maximum possible number of blocks. Finally, we construct an exceptional three-dimensional MSRD code over $\\mathbb F_9$ with three blocks of length two and propose a sum-rank analogue of the MDS conjecture.",
+ "problems": [
+  {
+   "id": "2610.23633-01",
+   "label": "conj:mds",
+   "attribution": "MDS conjecture",
+   "statement": "Let $q$ be a prime power and $\\mathbb F_q$ the finite field of order $q$. A linear $[N,k,d]_q$ code is a $k$-dimensional subspace $\\mathcal C\\subseteq\\mathbb F_q^N$ whose minimum Hamming distance is $d$. By the Singleton bound $d\\le N-k+1$, and $\\mathcal C$ is called MDS (maximum distance separable) if $d=N-k+1$. Equivalently, for $k\\ge 2$ and $\\mathcal C$ non-degenerate, $\\mathcal C$ is MDS if and only if any $k$ columns of a generator matrix are linearly independent, i.e. its columns form an $N$-arc in $\\mathrm{PG}(k-1,q)$ (a set of $N$ points, any $k$ of which span the whole space).\n\nConjecture (MDS conjecture). Let $2\\le k\\le q$. If a linear $[N,k,N-k+1]_q$ MDS code exists, then $N\\le q+1$, unless $q$ is even and $k\\in\\{3,q-1\\}$, in which case $N\\le q+2$.\n\nEquivalently: for $2\\le k\\le q$, every arc in $\\mathrm{PG}(k-1,q)$ has at most $q+1$ points, except that for $q$ even and $k\\in\\{3,q-1\\}$ it has at most $q+2$ points.\n\nKnown cases mentioned by the source: it holds for $k\\le 3$ (Segre/Bose), hence by duality for $N-k\\le 3$; it holds for $q$ prime (Ball 2012); and many further cases are known (Ball–De Beule, among others). The paper only restates this classical conjecture as background. It does not prove it.",
+   "source_tex": "\\label{conj:mds}\nLet $2\\le k\\le q$. If there exists an $[N,k,N-k+1]_q$ MDS code, then $N\\le q+1$, unless $q$ is even and $k\\in\\{3,q-1\\}$, in which case $N\\le q+2$.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2610.23633-02",
+   "label": "conj:msrd",
+   "attribution": "MSRD conjecture",
+   "statement": "Let $q$ be a prime power, $m\\ge 1$, $Q=q^m$. For a block profile $\\mathbf n=(n_1,\\dots,n_t)$ with $1\\le n_i\\le m$, put $N=\\sum_i n_i$. A sum-rank metric code $\\mathcal C\\subseteq\\mathbb F_Q^{n_1}\\times\\cdots\\times\\mathbb F_Q^{n_t}$ is $\\mathbb F_Q$-linear of dimension $k$; the sum-rank weight of $x=(x_1,\\dots,x_t)$ is $\\sum_i \\dim_{\\mathbb F_q}\\langle \\text{entries of } x_i\\rangle_{\\mathbb F_q}$. $\\mathcal C$ is MSRD if its minimum sum-rank distance equals $N-k+1$. Equivalently (geometric view), an $[\\mathbf n,k]_{Q/q}$ MSRD system is a tuple $(U_1,\\dots,U_t)$ of $\\mathbb F_q$-subspaces $U_i\\le\\mathbb F_Q^k$ with $\\dim_{\\mathbb F_q}U_i=n_i$, $\\langle U_1,\\dots,U_t\\rangle_{\\mathbb F_Q}=\\mathbb F_Q^k$, such that for every $\\mathbb F_Q$-hyperplane $H$, $\\sum_i\\dim_{\\mathbb F_q}(U_i\\cap H)\\le k-1$ (the system associated to a generator matrix of an MSRD code). $(\\mathbf n,k)$ is called realisable over $\\mathbb F_{q^m}$ if an $[\\mathbf n,k]_{Q/q}$ MSRD system exists (up to reordering blocks). Let $\\theta_{r}=(q^{r+1}-1)/(q-1)$ and $M(\\mathbf n)=\\sum_{i=1}^t\\theta_{n_i-1}$ (the total number of points of $\\mathrm{PG}(n_i-1,q)$'s, i.e. the maximal size of the linear sets $L_{U_i}$).\n\nConjecture. If $(\\mathbf n,k)$ is realisable over $\\mathbb F_{q^m}$, with $1\\le n_i\\le m$ for all $i$, and $\\kappa=\\min\\{k,N-k\\}\\ge 4$, then $M(\\mathbf n)=\\sum_{i=1}^t\\theta_{n_i-1}\\le Q+1$.\n\nRemarks: for $\\mathbf n=(1,\\dots,1)$ this is exactly the MDS conjecture over $\\mathbb F_Q$ (for $\\kappa\\ge4$). The hypothesis $\\kappa\\ge4$ is necessary (hyperovals for $Q$ even; a sporadic $[(2,2,2),3]_{9/3}$ system with $M=12=Q+3$). The precise definition of MSRD system is taken from the standard literature (the excerpt does not restate it).",
+   "source_tex": "\\label{conj:msrd}\nLet $(\\nbf,k)$ be realisable over $\\F_{q^m}$, with $1\\le n_i\\le m$ for every $i$ and $\\kappa=\\min\\{k,N-k\\}\\geq4$. Then\n\\[\nM(\\nbf)=\\sum_{i=1}^t\\theta_{n_i-1}\\le Q+1.\n\\]",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Information & Coding Theory"
+}

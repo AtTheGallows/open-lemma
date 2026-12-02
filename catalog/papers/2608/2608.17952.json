@@ -1,0 +1,39 @@
+{
+ "arxiv": "2608.17952",
+ "version": "v2",
+ "title": "Mixed-norm Brascamp-Lieb inequalities",
+ "authors": [
+  "Ruixiang Zhang"
+ ],
+ "date": "2026-08-18",
+ "category": "math.CA",
+ "area": "Analysis & Dynamics",
+ "abstract": "Christ [Chr01] looked at a certain boundedness problem for trilinear operators. In this paper we set up a framework of mixed-norm Brascamp-Lieb inequalities and identify a new interesting regime not covered by the study of classical Brascamp-Lieb. Positive results in [Chr01] can be viewed as the first nontrivial progress in this new regime. We will also prove another mixed-norm Brascamp-Lieb inequality, showcasing how one can use a tensor product trick to slightly sharpen Christ's argument and also obtain the endpoint case. We then discuss the connections between mixed-norm Brascamp-Lieb and the Kakeya Conjectures, as well as unique new difficulties for these mixed-norm Brascamp-Lieb inequalities compared to the classical setting.",
+ "problems": [
+  {
+   "id": "2608.17952-01",
+   "label": "KakeyaH",
+   "attribution": "Kakeya Conjecture, Hausdorff version",
+   "statement": "A compact set $E \\subset \\mathbb{R}^d$ is called a Kakeya set if for every direction $e \\in S^{d-1}$ it contains a unit line segment parallel to $e$, i.e. there is $a \\in \\mathbb{R}^d$ with $\\{a + t e : 0 \\le t \\le 1\\} \\subset E$. Conjecture (Kakeya, Hausdorff dimension version): for every $d \\ge 2$, every Kakeya set $E \\subset \\mathbb{R}^d$ has Hausdorff dimension $\\dim_H E = d$. (Known: $d=2$ (Davies 1971); $d=3$ (Wang–Zahl 2025). Open for $d \\ge 4$.)",
+   "source_tex": "\\label{KakeyaH}\n     Every Kakeya set in $\\Bbb{R}^d$ has Hausdorff dimension $d$.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2608.17952-02",
+   "label": "mixSDalpha",
+   "attribution": null,
+   "statement": "Conjecture (Zhang, \"Mixed-norm Brascamp–Lieb inequalities\", 2026). For every $\\alpha>1$ there exist parameters $m$, exponents $p_j$, $q$, $r$ and rational linear projections $B_j$ (i.e. maps of the form $C_jB_j(x_1,x_2)=c_jx_1+d_jx_2$ with $C_j,c_j,d_j\\in\\mathbb Z$ and $d_j\\neq 0$, possibly acting on vector variables) such that the mixed-norm Brascamp–Lieb inequality (BLmix) holds, the parameter constraint (assumptionofqandr) is satisfied, and $q<\\alpha$.\n\nAMBIGUITY / MISSING DEFINITIONS: the excerpt does not reproduce inequality (BLmix) or condition (assumptionofqandr). From context, (BLmix) is a mixed-norm inequality of roughly the form $\\big\\|\\,\\|\\prod_{j=1}^m f_j(B_j(x_1,x_2))\\|_{L^{r}_{x_2}}\\big\\|_{L^{q}_{x_1}}\\lesssim\\prod_j\\|f_j\\|_{L^{p_j}}$ (or a dual formulation), where the outer norm is in the first variable $x_1$. Testing it with sums of indicator functions of intervals shows that if $S\\subset\\mathbb Z^2$ has $|\\{c_jx_1+d_jx_2:(x_1,x_2)\\in S\\}|\\le N$ for all $j$, then the projection of $S$ to $x_1$ has size $\\lesssim N^q$. The exact exponents, the scaling constraint linking $q$, $r$, $p_j$, and the precise form of (BLmix) cannot be recovered from the text. Consequence stated in the paper: the conjecture implies the sum-difference property $SD(q)$ for $\\mathbb Z$ with $q$ arbitrarily close to 1, hence for $\\mathbb R^{d-1}$, and hence the Hausdorff-dimension Kakeya conjecture in every dimension $d$.",
+   "source_tex": "\\label{mixSDalpha}\n    For arbitrary $\\alpha > 1$, \\eqref{BLmix} holds for some choices of $m, p_j, q, r$ and rational projections $B_j$ with \\eqref{assumptionofqandr} satisfied and $q < \\alpha$.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Classical Analysis"
+}

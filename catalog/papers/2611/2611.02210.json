@@ -1,0 +1,39 @@
+{
+ "arxiv": "2611.02210",
+ "version": "v1",
+ "title": "A Quasisymmetric Analogue of the Bruhat Order",
+ "authors": [
+  "Ryan Bansal"
+ ],
+ "date": "2026-11-01",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "We define a quasisymmetric analogue of the Bruhat order on indexed binary forests using the multiplicity-free Monk rule for forest polynomials. For the finite window $\\mathcal{P}_n$ of forests supported in $[1,n]$, we construct an explicit partition into saturated chains terminating at the top rank, proving that $\\mathcal{P}_n$ is strongly Sperner. We also recover the known Catalan ballot formula for its rank numbers. For principal lower intervals, we prove that $[\\varnothing,F]$ is a lattice if and only if it is Boolean, and characterize this property by the avoidance of a bent corner in $F$, a path of three internal vertices that changes direction. This gives a forest analogue of the pattern-avoidance characterization of Boolean principal Bruhat intervals. We also conjecture that every principal lower interval is shellable, providing computational evidence and proving the conjecture for a family of hook intervals.",
+ "problems": [
+  {
+   "id": "2611.02210-01",
+   "label": null,
+   "attribution": "Shellability; Conjecture",
+   "statement": "**Objects.** An *indexed tree* with support $[a,b]$ is a full binary tree whose leaves sit at the number-line positions $a,a+1,\\dots,b+1$ (positive integers). An *indexed forest* $F$ is a disjoint union of indexed trees with pairwise disjoint leaf sets. All other positions are trivial leaves. For an internal vertex $v$, let $\\rho(v)$ be the leftmost leaf label in the subtree rooted at $v$. The *code* of $F$ is $\\mathbf c(F)=(c_1,c_2,\\dots)$ with $c_i=\\#\\{\\text{internal } v:\\rho(v)=i\\}$. Following Nadeau–Tewari, $F\\mapsto\\mathbf c(F)$ is a bijection from indexed forests to finitely supported sequences in $\\mathbb N^{\\infty}$. $\\varnothing$ is the forest with no internal vertices. Each forest $F$ has a forest polynomial $P_F\\in\\mathbb Z[x_1,x_2,\\dots]$ (Nadeau–Tewari), homogeneous of degree equal to the number of internal vertices of $F$. For the one-node forest whose node has $\\rho=k$, $P=x_1+\\dots+x_k$.\n\n**Order.** The forest Monk rule says that $P_F\\cdot(x_1+\\cdots+x_k)$ is a multiplicity-free sum $\\sum_G P_G$. Declare $F\\lessdot G$ (a cover) if $P_G$ appears in $P_F\\cdot(x_1+\\cdots+x_k)$ for some $k\\ge1$. The *quasisymmetric Bruhat order* is the transitive closure of these covers. It is graded by the number of internal vertices, with minimum $\\varnothing$. (The source paper's exact cover definition is not included in the excerpt. This reconstruction from \"the multiplicity-free Monk rule\" should be checked against the paper.)\n\n**Zigzag forests.** A forest $Z$ is *zigzag* if its code has the form $(c_1,\\dots,c_m,0,0,\\dots)$ with every $c_i\\ge1$, i.e., there are no zero gaps and it is normalized to start at position 1.\n\n**Conjecture.** For every zigzag forest $Z$, the principal lower interval $[\\varnothing,Z]$ is shellable. Consequently, for every indexed forest $F$, $[\\varnothing,F]$ is shellable. The paper claims that every $F$ lies below some zigzag $Z$ via code-raising covers and that shellability passes to subintervals.\n\n**Ambiguity.** \"Shellable\" for a bounded graded poset presumably means that the order complex $\\Delta((\\varnothing,Z))$ of the open interval, equivalently of the whole interval, is a shellable simplicial complex. The paper does not specify whether it means CL-shellability or EL-shellability. The inheritance to subintervals holds for CL- and EL-shellability but not for plain shellability of the order complex. The paper's remark therefore suggests the lexicographic (CL/EL) notion, or the recursive-coatom-ordering notion used for hooks, which is equivalent to CL. This should be confirmed in the source.",
+   "source_tex": "Every zigzag lower interval $[\\emptyforest,Z]$ is shellable; consequently every\nlower interval $[\\emptyforest,F]$ is shellable.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2611.02210-02",
+   "label": "conj:zigzag-shellable",
+   "attribution": "Shellability",
+   "statement": "Setting (following Nadeau–Tewari and Nadeau–Spink–Tewari). An indexed binary forest $F$ is a finite set of binary trees whose leaves are identified with positive integers (all but finitely many leaves are trivial). Indexed forests are in bijection with their codes $\\mathbf{c}(F)=(c_1,c_2,\\dots)$, sequences of nonnegative integers with finite support. $\\varnothing$ is the empty forest (code $0$). To each $F$ one attaches the forest polynomial $P_F\\in\\mathbb{Z}[x_1,x_2,\\dots]$; these form a basis of the quasisymmetric-divided-difference theory of Nadeau–Tewari. Forest polynomials satisfy a multiplicity-free Monk rule: for every $i$, the product of $P_F$ with the degree-one forest polynomial $P_{\\{i\\}}=x_1+\\dots+x_i$ is a $0/1$ combination of forest polynomials $P_G$ with $|G|=|F|+1$. **Quasisymmetric Bruhat order:** declare $F\\lessdot G$ (a Monk cover) if $P_G$ appears in $P_F\\cdot P_{\\{i\\}}$ for some $i$, and let $\\le$ be the transitive-reflexive closure. This is a graded poset ranked by the number of internal vertices (= $\\sum_j c_j$). A forest $Z$ is a zigzag forest if, after deleting trailing zeros, its code is $(a_1,\\dots,a_k)$ with all $a_j>0$ (or $Z=\\varnothing$). A finite bounded poset interval $[\\hat0,\\hat1]$ is called shellable if its order complex (simplicial complex of chains; equivalently, of the open interval $(\\hat0,\\hat1)$) is shellable.\n\n**Conjecture.** For every zigzag forest $Z$, the principal lower interval $[\\varnothing,Z]$ is shellable. Consequently (via the paper's reduction: every $F$ lies below a zigzag $Z(F)$, and intervals of shellable intervals are shellable), for every indexed forest $F$ the interval $[\\varnothing,F]$ is shellable.\n\nNote: the exact form of the Monk rule (which multipliers $P_{\\{i\\}}$, and the combinatorial description of the covers) is taken from the paper/its references and is not reproduced in the provided excerpt; the \"shellable\" notion is presumably shellability of the order complex (the paper checks orderings of maximal chains), not necessarily EL/CL-shellability.",
+   "source_tex": "\\label{conj:zigzag-shellable}\n\\label{conj:lower-shellable}\nEvery zigzag lower interval $[\\emptyforest,Z]$ is shellable; consequently every\nlower interval $[\\emptyforest,F]$ is shellable.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Posets & Lattices"
+}

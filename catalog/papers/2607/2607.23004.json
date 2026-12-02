@@ -1,0 +1,27 @@
+{
+ "arxiv": "2607.23004",
+ "version": "v1",
+ "title": "Exact values and exact upper bounds for families of integers with arithmetic progression intersections (Erdős Problem #272)",
+ "authors": [
+  "Zhanfu Yang"
+ ],
+ "date": "2026-07-25",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "Let $t(N)$ be the largest $t$ for which there exist distinct sets $A_1,\\dots,A_t \\subseteq \\{1,\\dots,N\\}$ such that $A_i \\cap A_j$ is a nonempty arithmetic progression for all $i \\neq j$ (Erdos Problem #272). Simonovits and Sos proved $t(N)=O(N^2)$ and conjectured $\\binom{N}{2}+1$ is best possible; Szabo disproved this by a construction giving $t(N) \\geq \\binom{N}{2}+1+\\lfloor(N-1)/4\\rfloor$, proved the asymptotics $t(N)=N^2/2+O(N^{5/3}(\\log N)^3)$, and asked whether $t(N)=\\binom{N}{2}+O(N)$ and whether some element lies in all sets of any extremal family (the kernel question). We determine $t(N)$ exactly for all $3 \\leq N \\leq 12$ by exhaustive computation: in this entire range Szabo's lower bound is exact, and we conjecture that $t(N)=\\binom{N}{2}+1+\\lfloor(N-1)/4\\rfloor$ for every $N$. Towards the matching upper bound we prove, for every $N$, that Szabo's bound is the exact maximum over all families with a common element (starred families). The proof combines a self-contained ``defect-one'' counting inequality for staircase regions with a new structural theorem: every non-progression member of such a family contains a bad pair that no other member can share. Consequently the sharpened conjecture reduces to a single remaining statement, namely Szabo's kernel conjecture that some element lies in all sets of an extremal family, and we prove first structural constraints on putative non-starred extremal families.",
+ "problems": [
+  {
+   "id": "2607.23004-01",
+   "label": "conj:main",
+   "attribution": "Sharpening of Szabó's conjecture",
+   "statement": "For a positive integer $N$ let $[N]=\\{1,\\dots,N\\}$. A set $S\\subseteq\\mathbb{Z}$ is an arithmetic progression (AP) if $S=\\{a,a+d,a+2d,\\dots,a+(k-1)d\\}$ for some integers $a$, $d\\ge 1$, $k\\ge 1$. In particular every nonempty set with at most 2 elements is an AP. Let $t(N)$ be the largest $t$ for which there exist pairwise distinct sets $A_1,\\dots,A_t\\subseteq[N]$ such that $A_i\\cap A_j$ is a nonempty AP for all $i\\neq j$. Equivalently, $t(N)$ is the clique number of the graph whose vertices are the nonempty subsets of $[N]$, with $A\\sim B$ iff $A\\cap B$ is a nonempty AP. Szabó's construction gives $t(N)\\ge\\binom N2+1+\\lfloor (N-1)/4\\rfloor$ for all $N\\ge1$.\n\n**Conjecture.** For every $N\\ge 1$,\n$$t(N)=\\binom{N}{2}+1+\\Big\\lfloor\\frac{N-1}{4}\\Big\\rfloor.$$\n\nKnown: equality holds for $3\\le N\\le 12$ (computer-assisted). Equality also holds if the maximum is taken only over starred families, i.e. families whose members all share a common element. So the conjecture is equivalent to the statement that some extremal family is starred (Szabó's kernel question), or at least that no non-starred family exceeds the bound.",
+   "source_tex": "\\label{conj:main}\nEquality holds in Theorem~\\ref{thm:lower} for every $N\\ge 1$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Hypergraphs & Set Systems"
+}

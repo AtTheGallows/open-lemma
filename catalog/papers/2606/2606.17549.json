@@ -1,0 +1,39 @@
+{
+ "arxiv": "2606.17549",
+ "version": "v3",
+ "title": "A Non-Multiplicable Upho Poset Constructed from the Petersen Graph",
+ "authors": [
+  "Ryunosuke Matsuoka"
+ ],
+ "date": "2026-06-16",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "An upper homogeneous (upho) poset is a poset whose every principal filter is isomorphic to the whole poset. Fu--Peng--Zhang conjectured that every finitary upho poset admits a compatible left-cancellative, invertible-free monoid structure whose left-divisibility order coincides with the given order. We disprove this conjecture. For every vertex-transitive graph $G$, we construct a finitary upho poset $P(G,v_0)$ from walks starting at a fixed vertex $v_0$. Applying this construction to the Petersen graph, we show that multiplicability of $P(G,v_0)$ would force the automorphism group of $G$ to contain a regular subgroup. This would imply that $G$ is a Cayley graph, contradicting the fact that the Petersen graph is not Cayley. Hence $P(G,v_0)$ is a non-multiplicable finitary upho poset. We also show that the analogous poset associated with the line graph of the Petersen graph is multiplicable, demonstrating that non-Cayleyness of the underlying graph alone does not determine multiplicability.",
+ "problems": [
+  {
+   "id": "2606.17549-03",
+   "label": "conj:upho-lattice-multiplicable",
+   "attribution": null,
+   "statement": "Definitions. Let $P$ be a poset with a minimum element $\\hat 0$. For $x\\in P$ the principal filter is $V_x=\\{y\\in P: y\\ge x\\}$. $P$ is **upho** (upper homogeneous) if $V_x\\cong P$ as posets for every $x\\in P$. $P$ is **finitary** if every principal order ideal $\\{y: y\\le x\\}$ is finite. A finitary upho poset is automatically graded by rank $\\rho$; it is **finite type $\\mathbb N$-graded** if moreover each rank level $\\{x:\\rho(x)=n\\}$ is finite (equivalently, it has finitely many atoms). A **lattice** is a poset in which every two elements have a meet and a join. $P$ is **multiplicable** if there is a monoid structure $(P,\\cdot,\\hat 0)$ on the underlying set of $P$, with identity $\\hat 0$, which is left-cancellative ($xy=xz\\Rightarrow y=z$) and invertible-free ($xy=\\hat 0\\Rightarrow x=y=\\hat 0$), such that the left-divisibility order coincides with the order of $P$: $x\\le y \\iff \\exists z\\in P,\\ y=x\\cdot z$. (Then $z\\mapsto x z$ is a poset isomorphism $P\\to V_x$.)\n\nConjecture (Matsuoka). Every finitary upho lattice is multiplicable; in particular every finite-type $\\mathbb N$-graded upho lattice is multiplicable.\n\n(The paper disproves the analogous statement for general finitary upho posets via a non-lattice poset built from walks on the Petersen graph.)",
+   "source_tex": "\\label{conj:upho-lattice-multiplicable}\n    Every finitary upho lattice, and in particular every finite-type $\\N$-graded upho lattice, is multiplicable.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2606.17549-04",
+   "label": "conj:upho-rank-series-monoid",
+   "attribution": null,
+   "statement": "**Definiciones.** A poset $P$ is *upho* (upper homogeneous) if for every $p\\in P$ the principal filter $V_p=\\{q\\in P: q\\ge p\\}$ is isomorphic to $P$ as a poset. $P$ is *$\\mathbb N$-graded* if it has a minimum $\\hat 0$ and a rank function $\\rho\\colon P\\to\\mathbb N$ with $\\rho(\\hat 0)=0$ and $\\rho(q)=\\rho(p)+1$ whenever $q$ covers $p$; every element is reached by a finite saturated chain from $\\hat 0$. It is of *finite type* if $P_n=\\{p:\\rho(p)=n\\}$ is finite for every $n$. Its rank-generating function is $F_P(t)=\\sum_{n\\ge0}|P_n|t^n$.\nA monoid $M$ is *LCH* if it is left-cancellative ($xy=xz\\Rightarrow y=z$) and homogeneous, i.e. it has a presentation $\\langle S\\mid R\\rangle$ in which every relation $u=v$ in $R$ has $|u|=|v|$. Then the word length $\\ell(m)$ of $m\\in M$ is well defined, and $M_n=\\{m\\in M:\\ell(m)=n\\}$. (Such a monoid has no nontrivial invertible elements, and its left-divisibility order is an $\\mathbb N$-graded upho poset. Being finitely generated, $M$ has $|M_n|<\\infty$, so this poset is of finite type.)\n\n**Conjecture.** For every finite-type $\\mathbb N$-graded upho poset $P$ there is a finitely generated LCH monoid $M$ with $|P_n|=|M_n|$ for all $n\\in\\mathbb N$.\n\nEquivalently, every rank sequence of a finite-type $\\mathbb N$-graded upho poset is also the rank sequence of a *multiplicable* one, meaning one isomorphic to the left-divisibility order of an LCH monoid.\n\n**Ambiguity.** The paper does not say whether $M$ must be finitely *presented* or only finitely *generated*. Taken literally, infinite homogeneous presentations are allowed.",
+   "source_tex": "\\label{conj:upho-rank-series-monoid}\n    Let $P$ be a finite-type $\\N$-graded upho poset. Then there exists\n    a finitely generated LCH monoid $M$ such that\n    \\begin{align}\n        |P_n| = |M_n| \\quad \\text{for all } n \\in \\N.\n    \\end{align}\n    Here $P_n$ denotes the set of elements of rank $n$ in $P$, and $M_n$ denotes the set of elements of length $n$ in $M$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Posets & Lattices"
+}

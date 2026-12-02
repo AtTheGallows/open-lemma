@@ -1,0 +1,51 @@
+{
+ "arxiv": "2605.03786",
+ "version": "v2",
+ "title": "A note on cycles in cyclically $4$-edge-connected cubic planar graphs",
+ "authors": [
+  "On-Hei Solomon Lo"
+ ],
+ "date": "2026-05-05",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "Let $H$ be obtained from a cyclically $4$-edge-connected cubic planar graph $Y$ other than $K_4$ by deleting two adjacent vertices. We provide a short proof that if $H$ has circumference at least $k$ for some even integer $k \\ge 4$, then $H$ contains a cycle of length between $k$ and $3k/2$. As a consequence, we show that the line graph $G$ of $Y$ contains a cycle of length $l$ avoiding any prescribed vertex of $G$, for every $l \\in \\{3\\} \\cup \\{5, \\dots, |V(G)| - 1\\}$. The proofs integrate Euler's formula and the Three Edge Lemma, established by Thomas and Yu, and independently by Sanders, in a novel way. This work was partially motivated by conjectures of Bondy and Malkevitch.",
+ "problems": [
+  {
+   "id": "2605.03786-01",
+   "label": null,
+   "attribution": null,
+   "statement": "All graphs are finite and simple. A graph $G$ on $n$ vertices is \\emph{pancyclic} if it contains a cycle of length $l$ for every $l \\in \\{3,4,\\dots,n\\}$. It is \\emph{almost pancyclic} if it contains a cycle of length $l$ for every $l \\in \\{3,\\dots,n\\}$, except possibly for a single even value of $l$. A graph is \\emph{4-connected} if it has at least 5 vertices and removing any set of at most 3 vertices leaves it connected.\n\nConjecture (Bondy, 1973): Every 4-connected planar graph is almost pancyclic.\n\nNotes: by Tutte's theorem every 4-connected planar graph is hamiltonian, so length $n$ is always present. Cycles of lengths $3,5,6$, of lengths in $\\{\\lfloor n/2\\rfloor,\\dots,\\lceil n/2\\rceil+3\\}$ and in $\\{n-7,\\dots,n\\}$ are known to exist. Malkevitch showed that line graphs of cyclically 4-edge-connected cubic planar graphs of girth 5 have no 4-cycle, so \"almost\" cannot be dropped. The exception is meant to be at most one even length; presumably the missing length is expected to be 4, but the statement as given allows any single even length.",
+   "source_tex": "Every $4$-connected planar graph is almost pancyclic.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2605.03786-02",
+   "label": null,
+   "attribution": null,
+   "statement": "All graphs are finite and simple. A graph $G$ on $n$ vertices is \\emph{4-connected} if $n \\ge 5$ and $G - S$ is connected for every $S \\subseteq V(G)$ with $|S| \\le 3$. $G$ is \\emph{planar} if it has an embedding in the plane. $G$ is \\emph{pancyclic} if, for every $l \\in \\{3,4,\\dots,n\\}$, it contains a cycle of length exactly $l$.\n\nConjecture (Malkevitch, 1988): every 4-connected planar graph $G$ that contains a cycle of length 4 is pancyclic.\n\nContext: Malkevitch showed that the line graph of a cyclically 4-edge-connected cubic planar graph of girth 5 is 4-connected and planar but has no 4-cycle. So the hypothesis that $G$ has a 4-cycle is needed. It is known that every 4-connected planar graph on $n$ vertices has $l$-cycles for $l \\in \\{3,5,6\\} \\cup \\{\\lfloor n/2\\rfloor,\\dots,\\lceil n/2\\rceil+3\\} \\cup \\{n-7,\\dots,n\\}$.",
+   "source_tex": "Every $4$-connected planar graph is pancyclic if it contains a $4$-cycle.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2605.03786-03",
+   "label": null,
+   "attribution": null,
+   "statement": "All graphs are finite and simple. A graph $G$ is 4-connected if $|V(G)|\\ge 5$ and $G-S$ is connected for every $S\\subseteq V(G)$ with $|S|\\le 3$. An $l$-cycle is a cycle with exactly $l$ edges (equivalently, $l$ vertices).\n\nConjecture (Lo, 2026). Let $G$ be a 4-connected planar graph on $n$ vertices. Then for every vertex $v\\in V(G)$ and every $l\\in\\{3\\}\\cup\\{5,6,\\dots,n-1\\}$, the graph $G-v$ contains an $l$-cycle.\n\nRemarks: the value $l=4$ is excluded because there are 4-connected planar graphs with no 4-cycle at all (Malkevitch: line graphs of cyclically 4-edge-connected cubic planar graphs of girth 5). Since $G$ has an $n$-cycle (Tutte), and since $G$ has a 4-cycle whenever $G-v$ does for some $v$, the conjecture would imply Bondy's conjecture (every 4-connected planar graph is almost pancyclic, i.e. has cycles of all lengths $3,\\dots,n$ except possibly one even length) and Malkevitch's conjecture (every 4-connected planar graph containing a 4-cycle is pancyclic). The paper proves it for line graphs of cyclically 4-edge-connected cubic planar graphs and notes it holds for 4-connected planar triangulations; the general case is open.",
+   "source_tex": "Let $G$ be a $4$-connected planar graph on $n$ vertices. For any $v \\in V(G)$, there exists an $l$-cycle in $G - v$ for any $l \\in \\{3\\} \\cup \\{5, \\dots, n - 1\\}$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Structural Graph Theory"
+}

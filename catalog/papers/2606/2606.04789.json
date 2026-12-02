@@ -1,0 +1,27 @@
+{
+ "arxiv": "2606.04789",
+ "version": "v1",
+ "title": "Combinatorial and analytic aspects of independence polynomials of zero divisor graphs",
+ "authors": [
+  "Bilal Ahmad Rather"
+ ],
+ "date": "2026-06-03",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "The independence polynomial of a graph encapsulates all independent sets of differing sizes, a task classified as NP-hard in theoretical computer science. This article examines the independence polynomial of zero divisor graphs in commutative rings. We demonstrate that the independent sets, represented as a sequence of coefficients of the independence polynomial, exhibit unimodality and log-concavity. Therefore, for the independence polynomial of some zero divisor graphs, the unimodal conjecture is true. Additionally, the characteristics of the zeros of the independence polynomial are delineated, along with their corresponding annular regions on the plane.",
+ "problems": [
+  {
+   "id": "2606.04789-01",
+   "label": null,
+   "attribution": null,
+   "statement": "For an integer $n\\ge 2$, the zero-divisor graph $\\Gamma(\\mathbb{Z}_n)$ is the simple graph (no loops) whose vertex set is the set of nonzero zero divisors of $\\mathbb{Z}_n$, i.e. $\\{v\\in\\{1,\\dots,n-1\\}: \\gcd(v,n)>1\\}$. Two distinct vertices $u\\ne v$ are adjacent iff $uv\\equiv 0 \\pmod n$. For a graph $G$, the independence polynomial is $I(G,x)=\\sum_{k\\ge 0} s_k x^k$, where $s_k$ is the number of independent sets of size $k$ (with $s_0=1$). A sequence $s_0,\\dots,s_\\alpha$ is unimodal if there is an index $m$ with $s_0\\le\\cdots\\le s_m\\ge\\cdots\\ge s_\\alpha$.\n\nConjecture: for every integer $n\\ge 2$, the coefficient sequence of $I(\\Gamma(\\mathbb{Z}_n),x)$ is unimodal.\n\nConventions/remarks: for $n$ prime the graph is empty (no vertices) and $I=1$, so the statement is trivial. The source does not say explicitly whether $n$ ranges over all integers $\\ge 2$; the natural reading, taken here, is all $n\\ge 2$. Structure useful for computation: with $V_d=\\{v:\\gcd(v,n)=d\\}$ for proper divisors $d>1$ of $n$, $|V_d|=\\varphi(n/d)$; $V_d$ is a clique if $n\\mid d^2$ and an independent set otherwise; $V_d$ and $V_{d'}$ ($d\\ne d'$) are completely joined if $n\\mid dd'$ and have no edges between them otherwise. The paper proves unimodality (and log-concavity) for $n\\in\\{p,p^2,p^3,pq,p^2q\\}$; the conjecture concerns general $n$. Only unimodality is conjectured, not log-concavity. The paper also asks informally whether this holds for zero-divisor graphs of arbitrary (finite) commutative rings; that question is not part of this statement.",
+   "source_tex": "The independence polynomial of zero divisor graph of ring $\\mathbb{Z}_{n}$ is unimodal.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Graph Theory"
+}

@@ -1,0 +1,52 @@
+{
+ "arxiv": "2609.13757",
+ "version": "v3",
+ "title": "The crossing number and the unit-distance crossing number of the Hamming graphs H(d,3)=K_3^{box d}, and their realizations over many coordinate fields",
+ "authors": [
+  "Haroldo Costa Silva Filho",
+  "Edward Pegg"
+ ],
+ "date": "2026-09-12",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "The Hamming graph H(d,3)=K_3^{box d} (n=3^d vertices) is the graph of single-symbol errors of ternary codes. Can it be drawn in the plane with every edge one unit long and no two non-adjacent vertices a unit apart? It can, for every d, joining two problems into one. Arithmetic: over which coordinate fields is it realizable? As a Minkowski sum of unit triangles, each H(d,3) has a (d-1)-parameter continuum of faithful realizations, whose field climbs the constructibility hierarchy (ruler-and-compass, origami, and beyond); the coordinate field is a number field only at countably many angles, so the graph has no canonical coordinate field. Combinatorial: beside the crossing number cr we introduce the unit-distance crossing number udcr(G), the fewest crossings over faithful unit drawings, so cr <= rcr <= udcr. We prove cr(H(d,3))=Theta(n^2) (one-page 7/6 n^2 above, with an exact closed form; spectral bisection Omega(n^2) below) and cr <= 2/3 n^2 via a two-page book layout; and udcr(H(d,3))=O(n^2 log n), with explicit upper bounds such as udcr(H(3,3)) <= 231 (conjecturally exact). A structure theorem makes every faithful planar realization a Minkowski sum, so the realization variety is an explicit (d-1)-parameter flex, of exact dimension d-1 at every Minkowski realization, containing the udcr optimum; the matching udcr=Omega(n^2 log n) is the central open problem. All explicit drawings and counts are verified in exact arithmetic with reproducible code, and the structural and algebraic results are formally verified in Lean 4 (github.com/haroldosfilho/HammingUDG).",
+ "problems": [
+  {
+   "id": "2609.13757-01",
+   "label": "conj:directional",
+   "attribution": "Uniform directional density",
+   "statement": "Let $d\\ge 1$ and let $H(d,3)=K_3^{\\square d}$ be the Hamming graph on $\\{0,1,2\\}^d$ ($n=3^d$ vertices), in which two vertices are adjacent iff they differ in exactly one coordinate. An edge has \\emph{coordinate class} $i$ if its endpoints differ in coordinate $i$. There are $dn$ edges and every vertex has degree $2d$.\n\n\\textbf{Minkowski drawing.} For each $i=1,\\dots,d$ choose a labelled equilateral triangle $T_i=\\{t_i(0),t_i(1),t_i(2)\\}\\subset\\mathbb R^2$ with side length $1$. Place $x=(x_1,\\dots,x_d)$ at $p(x)=\\sum_{i=1}^d t_i(x_i)$ and draw every edge as the straight segment joining its endpoints, so every edge has length $1$. The drawing $D$ is \\emph{faithful} if it is a faithful unit-distance realization of $H(d,3)$ in the sense of the source paper. (Presumably this means $p$ is injective and no two non-adjacent vertices are at distance exactly $1$; this must be checked against the paper's definition.)\n\n\\textbf{Crossings.} A crossing of $D$ is an unordered pair of edges whose segments meet at a point that is not a common endpoint. (The source does not say how to treat a vertex lying in the interior of an edge or collinear overlaps.) $X_i(D)$ is the number of crossings of $D$ in which at least one of the two edges has class $i$.\n\n\\textbf{Conjecture (uniform directional density).} There is a constant $c>0$, independent of $d$, such that for every $d\\ge 2$, every faithful Minkowski drawing $D$ of $H(d,3)$ and every $i\\in\\{1,\\dots,d\\}$,\n\\[ X_i(D)\\ \\ge\\ c\\,n^2 = c\\,9^d. \\]\n\n(Remark: the case $d=1$ must be excluded, because $H(1,3)=K_3$ has no crossings, so $X_1=0$. The source does not fix the range of $d$. The weaker version ``there are $c>0$ and $d_0$ such that the inequality holds for all $d\\ge d_0$'' is equivalent to the one above provided every faithful Minkowski drawing with $2\\le d<d_0$ has $X_i(D)\\ge 1$ for all $i$. Either version suffices for the corollary $\\mathrm{udcr}(H(d,3))=\\Omega(n^2\\log n)$.)",
+   "source_tex": "\\label{conj:directional}\nThere is a constant $c>0$ such that $X_i(D)\\ge c\\,n^{2}$ for every faithful Minkowski drawing $D$ of\n$H(d,3)$ and every coordinate class $i$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2609.13757-02",
+   "label": "conj:cr",
+   "attribution": null,
+   "statement": "Let $H=H(d,3)=K_3^{\\square d}$ be the Hamming graph: vertex set $\\{0,1,2\\}^d$ ($n=3^d$ vertices), two vertices adjacent iff they differ in exactly one coordinate (so $H$ is $2d$-regular with $m=dn$ edges). A \\emph{faithful unit-distance drawing} of $H$ is an injective map $p:V(H)\\to\\mathbb{R}^2$ such that $|p(u)-p(v)|=1$ iff $uv\\in E(H)$, with edges drawn as straight segments. (Implicitly, as in the paper, edges are presumably assumed not to pass through vertices, or crossings are counted only for pairs of non-adjacent edges intersecting in an interior point; the source does not spell out this convention.) The \\emph{unit-distance crossing number} $\\mathrm{udcr}(H)$ is the minimum, over all faithful unit-distance drawings, of the number of pairs of edges that cross. The paper proves that every faithful planar realization is a Minkowski sum $\\sum_{i=1}^d T_i$ of unit equilateral triangles $T_i=\\{0,e^{i\\theta_i},e^{i(\\theta_i+\\pi/3)}\\}$ (so the realization space is a $(d-1)$-parameter family modulo rigid motions), and that $\\mathrm{udcr}(H(d,3))=O(n^2\\log n)$, while $\\mathrm{cr}(H(d,3))=\\Theta(n^2)$.\n\nConjecture: $\\mathrm{udcr}(H(d,3))=\\Omega(n^2\\log n)$ as $d\\to\\infty$ (with $n=3^d$), i.e. there is a constant $c>0$ such that for all large $d$, every faithful unit-distance drawing of $H(d,3)$ has at least $c\\,n^2\\log n = c'\\,9^d d$ crossings. Consequently $\\mathrm{udcr}(H)/\\mathrm{cr}(H)\\to\\infty$.\n\nRemark on consistency of the source: the corollary immediately preceding gives only $O(n^2(\\log n)^{3/2})$ from the concentration argument and the closed-form theorem gives $O(n^2\\log^2 n)$, while the conjecture refers to an $O(n^2\\log n)$ bound \"Theorem udcr\" not shown in the excerpt; the claimed matching upper bound should be checked.",
+   "source_tex": "\\label{conj:cr}\nFor the Hamming triangle family on $n$ vertices, $\\udcr(H)=\\Theta(n^{2}\\log n)$; equivalently\n$\\udcr(H)=\\Omega(n^{2}\\log n)$, matching Theorem~\\ref{thm:udcr}. With Theorem~\\ref{thm:tight}\nthe unit constraint then inflates the crossing number by a factor $\\Theta(\\log n)$:\n$\\ \\udcr(H)/\\cro(H)\\to\\infty$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2609.13757-03",
+   "label": "conj:mintier",
+   "attribution": null,
+   "statement": "Let $H(d,3)=K_3^{\\square d}$ be the Hamming graph: vertex set $\\{0,1,2\\}^d$, two vertices adjacent iff they differ in exactly one coordinate ($n=3^d$ vertices, $3^d d$ edges). A \\emph{faithful unit-distance realization} is an injective map $p:V\\to\\mathbb R^2$ with $|p(u)-p(v)|=1$ iff $uv\\in E$, edges drawn as straight segments. The paper shows that every faithful planar realization is a Minkowski sum $p(x)=\\sum_{i=1}^d T_i(x_i)$, where $T_i=\\{T_i(0),T_i(1),T_i(2)\\}$ is a unit equilateral triangle rotated by angle $\\theta_i$; modulo a global rigid motion this gives a $(d-1)$-parameter family (the \"flex\"). The unit-distance crossing number $\\mathrm{udcr}(H(d,3))$ is the minimum, over this family, of the number of pairs of edges whose segments cross. (Convention, as in the paper: counts are taken in general position, i.e. as the \"robust\" count, the median over small general-position perturbations; the precise handling of degenerate configurations — vertices on edges, collinear overlapping edges, multiple crossings at a point — is not fully specified in the source and is an ambiguity.) A realization is \\emph{compass}/\\emph{origami} constructible if its coordinates lie in a field obtained from $\\mathbb Q$ by square roots / square and cube roots (ruler-and-compass / origami constructions); \"equal spacing\" means $\\theta_i=i\\cdot 60^\\circ/d$ (for $d=3$: $40^\\circ$ spacing); the \"origami enneagon twist\" for $d=3$ is the configuration with $20^\\circ$ spacing, coordinates in $\\mathbb Q(\\sin 20^\\circ)$.\n\nConjecture (as stated, informal): (a) constructible (compass or origami) realizations of $H(d,3)$ are \"near-optimal\" for udcr, strictly better than the equal-spacing realization and than \"a generic transcendental point\"; (b) for $d=3$ the minimum of the crossing count over the flex is attained exactly at the origami enneagon twist, with value $231$; (c) (posed as open) whether for $d\\ge4$ some exact minimiser is constructible.\n\nRemarks on ambiguity: \"near-optimal\" and \"a generic transcendental point\" are undefined; read literally, (a) is already contradicted by the paper's own data for $d=4$ (a generic drawing with 3486 crossings beats the compass one with 3546). The paper also both asserts that $231=\\mathrm{udcr}(H(3,3))$ and calls it \"conjecturally exact\"/\"left open\". The only sharp finite claim is (b): $\\min$ over the 2-parameter flex of the general-position crossing count of $H(3,3)$ equals $231$, attained at the $20^\\circ$ twist.",
+   "source_tex": "\\label{conj:mintier}\nConstructible (compass or origami) realizations of $H(d,3)$ are near-optimal for $\\udcr$,\nstrictly better than the equal-spacing symmetric realization and than a generic transcendental\npoint. For $H(3,3)$ the minimum is attained \\emph{exactly} at the origami enneagon twist of\n$\\Q(\\sin20^\\circ)$; whether the exact minimiser stays constructible for $d\\ge4$ --- where the\nbest point found is generic --- is open.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Polytopes & Discrete Geometry"
+}

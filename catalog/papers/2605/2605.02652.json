@@ -1,0 +1,29 @@
+{
+ "arxiv": "2605.02652",
+ "version": "v1",
+ "title": "Books versus Triangles near the n/6 Threshold",
+ "authors": [
+  "Kaizhe Chen",
+  "Jie Ma",
+  "Tianhen Wang"
+ ],
+ "date": "2026-05-04",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "The book number $b(G)$ of a graph $G$ is the maximum number of triangles sharing a common edge. A strengthening of Mantel's theorem due to Rademacher states that every $n$-vertex graph with more than $\\lfloor n^2/4\\rfloor$ edges contains at least $\\lfloor n/2\\rfloor$ triangles. Another strengthening, initiated by Erdős, asserts that every such graph $G$ satisfies $b(G)\\ge n/6$. Motivated by these results, Mubayi studied the tradeoff between the total number of triangles and the book number in such graphs, and asymptotically resolved the problem when $n/4\\le b(G)\\le n/2$. Conlon, Fox, and Sudakov conjectured that, for $n/6\\le b< n/4$, every $n$-vertex graph with at least $\\lfloor n^2/4\\rfloor$ edges and book number at most $b$, other than the balanced complete bipartite graph, has at least $b^2(n-4b)$ triangles, with equality only for the blow-up $S_{b,n}$ of the $3$-prism. They proved the conjecture when $b$ lies in an interval with endpoint $n/4$, and also at the endpoint $b=n/6$, where they asked whether it remains valid in an interval containing this endpoint. In this paper, we answer this question affirmatively. We show that there exists a constant $\\varepsilon>0$ such that the conjecture holds for all $n/6\\le b\\le (1/6+\\varepsilon)n$. Our proof first establishes a stability theorem showing that every extremal graph is close to a blow-up of the $3$-prism, and then uses a detailed parameter analysis to force the exact six-partite structure.",
+ "problems": [
+  {
+   "id": "2605.02652-01",
+   "label": "MainConj",
+   "attribution": "Conlon, Fox, and Sudakov, see Conjecture 1.1",
+   "statement": "All graphs are finite and simple. For a graph $G$, a book of size $k$ is a set of $k$ triangles sharing a common edge. The book number $b(G)$ is the maximum $k$ such that $G$ contains a book of size $k$, i.e. $b(G)=\\max_{uv\\in E(G)}|N(u)\\cap N(v)|$. $t(G)$ denotes the number of triangles of $G$.\n\nFor integers $n$ and $b$ with $n/6\\le b\\le n/4$, let $S_{b,n}$ be the graph on the disjoint vertex set $U_1\\cup U_2\\cup U_3\\cup V_1\\cup V_2\\cup V_3$ with $|U_1|=|U_2|=|V_1|=|V_2|=b$, $|U_3|=\\lfloor (n-4b)/2\\rfloor$, $|V_3|=\\lceil (n-4b)/2\\rceil$. Every pair $U_i,U_j$ ($i\\ne j$) is complete, every pair $V_i,V_j$ ($i\\ne j$) is complete, every pair $U_i,V_i$ is complete, and there are no other edges. (This is a blow-up of the triangular prism. It has $n$ vertices, $\\lfloor n^2/4\\rfloor$ edges, $b(S_{b,n})=b$ and $t(S_{b,n})=b^2(n-4b)$.)\n\nConjecture (Conlon–Fox–Sudakov). Let $n$ be a positive integer and $b$ a number with $n/6\\le b<n/4$. Let $G$ be any graph on $n$ vertices with $e(G)\\ge\\lfloor n^2/4\\rfloor$ and $b(G)\\le b$, and suppose $G$ is not (isomorphic to) the balanced complete bipartite graph $K_{\\lfloor n/2\\rfloor,\\lceil n/2\\rceil}$. Then $t(G)\\ge b^2(n-4b)$, with equality if and only if $G\\cong S_{b,n}$.\n\nRemarks on ambiguity. The source does not say whether $b$ must be an integer. The equality case $S_{b,n}$ only makes sense for integer $b$. Because $b^2(n-4b)$ is decreasing in $b$ for $b\\ge n/6$, a non-integer $b$ gives a weaker inequality than $\\lfloor b\\rfloor$. So the natural reading takes $b$ to be an integer. The source also does not say whether the statement is meant for every $n$ or only for $n$ sufficiently large. The proven results (CFS at $b=n/6$ and near $n/4$; Chen–Ma–Wang for $n/6\\le b\\le(1/6+\\varepsilon)n$) are presumably for large $n$.",
+   "source_tex": "\\label{MainConj}\nIf $n/6\\le b<n/4$, then every graph on $n$ vertices with at least $\\lfloor n^2/4\\rfloor$ edges and book number at most $b$ which is not the balanced complete bipartite graph has at least $b^2(n-4b)$ triangles, with equality if and only if the graph is $S_{b,n}$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Extremal Graph Theory"
+}

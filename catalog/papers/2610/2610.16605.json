@@ -1,0 +1,40 @@
+{
+ "arxiv": "2610.16605",
+ "version": "v4",
+ "title": "$2$-Large Sets and Nil-Bohr Recurrence: A Disproof of the $2$-Large Is Large Conjecture",
+ "authors": [
+  "Ryan Alweiss",
+  "Sohail Farhangi"
+ ],
+ "date": "2026-10-12",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "A set $S$ of positive integers is $r$-large if every $r$-coloring of $\\mathbb{N}$ contains arbitrarily long monochromatic arithmetic progressions with common difference in $S$. We prove that every $2$-large set is a set of nil-Bohr recurrence, i.e., it meets every nil-Bohr neighborhood of $0$. This proves a conjecture of the first author and gives a sharp answer to a question of Host, Kra, and Maass. Furthermore, we show that a piecewise syndetic set is $2$-large if and only if it is nil-Bohr recurrent. From this, we show that a small modification of a set constructed by the first author is $2$-large but not $3$-large, thereby disproving the $2$-large is large conjecture of Brown, Graham, and Landman. We also deduce that the family of $2$-large sets is not partition regular, thereby answering another question of Brown, Graham, and Landman. We also show that, for every fixed nil-Bohr neighborhood $B$ of $0$ and every $\\varepsilon>0$, restricting the common difference to $B$ increases the extremal number for $k$-term arithmetic progressions by at most a factor of $1+\\varepsilon$, provided $k$ is sufficiently large.",
+ "problems": [
+  {
+   "id": "2610.16605-02",
+   "label": "conj:EveryLargeSetContainsEveryCounterexample",
+   "attribution": null,
+   "statement": "Let $\\mathbb{N}=\\{1,2,3,\\dots\\}$. For $r\\ge 1$, a set $S\\subseteq\\mathbb{N}$ is called \\emph{$r$-large} if for every coloring $\\chi:\\mathbb{N}\\to\\{1,\\dots,r\\}$ and every $\\ell\\ge 1$ there exist $a\\in\\mathbb{N}$ and $d\\in S$ such that $a, a+d, \\dots, a+(\\ell-1)d$ all receive the same color (i.e. every $r$-coloring of $\\mathbb{N}$ contains arbitrarily long monochromatic arithmetic progressions whose common difference lies in $S$). A set $S$ is called \\emph{large} if it is $r$-large for every $r\\ge 1$.\n\nConjecture. Let $S\\subseteq\\mathbb{N}$ be large. Then for every integer $k\\ge 2$ there exists a subset $S_k\\subseteq S$ which is $k$-large but not $(k+1)$-large.\n\n(Context: Alweiss–Farhangi construct a $2$-large set that is not $3$-large, disproving the Brown–Graham–Landman '2-large is large' conjecture, and show that a piecewise syndetic set is $2$-large iff it is a set of nil-Bohr recurrence. The conjecture asks that such separating examples, at every level $k$, can be found inside every large set, e.g. inside $\\mathbb{N}$ itself in particular, which already includes the unreviewed AI-claimed statement that $k$-large does not imply $(k+1)$-large for every $k$.)",
+   "source_tex": "\\label{conj:EveryLargeSetContainsEveryCounterexample}\n    Suppose that $S \\subseteq \\mathbb{N}$ is large.\n    For every $k \\ge 2$, there exists a set $S_k \\subseteq S$ that is $k$-large but not $(k+1)$-large.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2610.16605-03",
+   "label": "conj:SzemerediLargeSeparation",
+   "attribution": null,
+   "statement": "Notation: $\\mathbb N=\\{1,2,\\dots\\}$, and $\\overline d(A)=\\limsup_{N\\to\\infty}|A\\cap\\{1,\\dots,N\\}|/N$ is upper density. For $\\delta\\in(0,1)$, a set $S\\subseteq\\mathbb N$ is called $\\delta$-Szemerédi large if every $A\\subseteq\\mathbb N$ with $\\overline d(A)\\ge\\delta$ contains, for every $k$, a $k$-term arithmetic progression $\\{a+jd:0\\le j<k\\}$ whose common difference $d$ lies in $S$. (AMBIGUITY: the excerpt does not define \"$\\delta$-Szemerédi large\". The definition above is a guess modelled on $r$-large. The density condition could be $\\overline d(A)\\ge\\delta$ or $\\overline d(A)>\\delta$, and upper Banach density might be meant instead of upper density. The non-strict reading is the one that makes the conjecture non-trivial as a statement about attaining the threshold.) The property is monotone: if $S$ is $\\delta$-Szemerédi large, then it is $\\delta'$-Szemerédi large for every $\\delta'\\ge\\delta$.\n\nConjecture: for every $\\delta\\in(0,1)$ there is a set $S_\\delta\\subseteq\\mathbb N$ that is $\\delta$-Szemerédi large but is not $(\\delta-\\varepsilon)$-Szemerédi large for any $\\varepsilon\\in(0,\\delta)$. Equivalently, the infimum of the densities at which $S_\\delta$ works is exactly $\\delta$, and the infimum is attained.",
+   "source_tex": "\\label{conj:SzemerediLargeSeparation}\n    For every $\\delta \\in (0,1)$, there exists a set $S_\\delta \\subseteq \\mathbb{N}$ that is $\\delta$-Szemer\\'edi large but fails to be $(\\delta-\\varepsilon)$-Szemer\\'edi large for every $\\varepsilon \\in (0,\\delta)$.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Ramsey Theory"
+}

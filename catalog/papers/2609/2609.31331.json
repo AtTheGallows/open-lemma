@@ -1,0 +1,39 @@
+{
+ "arxiv": "2609.31331",
+ "version": "v1",
+ "title": "The number of touching pairs of congruent sphere packings in Euclidean 3-space",
+ "authors": [
+  "Cameron Strachan"
+ ],
+ "date": "2026-09-25",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "A packing of $n$ congruent balls in $\\mathbb{R}^3$ is a family of interior-disjoint Euclidean balls all having the same radius. The contact number of a packing is the number of touching pairs of balls. In this paper we investigate the problem of determining the maximum contact number, $c(n)$, of a packing of $n$ congruent balls in $\\mathbb{R}^3$. We first show that all packings of $n$ congruent balls that have a contact number of $c(n)$ are minimally rigid. Furthermore, we show that $c(n)=3n-6$ for $n=6,7,8,$ and $9$. These two results resolve a conjecture of K. Bezdek and Khan. During the proof of the latter result, we also enumerate the contact structures of all packings of $n$ congruent balls with contact number $c(n)$ for $n=6,7,$ and $8$. Additionally, we provide a lower bound construction which shows $c(n)> 6n-6\\sqrt[3]{2}n^\\frac{2}{3}$ when $n=16k^3-33k^2+24k-6$ where $k\\in \\mathbb{N}$. We also look at the restricted problem where each ball is centered on the face-centered cubic lattice $A_3$. In this case let $c_{A}(n)$ denote the maximum contact number. We show that $c_{A}(n)\\leq 6n-\\frac{6}{\\sqrt[6]{2}}n^\\frac{2}{3}$ for all $n$, and determine the asymptotics of $c_{A}(n)$ to be $c_{A}(n)=6n-(1+o(1))6\\sqrt[3]{2}n^\\frac{2}{3}$.",
+ "problems": [
+  {
+   "id": "2609.31331-01",
+   "label": "Conj: FCC is the best",
+   "attribution": null,
+   "statement": "A packing of $n$ unit-diameter balls in $\\mathbb{R}^3$ is a family of $n$ closed balls of diameter $1$ with pairwise disjoint interiors; equivalently a set of $n$ centers with pairwise distances $\\ge 1$. Its contact number is the number of unordered pairs of balls that touch, i.e. pairs of centers at distance exactly $1$. Let $c(n)$ be the maximum contact number over all packings of $n$ unit-diameter balls in $\\mathbb{R}^3$. Let $A_3$ be the face-centered cubic lattice scaled so that its minimal nonzero vectors have length $1$ (e.g. $A_3=\\{x\\in\\tfrac{1}{\\sqrt2}\\mathbb{Z}^3: \\sqrt2(x_1+x_2+x_3)\\in 2\\mathbb{Z}\\}$). Let $c_A(n)$ be the maximum contact number over packings of $n$ unit-diameter balls whose centers all lie in $A_3$. Trivially $c_A(n)\\le c(n)$. Conjecture: there is $N$ such that $c_A(n)=c(n)$ for all $n\\ge N$. (Known context: $c_A(n)=6n-(1+o(1))6\\sqrt[3]{2}\\,n^{2/3}$; the conjecture is stated without specifying $N$, so no finite computation can refute it.)",
+   "source_tex": "\\label{Conj: FCC is the best}\n    For all $n$ sufficiently large, $c_{A}(n)=c(n)$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2609.31331-02",
+   "label": null,
+   "attribution": null,
+   "statement": "A packing of $n$ congruent balls in $\\mathbb{R}^3$ is a family of $n$ closed Euclidean balls of the same radius (WLOG unit diameter) with pairwise disjoint interiors. Its contact number is the number of unordered pairs of balls that touch, i.e. whose centers are at distance exactly $1$. Let $c(n)$ be the maximum contact number over all packings of $n$ congruent balls in $\\mathbb{R}^3$, with no lattice restriction.\n\nThe paper proves (Theorem \"Lower Bound\") that for $n = 16k^3-33k^2+24k-6$, $k\\in\\mathbb{N}$, we have $c(n) \\ge c_A(n) \\ge 6n-6(8k^2-11k+4) > 6n-6\\sqrt[3]{2}\\,n^{2/3}$. Here $c_A$ is the maximum contact number when centers are restricted to the face-centered cubic lattice $A_3$, and the construction is a truncated-octahedral cluster of FCC points.\n\nConjecture: there is an $N$ such that for every $k\\in\\mathbb{N}$ with $n = 16k^3-33k^2+24k-6 \\ge N$,\n\\[ c(n) = 6n - 6(8k^2-11k+4). \\]\nEquivalently, the truncated-octahedron FCC construction is optimal among all congruent-ball packings for all sufficiently large $n$ of this form. Examples: $k=2$ gives $n=38$ and value $144$; $k=3$ gives $n=129$ and value $570$.\n\nRemark: because of the qualifier \"for $n$ sufficiently large\", a single packing that beats the bound at one $n$ does not disprove the statement. A disproof needs infinitely many such $n$, for example a better construction for an infinite subfamily.",
+   "source_tex": "For $n$ sufficiently large, if $n=16k^3-33k^2+24k-6$ for some $k\\in \\mathbb{N}$, then \\[c(n)=6n-6(8k^2-11k+4).\\]",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Polytopes & Discrete Geometry"
+}

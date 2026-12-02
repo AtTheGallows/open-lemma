@@ -1,0 +1,29 @@
+{
+ "arxiv": "2606.13162",
+ "version": "v1",
+ "title": "Permanental Inequalities and Unit Interval Orders",
+ "authors": [
+  "Sihong Pan",
+  "Mark Skandera",
+  "Jiayuan Wang"
+ ],
+ "date": "2026-06-11",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "Given a square matrix, the permanent is a determinant-like function without signs. In this paper, we study inequalities involving permanents of certain submatrices. We first focus on a family of zero-one totally nonnegative matrices that arise as anti-adjacency matrices of unit interval orders. For these matrices, we prove a collection of inequalities comparing products of permanents of consecutive principal submatrices with products of permanents of parity-selected principal submatrices. We also study a related combinatorial problem involving two families of permutations: a Young subgroup and a set of parity alternating permutations. We construct a bijective map from the first family to the second family, and verify computationally for n at most 13 that each permutation is below its image in Bruhat order. We conjecture that this property holds for all n. If true, this would imply one of the main permanent inequalities for all totally nonnegative matrices in the balanced case. More broadly, we conjecture that the full family of inequalities holds for all totally nonnegative matrices.",
+ "problems": [
+  {
+   "id": "2606.13162-01",
+   "label": "conj:general",
+   "attribution": null,
+   "statement": "Notation: $\\mathfrak S_n$ is the symmetric group on $[n]$, ordered by the (strong) Bruhat order $\\le$; $\\mathrm{inv}(w)$ is the number of inversions of $w$. Following the paper (Pan–Skandera–Wang, \"Permanental Inequalities and Unit Interval Orders\", 2026): $\\mathfrak A_n \\subseteq \\mathfrak S_n$ is a certain Young subgroup. It is presumably the one for the \"balanced\" case of the permanental inequality, i.e. $\\mathfrak S_{\\lceil n/2\\rceil}\\times\\mathfrak S_{\\lfloor n/2\\rfloor}$ acting on consecutive blocks, but the excerpt does not say this. $\\mathfrak B_n \\subseteq \\mathfrak S_n$ is a set of \"parity alternating\" permutations, which the excerpt does not define precisely either. $f_n:\\mathfrak A_n\\to\\mathfrak B_n$ is the bijection built recursively by the paper's Algorithm (keyalg). It goes through the intermediate sets $\\tilde{\\mathfrak A}_n$ and uses insertion maps (\"ins p\", \"ins q\") and the composite $U\\circ R$ as $n$ increases.\n\nConjecture: for all $n$ and all $w\\in\\mathfrak A_n$, $w\\le f_n(w)$ in Bruhat order.\n\nKnown results from the paper: $\\mathrm{inv}(w)<\\mathrm{inv}(f_n(w))$ for $w\\neq e$, and the conjecture has been checked by computer for $n\\le 13$. If true, it would extend the main permanental inequality (balanced case) to all totally nonnegative matrices.\n\nAMBIGUITY: the excerpt does not define $\\mathfrak A_n$, $\\mathfrak B_n$, $\\tilde{\\mathfrak A}_n$, $R$, $U$, the insertions, or Algorithm keyalg. You need the full paper to pin down the statement.",
+   "source_tex": "\\label{conj:general}\n\n    For all $n$ and all $w \\in \\mathfrak A_n$ we have $w \\leq f_n(w)$ in the Bruhat order.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Coxeter & Lie Combinatorics"
+}

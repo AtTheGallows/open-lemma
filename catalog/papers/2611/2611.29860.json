@@ -1,0 +1,27 @@
+{
+ "arxiv": "2611.29860",
+ "version": null,
+ "title": "Cylindrical dimers and monomial immanants",
+ "authors": [
+  "Pavlo Pylyavskyy"
+ ],
+ "date": "2026-11-23",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "For a bipartite graph on a cylinder, group its perfect matchings by homological height and sum their weights in each group. We prove that every minor of the resulting Toeplitz matrix has nonnegative coefficients in the edge weights, settling a question recorded by Lai. We first prove conjectures of Galashin and the author concerning directed cycles in cylindrical networks, and then deduce the dimer theorem from them. A related, stronger positivity property for superpositions of cylindrical matchings turns out to be equivalent to Stembridge's interval-product conjecture on monomial immanants. Using annular webs, we prove this conjecture for partitions with at most four columns. A stretching argument extends this to all partitions with parts in $\\{n,2n,3n,4n\\}$.",
+ "problems": [
+  {
+   "id": "2611.29860-01",
+   "label": "conj:epositive",
+   "attribution": null,
+   "statement": "Let $G$ be a finite bipartite graph embedded in a cylinder (annulus) $\\mathcal A$. Fix a reference perfect matching $M_0$ of $G$. For any perfect matching $M$, the symmetric difference $M\\triangle M_0$ is a union of cycles, and its class in $H_1(\\mathcal A)\\cong\\mathbb Z$ (orienting each cycle from black to white along $M$-edges and from white to black along $M_0$-edges) is the homological height $h(M)\\in\\mathbb Z$. Changing $M_0$ shifts all heights by the same constant.\n\nFix $r\\ge1$ and an edge multiplicity vector $\\mathbf m=(m_e)_{e\\in E(G)}\\in\\mathbb Z_{\\ge0}^{E}$. A superposition of type $\\mathbf m$ is an ordered $r$-tuple $(M_1,\\dots,M_r)$ of perfect matchings of $G$ with $\\sum_i \\mathbf 1_{M_i}=\\mathbf m$, i.e. edge $e$ lies in exactly $m_e$ of the $M_i$. (Equivalently, the multigraph $H$ in which $e$ has $m_e$ parallel copies is $r$-regular, and these tuples correspond to proper $r$-edge-colorings of $H$ modulo permuting parallel edges.) Define\n$$F_{\\mathbf m}(x_1,\\dots,x_r)=\\sum_{(M_1,\\dots,M_r)} \\prod_{i=1}^r x_i^{h(M_i)}.$$\nThis is a symmetric polynomial (Laurent in general; shifting the reference matching multiplies it by a power of $e_r=x_1\\cdots x_r$, so it is normalized by choosing heights so that it is a polynomial, or equivalently positivity is understood up to a power of $e_r$).\n\nConjecture: for every such $G$, $r$ and $\\mathbf m$, $F_{\\mathbf m}$ lies in $\\mathbb Z_{\\ge0}[e_1,\\dots,e_r]$, i.e. it has a nonnegative integer expansion in elementary symmetric polynomials.\n\nThe paper proves this is equivalent to Stembridge's conjecture that products of interval antisymmetrizers (monomial immanants of Jacobi–Trudi-type / totally nonnegative matrices) are positive, $\\mathcal S(\\mu)$ for all $\\mu$ with $\\mu_1\\le r$. It is proved for $r\\le4$. (The precise height convention and normalization are reconstructed from context; the excerpt does not restate them.)",
+   "source_tex": "\\label{conj:epositive}\nEvery dimer superposition polynomial\n$F_{\\mm}(x_1,\\ldots,x_r)$ belongs to\n$\\NN[e_1,\\ldots,e_r]$.",
+   "self_contained": false,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Symmetric Functions"
+}

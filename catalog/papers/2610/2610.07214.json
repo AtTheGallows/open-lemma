@@ -1,0 +1,52 @@
+{
+ "arxiv": "2610.07214",
+ "version": "v1",
+ "title": "The One-Power Erdős Conjecture for Primes $p \\equiv 7 \\pmod{36}$",
+ "authors": [
+  "Shen Harman",
+  "Dana Paquin"
+ ],
+ "date": "2026-10-05",
+ "category": "math.NT",
+ "area": "Number Theory",
+ "abstract": "A conjecture of Erdős asserts that every odd integer $n > 1$ can be written as $n = 2^a + m$, where $a \\ge 0$ is an integer and $m$ is a squarefree positive integer. We study this conjecture for primes $p \\equiv 7 \\pmod{36}$. Writing $x = (p-1)/6$, the candidate remainders take the shapes $p - 1 = 6x$, $p-2 = 6x-1$, $p-4 = 3(2x-1)$, and $p-8 = 6x-7$, in which the primes $2$ and $3$ are completely controlled: every obstruction to squarefreeness comes from a prime $q \\ge 5$. For such $q$ a separation principle applies --- $q^2$ divides at most one of the remainders, since two of them differ by at most $7 < 25$ --- and it persists across any window of exponents of width less than $20$. Separation collapses the square-divisor problem for the quartic $x(6x-1)(2x-1)(6x-7)$ into independent linear problems, and we deduce unconditionally that the primes of the class representable with $a \\le 3$ have relative density $1 - ρ_4$, where $ρ_4 = 1.8637 \\times 10^{-5}$ is an explicit Euler-type constant; in particular, infinitely many primes of the class are not so representable. Computationally, we verify the conjecture for all primes of the class below $10^8$, always with $a \\le 5$, and we exhibit the eleven primes below $10^8$ requiring $a = 5$. An appendix corrects the error bound in a lemma of Hercher, whose conclusions are unaffected.",
+ "problems": [
+  {
+   "id": "2610.07214-01",
+   "label": "conj:onepower",
+   "attribution": "Erdős, one-power version",
+   "statement": "Conjecture (Erdős, one-power-of-two version, restricted to primes). For every prime $p$ there exist an integer $a \\ge 0$ and a squarefree positive integer $m$ such that $p = 2^a + m$. Here $m$ is squarefree if no square of a prime divides it ($m=1$ counts as squarefree). Since $m \\ge 1$, the condition is $2^a < p$, so $a$ ranges over $0 \\le a \\le \\lfloor \\log_2(p-1) \\rfloor$. Equivalently, for every prime $p$, at least one of $p-1, p-2, p-4, \\dots, p-2^{\\lfloor \\log_2 (p-1)\\rfloor}$ is squarefree. (Small cases: $2 = 2^0+1$, $3 = 2^1+1$.) This is the prime special case of Erdős Problem #11 (every odd $n>1$ is $2^a$ plus a squarefree number). The paper studies the class $p \\equiv 7 \\pmod{36}$, but the conjecture as stated covers all primes.",
+   "source_tex": "\\label{conj:onepower}\nEvery prime $p$ can be written as $p = 2^a + m$, where $a \\ge 0$ is an integer and $m$ is a squarefree positive integer.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2610.07214-02",
+   "label": "conj:class",
+   "attribution": "One-power conjecture for the class",
+   "statement": "Conjecture. For every prime $p$ with $p \\equiv 7 \\pmod{36}$ there exist an integer $a \\ge 0$ with $a \\not\\equiv 4 \\pmod 6$ and a squarefree positive integer $m$ (i.e. $m \\ge 1$ and $q^2 \\nmid m$ for every prime $q$) such that $p = 2^a + m$. Equivalently: some $a$ with $0 \\le a$, $2^a < p$, $a \\not\\equiv 4 \\pmod 6$, has $p - 2^a$ squarefree. (Remark: for $p \\equiv 7 \\pmod{36}$ and $a \\equiv 4 \\pmod 6$ one has $9 \\mid p - 2^a$, so the restriction $a \\not\\equiv 4 \\pmod 6$ costs nothing; the statement is exactly the Erdős conjecture \"every odd $n>1$ is $2^a$ plus a squarefree positive integer\" restricted to primes $p \\equiv 7 \\pmod{36}$. The source requires $m$ positive (\"squarefree positive integer\" in the abstract), which forces $2^a < p$.) A weaker form, also open: all but finitely many such primes are so representable.",
+   "source_tex": "\\label{conj:class}\nEvery prime $p \\equiv 7 \\pmod{36}$ can be written as $p = 2^a + m$ with $a \\ge 0$, $a \\not\\equiv 4 \\pmod 6$, and $m$ squarefree.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2610.07214-03",
+   "label": "conj:cofinite",
+   "attribution": "Cofiniteness",
+   "statement": "Conjecture (cofiniteness form). For all but finitely many primes $p$ with $p \\equiv 7 \\pmod{36}$ there exist an integer $a \\ge 0$ and a squarefree positive integer $m$ such that $p = 2^a + m$ (so necessarily $2^a < p$). Here $m$ is squarefree if $q^2 \\nmid m$ for every prime $q$; $m=1$ counts as squarefree. No restriction on $a$ is imposed in this form. The stronger companion conjecture in the same paper requires every such prime to be representable, with $a \\not\\equiv 4 \\pmod 6$ additionally (the paper shows such exponents never work in this class). This is the restriction to one residue class of primes of Erdős's conjecture that every odd $n>1$ is $2^a$ plus a squarefree number. Context from the paper: the representation is verified for every prime of the class below $10^8$, always with $a \\le 5$. For every fixed $L$, infinitely many primes of the class have no representation with $a \\le L$. So the conjecture is about the required exponent growing with $p$.",
+   "source_tex": "\\label{conj:cofinite}\nAll but finitely many primes $p \\equiv 7 \\pmod{36}$ can be written as $p = 2^a + m$ with $a \\ge 0$ and $m$ squarefree.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Analytic Number Theory"
+}

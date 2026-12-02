@@ -1,0 +1,40 @@
+{
+ "arxiv": "2608.09895",
+ "version": "v2",
+ "title": "Superlinear Lower Bounds for Monochromatic Path Partitions",
+ "authors": [
+  "Heng Li",
+  "Lanchao Wang"
+ ],
+ "date": "2026-08-10",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "In 1989, Gyárfás conjectured that the vertex set of every $r$-edge-coloured complete graph can be partitioned into at most $r$ vertex-disjoint monochromatic paths. Erdős, Gyárfás, and Pyber subsequently proposed the analogous conjecture for monochromatic cycles. Pokrovskiy proved Gyárfás's conjecture for $r=3$, while disproving the conjecture of Erdős, Gyárfás, and Pyber for every $r\\ge3$ by constructing colourings that require at least $r+1$ monochromatic cycles. In this paper, we disprove Gyárfás's conjecture in a quantitatively strong superlinear form: for every sufficiently large $r$, there exists an $r$-edge-coloured complete graph that requires at least $(1-o(1))r\\log\\log r$ vertex-disjoint monochromatic paths. Consequently, the monochromatic cycle-partition number is also superlinear in $r$. Our construction also disproves two conjectures of Pokrovskiy: one on monochromatic cycle coverings and the other on path coverings in the balanced bipartite setting.",
+ "problems": [
+  {
+   "id": "2608.09895-02",
+   "label": "conj:order",
+   "attribution": null,
+   "statement": "Let $r\\ge 1$. An $r$-edge-colouring of the complete graph $K_n$ (simple, finite, any $n$) assigns each edge one of $r$ colours. A monochromatic path (resp. cycle) is a path (resp. cycle) all of whose edges have the same colour. The usual convention is that the empty set, a single vertex and a single edge count as (degenerate) paths and cycles of any colour. The paper does not restate this convention here, but it is standard in this literature since Erdős–Gyárfás–Pyber. Define $p_{\\mathrm{path}}(r)$ as the least $k$ such that for every $n$ and every $r$-edge-colouring of $K_n$, $V(K_n)$ can be partitioned into at most $k$ vertex-disjoint monochromatic paths. Define $p_{\\mathrm{cyc}}(r)$ in the same way with monochromatic cycles. (Some authors define these only for all sufficiently large $n$; this does not change the asymptotic order.)\n\n**Conjecture.** $p_{\\mathrm{path}}(r)=\\Theta(r\\log r)$ and $p_{\\mathrm{cyc}}(r)=\\Theta(r\\log r)$ as $r\\to\\infty$.\n\nKnown results: $p_{\\mathrm{path}}(r)\\le p_{\\mathrm{cyc}}(r)=O(r\\log r)$ (Gyárfás–Ruszinkó–Sárközy–Szemerédi). The paper proves $p_{\\mathrm{path}}(r)\\ge(1-o(1))\\,r\\log\\log r$. So the open part is the lower bound $p_{\\mathrm{path}}(r)=\\Omega(r\\log r)$, which would imply the same lower bound for $p_{\\mathrm{cyc}}$.",
+   "source_tex": "\\label{conj:order}\nWe have\n$\n\\ppath(r)=\\Theta(r\\log r)\n\\quad\\text{and}\\quad\n\\pcyc(r)=\\Theta(r\\log r).\n$",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2608.09895-03",
+   "label": "conj:path-cycle-ratio",
+   "attribution": null,
+   "statement": "Let $r\\ge 2$. An $r$-edge-colouring of the complete graph $K_n$ is any map $c:E(K_n)\\to[r]$. A monochromatic path (resp. cycle) is a path (resp. cycle) whose edges all have the same colour. Following the standard convention in this area (Gyárfás; Erdős–Gyárfás–Pyber; Pokrovskiy), a single vertex and a single edge count as degenerate monochromatic paths and cycles. Define\n$$p_{\\mathrm{path}}(r)=\\sup_{n}\\ \\max_{c}\\ \\min\\{k:\\ V(K_n)\\text{ can be partitioned into }k\\text{ vertex-disjoint monochromatic paths under }c\\},$$\nand define $p_{\\mathrm{cyc}}(r)$ in the same way, with monochromatic cycles in place of paths. Here the max ranges over all $r$-edge-colourings $c$ of $K_n$ (the paths/cycles in a partition may have different colours).\n\nConjecture: there is an absolute constant $C>0$ such that $p_{\\mathrm{cyc}}(r)\\le C\\,p_{\\mathrm{path}}(r)$ for every $r\\ge 2$.\n\nKnown facts: $p_{\\mathrm{path}}(r)\\le p_{\\mathrm{cyc}}(r)$ holds trivially. Both quantities are finite and at most $O(r\\log r)$ (Gyárfás–Ruszinkó–Sárközy–Szemerédi). The paper shows $p_{\\mathrm{path}}(r)\\ge(1-o(1))r\\log\\log r$. The authors conjecture that both are $\\Theta(r\\log r)$; that conjecture would imply this one.\n\nAmbiguity: the excerpt does not restate the definitions of $p_{\\mathrm{path}}$ and $p_{\\mathrm{cyc}}$. In particular it does not say whether degenerate cycles (a vertex, an edge) are allowed. It also does not say whether the sup is over all $n$ or only over sufficiently large $n$. The authors' remark about \"every sufficiently large\" graph suggests that for cycles the large-$n$ version may be the relevant one. Since $C$ is an unspecified absolute constant, these choices probably do not affect the truth of the asymptotic statement.",
+   "source_tex": "\\label{conj:path-cycle-ratio}\nThere exists an absolute constant $C>0$ such that\n$\\pcyc(r)\\le C\\ppath(r)$ for every $r\\ge2$.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Ramsey Theory"
+}

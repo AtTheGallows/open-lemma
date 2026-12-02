@@ -1,0 +1,28 @@
+{
+ "arxiv": "2605.11137",
+ "version": "v2",
+ "title": "The alternating compositions of weighted differential operators yield the weights' Wronskian with which constant?",
+ "authors": [
+  "Kian C. Shah",
+  "Arthemy V. Kiselev"
+ ],
+ "date": "2026-05-11",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "The alternated composition of $N=2p$ differential operators $w_j(x)\\,\\partial_x^p$ of strict order $p$ on the line $\\mathbb{R}\\ni x$ is again a differential operator of strict order $p$; its coefficient is the constant $\\mathrm{const}(p)$, depending only on the arity $N$, times the Wronskian determinant of the originally taken coefficients $w_1,\\dots,w_N$. The case $p=1$ of the Lie bracket for two vector fields fixes $\\mathrm{const}(1)=1$, and $\\mathrm{const}(2)=2$ is found easily by hand; $\\mathrm{const}(3)=90$ can still be obtained symbolically. The problem is to determine $\\mathrm{const}(p\\geqslant4)$. We compute $\\mathrm{const}(p)$ exactly for all $p\\leqslant14$ -- a 241-digit integer at $p=14$ -- and record the resulting integer sequence as OEIS A392714. We prove that $v_p(\\mathrm{const}(p))\\geqslant p-1$ for every prime $p$, matching the exact equality observed numerically throughout our range, and conjecture that this equality holds in general. We show that $\\log\\mathrm{const}(p)$ grows like $αp^2\\log p$, with the leading coefficient close to $2$, nearly saturating the bound $p^2\\log p\\,(1+O(1/\\log p))\\leqslant\\log\\mathrm{const}(p)\\leqslant2p^2\\log p\\,(1+O(1/\\log p))$ obtained by O. Zaboronski (private communication). A naturally arising reduced constant is found to decay to zero super-exponentially rather than grow, a direct consequence of this near-saturation.",
+ "problems": [
+  {
+   "id": "2605.11137-01",
+   "label": "conj:valuation",
+   "attribution": null,
+   "statement": "Fix an integer $p\\ge1$, put $N=2p$, and consider $N$ differential operators $A_j=w_j(x)\\,\\partial_x^{p}$ ($j=1,\\dots,N$) on the line, with smooth coefficients $w_j$. Their alternated composition (standard polynomial)\n$$s_N(A_1,\\dots,A_N)=\\sum_{\\sigma\\in S_N}\\operatorname{sgn}(\\sigma)\\,A_{\\sigma(1)}\\circ A_{\\sigma(2)}\\circ\\cdots\\circ A_{\\sigma(N)}$$\nis again a differential operator of order $p$, and (according to the paper) it is equal to $\\mathrm{const}(p)\\cdot\\mathrm{Wronsk}(w_1,\\dots,w_N)\\,\\partial_x^{p}$, where $\\mathrm{const}(p)\\in\\mathbb Z$ depends only on $p$. Normalization: there is no factor $1/N!$, so $p=1$ gives the Lie bracket and $\\mathrm{const}(1)=1$. Known values are $\\mathrm{const}(2)=2$ and $\\mathrm{const}(3)=90$, and the sequence is OEIS A392714. Equivalently, take $w_j=x^{j-1}$. Then $\\mathrm{Wronsk}=W=\\prod_{k=0}^{N-1}k!$, and the paper's closed form reads $\\mathrm{const}(p)\\,W=\\sum_{\\sigma\\in\\Phi_p}(-1)^{\\sigma}\\prod_{k=1}^{N-1}E_k(\\sigma)^{\\underline p}$. Here $E_k(\\sigma)$ are the intermediate exponents in the composition, and the paper shows $p\\le E_k<p^2$. The excerpt does not reproduce the exact definition of $\\Phi_p$ and $E_k$, so these should be reconstructed by applying the composition to monomials.\n\nConjecture: for every prime $p$, $v_p(\\mathrm{const}(p))=p-1$.\n\nThe paper proves $v_p(\\mathrm{const}(p))\\ge p-1$ for every prime $p$, and the equality has been checked computationally for the primes $p\\le13$. What remains to show is that $p\\nmid \\mathrm{const}(p)/p^{p-1}$.",
+   "source_tex": "\\label{conj:valuation}\nFor every prime $p$,\n\\[\n    v_p\\bigl(\\mathrm{const}(p)\\bigr) \\;=\\; p - 1.\n\\]",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Algebraic Combinatorics"
+}

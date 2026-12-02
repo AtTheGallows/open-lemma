@@ -1,0 +1,39 @@
+{
+ "arxiv": "2611.10654",
+ "version": "v1",
+ "title": "A Lie-theoretic approach to the type $C_n^{(1)}$ partitions of Capparelli, Meurman, Primc and Primc",
+ "authors": [
+  "Xiangyu Ding"
+ ],
+ "date": "2026-11-07",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "Capparelli, Meurman, Primc and Primc (CMPP) extended the frequency conditions in Gordon's partition theorem to paths in coloured arrays. Their conjecture for type $C_n^{(1)}$ identifies the generating function of admissible arrays with a principally specialized character. We prove this conjecture for arbitrary boundary data by constructing an ordered Poincaré--Birkhoff--Witt (PBW) basis of the corresponding integrable highest weight module. A decomposition of the admissible arrays and a tensor product argument establish linear independence of the corresponding monomial vectors. To prove spanning, we use relations from annihilating fields and PBW bases for modules over finite Levi subalgebras. Principal specialization then yields the conjectured product. The same basis identifies the number of parts with the degree in the associated graded module for the PBW filtration.",
+ "problems": [
+  {
+   "id": "2611.10654-02",
+   "label": "conj:type-A",
+   "attribution": null,
+   "statement": "Fix $n\\ge1$ and $\\boldsymbol k=(k_0,k_1,\\dots,k_n)\\in\\mathbb Z_{\\ge0}^{n+1}$, and put $k=\\sum_{i=0}^n k_i$. (This reading of $k$ comes from the stated level $2k$ of $\\Lambda^A$; the excerpt cuts off the definition of $k$, so this is an inference.) A coloured partition $\\pi$ uses colours $1,\\dots,n$, and parts may be any positive integer. Write $f_p^{(c)}\\ge0$ for the multiplicity of the part $p\\ge1$ in colour $c$. Arrange the frequencies in an array with rows $s=1,\\dots,2n$. Row $s$ has colour $c=\\lceil s/2\\rceil$ and holds the entries $f_j^{(c)}$ for column indices $j\\ge-1$ with $j+s\\equiv1\\pmod 2$. So colour $i$ occupies row $2i-1$ (even $j$) and row $2i$ (odd $j$). The boundary entries are fixed as follows, as read from the paper's figure for $n=2$; the definition itself comes before the excerpt:\n$f_{-1}^{(i)}=k_i$ in row $2i$ for $1\\le i\\le n$; $f_0^{(1)}=k_0$ in row $1$; $f_0^{(i)}=0$ in row $2i-1$ for $2\\le i\\le n$.\nA full path is a sequence of column indices $j_1,\\dots,j_{2n}$ with $j_s\\ge-1$, $j_s+s\\equiv1\\pmod2$ and $|j_{s+1}-j_s|=1$. The admissible set $\\mathscr A_{\\boldsymbol k}$ consists of all finitely supported coloured partitions $\\pi$ such that\n$$\\sum_{s=1}^{2n} f_{j_s}^{(\\lceil s/2\\rceil)}\\le k\\quad\\text{for every full path}.$$\nBoundary entries count in these path sums but are not parts of $\\pi$, and $|\\pi|=\\sum_{c}\\sum_{p\\ge1}p\\,f_p^{(c)}$.\nLet $\\alpha_i^A,\\Lambda_i^A$ ($0\\le i\\le n$) be the simple roots and fundamental weights of the twisted affine algebra $A_{2n}^{(2)}$, labelled as in Kanade–Russell–Tsuchioka–Warnaar (KRTW). Let $\\Lambda^A=2k_0\\Lambda_0^A+\\sum_{i=1}^n k_i\\Lambda_i^A$, which has level $2k$, and $\\chi_{\\Lambda^A}=e^{-\\Lambda^A}\\operatorname{ch}L(\\Lambda^A)$, a power series in $e^{-\\alpha_i^A}$. Let $\\varphi_A$ be the specialization $e^{-\\alpha_0^A}\\mapsto-1$ and $e^{-\\alpha_i^A}\\mapsto q$ for $1\\le i\\le n$.\nConjecture (CMPP Conj. 4.1; KRTW Conj. 1.3): $\\displaystyle\\sum_{\\pi\\in\\mathscr A_{\\boldsymbol k}}q^{|\\pi|}=\\varphi_A(\\chi_{\\Lambda^A})$, which equals an explicit product (KRTW Prop. A.1).\nPossible ambiguity: the boundary data and the labelling of the nodes of $A_{2n}^{(2)}$ are reconstructed from the figure and the conventions of KRTW, because the excerpt does not define them explicitly.",
+   "source_tex": "\\label{conj:type-A}\n\tWith $\\mathscr A_{\\boldsymbol k}$, $\\Lambda^A$ and $\\varphi_A$\n\tas defined above,\n\t\\begin{equation}\\label{eq:A-conjecture}\n\t\t\\sum_{\\pi\\in\\mathscr A_{\\boldsymbol k}}q^{|\\pi|}\n\t\t=\\varphi_A(\\chi_{\\Lambda^A}).\n\t\\end{equation}",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2611.10654-03",
+   "label": "conj:type-D",
+   "attribution": null,
+   "statement": "Setting (type $D$ analogue of the Capparelli–Meurman–Primc–Primc (CMPP) array partitions; Primc's conjecture as formulated by KRTW, Conjecture 4.3).\n\nFix $n\\ge 1$ (the figure in the source shows $n=2$) and nonnegative integers $\\boldsymbol k=(k_0,k_1,\\dots,k_n)$ with level $k=k_0+k_1+\\dots+k_n$ (the exact normalization of $k$ in terms of $\\boldsymbol k$ is not restated in the excerpt). A coloured partition is a finitely supported array of frequencies $f^{(c)}_p\\in\\mathbb Z_{\\ge0}$, with colour $c\\in\\{1,\\dots,m\\}$ (for $n=2$, $m=3$; in general $m$ is determined by $n$ in the source, presumably $m=n+1$), and column index $p\\ge1$, used only at positions where $p+c$ is odd (checkerboard pattern). Its size is $|\\pi|=\\sum_{c,p} p\\,f^{(c)}_p$ (presumably; the exact weight of a part of colour $c$ in column $p$ is fixed in the source). The *augmented array* adds boundary entries at columns $p\\in\\{-1,0\\}$, set to the values $k_0,k_1,k_2,\\dots$ according to a fixed pattern (for $n=2$: row 0 has $k_2$ at $p=0$; the other rows have $k_0$ at $p=0$ and $k_1$ at $p=-1$, at the admissible checkerboard positions). Boundary entries count in path sums but not in $|\\pi|$.\n\nA *full path* is a sequence of column indices $p_1,\\dots,p_m$ with $p_c\\ge-1$, $p_c+c\\equiv1\\pmod 2$ and $|p_{c+1}-p_c|=1$. Let $\\mathscr D_{\\boldsymbol k}$ be the set of coloured partitions whose augmented arrays satisfy $\\sum_{c=1}^m f^{(c)}_{p_c}\\le k$ for every full path.\n\nLet $\\alpha_i^D,\\Lambda_i^D$ ($0\\le i\\le n$) be the simple roots and fundamental weights of the twisted affine algebra $D_{n+1}^{(2)}$ (labelling as in KRTW §2.1), and let $\\Lambda^D=2k_0\\Lambda_0^D+\\sum_{i=1}^{n-1}k_i\\Lambda_i^D+2k_n\\Lambda_n^D$ (level $2k$). Let $\\chi_{\\Lambda^D}=e^{-\\Lambda^D}\\operatorname{ch}L(\\Lambda^D)$ be the normalized character of the irreducible integrable highest-weight module, and let $\\varphi_D$ be the specialization $e^{-\\alpha_i^D}\\mapsto -1$ for $i\\in\\{0,n\\}$ and $e^{-\\alpha_i^D}\\mapsto q$ for $1\\le i\\le n-1$.\n\nConjecture: $\\displaystyle\\sum_{\\pi\\in\\mathscr D_{\\boldsymbol k}} q^{|\\pi|}=\\varphi_D(\\chi_{\\Lambda^D})$, which has a product form by KRTW Prop. A.2.\n\nAmbiguity note: the excerpt does not fully specify the type-$D$ array for general $n$ (number of colours, exact placement of boundary entries $k_i$ for $n\\ne2$, the precise weight of each part). These must be taken from KRTW / CMPP.",
+   "source_tex": "\\label{conj:type-D}\nFor $\\mathscr D_{\\boldsymbol k}$ and $\\Lambda^D$ as above,\n\\begin{equation}\\label{eq:D-conjecture}\n \\sum_{\\pi\\in\\mathscr D_{\\boldsymbol k}}q^{|\\pi|}\n =\\varphi_D(\\chi_{\\Lambda^D}).\n\\end{equation}",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Coxeter & Lie Combinatorics"
+}

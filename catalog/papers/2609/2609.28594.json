@@ -1,0 +1,40 @@
+{
+ "arxiv": "2609.28594",
+ "version": "v1",
+ "title": "Towards a more structured search for Erdős-Gyárfás counter-examples",
+ "authors": [
+  "Guillaume Ducoffe",
+  "Bogdan Dumitru"
+ ],
+ "date": "2026-09-23",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "The Erdős-Gyárfás conjecture posits that every graph with minimum degree at least three contains a cycle of length some power of two. We prove a few simple structural properties for any minimal counter-example to this conjecture. In particular, the fraction of its vertices of degree three must be greater than $2/3$, thus improving on the prior bound of $4/7$ (Carr, 2026). Furthermore, it is either biconnected or the $1$-clique-sum of two biconnected graphs. By exploiting some of these properties, we were able to verify the conjecture for every graph of order at most $40$, every bipartite graph of order at most $66$, and every cubic graph of order at most $48$.",
+ "problems": [
+  {
+   "id": "2609.28594-01",
+   "label": "conj:deg-2",
+   "attribution": null,
+   "statement": "Let $G$ be a finite simple undirected graph (no loops, no multiple edges; connectivity is not assumed). Suppose that (i) at most one vertex of $G$ has degree $\\le 2$, and (ii) at least one vertex of $G$ has degree $\\ge 3$. Conjecture: $G$ contains a cycle whose length is a power of two, that is, a cycle of length $2^k$ for some integer $k \\ge 2$ (length 4, 8, 16, ...). In a simple graph, cycles have length $\\ge 3$, so the relevant lengths are $4, 8, 16, \\dots$.\n\nContext: the source paper (Ducoffe–Dumitru, 2026) proves that this statement is equivalent to the Erdős–Gyárfás conjecture: every finite simple graph with minimum degree at least $3$ contains a cycle of length a power of two. Assumptions made here: 'graph' means finite and simple, as is standard for Erdős–Gyárfás. The source does not say this explicitly in the statement, but the paper's whole framework uses it.",
+   "source_tex": "\\label{conj:deg-2}\n            Every graph with at most one vertex of degree at most two and at least one vertex of degree at least three has a power-of-two cycle.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2609.28594-02",
+   "label": "conj:edge-colors",
+   "attribution": null,
+   "statement": "Let $G=(V,E)$ be a finite simple graph and $\\mathrm{col}: E \\to \\mathbb{N}$ an edge-coloring (not necessarily proper). Assume:\n(i) every vertex $v\\in V$ is incident to edges of at least three distinct colors;\n(ii) for every color $c$ in the image of $\\mathrm{col}$, the edge set $\\mathrm{col}^{-1}(c)$ is exactly the edge set of a complete graph $K_m$ on some vertex set of size $m\\ge 3$ (so the color classes are edge-disjoint cliques of size $\\ge 3$ that partition $E$).\nA rainbow cycle is a cycle of $G$ whose edges have pairwise distinct colors.\nConjecture: $G$ contains a rainbow cycle of length $2^k$ for some integer $k\\ge 2$ (since $G$ is simple, cycles have length $\\ge 3$, so the relevant lengths are $4, 8, 16, \\dots$).\nInterpretive notes: \"the edges of any color induce a clique of size at least three\" is read as: the subgraph formed by the edges of that color is a complete graph on $\\ge 3$ vertices (not merely that its vertex set induces a clique in $G$). The paper proves this conjecture is equivalent to the Erdős–Gyárfás conjecture restricted to bipartite graphs (via the vertex–color incidence bipartite graph, where a rainbow cycle of length $L$ corresponds to a cycle of length $2L$).",
+   "source_tex": "\\label{conj:edge-colors}\n            Let $(G,\\texttt{col})$ be an edge-colored graph such that every vertex is incident to at least three colors, and the edges of any color induce a clique of size at least three.\n            There is a rainbow cycle in $G$ of length equal to some power of two.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Structural Graph Theory"
+}

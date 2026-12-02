@@ -1,0 +1,27 @@
+{
+ "arxiv": "2608.25233",
+ "version": "v1",
+ "title": "Clique decompositions and covers for large graphs",
+ "authors": [
+  "Wentao Zhang"
+ ],
+ "date": "2026-08-25",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "In 1966, Erdős, Goodman, and Pósa showed that every $n$-vertex graph $G$ admits a cover of its edges using at most $\\lfloor \\frac{n^2}{4}\\rfloor$ cliques, with tightness witnessed by the balanced complete bipartite graph. Erdős suggested the following strengthening: every $n$-vertex graph $G$ admits an edge decomposition into cliques with total cost at most $\\lfloor \\frac{n^2}{4}\\rfloor$, where each $i$-clique has cost $i-1$. There is another generalization conjectured by Dau, Milenkovic and Puleo: for every $t\\ge4$, every $n$-vertex graph $G$ admits a cover of its $t$-cliques using at most $\\prod_{j=0}^{t-1}\\left\\lfloor\\frac{n+j}{t}\\right\\rfloor$ cliques. Balogh, He, Krueger, Nguyen and Wigal proved asymptotic and fractional versions of these conjectures. We solve both conjectures for large $n$ and identify the equality cases. Our proof of Erdős's conjecture combines linear programming duality and the spanning-forest polytope with a weighted stability form of Mantel's theorem, followed by explicit decomposition algorithms around an almost balanced bipartition. For the $t$-clique-cover conjecture, we combine graph removal lemma and generalized Turán stability with an exact covering construction for graphs close to $T_{n,t}$.",
+ "problems": [
+  {
+   "id": "2608.25233-02",
+   "label": "conj:clique_cover",
+   "attribution": "Dau, Milenkovic, and Puleo",
+   "statement": "All graphs are finite and simple. For a graph $G$ and an integer $t\\ge 2$, a *$t$-clique cover* of $G$ is a family $\\mathcal F$ of cliques of $G$ (complete subgraphs, of any size) such that every $t$-clique (copy of $K_t$) of $G$ is contained in at least one member of $\\mathcal F$. Let $\\mathcal{CC}_t(G)$ be the minimum size of a $t$-clique cover of $G$ ($=0$ if $G$ has no $K_t$). For $n\\ge t$, let $T_{n,t}$ be the Turán graph, the complete $t$-partite graph on $n$ vertices with part sizes as equal as possible. Since every $K_t$ of $T_{n,t}$ is a maximal clique, $\\mathcal{CC}_t(T_{n,t})=\\prod_{j=0}^{t-1}\\lfloor (n+j)/t\\rfloor$.\n\n**Conjecture (Dau–Milenkovic–Puleo).** For all integers $4\\le t\\le n$ and every $n$-vertex graph $G$, $\\mathcal{CC}_t(G)\\le \\mathcal{CC}_t(T_{n,t})$, with equality if and only if $G\\cong T_{n,t}$.\n\nStatus according to the source: $t=2$ (Erdős–Goodman–Pósa) and $t=3$ (Dau–Milenkovic–Puleo) are known. $t=4$ was proved by Chen, He and Xie. The source paper proves the statement for every $t$ and all $n\\ge n_0(t)$ for some unspecified $n_0(t)$. What remains open is $t\\ge5$ with $t\\le n<n_0(t)$.",
+   "source_tex": "\\label{conj:clique_cover}\nFor every \\(4\\le t\\le n\\), for every \\(n\\)-vertex graph \\(G\\), we have \\(\\CC_t(G) \\le \\CC_t(T_{n,t})\\),\nwith equality if and only if \\(G \\cong T_{n,t}\\).",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Extremal Graph Theory"
+}

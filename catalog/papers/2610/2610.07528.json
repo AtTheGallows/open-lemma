@@ -1,0 +1,53 @@
+{
+ "arxiv": "2610.07528",
+ "version": "v1",
+ "title": "Finite holomorphic pullbacks, Segre numbers, and generic Lê numbers",
+ "authors": [
+  "Z. Jelonek",
+  "V. H. Jorge Perez",
+  "R. N. Araújo Dos Santos"
+ ],
+ "date": "2026-10-05",
+ "category": "math.CV",
+ "area": "Analysis & Dynamics",
+ "abstract": "We study numerical comparisons for hypersurface singularities under finite holomorphic maps between smooth germs. We retain Jelonek's topological proof of the Milnor-number inequality in the isolated case and give an algebraic proof using a cyclic factorization, Brieskorn modules, and trace. For a reduced divisor-theoretic pullback, we prove lexicographic monotonicity of Segre numbers. Componentwise monotonicity follows when the two singular loci have the same dimension and the target Jacobian ideal is equimultiple. For one-dimensional singular loci, we also obtain componentwise comparison under an equality condition on the first nonzero Segre number or a nonramification condition. The arguments use finite-flat pullback of Segre cycles and Hilbert--Samuel multiplicity. Through the identification with generic Lê numbers, the same results hold for these invariants. We distinguish these statements from comparisons in arbitrary prepolar coordinates and formulate the remaining componentwise and ramified cases as conjectures.",
+ "problems": [
+  {
+   "id": "2610.07528-01",
+   "label": "conj:segre-monotonicity",
+   "attribution": "Componentwise Segre monotonicity",
+   "statement": "Setting: $\\mathcal O_n=\\mathbb C\\{x_1,\\dots,x_n\\}$, germs at $0\\in\\mathbb C^n$. For $f\\in\\mathcal O_n$, $J(f)=(\\partial f/\\partial x_1,\\dots,\\partial f/\\partial x_n)$ is the Jacobian ideal.\n\nSegre numbers (Gaffney–Gassler, generic version). Let $I\\subset\\mathcal O_n$ be an ideal and let $g_1,\\dots,g_n$ be generic $\\mathbb C$-linear combinations of a generating set of $I$. Set $\\Gamma^0=[\\mathbb C^n]$. For $k=1,\\dots,n$, write $\\Gamma^{k-1}\\cdot[V(g_k)]=\\Lambda^k+\\Gamma^k$, where $\\Lambda^k$ (the Segre cycle, of dimension $n-k$) collects the components contained in $V(I)$ and $\\Gamma^k$ collects the components not contained in $V(I)$. Define $e_k(I;\\mathbb C^n)=\\mathrm{mult}_0\\Lambda^k$ and $\\mathbf e(I)=(e_1(I),\\dots,e_n(I))$. These are the generic Segre numbers, not the numbers computed in an arbitrary prepolar coordinate system; the latter comparison is false (paper, Example ex:prepolar-counterexample, with $F=\\mathrm{id}$).\n\nConjecture. Let $F:(\\mathbb C^n,0)\\to(\\mathbb C^n,0)$ be a finite holomorphic map germ. Let $V=V(g)$ be an irreducible reduced hypersurface germ that is singular (at $0$). Suppose $W=F^{-1}(V)_{\\mathrm{red}}$ is irreducible, and let $h$ be a reduced equation of $W$. Then\n$$e_j(J(h);\\mathbb C^n)\\ \\ge\\ e_j(J(g);\\mathbb C^n)\\qquad\\text{for all }1\\le j\\le n.$$\n(The paper states that, via its identification (eq. le-segre-c) between generic Lê numbers and Segre numbers of the Jacobian ideal, this is equivalent to $\\lambda^i_{\\mathrm{gen}}(h)\\ge\\lambda^i_{\\mathrm{gen}}(g)$ for $0\\le i\\le n-1$.)\n\nNotes (status in the source). Write $g\\circ F=u\\,h^r$ with $u$ a unit and $r\\ge1$. The paper proves the componentwise inequality (i) for isolated singularities (any $r$); (ii) for reduced pullback ($r=1$) under a common-dimension equimultiplicity hypothesis (Theorem thm:equimultiple) and under certain one-dimensional criteria (Corollary cor:curve-cases); (iii) for $r>1$ only in an additional conditional equimultiple case (Corollary cor:transversal-origin). For $r=1$ in general, it proves only the weaker lexicographic inequality $\\mathbf e(J(h))\\ge_{\\mathrm{lex}}\\mathbf e(J(g))$. The general case is open, in particular for nonisolated singularities with $r>1$.",
+   "source_tex": "\\label{conj:segre-monotonicity}\nLet \\(F:(\\CC^n,0)\\to(\\CC^n,0)\\) be finite, and let\n\\(V=V(g)\\) be a singular irreducible reduced hypersurface.\nSuppose \\(W=F^{-1}(V)_{\\mathrm{red}}\\) is irreducible and\nlet \\(h\\) be a reduced equation for \\(W\\). Then\n\\[\ne_j(J(h);\\CC^n)\\geq e_j(J(g);\\CC^n),\\qquad 1\\leq j\\leq n.\n\\]",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2610.07528-02",
+   "label": "conj:le-monotonicity",
+   "attribution": null,
+   "statement": "Setting. Let $F:(\\mathbb C^n,0)\\to(\\mathbb C^n,0)$ be a finite holomorphic map germ between smooth germs. Let $g\\in\\mathcal O_{\\mathbb C^n,0}$ be a reduced equation of a singular, irreducible, reduced hypersurface germ $V=V(g)$. Suppose $W=F^{-1}(V)_{\\mathrm{red}}$ is irreducible, and let $h$ be a reduced equation of $W$. So $g\\circ F = u\\,h^{r}$ with $u$ a unit when $W$ is irreducible, and $r\\ge1$ is the ramification exponent; the case $r=1$ is called \"reduced pullback\".\n\nInvariants. For $f\\in\\{g,h\\}$ let $J(f)=(\\partial f/\\partial z_1,\\dots,\\partial f/\\partial z_n)$ be its Jacobian ideal and $\\Sigma(f)=V(J(f))$ its critical locus, with $s=\\dim_0\\Sigma(f)$. The generic Lê numbers $\\lambda^i_{\\mathrm{gen}}(f)$, $0\\le i\\le n-1$, are the Lê numbers $\\lambda^i_{f,\\mathbf z}(0)$ computed in a generic (Zariski-open) linear coordinate system $\\mathbf z$. They vanish for $i>s$. In the paper they are identified, up to the explicit formula (eq:le-segre-c), with the Segre numbers $e_j(J(f);\\mathbb C^n)$, $1\\le j\\le n$, of the Jacobian ideal in the sense of Gaffney–Gassler. These are the degrees at $0$ of the Segre cycles obtained by successive generic hyperplane sections from the generators of $J(f)$. The vector is written $\\mathbf e(J(f))$. The source does not reproduce the exact index correspondence in this excerpt.\n\nConjecture (equivalent to Conjecture \"Componentwise Segre monotonicity\", $e_j(J(h))\\ge e_j(J(g))$ for $1\\le j\\le n$): under the hypotheses above, for arbitrary ramification $r\\ge1$,\n$$\\lambda^i_{\\mathrm{gen}}(h)\\ \\ge\\ \\lambda^i_{\\mathrm{gen}}(g),\\qquad 0\\le i\\le n-1.$$\nThe paper notes the following.\n- The conjecture is false if arbitrary prepolar coordinates are used instead of generic ones.\n- It is proved when both singularities are isolated (this generalizes Jelonek's inequality $\\mu(h)\\ge\\mu(g)$).\n- It is proved for $r=1$ when $\\dim\\Sigma(h)=\\dim\\Sigma(g)$ and $J(g)$ is equimultiple.\n- It is proved in some one-dimensional cases.\n- The lexicographic version is proved for $r=1$.\n\nAmbiguity: the excerpt does not say whether \"isolated case\" means only $g$ isolated or both. It is also not explicit how the inequality should be read when $\\dim\\Sigma(h)>\\dim\\Sigma(g)$, which can happen because of ramification.",
+   "source_tex": "\\label{conj:le-monotonicity}\nUnder the hypotheses of Conjecture~\\ref{conj:segre-monotonicity},\n\\[\n\\lgen{i}(h)\\geq\\lgen{i}(g),\\qquad 0\\leq i\\leq n-1.\n\\]",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2610.07528-03",
+   "label": "conj:ramified-lex",
+   "attribution": "Lexicographic comparison with arbitrary ramification",
+   "statement": "Setting. Let $F:(\\mathbb C^n,0)\\to(\\mathbb C^n,0)$ be a finite holomorphic map germ between smooth germs. Let $g\\in\\mathcal O_{\\mathbb C^n,0}$ be a reduced irreducible equation of a hypersurface germ $V=V(g)$ that is singular at $0$. Assume $W=F^{-1}(V)_{\\mathrm{red}}$ is irreducible, and let $h$ be a reduced equation of $W$. Then $g\\circ F=u\\,h^{r}$ with $u$ a unit and $r\\ge1$; $r$ is the ramification index of $F$ along $W$. The case $r=1$ is the reduced-pullback case. For $\\phi\\in\\mathcal O_{\\mathbb C^n,0}$, $J(\\phi)=(\\partial\\phi/\\partial x_1,\\dots,\\partial\\phi/\\partial x_n)$ is the Jacobian ideal.\n\nInvariants. For an ideal $I\\subset\\mathcal O_{\\mathbb C^n,0}$, $e_j(I;\\mathbb C^n)$ for $1\\le j\\le n$ are the Gaffney–Gassler Segre numbers of $I$. They are defined via the Segre cycles: intersect generic combinations of generators of $I$ and take local multiplicities at $0$, where $e_j$ comes from the codimension-$j$ part. Set $\\mathbf e(I)=(e_1(I),\\dots,e_n(I))$. For a reduced $\\phi$, the paper identifies these numbers with the generic Lê numbers $\\lambda^i_{\\mathrm{gen}}(\\phi)$, $0\\le i\\le n-1$, via its relation (eq:le-segre-c).\n\nConjecture (lexicographic comparison under arbitrary ramification). Under these hypotheses, for any $r\\ge1$,\n$$\\mathbf e(J(h))\\ \\ge_{\\mathrm{lex}}\\ \\mathbf e(J(g)).$$\n\nStatus. The paper proves the case $r=1$ (Theorem thm:reduced-lex) and the case of isolated singularities with any $r$ (Theorem thm:isolated, a consequence of $\\mu(h)\\ge\\mu(g)$). The open case is a nonisolated singular locus with $r>1$.\n\nAmbiguities. (i) The text shown does not say in which index order the lexicographic comparison is read. The natural reading starts at $j=1$, i.e. the codimension-1, highest-dimensional part, and continues upward in $j$; this agrees with the Gaffney–Gassler lexicographic semicontinuity. (ii) The precise normalisation of the Segre numbers, and their link to the $c_i$ and $\\lambda^i_{\\mathrm{gen}}$, is fixed earlier in the paper and not reproduced here.",
+   "source_tex": "\\label{conj:ramified-lex}\nUnder the hypotheses of Conjecture~\\ref{conj:segre-monotonicity},\n\\[\n\\ee(J(h))\\geq_{\\mathrm{lex}}\\ee(J(g)).\n\\]",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Complex Variables"
+}

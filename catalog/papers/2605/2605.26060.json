@@ -1,0 +1,29 @@
+{
+ "arxiv": "2605.26060",
+ "version": "v2",
+ "title": "The Erdős Matching Conjecture for 4-uniform hypergraphs",
+ "authors": [
+  "Jianfeng Hou",
+  "Caiyun Hu",
+  "Xizhi Liu"
+ ],
+ "date": "2026-05-25",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "We prove the Erdős Matching Conjecture for $4$-uniform hypergraphs for every matching number $s\\ge6004$. Specifically, for integers $s\\ge 6004$ and $n\\ge 4s+4$, if a $n$-vertex 4-uniform hypergraph $\\mathcal F$ does not contain a matching of size $s+1$, then \\[ |\\mathcal F|\\le \\max\\left\\{\\binom{4s+3}{4},\\binom n4-\\binom{n-s}{4}\\right\\}. \\] Our proof introduces a finite-board reduction for general uniformity. It reduces the global conjecture to a lower-uniformity bound and a fixed finite optimization at the two adjacent vertex numbers where the candidate constructions exchange dominance. In the $4$-uniform case the board has $19$ vertices, and its weighted inequality splits into $19$-, $15$-, and $11$-vertex layers. The hardest layer is resolved by exact rational dual certificates and deterministic integer searches. All computer-assisted steps are checked in exact arithmetic by verifiers that reconstruct the finite systems directly from their mathematical definitions.",
+ "problems": [
+  {
+   "id": "2605.26060-01",
+   "label": "Erdos-Matching-Conjecture",
+   "attribution": "EMC, Erdős",
+   "statement": "Let $r\\ge 2$, $s\\ge 0$, $n\\ge r(s+1)$ be integers. An $r$-graph on $[n]$ is a family $\\mathcal F\\subseteq\\binom{[n]}{r}$ of $r$-element subsets; $\\nu(\\mathcal F)$ is the maximum number of pairwise disjoint members of $\\mathcal F$. Define $m_r(n,s)=\\max\\{|\\mathcal F|:\\mathcal F\\subseteq\\binom{[n]}{r},\\ \\nu(\\mathcal F)\\le s\\}$. Conjecture (Erdős 1965):\n$$m_r(n,s)=\\max\\left\\{\\binom{rs+r-1}{r},\\ \\binom nr-\\binom{n-s}{r}\\right\\},$$\nthe two values being attained by $\\mathcal A_r(n,s)=\\binom{[rs+r-1]}{r}$ (a clique on $rs+r-1$ vertices plus isolated vertices) and $\\mathcal B_r(n,s)=\\{F\\in\\binom{[n]}{r}: F\\cap[s]\\neq\\emptyset\\}$. Known: true for $r=2$ (Erdős–Gallai), $r=3$ (Frankl), for $n\\ge (r+1)s$ roughly (Frankl; Frankl–Kupavskii; Cao–Liu–Zhang), and, by the source paper, for $r=4$ with $s\\ge 6004$. Open in general for $r\\ge 4$ (in particular for $r=4$, $s<6004$, and all $r\\ge5$ in the intermediate range of $n$).",
+   "source_tex": "\\label{Erdos-Matching-Conjecture}\nFor all integers \\(r\\ge2\\), \\(s\\ge0\\), and \\(n\\ge r(s+1)\\),\n\\begin{equation}\\label{eq:EMC-general}\n m_r(n,s)\n =\n \\max\\left\\{\na_r(s),\n b_r(n,s)\n \\right\\}.\n\\end{equation}",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Hypergraphs & Set Systems"
+}

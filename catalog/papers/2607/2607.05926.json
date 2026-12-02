@@ -1,0 +1,28 @@
+{
+ "arxiv": "2607.05926",
+ "version": "v3",
+ "title": "Erdős--Falconer distance conjecture from an analytic perspective",
+ "authors": [
+  "Le Quang Ham",
+  "Dung The Tran"
+ ],
+ "date": "2026-07-07",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "Let \\(q\\) be an odd prime power and let \\(V=\\F_q^{2m}\\), equipped with \\(Q(x)=x_1^2+\\cdots+x_{2m}^2\\). We develop a semidefinite Delsarte framework for the two-set Erdős--Falconer distance problem over \\(V\\). The framework reduces the natural \\(q^m\\)-scale positive-proportion theorem to a uniform \\(L^1\\) anti-concentration statement for positive convex combinations of classical Kloosterman sums. Assuming this Kloosterman anti-concentration conjecture, we prove that, for every \\(0<α<\\frac12\\), there exists a constant \\(C_{m,α}\\) such that \\[ \\min\\{|E|,|F|\\}\\ge C_{m,α}q^m \\quad\\Longrightarrow\\quad |Δ_Q^\\times(E,F)|>α(q-1) \\] for all \\(E,F\\subset\\F_q^{2m}\\). More generally, a \\(q^{-θ}\\)-level version of the Kloosterman input yields the geometric threshold \\(q^{m+θ}\\). Unconditionally, we establish a uniform \\(q^{-\\frac13}\\)-level \\(L^1\\) lower bound whenever the support has size at most \\(α(q-1)\\), with \\(0<α<\\frac12\\). Consequently, \\[ \\min\\{|E|,|F|\\}\\ge C_{m,α}q^{m+\\frac13} \\quad\\Longrightarrow\\quad |Δ_Q^\\times(E,F)|>α(q-1). \\] The proof uses positive semidefinite \\(2\\times2\\) Gram matrices on quadratic frequency shells, the shell Fourier transform in even dimension, and a minimax separation argument that produces a uniform signed combination of Kloosterman columns. We also provide evidence for the constant-scale Kloosterman conjecture and discuss its limitations near full support.",
+ "problems": [
+  {
+   "id": "2607.05926-01",
+   "label": "conj:kloosterman-L1",
+   "attribution": null,
+   "statement": "Let $q$ be an odd prime power and let $\\chi$ be a fixed nontrivial additive character of $\\mathbb F_q$ (e.g. $\\chi(x)=e^{2\\pi i\\,\\mathrm{Tr}_{\\mathbb F_q/\\mathbb F_p}(x)/p}$). Define the Kloosterman sum\n$$K(a)=\\sum_{r\\in\\mathbb F_q^\\times}\\chi\\!\\left(r+\\tfrac{a}{r}\\right),\\qquad a\\in\\mathbb F_q.$$\n(The choice of $\\chi$ does not matter: replacing $\\chi$ by $x\\mapsto\\chi(bx)$ turns $K(a)$ into $K(b^2a)$, which only rescales $T$ below.) For nonempty $T\\subseteq\\mathbb F_q^\\times$ let $\\mathcal P(T)=\\{\\lambda=(\\lambda_t)_{t\\in T}:\\lambda_t\\ge 0,\\ \\sum_t\\lambda_t=1\\}$ and\n$$\\Phi_T(\\lambda)=\\frac1{q-1}\\sum_{s\\in\\mathbb F_q^\\times}\\Big|\\sum_{t\\in T}\\lambda_t K(st)\\Big|.$$\nConjecture: for every $0<\\alpha<\\tfrac12$ there is a constant $c_\\alpha>0$ such that for every odd prime power $q$, every nonempty $T\\subseteq\\mathbb F_q^\\times$ with $|T|\\le\\alpha(q-1)$ and every $\\lambda\\in\\mathcal P(T)$, one has $\\Phi_T(\\lambda)\\ge c_\\alpha$.\n\n(Known per the paper: unconditional lower bounds of order $q^{-1/2}$ for any density $\\alpha<1$ and $q^{-1/3}$ for $\\alpha<1/2$; the uniform constant bound fails for full support and for supports of density tending to 1.)",
+   "source_tex": "\\label{conj:kloosterman-L1}\nFor every \\(0<\\alpha<\\frac12\\), there exists a constant \\(c_\\alpha>0\\)\nsuch that the following holds for every odd prime power \\(q\\): if\n\\(\\varnothing\\ne T\\subseteq\\mathbb F_q^\\times\\) satisfies\n\\[\n    |T|\\le \\alpha(q-1),\n\\]\nthen every probability measure \\(\\lambda\\in\\Prob(T)\\) satisfies\n\\[\n    \\Phi_T(\\lambda)\n    :=\n    \\frac1{q-1}\\sum_{s\\in\\mathbb F_q^\\times}\n    \\left|\\sum_{t\\in T}\\lambda_tK(st)\\right|\n    \\ge c_\\alpha.\n\\]",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Designs & Codes"
+}

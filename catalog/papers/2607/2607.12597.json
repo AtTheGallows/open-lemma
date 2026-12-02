@@ -1,0 +1,28 @@
+{
+ "arxiv": "2607.12597",
+ "version": "v2",
+ "title": "Alternating Extremes in Graceful Labelings of Full Binary Trees and Spider Trees",
+ "authors": [
+  "Bogdan Dumitru",
+  "Mihai Nacu"
+ ],
+ "date": "2026-07-14",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "We study a pinned form of graceful labeling. For full binary trees, we ask whether some deepest root-to-leaf path can carry the alternating extreme pattern $0,n-1,1,n-2,\\dots$. Such a spine uses the extreme labels and largest differences, forcing all off-spine vertices and edges to use the middle labels and smaller differences, respectively. We prove this pinned-spine conjecture for comb full binary trees, verify it computationally for all rooted non-isomorphic full binary trees through order $23$, and give an example showing that a pinned-spine labeling cannot always be chosen as an $α$-labeling. For spider trees, we prove a packing theorem for self-matched legs: pairwise disjoint legs based at hub label $1$, at least one of which contains label $0$, can be combined into a graceful spider, with unused labels attached as hub leaves. This yields graceful labelings for mixed-length spiders with sufficiently many leaves. We also report computations using a depth-first search ordered by largest unused differences and formulate the six-arm problem as an offset five-arm residual problem.",
+ "problems": [
+  {
+   "id": "2607.12597-01",
+   "label": "conj:pinned-spine",
+   "attribution": "Pinned-spine conjecture for FBTs",
+   "statement": "A full binary tree (FBT) is a finite rooted tree in which every vertex has either 0 or exactly 2 children; hence $n=|V(T)|$ is odd. (Rooted trees are taken up to rooted isomorphism; the left/right order of children is irrelevant.) A graceful labeling of a tree $T$ on $n$ vertices is a bijection $f:V(T)\\to\\{0,1,\\dots,n-1\\}$ such that the edge differences $|f(u)-f(v)|$, $uv\\in E(T)$, are exactly $\\{1,\\dots,n-1\\}$.\n\nLet $v_0v_1\\cdots v_\\ell$ be a root-to-leaf path of maximum length $\\ell$ (i.e. $\\ell$ is the depth of $T$), with $v_0$ the root. Its alternating extreme spine assignment is $s(v_i)=i/2$ for even $i$ and $s(v_i)=n-1-(i-1)/2$ for odd $i$, so the labels along the path are $0,n-1,1,n-2,2,\\dots$, truncated after $\\ell+1$ terms.\n\nConjecture: Every FBT $T$ on $n$ vertices has a graceful labeling $f$ together with some longest root-to-leaf path $v_0\\cdots v_\\ell$ ($v_0$ the root) such that $f(v_i)=s(v_i)$ for all $0\\le i\\le \\ell$.\n\n(Consequence: the spine uses the differences $\\{n-\\ell,\\dots,n-1\\}$, and the off-spine vertices must take the middle labels $\\{\\lceil(\\ell+1)/2\\rceil,\\dots,n-1-\\lfloor(\\ell+1)/2\\rfloor\\}$ and realize the differences $\\{1,\\dots,n-\\ell-1\\}$.) The authors prove it for comb FBTs and verify it computationally for all FBTs with $n\\le 23$.",
+   "source_tex": "\\label{conj:pinned-spine}\nEvery FBT $T$ on $n$ vertices admits a graceful labeling $f$ such that, for\nsome longest root-to-leaf path $v_0v_1\\cdots v_\\ell$, the restriction of $f$ to\nthat path is the alternating extreme spine assignment.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Graph Theory"
+}

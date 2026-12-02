@@ -1,0 +1,29 @@
+{
+ "arxiv": "2608.19050",
+ "version": "v1",
+ "title": "Online Permutation Embedding: Optimal Stopping and Scaling Laws",
+ "authors": [
+  "Dylan J. Altschuler",
+  "Quentin Dubroff",
+  "Konstantin Tikhomirov"
+ ],
+ "date": "2026-08-19",
+ "category": "math.PR",
+ "area": "Probability & Statistics",
+ "abstract": "We study optimal online algorithms for embedding a permutation $π$ of $[k]$ into an iid stream of uniform $[0,1]$ random variables. This problem is a broad generalization of the classical online monotone subsequence selection problem, recovered in the special case $π=\\mathrm{Id}_k$. Our first contribution is an efficiently solvable dynamic program for the optimal embedding time of any $k$-permutation $π$. This dynamic program also yields an explicit optimal online embedding algorithm. We then investigate the asymptotic scaling of the optimal embedding time for uniformly random target permutations, as well as the extremal problem of identifying the permutations with largest expected online embedding time. Our second main result shows that, to first order, random permutations are strictly faster to embed than monotone permutations, which in turn are strictly faster to embed than the extremal permutations. This separation stands in sharp contrast to prevailing conjectures and heuristics in the offline theory of permutation embeddings.",
+ "problems": [
+  {
+   "id": "2608.19050-01",
+   "label": "eq:conj cminus",
+   "attribution": null,
+   "statement": "Setting. Let $\\Pi_k$ be the set of permutations of $[k]$. Let $\\mathcal S=(U_1,U_2,\\dots)$ be an i.i.d. stream of Uniform$[0,1]$ random variables, revealed one at a time. An online algorithm $\\mathcal A\\in\\mathrm{OA}(\\pi)$ for embedding $\\pi\\in\\Pi_k$ decides irrevocably, when $U_t$ arrives (using only $U_1,\\dots,U_t$), whether to select $U_t$ as the image of the next position of $\\pi$. It must select indices $t_1<\\dots<t_k$ such that $(U_{t_1},\\dots,U_{t_k})$ is order-isomorphic to $\\pi$, i.e. $U_{t_i}<U_{t_j}\\iff \\pi(i)<\\pi(j)$. Let $T_{\\mathcal A}=t_k$ be its completion time. Define $\\beta(\\pi)$ as the optimal expected online embedding time, $\\beta(\\pi)=\\inf_{\\mathcal A\\in\\mathrm{OA}(\\pi)}\\mathbb E[T_{\\mathcal A}]$. (This is our reading; the source defines $\\beta$ through a dynamic program/identity not reproduced in the excerpt. For $\\pi=\\mathrm{Id}_k$ it is the classical online monotone subsequence selection problem, with $\\beta\\asymp k^2$.) Let $\\beta_k^-=\\min_{\\pi\\in\\Pi_k}\\beta(\\pi)$ and $c_-=\\lim_k \\beta_k^-/k^2$ (assumed to exist, or understood as the liminf as in the paper).\n\nAlternating increasing sequence: $\\mathrm{Alt}_1=(1)$, $\\mathrm{Alt}_{2m}=(2,1,4,3,\\dots,2m,2m-1)$, $\\mathrm{Alt}_{2m+1}=(2,1,4,3,\\dots,2m,2m-1,2m+1)$. Set $c_{\\mathrm{alt}}=\\lim_{n\\to\\infty}\\beta(\\mathrm{Alt}_n)/n^2$.\n\nConjecture (three parts, in increasing order of difficulty):\n1. The limit $c_{\\mathrm{alt}}$ exists and $c_{\\mathrm{alt}}=\\min_{x\\in(0,1)}\\frac{(1+x)(1-\\log x)}{8(1-x)}\\approx 0.4883$.\n2. $c_-=c_{\\mathrm{alt}}$.\n3. For every $k\\ge1$, $\\mathrm{Alt}_k\\in\\arg\\min_{\\pi\\in\\Pi_k}\\beta(\\pi)$.",
+   "source_tex": "\\leavevmode\n\n\\begin{enumerate}\n    \\item The limit $c_{\\mathrm{alt}}$ exists and admits the explicit variational formula:\n    \\[\n        c_{\\mathrm{alt}} = \\min_{x \\in (0,1)} \\frac{(1 + x)(1 - \\log x)}{8(1 - x)} \\approx .4883.\n    \\]\n    \\item The alternating increasing sequence is the asymptotic minimizer of $\\beta$:\n    \\begin{equation}\\label{eq:conj cminus}\n        c_- = c_{\\mathrm{alt}}\\,.\n    \\end{equation}\n    \\item For every $k \\in \\NN$, the alternating increasing sequence is a minimizer of $\\beta$:\n    \\[\n        \\mathrm{Alt}_k \\in \\argmin_{\\pi \\in \\Pi_k} \\beta(\\pi)\\,.\n    \\]\n\\end{enumerate}",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Probability"
+}

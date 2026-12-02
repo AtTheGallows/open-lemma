@@ -1,0 +1,27 @@
+{
+ "arxiv": "2606.15761",
+ "version": "v3",
+ "title": "Sharp bounds between the saturation number and the harmonic index",
+ "authors": [
+  "Chakshu Gupta"
+ ],
+ "date": "2026-06-14",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "The saturation number $μ^*(G)$ of a graph $G$ is the minimum cardinality of a maximal matching, and $H(G)$ is its harmonic index. TxGraffiti conjectured in 2023 that $μ^*(G) \\le H(G)$ for every nontrivial connected graph $G$, and Bıyıkoğlu refuted this by showing that the ratio $μ^*(G)/H(G)$ can be made arbitrarily large. Restricting to trees bounds the ratio sharply. Every nontrivial tree $T$ satisfies $μ^*(T) < \\frac{3}{2} H(T)$, with the constant $3/2$ best possible. A complementary bound $H(G) < 4μ^*(G)$ holds for every graph with an edge, so on a nontrivial tree the saturation number is pinned to $\\frac{1}{4} H(T) < μ^*(T) < \\frac{3}{2} H(T)$, both constants best possible. The friendship graph $F_4$ is a smallest counterexample to the conjecture, on nine vertices, and the smallest tree counterexample is the subdivided star on eleven vertices. For each positive integer $m$ a family of graphs with $m$ hubs has ratio approaching $m+1$, while the conjecture holds whenever all vertices have equal degree. Both invariants arise in applications, the harmonic index as a molecular descriptor and the saturation number as a measure of adsorption inefficiency, and the bounds estimate the latter, which is NP-hard to compute, by the former, which is computable in linear time.",
+ "problems": [
+  {
+   "id": "2606.15761-01",
+   "label": "conj:subquartic",
+   "attribution": "Subquartic graphs",
+   "statement": "Let $G=(V,E)$ be a finite simple undirected connected graph with at least one edge (nontrivial) and maximum degree $\\Delta(G)\\le 4$. A matching $M\\subseteq E$ is maximal if no edge of $E\\setminus M$ can be added to $M$ while keeping it a matching (equivalently, every edge of $G$ has an endpoint covered by $M$). The saturation number $\\mu^*(G)$ is the minimum cardinality of a maximal matching of $G$ (also called the independent edge domination number). The harmonic index is $H(G)=\\sum_{uv\\in E} \\frac{2}{d(u)+d(v)}$, where $d(\\cdot)$ is the degree. Conjecture: every such $G$ satisfies $\\mu^*(G)\\le H(G)$. (Equality holds e.g. for $K_2,K_4,C_4,K_{3,3},K_{4,4}$ and the subdivided star $S_4$: a center joined to 4 paths of length 2, on 9 vertices, where $\\mu^*=H=4$. The trivial one-vertex graph is excluded, since there $H=0=\\mu^*$ anyway.)",
+   "source_tex": "\\label{conj:subquartic}\nEvery connected graph of maximum degree at most four satisfies\n$\\mustar(G) \\le H(G)$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Polytopes & Discrete Geometry"
+}

@@ -1,0 +1,149 @@
+{
+ "arxiv": "2608.19984",
+ "version": "v1",
+ "title": "Internal numerical semigroups",
+ "authors": [
+  "Mario Casas",
+  "José A. Madrid",
+  "J. C. Rosales"
+ ],
+ "date": "2026-08-20",
+ "category": "math.GR",
+ "area": "Algebra",
+ "abstract": "In this paper the tree structure of numerical semigroups is studied. An internal numerical semigroup is a semigroup located in an internal node of the tree. Analogous a leaf numerical semigroup is placed in a leaf node. Internal semigroups with fixed multiplicity, Frobenius number or genus are studied by providing algorithms to construct all of them. Several conjectures are established, for example, in each case (fixed multiplicity, fixed Frobenius number and fixed genus respectively), the results suggest that there are always more internal than leaf numerical semigroups. Finally, numerical semigroups with fixed multiplicity and Frobenius number simultaneously are investigated. In this case with two invariants fixed, moreover closed formulas to count the number of internal and leaf semigroups are provided for some values of multiplicity and Frobenius number.",
+ "problems": [
+  {
+   "id": "2608.19984-01",
+   "label": "Conj:6",
+   "attribution": null,
+   "statement": "A numerical semigroup is a submonoid $S\\subseteq\\mathbb{N}=\\{0,1,2,\\dots\\}$ (closed under addition, $0\\in S$) with $\\mathbb{N}\\setminus S$ finite. Its genus is $g(S)=\\#(\\mathbb{N}\\setminus S)$ and its Frobenius number is $F(S)=\\max(\\mathbb{Z}\\setminus S)$ (with $F(\\mathbb{N})=-1$). The semigroup tree $G(\\mathscr{S})$ has vertex set all numerical semigroups, root $\\mathbb{N}$, and for $S\\neq\\mathbb{N}$ the parent of $S$ is $S\\cup\\{F(S)\\}$. Equivalently, the children of $S$ are the semigroups $S\\setminus\\{x\\}$ where $x$ is a minimal generator of $S$ with $x>F(S)$; let $\\mu(S)$ denote the number of such minimal generators. $S$ is internal if $\\mu(S)\\ge 1$ and a leaf if $\\mu(S)=0$. The depth of $S$ in the tree is $g(S)$. Let $\\mathscr{I}(\\mathrm{gen}=k)$ be the set of internal numerical semigroups of genus $k$.\n\nConjecture: for every $k\\in\\mathbb{N}$, $\\#\\mathscr{I}(\\mathrm{gen}=k)\\le\\#\\mathscr{I}(\\mathrm{gen}=k+1)$.\n\n(Note: $\\#\\mathscr{I}(\\mathrm{gen}=k)=n_k-\\ell_k$, where $n_k$ is the number of numerical semigroups of genus $k$ and $\\ell_k$ is the number of leaves of genus $k$.)",
+   "source_tex": "\\label{Conj:6}\nIf $k\\in\\mathbb{N}$, then $\\#\\{\\mathscr{I}(\\text{gen}=k)\\} \\leq \\#\\{\\mathscr{I}(\\text{gen}=k+1)\\}$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2608.19984-02",
+   "label": "Conj:7",
+   "attribution": null,
+   "statement": "A numerical semigroup is a submonoid $S\\subseteq\\mathbb{N}=\\{0,1,2,\\dots\\}$ with finite complement. Its genus is $g(S)=\\#(\\mathbb{N}\\setminus S)$ and, for $S\\neq\\mathbb{N}$, its Frobenius number is $F(S)=\\max(\\mathbb{Z}\\setminus S)$ (with the convention $F(\\mathbb{N})=-1$). The semigroup tree $G(\\mathscr{S})$ has as vertices all numerical semigroups and root $\\mathbb{N}$. Each $S\\neq\\mathbb{N}$ has parent $S\\cup\\{F(S)\\}$. Equivalently, the children of $S$ are the semigroups $S\\setminus\\{x\\}$, where $x$ ranges over the minimal generators of $S$ with $x>F(S)$. A semigroup is a leaf if it has no children, i.e. it has no minimal generator larger than $F(S)$. Otherwise it is internal. A vertex at depth $k$ is exactly a semigroup of genus $k$. Let $\\mathscr{L}(\\mathrm{gen}=k)$ be the set of leaf numerical semigroups of genus $k$. Conjecture: for every $k\\in\\mathbb{N}$, $\\#\\mathscr{L}(\\mathrm{gen}=k)\\le\\#\\mathscr{L}(\\mathrm{gen}=k+1)$. (Small values: $\\#\\mathscr{L}(\\mathrm{gen}=k)=0$ for $k=0,1,2$; it is $1$ for $k=3$, namely $\\langle3,4\\rangle$; it is $2$ for $k=4$, namely $\\langle4,5,6\\rangle$ and $\\langle3,5\\rangle$.)",
+   "source_tex": "\\label{Conj:7}\nIf $k\\in\\mathbb{N}$, then $\\#\\{\\mathscr{L}(\\text{gen}=k)\\} \\leq \\#\\{\\mathscr{L}(\\text{gen}=k+1)\\}$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2608.19984-03",
+   "label": "Conj:8",
+   "attribution": null,
+   "statement": "A numerical semigroup is a submonoid $S\\subseteq\\mathbb{N}=\\{0,1,2,\\dots\\}$, closed under addition, with $0\\in S$ and $\\mathbb{N}\\setminus S$ finite. Its genus is $g(S)=\\#(\\mathbb{N}\\setminus S)$. Its Frobenius number is $F(S)=\\max(\\mathbb{Z}\\setminus S)$, with the convention $F(\\mathbb{N})=-1$. $\\mathrm{msg}(S)$ is its (finite) set of minimal generators. The semigroup tree $G(\\mathscr{S})$ has as vertices all numerical semigroups and root $\\mathbb{N}$. The children of $S$ are the semigroups $S\\setminus\\{x\\}$ with $x\\in\\mathrm{msg}(S)$ and $x>F(S)$. Equivalently, the parent of $S\\neq\\mathbb{N}$ is $S\\cup\\{F(S)\\}$. Let $\\mu(S)=\\#\\{x\\in\\mathrm{msg}(S): x>F(S)\\}$ be the number of children of $S$. Call $S$ internal if $\\mu(S)\\ge 1$ and a leaf if $\\mu(S)=0$. Let $\\mathscr{I}(\\mathrm{gen}=k)$ be the set of internal numerical semigroups of genus $k$, and let $\\mathscr{L}(\\mathrm{gen}=k)$ be the set of leaf numerical semigroups of genus $k$.\n\nConjecture: for every $k\\in\\mathbb{N}$, $\\#\\mathscr{L}(\\mathrm{gen}=k)\\le\\#\\mathscr{I}(\\mathrm{gen}=k)$. Equivalently, at least half of the numerical semigroups of genus $k$ have a minimal generator larger than their Frobenius number.",
+   "source_tex": "\\label{Conj:8}\nIf $k\\in\\mathbb{N}$, then $\\#\\{\\mathscr{L}(\\text{gen}=k)\\} \\leq \\#\\{\\mathscr{I}(\\text{gen}=k)\\}$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2608.19984-04",
+   "label": "Conj:Fibonacci",
+   "attribution": null,
+   "statement": "A numerical semigroup is a submonoid $S\\subseteq\\mathbb{N}=\\{0,1,2,\\dots\\}$ with finite complement. Its genus is $g(S)=|\\mathbb{N}\\setminus S|$ and its Frobenius number is $F(S)=\\max(\\mathbb{Z}\\setminus S)$, with $F(\\mathbb{N})=-1$. The semigroup tree has root $\\mathbb{N}$. The children of $S$ are the semigroups $S\\setminus\\{x\\}$, where $x$ is a minimal generator of $S$ with $x>F(S)$. Every numerical semigroup appears exactly once in this tree, at depth equal to its genus. $S$ is *internal* if it has at least one child, i.e. if some minimal generator of $S$ exceeds $F(S)$. Otherwise $S$ is a *leaf*. Let $ins_g$ and $lns_g$ be the numbers of internal and leaf numerical semigroups of genus $g$, so that $ins_g+lns_g=n_g$, the total number of numerical semigroups of genus $g$.\n\nConjecture (Casas–Madrid–Rosales):\n(i) $ins_g\\ge ins_{g-1}+ins_{g-2}$ for all $g\\ge 2$;\n(ii) $lns_g\\ge lns_{g-1}+lns_{g-2}$ for all $g\\ge 6$;\n(iii) $\\lim_{g\\to\\infty}(ins_{g-1}+ins_{g-2})/ins_g=1$ and $\\lim_{g\\to\\infty}(lns_{g-1}+lns_{g-2})/lns_g=1$;\n(iv) $\\lim_{g\\to\\infty} ins_g/ins_{g-1}=\\varphi$ and $\\lim_{g\\to\\infty} lns_g/lns_{g-1}=\\varphi$, where $\\varphi=(1+\\sqrt5)/2$.\n(Items (iii) and (iv) are equivalent to each other once one of them is known.)",
+   "source_tex": "\\label{Conj:Fibonacci}\n   The number of internal and leaf numerical semigroups have a Fibonacci-like property, it is to say:\n\\[ins_{g}\\geq ins_{g-1} + ins_{g-2} \\text{, for } g\\geq 2,\\]\nand\n\\[lns_{g}\\geq lns_{g-1} + lns_{g-2} \\text{, for } g\\geq 6. \\]\nAlso, the asymptotic behaviour is\n\\begin{itemize}\n\\item $\\lim_{g\\to \\infty}\\frac{ins_{g-1}+ins_{g-2}}{ins_g}=1,$\n\\item $\\lim_{g\\to \\infty}\\frac{lns_{g-1}+lns_{g-2}}{lns_g}=1,$\n\\item $\\lim_{g\\to \\infty}  \\frac{ins_g}{ins_{g-1}}=\\varphi$,\n \\item $\\lim_{g\\to \\infty}  \\frac{lns_g}{lns_{g-1}}=\\varphi$.\n \\end{itemize}\n  where $\\varphi$ is the golden ratio.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2608.19984-05",
+   "label": null,
+   "attribution": null,
+   "statement": "A numerical semigroup is a submonoid $S\\subseteq\\mathbb{N}=\\{0,1,2,\\dots\\}$ (closed under addition, $0\\in S$) with $\\mathbb{N}\\setminus S$ finite. Its Frobenius number is $F(S)=\\max(\\mathbb{Z}\\setminus S)$ (so $F(\\mathbb{N})=-1$). The set of all numerical semigroups is arranged as a rooted tree with root $\\mathbb{N}$: the parent of $S\\neq\\mathbb{N}$ is $S\\cup\\{F(S)\\}$; equivalently, the children of $S$ are the semigroups $S\\setminus\\{x\\}$ where $x$ is a minimal generator of $S$ with $x>F(S)$. $S$ is called a leaf if it has no children, i.e. it has no minimal generator larger than $F(S)$; otherwise $S$ is called internal. For $F\\ge 1$ let $ins_F$ (resp. $lns_F$) be the number of internal (resp. leaf) numerical semigroups with Frobenius number $F$.\n\nConjecture: $ins_F> lns_F$ for every integer $F\\geq 1$.\n\n(The paper verifies this computationally for $1\\le F\\le 56$.)",
+   "source_tex": "\\[ins_{F}> lns_{F} \\text{, for } F\\geq 1.\\]",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2608.19984-06",
+   "label": null,
+   "attribution": null,
+   "statement": "A numerical semigroup is a submonoid $S\\subseteq\\mathbb{N}=\\{0,1,2,\\dots\\}$ under addition with $\\mathbb{N}\\setminus S$ finite. For $S\\neq\\mathbb{N}$, the Frobenius number is $F(S)=\\max(\\mathbb{Z}\\setminus S)$. All numerical semigroups are arranged in a rooted tree with root $\\mathbb{N}$: the children of $S$ are the semigroups $S\\setminus\\{x\\}$, where $x$ ranges over the minimal generators of $S$ with $x>F(S)$ (for $S=\\mathbb{N}$, take $F(\\mathbb{N})=-1$). Then $F(S\\setminus\\{x\\})=x$, and every $S\\neq\\mathbb{N}$ has the unique parent $S\\cup\\{F(S)\\}$. $S$ is a *leaf* if it has no children, i.e. no minimal generator of $S$ exceeds $F(S)$. Otherwise $S$ is *internal*. Let $lns_F$ be the number of leaf numerical semigroups with Frobenius number $F$, and $ins_F$ the number of internal ones.\n\nConjecture: $lns_F > lns_{F+1}$ for every odd $F\\ge 5$.\n\n(The paper reports data up to $F=56$, e.g. $lns_{55}=46617725$ and $lns_{56}=20250566$.)",
+   "source_tex": "\\[lns_{F}> lns_{F+1}  \\text{, for } F \\text{ odd, and } F\\geq 5. \\]",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2608.19984-07",
+   "label": null,
+   "attribution": null,
+   "statement": "A numerical semigroup is a submonoid $S\\subseteq\\mathbb{N}_0$ (closed under addition, $0\\in S$) with $\\mathbb{N}_0\\setminus S$ finite. Its genus is $g(S)=|\\mathbb{N}_0\\setminus S|$ and its multiplicity is $m(S)=\\min(S\\setminus\\{0\\})$. For integers $m\\ge 2$, $g\\ge 0$, let $ns_{gm}$ (often written $N(m,g)$) be the number of numerical semigroups with multiplicity $m$ and genus $g$. (Every such semigroup omits $1,\\dots,m-1$, so $ns_{gm}=0$ for $g<m-1$, and $ns_{(m-1)m}=1$, given by the ordinary semigroup $\\{0,m,m+1,\\dots\\}$.)\n\nConjecture: for every $m\\ge 2$ and every $g\\ge m-1$,\n$$ns_{gm}\\le ns_{(g+1)m}.$$\n\nEquivalently, using Kunz coordinates: $ns_{gm}$ is the number of integer vectors $(k_1,\\dots,k_{m-1})$ with $k_i\\ge 1$, $k_i+k_j\\ge k_{i+j}$ when $i+j<m$, $k_i+k_j+1\\ge k_{i+j-m}$ when $i+j>m$, and $\\sum k_i=g$. The conjecture says this count is non-decreasing in $g$ for $g\\ge m-1$. (Context: the paper also splits semigroups into internal and leaf nodes of the semigroup tree, but this conjecture is about the total count only.)",
+   "source_tex": "\\[ ns_{gm} \\leq ns_{(g+1)m},  \\; \\mbox{ for } m\\geq 2 \\mbox{ with } g\\geq m-1. \\]",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2608.19984-08",
+   "label": null,
+   "attribution": null,
+   "statement": "A numerical semigroup is a submonoid $S\\subseteq\\mathbb{N}=\\{0,1,2,\\dots\\}$ with $\\mathbb{N}\\setminus S$ finite. Its genus is $g(S)=|\\mathbb{N}\\setminus S|$, its multiplicity is $m(S)=\\min(S\\setminus\\{0\\})$, and its Frobenius number is $F(S)=\\max(\\mathbb{Z}\\setminus S)$ (so $F(\\mathbb{N})=-1$). Let $\\mathrm{msg}(S)$ be the minimal generating set of $S$. The semigroup tree has root $\\mathbb{N}$, and the children of $S$ are the semigroups $S\\setminus\\{x\\}$ with $x\\in\\mathrm{msg}(S)$ and $x>F(S)$. Every numerical semigroup appears exactly once in this tree. $S$ is called a leaf if it has no children, meaning no minimal generator exceeds $F(S)$. Otherwise $S$ is called internal. Let $\\mathscr{I}(\\mathrm{mul}=m,\\mathrm{gen}=k)$ be the set of internal numerical semigroups with multiplicity $m$ and genus $k$.\n\nConjecture: for all integers $m\\ge 7$ and $k\\ge m-1$,\n$$\\#\\mathscr{I}(\\mathrm{mul}=m,\\mathrm{gen}=k)\\le \\#\\mathscr{I}(\\mathrm{mul}=m,\\mathrm{gen}=k+1).$$\n\n(Note: every semigroup of multiplicity $m$ has genus at least $m-1$. The paper shows the inequality fails for $m=5$: there are 12 internal semigroups at genus 9 and 11 at genus 10. The authors checked all multiplicities up to genus 26.)",
+   "source_tex": "If $k\\geq m-1$ and $m\\geq 7$, then\n  \\[\\#\\mathscr{I}(\\text{mul}=m,\\text{ gen}=k) \\leq \\#\\mathscr{I}(\\text{mul}=m,\\text{ gen}=k+1). \\]",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2608.19984-09",
+   "label": null,
+   "attribution": null,
+   "statement": "A numerical semigroup is a submonoid $S\\subseteq\\mathbb{N}=\\{0,1,2,\\dots\\}$ (closed under addition, containing $0$) with $\\mathbb{N}\\setminus S$ finite. Its genus is $g(S)=|\\mathbb{N}\\setminus S|$, its Frobenius number is $F(S)=\\max(\\mathbb{Z}\\setminus S)$ (with $F(\\mathbb{N})=-1$), and its multiplicity is $m(S)=\\min(S\\setminus\\{0\\})$. The minimal generators of $S$ are the elements of $S\\setminus\\{0\\}$ that are not a sum of two nonzero elements of $S$. The tree of numerical semigroups has root $\\mathbb{N}$, and the children of $S$ are the semigroups $S\\setminus\\{x\\}$ where $x$ is a minimal generator of $S$ with $x>F(S)$. Each such child has genus $g(S)+1$, and every numerical semigroup appears exactly once in the tree. $S$ is a leaf if it has no minimal generator greater than $F(S)$, i.e. it has no children. Otherwise $S$ is internal. Let $\\mathscr{L}(\\mathrm{mul}=m,\\mathrm{gen}=k)$ be the set of leaf numerical semigroups with multiplicity $m$ and genus $k$.\n\nConjecture: for all integers $m\\ge 6$ and $k\\ge m-1$,\n$$\\#\\mathscr{L}(\\mathrm{mul}=m,\\mathrm{gen}=k)\\le \\#\\mathscr{L}(\\mathrm{mul}=m,\\mathrm{gen}=k+1).$$\nNote that $k=m-1$ is the minimum genus for multiplicity $m$. The analogous statement fails for $m=5$: the counts are 39 at genus 22 and 30 at genus 23. The authors checked the conjecture only up to genus 26.",
+   "source_tex": "If $k\\geq m-1$ and $m\\geq 6$, then\n  \\[\\#\\mathscr{L}(\\text{mul}=m,\\text{ gen}=k) \\leq \\#\\mathscr{L}(\\text{mul}=m,\\text{ gen}=k+1). \\]",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2608.19984-10",
+   "label": null,
+   "attribution": null,
+   "statement": "A numerical semigroup is a submonoid $S\\subseteq\\mathbb{N}$ with finite complement. Write $m(S)=\\min(S\\setminus\\{0\\})$ (multiplicity), $g(S)=|\\mathbb{N}\\setminus S|$ (genus), $F(S)=\\max(\\mathbb{Z}\\setminus S)$ (Frobenius number, $F(\\mathbb{N})=-1$) and $\\mathrm{msg}(S)$ for the minimal generating set. The tree of numerical semigroups has root $\\mathbb{N}$. The children of $S$ are the semigroups $S\\setminus\\{x\\}$ with $x\\in\\mathrm{msg}(S)$ and $x>F(S)$. $S$ is a leaf if it has no children, i.e. no minimal generator exceeds $F(S)$. Otherwise $S$ is internal. Let $\\mathscr{I}(\\mathrm{mul}=m,\\mathrm{gen}=k)$ and $\\mathscr{L}(\\mathrm{mul}=m,\\mathrm{gen}=k)$ be the sets of internal and leaf numerical semigroups $S$ with $m(S)=m$ and $g(S)=k$.\n\nConjecture: for all integers $m\\ge 2$ and $k\\ge m-1$,\n$$\\#\\mathscr{L}(\\mathrm{mul}=m,\\mathrm{gen}=k)\\le \\#\\mathscr{I}(\\mathrm{mul}=m,\\mathrm{gen}=k).$$\n\nNotes. (1) The definition of internal/leaf used here is the standard one for this tree; the excerpt does not restate it. (2) Every semigroup of multiplicity $m$ has genus at least $m-1$, so the hypothesis $k\\ge m-1$ only excludes empty cases. The conjecture is therefore claimed for every pair $(m,k)$.",
+   "source_tex": "If $k\\geq m-1$, then  $\\#\\mathscr{L}(\\text{mul}=m,\\text{ gen}=k)\\leq \\#\\mathscr{I}(\\text{mul}=m,\\text{ gen}=k)$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2608.19984-11",
+   "label": null,
+   "attribution": null,
+   "statement": "A numerical semigroup is a submonoid $S\\subseteq\\mathbb{N}=\\{0,1,2,\\dots\\}$ under addition with $\\mathbb{N}\\setminus S$ finite. Its multiplicity is $m(S)=\\min(S\\setminus\\{0\\})$, its Frobenius number is $F(S)=\\max(\\mathbb{Z}\\setminus S)$, and $\\mathrm{msg}(S)$ is its (unique, finite) minimal generating set. All numerical semigroups form a rooted tree $G(\\mathscr{S})$ with root $\\mathbb{N}$. The parent of $S\\neq\\mathbb{N}$ is $S\\cup\\{F(S)\\}$. The children of $S$ are the sets $S\\setminus\\{x\\}$ with $x\\in\\mathrm{msg}(S)$ and $x>F(S)$. Define $\\mu(S)=\\#\\{x\\in\\mathrm{msg}(S): x>F(S)\\}$, which is the number of children. $S$ is *internal* if $\\mu(S)\\neq 0$ and a *leaf* if $\\mu(S)=0$. This is always measured in the full tree $G(\\mathscr{S})$. Let $\\mathscr{I}(m,F)$ and $\\mathscr{L}(m,F)$ be the sets of internal and leaf numerical semigroups with multiplicity $m$ and Frobenius number $F$.\n\n**Conjecture.** For all integers $m,F$ with $2\\le m\\le F+1$ and $m\\nmid F$,\n$$\\#\\mathscr{L}(m,F)\\le \\#\\mathscr{I}(m,F).$$\n\n(Note: if $m\\mid F$ there are no semigroups with these invariants, so both sides are $0$. The case $m=F+1$ gives only $\\{0,F+1,\\to\\}$, which is internal.)",
+   "source_tex": "Let $m$ and $F$ be two integer numbers such that  $2\\leq m\\leq F+1$ and $m\\not | F$, then  $\\#\\mathscr{L}(\\text{mul}=m,\\text{ Frob}=F)\\leq \\#\\mathscr{I}(\\text{mul}=m,\\text{ Frob}=F)$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Group Theory"
+}

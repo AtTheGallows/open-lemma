@@ -1,0 +1,53 @@
+{
+ "arxiv": "2609.20724",
+ "version": "v1",
+ "title": "Longest cycles intersect linearly in highly connected graphs",
+ "authors": [
+  "Jie Ma",
+  "Bo Ning",
+  "Ziyuan Zhao"
+ ],
+ "date": "2026-09-17",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "A longstanding conjecture attributed to Smith (1984) asserts that for every $k\\ge2$, any two longest cycles in a $k$-connected graph share at least $k$ vertices. In this paper, we prove the first linear lower bound, showing that any two longest cycles in a $k$-connected graph share at least $k/600$ vertices. Departing from previous Turán-type extremal arguments, we develop a novel structural approach that also yields applications to related problems on longest cycles and paths.",
+ "problems": [
+  {
+   "id": "2609.20724-01",
+   "label": "conj:smith",
+   "attribution": "Smith's conjecture",
+   "statement": "Let $k\\ge 2$ be an integer and let $G$ be a finite simple undirected graph that is $k$-connected (i.e. $|V(G)|\\ge k+1$ and $G-S$ is connected for every $S\\subseteq V(G)$ with $|S|<k$). A longest cycle of $G$ is a cycle (a subgraph isomorphic to $C_\\ell$, $\\ell\\ge 3$) of maximum length $\\ell=c(G)$ among all cycles of $G$. Conjecture (Smith, 1984; see Grötschel): for any two longest cycles $C_1, C_2$ of $G$, $|V(C_1)\\cap V(C_2)|\\ge k$. The bound is sharp: in $K_{k,n-k}$ with $n\\ge 3k$, two longest cycles (length $2k$) can intersect exactly in the $k$ vertices of the smaller part. Known: true for $2\\le k\\le 8$; the paper proves $|V(C_1)\\cap V(C_2)|\\ge k/600$ for all $k$.",
+   "source_tex": "\\label{conj:smith}\nFor every integer $k\\geq 2$, any two longest cycles in a $k$-connected graph share at least $k$ vertices.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2609.20724-02",
+   "label": "conj:Hippchen",
+   "attribution": "Hippchen's conjecture",
+   "statement": "Let $G$ be a finite simple graph and $k\\ge 2$ an integer. Suppose $G$ is $k$-connected, i.e. $|V(G)|>k$ and $G-S$ is connected for every $S\\subseteq V(G)$ with $|S|<k$. A longest path of $G$ is a path (no repeated vertices) with the largest number of vertices among all paths in $G$. Conjecture (Hippchen, 2008): for every $k\\ge 2$ and every $k$-connected graph $G$, any two longest paths $P,Q$ of $G$ satisfy $|V(P)\\cap V(Q)|\\ge k$. (This is the path version of Smith's conjecture on longest cycles. Adding a universal vertex shows that Smith's conjecture for $(k+1)$-connected graphs implies Hippchen's conjecture for $k$-connected graphs. The paper proves only the weaker bound $\\lfloor k/600\\rfloor$.)",
+   "source_tex": "\\label{conj:Hippchen}\nFor every $k\\geq 2$, any two longest paths in a $k$-connected graph\nhave at least $k$ common vertices.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2609.20724-03",
+   "label": "conj:local-separation",
+   "attribution": null,
+   "statement": "All graphs are finite and simple. A longest cycle of $G$ is a cycle with the maximum number of vertices, $c(G)$. For cycles $X,Y$ in $G$, a set $S\\subseteq V(G)$ separates $X$ and $Y$ if every $X$–$Y$ path in $G$ (including a trivial path consisting of a common vertex) contains a vertex of $S$. Equivalently, $V(X)\\cap V(Y)\\subseteq S$, and $G-S$ has no path from $V(X)\\setminus S$ to $V(Y)\\setminus S$. This is the standard reading. The source does not define \"separates\" explicitly.\n\nConjecture: there exists an absolute constant $C>0$ such that for every 2-connected graph $G$ and any two longest cycles $X,Y$ of $G$, there is a set $S\\subseteq V(G)$ with $|S|\\le C\\,|V(X)\\cap V(Y)|$ that separates $X$ and $Y$ in $G$.\n\nRemarks:\n- In a 2-connected graph, any two longest cycles share at least 2 vertices, so the right-hand side is positive.\n- The case $X=Y$ is trivial with $S=V(X)$.\n- The conjecture would imply Smith-type linear bounds. It would also imply $c(G)=\\Omega(n^{2/3})$ for connected vertex-transitive graphs on $n$ vertices.",
+   "source_tex": "\\label{conj:local-separation}\nThere exists a constant $C>0$ such that, for every $2$-connected graph $G$ and any two longest cycles $X$ and $Y$ in $G$, there is a set $S\\subseteq V(G)$ with\n$|S|\\leq C\\cdot |V(X)\\cap V(Y)|$ that separates $X$ and $Y$ in $G$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Structural Graph Theory"
+}

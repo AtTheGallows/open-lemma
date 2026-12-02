@@ -1,0 +1,39 @@
+{
+ "arxiv": "2605.00918",
+ "version": "v1",
+ "title": "Visibility cliques, cubic containers, and dense orchard cores",
+ "authors": [
+  "Sohail Sarkar"
+ ],
+ "date": "2026-04-30",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "The Big-Line-Big-Clique Conjecture of Kara, Por and Wood asserts that, for every fixed $k$ and $\\ell$, every sufficiently large finite planar point set contains either $k$ collinear points or $\\ell$ pairwise visible points. We prove a quantitative form in two structured regimes and isolate the precise ambient obstruction to the full conjecture. The main result is a deterministic cubic-container theorem. If $A \\subset \\mathbb{R}^2$ has $n$ points, no $k$ collinear points, and all but $s$ points of $A$ lie on a real cubic, then the cubic-supported part of $A$ has a visible clique cover of size $O_k(s+1)$; in particular $V(A)$ contains a clique of size $Ω_k(n/(s+1))$, unless the cubic is the excluded three-line case containing only $O_k(1)$ points. Combining this with the Green-Tao structure theorem, we obtain that every $n$-point set with no $k$ collinear points and at most $Kn$ ordinary lines contains a visible clique of size $Ω_{k,K}(n)$; more strongly, all but $O_K(1)$ points can be partitioned into $O_{k,K}(1)$ mutually visible sets. We also combine the cubic-container theorem with the Elekes-Szabo theorem on triple lines and cubic curves to prove the Big-Line-Big-Clique conclusion for point sets contained in any fixed irreducible algebraic curve. Finally, we prove a dense-orchard core lemma showing that the absence of a visible $K_\\ell$ forces a positive-density subset in which every point lies on linearly many 3-rich lines, and we give a sharp one-blocker example showing why ambient blockers cannot be ignored.",
+ "problems": [
+  {
+   "id": "2605.00918-01",
+   "label": "conj:BLBC",
+   "attribution": "Big-Line–Big-Clique Conjecture",
+   "statement": "Let $A\\subset\\mathbb{R}^2$ be a finite point set. Two points $p,q\\in A$ are \\emph{visible in $A$} if the open segment $(pq)^\\circ$ contains no other point of $A$. The \\emph{visibility graph} $V(A)$ is the simple graph with vertex set $A$ whose edges are the visible pairs; a set of $\\ell$ \\emph{mutually visible} points is a clique of size $\\ell$ in $V(A)$.\n\n\\textbf{Conjecture (Big-Line–Big-Clique; Kára, Pór, Wood 2005).} For every pair of integers $k,\\ell\\ge 2$ there is an integer $n_0(k,\\ell)$ such that every finite set $A\\subset\\mathbb{R}^2$ with $|A|\\ge n_0(k,\\ell)$ contains either $k$ collinear points or $\\ell$ pairwise visible points.\n\nKnown: trivial for $\\ell\\le 3$; proved for $\\ell=4$ (Kára–Pór–Wood) and $\\ell=5$ (Abel et al. 2011, empty-pentagon method). The analogue for infinite sets is false (Pór–Wood 2010). Open for $\\ell\\ge 6$ (for general $k$).",
+   "source_tex": "\\label{conj:BLBC}\nFor every pair of integers $k,\\ell\\ge 2$ there is $n_0(k,\\ell)$ such that every set $A\\subset\\R^2$ with $|A|\\ge n_0(k,\\ell)$ contains either $k$ collinear points or $\\ell$ mutually visible points.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2605.00918-02",
+   "label": "conj:ambient-container",
+   "attribution": "Ambient cubic-container problem",
+   "statement": "Setup. Let $A\\subset\\mathbb{R}^2$ be a finite point set. Two points $p,q\\in A$ are *visible* (mutually visible) if the open segment $(p,q)$ contains no point of $A$. $V(A)$ is the visibility graph. A set is *mutually visible* if every pair in it is visible. A point $b\\in A$ *blocks* a pair $p,q$ if $b\\in(p,q)$. A *real cubic* is the real zero set $\\Gamma(\\mathbb{R})$ of a nonzero real polynomial of degree at most 3 (possibly reducible, e.g. a conic plus a line or three lines; the paper's exact convention is not restated here).\n\nConjecture (Ambient cubic-container problem). For all integers $k\\ge 2$ (presumably $k\\ge4$) and $\\ell\\ge 2$ there are constants $\\alpha=\\alpha(k,\\ell)>0$ and $\\beta=\\beta(k,\\ell)<1/(\\ell-1)$ such that: if $A\\subset\\mathbb{R}^2$ has $n$ points, no $k$ of them collinear, and no $\\ell$ mutually visible points, then there exist a real cubic $\\Gamma$ and a *visibility patch* $W\\subset\\Gamma(\\mathbb{R})$ with\n$$|A\\cap W|\\ge \\alpha n,$$\nsuch that the number of *ambient blockers*, i.e. points of $A\\setminus\\Gamma$ lying in an open segment $(p,q)$ for some $p,q\\in A\\cap W$, is at most $\\beta\\,|A\\cap W|$.\n\nAmbiguities: the excerpt does not define \"visibility patch\" (presumably a subset/arc of $\\Gamma(\\mathbb{R})$ on which points of $A\\cap\\Gamma$ do not block pairs from $A\\cap W$, so that only off-curve points can block, as used by the paper's blocker-colouring lemma), nor the exact notion of \"real cubic\" (whether the excluded three-line case is allowed), nor whether a threshold $n\\ge n_0$ is intended. Note that, by the paper's remark, the conclusion together with the patch property forces a visible set of size $\\ge m/(\\beta m+1)$ with $m=|A\\cap W|$, which is $\\ge \\ell$ for large $m$; hence for large $n$ the conjecture is equivalent to asserting that no such $A$ exists, i.e. it implies the Big-Line–Big-Clique Conjecture of Kára–Pór–Wood (every sufficiently large point set with no $k$ collinear points has $\\ell$ pairwise visible points).",
+   "source_tex": "\\label{conj:ambient-container}\nFor every $k,\\ell$ there are constants $\\alpha>0$ and $\\beta<1/(\\ell-1)$ such that the following holds. If $A\\subset\\R^2$ has $n$ points, no $k$ collinear points, and no $\\ell$ mutually visible points, then there is a real cubic $\\Gamma$ and a visibility patch $W\\subset\\Gamma(\\R)$ for which\n\\[\n  |A\\cap W|\\ge \\alpha n\n\\]\nand the number of ambient blockers in $A\\setminus\\Gamma$ for pairs from $A\\cap W$ is at most\n\\[\n  \\beta |A\\cap W|.\n\\]",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Polytopes & Discrete Geometry"
+}

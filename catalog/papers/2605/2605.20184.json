@@ -1,0 +1,27 @@
+{
+ "arxiv": "2605.20184",
+ "version": "v3",
+ "title": "Hypercube geodesics with few colour changes",
+ "authors": [
+  "Lawrence Hollom"
+ ],
+ "date": "2026-05-19",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "What is the maximum, over all 2-colourings of the edges of the $n$-dimensional hypercube $Q_n$, of the minimal number of times a path between a vertex $v$ and its antipode $\\bar{v}$ changes colour? A conjecture of Norine, in a form due to Feder and Subi, states that this maximum should be 1. The previous best-known upper bound on the number of colour changes was $(\\tfrac{5}{16} + o(1))n$ due to Kirchweger, Peitl, Subercaseaux, and Szeider. We improve this bound and answer a question of Leader and Long by finding a geodesic path with at most $(\\tfracπ{2} + o(1))\\sqrt{n}$ colour changes. In fact, we show that this is the expected number of colour changes for a uniformly random start vertex. This is optimal (up to the constant) when the start vertex is chosen uniformly at random.",
+ "problems": [
+  {
+   "id": "2605.20184-01",
+   "label": "conj:path",
+   "attribution": null,
+   "statement": "Let $Q_n$ be the $n$-dimensional hypercube: vertex set $\\{0,1\\}^n$, two vertices adjacent iff they differ in exactly one coordinate. For $v\\in\\{0,1\\}^n$ let $\\bar v$ (its antipode) be the vertex differing from $v$ in every coordinate. For a path $P=(u_0,u_1,\\dots,u_m)$ in $Q_n$ and a colouring $c\\colon E(Q_n)\\to\\{\\text{Red},\\text{Blue}\\}$, the number of colour changes of $P$ is $\\#\\{1\\le i\\le m-1 : c(u_{i-1}u_i)\\ne c(u_iu_{i+1})\\}$.\n\nConjecture (Norine; form due to Feder and Subi). For every $n\\ge 1$ and every 2-colouring $c$ of $E(Q_n)$ (arbitrary; not required to be antipodal), there exist a vertex $v$ and a path in $Q_n$ from $v$ to $\\bar v$ with at most one colour change.\n\nRemarks: the path is any (simple) path, not necessarily a geodesic; Leader and Long further conjectured that it can be taken to be a geodesic (length exactly $n$). The original Norine version restricts to antipodal colourings (antipodal edges $e,\\bar e$ receive different colours) and asks for a monochromatic antipodal path.",
+   "source_tex": "\\label{conj:path}\n\tEvery 2-colouring of $E(Q_n)$ contains a path between some pair of antipodal vertices which changes colour at most once.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Graph Colouring"
+}

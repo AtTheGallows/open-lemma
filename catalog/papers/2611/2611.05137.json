@@ -1,0 +1,41 @@
+{
+ "arxiv": "2611.05137",
+ "version": "v1",
+ "title": "A Random Matrix Analysis of Symmetric Tensor Unfolding",
+ "authors": [
+  "Tom Szwagier",
+  "Xiaoyi Mai",
+  "José Henrique de Morais Goulart"
+ ],
+ "date": "2026-11-03",
+ "category": "stat.ML",
+ "area": "Probability & Statistics",
+ "abstract": "We study a fundamental problem in machine learning: partial recovery of a planted signal $\\boldsymbol{v} \\in \\mathbb{S}^{n-1}$ from a spiked tensor $\\boldsymbol{\\mathsf{X}} = λ\\, \\boldsymbol{v}^{\\otimes p} + \\boldsymbol{\\mathsf{Z}}$, where $\\boldsymbol{\\mathsf{Z}}$ has symmetric Gaussian entries of variance $\\asymp n^{-1}$. While previous works replace $\\boldsymbol{\\mathsf{Z}}$ by an i.i.d. standard Gaussian tensor to circumvent technical difficulties caused by dependencies, this paper directly analyzes the symmetric model via random matrix theory. We show that the square unfolding algorithm is subject to a sharp phase transition for partial recovery at $λ\\asymp n^{(p-2) / 4}$, validating an open conjecture from Montanari and Richard (2014). We get precise expressions for the limiting spectral distribution, deterministic equivalent, phase transition threshold and overlap. The main message is that unfolded symmetric tensors spectrally behave like standard Wigner matrices, up to simple transformations accounting for high-order symmetries. We consider extensions to multiple orthogonal spikes, recursive unfolding and non-square unfolding via disproportionate random matrix theory, leading to an interesting conjectured statistical-computational tradeoff regarding the choice of unfolding: square versus long.",
+ "problems": [
+  {
+   "id": "2611.05137-01",
+   "label": "conj:recursive",
+   "attribution": "Recursive Unfolding",
+   "statement": "Setting. Fix an integer order $p\\ge 3$ and an unfolding order $q$ with $1\\le q\\le p-1$. The surrounding text and Theorem \"transition\" concern the square unfolding, so presumably $p$ is even and $q=p/2$. **Ambiguity:** the excerpt does not fix $q$ explicitly. Let $n\\to\\infty$. Let $\\mathbf v\\in\\mathbb S^{n-1}$ be deterministic (or independent of the noise) and let $\\lambda=\\lambda_n\\ge 0$.\n\nNoise. $\\mathsf Z\\sim \\mathrm{GOTE}_{p,n}$ is the Gaussian orthogonally invariant symmetric tensor ensemble on $\\mathrm{Sym}^p(\\mathbb R^n)$. It has symmetric centered Gaussian entries of variance $\\asymp n^{-1}$. A typical construction is $\\mathsf Z=\\frac{1}{\\sqrt{n}\\,p!}\\sum_{\\pi\\in S_p}\\pi\\cdot\\mathsf G$ with $\\mathsf G$ i.i.d. $N(0,1)$, up to the paper's exact normalization. **The exact normalization is not given in the excerpt.** It is the one that makes the threshold below equal to $\\tau=1$.\n\nObservation and estimator. Observe $\\mathsf X=\\lambda\\,\\mathbf v^{\\otimes p}+\\mathsf Z$. Let $\\mathbf X=\\mathrm{Mat}_q(\\mathsf X)\\in\\mathrm{Sym}(n^q)$ be the $n^q\\times n^{p-q}$ matricization obtained by grouping the first $q$ modes as rows and the remaining modes as columns. For $q=p/2$ this matrix is square and symmetric. Let $\\hat{\\mathbf u}\\in\\mathrm{Sym}^q(\\mathbb R^n)\\subset\\mathbb R^{n^q}$ be a unit leading eigenvector of $\\mathbf X$ (largest eigenvalue). Reshape $\\hat{\\mathbf u}$ into the matrix $\\mathrm{Mat}_1(\\hat{\\mathbf u})\\in\\mathbb R^{n\\times n^{q-1}}$ and let $\\hat{\\mathbf v}\\in\\mathbb S^{n-1}$ be a leading left singular vector of it.\n\nClaim. Set $\\alpha_{p,q}=\\sqrt{q!/(p-1)!}$ and $\\tau=\\lambda/(\\alpha_{p,q}\\,n^{(p-2)/4})$, with $\\tau$ held fixed as $n\\to\\infty$. Then almost surely\n$$|\\hat{\\mathbf v}^\\top\\mathbf v|^2\\to\\begin{cases}0,&\\tau\\le 1,\\\\ 1,&\\tau>1.\\end{cases}$$\n\nKnown input from the paper (Theorem \"transition\"): $|\\hat{\\mathbf u}^\\top \\mathbf v^{\\otimes q}|^2\\to 1-\\tau^{-2}$ for $\\tau>1$, and $\\to 0$ for $\\tau\\le 1$. In the supercritical case the open step is to show $\\|\\mathrm{Mat}_1(\\mathbf g)\\|_{op}=o(1)$ a.s. Here $\\mathbf g$ is the normalized component of $\\hat{\\mathbf u}$ orthogonal to $\\mathbf v^{\\otimes q}$.",
+   "source_tex": "\\label{conj:recursive}\nLet $\\tX=\\lambda\\,\\vv^{\\otimes p}+\\tZ$, with $\\vv\\in\\mbS^{n-1}$ and $\\tZ\\sim\\GOTE_{p, n}$. Let $\\mX = \\Mat_q(\\tX)\\in\\Sym(n^q)$ and denote by $\\hat\\vu\\in\\Sym^q(\\mathbb R^n)$ a leading eigenvector of $\\mX$. Let $\\hat\\vv\\in\\mbS^{n-1}$ be a leading left singular vector of the first-mode matricization $\\Mat_1(\\hat\\vu)\\in\\mathbb R^{n\\times n^{q-1}}$. Writing $\\tau\\coloneqq {\\lambda} / {(\\alpha_{p, q} n^{(p-2)/4})}$ with $\\alpha_{p, q}\\coloneqq\\sqrt{{q!} / {(p-1)!}}$, one has\n\\begin{equation}\\label{eq:recursive}\n|\\hat\\vv^\\top\\vv|^2 \\aslim\n\\begin{cases}\n0 & \\text{if } \\tau\\leq 1\\\\\n1 & \\text{if } \\tau>1,\n\\end{cases}\n\\end{equation}",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2611.05137-02",
+   "label": "conj:transition",
+   "attribution": "Phase Transition",
+   "statement": "Fix integers $p\\ge 3$ and $1\\le k<p/2$. For each $n$, let $\\mathsf X=\\lambda\\,v^{\\otimes p}+\\mathsf Z$ with $\\lambda=\\lambda_n>0$, $v\\in\\mathbb S^{n-1}$, and $\\mathsf Z\\sim\\mathrm{GOTE}_{p,n}$, the Gaussian orthogonal tensor ensemble: a symmetric order-$p$ tensor with Gaussian entries of variance $\\asymp n^{-1}$ (exact normalization fixed in the paper, not reproduced in the excerpt). Let $n_j$ be the dimension of the space of symmetric $j$-tensors (presumably $n_j=\\binom{n+j-1}{j}$). Let $\\Phi_k:\\mathrm{Sym}^p(\\mathbb R^n)\\to\\mathbb R^{n_k\\times n_{p-k}}$ be the paper's symmetric unfolding, which indexes rows by multisets $\\mathbf i\\in\\mathcal I_k$ and columns by multisets $\\mathbf k\\in\\mathcal I_{p-k}$, presumably with multiplicity weights that make it an isometry. Let $v^{\\odot j}\\in\\mathbb S^{n_j-1}$ be the corresponding (unit-norm) symmetric $j$-th power of $v$. Set $\\mathbf X=\\Phi_k(\\mathsf X)$ and let $(\\hat v_\\ell,\\hat v_r)$ be its leading left/right singular vectors. Define $\\gamma_{\\ell,p,k}=(k!(p-k)!/(p-1)!^2)^{1/4}$, $\\tau_\\ell=\\lambda/(\\gamma_{\\ell,p,k}n^{(p-2)/4})$, $\\gamma_{r,p,k}=(k!/(p-1)!)^{1/2}$ and $\\tau_r=\\lambda/(\\gamma_{r,p,k}n^{(p-k-1)/2})$. Conjecture: as $n\\to\\infty$ with $\\tau_\\ell$ (respectively $\\tau_r$) held fixed, almost surely $|\\hat v_\\ell^\\top v^{\\odot k}|^2\\to(1-\\tau_\\ell^{-4})^+$ and $|\\hat v_r^\\top v^{\\odot (p-k)}|^2\\to\\tau_r^2/(1+\\tau_r^2)$. Ambiguities: the excerpt does not define $\\mathrm{GOTE}_{p,n}$ exactly, the weights of $\\Phi_k$, $n_k$, or $v^{\\odot k}$. The two scalings of $\\lambda$ are different, so each limit is meant in its own regime. The paper says the conjecture is conditional on a negligibility lemma (an analogue of its Lemma \"permut\") for the contractions induced by the symmetry.",
+   "source_tex": "\\label{conj:transition}\nLet $\\tX = \\lambda \\, {\\vv}^{\\otimes p} + \\tZ$, with $\\lambda > 0$, $\\vv \\in\\mbS^{n-1}$ and $\\tZ \\sim \\GOTE_{p, n}$. Let $k < p/2$, $\\mX \\coloneqq \\Phi_k(\\tX) \\in \\mbR^{n_k \\times n_{p-k}}$, and let $(\\hat\\vv_{\\mathrm{\\ell}}, \\hat\\vv_{\\mathrm{r}}) \\in \\mbS^{n_k-1}\\times\\mbS^{n_{p-k}-1}$ denote its leading left and right singular vectors. Writing $\\tau_{\\mathrm{\\ell}} \\coloneqq {\\lambda} / {(\\gamma_{\\mathrm{\\ell}, p, k} \\, n^{(p-2)/4})}$, with $\\gamma_{\\mathrm{\\ell}, p, k} \\coloneqq ({k!(p-k)!} / {(p-1)!^2})^{1/4}$ and $\\tau_{\\mathrm{r}} \\coloneqq {\\lambda} / {(\\gamma_{\\mathrm{r}, p, k} \\, n^{(p-k-1)/2})}$, with $\\gamma_{\\mathrm{r}, p, k} \\coloneqq (k! / (p-1)!)^{1/2}$, one has\n\\begin{equation}\\label{eq:phase_transition_conj}\n    \\big|{\\hat\\vv_{\\mathrm{\\ell}}}^{\\T}\\vv^{\\odot k}\\big|^2 \\aslim \\big(1-\\tau_{\\mathrm{\\ell}}^{-4}\\big)^+ \\qquad \\text{and} \\qquad\n    \\big|{\\hat\\vv_{\\mathrm{r}}}^{\\T}\\vv^{\\odot p-k}\\big|^2 \\aslim \\frac{\\tau_{\\mathrm{r}}^2}{1 + \\tau_{\\mathrm{r}}^2}.\n\\end{equation}",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Statistical Learning"
+}

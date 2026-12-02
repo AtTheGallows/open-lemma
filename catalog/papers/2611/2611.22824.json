@@ -1,0 +1,29 @@
+{
+ "arxiv": "2611.22824",
+ "version": "v1",
+ "title": "An extremal question of Erdős et al. on cycles",
+ "authors": [
+  "Zhiyong Gan",
+  "Zhiliang Tan",
+  "Yi Huang"
+ ],
+ "date": "2026-11-17",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "This paper addresses an extremal problem on long cycles proposed by Erdős, Faudree, Schelp and Simonovits in 1989. Let \\(2\\le k\\le d<n\\) be positive integers. For an n-vertex simple graph G, let \\(θ_+^G\\) count vertices of degree at least d, and \\(C_{\\ge k+1}\\) denote a cycle of length at least \\(k+1\\). The original conjecture claimed that G contains a \\(C_{\\ge k+1}\\) whenever \\(θ_+^G \\ge \\lfloor k/2 \\rfloor \\lfloor (n-1)/d \\rfloor+2\\). Li, Ma and Ning disproved it with infinite counterexamples and gave linear lower bounds. Gan, Yi and Jiang later obtained piecewise sufficient conditions depending on the parity of k, whose bounds are sharp only when \\(k=d\\) and loose for \\(k\\ne d\\). We derive a new sufficient condition for \\(C_{\\ge k+1}\\). For odd \\(k=d\\), we use Woodall's sharp bound \\(θ_+^G \\ge k(n-2)/(2(k-1))+1\\). For all other admissible parameters, our threshold is unified and independent of the parity of k: \\(θ_+^G \\ge \\lfloor k/2 \\rfloor (n-1)/d + (n-d-1)\\lfloor k/2 \\rfloor/(d(d-\\lfloor k/2 \\rfloor))+1\\). We construct \\(C_{\\ge k+1}\\)-free graphs to prove tightness for all admissible k. This resolves this long-standing Erdős-type extremal problem concerning high-degree vertices and long cycles.",
+ "problems": [
+  {
+   "id": "2611.22824-02",
+   "label": "conjectureOfMyErdosQuestion",
+   "attribution": null,
+   "statement": "All graphs are finite and simple. For a graph $G$ on $n$ vertices and an integer $d$, let $\\theta_+^G$ be the number of vertices of $G$ with degree at least $d$. Let $n,d,k$ be positive integers with $k\\le d<n$, and put $m=\\lfloor (k-3)/4\\rfloor$. Conjecture: if $G$ is a connected $n$-vertex graph with\n$$\\theta_+^G\\ \\ge\\ m\\cdot\\frac{n-1}{d}+\\Big(1-\\frac{m}{d}\\Big)\\frac{(n-1)\\,m}{m+d(d-1)}+2,$$\nthen $G$ contains a path $P_{k+1}$.\nAmbiguity: the source does not define $P_{k+1}$. It is probably the path with $k+1$ vertices (that is, $k$ edges), as in Erdős–Faudree–Schelp–Simonovits. The other reading is $k+1$ edges. The statement should be checked against both. For $k\\le 6$ we have $m\\le 0$ and the threshold is $\\le 2$, so the interesting range is $k\\ge 7$. For $k=3$, $m=0$ and the threshold is exactly 2. For $k<3$, $m$ is negative, which looks unintended.",
+   "source_tex": "\\label{conjectureOfMyErdosQuestion}\n    Let $n, d, k$ be positive integers with $k \\leq d < n$ and $G$ be a connected $n$-vertex graph. If\n    $$\n        \\theta_+^G\\geq \\left\\lfloor\\frac{k-3}{4}\\right\\rfloor\\cdot \\frac{n-1}{d}\n        +\\left(1-\\frac1d\\left\\lfloor\\frac{k-3}{4}\\right\\rfloor\\right)\n        \\frac{(n-1)\\lfloor (k-3)/4\\rfloor}\n        {\\lfloor (k-3)/4\\rfloor+d(d-1)} +2,\n    $$\n    then $G$ contains a path $P_{k + 1}$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Extremal Graph Theory"
+}

@@ -1,0 +1,27 @@
+{
+ "arxiv": "2611.15635",
+ "version": "v1",
+ "title": "An Empirical Square-Root Law for the Degree Discrepancy of Binary m-Sequences",
+ "authors": [
+  "Joonas Pääkkönen"
+ ],
+ "date": "2026-11-11",
+ "category": "cs.IT",
+ "area": "Computer Science",
+ "abstract": "Let $k\\ge 2$, $N=2^k$, $M=N-1$ and let $Δ(r)$ be the range, over all starting offsets, of the total-variation degree discrepancy of a length-$r$ window of a primitive binary linear feedback shift register (LFSR) of period $M$. Degree-discrepancy profiles for every $k\\le 28$ support the scaling $\\max_r Δ(r)=Θ(\\sqrt{N})=Θ(2^{k/2})$. The tabulated peaks are maxima on a discrete grid, hence lower bounds on the exhaustive maximum. The normalized peaks $d_k=\\max_{r\\in R_k}Δ(r)/2^{k/2}$ oscillate between values near 1/2 and values that approach, but do not exceed, 1. The data suggest $\\liminf d_k=1/2$ and $\\limsup d_k\\le 1$. We conjecture the same square-root law for the exhaustive maximum, with those normalized envelopes. A Brownian-bridge heuristic accounts for the square-root scale. The same profiles do not place the recorded maximizer at mid-path: after folding by the complement identity $Δ(M-r)=Δ(r)$, the median of $\\min(ρ^*_k,1-ρ^*_k)$ is 0.35, and several $k$ (notably 16 and 28) peak on a short window. Mid-horizon $Δ$ remains a large fraction of the peak, so the square-root scale can still come from a Brownian-bridge envelope. The same range has two readings of the starting offset: a pairing fragment in serial-knockout scheduling, and a change to the plaintext on an LFSR orbit. The location of the maximizer is not part of the conjecture. Open questions that separate the conjecture from a theorem are listed.",
+ "problems": [
+  {
+   "id": "2611.15635-01",
+   "label": "conj:sqrt",
+   "attribution": "Square-root law",
+   "statement": "Setting (INCOMPLETE in the provided text): for k >= 2, N = 2^k, M = N-1, consider a primitive binary LFSR of period M (an m-sequence; equivalently the multiplicative orbit of F_{2^k}^*). For a window length r (1 <= r <= M) and a starting offset t, the paper defines a \"total-variation degree discrepancy\" of the length-r window starting at t, based on the degree (as a polynomial over F_2 of degree < k) of the successive states / output differences; Delta(r) is the range (max minus min) of this quantity over all starting offsets t in Z_M. The exact definition of the discrepancy (which histogram of degrees, which normalization, which total-variation distance, which reference distribution) and the choice of primitive polynomial (all of them? a fixed one? worst case?) are NOT given in the supplied excerpt and must be taken from the paper. The complement identity Delta(M-r)=Delta(r) is stated.\nConjecture (as stated): there exist absolute constants 0<c_1<=c_2<infinity such that for every k>=2, c_1*2^{k/2} <= max_{1<=r<=2^k-1} Delta(r) <= c_2*2^{k/2}. Moreover, liminf_{k->inf} max_r Delta(r)/2^{k/2} = 1/2 and limsup_{k->inf} max_r Delta(r)/2^{k/2} <= 1. Ambiguity: it is unclear whether the conjecture is for every primitive polynomial, or for a particular one per k, or for a specific table; the paper's data is computed only on a grid R_k of r, giving lower bounds for the exhaustive maximum.",
+   "source_tex": "\\label{conj:sqrt}\nThere exist absolute constants $0<c_1\\le c_2<\\infty$ such that\n\\[\nc_1\\cdot 2^{k/2}\n\\le\n\\max_{1\\le r\\le 2^k-1}\\Delta(r)\n\\le\nc_2\\cdot 2^{k/2}\n\\]\nfor every $k\\ge 2$. Moreover,\n\\[\n\\liminf_{k\\to\\infty}\n\\frac{\\max_{1\\le r\\le 2^k-1}\\Delta(r)}{2^{k/2}}\n=\\frac12\n\\qquad\\text{and}\\qquad\n\\limsup_{k\\to\\infty}\n\\frac{\\max_{1\\le r\\le 2^k-1}\\Delta(r)}{2^{k/2}}\n\\le 1.\n\\]",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Information & Coding Theory"
+}

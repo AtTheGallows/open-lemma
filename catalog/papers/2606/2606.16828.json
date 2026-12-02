@@ -1,0 +1,125 @@
+{
+ "arxiv": "2606.16828",
+ "version": "v1",
+ "title": "CRIM: A Natural Game on Integer Partitions",
+ "authors": [
+  "Ina Bašić",
+  "Eric Gottlieb",
+  "Matjaž Krnc"
+ ],
+ "date": "2026-06-15",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "We analyze Column-Row Impartial Merge (CRIM), an impartial combinatorial game played on integer partitions. A move in CRIM consists of removing an arbitrary row or column from the corresponding Young diagram, with the remaining parts reattaching to form a single partition. We define rectairs -- a common generalization of rectangles and staircases -- and characterize their $\\mathcal{P}/\\mathcal{N}$-status. We define the meld operation on partitions and show that the meld of losing rectairs is losing. We introduce Odds-Are-Even (OAE) and Evens-Are-Odd (EAO) partitions, proving that all OAE partitions are $\\mathcal{P}$-positions and characterizing the losing positions within EAO partitions. We determine the $\\mathcal{P}/\\mathcal{N}$-status for staircases and for $2$- and $3$-part partitions. We evaluate CRIM and its restrictions to certain partition families within the Conway-Gurvich-Ho classification scheme, establishing that CRIM is neither returnable nor domestic. We conjecture that every losing partition has even rank.",
+ "problems": [
+  {
+   "id": "2606.16828-01",
+   "label": "conj:main",
+   "attribution": null,
+   "statement": "Let $\\lambda=(\\lambda_1\\ge\\lambda_2\\ge\\dots\\ge\\lambda_\\ell>0)$ be an integer partition, identified with its Young diagram. The impartial game CRIM (Column-Row Impartial Merge) has these moves from $\\lambda$: (a) remove a row, i.e. delete any one part $\\lambda_i$; or (b) remove a column $j$ with $1\\le j\\le\\lambda_1$, i.e. replace every part $\\lambda_i\\ge j$ by $\\lambda_i-1$ (and drop parts that become $0$). The cells that remain reattach to form a partition. The empty partition has no moves. Play is normal (the player who cannot move loses). A $\\mathcal P$-position is one where the previous player wins. The rank of $\\lambda$ is $\\lambda_1-\\ell(\\lambda)$ (largest part minus number of parts, i.e. Dyson's rank; the empty partition has rank $0$). Conjecture: every $\\mathcal P$-position $\\lambda$ has even rank, i.e. $\\lambda_1\\equiv\\ell(\\lambda)\\pmod 2$. (The excerpt does not define \"rank\" explicitly. Dyson's rank is the standard meaning and fits the paper's data: rectangles $c^r$ with $r,c>2$ are $\\mathcal P$ exactly when $r\\equiv c \\pmod 2$, and staircases have rank $0$ but odd staircases are $\\mathcal N$, matching \"the converse fails on odd staircases\".) The paper reports checking all partitions of $n\\le 50$.",
+   "source_tex": "\\label{conj:main}\nEvery $\\p$-position is of even rank.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2606.16828-02",
+   "label": null,
+   "attribution": null,
+   "statement": "**Game (CRIM, normal play).** Positions are integer partitions $\\lambda=(\\lambda_1\\ge\\lambda_2\\ge\\dots\\ge\\lambda_\\ell>0)$, identified with their Young diagrams. A move deletes one whole row or one whole column of the Young diagram. The cells that remain are pushed together into a single partition: after deleting row $i$, the result is $(\\lambda_1,\\dots,\\widehat{\\lambda_i},\\dots,\\lambda_\\ell)$; after deleting column $j$, the result is the partition whose parts are $\\lambda_i-[\\lambda_i\\ge j]$ with zeros dropped. The empty partition has no moves. $\\mathcal G(\\lambda)$ is the Sprague–Grundy value: $\\mathcal G(\\lambda)=\\operatorname{mex}\\{\\mathcal G(\\mu):\\mu\\text{ an option of }\\lambda\\}$.\n\n**Rectairs (definition reconstructed; not in the excerpt).** For $0\\le k<r$, $R^k_{r,r}$ is assumed to be the $r\\times r$ square with a staircase of side $k$ removed from its bottom-right corner. Equivalently, $R^k_{r,r}=(\\underbrace{r,\\dots,r}_{r-k},\\,r-1,\\,r-2,\\dots,r-k)$. So $R^0_{r,r}$ is the square $r^r$, and $R^{r-1}_{r,r}=(r,r-1,\\dots,1)=S_r$ is the staircase. This reading agrees with the paper's statements that $S_n\\in\\mathcal P$ iff $n$ is even, and with its companion conjecture on $\\mathcal G(S_n)$. The exact definition should still be checked against the paper.\n\n**Conjecture.** For integers $0\\le k<r$:\n$$\\mathcal G(R^k_{r,r})=\\begin{cases}0 & r\\text{ even or }k<r-1,\\\\ 1 & r\\in\\{3,5\\},\\ k=r-1,\\\\ 2 & \\text{otherwise (i.e. } r\\text{ odd},\\ k=r-1,\\ r\\notin\\{3,5\\}).\\end{cases}$$\n\n**Observed issue.** For $r=1,k=0$ the position is $(1)$. Its only option is the empty partition, so $\\mathcal G=1$. The formula gives $2$, and this also contradicts the paper's companion conjecture $\\mathcal G(S_1)=1$. Presumably the intended range is $r\\ge 2$, or $r=1$ should be grouped with $\\{3,5\\}$. The statement as written is therefore false at $r=1$, and the non-trivial content is the case $r\\ge 2$.",
+   "source_tex": "Let $r$ and $k$ be integers with $0 \\leq k < r$. Then\n    \\[\n    \\sg(R_{r, r}^k)=\n    \\begin{cases}\n        0& r \\text{ is even or }k<r-1,\\\\\n        1& r\\in \\{3,5\\}, \\, r \\text{ is odd, and } k = r-1,\\\\\n        2& \\text{otherwise.}\n    \\end{cases}\n    \\]",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2606.16828-03",
+   "label": null,
+   "attribution": null,
+   "statement": "CRIM (Column-Row Impartial Merge) is an impartial game under normal play (the player who cannot move loses). Positions are integer partitions $\\lambda=(\\lambda_1\\ge\\lambda_2\\ge\\dots\\ge\\lambda_\\ell>0)$, viewed as Young diagrams. A move removes one entire row $i$ (deletes the part $\\lambda_i$) or one entire column $j$ (replaces every part $\\lambda_i\\ge j$ by $\\lambda_i-1$ and drops zero parts); the remaining cells form a partition again. The empty partition is terminal. $\\mathcal G(\\lambda)$ denotes the Sprague–Grundy value (mex recursion over options).\n\nRectairs $R^k_{r,s}$ are a two-parameter family of partitions (with an extra parameter $k$) defined in the paper as a common generalization of rectangles and staircases; the excerpt given here does NOT contain their definition (for example, which $k$ gives a rectangle or a staircase, and the admissible range of $k$, presumably $0\\le k<r$ as in the companion conjecture on $R^k_{r,r}$). The precise definition must be taken from the paper.\n\nConjecture. For $r\\ge 7$ (and every admissible $k$):\n$$\\mathcal G(R^k_{r,r-1})=\\begin{cases}3 & k=r-2 \\text{ and } r \\text{ odd},\\\\ 1 & \\text{otherwise}.\\end{cases}$$\nIn addition, $\\mathcal G(R^1_{3,2})=\\mathcal G(R^3_{5,4})=3$, $\\mathcal G(R^2_{4,3})=2$, $\\mathcal G(R^4_{6,5})=5$, and all other rectairs $R^k_{r,r-1}$ (with $r\\le 6$) have Sprague–Grundy value $1$. (Ambiguity: \"All other rectairs\" most likely means all other rectairs of the form $R^k_{r,r-1}$, not all rectairs in general, since the companion conjecture gives value $0$ or $2$ to some $R^k_{r,r}$.)",
+   "source_tex": "For $r \\geq 7$ we have \\[\\sg(R_{r,r-1}^k)=\n    \\begin{cases}\n    3& k=r-2 \\text{ and } r \\text{ odd},\\\\\n    1& \\text{otherwise.}\n    \\end{cases}\\]\nAlso, $\\sg(R^1_{3, 2}) = \\sg(R^3_{5, 4}) = 3$ and $\\sg(R^2_{4, 3}) = 2$ and $\\sg(R^4_{6, 5} )= 5$. All other rectairs have Sprague-Grundy value $1$.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2606.16828-04",
+   "label": null,
+   "attribution": null,
+   "statement": "**Game CRIM (Column-Row Impartial Merge).** A position is an integer partition $\\lambda=(\\lambda_1\\ge\\lambda_2\\ge\\dots\\ge\\lambda_\\ell>0)$, identified with its Young diagram; the empty partition is allowed. A move picks either\n(a) a row $i$ and deletes the part $\\lambda_i$, or\n(b) a column $j\\le\\lambda_1$ and deletes it, so every part $\\lambda_i\\ge j$ becomes $\\lambda_i-1$ and zero parts are discarded.\nThe remaining cells re-form a single partition. The game is impartial under normal play: a player with no move (the empty partition) loses. $\\mathcal G(\\lambda)$ is the Sprague–Grundy value, with $\\mathcal G(\\emptyset)=0$ and $\\mathcal G(\\lambda)=\\mathrm{mex}\\{\\mathcal G(\\mu):\\mu \\text{ a move from }\\lambda\\}$.\n\n**Staircase.** $S_n=(n,n-1,\\dots,2,1)$ for $n\\ge1$.\n\n**Conjecture.** For all $n\\ge1$:\n$$\\mathcal G(S_n)=\\begin{cases}0 & n \\text{ even},\\\\ 1 & n\\in\\{1,3,5\\},\\\\ 2 & n \\text{ odd},\\ n\\ge7.\\end{cases}$$\n\nThe paper already proves the $\\mathcal P/\\mathcal N$ part: $S_n\\in\\mathcal P$ if and only if $n$ is even. So the new content is the exact nonzero value for odd $n$.\n\n**Caveats.** The quoted text does not define $S_n$ explicitly. The reading $(n,\\dots,1)$ is taken from the abstract (\"staircases\") and is consistent with $\\mathcal G(S_1)=1$. The source also has a typo: it writes \"$\\mathcal S_n=2$\" where it means $SG(S_n)=2$.",
+   "source_tex": "$SG(\\s_n) = 0$ if $n$ is even. Also, $SG(\\s_n) = 1$ if $n = 1, 3, 5$ and $\\mathcal \\s_n = 2$ if $n$ is odd and 7 or larger.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2606.16828-05",
+   "label": null,
+   "attribution": null,
+   "statement": "Game CRIM (Column-Row Impartial Merge). Positions are integer partitions $\\lambda=[\\lambda_1\\ge\\lambda_2\\ge\\dots\\ge\\lambda_\\ell>0]$, identified with Young diagrams. A move deletes one entire row or one entire column of the Young diagram, and the remaining cells are reassembled into a partition. Deleting row $i$ removes the part $\\lambda_i$. Deleting column $j$ replaces each part $\\lambda_t\\ge j$ by $\\lambda_t-1$ and drops zero parts; equivalently, it deletes a part of the conjugate partition $\\lambda'$. The empty partition has no moves. Normal play: the player who cannot move loses. $\\mathcal G(\\lambda)$ denotes the Sprague–Grundy value, defined recursively as the mex of the values of the options.\n\nThe paper defines a family $\\mathrm{PS}_n$ of partitions. It is a special family of \"rectairs\", a common generalisation of rectangles and staircases $S_n=[n,n-1,\\dots,1]$ written $R^k_{r,s}$. The paper proves $\\mathrm{PS}_n\\in\\mathcal N$ for all $n$. **Ambiguity:** the excerpt gives neither the exact definition of $\\mathrm{PS}_n$ nor that of $R^k_{r,s}$. The name suggests a \"pseudo-staircase\" or \"padded staircase\", for example $[n,n,n-1,\\dots,1]$, but this is not confirmed. The definition must be taken from the source paper (Bašić–Gottlieb–Krnc, \"CRIM: A Natural Game on Integer Partitions\", 2026).\n\nConjecture: $\\mathcal G(\\mathrm{PS}_n)=2$ for $n\\in\\{1,3\\}$; $\\mathcal G(\\mathrm{PS}_5)=5$; $\\mathcal G(\\mathrm{PS}_n)=1$ for even $n\\ge 6$; and $\\mathcal G(\\mathrm{PS}_n)=3$ in all other cases, i.e. for $n\\in\\{2,4\\}$ and for odd $n\\ge7$.",
+   "source_tex": "$SG(\\mathcal{\\ps}_n) = 2$ if $n = 1, 3$ and $SG(\\mathcal{\\ps}_n) = 1$ if $n \\geq 6$ is even and $SG(\\mathcal{\\ps}_5) = 5$ and $SG(\\mathcal{\\ps}_n) = 3$ otherwise.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2606.16828-06",
+   "label": "conj:hookswap",
+   "attribution": null,
+   "statement": "**Game (CRIM).** A position is an integer partition $\\lambda=[\\lambda_1\\ge\\lambda_2\\ge\\dots\\ge\\lambda_r>0]$, identified with its Young diagram. A move removes one row or one column; the remaining cells close up into a single partition. Removing row $i$ deletes the part $\\lambda_i$. Removing column $j$ (with $1\\le j\\le\\lambda_1$) replaces every part $\\lambda_i\\ge j$ by $\\lambda_i-1$ and drops any zeros. The only terminal position is the empty partition $\\emptyset$.\n\n**Values.** The normal-play Sprague–Grundy value is defined by $\\mathcal G^+(\\emptyset)=0$ and $\\mathcal G^+(\\lambda)=\\mathrm{mex}\\{\\mathcal G^+(\\mu):\\lambda\\to\\mu\\}$. The misère (Conway) Grundy value is defined by $\\mathcal G^-(\\emptyset)=1$ and $\\mathcal G^-(\\lambda)=\\mathrm{mex}\\{\\mathcal G^-(\\mu):\\lambda\\to\\mu\\}$ for $\\lambda\\neq\\emptyset$. The Conway pair of $\\lambda$ is $(\\mathcal G^+(\\lambda),\\mathcal G^-(\\lambda))$, as in the Conway–Gurvich–Ho classification.\n\n**Hooks.** A hook is a partition $[a,1^{b-1}]$ with $a,b\\ge1$. Its Young diagram has $a$ columns and $b$ rows. It is an even-by-even hook when $a$ and $b$ are both even.\n\n**Conjecture.** A partition $\\lambda$ has Conway pair $(0,1)$ if and only if $\\lambda$ is an even-by-even hook.\n\n**Note on interpretation.** The paper does not spell out \"even-by-even\". Here it is read as the dimensions $a\\times b$ of the bounding box, not the arm and leg lengths. Hand computation supports this reading: $[2,1]$ ($2\\times2$) has pair $(0,1)$. The paper's Lemma (lem:hook) gives the SG values of hooks, so the \"if\" direction is presumably settled there or easy. The open content is the \"only if\" direction.",
+   "source_tex": "\\label{conj:hookswap}\n    A partition $\\lambda$ has Conway pair $(0, 1)$ if and only if $\\lambda$ is an even-by-even hook.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2606.16828-07",
+   "label": null,
+   "attribution": null,
+   "statement": "**Game (CRIM).** Positions are integer partitions $\\lambda=[\\lambda_1\\ge\\lambda_2\\ge\\dots\\ge\\lambda_r>0]$, identified with their Young diagrams. A move does one of two things. It can delete one row: remove one part $\\lambda_i$. Or it can delete one column $j$ (with $1\\le j\\le\\lambda_1$): every part $\\lambda_i\\ge j$ is replaced by $\\lambda_i-1$, and parts that become $0$ are dropped. The remaining cells then reattach to form a single partition. Play is normal: the player who cannot move (empty partition) loses. A position is in $\\mathcal P$ (losing) if the player to move loses under optimal play, and in $\\mathcal N$ otherwise.\n\n**Conjecture (Bašić–Gottlieb–Krnc).** If $\\lambda$ and $\\mu$ are thick hooks with $\\lambda,\\mu\\in\\mathcal P$, then their meld is in $\\mathcal P$. (Presumably this extends by iteration to any finite family of losing thick hooks.)\n\n**Ambiguity / missing definitions.** The excerpt does not define the two key notions:\n1. **Thick hook.** This is presumably a partition of the form $[a^b, c^d]$ with $a>c$, i.e. the diagram of a hook with arms and legs of some thickness. The exact convention (which parameters, whether rectangles count, how parity enters) has to be taken from the body of the paper.\n2. **Meld of two partitions.** This is defined in the paper's section on rectairs. Theorems thm:rectairs and thm:ltrl show that the meld of losing rectairs and of certain other losing positions is losing.\n\nWithout these two definitions the statement cannot be pinned down exactly.",
+   "source_tex": "A meld of losing thick hooks is losing.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2606.16828-08",
+   "label": "conj:bloby",
+   "attribution": null,
+   "statement": "**Game CRIM.** Positions are integer partitions $\\lambda=[\\lambda_1\\ge\\lambda_2\\ge\\dots\\ge\\lambda_r>0]$, including the empty partition. A move either (a) deletes one part $\\lambda_i$ (removes a row of the Young diagram), or (b) chooses a column $j$ with $1\\le j\\le\\lambda_1$ and replaces each part $\\lambda_i\\ge j$ by $\\lambda_i-1$, then drops any zero parts (removes a column). The result is again a partition. Normal play: a player with no move (the empty partition) loses. $\\mathcal P$ is the set of losing positions (the previous player wins) and $\\mathcal N$ is the set of winning positions. They are defined recursively: $\\lambda\\in\\mathcal P$ iff every move from $\\lambda$ leads to $\\mathcal N$.\n\n**Hooks.** $\\Gamma_{r,c}=[c,1^{r-1}]$ is the hook with $r$ rows and $c$ columns, where $r,c\\ge1$. This definition is inferred from the paper's usage (for example, the observation that follows the conjecture), not quoted from it.\n\n**Durfee length.** $d(\\lambda)$ is the largest $d$ with $\\lambda_d\\ge d$.\n\n**Stack.** Let $\\lambda=[\\lambda_1,\\dots,\\lambda_r]$ and $\\mu=[\\mu_1,\\dots,\\mu_k]$, and put $d=d(\\lambda)$. Suppose $\\lambda_{d+i}=d$ for $1\\le i\\le k$ and $\\lambda_d\\ge d+\\mu_1$. Then\n$$\\lambda\\lhd\\mu=[\\lambda_1,\\dots,\\lambda_d,\\lambda_{d+1}+\\mu_1,\\dots,\\lambda_{d+k}+\\mu_k,\\lambda_{d+k+1},\\dots,\\lambda_r].$$\nFor $\\lambda=\\Gamma_{r,c}$ we have $d=1$, so $\\Gamma_{r,c}\\lhd\\mu$ is defined iff $c\\ge 1+\\mu_1$ and $r-1\\ge k$. In that case\n$$\\Gamma_{r,c}\\lhd\\mu=[c,\\,1+\\mu_1,\\dots,1+\\mu_k,\\,1^{\\,r-1-k}].$$\n\n**Conjecture.** If $\\lambda\\in\\mathcal P$, $\\Gamma_{r,c}\\in\\mathcal P$, and $\\lambda^*=\\Gamma_{r,c}\\lhd\\lambda$ is defined, then $\\lambda^*\\in\\mathcal P$.",
+   "source_tex": "\\label{conj:bloby}\n    Let $\\lambda$ and $\\Gamma_{r,c}$ be losing and suppose $\\lambda^*=\\Gamma_{r,c}\\lhd\\lambda$ is defined. Then $\\lambda^*\\in \\p$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2606.16828-09",
+   "label": "conj:pself",
+   "attribution": null,
+   "statement": "**Game (CRIM).** Positions are integer partitions $\\lambda=[\\lambda_1\\ge\\lambda_2\\ge\\dots\\ge\\lambda_r>0]$, viewed as Young diagrams; $\\lambda'$ is the conjugate partition. A move either deletes one row (removes some part $\\lambda_i$) or deletes one column $j$ ($1\\le j\\le\\lambda_1$), meaning every part with $\\lambda_i\\ge j$ decreases by 1 and zero parts are dropped. Equivalently, a column move deletes a row of $\\lambda'$. The remaining cells close up to form a partition. Play is normal: a player with no move (the empty partition) loses. $\\mathcal P$ is the set of positions that are losing for the player to move. $\\mathcal N$ is the set of positions that are winning for the player to move.\n\n**Hooks and stacks.** $\\Gamma_{r,c}=[c,1^{r-1}]$ is the hook with $r$ rows and $c$ columns. The Durfee length $d(\\lambda)$ is the largest $d$ with $\\lambda_d\\ge d$. Let $\\lambda=[\\lambda_1,\\dots,\\lambda_r]$ and $\\mu=[\\mu_1,\\dots,\\mu_k]$, and write $d=d(\\lambda)$. Suppose $\\lambda_{d+i}=d$ for $1\\le i\\le k$ and $\\lambda_d\\ge d+\\mu_1$. Then the stack is\n$$\\lambda\\lhd\\mu=[\\lambda_1,\\dots,\\lambda_d,\\lambda_{d+1}+\\mu_1,\\dots,\\lambda_{d+k}+\\mu_k,\\lambda_{d+k+1},\\dots,\\lambda_r].$$\nThe stack operation is associative, so it extends to several partitions.\n\n**Parity self-conjugate.** $\\lambda$ is parity self-conjugate if $\\lambda_k\\equiv\\lambda'_k\\pmod 2$ for every $k\\ge1$, with parts beyond the length taken as $0$.\n\n**Conjecture.** A parity self-conjugate partition $\\lambda$ is in $\\mathcal N$ if and only if\n$$\\lambda=\\Gamma_{a_1,a_1}\\lhd\\Gamma_{a_2,a_2}\\lhd\\cdots\\lhd\\Gamma_{a_k,a_k}\\lhd[1]$$\nfor some $k\\ge0$ and odd integers $a_1,\\dots,a_k$, i.e. a stack of odd self-conjugate hooks ending with $[1]$, whenever this stack is defined.\n\n**Ambiguities.**\n- The paper does not say whether $k=0$ is allowed, i.e. whether $\\lambda=[1]$ itself counts. It probably does, since $[1]\\in\\mathcal N$.\n- Since $\\Gamma_{1,1}=[1]$, it is unclear whether $[1]$ must appear explicitly as the last factor.\n\nThe authors report verifying the conjecture for $|\\lambda|\\le 50$.",
+   "source_tex": "\\label{conj:pself}\n    A parity self-conjugate partition is in $\\n$ if and only if it is the stack of odd self-conjugate hooks and $[1]$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Partitions & q-Series"
+}

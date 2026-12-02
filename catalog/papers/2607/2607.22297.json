@@ -1,0 +1,27 @@
+{
+ "arxiv": "2607.22297",
+ "version": "v1",
+ "title": "On the Maximality of Additive Codes",
+ "authors": [
+  "Tim Alderson"
+ ],
+ "date": "2026-07-24",
+ "category": "cs.IT",
+ "area": "Computer Science",
+ "abstract": "An additive $(n,k,d)_{q^m/q}$-code is a $\\mathrm{GF}(q)$-linear subspace of $\\mathrm{GF}(q^m)^n$ of $\\mathrm{GF}(q)$-dimension $km$ with minimum Hamming distance $d$. We first extend the Alderson--Bruen--Silverman (ABS) model of linear codes to the additive setting: a code of length $n$ with $q^{km}$ words over an alphabet of size $q^m$ admits an ABS model if and only if it is equivalent to a nondegenerate additive code. We then ask whether an additive code that admits an extension must admit an \\emph{additive} extension. For linear codes ($m=1$) this is a theorem of Alderson and Gács. We characterize the additive codes admitting no additive extension as those whose associated projective system of flats is complete, and we prove that the answer to the question above is again affirmative for $(n,2,d)_{9/3}$-, $(n,2,d)_{4/2}$-, and $(n,3,d)_{4/2}$-codes. In contrast with the linear case, we show that the answer is negative in general. Scattered linear sets yield, for each square $q$, extendable additive $(n,2,d)_{q^2/q}$-codes admitting no additive extension. Further, a different method yields an extendable additive $(30,2,24)_{8/2}$-code with no additive extension. Consequently, for properly additive codes, completeness of the associated projective system does not imply maximality of the code. We conjecture that extendable $(n,2,d)_{p^2/p}$-codes, $p$ prime, always admit additive extensions.",
+ "problems": [
+  {
+   "id": "2607.22297-01",
+   "label": "conj:m2",
+   "attribution": null,
+   "statement": "Let $p$ be a prime. Identify $\\mathrm{AG}(4,p)$ with $\\mathrm{GF}(p)^4$ and its hyperplane at infinity $\\Pi$ with $\\mathrm{PG}(3,p)$ (the projective space of $\\mathrm{GF}(p)^4$). For a set $T\\subseteq \\mathrm{AG}(4,p)$, the set of directions determined by $T$ is\n$$D(T)=\\{\\,[t-t'] \\in \\mathrm{PG}(3,p) : t,t'\\in T,\\ t\\neq t'\\,\\},$$\nwhere $[v]$ denotes the projective point spanned by the nonzero vector $v$.\n\nConjecture (i): For every prime $p$ and every set $T\\subseteq \\mathrm{AG}(4,p)$ with $|T|=p^2$, there is a line $\\ell$ of $\\mathrm{PG}(3,p)$ with $\\ell\\subseteq D(T)$; i.e. $T$ determines all $p+1$ points of some projective line. Equivalently, the set of undetermined directions $B=\\mathrm{PG}(3,p)\\setminus D(T)$ is never a blocking set with respect to lines of $\\mathrm{PG}(3,p)$ (does not meet every line).\n\nConjecture (ii) (claimed in the source to follow from (i)): An additive $(n,2,d)_{p^2/p}$-code is a $\\mathrm{GF}(p)$-linear subspace of $\\mathrm{GF}(p^2)^n$ of $\\mathrm{GF}(p)$-dimension $2\\cdot 2=4$ (so $p^4$ codewords) with minimum Hamming distance $d$. An extension of a code $C$ of length $n$, minimum distance $d$, is a code of length $n+1$ over the same alphabet with the same number of words and minimum distance $d+1$ whose puncturing at the new coordinate gives $C$; an additive extension is one which is itself additive ($\\mathrm{GF}(p)$-linear). Then every extendable additive $(n,2,d)_{p^2/p}$-code admits an additive extension.\n\nNotes: in the paper (i) is known for $p=2,3$; for non-prime $q$ (squares) and for $(30,2,24)_{8/2}$ the analogous statements fail. The implication (i)$\\Rightarrow$(ii) relies on the paper's reduction (extension $\\leftrightarrow$ partitions of $\\mathrm{AG}(2m,q)$ into transversals / fibres); the core combinatorial question is (i).",
+   "source_tex": "\\label{conj:m2}\nLet $p$ be a prime.\n\\begin{itemize}\n\\item[(i)] Every set of $p^{2}$ points of $\\AG{4}{p}$ determines all points of some line of $\\PG{3}{p}$.\n\\item[(ii)] Consequently, every extendable additive $(n,2,d)_{p^2/p}$-code admits an additive extension.\n\\end{itemize}",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Information & Coding Theory"
+}

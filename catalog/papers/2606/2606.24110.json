@@ -1,0 +1,27 @@
+{
+ "arxiv": "2606.24110",
+ "version": "v2",
+ "title": "Asymptotics of the Average Stack-Sorting Depth",
+ "authors": [
+  "Jerry Zhang"
+ ],
+ "date": "2026-06-23",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "Let $\\mathcal{D}_n$ denote the average number of passes of the stack-sorting map $s$ required to sort a permutation in $S_n$. We use the recently introduced framework of stack-sorting diagrams and tableaux to prove that the limit $\\lim_{n\\to\\infty}\\mathcal{D}_n/n$ exists. This resolves a longstanding conjecture of West originally proposed in $1990$. As a consequence, we also provide a monotonically increasing sequence that converges to $\\lim_{n\\to\\infty}\\mathcal{D}_n/n$, improving upon Defant's lower bound of $λ\\approx 0.62433$.",
+ "problems": [
+  {
+   "id": "2606.24110-01",
+   "label": "conj:r",
+   "attribution": null,
+   "statement": "Let $s:S_n\\to S_n$ be West's stack-sorting map (defined recursively by $s(\\emptyset)=\\emptyset$ and $s(LnR)=s(L)s(R)n$, where $n$ is the largest entry). For $\\pi\\in S_n$, let $d(\\pi)$ be the least $t\\ge 0$ such that $s^t(\\pi)$ is the identity permutation. Let $\\mathcal{D}_n=\\frac{1}{n!}\\sum_{\\pi\\in S_n} d(\\pi)$ be the average stack-sorting depth. The paper introduces a modified quantity $\\mathcal{D}'_n$, defined through stack-sorting diagrams/tableaux and an auxiliary set $S'_n$ of permutations. The excerpt does NOT give its definition. What the excerpt does say is: $\\mathcal{D}_n/n-\\mathcal{D}'_n/n\\to 0$; for $n\\ge 2$, $\\mathcal{D}'_n-\\mathcal{D}'_{n-1}=\\frac{1}{n!}\\sum_{\\beta\\models n-1}N(\\beta)\\,t(\\beta)$, where $N(\\beta)$ counts the $\\pi\\in S'_{n-1}$ with associated composition $\\alpha_\\pi=\\beta$, and $t(\\beta)$ is a partial sum of the parts of $\\beta$; and $\\mathcal{D}'_n\\ge\\frac{n+1}{n}\\mathcal{D}'_{n-1}$. Conjecture: the sequence $(\\mathcal{D}'_n-\\mathcal{D}'_{n-1})_{n\\ge 2}$ is monotonically increasing. (Ambiguities: the exact definitions of $\\mathcal{D}'_n$, $S'_n$, $\\alpha_\\pi$, $t$ and $N$ must be taken from the source paper. It is also not specified whether \"increasing\" means weakly or strictly increasing.)",
+   "source_tex": "\\label{conj:r}\nThe sequence $(\\mathcal{D}_{n}' - \\mathcal{D}'_{n-1})_{n=2}^{\\infty}$ is monotonically increasing.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Permutations & Patterns"
+}

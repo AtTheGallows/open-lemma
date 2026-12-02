@@ -1,0 +1,40 @@
+{
+ "arxiv": "2605.24855",
+ "version": "v1",
+ "title": "On a conjecture of DeLaViña and Waller",
+ "authors": [
+  "Dinesh Pandey",
+  "Peruvemba Sundaram Ravi"
+ ],
+ "date": "2026-05-24",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "The Wiener index of a connected graph is defined as the sum of distances between all its unordered pairs of vertices. Characterising graphs on $n$ vertices with a fixed diameter that maximise the Wiener index is a long-standing open problem. This problem has been resolved fully for trees on $n$ vertices with diameter $d \\in \\{1,2,3,4,n-3,n-2,n-1\\}$ while partial results are available for $d=5$ and $6$. In this context, a conjecture proposed by DeLaViña and Waller has remained open for the last 18 years. In this paper, we establish a necessary condition for a tree to attain the maximum Wiener index among all trees on $n$ vertices with a given diameter. Using this condition, we characterise the maximal trees for diameter $n-4$ and $n-5$. Furthermore, we prove the DeLaViña Waller conjecture for the classes of graphs having $0,1,2,3$ or $n-4$ cut vertices.",
+ "problems": [
+  {
+   "id": "2605.24855-01",
+   "label": "the conjecture",
+   "attribution": "Conjecture 7",
+   "statement": "Let $G$ be a finite, simple, connected graph (connectivity is implicit, since otherwise the diameter is infinite). For vertices $u,v$ let $d(u,v)$ be the length of a shortest $u$–$v$ path. The Wiener index is $W(G)=\\sum_{\\{u,v\\}\\subseteq V(G)} d(u,v)$, a sum over unordered pairs. The diameter is $\\operatorname{diam}(G)=\\max_{u,v} d(u,v)$.\n\nConjecture (DeLaViña–Waller, 2008): if $\\operatorname{diam}(G)=d\\ge 3$ and $|V(G)|=2d+1$, then\n$$W(G)\\le W(C_{2d+1})=\\frac{(2d+1)\\,d\\,(d+1)}{2},$$\nwhere $C_{2d+1}$ is the cycle on $2d+1$ vertices.\n\nThe hypothesis $d\\ge 3$ is needed: for $d=2$, $n=5$, the star $K_{1,4}$ has $W=16>15=W(C_5)$. The paper proves the conjecture only for graphs with $0,1,2,3$ or $n-4$ cut vertices. In general it is still open.",
+   "source_tex": "\\label{the conjecture}\nLet $G$ be a graph with diameter $d\\geq 3$ and $|V(G)|=2d+1$. Then $W(G)\\leq W(C_{2d+1})$.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2605.24855-02",
+   "label": null,
+   "attribution": null,
+   "statement": "Let $T$ be a finite tree (simple, connected, acyclic) with distance function $d(u,v)$ (the number of edges on the unique $u$–$v$ path). The Wiener index is $W(T)=\\sum_{\\{u,v\\}\\subseteq V(T)} d(u,v)$. For integers $n\\ge 2$ and $1\\le d\\le n-1$, let $\\mathfrak{T}_n(d)$ be the set of trees on $n$ vertices with diameter $d$. The eccentricity is $e(v)=\\max_{u} d(v,u)$, and the center is $C(T)=\\{v: e(v)=\\min_w e(w)\\}$; it has 1 or 2 adjacent vertices. The median is $M(T)=\\{v: D(v)=\\min_w D(w)\\}$, where $D(v)=\\sum_u d(v,u)$ is the transmission. This is the standard definition; the excerpt does not restate it. The median also has 1 or 2 adjacent vertices. For $S_1,S_2\\subseteq V(T)$ put $d(S_1,S_2)=\\min\\{d(x,y):x\\in S_1,y\\in S_2\\}$.\n\nConjecture (Pandey–Ravi): if $T_0\\in\\mathfrak{T}_n(d)$ satisfies $W(T_0)=\\max\\{W(T):T\\in\\mathfrak{T}_n(d)\\}$, then $d(C(T_0),M(T_0))=0$, i.e. $C(T_0)\\cap M(T_0)\\neq\\emptyset$.\n\nAmbiguity: the source does not say whether this must hold for every maximiser or only for some maximiser when the maximiser is not unique. The natural reading is \"every maximiser\"; a counterexample to the weaker \"some maximiser\" reading would require all maximisers to fail. Note also that this is not the DeLaViña–Waller conjecture named in the paper's title. It is an auxiliary conjecture proposed by the authors.",
+   "source_tex": "Let $W(T_0)=\\max\\{W(T): T\\in \\mathfrak{T}_n(d)\\}$. Then $d(C(T_0), M(T_0))=0$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Extremal Graph Theory"
+}

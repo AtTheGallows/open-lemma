@@ -1,0 +1,52 @@
+{
+ "arxiv": "2604.17911",
+ "version": "v1",
+ "title": "Dirac's theorem and the switch geometry of perfect matchings",
+ "authors": [
+  "Ross J. Kang",
+  "Clément Legrand-Duchesne"
+ ],
+ "date": "2026-04-20",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "Let $G$ be a graph on an even number $n$ of vertices and let ${\\cal M}_G$ be the collection of perfect matchings in $G$. Dirac's theorem says that if the minimum degree $δ(G)$ of $G$ is at least $n/2$, then ${\\cal M}_G$ is guaranteed to be non-empty, while this is not necessarily the case if $δ(G) \\le n/2-1$. Given an integer $k\\ge 2$, let $\\mathcal H_k(G)$ be the reconfiguration graph formed on ${\\cal M}_G$ by connecting two distinct $M_1,M_2\\in {\\cal M}_G$ by an edge in $\\mathcal H_k(G)$ if $M_1$ can be obtained from $M_2$ by switching at most $k$ edges. Besides non-emptiness, as per Dirac's theorem, what other natural properties of $\\mathcal H_k(G)$ are guaranteed based on the minimum degree $δ(G)$ of $G$? We show that if $δ(G) \\ge \\lfloor2n/3\\rfloor+1$, then $\\mathcal H_2(G)$ must be connected and an expander, while for each $δ\\le \\lfloor(2n-2)/3\\rfloor$ there are $n$-vertex graphs $G$ with minimum degree $δ$ such that $\\mathcal H_2(G)$ is disconnected. We also show that, if $δ(G) \\ge n/2+2$, then $\\mathcal H_3(G)$ must be connected and an expander, while for each $δ\\le n/2-C_k$ there are $n$-vertex graphs $G$ with minimum degree $δ$ such that $\\mathcal H_k(G)$ is disconnected, for some $C_k$ depending on $k\\ge 3$. Furthermore, for every $\\varepsilon >0$, there exists a $c>1$ such that for every $k\\ge 2$ and every large enough $n$, there are $n$-vertex graphs $G$ with $δ(G) \\ge \\frac{n}2-\\varepsilon kn$ such that $\\mathcal H_k(G)$ has at least $c^n$ components. With respect to guaranteeing that $\\mathcal H_k(G)$ has positive minimum degree (or, equivalently, no isolated vertices) we show that if $δ(G) \\ge n/2+1$, then $\\mathcal H_2(G)$ must have positive minimum degree. For $k\\ge 3$, we show how this threshold for $δ(G)$ is related to the notorious Caccetta-Häggkvist conjecture.",
+ "problems": [
+  {
+   "id": "2604.17911-01",
+   "label": null,
+   "attribution": null,
+   "statement": "Let $G$ be a finite simple graph. Let $\\mathcal M_G$ be its set of perfect matchings. For an integer $k\\ge 2$, the $k$-switch graph $\\mathcal H_k(G)$ has vertex set $\\mathcal M_G$, with distinct $M_1,M_2$ adjacent iff $|M_1\\setminus M_2|\\le k$ (equivalently, $M_1\\triangle M_2$ is a union of $M_1/M_2$-alternating cycles with at most $2k$ edges in total).\n\nFor integers $n\\ge 1$, $k\\ge 2$, let $\\delta^{\\mathrm{connect}}_{k,\\mathrm{reg}}(n)$ denote the threshold for connectivity among regular balanced bipartite graphs: the least integer $\\delta$ such that for every $d\\ge \\delta$ and every $d$-regular bipartite graph $G$ with parts of size $n$ each ($2n$ vertices in total), $\\mathcal H_k(G)$ is connected. (Every such $G$ with $d\\ge1$ has a perfect matching, by Hall's theorem. The paper does not restate the exact definition in this excerpt; the natural reading is the one above, i.e. the smallest degree above which connectivity is guaranteed. Whether the condition is 'every $d\\ge\\delta$' or just 'degree $\\ge \\delta$' makes no difference here.)\n\nConjecture (Kang–Legrand-Duchesne). There exists an absolute constant $c\\ge 0$ such that for all $n$ and all $k\\ge 2$,\n$$\\frac{2n}{k+1}-c\\;\\le\\;\\delta^{\\mathrm{connect}}_{k,\\mathrm{reg}}(n)\\;\\le\\;\\frac{2n}{k+1}+c.$$\nEquivalently: (upper bound) every $d$-regular balanced bipartite graph on $2n$ vertices with $d\\ge 2n/(k+1)+c$ has a connected $\\mathcal H_k(G)$; and (lower bound) for some $d\\ge 2n/(k+1)-c$ there is a $d$-regular balanced bipartite graph on $2n$ vertices with a disconnected $\\mathcal H_k(G)$. The lower bound is witnessed by the balanced blow-up of $C_{2(k+1)}$ when $(k+1)\\mid n$. The upper bound is known for $k=2,3$ from the paper's general theorems.",
+   "source_tex": "There exists $c \\ge 0$ such that for all $n$ and $k$,\n  $$\\delta^{\\mathbf{connect}}_{k,\\mathrm{reg}}(n) \\in \\left[ \\frac{2n}{k+1} -c, \\frac{2n}{k+1} +c\\right].$$",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2604.17911-02",
+   "label": "conj:giant",
+   "attribution": null,
+   "statement": "Let $G$ be a finite simple graph on an even number $n$ of vertices and let $\\mathcal M_G$ be its set of perfect matchings. The 2-switch graph $\\mathcal H_2(G)$ has vertex set $\\mathcal M_G$, with distinct $M_1,M_2$ adjacent iff $M_1$ can be obtained from $M_2$ by switching at most 2 edges, i.e. $|M_1\\triangle M_2|=4$, so $M_1\\triangle M_2$ is an alternating 4-cycle. Write $|\\mathcal H_2(G)|=|\\mathcal M_G|$.\n\nConjecture (Kang–Legrand-Duchesne, Conj. \"giant\"): for every $c\\ge 1$ there is $\\varepsilon\\ge 0$ such that for all $n$ and all $n$-vertex graphs $G$ with $\\delta(G)\\ge n/2+\\varepsilon$, $\\mathcal H_2(G)$ has a connected component with at least $|\\mathcal M_G|/c$ vertices. Variant: the same with $G$ ranging over balanced bipartite graphs on $2n$ vertices (parts of size $n$) and $\\delta(G)\\ge n/2+\\varepsilon$.\n\nAMBIGUITY: the source does not say whether $\\varepsilon$ is an additive constant (threshold $n/2+\\varepsilon$) or a fraction of $n$ (threshold $n/2+\\varepsilon n$). Under the literal constant-$\\varepsilon$ reading, the case $c=1$ asks for connectivity of $\\mathcal H_2(G)$ once $\\delta\\ge n/2+O(1)$. The same paper shows this is false: it builds graphs with $\\delta=\\lfloor(2n-2)/3\\rfloor$ whose $\\mathcal H_2(G)$ is disconnected. The intended reading is probably either $c>1$ fixed with $\\varepsilon=\\varepsilon(c)$ a constant, or $\\delta\\ge(1/2+\\varepsilon)n$. The paper also mentions a known lower bound of about $n/2-\\varepsilon n$ for the giant-component threshold, and the upper bound $\\lfloor(2n+3)/3\\rfloor$.",
+   "source_tex": "\\label{conj:giant}\n  For each $c \\ge 1$, there exists $\\eps \\ge 0$ such that for all $n$, for all\n  $n$-vertex graphs $G$ (or alternatively all balanced bipartite graphs on $2n$\n  vertices) with minimum degree at least $n/2 + \\eps$, the $2$-switch graph\n  $\\mathcal H_2(G)$ contains a component of size at least $|\\mathcal H_2(G)|/c$.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2604.17911-03",
+   "label": "conj:isolated",
+   "attribution": null,
+   "statement": "Let $G$ be a finite simple graph on an even number $n$ of vertices and let $\\mathcal M_G$ be its set of perfect matchings. For an integer $k\\ge 2$, the $k$-switch graph $\\mathcal H_k(G)$ has vertex set $\\mathcal M_G$, and two distinct $M_1,M_2\\in\\mathcal M_G$ are adjacent if $|M_1\\setminus M_2|\\le k$, i.e. $M_1$ is obtained from $M_2$ by switching at most $k$ edges. Equivalently, $M$ is an isolated vertex of $\\mathcal H_k(G)$ iff $G$ has no $M$-alternating cycle containing at most $k$ edges of $M$ (length at most $2k$). Define $\\delta^{\\mathrm{no\\,iso}}_k(n)$ as the least integer $\\delta$ such that every $n$-vertex graph $G$ with $\\delta(G)\\ge\\delta$ has $\\mathcal H_k(G)$ with no isolated vertices (i.e. positive minimum degree; $\\mathcal M_G\\neq\\emptyset$ is automatic once $\\delta\\ge n/2$). The paper's definition is presumably this one, but its exact form is not given in the excerpt.\nConjecture: there is an absolute constant $c>0$ such that for all $k\\ge 2$ and all even $n$,\n$$\\frac nk - c\\;\\le\\;\\delta^{\\mathrm{no\\,iso}}_k(n)\\;\\le\\;\\frac nk + c.$$\n(Known: for $k=2$ the threshold is $n/2+1$. The bipartite analogue $\\delta^{\\mathrm{no\\,iso}}_{k,\\mathrm{bip}}$, for balanced bipartite graphs on $2n$ vertices, is equivalent to a semidegree version of the Caccetta–Häggkvist conjecture, which is open in general. The upper bound for general graphs would follow from the Caccetta–Häggkvist conjecture.)",
+   "source_tex": "\\label{conj:isolated}\n  There exists $c > 0$ such that for all $k$ and\n  $n$, $$\\delta^{\\mathbf{no iso}}_k(n) \\in [n/k-c, n/k +c].$$",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Extremal Graph Theory"
+}

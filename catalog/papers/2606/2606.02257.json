@@ -1,0 +1,27 @@
+{
+ "arxiv": "2606.02257",
+ "version": "v1",
+ "title": "Counterexamples to Robichaux's conjecture for Grothendieck polynomials",
+ "authors": [
+  "Avery St. Dizier"
+ ],
+ "date": "2026-06-01",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "Ross and Yong conjectured a $K$-theoretic Kohnert rule for Grothendieck polynomials. Robichaux exhibited a counterexample to the Ross--Yong rule and proposed a revised ghost $K$-Kohnert rule, proving both rules hold for 321-avoiding permutations. We provide counterexamples to Robichaux's rule and give an explicit bijection showing that both the Ross--Yong and Robichaux rules hold for 1432-avoiding permutations. As an application, we provide a Kohnert-theoretic characterization of 1432-avoidance.",
+ "problems": [
+  {
+   "id": "2606.02257-03",
+   "label": "conj:support",
+   "attribution": null,
+   "statement": "Let $w\\in S_n$.\n\n**Pipe dreams.** A (not necessarily reduced) pipe dream is a subset $P$ of the staircase $\\{(i,j): i+j\\le n\\}$ whose elements are \"crosses\"; all other positions are \"elbows\". Read the crosses row by row, right to left within each row and rows top to bottom; each cross $(i,j)$ gives the simple transposition $s_{i+j-1}$. $P\\in\\PD(w)$ means that the Demazure (0-Hecke) product of this word equals $w$. The weight is $\\wt(P)=(\\alpha_1,\\dots,\\alpha_n)$, where $\\alpha_i$ is the number of crosses in row $i$. By Fomin–Kirillov / Knutson–Miller, $\\mathfrak G_w=\\sum_{P\\in\\PD(w)}(-1)^{|P|-\\ell(w)}x^{\\wt(P)}$, and there is no cancellation. So $\\{\\wt(P):P\\in\\PD(w)\\}$ is exactly the support of the Grothendieck polynomial $\\mathfrak G_w$.\n\n**Ghost K-Kohnert diagrams.** Start from the Rothe diagram $D(w)=\\{(i,j): j<w(i),\\ i<w^{-1}(j)\\}$, a set of cells in the $n\\times n$ grid. Two kinds of move are applied repeatedly:\n- **Kohnert move:** take the rightmost (non-ghost) cell of some row and move it up to the nearest empty position in its column, jumping over occupied positions.\n- **K-Kohnert move:** the same move, but a \"ghost\" cell is left in the cell's original position.\n\nRoss–Yong's set $\\KKoh(w)$ uses their restrictions on how ghosts may interact with moves. $\\GKKoh(w)$ is the set of diagrams reachable under Robichaux's revised \"ghost K-Kohnert\" rules, which change how ghost cells may be moved or jumped (as defined in Robichaux's paper). The weight $\\wt(E)$ of a diagram $E$ counts all cells, ghost or not, in each row.\n\n**AMBIGUITY:** the source excerpt does not reproduce the exact rules for ghost moves in $\\GKKoh$. They must be taken from Robichaux's paper (ref. \"ghost_kohnert_fix\"), so this statement is not fully self-contained.\n\n**Conjecture (St. Dizier).** For every $w\\in S_n$:\n$$\\{\\wt(P)\\mid P\\in\\PD(w)\\}=\\{\\wt(E)\\mid E\\in\\GKKoh(w)\\}.$$\nThat is, Robichaux's rule gives the correct support of $\\mathfrak G_w$, even though it gives wrong coefficients for some $w\\in S_9$. The conjecture has been verified for all $w\\in S_9$. By contrast, the Ross–Yong set $\\KKoh(w)$ fails: for $w=123764958$ and $\\alpha=(4,4,4,3,0,\\dots)$, $\\alpha$ is the weight of exactly one element of $\\PD(w)$ but of no element of $\\KKoh(w)$.",
+   "source_tex": "\\label{conj:support}\n\t\tFor any permutation $w\\in S_n$,\n\t\t\\[\\left\\{\\wt(P) \\mid P\\in\\PD(w)\\right\\} = \\left\\{\\wt(E)\\mid E\\in \\GKKoh(w)\\right\\}.\\]",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Symmetric Functions"
+}

@@ -1,0 +1,27 @@
+{
+ "arxiv": "2608.14987",
+ "version": "v1",
+ "title": "Extending the Bipartite Parking Space",
+ "authors": [
+  "Dora Woodruff"
+ ],
+ "date": "2026-08-15",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "We prove an analogue of a theorem of Berget and Rhoades about extending the parking space $\\mathrm{Park}_n$ to an $S_{n+1}$-module $\\mathrm{Slim}_n$. Specifically, we show that the \\textit{bipartite parking space} $\\mathrm{Park}_{K_{n,m}}$, which naturally comes with an $S_{n-1} \\times S_m$ action, extends to an $S_n \\times S_m$-representation $\\mathrm{Slim}_{n,m}$. We then formulate a conjecture generalizing this statement to any simple graph.",
+ "problems": [
+  {
+   "id": "2608.14987-01",
+   "label": "conj",
+   "attribution": null,
+   "statement": "**Caveat.** The excerpt does not define $\\mathrm{Slim}_G$ or $\\mathrm{Park}_G$. The definitions below are reconstructed from Berget–Rhoades (\"Extending the parking space\") and the $K_{n,m}$ case in the abstract. They must be checked against Woodruff's paper before any work starts. Points to check:\n- whether $G$ is required to be connected (this seems necessary);\n- whether the isomorphism is graded or ungraded;\n- whether $\\mathrm{Park}_G$ is the permutation module on $G$-parking functions or the graded quotient by the $G$-parking ideal (as $\\mathrm{aut}_v(G)$-modules these two agree, because the standard monomials of a monomial ideal are permuted without signs).\n\n**Setup.** Let $G=(V,E)$ be a finite, simple, connected graph and let $v\\in V$ be a distinguished vertex.\n- $\\mathrm{aut}(G)$ is the automorphism group of $G$.\n- $\\mathrm{aut}_v(G)$ is the stabiliser of $v$ in $\\mathrm{aut}(G)$.\n\n**$G$-parking functions.** A function $f:V\\setminus\\{v\\}\\to\\mathbb{Z}_{\\ge 0}$ is a $G$-parking function (with respect to $v$) if for every nonempty $U\\subseteq V\\setminus\\{v\\}$ there is some $u\\in U$ with $f(u)<\\#\\{\\text{edges from } u \\text{ to } V\\setminus U\\}$. There are $\\tau(G)$ of them, where $\\tau(G)$ is the number of spanning trees.\n\n**$\\mathrm{Park}_G$.** This is the permutation representation of $\\mathrm{aut}_v(G)$ on the $G$-parking functions, with $(\\sigma f)(u)=f(\\sigma^{-1}u)$.\n\n**$\\mathrm{Slim}_G$.** In $\\mathbb{C}[x_w : w\\in V]$, take for each $H\\subseteq E$ the polynomial $p_H=\\prod_{\\{i,j\\}\\in H}(x_i-x_j)$. Define\n$$\\mathrm{Slim}_G=\\mathrm{span}_{\\mathbb{C}}\\{p_H : H\\subseteq E,\\ (V,E\\setminus H)\\text{ connected}\\}.$$\nThis is the central $P$-space of the graphic zonotope, and its dimension is $\\tau(G)$. The group $\\mathrm{aut}(G)$ acts on it by permuting variables; the sign ambiguity of $x_i-x_j$ does not change the span.\n\n**Conjecture.** For every such $G$ and $v$,\n$$\\mathrm{Res}^{\\mathrm{aut}(G)}_{\\mathrm{aut}_v(G)}\\mathrm{Slim}_G\\cong \\mathrm{Park}_G$$\nas $\\mathrm{aut}_v(G)$-representations. Equivalently, for every $\\sigma\\in\\mathrm{aut}_v(G)$, the trace of $\\sigma$ on $\\mathrm{Slim}_G$ equals the number of $G$-parking functions fixed by $\\sigma$.\n\n**Known cases.** The statement is proved for $G=K_{n+1}$ (Berget–Rhoades) and for $G=K_{n,m}$ (this paper). It is trivial for trees, easy for cycles, and has been checked by computer on many small graphs.",
+   "source_tex": "\\label{conj}\n    For any graph simple graph $G$ with a distinguished vertex $v$, we have\n    \\[\\mathrm{Res}^{\\mathrm{aut}(G)}_{\\mathrm{aut}_v(G)} (\\mathrm{Slim}_G) \\simeq \\mathrm{Park}_G\\]",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Graph Theory"
+}

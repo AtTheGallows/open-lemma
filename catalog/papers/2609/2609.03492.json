@@ -1,0 +1,27 @@
+{
+ "arxiv": "2609.03492",
+ "version": "v2",
+ "title": "A finite-graph conjecture related to $θ(p_c)=0$ for Bernoulli bond percolation on $\\mathbb Z^d$",
+ "authors": [
+  "Lucas Flammant"
+ ],
+ "date": "2026-09-03",
+ "category": "math.PR",
+ "area": "Probability & Statistics",
+ "abstract": "We introduce a conjecture for Bernoulli bond percolation on finite graphs. Roughly speaking, it asserts that if each boundary vertex is associated with a highly probable event that is increasing with respect to the percolation configuration, then, conditionally on the origin being connected to the boundary, the origin is likely to be connected to a boundary vertex whose associated event occurs. The conjecture implies a high-probability connectivity statement which is known to imply $θ(p_c)=0$ for Bernoulli bond percolation on $\\mathbb Z^d$, for every $d\\geq2$. We prove the conjecture for finite planar graphs when the origin and the boundary vertices lie on the outer-face boundary, with the explicit bound $1-2\\sqrt{\\varepsilon}$. The proof combines a left-first depth-first exploration with a partial FKG inequality adapted to monotonicity up to a stopping time. A counterexample shows that the connectivity structure is essential: the analogous statement fails when the connectivity events are replaced by arbitrary increasing events.",
+ "problems": [
+  {
+   "id": "2609.03492-01",
+   "label": "main_conj",
+   "attribution": null,
+   "statement": "Setting. $G=(V,E)$ is a finite, undirected, loopless multigraph. Parallel edges are allowed and count as distinct edges. Fix an origin $o\\in V$, a boundary set $B\\subseteq V$ and $p\\in(0,1)$. On a probability space $(\\Omega,\\mathcal F,\\mathbb P)$ let $\\pi=(\\pi_e)_{e\\in E}$ be i.i.d. Bernoulli$(p)$, with edge $e$ open iff $\\pi_e=1$. The space may carry extra randomness besides $\\pi$. For $u,v\\in V$, $\\{u\\leftrightarrow v\\}$ is the event that some path of open edges of $\\pi$ joins $u$ and $v$. Set $\\{o\\leftrightarrow B\\}=\\bigcup_{b\\in B}\\{o\\leftrightarrow b\\}$. An event $A\\in\\mathcal F$ is called *increasing with respect to the percolation configuration* if $\\omega\\mapsto\\mathbb P[A\\mid\\pi=\\omega]$ is coordinatewise nondecreasing on $\\{0,1\\}^E$. For $\\pi$-measurable $A$ this is the usual notion of an increasing event.\n\nConjecture. There is a universal function $\\varphi:(0,\\infty)\\to\\mathbb R$ with $\\varphi(\\varepsilon)\\to1$ as $\\varepsilon\\to0$ that does not depend on $G,o,B,p$ and has the following property. For every $\\varepsilon>0$, every $(G,o,B,p)$ as above and every family $(E_b)_{b\\in B}$ of events that are increasing with respect to the percolation configuration and satisfy $\\mathbb P[E_b]\\ge1-\\varepsilon$ for all $b\\in B$,\n$$\\mathbb P\\Big[\\bigcup_{b\\in B}\\big(\\{o\\leftrightarrow b\\}\\cap E_b\\big)\\Big]\\ \\ge\\ \\varphi(\\varepsilon)\\,\\mathbb P[o\\leftrightarrow B].$$\nEquivalently, whenever $\\mathbb P[o\\leftrightarrow B]>0$: $\\mathbb P[\\exists b\\in B: o\\leftrightarrow b,\\ E_b \\mid o\\leftrightarrow B]\\ge\\varphi(\\varepsilon)$.\n\nNotes. (i) The source proves this for planar $G$ when $o$ and $B$ lie on the outer face, with $\\varphi(\\varepsilon)=1-2\\sqrt\\varepsilon$. (ii) The source says the conjecture implies a connectivity statement that is known to imply $\\theta(p_c)=0$ on $\\mathbb Z^d$ for every $d\\ge2$. (iii) The source says the analogous statement fails if the connectivity events $\\{o\\leftrightarrow b\\}$ are replaced by arbitrary increasing events.",
+   "source_tex": "\\label{main_conj}\nThere exists a universal function $\\vph:(0,+\\infty)\\to\\R,$ independent of $G$, $\\ori$, $\\bo$ and $p$, such that $\\vph(\\eps)\\to1$ as $\\eps\\to0$, and such that the following statement always holds.\n\nLet $\\eps>0$. Let $(E_b)_{b\\in\\bo}$ be a family of events which are increasing with respect to the percolation configuration. Assume that\n$\\pr[E_b]\\ge 1-\\eps$ for every $b \\in \\bo$. Then\n\\begin{equation*}\n\\pr\\Biggl[\n\\bigcup_{b\\in\\bo}\n\\Bigl(\\{\\ori\\conn b\\}\\cap E_b\\Bigr)\n\\Biggr]\n\\ge\n\\vph(\\eps)\\,\n\\pr[\\ori\\conn\\bo].\n\\end{equation*}",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Probability"
+}

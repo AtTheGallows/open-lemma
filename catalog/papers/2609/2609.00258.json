@@ -1,0 +1,30 @@
+{
+ "arxiv": "2609.00258",
+ "version": "v3",
+ "title": "On the gonality of Kneser graphs",
+ "authors": [
+  "Luis A. Ballinas",
+  "Willoughby Caine",
+  "D. Blake Hopkins",
+  "Doel Rivera Laboy"
+ ],
+ "date": "2026-08-31",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "The Kneser graphs $\\text{KG}(n,k)$ are a classically studied family of graphs. One known invariant of graphs is gonality (also called divisorial gonality), which is the minimum degree of a rank 1 divisor on the graph. Using known bounds on gonality of simple, connected graphs, one may obtain that the gonality of $\\text{KG}(n,k)$ is bounded above by $\\binom{n-1}{k}$. In 2014, Harvey and Wood showed that the treewidth (a lower bound on gonality) for $\\text{KG}(n,k)$ is $\\binom{n-1}{k}-1$ for $n\\geq 4k^2-3k+2$. In this paper, using scramble number, another lower bound on gonality, we improve this polynomial bound and show that the gonality of $\\text{KG}(n,k)$ is exactly $\\binom{n-1}{k}$ for $n\\geq \\frac{3k^2+k+2}{2}$, and conjecture an even stricter polynomial bound using the uniform edge scramble. We then extend our argument to the family of generalized Kneser Graphs, computing the scramble number and gonality using the same polynomial bound.",
+ "problems": [
+  {
+   "id": "2609.00258-01",
+   "label": null,
+   "attribution": null,
+   "statement": "Let $n,k$ be integers with $k\\ge 1$ and $n\\ge 2k+1$. The Kneser graph $\\mathrm{KG}(n,k)$ is the simple graph whose vertices are the $k$-subsets of $[n]=\\{1,\\dots,n\\}$, with two vertices adjacent iff the subsets are disjoint. It is connected and $d$-regular with $d=\\binom{n-k}{k}$.\n\nA scramble $\\mathcal S$ on a connected graph $G$ is a collection of nonempty vertex sets (eggs), each inducing a connected subgraph. The uniform edge scramble is $\\mathcal S=\\{\\{u,v\\}: uv\\in E(G)\\}$, so each edge gives one egg. An egg-cut for $\\mathcal S$ is an edge set $F\\subseteq E(G)$ such that $G-F$ is disconnected and there are two eggs $E_1,E_2$ lying entirely in different components of $G-F$. The number $e(\\mathcal S)$ is the minimum size of an egg-cut. For the uniform edge scramble, $e(\\mathcal S)$ equals the restricted edge connectivity $\\lambda'(G)=\\lambda_2(G)$: the minimum size of an edge cut $[X,\\overline X]$ such that both $G[X]$ and $G[\\overline X]$ contain an edge (equivalently, the minimum cut such that no component of $G-F$ is an isolated vertex). For every edge $uv$ one has $\\lambda_2(G)\\le \\xi(G)=\\min_{uv\\in E}(\\deg u+\\deg v-2)$, and $G$ is called $\\lambda_2$-optimal if equality holds.\n\n**Conjecture.** $\\mathrm{KG}(n,k)$ is $\\lambda_2$-optimal, i.e., for the uniform edge scramble $\\mathcal S$ we have\n$$e(\\mathcal S)=2\\left(\\binom{n-k}{k}-1\\right).$$\n\nAmbiguity: the source does not state the parameter range explicitly. In context it is used for $n\\ge \\frac{3k^2-3k+10}{2}$, which is what the authors need to conclude that $\\mathrm{sn}(\\mathrm{KG}(n,k))=\\binom{n-1}{k}$. The natural range where the statement makes sense is $n\\ge 2k+1$ (connected case, excluding degenerate cases such as $K_n$ with $n\\le 3$).",
+   "source_tex": "$\\KG(n,k)$ is $\\lambda_2$ optimal. That is, we have that the uniform edge scramble satisfies\n    $$e(\\mathcal{S})=2\\cdot\\left(\\binom{n-k}{k}-1\\right).$$",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Structural Graph Theory"
+}

@@ -1,0 +1,28 @@
+{
+ "arxiv": "2610.26490",
+ "version": "v1",
+ "title": "Pasten's arithmetic derivatives and the decomposition into gains",
+ "authors": [
+  "R. Laniewski",
+  "K. Müller"
+ ],
+ "date": "2026-10-19",
+ "category": "math.NT",
+ "area": "Number Theory",
+ "abstract": "Pasten attached to each coprime triple $a+b=c$ a lattice of arithmetic derivations that obey the Leibniz rule and are additive on this one equation. An arithmetic Wronskian then gives an $abc$-type inequality governed by the norm $\\|ψ\\|$ of the derivation, and Pasten showed that sufficiently small derivations exist under the $abc$ conjecture and give an $abc$ inequality with a fixed exponent. We determine exactly which values this Wronskian takes, and we show that its estimate with exact prime weights has the best possible coefficient. The quality $X=\\log c/\\log\\operatorname{rad}(abc)$ factors into an approximation gain and a power gain for each chosen presentation of the triple, and the resulting inequality bounds $X$ and both gains. For coprime polynomials the same argument gives $G_a < 1$ and $G_p < 3$. We also show that the largest absolute value of the derivation on $a$, $b$ and $c$ exceeds $c/\\operatorname{rad}(abc)$ whenever the derivation is additive on the triple with non-zero Wronskian, so that it gives no bound on the quality by itself, and we determine its minimum when $a=1$. For Fermat triples the presentation by bases has approximation gain greater than $n/3$, which recovers Pasten's conditional asymptotic Fermat theorem. Finally, for five triples we certify the minimal norms and find the inequality within $0.08$ of the quality, with equality for the triples $1+80=81$ and $1+2400=2401$.",
+ "problems": [
+  {
+   "id": "2610.26490-01",
+   "label": "conj:sdc",
+   "attribution": null,
+   "statement": "Setting (following Pasten, \"arithmetic derivatives\", 2022). A triple is a triple of positive integers $a+b=c$ with $\\gcd(a,b)=1$. An arithmetic derivation $\\psi$ is determined by its values on primes (written $\\psi(\\xi_p)$ in the source), extended by the Leibniz rule to $d^{\\psi}:\\mathbb{Z}_{>0}\\to\\mathbb{Q}$, i.e. $d^{\\psi} n = n\\sum_{p\\mid n} v_p(n)\\,\\psi(\\xi_p)/p$ (normalization as in Pasten; the excerpt does not reproduce it exactly). $\\mathcal{T}(a,b)$ is the lattice of such derivations, supported on the primes dividing $abc$ with integer prime values (per Pasten's definition), that are additive on this triple: $d^{\\psi}a+d^{\\psi}b=d^{\\psi}c$. $\\|\\psi\\|$ is the norm of $\\psi$ (in Pasten's setting the maximum of $|\\psi(\\xi_p)|$ over $p\\mid abc$). $a$ and $b$ are called $\\psi$-independent when the arithmetic Wronskian $W^{\\psi}=a\\,d^{\\psi}b-b\\,d^{\\psi}a$ is non-zero.\n\nConjecture (small derivatives conjecture with exponent $\\eta$). Fix $0<\\eta<1$. For all but finitely many coprime triples $a+b=c$ whose entries do not form a set $\\{1,N,q\\}$ with $q$ prime, there exists $\\psi\\in\\mathcal{T}(a,b)$ with $a,b$ $\\psi$-independent and $\\|\\psi\\|<c^{\\eta}$.\n\n(Pasten's Conjecture 3.9 asserts this for some $\\eta\\in(0,1)$. Ambiguity: the excerpt does not fully define $\\mathcal{T}(a,b)$, $\\|\\cdot\\|$ or $\\psi$-independence. The definitions above are taken from Pasten 2022 and the surrounding text, and should be checked against the original. It is also unclear whether \"for $0<\\eta<1$\" means \"for every $\\eta$\" or \"for a given $\\eta$\". The text treats $\\eta$ as a fixed parameter.)",
+   "source_tex": "\\label{conj:sdc}\nLet $0<\\eta<1$. For all but finitely many triples whose entries do not form a set $\\{1,N,q\\}$ with $q$ prime, there is $\\psi\\in\\mathcal{T}(a,b)$ with $a$ and $b$ $\\psi$-independent and $\\|\\psi\\|<c^{\\eta}$.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Analytic Number Theory"
+}

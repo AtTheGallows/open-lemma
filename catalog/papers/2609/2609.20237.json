@@ -1,0 +1,29 @@
+{
+ "arxiv": "2609.20237",
+ "version": "v1",
+ "title": "The homomorphism threshold of odd cycle $C_{2k-1}$ is below $\\frac{1}{2k-1}$",
+ "authors": [
+  "Jian Wang",
+  "Shipeng Wang",
+  "Zixiang Xu"
+ ],
+ "date": "2026-07-27",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "The homomorphism threshold $δ_{\\text{hom}}(H)$ of a graph $H$ asks how large the minimum degree of an $H$-free graph has to be in order to force a homomorphism to a bounded $H$-free graph. Determining this threshold is in general very difficult, and the odd cycles $C_{2k-1}$ are among the most important open cases for $k\\ge 3$. Ebsen and Schacht proved the general upper bound $δ_{\\text{hom}}(C_{2k-1})\\le\\frac{1}{2k-1}$, while a breakthrough of Sankar, using topological methods and a graph-theoretic analogue of homotopy equivalence, gave the first positive lower bound. The value $\\frac{1}{2k-1}$ appeared particularly compelling: Ebsen and Schacht obtained the same exact threshold when all odd cycles of length at most $2k-1$ are forbidden, Huang, Liu, Rong and Xu later proved that it is the exact blowup threshold of $C_{2k-1}$, and Letzter and Snyder also explicitly asked whether $δ_{\\text{hom}}(C_{5})=\\frac{1}{5}$. Surprisingly, we show that the upper bound can be improved. More precisely, for every integer $k\\ge3$, we prove $$ \\frac{1}{2\\left((k-1)^{4k-5}(2k-1)+\\frac{(k-1)^{4k-5}-1}{k-2}\\right)} \\le δ_{\\text{hom}}(C_{2k-1}) \\le \\frac{4(k-1)}{4(k-1)(2k-1)+1} < \\frac{1}{2k-1}. $$ The new lower bound comes from a new graph-theoretic construction based on a sparse homomorphism theorem of Nešetřil and Zhu, and it improves Sankar's quantitative bound. The improved upper bound follows from a new structural argument that controls common neighborhoods along short odd paths. Our results have various consequences, in particular, every odd cycle of length at least five has pairwise distinct chromatic, homomorphism, polynomial removal, and linear removal thresholds, resolving two conjectures of Fox and Wigderson.",
+ "problems": [
+  {
+   "id": "2609.20237-03",
+   "label": "conj:asymptotic-threshold",
+   "attribution": null,
+   "statement": "All graphs are finite and simple. For a graph $H$, the homomorphism threshold is\n$$\\delta_{\\mathrm{hom}}(H)=\\inf\\{\\alpha\\ge 0:\\ \\exists\\, C=C(H,\\alpha)\\text{ such that every }H\\text{-free graph }G\\text{ on }n\\text{ vertices with }\\delta(G)\\ge \\alpha n\\text{ admits a homomorphism }G\\to F\\text{ into some }H\\text{-free graph }F\\text{ with }|V(F)|\\le C\\}.$$\nHere $H$-free means that $G$ contains no subgraph isomorphic to $H$ (not necessarily induced), and $\\delta(G)$ is the minimum degree. Let $C_{2k-1}$ be the cycle of length $2k-1$. Known results: Ebsen–Schacht give $\\delta_{\\mathrm{hom}}(C_{2k-1})\\le \\frac{1}{2k-1}$. The source paper proves, for every $k\\ge 3$,\n$$\\frac{1}{2\\left((k-1)^{4k-5}(2k-1)+\\frac{(k-1)^{4k-5}-1}{k-2}\\right)}\\le \\delta_{\\mathrm{hom}}(C_{2k-1})\\le \\frac{4(k-1)}{4(k-1)(2k-1)+1}.$$\n\nConjecture: $\\displaystyle\\lim_{k\\to\\infty}(2k-1)\\,\\delta_{\\mathrm{hom}}(C_{2k-1})=0$. Equivalently, $\\delta_{\\mathrm{hom}}(C_{2k-1})=o(1/k)$.\n\nNote: the source paper does not restate the definition right before the conjecture. The definition above is the standard one from Letzter–Snyder and Ebsen–Schacht. Variants that require $F$ to have bounded size but omit the requirement that $F$ be $H$-free give the same threshold for odd cycles, up to standard arguments.",
+   "source_tex": "\\label{conj:asymptotic-threshold}\n\\(\n\\lim_{k\\to\\infty}(2k-1)\\homthr(C_{2k-1})=0.\n\\)",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Extremal Graph Theory"
+}

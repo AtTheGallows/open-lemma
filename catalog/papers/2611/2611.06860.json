@@ -1,0 +1,30 @@
+{
+ "arxiv": "2611.06860",
+ "version": "v1",
+ "title": "Largest Sperner families with bounded VC-dimension",
+ "authors": [
+  "Gennian Ge",
+  "Hanyu Wang",
+  "Zixiang Xu",
+  "Yixuan Zhang"
+ ],
+ "date": "2026-11-04",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "A conjecture of Frankl proposed in the 1980s states that for $n\\ge2d$, every Sperner family $\\mathcal{F}\\subseteq 2^{[n]}$ of VC-dimension at most $d$ has at most $\\binom{n}{d}$ members. We prove this conjecture for every fixed $d$ and large $n$, and show that equality holds only when $\\mathcal{F}$ is $\\binom{[n]}{d}$ or $\\binom{[n]}{n-d}$.",
+ "problems": [
+  {
+   "id": "2611.06860-01",
+   "label": "conj:frankl",
+   "attribution": null,
+   "statement": "Let $[n]=\\{1,\\dots,n\\}$. A family $\\mathcal F\\subseteq 2^{[n]}$ is a \\emph{Sperner family} (antichain) if no member of $\\mathcal F$ is a proper subset of another member. For $S\\subseteq[n]$, the trace is $\\mathcal F|_S=\\{A\\cap S: A\\in\\mathcal F\\}$; $\\mathcal F$ \\emph{shatters} $S$ if $\\mathcal F|_S=2^S$. The VC-dimension $\\mathrm{VCdim}(\\mathcal F)$ is the largest $|S|$ with $S$ shattered (the empty set counts as shattered whenever $\\mathcal F\\neq\\emptyset$).\n\nConjecture (Frankl, 1989). Let $d\\ge 1$ and $n\\ge 2d$ be integers. If $\\mathcal F\\subseteq 2^{[n]}$ is a Sperner family with $\\mathrm{VCdim}(\\mathcal F)\\le d$, then $|\\mathcal F|\\le\\binom{n}{d}$.\n\n(Equality is attained by $\\binom{[n]}{d}$ and $\\binom{[n]}{n-d}$.) Known status: true for $d=1,2$ (Frankl) and $d=3$ (Anstee–Sali) for all $n\\ge 2d$; trivially true for $n\\in\\{2d,2d+1\\}$ by Sperner's theorem; the source paper proves it for every fixed $d\\ge3$ and $n\\ge n_0(d)$, with $n_0(d)=d^{10}2^{5d-10}$, including uniqueness of extremal families. The remaining open part is $d\\ge 4$ and $2d+2\\le n< n_0(d)$.",
+   "source_tex": "\\label{conj:frankl}\nLet $d\\ge1$ and $n\\ge2d$ be integers, and let $\\cF\\subseteq2^{[n]}$ be a Sperner family with $\\VC(\\cF)\\le d$. Then $|\\cF|\\le\\binom{n}{d}$.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Hypergraphs & Set Systems"
+}

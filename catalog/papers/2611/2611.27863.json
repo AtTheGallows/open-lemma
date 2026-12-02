@@ -1,0 +1,39 @@
+{
+ "arxiv": "2611.27863",
+ "version": null,
+ "title": "The $H^{2|2}$-model and the Anderson model with Cauchy potential: similarities and a conjectured relation",
+ "authors": [
+  "Christophe Sabot"
+ ],
+ "date": "2026-11-20",
+ "category": "math.PR",
+ "area": "Probability & Statistics",
+ "abstract": "We highlight strange similarities between the Anderson model with Cauchy potential with energy-disorder parameters $(E,λ)$ and the $H^{2|2}$ supersymmetric sigma field with initial non local conductances proportional to $W_{x,y}=λ^2\\left \\vert \\left (-Δ-E+ iλ)\\right)_{x,y}^{-1}\\right\\vert^2$ where $Δ$ is the discrete Laplace operator. More precisely, looking at the Brownian interpolation of both, we show that they follow very similar equations. Motivated by that we investigate the different phases of the $H^{2|2}$-model on $\\mathbb{Z}^d$ with conductances $rW$ for some $r>0$ and show that whatever $r>0$ the $H^{2|2}$-model displays localized and delocalized phases which are coherent with what is expected or proved for the Cauchy potential with energy-disorder parameters $(E,λ)$. Finally, we propose a conjecture that compares key quantities of the two models and would imply existence of delocalized regime for the Anderson model with Cauchy potential in dimension $d\\ge 3$.",
+ "problems": [
+  {
+   "id": "2611.27863-01",
+   "label": "conjecture",
+   "attribution": null,
+   "statement": "Setting. Let $\\mathcal G=(\\mathcal V,\\mathcal E)$ be a finite, connected, vertex-transitive graph, and let $\\Delta$ be its discrete Laplacian, $(\\Delta f)(x)=\\sum_{y\\sim x}(f(y)-f(x))$. (The paper does not say whether $\\Delta$ is the combinatorial Laplacian or a normalized one. Since the graph is vertex-transitive and so regular, the two differ only by a rescaling of $(E,\\lambda)$. It is also implicit whether the one-vertex graph is allowed.) Fix the energy-disorder parameters $(E,\\lambda)\\in\\mathbb R\\times(0,\\infty)$, a pinning $\\epsilon>0$ and an exponent $0<p\\le 1/2$.\n\nAnderson side. Let $(V_x)_{x\\in\\mathcal V}$ be i.i.d. Cauchy random variables with scale $1/\\sqrt2$, i.e. with density $\\frac{1}{\\pi}\\frac{1/\\sqrt2}{v^2+1/2}$. Put\n$$H=\\tfrac1\\lambda(-\\Delta-E)+V+\\mathrm i\\tfrac{\\epsilon}{\\sqrt2},\\qquad G_V=H^{-1},\\qquad I_A=\\mathbb E\\big[\\,|\\sqrt2\\,\\mathrm{Im}\\,G_V(i_0,i_0)|^p\\big].$$\nBy vertex transitivity this does not depend on $i_0$.\n\n$H^{2|2}$ side. For all $x,y\\in\\mathcal V$, including $x=y$, define\n$$W_{x,y}=\\Big|\\Big(\\tfrac1\\lambda(-\\Delta-E)+\\tfrac{\\mathrm i}{\\sqrt2}+\\mathrm i\\tfrac{\\epsilon}{\\sqrt2}\\Big)^{-1}_{x,y}\\Big|^2,\\qquad \\eta_x=\\epsilon\\sum_{y}W_{x,y}.$$\nHere $\\eta_x$ is constant in $x$. For $r>0$, let $\\beta=(\\beta_x)$ have the law $\\nu^{rW,r\\eta}_{\\mathcal V}$. This is the Sabot–Tarrès–Zeng random Schrödinger potential (the \"$\\beta$-field\" of the VRJP / $H^{2|2}$ model) with conductances $rW$ and boundary term $r\\eta$. It is characterized by the Laplace transform\n$$\\mathbb E[e^{-\\langle t,\\beta\\rangle}]=\\exp\\Big(-\\sum_{\\{x,y\\}}rW_{x,y}\\big(\\sqrt{(1+t_x)(1+t_y)}-1\\big)-\\sum_x r\\eta_x\\big(\\sqrt{1+t_x}-1\\big)\\Big),$$\nand it is supported on $\\{\\beta: \\beta-rW>0\\}$. The normalization convention (e.g. $\\beta$ versus $2\\beta$, and how the diagonal entries $W_{x,x}$ enter) is the one fixed in Theorem \"prop:nuwtheta\" of the paper and should be checked against the source. Set $G_\\beta=(\\beta-rW)^{-1}$, $\\psi=G_\\beta(r\\eta)$, and\n$$I_{r,S}=\\mathbb E_{\\nu^{rW,r\\eta}}\\big[(\\eta_{i_0}+(W\\psi)_{i_0})^p\\big].$$\n\nConjecture (Sabot). For every $0<p\\le1/2$ there is $r_0(p)\\in(0,1)$ such that, for every finite connected vertex-transitive graph $\\mathcal G$, every $\\epsilon>0$ and every $(E,\\lambda)\\in\\mathbb R\\times(0,\\infty)$,\n$$I_{r_0(p),S}\\;\\le\\; I_A\\;\\le\\; I_{1,S}.$$",
+   "source_tex": "\\label{conjecture}\nLet $0<p\\le {1\\over 2}$. There exists $0< r_0(p)<1$, such that for any finite vertex transitive connected graph $\\mathcal{G}$ with uniform pinning as above, and any $(E,\\lambda)\\in \\R\\times \\R^*_+$,\n\\begin{eqnarray*}\n\nI_{r_0(p),S}\\le I_A\\le I_{1,S}.\n\\end{eqnarray*}",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2611.27863-02",
+   "label": "conjecture_2points",
+   "attribution": null,
+   "statement": "Setting (only partly recoverable from the excerpt). Take a finite graph whose vertices are split into active vertices and frozen vertices (one of them is a distinguished vertex $i_0$), with pinning parameter $\\epsilon>0$, energy $E\\in\\mathbb R$ and disorder $\\lambda>0$. Let $G=(-\\Delta-E+i\\lambda)^{-1}$ and define the conductances $W_{x,y}=\\lambda^2|G(x,y)|^2$. For $0<p<1$ the paper defines two quantities (its equations (IA)–(IS), which are NOT reproduced in the excerpt):\n- $I_A$, a $p$-th moment type quantity for the Anderson model with i.i.d. Cauchy potential, roughly of the form $\\mathbb E[(\\sum_{j}|G_V(i_0,j)|^2)^p]$ over frozen $j$, suitably normalized;\n- $I_{r,S}$, the analogous quantity for the $H^{2|2}$ supersymmetric sigma model with conductances $rW$.\n\nThe paper's main Conjecture (\"conjecture\") says that for every $0<p<1$ there is a constant $r_0(p)>0$ such that $I_{r_0(p),S}\\le I_A\\le I_{1,S}$ uniformly over all graphs and all parameters $(\\epsilon,E,\\lambda)$.\n\nOne-point constants. For $0<p<1$ set\n$$a_p=p-\\frac{\\Gamma(p+1/2)}{\\sqrt\\pi\\,\\Gamma(p)},\\qquad b_p(r)=\\frac{\\sqrt r}{2\\sqrt\\pi}\\int_0^\\infty e^{-ru}u^{-3/2}\\big((1+u)^p-1\\big)\\,du\\quad (r>0).$$\nThe function $b_p$ increases strictly from $0$ to $p/2$, and $0<a_p<p/2$. Let $r_*(p)$ be the unique solution of $b_p(r)=a_p$ (for example $r_*(1/4)\\approx0.0355837$ and $r_*(1/2)\\approx0.1205271$). The paper proves that on the one-point graph $o-\\tilde o$ (with $o$ active and $\\tilde o$ frozen) one has $I_{r_*(p),S}<I_A<I_{p,S}$, and that $r_*(p)$ is optimal there.\n\nConjecture. For $0<p\\le 1/2$, the lower bound $I_{r,S}\\le I_A$ holds with $r=r_*(p)$ for all finite graphs, all active/frozen partitions, and all $\\epsilon>0$, $E\\in\\mathbb R$, $\\lambda>0$. In other words, the one-point graph is the worst case.\n\nAmbiguity: the exact definitions of $I_A$ and $I_{r,S}$ (normalization, the role of the pinning, which graphs and vertex partitions are allowed) are not in the excerpt, and neither is the precise form of the main Conjecture. Without them the statement cannot be fixed exactly.",
+   "source_tex": "\\label{conjecture_2points}\nFor $0<p\\le \\demi$, the lower bound in Conjecture~\\ref{conjecture} holds with $r_0(p)=r_*(p)$.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Probability"
+}

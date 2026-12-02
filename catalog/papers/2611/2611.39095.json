@@ -1,0 +1,42 @@
+{
+ "arxiv": "2611.39095",
+ "version": "v2",
+ "title": "Lower Bounds for Structured OMv, APSP, and Triangle Detection",
+ "authors": [
+  "Amir Abboud",
+  "Shyan Akmal",
+  "Ron Safier",
+  "Nathan Wallheimer"
+ ],
+ "date": "2026-11-28",
+ "category": "cs.DS",
+ "area": "Computer Science",
+ "abstract": "We study the complexity of core graph and matrix problems under two fundamental notions of structure: bounded VC-dimension and exclusion of a fixed subgraph pattern. We obtain the first VC and distance-VC parameterized lower bounds for OMv, APSP, and Triangle Detection. These results show that existing $Θ(1/d)$-type savings in the exponent for inputs with dimension at most $d$ are the \"right answer\" for the complexity of these problems. We prove that restricting OMv to matrices of VC-dimension at most $d$ can reduce the optimal running time of OMv by a factor of at most $\\widetilde{O}(n^{1/d + O(1/d^2)})$. Assuming the OMv Conjecture, this implies a nearly-matching lower bound for the $\\widetilde{O}(n^{3-1/d})$ algorithm of Anand, van den Brand, and McCarty for solving OMv on instances with dimension at most $d$. For Triangle Detection and unweighted APSP, we show that for every sufficiently large $d$, restricting the distance VC-dimension to at most $d$ can improve upon the optimal running time of unrestricted Triangle Detection by a factor of at most $n^{O(1/d)}$. In particular, assuming the Boolean Matrix Multiplication (BMM) Conjecture, combinatorial algorithms for APSP and Triangle Detection in graphs of distance VC-dimension at most $d$ require $n^{3-O(1/d)}$ time, matching existing algorithms up to the constant in the $O(1/d)$ savings. Our methods also extend to other notions of structure, such as $H$-freeness in Triangle Detection instances. Under the BMM Conjecture, combinatorial algorithms for Triangle Detection require $n^{3-3v(H)/e(H)-o(1)}$ time on such instances. Finally, we uncover a new algorithmic connection between these two notions of structure: for every bipartite pattern $H$, induced $H$-freeness allows Triangle Detection to be reduced to instances of bounded VC-dimension. This yields truly subcubic combinatorial algorithms for all bipartite $H$.",
+ "problems": [
+  {
+   "id": "2611.39095-01",
+   "label": "conj:omv",
+   "attribution": "OMv Conjecture",
+   "statement": "OMv Conjecture (Henzinger–Krinninger–Nanongkai–Saranurak 2015). In the Online Matrix-Vector Multiplication problem, an algorithm receives a Boolean matrix $M\\in\\{0,1\\}^{n\\times n}$, which it may preprocess in polynomial time. It then receives Boolean vectors $v_1,\\dots,v_n\\in\\{0,1\\}^n$ one at a time. After receiving $v_i$, it must output the Boolean product $Mv_i$, where $(Mv)[k]=\\bigvee_{j}(M[k,j]\\wedge v[j])$, before it receives $v_{i+1}$. Conjecture: there is no constant $\\varepsilon>0$ and no randomized algorithm (word-RAM with $O(\\log n)$-bit words) that solves OMv with high probability in total time $O(n^{3-\\varepsilon})$. The paper does not say whether this time bound includes the preprocessing. In the standard formulation it does, with polynomial preprocessing allowed.",
+   "source_tex": "\\label{conj:omv}\n   There is no $n^{3-\\Omega(1)}$-time randomized algorithm that solves OMv \\whp.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2611.39095-02",
+   "label": "conj:bmm",
+   "attribution": "BMM Conjecture",
+   "statement": "Boolean Matrix Multiplication (BMM) Conjecture, combinatorial version. Triangle Detection: given a simple undirected graph $G$ on $n$ vertices, decide whether $G$ contains three mutually adjacent vertices. BMM: given $A,B\\in\\{0,1\\}^{n\\times n}$, compute $C$ with $C_{ij}=\\bigvee_k (A_{ik}\\wedge B_{kj})$. Conjecture: there is no constant $\\varepsilon>0$ and no randomized *combinatorial* algorithm that solves Triangle Detection (equivalently, by Vassilevska Williams–Williams 2010, BMM) on all $n$-vertex inputs in time $O(n^{3-\\varepsilon})$ and succeeds with high probability (probability $\\ge 1-1/\\mathrm{poly}(n)$). Caveat: the notion of a \"combinatorial\" algorithm (roughly, one that avoids algebraic fast-matrix-multiplication techniques à la Strassen) has no accepted formal definition, so the statement is informal. It is a hypothesis used for conditional lower bounds, not a precise mathematical statement. Without the combinatorial restriction it is false, since $\\omega<2.38$.",
+   "source_tex": "\\label{conj:bmm}\n   There is no truly subcubic randomized combinatorial algorithm for Triangle Detection,\n   or equivalently for BMM, that succeeds \\whp",
+   "self_contained": false,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Algorithms"
+}

@@ -1,0 +1,44 @@
+{
+ "arxiv": "2611.37616",
+ "version": "v1",
+ "title": "Nearly-Optimal Dynamic Subtree Mode",
+ "authors": [
+  "Jialong Zhou",
+  "Ben Bals",
+  "Sankardeep Chakraborty",
+  "Grigorios Loukides",
+  "Solon P. Pissis",
+  "Kunihiko Sadakane"
+ ],
+ "date": "2026-11-27",
+ "category": "cs.DS",
+ "area": "Computer Science",
+ "abstract": "Computing the mode (i.e., the most frequent element) in a range of an array, or in a path of a colored tree, has been studied extensively in both the static and dynamic setting. However, the problem of computing the mode in a subtree of a leaf-colored tree, referred to as the Subtree Mode (SM), has only been studied in the static setting, despite its applications in domains ranging from file systems, to e-commerce, and bioinformatics. Here, we study the SM problem as the tree undergoes changes. We define Dynamic Subtree Mode (DSM), which asks for a data structure supporting leaf recolorings in a fixed tree, and Fully Dynamic Subtree Mode (FDSM), which additionally supports leaf insertions and deletions and subtree moves. For DSM on a tree of $n$ nodes, we propose a linear-space data structure with $O(n)$ preprocessing and, for any $α\\in [0,1]$, query and update times $\\tilde{O}(n^α)$ and $\\tilde{O}(n^{1-α})$, respectively. This trade-off is polynomially optimal under the Online Matrix-Vector Multiplication conjecture. For trees of height $h$, query and update times improve to $\\tilde{O}(1)$ and $\\tilde{O}(h)$, respectively. For FDSM, a logarithmic-overhead reduction from Dynamic Range Mode gives a conditional lower bound. For a color set $Δ$, we obtain a linear-space data structure supporting queries and subtree moves in $\\tilde{O}(|Δ|)$ time and recolorings and leaf insertions and deletions in $\\tilde{O}(1)$ time. Thus, while DSM exploits the tree structure to achieve query-update trade-offs that are conditionally impossible for Dynamic Range Mode, FDSM inherits its conditional hardness but admits efficient solutions when $|Δ|$ is small. Experiments on datasets from different domains, as well as case studies using workloads from e-commerce and file systems, show speedups of orders of magnitude over natural baselines.",
+ "problems": [
+  {
+   "id": "2611.37616-01",
+   "label": "conj:k-clique",
+   "attribution": null,
+   "statement": "Combinatorial $k$-Clique Hypothesis. For every constant integer $k \\ge 3$ and every constant $\\varepsilon > 0$, there is no combinatorial algorithm (informally: one that does not use fast matrix multiplication / algebraic, Strassen-like techniques) that, given a simple undirected graph on $n$ vertices, decides whether it contains a clique on $k$ vertices in time $O(n^{k-\\varepsilon})$ in the word-RAM model with $\\Theta(\\log n)$-bit words. Note: the notion of a \"combinatorial algorithm\" has no accepted formal definition, so the statement is not a precise mathematical proposition. For $k=3$ it is equivalent, up to subcubic reductions, to the combinatorial Boolean Matrix Multiplication hypothesis.",
+   "source_tex": "\\label{conj:k-clique}\n  For any constants $k \\ge 3$ and $\\smol > 0$, no combinatorial algorithm detects a $k$-clique in an $n$-node graph in $\\cO(n^{k-\\smol})$ time.",
+   "self_contained": false,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2611.37616-02",
+   "label": "conj:omv",
+   "attribution": null,
+   "statement": "Online Boolean Matrix-Vector Multiplication (OMv) problem: an algorithm first receives a Boolean matrix $M \\in \\{0,1\\}^{n\\times n}$ and may preprocess it. Then $n$ Boolean vectors $v^1,\\dots,v^n \\in \\{0,1\\}^n$ arrive one at a time. After receiving $v^t$, the algorithm must output the Boolean product $Mv^t$ (that is, $(Mv^t)_i = \\bigvee_j (M_{ij}\\wedge v^t_j)$) before it receives $v^{t+1}$. The model is the word RAM with $\\Theta(\\log n)$-bit words.\n\nOMv Conjecture (Henzinger–Krinninger–Nanongkai–Saranurak, STOC 2015): for every constant $\\varepsilon>0$, no randomized algorithm solves OMv with total time $O(n^{3-\\varepsilon})$, counting preprocessing and all $n$ online answers, and error probability at most $1/3$. The conjecture applies to all algorithms, not only combinatorial ones. This is a conditional-hardness hypothesis. The paper states it as an assumption and does not attempt to prove it.",
+   "source_tex": "\\label{conj:omv}\n  For any $\\smol > 0$, no algorithm solves \\OMv in $\\cO(n^{3-\\smol})$ time with error probability $\\le 1/3$.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Algorithms"
+}

@@ -1,0 +1,53 @@
+{
+ "arxiv": "2611.29726",
+ "version": null,
+ "title": "Counting Eulerian Orientations in Regular Graphs",
+ "authors": [
+  "Srinjoy Srimani",
+  "Jacques Verstraete",
+  "Jason Yang"
+ ],
+ "date": "2026-11-22",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "Let $G$ be a pseudograph, and let $\\varepsilon(G)$ denote the number of Eulerian orientations of $G$. Lieb and Wu, and later Schrijver, showed that if $G$ has degree sequence $(d_1,d_2,\\dots,d_n)$, where each $d_i$ is a positive even integer, then \\[ \\varepsilon(G) \\geq \\prod_{i = 1}^n 2^{-d_i/2} \\binom{d_i}{d_i/2}.\\] Schrijver conjectured that for simple $d$-regular graphs, $\\varepsilon(G)\\leq\\varepsilon(K_{d+1})^{n/(d+1)}$, with equality attained by disjoint unions of cliques of order $d+1$. In this paper, we prove a multigraph bound that implies the known case $d=4$, and we also improve Schrijver's lower bound for $d$-regular graphs, using an inductive relation between $\\varepsilon(G)$ and the number $\\ell_i(G)$ of cycles of each possible length $i \\geq 1$ in $G$. We define \\[ \\ell(G) = \\sum_{i = 1}^n \\frac{\\ell_i(G)}{(d - 1)^i}\\] and we prove with $λ= (d - 1)\\log(1 + 1/(d - 1))$ that for all $d \\geq 2$, \\[ \\varepsilon(G) \\geq \\exp(λ\\ell(G)) \\cdot S_d(n),\\] where $S_d(n)$ denotes $2^{-dn/2}\\binom{d}{d/2}^n$. The bound sharply improves the lower bound of Lieb, Wu and Schrijver, and gives good estimates for $\\varepsilon(G)$ for various graphs, such as integer lattices. The bound is almost tight for random regular graphs, and we conjecture for each even $d \\geq 4$ that there exists a constant $c_d > 0$ such that $\\varepsilon(G) \\leq \\exp(c_dλ\\ell(G)) \\cdot S_d(n)$ for every $n$-vertex $d$-regular pseudograph.",
+ "problems": [
+  {
+   "id": "2611.29726-01",
+   "label": "conj:lowerbound",
+   "attribution": null,
+   "statement": "Let $d\\ge 4$ be a fixed even integer. A $d$-regular pseudograph $G$ on $n$ vertices is a finite multigraph in which loops and multiple edges are allowed, and every vertex has degree $d$; a loop contributes $2$ to the degree of its vertex. An Eulerian orientation of $G$ is an orientation of each edge in which every vertex has in-degree equal to out-degree, $d/2$. Parallel edges are treated as distinct edges. Each loop is presumably counted with its two possible orientations. This convention is not restated in the excerpt, but it is consistent with the paper's statement that $n$ vertices each carrying $d/2$ loops give $2^{dn/2}$ orientations. Let $\\varepsilon(G)$ be the number of Eulerian orientations, and put $S_d(n)=2^{-dn/2}\\binom{d}{d/2}^n$ (Schrijver's lower bound gives $\\varepsilon(G)\\ge S_d(n)$). Let $\\gamma$ be Euler's constant.\n\n**Conjecture.** For every fixed even $d\\ge 4$, as $n\\to\\infty$, every $n$-vertex $d$-regular pseudograph $G$ satisfies\n$$\\varepsilon(G)\\ \\ge\\ (1-o(1))\\, e^{-\\gamma/2}\\Bigl(\\frac{\\pi n}{2\\log_{d-1} n}\\Bigr)^{1/2} S_d(n).$$\nHere the $o(1)$ term depends only on $d$ and $n$, not on $G$; equivalently,\n$$\\liminf_{n\\to\\infty}\\ \\min_{G}\\ \\frac{\\varepsilon(G)}{S_d(n)\\sqrt{\\pi n/(2\\log_{d-1}n)}}\\ \\ge e^{-\\gamma/2}.$$\nContext from the paper: it proves $\\varepsilon(G)\\ge b\\,(n/\\log^2 n)^a S_d(n)$ for simple graphs with $a\\approx 1/4$. Random high-girth pseudographs give the upper bound $\\varepsilon(G)\\le \\frac{\\sqrt{\\pi d e^{-\\gamma} n}}{\\sqrt{\\log_{d-1}n}-2}S_d(n)$. The conjecture says the order $\\sqrt{n/\\log n}\\cdot S_d(n)$ is the correct order of the minimum, with an explicit constant.",
+   "source_tex": "\\label{conj:lowerbound}\nFix an even integer $d \\geq 4$, and let $G$ be any $n$-vertex $d$-regular pseudograph. Then as $n \\rightarrow \\infty$,\n\\[\n\\varepsilon(G) \\geq (1 - o(1))  \\cdot e^{-\\gamma/2} \\Bigl(\\frac{\\pi n}{2\\log_{d-1} n}\\Bigr)^{1/2} \\cdot S_d(n).\n\\]",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2611.29726-02",
+   "label": "conj:schrijver-degrees",
+   "attribution": null,
+   "statement": "Let $G$ be a finite simple graph (no loops, no multiple edges) on $n$ vertices, with every degree $d_1,\\dots,d_n$ even. An Eulerian orientation of $G$ is an orientation of every edge such that at each vertex the in-degree equals the out-degree. Let $\\varepsilon(G)$ be the number of Eulerian orientations of $G$. Conjecture (Schrijver 1983, Eq. (22)):\n\\[\n\\varepsilon(G)\\le \\prod_{i=1}^n \\varepsilon(K_{d_i+1})^{1/(d_i+1)}.\n\\]\nConventions: vertices of degree $0$ are allowed and contribute factor $\\varepsilon(K_1)^{1}=1$. Here $\\varepsilon(K_3)=2$, $\\varepsilon(K_5)=24$, $\\varepsilon(K_7)=2640$, etc. Connectivity is not required; the bound is multiplicative over components. Equality holds for disjoint unions of complete graphs $K_{d+1}$. Known cases: the $d$-regular case for $d=2$, and for $d=4$ (Bartzos–Samaris; the multigraph bound of the paper also gives it). The general non-regular statement and the regular case for $d\\ge 6$ remain open.",
+   "source_tex": "{\\bf (Schrijver~\\cite{Sch83})} \\label{conj:schrijver-degrees}\nLet $G$ be an $n$-vertex graph with even degrees $d_1,d_2,\\dots,d_n$, with no loops or multiple edges. Then\n\\[\n\\varepsilon(G)\\le \\prod_{i=1}^n \\varepsilon(K_{d_i+1})^{1/(d_i+1)}.\n\\]",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2611.29726-03",
+   "label": "conj:cycle-upper",
+   "attribution": null,
+   "statement": "Let $d\\ge 4$ be even. A $d$-regular pseudograph $G$ is a finite multigraph in which loops and parallel edges are allowed and every vertex has degree $d$; a loop contributes $2$ to the degree of its vertex. An Eulerian orientation of $G$ is an orientation of every edge such that each vertex has in-degree equal to out-degree, namely $d/2$. Let $\\varepsilon(G)$ be the number of Eulerian orientations. Each edge, including each loop, is a distinct object; the paper's convention appears to treat the two orientations of a loop as distinct, which multiplies the count by 2 per loop. For $i\\ge1$ let $\\ell_i(G)$ be the number of cycles of length $i$ in $G$, counted as edge sets. A loop is a cycle of length 1, and each pair of parallel edges is a cycle of length 2. Define\n$$\\ell(G)=\\sum_{i=1}^{n}\\frac{\\ell_i(G)}{(d-1)^i},\\qquad S_d(n)=2^{-dn/2}\\binom{d}{d/2}^{n},$$\nwhere $n=|V(G)|$.\n\n**Conjecture.** For each fixed even $d\\ge4$ there is a constant $c_d>0$ such that every $n$-vertex $d$-regular pseudograph $G$ satisfies\n$$\\varepsilon(G)\\le \\exp\\big(c_d\\,\\ell(G)\\big)\\cdot S_d(n).$$\n\nNotes:\n- The abstract writes $\\exp(c_d\\lambda\\ell(G))$ with $\\lambda=(d-1)\\log(1+1/(d-1))$. This is equivalent, because $\\lambda$ depends only on $d$.\n- The paper proves the matching lower bound $\\varepsilon(G)\\ge \\exp(\\lambda\\,\\ell(G))\\,S_d(n)$.\n- $S_d(n)$ is the Bethe / Lieb–Wu–Schrijver value.",
+   "source_tex": "\\label{conj:cycle-upper}\nFor each fixed even $d\\ge4$ there exists a constant $c_d$ such that for any $n$-vertex $d$-regular pseudograph $G$,\n$$\\varepsilon(G) \\leq \\exp(c_d \\cdot \\ell(G))  \\cdot S_d(n).$$",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Directed Graphs"
+}

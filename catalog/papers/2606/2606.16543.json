@@ -1,0 +1,76 @@
+{
+ "arxiv": "2606.16543",
+ "version": "v2",
+ "title": "Testing the max-flow min-cut property and the replication conjecture",
+ "authors": [
+  "Ahmad Abdi",
+  "Tamás Schwarcz"
+ ],
+ "date": "2026-06-15",
+ "category": "math.OC",
+ "area": "Computer Science",
+ "abstract": "The replication conjecture [Conforti and Cornuéjols, 1993] states that every clutter with the packing property has the MFMC property. If true, this conjecture would have far-reaching consequences from integer programming and combinatorial optimization to commutative algebra. In this paper, we set out to verify the conjecture for the cuboid of a set-system in which the Hamming graph induced on the infeasible points has degree at most $δ$. The family of cuboids of degree at most $δ$ contains a rich source of clutters with the packing property, including all clutters over a ground set of size at most $δ$. We prove that any minimal counterexample must have dimension at most $δ$, thus making the target search space finite. We then use a state-of-the-art SAT solver to verify the replication conjecture for cuboids of degree at most $9$, and for clutters over at most $10$ elements. Our computational verification relies crucially on another theoretical result, that to verify the MFMC property of a clutter over $n$ elements, it suffices to check finitely many weight vectors, namely $w\\in \\left\\{0,1,\\ldots,t\\right\\}^n$ where $t\\leq\\max\\{\\lceil n/2\\rceil, \\lfloor n-\\sqrt{4n+1}+1\\rfloor\\}$. The upper bound of $t$ improves the previous best upper bound by algebraists, which could be exponential in $n$.",
+ "problems": [
+  {
+   "id": "2606.16543-01",
+   "label": "CN:testing-mfmc",
+   "attribution": null,
+   "statement": "Definitions. A clutter $\\mathcal C$ over a finite ground set $E$ with $|E|=n$ is a family of subsets of $E$ (members) none containing another. A cover of $\\mathcal C$ is a set $B\\subseteq E$ with $B\\cap C\\neq\\emptyset$ for every $C\\in\\mathcal C$. For $w\\in\\mathbb Z_{\\ge0}^E$, let $\\tau(\\mathcal C,w)=\\min\\{w(B): B \\text{ a cover}\\}$ and let $\\nu(\\mathcal C,w)$ be the maximum size of a multiset of members of $\\mathcal C$ such that every element $e$ lies in at most $w_e$ of them (equivalently $\\max\\{\\mathbf 1^\\top y: y\\in\\mathbb Z_{\\ge0}^{\\mathcal C},\\ \\sum_{C\\ni e}y_C\\le w_e\\ \\forall e\\}$). A minimum $w$-weight cover is a cover $B$ with $w(B)=\\tau(\\mathcal C,w)$. $\\mathcal C$ is ideal if the polyhedron $\\{x\\in\\mathbb R^E_{\\ge0}: x(C)\\ge1\\ \\forall C\\in\\mathcal C\\}$ is integral. $\\mathcal C$ has the MFMC (max-flow min-cut) property if $\\tau(\\mathcal C,w)=\\nu(\\mathcal C,w)$ for all $w\\in\\mathbb Z_{\\ge0}^E$ (MFMC implies ideal).\n\nConjecture (stated by Abdi–Schwarcz as a reformulation of the Cornuéjols–Guenin–Margot \"$\\tau=2$ conjecture\"). Let $\\mathcal C$ be an ideal clutter over $n$ elements. If $\\mathcal C$ is not MFMC, then there exists $w\\in\\mathbb Z_{\\ge0}^n$ such that every element of $E$ belongs to some minimum $w$-weight cover, $\\tau(\\mathcal C,w)=2$ and $\\nu(\\mathcal C,w)=1$.\n\n(Remark: the phrase \"every element belongs to a minimum $w$-weight cover\" is read literally, including elements with $w_e=0$; the paper presents the equivalence with the original $\\tau=2$ conjecture without proof in the given excerpt.)",
+   "source_tex": "\\label{CN:testing-mfmc}\nLet $\\cC$ be an ideal clutter over $n$ elements. If $\\cC$ is not MFMC, then there exists $w\\in \\bZ_{\\geq 0}^n$ such that every element belongs to a minimum $w$-weight cover, $\\tau(\\cC,w)=2$ and $\\nu(\\cC,w)=1$.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2606.16543-02",
+   "label": "conj:MFMC-local",
+   "attribution": null,
+   "statement": "**Clutters y MFMC.** A clutter $\\mathcal C$ over a finite ground set $E$ is a family of pairwise incomparable subsets of $E$ (its members). A cover is a set $B\\subseteq E$ meeting every member. For $w\\in\\mathbb Z_{\\ge 0}^E$, $\\tau(\\mathcal C,w)$ is the minimum weight $w(B)$ of a cover. $\\nu(\\mathcal C,w)$ is the maximum of $\\mathbf 1^\\top y$ over $y\\in\\mathbb Z_{\\ge0}^{\\mathcal C}$ with $\\sum_{C\\ni e}y_C\\le w_e$ for all $e\\in E$. $\\mathcal C$ has the **MFMC property** (is MFMC) if $\\tau(\\mathcal C,w)=\\nu(\\mathcal C,w)$ for all $w\\in\\mathbb Z_{\\ge0}^E$. Minors are $\\mathcal C\\setminus I/J$ for disjoint $I,J$: delete the members meeting $I$, remove $J$ from the remaining members, then keep only the inclusion-wise minimal sets. MFMC is closed under taking minors.\n\n**Set-systems and cuboids.** A set-system is a set $S\\subseteq\\{0,1\\}^n$ (its dimension is $n$). $\\mathrm{cuboid}(S)$ is the clutter over $E=\\{1,2,\\dots,2n\\}$ with one member $C_x=\\{2i-1: x_i=1\\}\\cup\\{2i: x_i=0\\}$ for each $x\\in S$. Every member therefore contains exactly one element of each pair $\\{2i-1,2i\\}$. A restriction of $S$ is the intersection of $S$ with a face of the cube, obtained by fixing some coordinates and viewing the result inside the lower-dimensional cube. $S$ is **polar** if either $S$ contains a pair of antipodal points $x,\\mathbf 1-x$, or all points of $S$ agree on some coordinate. $S$ is **strictly polar** if every restriction of $S$ is polar. This is the definition of Abdi–Cornuéjols–Lee, where strict polarity is the combinatorial counterpart of the packing property of $\\mathrm{cuboid}(S)$.\n\n**Localizations.** For a point $a\\in\\{0,1\\}^n\\setminus S$, the localization of $S$ at $a$ is the clutter over $[n]$ of the inclusion-wise minimal sets among $\\{\\{i: x_i\\neq a_i\\}: x\\in S\\}$. Up to the labelling of $E$, this is a minor of $\\mathrm{cuboid}(S)$. The paper states that a non-ideal cuboid of degree $\\delta$ has a non-ideal localization on at most $\\delta$ elements. Here the degree is the maximum degree in the Hamming graph induced on $\\{0,1\\}^n\\setminus S$. This is consistent with the definition above, but it is a reconstruction of the authors' definition and should be checked against the source.\n\n**Conjecture (Abdi–Schwarcz 2026).** Let $S\\subseteq\\{0,1\\}^n$ be strictly polar. Then $\\mathrm{cuboid}(S)$ is MFMC if and only if every localization of $S$ is MFMC.\n\nThe \"only if\" direction is trivial because localizations are minors. The content of the conjecture is the \"if\" direction. Without strict polarity it is false: $S=\\{000,110,101,011\\}$ has all localizations MFMC but a non-MFMC cuboid. The paper also gives an equivalent reformulation: if $\\mathcal C$ is ideal and minimally non-MFMC, and there are distinct $u,v$ with $|C\\cap\\{u,v\\}|=1$ for every $C\\in\\mathcal C$, then $2=\\tau(\\mathcal C,\\mathbf 1)>\\nu(\\mathcal C,\\mathbf 1)$.",
+   "source_tex": "\\label{conj:MFMC-local}\nLet $S$ be a strictly polar set-system. Then $\\cuboid(S)$ is MFMC if, and only if, every localization of $S$ is MFMC.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2606.16543-03",
+   "label": null,
+   "attribution": null,
+   "statement": "**Definiciones.** Un *clutter* $\\mathcal C$ sobre un conjunto base finito $E$ es una familia de subconjuntos de $E$ (sus *miembros*) en la que ningún miembro contiene propiamente a otro. Para $w\\in\\mathbb Z_{\\ge0}^E$:\n- $\\tau(\\mathcal C,w)=\\min\\{\\sum_{e\\in B}w_e : B\\subseteq E,\\ B\\cap C\\neq\\emptyset\\ \\forall C\\in\\mathcal C\\}$, el peso mínimo de una cubierta;\n- $\\nu(\\mathcal C,w)$ es el mayor $\\sum_C y_C$ sobre $y\\in\\mathbb Z_{\\ge0}^{\\mathcal C}$ con $\\sum_{C\\ni e}y_C\\le w_e$ para todo $e\\in E$, es decir, el mayor empaquetamiento entero de miembros respetando las capacidades $w$.\n\nSiempre $\\nu\\le\\tau$. $\\mathcal C$ es *MFMC* (max-flow min-cut) si $\\tau(\\mathcal C,w)=\\nu(\\mathcal C,w)$ para todo $w\\in\\mathbb Z_{\\ge0}^E$. $\\mathcal C$ es *ideal* si el poliedro $\\{x\\in\\mathbb R^E_{\\ge0}: \\sum_{e\\in C}x_e\\ge1\\ \\forall C\\in\\mathcal C\\}$ es entero.\n\n*Menores:* para $I,J\\subseteq E$ disjuntos, $\\mathcal C\\setminus I/J$ es el clutter sobre $E\\setminus(I\\cup J)$ formado por los elementos inclusión-minimales de $\\{C\\setminus J: C\\in\\mathcal C,\\ C\\cap I=\\emptyset\\}$. El menor es *propio* si $I\\cup J\\neq\\emptyset$. $\\mathcal C$ es *minimalmente no-MFMC* si no es MFMC pero todo menor propio suyo sí es MFMC.\n\n**Conjetura (Abdi–Schwarcz, 2026).** Sea $\\mathcal C$ un clutter ideal y minimalmente no-MFMC. Si existen elementos distintos $u,v\\in E$ tales que $|C\\cap\\{u,v\\}|=1$ para todo $C\\in\\mathcal C$, entonces $\\tau(\\mathcal C,\\mathbf 1)=2>\\nu(\\mathcal C,\\mathbf 1)$, es decir, $\\tau(\\mathcal C,\\mathbf 1)=2$ y $\\nu(\\mathcal C,\\mathbf 1)=1$.\n\n**Contexto.** En el artículo se presenta como reformulación equivalente de la conjetura siguiente: para un sistema de conjuntos $S$ estrictamente polar, $\\mathrm{cuboid}(S)$ es MFMC si y solo si toda localización de $S$ es MFMC. Las nociones de cuboide, polaridad estricta y localización se definen en el artículo y no aparecen en el fragmento disponible. El enunciado de arriba, en cambio, queda bien definido sin ellas.",
+   "source_tex": "Let $\\cC$ be an ideal minimally non-MFMC clutter. If there exist distinct elements $u,v$ such that $|C\\cap \\{u,v\\}|=1$ for all $C\\in \\cC$, then $2=\\tau(\\cC,\\1)>\\nu(\\cC,\\1)$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2606.16543-04",
+   "label": "replicon",
+   "attribution": "replication conjecture",
+   "statement": "Let $E$ be a finite ground set. A \\emph{clutter} $\\mathcal C$ over $E$ is a family of subsets of $E$ (members) such that no member contains another. A \\emph{cover} of $\\mathcal C$ is a set $B\\subseteq E$ with $B\\cap C\\neq\\emptyset$ for every $C\\in\\mathcal C$. For $w\\in\\mathbb Z_{\\ge 0}^E$ define\n$$\\tau(\\mathcal C,w)=\\min\\{w(B): B \\text{ a cover of } \\mathcal C\\},\\qquad \\nu(\\mathcal C,w)=\\max\\Big\\{\\textstyle\\sum_C y_C:\\ y\\in\\mathbb Z_{\\ge0}^{\\mathcal C},\\ \\sum_{C\\ni e} y_C\\le w_e\\ \\forall e\\in E\\Big\\},$$\ni.e. the minimum weight of a cover and the maximum size of a packing of members (repetitions allowed) using each element $e$ at most $w_e$ times. Always $\\nu\\le\\tau$. Equivalently, with $A$ the 0/1 incidence matrix (rows = members), $\\mathcal C$ is MFMC iff the linear system $Ax\\ge\\mathbf 1,\\ x\\ge\\mathbf 0$ is totally dual integral, i.e. both $\\min\\{w^\\top x: Ax\\ge \\mathbf 1, x\\ge \\mathbf 0\\}$ and its dual $\\max\\{\\mathbf 1^\\top y: A^\\top y\\le w, y\\ge\\mathbf 0\\}$ have integral optimal solutions for all $w\\in\\mathbb Z^E_{\\ge0}$.\n\nMinors: for $e\\in E$, the deletion is $\\mathcal C\\setminus e=\\{C\\in\\mathcal C: e\\notin C\\}$ and the contraction $\\mathcal C/e$ is the clutter of inclusion-minimal sets of $\\{C\\setminus\\{e\\}: C\\in\\mathcal C\\}$, both over $E\\setminus\\{e\\}$. A \\emph{minor} of $\\mathcal C$ is any $\\mathcal C\\setminus I/J$ for disjoint $I,J\\subseteq E$ (order irrelevant). Equivalently, minors correspond to weights $w\\in\\{0,1,\\infty\\}^E$ ($0$ = contract, $\\infty$ = delete).\n\n$\\mathcal C$ \\emph{packs} if $\\tau(\\mathcal C,\\mathbf 1)=\\nu(\\mathcal C,\\mathbf 1)$; it has the \\emph{packing property} if every minor of $\\mathcal C$ (including $\\mathcal C$ itself) packs; it is \\emph{MFMC} if $\\tau(\\mathcal C,w)=\\nu(\\mathcal C,w)$ for all $w\\in\\mathbb Z_{\\ge0}^E$.\n\n\\textbf{Replication conjecture (Conforti–Cornuéjols 1993).} Every clutter with the packing property is MFMC.\n\n(Conventions for the trivial clutters $\\emptyset$ and $\\{\\emptyset\\}$ follow the standard ones of Cornuéjols' book; they do not affect the conjecture.)",
+   "source_tex": "\\label{replicon}\n\tA clutter with the packing property is MFMC.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2606.16543-05",
+   "label": "tau=2",
+   "attribution": null,
+   "statement": "A clutter $\\mathcal C$ over a finite ground set $E$ is a family of subsets of $E$ (its members) none of which contains another. A cover is a set $B\\subseteq E$ meeting every member. The covering number $\\tau(\\mathcal C)$ is the minimum size of a cover, and $\\nu(\\mathcal C)$ is the maximum number of pairwise disjoint members. $\\mathcal C$ packs if $\\tau(\\mathcal C)=\\nu(\\mathcal C)$. For $u\\in E$, the deletion is $\\mathcal C\\setminus u=\\{C\\in\\mathcal C: u\\notin C\\}$ and the contraction $\\mathcal C/u$ is the family of inclusion-minimal sets in $\\{C\\setminus\\{u\\}: C\\in\\mathcal C\\}$, both over $E\\setminus\\{u\\}$. A minor is obtained by a sequence of deletions and contractions, and it is proper if at least one operation is performed. $\\mathcal C$ is minimally non-packing (mnp) if it does not pack but every proper minor packs. $\\mathcal C$ is ideal if the polyhedron $\\{x\\in\\mathbb R^E_{\\ge 0}: \\sum_{e\\in C}x_e\\ge 1\\ \\forall C\\in\\mathcal C\\}$ is integral, i.e. all its vertices are 0/1. Trivial clutters ($\\emptyset$ and $\\{\\emptyset\\}$) pack by the usual convention.\n\nConjecture ($\\tau=2$ conjecture, Cornuéjols–Guenin–Margot 2000): every ideal mnp clutter $\\mathcal C$ satisfies $\\tau(\\mathcal C)=2$.\n\n(Equivalently, it is a statement about the ideal excluded minors for the packing property. It implies the replication conjecture of Conforti–Cornuéjols. By the paper's Theorem, the $\\tau=2$ conjecture for clutters with fewer than $(n-1)^2/4$ elements implies the replication conjecture for clutters with at most $n$ elements.)",
+   "source_tex": "\\label{tau=2}\n\t\tEvery ideal mnp clutter has covering number $2$.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Optimization"
+}

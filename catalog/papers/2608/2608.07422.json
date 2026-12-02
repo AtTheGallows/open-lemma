@@ -1,0 +1,39 @@
+{
+ "arxiv": "2608.07422",
+ "version": "v2",
+ "title": "On the size of $(K_{t_1}, \\ldots, K_{t_k})$-co-critical graphs",
+ "authors": [
+  "Zi-Xia Song"
+ ],
+ "date": "2026-08-07",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "Given integers $k\\ge2$ and $t_1, \\ldots, t_k\\ge2$, we write \\emph{$G \\rightarrow (K_{t_1}, \\ldots, K_{t_k})$} if every $k$-coloring of the edges of a graph $G$ contains a monochromatic copy of $K_{t_i}$ in color $i$ for some $i\\in\\{1, \\ldots, k\\}$. A non-complete graph $G$ is \\emph{$(K_{t_1}, \\ldots, K_{t_k})$-co-critical} if $G \\nrightarrow (K_{t_1}, \\ldots, K_{t_k})$, but $G+e\\rightarrow (K_{t_1}, \\ldots, K_{t_k})$ for every edge $e\\notin E(G)$. Let $r=R(K_{t_1}, \\ldots, K_{t_k})$ denote the Ramsey number. In 1987, Hanson and Toft conjectured that every $(K_{t_1}, \\ldots, K_{t_k})$-co-critical graph $G$ on $n\\ge r$ vertices satisfies \\[|E(G)|\\ge (r-2)n- \\binom{r- 1}{2}.\\] This bound is best possible for every $n\\ge r$. More recently, the present author conjectured that every such graph has minimum degree at least $r-2$. Using the $q$-neighbor bootstrap percolation closure method, here we prove that the Hanson-Toft Conjecture holds asymptotically, provided that the minimum-degree conjecture is true; more precisely, If every $(K_{t_1},\\ldots,K_{t_k})$-co-critical graph has minimum degree at least $r-2$, then there is a constant $C=C(r,k)$ such that every $(K_{t_1},\\ldots,K_{t_k})$-co-critical graph $G$ on $n\\ge r$ vertices satisfies $|E(G)|\\ge (r-2)n-C$.",
+ "problems": [
+  {
+   "id": "2608.07422-01",
+   "label": "HTC",
+   "attribution": "Hanson and Toft",
+   "statement": "All graphs are finite and simple. Let $k\\ge 2$ and $t_1,\\dots,t_k\\ge 2$ be integers. For a graph $G$, write $G\\to(K_{t_1},\\dots,K_{t_k})$ if every coloring of $E(G)$ with colors $1,\\dots,k$ contains, for some $i\\in\\{1,\\dots,k\\}$, a copy of $K_{t_i}$ all of whose edges have color $i$. Let $r=R(K_{t_1},\\dots,K_{t_k})$ be the Ramsey number, i.e. the least $n$ with $K_n\\to(K_{t_1},\\dots,K_{t_k})$. A non-complete graph $G$ is $(K_{t_1},\\dots,K_{t_k})$-co-critical if $G\\not\\to(K_{t_1},\\dots,K_{t_k})$ but $G+e\\to(K_{t_1},\\dots,K_{t_k})$ for every edge $e$ of the complement $\\overline G$.\n\nConjecture (Hanson–Toft, 1987). Every $(K_{t_1},\\dots,K_{t_k})$-co-critical graph $G$ on $n\\ge r$ vertices satisfies\n$$|E(G)|\\ \\ge\\ (r-2)n-\\binom{r-1}{2}.$$\nThe bound is attained for every $n\\ge r$ by $K_{r-2}+\\overline{K_{n-r+2}}$ (join of a clique on $r-2$ vertices with an independent set on $n-r+2$ vertices). The conjecture is for all $k\\ge 2$ and all $t_1,\\dots,t_k\\ge 2$. Known: for $(K_3,K_3)$ ($r=6$), Chen et al. proved the bound $4n-10$ for $n\\ge 56$. The paper proves that, if every co-critical graph has minimum degree at least $r-2$ (Song's conjecture), then $|E(G)|\\ge (r-2)n-C(r,k)$.",
+   "source_tex": "\\label{HTC}\nLet  $r = R(K_{t_1}, \\dots, K_{t_k})$. If $G$ is a $(K_{t_1},\\dots, K_{t_k})$-co-critical graph on $n\\ge r$ vertices, then\n\\begin{align*}\ne(G)\\ge (r - 2)n - \\binom{r - 1}{2}.\n\\end{align*}\n   The bound is best possible for all $n\\ge r$.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2608.07422-02",
+   "label": "c:mindeg",
+   "attribution": "Song",
+   "statement": "All graphs are finite and simple. Let $k\\ge 2$ and $t_1,\\dots,t_k\\ge 2$ be integers. For a graph $G$ write $G\\to(K_{t_1},\\dots,K_{t_k})$ if every coloring of $E(G)$ with colors $\\{1,\\dots,k\\}$ contains, for some $i$, a copy of $K_{t_i}$ all of whose edges have color $i$. A graph $G$ is $(K_{t_1},\\dots,K_{t_k})$-co-critical if $G$ is not complete, $G\\not\\to(K_{t_1},\\dots,K_{t_k})$, and $G+e\\to(K_{t_1},\\dots,K_{t_k})$ for every edge $e\\in E(\\overline{G})$. Let $r=R(K_{t_1},\\dots,K_{t_k})$ be the multicolor Ramsey number.\n\nConjecture (Song): every $(K_{t_1},\\dots,K_{t_k})$-co-critical graph $G$ on $n\\ge r$ vertices satisfies $\\delta(G)\\ge r-2$.\n\nRemarks: (a) every co-critical graph has $n\\ge r$ automatically, because for $n<r$ no graph on $n$ vertices arrows. (b) The bound would be tight, as shown by $K_{r-2}+\\overline{K}_{n-r+2}$. (c) Known cases: $(K_3,K_3)$ with $r=6$ (Galluccio–Simonovits–Simonyi) and $(K_3,K_4)$ with $r=9$ (Casas-Rocha–Snyder–Song). The first open cases include $(K_3,K_5)$ with $r=14$, $(K_3,K_3,K_3)$ with $r=17$, and $(K_4,K_4)$ with $r=18$.",
+   "source_tex": "\\label{c:mindeg}\nLet $r=R(K_{t_1},\\dots,K_{t_k})$ and let $G$ be a $(K_{t_1}, \\ldots,  K_{t_k})$-co-critical graph on $n\\ge r$ vertices.  Then $\\delta(G)\\ge r-2$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Ramsey Theory"
+}

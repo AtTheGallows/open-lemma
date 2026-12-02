@@ -1,0 +1,76 @@
+{
+ "arxiv": "2611.34704",
+ "version": null,
+ "title": "On the equivariant Heegner point main conjecture and refined conjectures of Birch-Swinnerton-Dyer type",
+ "authors": [
+  "Francesc Castella",
+  "Takamichi Sano"
+ ],
+ "date": "2026-11-25",
+ "category": "math.NT",
+ "area": "Number Theory",
+ "abstract": "In 1992, Darmon formulated refined conjectures of Birch and Swinnerton-Dyer type for Heegner points, and proved the ``order of vanishing'' part of his conjectures by a development of Kolyvagin's Euler system arguments. In this paper, for good ordinary primes split in the underlying imaginary quadratic field, we prove the $p$-part of the ``leading coefficient formula'' conjectured by Darmon, as well as its derived strengthening by Bertolini-Darmon. Our method, which also offers a novel perspective on earlier results, is based on the formulation and proof of new equivariant anticyclotomic main conjectures, including an equivariant extension of Perrin-Riou's Heegner point main conjecture.",
+ "problems": [
+  {
+   "id": "2611.34704-06",
+   "label": "EIMC2",
+   "attribution": "Equivariant Bertolini–Darmon–Prasanna main conjecture",
+   "statement": "Setting (only partly recoverable from the excerpt; the full definitions are in the paper). Let E/Q be an elliptic curve (or a weight-2 newform) of conductor N, p a good ordinary prime that splits in an imaginary quadratic field K, p = 𝔭 𝔭̄, with the paper's Heegner hypothesis and further standing assumptions on p and N. Let K_∞/K be the anticyclotomic Z_p-extension. For a ring class field extension L/K of conductor m in the admissible set 𝒩_adm, let L_∞ = L·K_∞ and 𝒢_L = Gal(L_∞/K). Put Λ_L = Z_p[[𝒢_L]]. Let 𝕋_L be the induced/Iwasawa-twisted Galois representation over Λ_L (T = Tate module of E, with local condition 𝕋_L^+ at 𝔭). Λ_L^ur is the completion of the unramified extension of Λ_L (the paper's definition). The equivariant BDP p-adic L-function is 𝓛_{𝔭,L_∞} = Col_{L,𝔭}(loc_𝔭(z̃_{L_∞})) · Col_{L,𝔭}(loc_𝔭(τ z̃^K_{L_∞})) ∈ Λ_L^ur, where z̃_{L_∞} is the Λ_L-adic Heegner point class in Sel(𝕋_L), Col_{L,𝔭} is the Coleman map, loc_𝔭 is localization at 𝔭, and τ is complex conjugation. The 𝔭-strict m-imprimitive Selmer complex is R̃Γ_{𝔭,m}(K,𝕋_L) = Cone( RΓ(G_{K,S},𝕋_L) → RΓ(K_𝔭,𝕋_L) ⊕ ⊕_{v∈S_f, v∤pm} RΓ_{/ur}(K_v,𝕋_L) )[-1], with S = {v | pNm} ∪ {∞}. It is a perfect Λ_L-complex.\nConjecture. For L/K of conductor m ∈ 𝒩_adm: (i) Q(Λ_L) ⊗^L_{Λ_L} R̃Γ_{𝔭,m}(K,𝕋_L) is acyclic, so Q(Λ_L) ⊗ det^{-1}_{Λ_L}(R̃Γ_{𝔭,m}(K,𝕋_L)) ≃ Q(Λ_L) canonically. (ii) Viewing 𝓛_{𝔭,L_∞} in Q(Λ_L^ur) ⊗ det^{-1}(R̃Γ_{𝔭,m}(K,𝕋_L)) through this identification, Λ_L^ur · 𝓛_{𝔭,L_∞} = Λ_L^ur ⊗_{Λ_L} det^{-1}_{Λ_L}(R̃Γ_{𝔭,m}(K,𝕋_L)). For L = K this should be the Iwasawa–Greenberg main conjecture for the BDP/Cassou-Noguès–Hida p-adic L-function. The precise hypotheses, the definitions of Col, z̃ and 𝒩_adm are in the source and are not fully determined by the excerpt.",
+   "source_tex": "\\label{EIMC2}\nLet $L/K$ be a ring class  field extension of conductor $m\\in\\mathscr{N}_{\\rm adm}$. Then the following hold.\n\\begin{itemize}\n\\item[(i)] $Q(\\Lambda_L)\\lotimes_{\\Lambda_L} \\wtrgamma_{\\fp,m}(K,\\TT_L)$ is acyclic; in particular, there is a natural identification\n\\begin{equation}\\label{eq:BDP-acyc}\nQ(\\Lambda_L)\\otimes_{\\Lambda_L} {\\det}_{\\Lambda_L}^{-1}(\\wtrgamma_{\\fp,m}(K,\\TT_L))\\simeq Q(\\Lambda_L).\n\\end{equation}\n\\item[(ii)] Regarding $\\cL_{\\fp,L_\\infty}$ as an element of $Q(\\Lambda_L^{\\rm ur})\\otimes_{\\Lambda_L}{\\det}_{\\Lambda_L}^{-1}(\\wtrgamma_{\\fp,m}(K,\\TT_L))$ via \\eqref{eq:BDP-acyc}, we have\n\\[\n\\Lambda_L^{\\rm ur}\\cdot\\cL_{\\fp,L_\\infty}=\\Lambda_L^{\\rm ur}\\otimes_{\\Lambda_L}{\\det}_{\\Lambda_L}^{-1}(\\wtrgamma_{\\fp,m}(K,\\TT_L)).\n\\]\n\\end{itemize}",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2611.34704-07",
+   "label": "conj BD",
+   "attribution": null,
+   "statement": "Setting (from Castella–Sano; some data are defined in the paper and not reproduced here): E/Q is an elliptic curve, K an imaginary quadratic field satisfying a Heegner hypothesis, p a good ordinary prime for E (split or inert in K in the general statement; the paper's proved results concern p split), with alpha the unit root of x^2 - a_p x + p. K_infty/K is the anticyclotomic Z_p-extension, K_n its n-th layer, Gamma = Gal(K_infty/K), Gamma_n = Gal(K_n/K), Lambda_K = Z_p[[Gamma]], I_Gamma the augmentation ideal, Q_Gamma^k = I_Gamma^k/I_Gamma^{k+1}. z_{K_n} in Z_p ⊗ E(K_n) are the norm-compatible regularized Heegner points (norms of the points z_{p^n} defined in the paper's (alpha reg1), (alpha reg2)), z_{K_infty} = (z_{K_n})_n. Put A_{K_n} = sum_{sigma in Gamma_n} sigma z_{K_n} ⊗ sigma^{-1}, A_{K_infty} = (A_{K_n})_n in E(K_infty) \\hat⊗ Lambda_K, and theta_{K_infty} = A_{K_infty} ⊗ iota(A_{K_infty}) in E(K_infty)^{⊗2} \\hat⊗ Lambda_K, where iota: gamma -> gamma^{-1}. Let r = rank E(K), x = x_1∧...∧x_r for a basis of E(K)/tors. There are an integer varrho >= 0 and an injective derived Bockstein regulator Boc^der_{K_infty} (Sano, 'derived' paper, §3.3), and R^der_{K_infty} := Boc^der(x⊗x) in Q_p ⊗ E(K)^{⊗2} ⊗ Q_Gamma^varrho. Conjecture: (i) theta_{K_infty} lies in E(K_infty)^{⊗2} \\hat⊗ I_Gamma^varrho. (ii) Its image bar theta in E(K_infty)^{⊗2} ⊗ Q_Gamma^varrho lies in E(K)^{⊗2} ⊗ Q_Gamma^varrho and equals c_phi^2 u_K^2 L_p^2 · #Sha(E/K)·Tam(E/K)/#E(K)_tors^2 · R^der_{K_infty}, where L_p = 1 - alpha^{-2} if p is inert in K and (1-alpha^{-1})^2 if p splits, and c_phi, u_K are the constants of the paper's Conjecture 'conj darmon' (modular parametrization constant and unit index; not reproduced in the text given). The precise meaning of varrho, Tam, and the constants requires the source paper.",
+   "source_tex": "\\label{conj BD}\\hfill\n\\begin{itemize}\n\\item[(i)] We have $\\theta_{K_\\infty} \\in E(K_\\infty)^{\\otimes 2}\\widehat \\otimes I_\\Gamma^\\varrho$.\n\\item[(ii)] Moreover, the image $\\overline \\theta_{K_\\infty}$ of $\\theta_{K_\\infty}$ in $E(K_\\infty)^{\\otimes 2}\\otimes_\\ZZ Q_\\Gamma^\\varrho$ is contained in $E(K)^{\\otimes 2}\\otimes_\\ZZ Q_\\Gamma^\\varrho$ and satisfies\n\\[\n\\overline \\theta_{K_\\infty} = c_\\phi^2 u_K^2\\cdot L_p^2\\cdot \\frac{\\# \\sha(E/K)\\cdot {\\rm Tam}(E/K)}{\\# E(K)_{\\rm tors}^2} \\cdot R^{\\rm der}_{K_\\infty},\n\\]\nwhere\n\\begin{equation}\\label{def Lp}\nL_p:=\\begin{cases}\n1-\\alpha^{-2} &\\text{if $p$ is inert in $K$,}\\\\[0.2em]\n(1-\\alpha^{-1})^2 &\\text{if $p$ is split in $K$,}\n\\end{cases}\n\\end{equation}\nand $c_\\phi$, $u_K$ are as in Conjecture~\\ref{conj darmon}.\n\\end{itemize}",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2611.34704-09",
+   "label": "chi EIMC1",
+   "attribution": null,
+   "statement": "Setting (from the paper, not fully reproduced in the excerpt). E/Q is an elliptic curve, p a good ordinary prime split in an imaginary quadratic field K, T=T_pE. L/K is a ring class extension of conductor m in the set N_adm (admissible conductors, defined in the paper), K_infty/K the anticyclotomic Z_p-extension, L_infty=L K_infty, G_L=Gal(L_infty/K), Lambda_L=Z_p[[G_L]]. Take F a subfield of L_infty with L_infty=F K_infty and F∩K_infty=K, Delta=Gal(F/K), so G_L=Delta x Gamma with Gamma=Gal(K_infty/K). For chi in Hom(Delta, Qbar_p^x), put O_chi=Z_p[im chi], Lambda_chi=O_chi[[Gamma]]. TT_L is the Lambda_L-adic representation (T tensor Lambda_L^iota, defined in the paper) and TT_chi=(TT_L)_chi=Lambda_chi ⊗_{Lambda_L,chi} TT_L. Sel(TT_chi)=H^1_{f,m}(K,TT_chi) is the first cohomology of the m-imprimitive Selmer complex (the paper's definition), and H^2_{f,m}(K,TT_chi) is the second cohomology. z_{L_infty,chi} and z^K_{L_infty,chi} are the images in Sel(TT_chi) of the Lambda_L-adic Heegner points z_{L_infty}, z^K_{L_infty} in Sel(TT_L) (defined in the paper). iota is the involution gamma -> gamma^{-1} on Lambda_chi, and X^iota is the twist of X by iota.\n\nConjecture. Let chi in Hom(Delta, Qbar_p^x).\n(i) Sel(TT_chi) has Lambda_chi-rank one.\n(ii) char_{Lambda_chi}( H^2_{f,m}(K,TT_chi)_tors ) = char_{Lambda_chi}( Sel(TT_chi) / Lambda_chi z_{L_infty,chi} ) * char_{Lambda_chi}( Sel(TT_{chi^{-1}})^iota / Lambda_chi z^K_{L_infty,chi^{-1}} ), where \"tors\" means the Lambda_chi-torsion submodule.\nNote: the excerpt does not include the paper's precise definitions of the Heegner classes and Selmer complexes, and it does not say whether the conjecture is stated for all or only for some hypotheses on E, p and m.",
+   "source_tex": "\\label{chi EIMC1}\nLet $\\chi \\in \\widehat \\Delta$.\n\\begin{itemize}\n\\item[(i)] ${\\rm Sel}(\\TT_\\chi)$ has $\\Lambda_\\chi$-rank one.\n\\item[(ii)] We have\n$${\\rm char}_{\\Lambda_\\chi}\\bigl(\\wt H^2_{f,m}(K,\\TT_\\chi)_{\\rm tors}\\bigr) = {\\rm char}_{\\Lambda_\\chi}\\biggl(\\frac{{\\rm Sel}(\\TT_\\chi)}{ \\Lambda_\\chi\\cdot \\wt z_{L_\\infty,\\chi}}\\biggr)\\cdot {\\rm char}_{\\Lambda_\\chi}\\biggl(\\frac{{\\rm Sel}(\\TT_{\\chi^{-1}})^{\\iota}}{\\Lambda_\\chi\\cdot \\wt z_{L_\\infty,\\chi^{-1}}^{K}}\\biggr),$$\nwhere the subscript `tors' denotes the $\\Lambda_\\chi$-torsion submodule.\n\\end{itemize}",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2611.34704-12",
+   "label": "conj der",
+   "attribution": null,
+   "statement": "Setting (from Castella–Sano, relying heavily on the Burns–Sano-type framework [ks]; the full definitions are NOT in the given text). Let $E/\\mathbb{Q}$ be an elliptic curve, $K$ an imaginary quadratic field, $p$ a prime of good ordinary reduction for $E$ that splits in $K$, $T=T_pE$, $V=T\\otimes\\mathbb{Q}_p$, $S$ a suitable finite set of places, $L/K$ a ring class field extension, $L_\\infty/K$ the corresponding anticyclotomic $\\mathbb{Z}_p$-extension tower. $z^{\\rm Hg}_{L_\\infty}$ is the rank-2 Euler system (Heegner element) of [ks, Def. 2.2]. Let $F$ be a finite intermediate field of $L_\\infty/K$ with $E(F)[p]=0$ (so $H^1(G_{F,S},T)$ is $\\mathbb{Z}_p$-free), $G=\\mathrm{Gal}(F/K)$, $z_F^{\\rm Hg}:=\\mathrm{Cor}^2_{L_\\infty/F}(z^{\\rm Hg}_{L_\\infty})\\in\\bigcap^2_{\\mathbb{Z}_p[G]}H^1(G_{F,S},T)$, $\\theta(z_F^{\\rm Hg}):=\\sum_{\\sigma\\in G}\\sigma z_F^{\\rm Hg}\\otimes\\sigma^{-1}$. Let $e=\\dim_{\\mathbb{Q}_p}H^2(G_{K,S},V)$, $\\bm{x}$ a $\\mathbb{Z}_p$-basis of $\\bigwedge^e H^2(G_{K,S},T)_{\\rm tf}$, $I$ the augmentation ideal of $\\mathbb{Z}_p[G]$, $Q=I/I^2$, ${\\rm Boc}_F$ the Bockstein regulator map of [ks, §4.1], $\\widetilde\\eta_K\\in\\mathbb{C}_p\\otimes\\bigwedge^{e+2}H^1(G_{K,S},T)$ the extended special element $\\widetilde\\lambda^{-1}(L_S^*(E/K,1))$ of [ks, Def. 2.11] (leading term of the Hasse–Weil L-function with Euler factors at S removed, w.r.t. $\\bm x$ and $b_K$), and $\\iota_F$ the canonical injection into $\\bigcap^2_{\\mathbb{Z}_p[G]}H^1(G_{F,S},T)\\otimes Q^e$.\n\nConjecture: (i) $\\theta(z_F^{\\rm Hg})$ lies in $\\bigcap^2_{\\mathbb{Z}_p[G]}H^1(G_{F,S},T)\\otimes_{\\mathbb{Z}_p} I^e$. (ii) If $\\widetilde\\eta_K$ is integral, i.e. lies in $\\bigwedge^{e+2}_{\\mathbb{Z}_p}H^1(G_{K,S},T)$, then the image $\\overline\\theta(z_F^{\\rm Hg})$ of $\\theta(z_F^{\\rm Hg})$ in $\\bigcap^2 H^1(G_{F,S},T)\\otimes Q^e$ equals $\\iota_F({\\rm Boc}_F(\\widetilde\\eta_K))$. (A special case of [ks, Conj. 4.1]; an analogue of the p-part of Darmon's conjecture. For ord$_{s=1}L(E/K,s)=1$ it is trivial.)",
+   "source_tex": "\\label{conj der}\\\n\\begin{itemize}\n\\item[(i)]\n$\\theta(z_F^{\\rm Hg})$  lies in ${\\bigcap}_{\\ZZ_p[G]}^2 H^1(G_{F,S},T) \\otimes_{\\ZZ_p} I^e$.\n\\item[(ii)] Moreover, assuming $\\wt \\eta_K$ is integral, i.e. $\\wt \\eta_K \\in  {\\bigwedge}_{\\ZZ_p}^{e+2}H^1(G_{K,S},T)$, the image  $\\overline \\theta(z_F^{\\rm Hg})$ of $\\theta(z_F^{\\rm Hg})$ in ${\\bigcap}_{\\ZZ_p[G]}^2 H^1(G_{F,S},T) \\otimes_{\\ZZ_p} Q^e$ satisfies\n$$\\overline \\theta(z_F^{\\rm Hg}) = \\iota_F({\\rm Boc}_F(\\wt \\eta_K)).$$\n\\end{itemize}",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2611.34704-13",
+   "label": "conj der alg",
+   "attribution": null,
+   "statement": "Setting (only partially recoverable from the excerpt; the full definitions are in the source paper by Castella–Sano and in Kim–Sano–(Burns) [ks], [bks4], [sanoderived]). Let $E/\\mathbb{Q}$ be an elliptic curve, $K$ an imaginary quadratic field, $p$ a prime of good ordinary reduction for $E$ that splits in $K$, and (Hypothesis \"hyp euler\", not given here) suitable further hypotheses hold. Let $F/K$ be a finite abelian extension (ring class field) with $G=\\mathrm{Gal}(F/K)$, $T=T_pE$, $S$ a finite set of places, $G_{F,S}$, $G_{K,S}$ the Galois groups of the maximal extensions unramified outside $S$. Let $e$ be a nonnegative integer related to $\\mathrm{ord}_{s=1}L(E/K,s)=e+1$ (not fully specified here), $I$ the augmentation ideal of $\\mathbb{Z}_p[G]$ and $Q^e=I^e/I^{e+1}$. $z_F^{\\mathrm{Hg}}$ is the rank-2 Euler system element built from Heegner points, and $\\theta(z_F^{\\mathrm{Hg}})$ the associated (derived) Heegner element, defined in the source. $\\mathrm{Boc}_F$ is the Bockstein-type map and $\\iota_F$ a natural map, both defined in the source. The element $\\widetilde\\eta_K^{\\mathrm{alg}}\\in\\bigwedge^{e+2}_{\\mathbb{Z}_p}H^1(G_{K,S},T)$ is\n$$\\widetilde\\eta_K^{\\rm alg}=\\widetilde\\lambda^{-1}\\Big(\\mathrm{Eul}_S\\cdot\\frac{\\#\\text{Ш}(E/K)\\,\\mathrm{Tam}(E/K)}{\\#E(K)_{\\rm tors}^2}\\cdot\\frac{1}{\\sqrt{|D_K|}}\\Omega_{E/K}R_{E/K}\\Big),$$\nwhere $\\widetilde\\lambda$ is the extended period-regulator isomorphism, assuming Ш$(E/K)$ finite.\n\nConjecture. (i) $\\theta(z_F^{\\rm Hg})$ lies in $\\bigcap^2_{\\mathbb{Z}_p[G]}H^1(G_{F,S},T)\\otimes_{\\mathbb{Z}_p}I^e$.\n(ii) Assuming Ш$(E/K)$ finite, the image $\\overline\\theta(z_F^{\\rm Hg})$ of $\\theta(z_F^{\\rm Hg})$ in $\\bigcap^2_{\\mathbb{Z}_p[G]}H^1(G_{F,S},T)\\otimes_{\\mathbb{Z}_p}Q^e$ equals $\\iota_F(\\mathrm{Boc}_F(\\widetilde\\eta_K^{\\rm alg}))$.\n\nNote: the statement is not self-contained; the notions $e$, $\\theta$, $z_F^{\\rm Hg}$, Boc, $\\iota_F$ and Hypothesis \"hyp euler\" are only defined in the source.",
+   "source_tex": "\\label{conj der alg}\\\n\\begin{itemize}\n\\item[(i)] $\\theta(z_F^{\\rm Hg})$ lies in  ${\\bigcap}_{\\ZZ_p[G]}^2 H^1(G_{F,S},T) \\otimes_{\\ZZ_p} I^e$.\n\\item[(ii)] Moreover, assuming the finiteness of $\\sha(E/K)$ (so that $\\wt \\eta_K^{\\rm alg}$ is defined), the image $\\overline \\theta(z_F^{\\rm Hg})$ of $\\theta(z_F^{\\rm Hg})$ in ${\\bigcap}_{\\ZZ_p[G]}^2 H^1(G_{F,S},T) \\otimes_{\\ZZ_p} Q^e$ satisfies\n$$\\overline \\theta(z_F^{\\rm Hg}) = \\iota_F({\\rm Boc}_F(\\wt \\eta_K^{\\rm alg})).$$\n\\end{itemize}",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Arithmetic Geometry"
+}

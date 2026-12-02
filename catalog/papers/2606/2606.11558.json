@@ -1,0 +1,77 @@
+{
+ "arxiv": "2606.11558",
+ "version": "v2",
+ "title": "Measurable matchings in unbalanced graphs",
+ "authors": [
+  "Anton Bernshteyn",
+  "Matt Bowen",
+  "Felix Weilacher"
+ ],
+ "date": "2026-06-10",
+ "category": "math.LO",
+ "area": "Logic",
+ "abstract": "Let $G$ be a locally finite multigraph that is bipartite and \"unbalanced,\" meaning that it has a nontrivial bipartition $(A,B)$ with $\\mathrm{deg}(x) > \\mathrm{deg}(y)$ for all $x \\in A$ and $y \\in B$. We explore matchings in such graphs through the lens of descriptive set theory. In particular, we show that when $G$ is Borel and $μ$ is a Borel probability measure on its vertex set, there is a Borel matching in $G$ that covers $μ$-almost every vertex in $A$. This was previously known only under the assumption that $μ$ is $G$-invariant, which we eliminate using a novel probabilistic approach. We also describe various extra conditions that imply the existence of a Borel matching covering every vertex in $A$. Along the way, we confirm a conjecture of the first and third named authors concerning the existence of Borel independent complete sections in Borel graphs of finite asymptotic separation index. In addition to their intrinsic interest, our results have applications to various other topics, such as edge-colorings, balanced orientations, and equidecomposition theory for group actions. For example, we show that the measurable edge-chromatic number of every Borel multigraph with finite maximum degree $Δ$ is at most $\\lfloor\\frac{3Δ}{2}\\rfloor$, matching Shannon's optimal bound for finite multigraphs. Another example is that paradoxical Borel group actions with finite asymptotic separation index admit paradoxical decompositions with Borel pieces. This refines a result of Marks and Unger.",
+ "problems": [
+  {
+   "id": "2606.11558-01",
+   "label": "conj:asi",
+   "attribution": null,
+   "statement": "Setting. $X$ is a standard Borel space and $G$ is a locally finite Borel graph on $X$: every vertex has finite degree and the edge set is a Borel subset of $X^2$. A Borel bipartition $(A,B)$ of $G$ is a partition $X = A \\sqcup B$ into Borel sets such that every edge joins $A$ to $B$. A Borel matching is a Borel set $M$ of edges in which no two edges share a vertex. $M$ covers $A$ if every $x \\in A$ lies on an edge of $M$. For $S \\subseteq A$, $N_G(S)$ denotes the set of neighbours of $S$.\n\nCombinatorial expansion. The bipartition $(A,B)$ has combinatorial expansion if there is a constant $c > 1$ such that $|N_G(S)| \\ge c\\,|S|$ for every finite $S \\subseteq A$. This reading is inferred from the remark \"any $C>1$ should be enough\" next to Theorem theo:asi. The paper's formal definition is not in the excerpt, so it may differ in detail, for example a multigraph version or a version with $\\varepsilon$.\n\nAsymptotic separation index (Conley–Jackson–Marks–Seward–Tucker-Drob). For $n \\in \\mathbb{N}$, $\\mathrm{asi}(G) \\le n$ means the following. For every $r \\in \\mathbb{N}$ there are Borel sets $U_0, \\dots, U_n$ covering $X$ such that, for each $i$, the graph $G^{r}$ restricted to $U_i$ has only finite connected components. Here $G^r$ joins two vertices at $G$-distance between $1$ and $r$. Then $\\mathrm{asi}(G) = \\min\\{n : \\mathrm{asi}(G) \\le n\\}$, and $\\mathrm{asi}(G) = \\infty$ if no such $n$ exists. This is the standard definition; the paper defers it to its §asi.\n\nConjecture. Let $(A,B)$ be a Borel bipartition of a locally finite Borel graph $G$ with combinatorial expansion. If $\\mathrm{asi}(G) < \\infty$, then $G$ has a Borel matching covering $A$.\n\nKnown context. The paper proves the following:\n- The conclusion holds if $|N(S)| \\ge C|S|$ for some absolute constant $C > 1$.\n- With $\\mathrm{asi}(G) \\le 1$, $C = 2$ suffices.\n- The conclusion holds when $G$ is everywhere 2-ended.\n- It suffices to prove the conjecture for unbalanced bipartitions of multigraphs, i.e. $\\deg(x) > \\deg(y)$ for all $x \\in A$, $y \\in B$.",
+   "source_tex": "\\label{conj:asi}\n            Suppose that a Borel bipartition $(A,B)$ of a locally finite Borel graph $G$ has combinatorial expansion. If $\\asi(G) < \\infty$, then $G$ has a Borel matching covering $A$.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2606.11558-02",
+   "label": "conj:asi_Shannon",
+   "attribution": null,
+   "statement": "**Setting.** A Borel multigraph is a triple $G=(V,E,\\pi)$ where $V$ and $E$ are standard Borel spaces and $\\pi\\colon E\\to [V]^2$ is a Borel map assigning to each edge its two distinct endpoints. So parallel edges are allowed and loops are not; this is the paper's convention, inferred from context. The degree $\\deg(x)$ is the number of edges incident to $x$, counted with multiplicity, and $\\Delta(G)=\\sup_x \\deg(x)$. We assume $\\Delta(G)<\\infty$.\n\n**Borel edge-chromatic number.** $\\chi'_{\\mathsf B}(G)$ is the least $k\\in\\mathbb N$ for which there is a Borel map $c\\colon E\\to\\{1,\\dots,k\\}$ such that $c(e)\\neq c(f)$ whenever $e\\neq f$ share an endpoint.\n\n**Asymptotic separation index.** $\\mathsf{asi}(G)$ is the least $n\\in\\mathbb N$ with the following property. For every $r\\in\\mathbb N$ there are Borel sets $U_0,\\dots,U_n\\subseteq V$ with $\\bigcup_i U_i=V$ such that, for each $i$, every connected component of the graph on $U_i$ is finite, where two vertices of $U_i$ are adjacent when their graph distance in $G$ is at most $r$. If no such $n$ exists, $\\mathsf{asi}(G)=\\infty$. This is the standard definition (Chen–Poulin–Tao–Tserunyan, Bernshteyn–Weilacher); the excerpt does not restate it.\n\n**Conjecture.** If $G$ is a Borel multigraph with $\\Delta(G)<\\infty$ and $\\mathsf{asi}(G)<\\infty$, then $\\chi'_{\\mathsf B}(G)\\le \\lfloor \\tfrac32\\Delta(G)\\rfloor$.\n\n**Known results.**\n- Shannon's theorem gives this bound for finite multigraphs.\n- The paper proves it for $\\chi'_\\mu$ and $\\chi'_\\tau$ in general.\n- The paper proves the Borel version when $G$ has subexponential growth or is everywhere 2-ended.\n- For finite $\\mathsf{asi}$, the paper only proves the weaker bound $\\lfloor 3\\Delta/2\\rfloor+\\mathsf{asi}(G)$.\n- The authors say the conjecture would follow from another conjecture of theirs (\"conj:asi\", not reproduced in the excerpt; apparently about Borel matchings in unbalanced graphs with finite asi).",
+   "source_tex": "\\label{conj:asi_Shannon}\n        If $G$ is a Borel graph with $\\Delta(G) < \\infty$ and $\\asi(G) < \\infty$, then\n        $\n         \\displaystyle   \\chi'_\\mathsf{B}(G) \\leq \\left\\lfloor \\frac{3}{2}\\,\\Delta(G) \\right\\rfloor\n        $.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2606.11558-03",
+   "label": null,
+   "attribution": null,
+   "statement": "Let $X$ be a standard Borel space and $G$ a locally finite Borel graph on $X$ (Borel symmetric irreflexive edge set $E\\subseteq X^2$, every vertex of finite degree). A Borel bipartition $(A,B)$ of $G$ is a partition $X=A\\sqcup B$ into Borel sets such that every edge joins $A$ to $B$. The bipartition is of \\emph{type $(4,3)$} if $\\deg_G(x)=4$ for all $x\\in A$ and $\\deg_G(y)=3$ for all $y\\in B$ (the paper works with multigraphs in general; whether $G$ is required to be simple here is not stated in the excerpt, though \"graph\" suggests simple). A \\emph{Borel matching covering $A$} is a Borel set $M\\subseteq E$ of pairwise disjoint edges such that every $x\\in A$ is incident to some edge of $M$.\nThe \\emph{asymptotic separation index} $\\mathsf{asi}(G)$ is the least $s\\in\\mathbb{N}$ such that for every $n\\in\\mathbb{N}$ there exist Borel sets $U_0,\\dots,U_s$ covering $X$ such that, for each $i$, every connected component of the graph $G^{\\le n}[U_i]$ is finite (where $G^{\\le n}$ joins distinct vertices at $G$-distance at most $n$); $\\mathsf{asi}(G)=\\infty$ if no such $s$ exists.\n\\textbf{Conjecture.} If $(A,B)$ is a Borel bipartition of type $(4,3)$ of a locally finite Borel graph $G$ and $\\mathsf{asi}(G)<\\infty$, then $G$ has a Borel matching covering $A$.\n(This is a special case of the paper's conjecture that the same holds whenever $(A,B)$ has combinatorial expansion; the paper explicitly says this special case is already open.)",
+   "source_tex": "Suppose $(A,B)$ is a bipartition of a locally finite Borel graph $G$ of type $(4,3)$. If $\\asi(G) < \\infty$, then $G$ has a Borel matching covering $A$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2606.11558-04",
+   "label": "conj:coloring_bipartite",
+   "attribution": null,
+   "statement": "Setting. A Borel multigraph $G=(V,E,\\pi)$ consists of a standard Borel space $V$ of vertices, a standard Borel space $E$ of edges, and a Borel map $\\pi$ assigning to each edge its (unordered) pair of distinct endpoints. Parallel edges are allowed; loops are not. $G$ is locally finite, and its maximum degree $\\Delta(G)=\\Delta\\in\\mathbb N$ is finite. Here $\\deg(x)$ counts edges with multiplicity. A bipartition $(A,B)$ of $V$ is a partition into Borel sets such that every edge joins $A$ to $B$. It is called **unbalanced** if it is nontrivial and $\\deg(x)>\\deg(y)$ for all $x\\in A$ and all $y\\in B$. (The paper says \"nontrivial\"; presumably this means $A\\neq\\varnothing$, or that $G$ has edges. Under the degree condition every vertex of $A$ has degree at least 1.)\n\nFor a Borel probability measure $\\mu$ on $V$, the **measurable edge-chromatic number** $\\chi'_\\mu(G)$ is the least $k$ for which there is a Borel proper edge-coloring $c:E'\\to\\{1,\\dots,k\\}$ (adjacent edges, including parallel ones, receive different colors) defined on the set $E'$ of all edges incident to the vertices of some $\\mu$-conull Borel set $V'\\subseteq V$. Equivalently, $c$ is a Borel proper $k$-edge-coloring of $G$ restricted to a $G$-invariant $\\mu$-conull Borel set. The measure $\\mu$ is **not** assumed to be $G$-invariant or quasi-invariant.\n\n**Conjecture** (Bernshteyn–Bowen–Weilacher). If $(A,B)$ is an unbalanced bipartition of a Borel multigraph $G$ of maximum degree $\\Delta\\in\\mathbb N$, then $\\chi'_\\mu(G)\\le\\Delta$ for every Borel probability measure $\\mu$ on $V$.\n\nRemarks. Combinatorially, $\\chi'(G)\\le\\Delta$ holds by Kőnig's theorem, so the only obstruction would be measurable or Borel in nature. The conjecture implies the paper's main theorem: a Borel matching covering $\\mu$-almost every vertex of $A$.",
+   "source_tex": "\\label{conj:coloring_bipartite}\n        Suppose $(A,B)$ is an unbalanced bipartition of a\n        Borel multigraph $G = (V,E,\\pi)$ of maximum degree $\\Delta \\in \\N$. Then $\\chi'_\\mu(G) \\leq \\Delta$ for any probability measure $\\mu$ on $V$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2606.11558-05",
+   "label": "conj:F",
+   "attribution": null,
+   "statement": "Setting. A Borel graph is a simple graph $G$ whose vertex set $V$ is a standard Borel space and whose edge set is a Borel subset of $V\\times V$ (symmetric, irreflexive). (The paper works with Borel multigraphs $G=(V,E,\\pi)$, where $E$ is a standard Borel space of edges and $\\pi$ a Borel map assigning to each edge its pair of endpoints; here $G$ is assumed simple, i.e. no loops or parallel edges.) $G$ has maximum degree $\\Delta\\in\\mathbb N$, i.e. every vertex has at most $\\Delta$ neighbours and some vertex has exactly $\\Delta$. A proper $k$-edge-colouring is a map $c:E\\to\\{1,\\dots,k\\}$ such that edges sharing an endpoint get different colours; it is Borel if $c$ is a Borel map. For a Borel probability measure $\\mu$ on $V$, the measurable chromatic index $\\chi'_\\mu(G)$ is the least $k$ such that there is a $\\mu$-conull Borel set $X\\subseteq V$ (which can be taken to be $G$-invariant, i.e. a union of connected components) for which the induced subgraph $G[X]$ admits a Borel proper $k$-edge-colouring. Equivalently: there is a Borel proper $k$-edge-colouring defined on a Borel set of edges that includes every edge incident to $\\mu$-almost every vertex. No invariance of $\\mu$ is assumed.\n\nConjecture. Let $G$ be a simple Borel graph of maximum degree $\\Delta\\in\\mathbb N$ such that no two vertices of degree $\\Delta$ are adjacent. Then $\\chi'_\\mu(G)\\le\\Delta$ for every Borel probability measure $\\mu$ on $V$.\n\nRemarks. For finite graphs this is Fournier's theorem (a special case of Vizing's Adjacency Lemma). The paper notes the conjecture holds for $\\Delta=3$, and says forthcoming work proves it when the underlying simple graph is acyclic. It implies the paper's Conjecture on unbalanced bipartite simple Borel graphs.",
+   "source_tex": "\\label{conj:F}\n        Let $G = (V,E,\\pi)$ be a simple Borel graph of maximum degree $\\Delta \\in \\N$. Suppose no two vertices of degree $\\Delta$ in $G$ are adjacent. Then $\\chi'_\\mu(G) \\leq \\Delta$ for any probability measure $\\mu$ on $V$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Logic & Model Theory"
+}

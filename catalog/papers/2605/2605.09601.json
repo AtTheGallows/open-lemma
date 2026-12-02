@@ -1,0 +1,99 @@
+{
+ "arxiv": "2605.09601",
+ "version": "v2",
+ "title": "Flip of lattices",
+ "authors": [
+  "Kan Nagano"
+ ],
+ "date": "2026-05-10",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "In this paper, we introduce a new combinatorial operation, called a flip, on arbitrary partially ordered sets. We define a mutation to be a flip that maps a lattice to a lattice. We study properties of flips, and give a necessary and sufficient condition for a flip to be a mutation. We introduce locally mutable lattices and mutable lattices in terms of flips, and prove that mutable lattices are semidistributive. We show that type-A and type-B Cambrian lattices are locally mutable, and those associated with the finite-type Coxeter quivers with different orientations are related also by the sequence of mutations. Finally we introduce a new class of lattices, called Ordovician lattices, as the lattices obtained from Cambrian lattices by iterated mutations. We provide conjectures on the structure of Ordovician lattices and on the compatibility between our mutation and the mutation in the theory of cluster algebras.",
+ "problems": [
+  {
+   "id": "2605.09601-01",
+   "label": null,
+   "attribution": null,
+   "statement": "Setting (Nagano, \"Flip of lattices\", 2026). For a finite poset $P$ and a suitable pair $(A,B)$ of subsets of $P$, the paper defines a combinatorial operation called a *flip* $\\mu_{(A,B)}$, which produces a new poset $\\mu_{(A,B)}(P)$. **The precise definition of the flip, and of which pairs $(A,B)$ are allowed, is NOT included in the excerpt; it must be taken from the paper.** A flip is a *mutation* if both $L$ and $\\mu_{(A,B)}(L)$ are lattices. According to the paper, the mutations of a lattice $L$ can be labelled by atoms (resp. coatoms) of $L$; the mutation attached to an atom $a$ is written $\\mu_a$. A finite lattice $L$ is *locally mutable* if, for every atom $a$ (resp. every coatom), the corresponding mutation $\\mu_a(L)$ exists, i.e. it is defined and gives a lattice. $L$ is *mutable* if every lattice obtained from $L$ by a finite sequence of mutations is locally mutable. (The \"atoms (resp. coatoms)\" wording leaves unclear whether one or both conditions are required.)\n\nConjecture. Let $W$ be a finite Coxeter group and $\\overrightarrow{B}$ an orientation of its Coxeter diagram (a finite-type Coxeter quiver). Then the Cambrian lattice $\\Camb(\\overrightarrow{B})$ (Reading's quotient of the weak order on $W$) is mutable. Equivalently, every \"Ordovician lattice\" (a lattice obtained from a finite-type Cambrian lattice by finitely many mutations) is locally mutable.\n\nThe paper proves that finite-type Cambrian lattices are locally mutable, and confirms the conjecture for types $A_1, A_2, A_3, B_2, B_3$.",
+   "source_tex": "Cambrian lattices of finite-type are mutable.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2605.09601-02",
+   "label": null,
+   "attribution": null,
+   "statement": "Let $(Q,W)$ be a quiver with potential (in the sense of Derksen–Weyman–Zelevinsky) where $Q$ is a finite quiver with no loops and no oriented 2-cycles. Let $\\mathcal{P}(Q,W)$ be its (complete) Jacobian algebra, and assume that $\\dim_k \\mathcal{P}(Q,W)<\\infty$. Let $i$ be a vertex of $Q$, and let $\\mu_i(Q,W)$ be the DWZ mutation of $(Q,W)$ at $i$ (reduced part). For a finite-dimensional algebra $A$, let $\\Tors(A)$ be the complete lattice of torsion classes in $\\mathrm{mod}\\,A$ (finitely generated left modules), ordered by inclusion.\n\nConjecture (Nagano): there exists a *mutation* $\\mu$ (in the sense of the paper: a *flip*, i.e. a specific combinatorial operation on posets defined in the paper, that sends a lattice to a lattice) such that $\\mu(\\Tors(\\mathcal{P}(Q,W)))$ is isomorphic as a lattice to $\\Tors(\\mathcal{P}(\\mu_i(Q,W)))$.\n\nCaveats / ambiguities: (1) the definition of a flip (and thus of a mutation) is NOT given in the excerpt; it is the paper's new notion, apparently parametrized by an element of the lattice (in the Cambrian case the relevant flip is $\\mu_{a_i}$ at the atom $a_i$ corresponding to the vertex $i$, cf. the theorem with $\\mu_{\\eta((i,i+1))}$). It is not stated whether the flip must be the one at the atom corresponding to $i$ or whether any flip is allowed (the statement only says \"there exists a mutation\"). (2) If $\\mathcal{P}(Q,W)$ is not $\\tau$-tilting finite, $\\Tors$ is infinite and it is unclear whether flips are defined for infinite lattices. (3) It is implicitly assumed that $\\mu_i(Q,W)$ also has a finite-dimensional Jacobian algebra (true by DWZ/Keller–Yang for nondegenerate potentials, but not stated).",
+   "source_tex": "Let $(Q,W)$ be a quiver with potential where $Q$ is a quiver such that $Q$ has no loops or 2-cycles.\n  Denote by $\\mathcal{P}(Q,W)$ the Jacobian algebra associated with $(Q,W)$.\n  Assume that $\\dim (\\mathcal{P}(Q,W)) < \\infty$.\n  Then there exists a mutation that maps $L=\\Tors(\\mathcal{P}(Q,W))$ to a lattice isomorphic to\n$L'=\\Tors(\\mathcal{P}(\\mu_i(Q,W)))$.\nHere, $\\Tors(A)$ denotes the lattice of torsion classes of the category of finitely generated left $A$-modules, and $\\mu_i(Q,W)$ is the mutation of $(Q,W)$ at a vertex $i$ of $Q$ \\textnormal{\\cite{MR2480710}}.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2605.09601-03",
+   "label": "conj:mutable implies N-regular",
+   "attribution": null,
+   "statement": "Setting (Nagano, \"Flip of lattices\", 2026). For a finite poset $P$ the paper defines a combinatorial operation called a *flip* (taking $P$ to another poset). A *mutation* is a flip that maps a lattice to a lattice. A finite lattice $L$ is called *locally mutable* or *mutable* according to conditions stated in terms of flips. Presumably \"mutable\" requires every admissible flip of $L$ to be a mutation, and every lattice reached by iterated mutations to have the same property, but **the excerpt does not give the precise definitions of flip, locally mutable, or mutable**. They have to be taken from the paper. The paper proves that mutable lattices are semidistributive. Known examples of mutable lattices are polygons, Boolean lattices $\\{0,1\\}^n$, weak orders of finite Coxeter groups, and the $A_1,A_2,A_3,B_2,B_3$ Cambrian lattices. Locally mutable lattices need not be regular: a 7-element example with non-constant degrees is given.\n\n**Conjecture.** Let $L$ be a finite mutable lattice. Then the underlying undirected simple graph of the Hasse diagram of $L$ (vertices are the elements of $L$, edges are the cover relations) is regular. That is, there is a constant $N$ such that every element of $L$ is covered by or covers exactly $N$ elements in total. Presumably $N$ is the number of atoms (= number of coatoms), but the paper only says \"a constant $N$\". The converse is stated to be false.",
+   "source_tex": "\\label{conj:mutable implies N-regular}\n  Let $L$ be a mutable lattice. Then, in the underlying undirected graph of $\\Hasse(L)$, the degree of every vertex is equal to the constant $N$ (which is called an \\textnormal{$N$-regular graph}).",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2605.09601-04",
+   "label": null,
+   "attribution": null,
+   "statement": "Let $W$ be a finite Coxeter group with Coxeter diagram $\\Gamma$, and let $Q$ be a Coxeter quiver for $W$, i.e. an orientation of $\\Gamma$; equivalently, a Coxeter element $c$ of $W$. Let $\\mathrm{Camb}(Q)$ be the associated (Reading) Cambrian lattice. This is the sublattice and lattice quotient of the right weak order on $W$ formed by the $c$-sortable elements. Conjecture (Nagano, \"Flip of lattices\", 2026): $\\mathrm{Camb}(Q)$ is a mutable lattice.\n\nDefinitions needed but NOT contained in the excerpt:\n- A flip is a combinatorial operation on an arbitrary finite poset that the paper defines.\n- A mutation is a flip that sends a lattice to a lattice. The paper gives a necessary and sufficient condition for this.\n- A lattice is locally mutable or mutable according to definitions in the paper. From context, \"mutable\" presumably means that the required flips exist at every element/edge and that this property persists under all iterated mutations. The paper proves that mutable implies semidistributive.\n\nKnown cases stated in the paper: the conjecture holds for types $A_1, A_2, A_3, B_2, B_3$ (polygons and $\\{0,1\\}^n$ are mutable). The paper also proves that all type-A and type-B Cambrian lattices are locally mutable. Open cases include $A_n$ and $B_n$ for $n\\ge4$, $D_n$, $E_{6,7,8}$, $F_4$, $H_3$, $H_4$, and $I_2(m)$. ($I_2(m)$ is a polygon, so it should be covered by example (1).)\n\nAmbiguity: the precise meaning of flip, mutation and mutable cannot be recovered from the supplied text, so the statement cannot be fixed without the full paper.",
+   "source_tex": "Let $Q$ be a Coxeter quiver corresponding to a finite Coxeter group. Then the Cambrian lattice $\\Camb(Q)$ associated with $Q$ is mutable.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2605.09601-05",
+   "label": "conj:mutation and quiver with potential",
+   "attribution": null,
+   "statement": "Setting (Nagano, \"Flip of lattices\", 2026). For a poset $P$, the paper defines a combinatorial operation called a *flip* (defined in the paper, apparently at an atom or element of the poset; the definition is NOT reproduced in the given excerpt). A *mutation* is a flip that maps a lattice to a lattice.\n\nConjecture. Let $(Q,W)$ be a quiver with potential in the sense of Derksen–Weyman–Zelevinsky, where $Q$ has no loops and no 2-cycles. Let $\\mathcal P(Q,W)$ be its (completed) Jacobian algebra and assume $\\dim_k \\mathcal P(Q,W)<\\infty$. Let $L=\\mathrm{Tors}(\\mathcal P(Q,W))$ be the lattice of torsion classes in the category of finitely generated left $\\mathcal P(Q,W)$-modules, ordered by inclusion. Let $i$ be a vertex of $Q$ and $\\mu_i(Q,W)$ the DWZ mutation at $i$ (taken up to right equivalence / reduced part). Then there is a mutation (a flip of $L$ whose result is a lattice) that maps $L$ to a lattice isomorphic to $L'=\\mathrm{Tors}(\\mathcal P(\\mu_i(Q,W)))$.\n\nAmbiguities: (a) the definition of flip is not given in the excerpt, so the statement is not self-contained; (b) it is unclear whether $i$ is arbitrary (the statement reads \"for every $i$ there is a mutation\", probably at the atom corresponding to the simple $S_i$) or whether a single $i$ is meant; (c) flips appear to be defined for finite posets, while $\\mathrm{Tors}(A)$ is infinite when $A$ is not $\\tau$-tilting finite; the conjecture presumably only makes sense, or is only intended, in the $\\tau$-tilting-finite case.",
+   "source_tex": "\\label{conj:mutation and quiver with potential}\n  Let $(Q,W)$ be a quiver with potential where $Q$ is a quiver such that $Q$ has no loops or 2-cycles.\n  Denote by $\\mathcal{P}(Q,W)$ the Jacobian algebra associated with $(Q,W)$.\n  Assume that $\\dim (\\mathcal{P}(Q,W)) < \\infty$.\n  Then there exists a mutation that maps $L=\\Tors(\\mathcal{P}(Q,W))$ to a lattice isomorphic to\n$L'=\\Tors(\\mathcal{P}(\\mu_i(Q,W)))$.\nHere, $\\Tors(A)$ denotes the lattice of torsion classes of the category of finitely generated left $A$-modules, and $\\mu_i(Q,W)$ is the mutation of $(Q,W)$ at a vertex $i$ of $Q$ \\textnormal{\\cite{MR2480710}}.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2605.09601-06",
+   "label": "conj:structure of Ordovician lattice",
+   "attribution": null,
+   "statement": "Setting (Nagano, \"Flip of lattices\", 2026). For a finite poset $P$ and an atom $a$ of $P$ the paper defines a combinatorial operation, the *flip* $\\mu_a(P)$, which produces another poset; a *mutation* is a flip that sends a lattice to a lattice. A finite lattice is *mutable* if every iterated sequence of flips at atoms stays within lattices (the paper's precise definition is needed). The *finite-type Ordovician orders* are the posets obtained from a Cambrian lattice $\\mathrm{Camb}(c)$ of a finite Coxeter group (equivalently $\\mathrm{Camb}(\\overrightarrow{B}(Q))$ for a weighted quiver $Q$ of Dynkin type, Figure: types A–G with vertex weights $1,2,3$) by a finite sequence of flips at atoms. When such an order is a lattice it is called an Ordovician lattice. A $(2,m)$-polygon is a lattice consisting of $\\hat0,\\hat1$ and two disjoint chains between them, one with 2 edges and one with $m$ edges. A lattice is *polygonal* if $[x,y\\vee z]$ is a polygon (two maximal chains meeting only at their ends) whenever $x\\prec y$ and $x\\prec z$, and dually $[x\\wedge y,z]$ is a polygon whenever $x,y\\prec z$.\n\nConjecture.\n(1) Every finite-type Ordovician order is a lattice; in particular every finite-type Cambrian lattice is mutable.\n(2) If $L$ is a finite-type Ordovician lattice and $a,b$ are atoms of $L$, then $[\\hat0,a\\vee b]$ is a $(2,m)$-polygon for some $m\\ge2$. Moreover $L$ is polygonal.\n(3) Let $L$ be a Dynkin-type Ordovician lattice corresponding to the quiver with labelled arrows $\\overrightarrow{B}$, let $i$ be an atom, and let $Q$ be a weighted quiver satisfying condition $(\\star)$ of the paper with $\\overrightarrow{B}(Q)=\\overrightarrow{B}$. Then $\\mu_i(L)$ corresponds, via the paper's construction (Thm. \"General type Cambrian lattice and ideal polygon\", which reads a labelled quiver off the intervals $[\\hat0,a\\vee b]$ over pairs of atoms), to a labelled quiver isomorphic to $\\overrightarrow{B}(\\mu_i(Q))$, where $\\mu_i(Q)$ is cluster-algebra (Fomin–Zelevinsky) mutation of the weighted quiver.\n\nAmbiguities: the excerpt does not define the flip, \"mutable\", condition $(\\star)$, or the map $Q\\mapsto\\overrightarrow{B}(Q)$. It is also not clear whether \"Ordovician order\" allows flips only at atoms, or how \"polygon\" fixes the chain lengths in (2). The paper is needed to fix these.",
+   "source_tex": "\\label{conj:structure of Ordovician lattice}\n  The following hold:\n  \\begin{enumerate}\n    \\item Every finite-type Ordovician order is a lattice. In particular, every finite-type Cambrian lattice is mutable.\n    \\item Let $L$ be an finite-type Ordovician lattice, and let $a,b$ be its atoms. Then $[0,a\\vee b]$ is a $(2,m)$-polygon for some $m\\geq 2$. Moreover, $L$ is \\emph{polygonal}, \\text{i.e.}, it satisfies that $[x,y\\vee z]$ is a polygon for any $x\\prec y,z$ and $[x\\wedge y, z]$ is a polygon for any $x,y\\prec z$ \\text{\\cite{MR3645055}}.\n    \\item Let $L$ be an Dynkin type Ordovician lattice corresponding to $\\overrightarrow{B}$, and let $i\\in L$ be an atom. Take a weighted quiver $Q$ satisfying ($\\star$) and $\\overrightarrow{B}(Q)=\\overrightarrow{B}$.  Then $\\mu_i(L)$ corresponds to a quiver with labelled arrows isomorphic to $\\overrightarrow{B}(\\mu_{i}(Q))$. Here, the correspondence between an Dynkin type Ordovician lattice and a quiver with labelled arrows is given by \\cref{General type Cambrian lattice and ideal polygon}.\n  \\end{enumerate}",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2605.09601-07",
+   "label": null,
+   "attribution": null,
+   "statement": "Setting (Nagano, \"Flip of lattices\", 2026). A *flip* is a combinatorial operation on a finite poset defined in the paper; a *mutation* is a flip that sends a lattice to a lattice. A lattice is *mutable* (resp. *locally mutable*) under a condition defined in the paper in terms of flips. Type-A Cambrian lattices $\\Camb(\\vec Q)$ for an orientation $\\vec Q$ of the $A_n$ Dynkin diagram are realized on triangulations of a convex $(n+3)$-gon $Q(\\vec Q)$ (the vertices are placed on the upper/lower sides according to the orientation); cover relations correspond to diagonal flips. Type-B Cambrian lattices are realized on centrally symmetric triangulations of a $(2n+2)$-gon: a cover relation replaces one long diagonal by another long diagonal, or a pair of centrally symmetric short diagonals by another such pair. An *Ordovician lattice/order* of type A (resp. B) is any poset obtained from a type-A (resp. type-B) Cambrian lattice by iterated mutations (flips). Its elements keep the labels (triangulations) induced from the original Cambrian lattice.\n\nConjecture. Let $L$ be a type-A or type-B Ordovician order whose labelling (by triangulations / centrally symmetric triangulations) is induced from a type-A or type-B Cambrian lattice, and let $x\\in L$. Assume $L$ is mutable. Then $u(x)$ is the triangulation obtained from $x$ by rotating the polygon so that every vertex goes to the next vertex in the clockwise direction.\n\nAMBIGUITY / MISSING DATA: the map $u$ is defined in a part of the paper (\\cref{the map u}) that is not in the excerpt; it is presumably an automorphism-type map on $L$ built from the flip/mutation structure (e.g. a composition of mutations at all atoms, analogous to a Coxeter element or to the Auslander–Reiten translation $\\tau$), but its exact definition, as well as the precise definitions of flip, mutable, and the polygon labelling convention (where the vertices sit, which direction counts as \"clockwise\"), must be recovered from the source paper. Without them the statement is not pinned down.",
+   "source_tex": "Let $L$ be a type-A or type-B Ordovician order with label induced by a type-A or type-B Cambrian lattice, and let $x\\in L$.\n  Assume that $L$ is mutable.\n  Then, $u(x)$, defined in \\cref{the map u}, is obtained from $x$ by a rotation that sends each vertex to the next vertex in the clockwise direction.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Posets & Lattices"
+}

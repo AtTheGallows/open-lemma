@@ -1,0 +1,52 @@
+{
+ "arxiv": "2607.25611",
+ "version": "v2",
+ "title": "Extremal Families for the Erdős--Kleitman Problem: The Missing Constructions",
+ "authors": [
+  "Cheng Chi",
+  "Yan Wang"
+ ],
+ "date": "2026-07-28",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "For integers $n\\ge s\\ge2$, let $e(n,s)$ be the maximum size of a family $\\mathcal F\\subseteq2^{[n]}$ with no $s$ pairwise disjoint members. The problem of determining $e(n,s)$, now called the Erdős--Kleitman problem, is closely related to the well-known Erdős matching problem. Frankl and Kupavskii posed a meta-conjecture predicting that the maximum is always attained by a weighted family. Fix $m\\ge3$, write $n=ms+c$ with $0\\le c<s$, and set $\\ell=s-c$. For $0\\le k\\le m$, let $a_k=ms-kc-1$. For $A\\in\\binom{[n]}{a_k}$, define \\[ \\mathcal H^k(m,s,\\ell;A):= \\{F\\subseteq[n]: k|F|+|F\\cap A|\\ge m(k+1)\\}. \\] This defines a unified class of weighted families with matching number less than $s$. Among these families, $\\mathcal H^0$, $\\mathcal H^1$, and $\\mathcal H^m$ were previously known to be extremal in different ranges of $c$. We show that for $1\\le k\\le m-1$, all families $\\mathcal H^k$ are uniquely extremal in some ranges of $c$. More precisely, we prove that for every $m\\ge3$ and every $1\\le k\\le m-1$, there exist constants $α=α(m,k)>0$, $β=β(m,k)>0$ and an integer $s_0=s_0(m,k)$ such that, for all integers $s\\ge s_0$ and all integers $c$ with $0\\le c<s$, the only extremal families for $e(n,s)$ are the families $\\mathcal H^k(m,s,\\ell;A)$ with $A\\in\\binom{[n]}{a_k}$ whenever $βs^{(k-1)/k}\\le c\\le αs^{k/(k+1)}$. In particular, this result determines an infinite number of new extremal families for the Erdős--Kleitman problem and verifies the Frankl--Kupavskii meta-conjecture in these ranges. This also provides a quantitative extension of the result of Kupavskii and Sokolov on the extremality of $\\mathcal H^1$.",
+ "problems": [
+  {
+   "id": "2607.25611-01",
+   "label": "conj:FK-meta",
+   "attribution": "Frankl–Kupavskii",
+   "statement": "For integers $n\\ge s\\ge 2$, let $e(n,s)$ denote the maximum of $|\\mathcal F|$ over all families $\\mathcal F\\subseteq 2^{[n]}$ that contain no $s$ pairwise disjoint members (i.e. matching number $\\nu(\\mathcal F)<s$). For a weight function $w\\colon[n]\\to\\mathbb R_{\\ge 0}$ define\n\\[ \\mathcal F(w)=\\Big\\{F\\subseteq[n] : \\sum_{x\\in F} w(x)\\ge 1\\Big\\}. \\]\nIf $\\sum_{i=1}^n w(i)<s$ then $\\nu(\\mathcal F(w))<s$ (an $s$-matching would give $s>\\sum_i w(i)\\ge s$).\n\n**Conjecture (Frankl–Kupavskii meta-conjecture).** For all integers $n\\ge s\\ge 2$ there is a $w\\colon[n]\\to\\mathbb R_{\\ge0}$ with $\\sum_{i=1}^n w(i)<s$ such that $|\\mathcal F(w)|=e(n,s)$.\n\n(Notes: the statement only asks that *some* extremal family is weighted, not that all are. Pairwise disjointness of $s$ members is understood for $s$ distinct members; the empty set may belong to $\\mathcal F$ only if $s$... in practice $\\emptyset\\notin\\mathcal F$ for an extremal family when $s\\ge2$, since $\\emptyset$ is disjoint from everything; this convention does not affect the statement as weighted families never contain $\\emptyset$.)",
+   "source_tex": "\\label{conj:FK-meta}\n        For any integers $n\\ge s\\ge2$, the maximum in the definition of $e(n,s)$ is attained by a family $\\mathcal F(w)$ for some $w\\colon [n]\\to\\mathbb R_{\\ge0}$ satisfying $\\sum_{i=1}^n w(i)<s$.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2607.25611-02",
+   "label": "pconj",
+   "attribution": "Frankl–Kupavskii",
+   "statement": "For integers $n\\ge s\\ge 2$, let $e(n,s)$ be the maximum size of a family $\\mathcal F\\subseteq 2^{[n]}$ (arbitrary subsets of $[n]=\\{1,\\dots,n\\}$, the empty set allowed) that contains no $s$ pairwise disjoint members, i.e. matching number $\\nu(\\mathcal F)<s$. For integers $m\\ge1$, $s\\ge2$ and $\\ell$ with $1\\le \\ell\\le s$, put $n=s(m+1)-\\ell$ and define\n$$\\mathcal P(m,s,\\ell)=\\{F\\subseteq[n]: |F|+|F\\cap[\\ell-1]|\\ge m+1\\}.$$\n(This equals $\\{F:\\sum_{x\\in F}w(x)\\ge1\\}$ for $w=2/(m+1)$ on $[\\ell-1]$ and $1/(m+1)$ elsewhere, with total weight $s-1/(m+1)<s$, so $\\nu(\\mathcal P)<s$.)\nConjecture (Frankl–Kupavskii): if $s\\ge2$, $m\\ge1$ and $1\\le\\ell\\le\\lceil s/2\\rceil$, then $e(s(m+1)-\\ell,\\,s)=|\\mathcal P(m,s,\\ell)|$.",
+   "source_tex": "\\label{pconj}\n        Suppose that $s\\ge2$, $m\\ge1$ and $n=s(m+1)-\\ell$ for some $\\ell$ with $1\\le\\ell\\le \\lceil s/2\\rceil$.\n        Then\n        \\[\n                e(n,s)=|\\mathcal P(m,s,\\ell)|.\n        \\]",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2607.25611-03",
+   "label": "conj:complete-classification",
+   "attribution": null,
+   "statement": "For integers $n\\ge s\\ge 2$ let $e(n,s)$ be the maximum of $|\\mathcal F|$ over families $\\mathcal F\\subseteq 2^{[n]}$ containing no $s$ pairwise disjoint members (i.e. matching number $\\nu(\\mathcal F)<s$). Write $n=ms+c$ with $0\\le c<s$ and set $\\ell=s-c$, so that $n=s(m+1)-\\ell$. For $0\\le k\\le m$ put $a_k=ms-kc-1$ and, for $A\\in\\binom{[n]}{a_k}$,\n$$\\mathcal H^k(m,s,\\ell;A)=\\{F\\subseteq[n]:\\ k|F|+|F\\cap A|\\ge m(k+1)\\},$$\nwith $\\mathcal H^k(m,s,\\ell)$ denoting any such family (all are isomorphic). Let $\\mathcal P(m,s,\\ell)$ be the Frankl–Kupavskii family. **It is not defined in the supplied text**; the standard definition (Frankl–Kupavskii) is $\\mathcal P(m,s,\\ell)=\\{F\\subseteq[n]: |F|+|F\\cap[\\ell-1]|\\ge m+1\\}$, and we assume that here.\n\nConjecture: for every $n,s$ as above,\n$$e(n,s)=\\max\\{|\\mathcal H^0(m,s,\\ell)|,|\\mathcal H^1(m,s,\\ell)|,\\dots,|\\mathcal H^m(m,s,\\ell)|,|\\mathcal P(m,s,\\ell)|\\},$$\nand every extremal family is isomorphic to one of the candidates that attains this maximum.\n\nAmbiguities: (i) the definition of $\\mathcal P$ is missing from the excerpt. (ii) The paper works with $m\\ge 3$, but the conjecture says \"for every $n$ and $s$\", so it is unclear whether the cases $m\\in\\{1,2\\}$ (where other results and extremal families are known, e.g. Kleitman for $c\\in\\{0,s-1\\}$) are included. (iii) \"Isomorphic\" means equal up to a permutation of $[n]$.",
+   "source_tex": "\\label{conj:complete-classification}\n        For every $n$ and $s$ with $n=sm+c=s(m+1)-\\ell$, we have\n        \\[\n                e(n,s)=\\max\\left\\{|\\mathcal H^0(m,s,\\ell)|, |\\mathcal H^1(m,s,\\ell)|,\\ldots,|\\mathcal H^m(m,s,\\ell)|,|\\mathcal P(m,s,\\ell)|\\right\\}.\n        \\]\n        Moreover, every extremal family is isomorphic to one of the\n        candidates attaining this maximum.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Hypergraphs & Set Systems"
+}

@@ -1,0 +1,41 @@
+{
+ "arxiv": "2609.25128",
+ "version": "v4",
+ "title": "Sub-quorum colorings of graphs",
+ "authors": [
+  "Haobo Ma",
+  "Rafik Sahbi",
+  "Zhang Wenlin"
+ ],
+ "date": "2026-09-20",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "A sub-quorum coloring is a partial vertex coloring in which every colored vertex sees at least half of its colored closed neighborhood in its own color. We study the maximum number of colors $\\psq(G)$ from structural, algorithmic and extremal viewpoints. Every $2$-independent set yields a sub-quorum coloring, so $\\psq(G)\\geβ_2(G)$. We prove the degree bound $\\psq(G)\\le Δ(G)|V(G)|/(Δ(G)+δ(G)-1)$ for $δ(G)\\ge2$, and obtain an exact matching characterization for graphs of maximum degree at most three. Consequently every cubic graph of order $n$ satisfies $n/2\\le\\psq(G)\\le3n/5$, with a stability identity at the upper endpoint. For trees we give an edge representation and a linear-time dynamic program that computes both $\\psq(T)$ and an optimal coloring; we also show on the double star $S_{2,2}$ that $\\psq$ can exceed the dissociation number even on trees. We prove NP-completeness even for bipartite graphs and determine exact values for several classical families. For rectangular grids, we formulate the conjecture $\\psq(G_{m,n})=β_2(G_{m,n})=F(m,n)$, recover the dissociation-number formula from known $3$-path vertex-cover results, prove the ladder case directly, and verify the conjecture for every fixed width $2\\le m\\le11$; widths $3$ through $11$ use exact transfer certificates. For hypercubes we prove $\\psq(Q_n)=β_2(Q_n)=2^{n-1}$ for every $n\\ge2$. Finally, a Nordhaus--Gaddum argument gives $\\psq(G)+\\psq(\\overline G)>\\log_2 |V(G)|$ and leads to a complementary upper-bound problem.",
+ "problems": [
+  {
+   "id": "2609.25128-01",
+   "label": "conj:grid",
+   "attribution": "Rectangular-grid conjecture",
+   "statement": "Let $G$ be a finite simple graph. A \\emph{sub-quorum coloring} of $G$ is a partial vertex coloring, i.e. a set $C\\subseteq V(G)$ of colored vertices together with a map $c:C\\to\\mathbb{N}$, such that for every colored vertex $v\\in C$,\n\\[ |\\{u\\in N[v]\\cap C : c(u)=c(v)\\}| \\ \\ge\\ \\tfrac12\\,|N[v]\\cap C|, \\]\nwhere $N[v]$ is the closed neighborhood. (Uncolored vertices impose no condition.) Let $\\psi_{sq}(G)$ be the maximum number of distinct colors used (number of nonempty color classes) over all sub-quorum colorings of $G$. Let $\\beta_2(G)$ be the dissociation number: the maximum size of a set $S\\subseteq V(G)$ inducing a subgraph of maximum degree at most $1$; giving each vertex of such $S$ its own color is a sub-quorum coloring, so $\\psi_{sq}(G)\\ge\\beta_2(G)$.\n\nLet $G_{m,n}=P_m\\,\\square\\,P_n$ be the $m\\times n$ rectangular grid graph, and\n\\[ F(m,n)=\\max\\Big\\{\\lceil m/2\\rceil\\lceil 2n/3\\rceil+\\lfloor m/2\\rfloor\\lfloor n/3\\rfloor,\\ \\lceil n/2\\rceil\\lceil 2m/3\\rceil+\\lfloor n/2\\rfloor\\lfloor m/3\\rfloor\\Big\\}. \\]\nIt is known (Brešar et al. 2013; Jakovac–Taranenko 2013) that $\\beta_2(G_{m,n})=F(m,n)$ for all $m,n\\ge1$.\n\n\\textbf{Conjecture.} For all integers $m,n\\ge2$, $\\psi_{sq}(G_{m,n})=\\beta_2(G_{m,n})=F(m,n)$; equivalently $\\psi_{sq}(G_{m,n})\\le F(m,n)$.\n\nThe paper proves this for all $n$ when $2\\le m\\le 11$ (by symmetry also $2\\le n\\le 11$), so the open case is $m,n\\ge 12$.",
+   "source_tex": "\\label{conj:grid}\nFor all integers $m,n\\ge2$,\n\\[\n\\boxed{\\psq(G_{m,n})=\\beta_2(G_{m,n})=F(m,n).}\n\\]",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2609.25128-02",
+   "label": "conj:ng-upper",
+   "attribution": null,
+   "statement": "Let $G=(V,E)$ be a finite simple graph and $\\overline G$ its complement. For $v\\in V$ let $N[v]=\\{v\\}\\cup N(v)$ be the closed neighborhood. A \\emph{sub-quorum coloring} of $G$ is a pair $(S,c)$ where $S\\subseteq V$ is the set of colored vertices and $c:S\\to\\mathbb N$ is a coloring (no properness required) such that for every $v\\in S$,\n\\[\n\\bigl|\\{u\\in N[v]\\cap S : c(u)=c(v)\\}\\bigr| \\;\\ge\\; \\tfrac12\\,\\bigl|N[v]\\cap S\\bigr| .\n\\]\nLet $\\psi_{sq}(G)$ be the maximum of $|c(S)|$, the number of distinct colors used, over all sub-quorum colorings of $G$. (Examples: $\\psi_{sq}(K_n)=2$ for $n\\ge 2$, $\\psi_{sq}(\\overline{K_n})=n$; and $\\psi_{sq}(G)\\ge\\beta_2(G)$, the dissociation number.)\n\nConjecture: for every graph $G$ of order $n\\ge 2$, $\\psi_{sq}(G)+\\psi_{sq}(\\overline G)\\le n+2$.",
+   "source_tex": "\\label{conj:ng-upper}\nFor every graph $G$ of order $n\\ge2$,\n\\[\n\\psq(G)+\\psq(\\overline G)\\le n+2.\n\\]",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Graph Colouring"
+}

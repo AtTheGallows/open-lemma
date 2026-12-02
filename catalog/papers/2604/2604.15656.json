@@ -1,0 +1,53 @@
+{
+ "arxiv": "2604.15656",
+ "version": "v1",
+ "title": "Positive and negative 3-energies of graphs",
+ "authors": [
+  "Zhengbo Chen",
+  "Zhouningxin Wang",
+  "Xiao-Dong Zhang"
+ ],
+ "date": "2026-04-17",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "For a simple graph $G$ with $n$ vertices, let $A_G$ denote the adjacency matrix of $G$, and let $λ_1(G) \\geq λ_2(G) \\geq \\dots \\geq λ_n(G)$ be its eigenvalues. For an integer $p \\geq 2$, the positive $p$-energy and negative $p$-energy of $G$, denoted $\\mathcal{E}^+_p(G)$ and $\\mathcal{E}^-_p(G)$, are defined as follows: $\\mathcal{E}^+_p(G) = \\sum_{λ_i(G) > 0} |λ_i(G)|^p$ and $\\mathcal{E}^-_p(G) = \\sum_{λ_i(G) < 0} |λ_i(G)|^p,$ respectively. Tang, Liu, and Wang proposed a conjecture that, for any integer $p \\geq 2$, every connected $n$-vertex graph $G$ satisfies $\\mathcal{E}^+_p(G) \\geq \\mathcal{E}^+_p(P_n)$. Akbari, Kumar, Mohar, and Pragada conjectured that, for any $p \\geq 2$, every connected $n$-vertex graph $G$ satisfies $\\mathcal{E}^-_p(G) \\geq \\mathcal{E}^-_p(K_n)$, and they proved this conjecture for $p \\geq 4$. In this paper, we prove that every connected $n$-vertex graph, except for $K_1$, $K_2$, and $P_3$, satisfies $\\mathcal{E}^+_3(G) \\geq \\frac{\\sqrt{5}}{2}n$. Moreover, we show that for any integer $p \\geq 3$, every connected $n$-vertex graph $G$ satisfies $\\mathcal{E}^-_p(G) \\geq \\mathcal{E}^-_p(K_n)$, which improves upon the previously known result.",
+ "problems": [
+  {
+   "id": "2604.15656-01",
+   "label": "conj p=2",
+   "attribution": null,
+   "statement": "Let $G$ be a finite simple (undirected, loopless, no multiple edges) connected graph on $n\\ge 1$ vertices, with adjacency matrix $A_G$ and eigenvalues $\\lambda_1\\ge\\cdots\\ge\\lambda_n$. Define the positive and negative square energies\n$$s^+(G)=\\mathcal{E}_2^+(G)=\\sum_{\\lambda_i>0}\\lambda_i^2,\\qquad s^-(G)=\\mathcal{E}_2^-(G)=\\sum_{\\lambda_i<0}\\lambda_i^2.$$\nConjecture (Elphick, Farber, Goldberg, Wocjan, 2016): for every connected $n$-vertex graph $G$,\n$$\\min\\{s^+(G),\\,s^-(G)\\}\\ \\ge\\ n-1.$$\n(Equality holds e.g. for $K_n$, where $s^-=n-1$, and for trees/bipartite graphs one has $s^+=s^-=m\\ge n-1$. Known: true for bipartite, regular, complete multipartite, unicyclic, cactus graphs and others; best general bound $\\min\\{s^+,s^-\\}\\ge 3n/4$ (Akbari–Kumar–Mohar 2025) and $\\ge n-\\gamma(G)$ (Zhang 2024).)",
+   "source_tex": "\\label{conj p=2}\nFor every connected $n$-vertex graph $G$, $$\\min\\{\\mathcal{E}_2^+({G}), ~\\mathcal{E}_2^-({G})\\} \\geq n - 1.$$",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2604.15656-02",
+   "label": "conj:positive",
+   "attribution": null,
+   "statement": "Let $G$ be a finite simple undirected graph (no loops, no multiple edges) on $n$ vertices with adjacency matrix $A_G$ and eigenvalues $\\lambda_1(G)\\ge\\cdots\\ge\\lambda_n(G)$. For an integer $p\\ge 2$ define the positive $p$-energy $\\mathcal{E}^+_p(G)=\\sum_{i:\\,\\lambda_i(G)>0}\\lambda_i(G)^p$. Let $P_n$ be the path on $n$ vertices; its eigenvalues are $2\\cos(k\\pi/(n+1))$, $k=1,\\dots,n$, so $\\mathcal{E}^+_p(P_n)=\\sum_{k=1}^{\\lfloor n/2\\rfloor}2^p\\cos^p\\!\\big(\\tfrac{k\\pi}{n+1}\\big)$.\n\nConjecture (Tang, Liu, Wang). For every integer $n\\ge 1$, every integer $p\\ge 2$, and every connected simple graph $G$ on $n$ vertices,\n$$\\mathcal{E}^+_p(G)\\ \\ge\\ \\mathcal{E}^+_p(P_n).$$\n\nRemark: for $p=2$, $\\mathcal{E}^+_2(P_n)=n-1$, so the $p=2$ case is exactly the positive half of the Elphick–Farber–Goldberg–Wocjan conjecture $\\mathcal{E}^+_2(G)\\ge n-1$, which is still open (the best known bound is $3n/4$). The paper under discussion proves only $\\mathcal{E}^+_3(G)\\ge \\tfrac{\\sqrt5}{2}n$ for connected $G\\notin\\{K_1,K_2,P_3\\}$, which is weaker than the conjectured $p=3$ bound (asymptotically $\\approx 1.698\\,n$).",
+   "source_tex": "\\label{conj:positive}\nLet $n$ and $p$ be two positive integers with $p\\geq 2$. For every connected $n$-vertex graph $G$, $$\\mathcal{E}^+_p({G}) \\geq \\mathcal{E}^+_p({P_{n})}.$$",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2604.15656-03",
+   "label": "conj:negative",
+   "attribution": null,
+   "statement": "Let $G$ be a finite simple undirected graph (no loops, no multiple edges) on $n\\ge 1$ vertices, let $A_G$ be its adjacency matrix and $\\lambda_1(G)\\ge\\dots\\ge\\lambda_n(G)$ its (real) eigenvalues. For an integer $p\\ge 2$ define the negative $p$-energy $\\mathcal{E}^-_p(G)=\\sum_{i:\\lambda_i(G)<0}|\\lambda_i(G)|^p$. Conjecture (Akbari, Kumar, Mohar, Pragada): for every integer $p\\ge 2$ and every connected $n$-vertex graph $G$, $\\mathcal{E}^-_p(G)\\ge \\mathcal{E}^-_p(K_n)=n-1$ (the spectrum of $K_n$ is $n-1$ once and $-1$ with multiplicity $n-1$). Status: AKMP proved it for $p\\ge 4$, and the present paper proves it for all integers $p\\ge 3$. Hence, as stated (integer $p$), the only remaining open case is $p=2$, i.e. $\\sum_{\\lambda_i<0}\\lambda_i^2\\ge n-1$ for every connected graph, which is exactly the negative half of the 2016 square-energy conjecture of Elphick, Farber, Goldberg and Wocjan ($\\min\\{\\mathcal{E}^+_2,\\mathcal{E}^-_2\\}\\ge n-1$). (If $p$ were allowed to be real, the range $2<p<3$ would also remain open; the source specifies integers.)",
+   "source_tex": "\\label{conj:negative}\nLet $n$ and $p$ be two positive integers with $p\\geq 2$. For every connected $n$-vertex graph $G$, $$\\mathcal{E}^-_p({G}) \\geq \\mathcal{E}^-_p({K_{n})}.$$",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Spectral Graph Theory"
+}

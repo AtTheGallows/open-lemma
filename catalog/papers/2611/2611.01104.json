@@ -1,0 +1,28 @@
+{
+ "arxiv": "2611.01104",
+ "version": "v1",
+ "title": "Secant dimensions and bilinear decomposition widths for finite Heisenberg groups",
+ "authors": [
+  "Nguyen Bich Van",
+  "Nguyen Trung Kien"
+ ],
+ "date": "2026-10-31",
+ "category": "math.AG",
+ "area": "Algebraic Geometry",
+ "abstract": "Let $G=UT_3(\\F_q)$ be the finite Heisenberg group. We study the image closures and secant varieties of a family of equivariant bilinear maps between representations induced from central characters. Evaluation at a basepoint identifies the ambient space with $M_{q^2}(\\C)$. A single channel is represented by $A^T\\operatorname{diag}(d)B$, with $A$ and $B$ in prescribed twisted-convolution algebras. We prove that its affine image closure has dimension $3q^2-2$ for every central-character pair and that its affine second-secant closure has the expected dimension for every prime power $q$. For $q\\ge3$, the proof constructs two differential images with zero intersection. We also prove a subgroup-lifting theorem for channel parameterizations on finite abelian groups with bicharacter coefficients: a parameter point with differential rank $r(3|H|-2)$ on a subgroup $H$ extends by zero to a parameter point with differential rank $r(3|K|-2)$ on the ambient group $K$, provided that every parameter vector is nonzero. Exact Jacobian certificates determine all secant dimensions for $q=2,3,4,5$, with generic widths $2,4,6,9$. The lifting theorem yields specified higher-secant dimensions on infinite families of extension fields. Attainment of the dimension lower bound for arbitrary $q$ remains a conjecture.",
+ "problems": [
+  {
+   "id": "2611.01104-01",
+   "label": "conj:general-fusion",
+   "attribution": "Generic fusion width",
+   "statement": "Let $q$ be a prime power and $G=UT_3(\\mathbb F_q)$ the Heisenberg group of upper unitriangular $3\\times3$ matrices over $\\mathbb F_q$, with center $Z\\cong\\mathbb F_q$ and $G/Z\\cong\\mathbb F_q^2$. Fix a nontrivial additive character $\\psi$ of $\\mathbb F_q$. For $s\\in\\mathbb F_q$ let $\\mathcal H_s=\\mathrm{Ind}_Z^G(\\psi_s)$ with $\\psi_s(z)=\\psi(sz)$; then $\\dim\\mathcal H_s=q^2$. For $s,t\\in\\mathbb F_q$ the paper considers a family of $G$-equivariant bilinear maps $\\mathcal H_s\\times\\mathcal H_t\\to(\\text{output induced representation})$ (\"fusion channels\"). Evaluation at a basepoint identifies the ambient space of such maps with $M_N(\\mathbb C)$, $N=q^2$, and a single channel is the matrix\n$$M=A^{T}\\,\\mathrm{diag}(d)\\,B,\\qquad d\\in\\mathbb C^{N},$$\nwhere $A$ ranges over a prescribed $q^2$-dimensional twisted-convolution algebra $\\mathcal C_s$ (functions on $\\mathbb F_q^2$ with convolution twisted by the bicharacter $\\psi(s\\,\\omega(\\cdot,\\cdot))$, $\\omega$ the standard symplectic form; for $s\\neq0$ it is $\\cong M_q(\\mathbb C)$, for $s=0$ it is commutative) and $B$ ranges over $\\mathcal C_t$. The paper proves that the Zariski closure of the set of single channels has dimension $3q^2-2$ for every $(s,t)$. Define the generic width $r_{\\rm gen}(q;s,t)$ as the least $r$ such that the map $(A_i,d_i,B_i)_{i=1}^r\\mapsto\\sum_{i=1}^r A_i^T\\mathrm{diag}(d_i)B_i$ is dominant onto $M_{q^2}(\\mathbb C)$ (equivalently, the $r$-th affine secant closure of the one-channel variety fills $M_{q^2}(\\mathbb C)$).\n\nConjecture: for every prime power $q$ and all $s,t\\in\\mathbb F_q$,\n$$r_{\\rm gen}(q;s,t)=\\left\\lceil\\frac{q^4}{3q^2-2}\\right\\rceil.$$\n(The right side is the dimension-count lower bound; the conjecture is equivalent to nondefectivity at the first filling order.)\n\nAmbiguity note: the provided excerpt does not fully specify the exact realization of the twisted-convolution algebras (choice of cocycle/basis, transpose conventions), nor how the output character and output kernel $d$ depend on $(s,t)$; these must be taken from the paper's earlier sections. The untwisted case $s=t=0$ is a special case of Conjecture 5.1 of Baños et al. (2019) on group-based phylogenetic models (abelian group $\\mathbb F_q^2$).",
+   "source_tex": "\\label{conj:general-fusion}\nFor every prime power \\(q\\) and every \\(s,t\\in\\F_q\\),\n\\begin{equation}\n r_{\\rm gen}(q;s,t)\n =\n \\left\\lceil\\frac{q^4}{3q^2-2}\\right\\rceil.\n\\label{eq:main-conjecture}\n\\end{equation}",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "General Algebraic Geometry"
+}

@@ -1,0 +1,28 @@
+{
+ "arxiv": "2609.35361",
+ "version": "v1",
+ "title": "Disproof of the dominating Hadwiger conjecture",
+ "authors": [
+  "Freddie Illingworth",
+  "Raphael Steiner"
+ ],
+ "date": "2026-09-28",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "Hadwiger's conjecture (1943) states that every graph $G$ with chromatic number at least $t$ contains a $K_t$-model: a collection of $t$ vertex-disjoint connected subgraphs $T_1,\\dots,T_t$ such that for all $1\\le i<j\\le t$ some vertex in $T_j$ has a neighbour in $T_i$. Replacing \"some\" in this definition by \"every\" gives rise to the significantly stronger notion of a dominating $K_t$-model introduced by Illingworth and Wood (2024). They raised the question whether every graph of chromatic number at least $t$ contains a dominating $K_t$-model. This statement is a significant strengthening of Hadwiger's conjecture and has come to be known as the dominating Hadwiger conjecture. We provide our own exposition of a disproof of this conjecture found by ChatGPT 6 Astra Ultra. The construction is the complement of a pseudorandom triangle-free graph that is obtained by randomly subsampling a block geometric graph based on the Suzuki-Tits ovoid.",
+ "problems": [
+  {
+   "id": "2609.35361-01",
+   "label": null,
+   "attribution": "Hadwiger 1943",
+   "statement": "Let $t\\ge 1$ be an integer and let $G$ be a finite simple graph (undirected, no loops or multiple edges, not necessarily connected). Let $\\chi(G)$ denote the chromatic number of $G$, i.e. the least $k$ such that $V(G)$ admits a proper $k$-colouring. A graph $H$ is a minor of $G$ if $H$ can be obtained from a subgraph of $G$ by contracting edges. Equivalently, $G$ contains $K_t$ as a minor iff $G$ has a $K_t$-model: vertex-disjoint connected subgraphs $T_1,\\dots,T_t$ such that for every $1\\le i<j\\le t$ some vertex of $T_i$ is adjacent to some vertex of $T_j$.\n\nConjecture (Hadwiger, 1943): for every positive integer $t$, every graph $G$ with $\\chi(G)\\ge t$ contains $K_t$ as a minor.\n\nKnown status: proved for $t\\le 6$ ($t=5,6$ depend on the Four Colour Theorem); open for every $t\\ge 7$. The paper only cites this conjecture as motivation. What the paper disproves is the much stronger 'dominating' version (every $T_j$ vertex has a neighbour in $T_i$), not this statement.",
+   "source_tex": "For every positive integer $t$, every graph $G$ with $\\chi(G)\\ge t$ contains $K_t$ as a minor.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Graph Colouring"
+}

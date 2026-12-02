@@ -1,0 +1,54 @@
+{
+ "arxiv": "2609.17806",
+ "version": "v1",
+ "title": "Effective Hecke eigenvalue equidistribution over the Atkin--Lehner subspaces",
+ "authors": [
+  "Aarya J. Kumar",
+  "Sargam Mondal",
+  "Erick Ross",
+  "Hui Xue"
+ ],
+ "date": "2026-09-15",
+ "category": "math.NT",
+ "area": "Number Theory",
+ "abstract": "For a fixed prime $p$, let $μ_p$ denote the $p$-adic Plancherel measure. Then the first main goal of this paper is to prove effective (and moreover explicit) $μ_p$-equidistribution of the $p$-th Hecke eigenvalues over the Atkin--Lehner subspaces $S_k^σ(N) \\subseteq S_k(N)$ and $S_k^{\\operatorname{new}, σ}(N) \\subseteq S_k^{\\operatorname{new}}(N)$. We then highlight five applications of this explicit equidistribution result. For the first application, we generalize Kim's vertical analog of the Atkin--Serre conjecture to the Atkin--Lehner setting. For the second application, we obtain explicit bounds on the number of newforms $f \\in S_k^{\\operatorname{new}, σ}(N)$ for which $p$ is extremal over $S_k^{\\operatorname{new}, σ}(N)$. For the third application, we prove explicit asymptotics for the number of $\\mathbb{F}_{p^r}$-points on the modular Jacobian $J_0(N),$ as well as on its factors $J_0^{\\operatorname{new}}(N),$ $J_0^σ(N),$ and $J_0^{\\operatorname{new}, σ}(N)$. We also make explicit an asymptotic result of Serre concerning point counts of the modular curves $X_0(N)$. For the fourth application, we generalize lower bounds due to Murty and Sinha on the sizes of large $\\mathbb{Q}$-simple factors of $J_0(N)$ to analogous bounds for $J_0^σ(N)$. Finally, for the fifth application (the details of which are given in a separate paper), we use our explicit equidistribution result to prove that only finitely many modular Jacobians are supersingular modulo any fixed prime.",
+ "problems": [
+  {
+   "id": "2609.17806-01",
+   "label": null,
+   "attribution": null,
+   "statement": "Let $k\\ge 4$ be an even integer and $N\\ge 1$. Let $H_k(N)$ denote the set of normalized Hecke eigen-newforms $f(z)=\\sum_{n\\ge1}a_f(n)q^n$ of weight $k$, level $N$ and trivial nebentypus (so $a_f(1)=1$; the coefficients $a_f(n)$ are the unnormalized ones, satisfying Deligne's bound $|a_f(p)|\\le 2p^{(k-1)/2}$). Suppose $f\\in H_k(N)$ does not have complex multiplication. Conjecture (Atkin–Serre): for every $\\epsilon>0$ there is a constant $c(f,\\epsilon)>0$ such that for all primes $p$ (implicitly $p\\nmid N$, the source does not say so explicitly; for $p\\mid N$ the coefficient is $0$ or of size $p^{k/2-1}$, so this changes the statement only at finitely many primes)\n$$|a_f(p)|\\ \\ge\\ c(f,\\epsilon)\\,p^{(k-3)/2-\\epsilon}.$$\nEquivalently, for normalized eigenvalues $\\lambda_f(p)=a_f(p)/p^{(k-1)/2}\\in[-2,2]$: $|\\lambda_f(p)|\\gg_{f,\\epsilon} p^{-1-\\epsilon}$. In particular $a_f(p)\\neq 0$ for all sufficiently large $p$ (this contains a Lehmer-type nonvanishing statement). The paper only cites the conjecture as motivation and proves \"vertical\" analogues; it does not prove the conjecture.",
+   "source_tex": "Fix a non-CM newform $f \\in H_k (N)$ of weight $k \\geq 4.$ Then\n    $\\left| a_f(p) \\right| \\gg_\\epsilon p^{(k - 3)/2 - \\epsilon}$.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2609.17806-02",
+   "label": null,
+   "attribution": null,
+   "statement": "Let $N\\ge 1$ and $k\\ge 4$ be integers and let $f(z)=\\sum_{n\\ge1} a_f(n)q^n\\in S_k^{\\mathrm{new}}(N)$ (trivial nebentypus, $\\Gamma_0(N)$) be a normalized Hecke eigen-newform ($a_f(1)=1$) that does not have complex multiplication. The coefficients $a_f(p)$ are the unnormalized Hecke eigenvalues, so Deligne's bound gives $|a_f(p)|\\le 2p^{(k-1)/2}$. Conjecture (Atkin–Serre, Serre 1981): for every $\\epsilon>0$ there exists a constant $c(f,\\epsilon)>0$ such that for all primes $p$ (implicitly: all sufficiently large primes, or all primes $p\\nmid N$; the constant absorbs finitely many exceptions only if they are nonzero, so the standard reading is \"for all sufficiently large primes $p$\")\n$$|a_f(p)|\\ \\ge\\ c(f,\\epsilon)\\,p^{(k-3)/2-\\epsilon}.$$\nIn particular this would imply $a_f(p)\\neq 0$ for all large $p$ (e.g. Lehmer-type nonvanishing for $\\Delta$ at primes). Ambiguity note: the source writes only \"$\\gg_\\epsilon$\", leaving implicit that the implied constant may depend on $f$ and that the statement is for $p\\to\\infty$.",
+   "source_tex": "Fix a non-CM newform $f \\in S_k^\\nw(N)$ of weight $k \\geq 4.$ Then\n    $\\left| a_f(p) \\right| \\gg_\\epsilon p^{(k - 3)/2 - \\epsilon}$.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2609.17806-03",
+   "label": "conj:gen-Maeda",
+   "attribution": null,
+   "statement": "Notation. For N \\ge 1, let S_2^{new}(N) be the space of weight-2 newform cusp forms on \\Gamma_0(N) with trivial character. For each prime \\ell \\mid N, let W_\\ell be the Atkin–Lehner involution. A sign pattern \\sigma assigns a sign \\sigma(\\ell)\\in\\{\\pm1\\} to each prime \\ell\\mid N, and S_2^{new,\\sigma}(N) is the subspace on which W_\\ell acts as \\sigma(\\ell) for every \\ell\\mid N. For a prime p \\nmid N, let \\mathbf{T}_p^{new,\\sigma}(N,2)(x)\\in\\mathbb{Z}[x] be the characteristic polynomial of the Hecke operator T_p acting on S_2^{new,\\sigma}(N). For a newform f=\\sum a_n(f)q^n, let K_f=\\mathbb{Q}(a_n(f): n\\ge1) be its coefficient field.\n\nConjecture (Generalized Maeda, weight 2; after Kimball 2021, Conjecture A / Question 4).\n(1) For 100% of levels N, i.e. on a set of N of natural density 1, the polynomial \\mathbf{T}_p^{new,\\sigma}(N,2)(x) is irreducible over \\mathbb{Q}. The source leaves the quantifiers over p and \\sigma implicit: presumably for a fixed p and every sign pattern \\sigma, or for every \\sigma and every p\\nmid N.\n(2) There is a constant d_0 such that \\mathbb{Q}(a_p(f)) = K_f for every N, every sign pattern \\sigma, every newform f\\in S_2^{new,\\sigma}(N) with [K_f:\\mathbb{Q}]\\ge d_0, and every prime p\\nmid N.\n\nAmbiguities. It is not stated whether N in part (2) ranges over all levels or only over the density-one set from part (1). CM forms and forms with inner twists are not excluded. The literal reading of (2), with all N allowed, appears to be false. For example, a CM newform of level p^2 attached to \\mathbb{Q}(\\sqrt{-p}) (Gross's A(p)) has a_\\ell = 0 for inert \\ell \\nmid N, so \\mathbb{Q}(a_\\ell)=\\mathbb{Q}, while [K_f:\\mathbb{Q}] grows at least like h(-p).",
+   "source_tex": "\\label{conj:gen-Maeda}\n    ~\n    \\begin{enumerate}\n        \\item The Hecke polynomials $\\mathbf{T}_p^{\\nw, \\sigma}(N, 2)(x)$ are irreducible for $100\\%$ of $N$.\n        \\item\n        There exists a $d_0$ such that\n        $\\mathbb{Q} \\left( a_p(f) \\right) = K_{f}$ for all newforms $f \\in S_2^{\\nw, \\sigma}(N)$\n        with $[ K_{{f}} : \\mathbb{Q}] \\ge d_0$ and all primes $p \\nmid N$.\n    \\end{enumerate}",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Modular & Automorphic Forms"
+}

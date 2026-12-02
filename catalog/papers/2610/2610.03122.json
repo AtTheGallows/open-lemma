@@ -1,0 +1,28 @@
+{
+ "arxiv": "2610.03122",
+ "version": "v1",
+ "title": "Series-parallel extensions and Ehrhart positivity",
+ "authors": [
+  "Yao Li",
+  "Sihong Shao"
+ ],
+ "date": "2026-10-02",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "We prove Ehrhart positivity for series-parallel matroids and extend this result to all series-parallel extensions of multi-path matroids. A formula for the Ehrhart coefficients of series-parallel matroids is derived and used to prove strict positivity. An extension criterion based on weighted lattice-point counts is established. Recursive formulas for lattice-point counts are derived, and the recursion is shown to preserve a class of polynomials with nonnegative coefficients. We finally construct a connected transversal matroid with a negative Ehrhart coefficient, disproving the conjecture of Ferroni, Morales, and Panova that every connected matroid whose base polytope admits a subdivision into series-parallel matroid base polytopes is Ehrhart positive.",
+ "problems": [
+  {
+   "id": "2610.03122-01",
+   "label": "conj:matching-ehrhart-positive",
+   "attribution": null,
+   "statement": "Let $G=(V,E)$ be a finite simple graph (no loops, no multiple edges; not necessarily connected or bipartite; $E$ may be empty). Its matching polytope is $\\mathcal M(G)=\\operatorname{conv}\\{\\mathbf 1_M\\in\\{0,1\\}^E : M\\subseteq E \\text{ a matching}\\}\\subset\\mathbb R^E$. Equivalently, by Edmonds' theorem, $\\mathcal M(G)=\\{x\\in\\mathbb R^E_{\\ge0}: \\sum_{e\\ni v}x_e\\le1\\ \\forall v\\in V,\\ \\sum_{e\\subseteq S}x_e\\le (|S|-1)/2\\ \\forall S\\subseteq V \\text{ with } |S| \\text{ odd}\\}$. It is a lattice polytope with respect to $\\mathbb Z^E$ and has dimension $|E|$. Hence its Ehrhart function $i(\\mathcal M(G),t)=\\#\\big(t\\,\\mathcal M(G)\\cap\\mathbb Z^E\\big)$, for $t\\in\\mathbb Z_{\\ge0}$, is a polynomial in $t$ of degree $|E|$.\n\n**Conjecture.** For every finite simple graph $G$, $\\mathcal M(G)$ is Ehrhart positive: every coefficient of $i(\\mathcal M(G),t)$ in the monomial basis $1,t,t^2,\\dots,t^{|E|}$ is nonnegative.\n\n(Note on terminology: the source does not define \"Ehrhart positive\". In the literature the term means either that all coefficients are nonnegative or that all are strictly positive. The statement above uses the weaker reading, nonnegativity. The strict reading asks that every coefficient be $>0$; the leading, second-highest and constant coefficients are always $>0$, so the two readings differ only in the coefficients of $t^1,\\dots,t^{|E|-2}$. A counterexample to the nonnegative version refutes both readings. A proof of the nonnegative version settles the original only under the nonnegative reading.)\n\nContext, not part of the conjecture: positivity is known for forests, even cycles $C_{2m}$ ($m\\ge2$) and $K_{2,n}$ ($n\\ge1$). There is computational evidence for $K_{m,n}$ with $1\\le m,n\\le5$.",
+   "source_tex": "\\label{conj:matching-ehrhart-positive}\nMatching polytopes of finite simple graphs are Ehrhart positive.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Polytopes & Discrete Geometry"
+}

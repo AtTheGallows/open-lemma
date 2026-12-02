@@ -1,0 +1,28 @@
+{
+ "arxiv": "2606.21548",
+ "version": "v1",
+ "title": "Determining decomposition thresholds for long odd cycles",
+ "authors": [
+  "Bertille Granet",
+  "Daniel Horsley"
+ ],
+ "date": "2026-06-19",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "An $\\ell$-cycle decomposition of a graph $G$ is a set of $\\ell$-cycles in $G$ whose edge sets partition the edge set of $G$. The $\\ell$-cycle decomposition threshold $δ_{C_\\ell}$ is then the least real number such that any $n$-vertex graph $G$ with minimum degree at least $(δ_{C_\\ell}+o(1))n$ has an $\\ell$-cycle decomposition if and only if $\\ell$ divides $|E(G)|$ and each vertex of $G$ has even degree. Nash-Williams' famous conjecture on triangle decompositions states, asymptotically, that $δ_{C_3}=\\frac{3}{4}$. A very recent breakthrough result of Delcourt and Postle completely resolved this conjecture, however, Glock, Kühn, and Osthus have posed the problem of determining $δ_{C_\\ell}$ for larger odd values of $\\ell$ (the behaviour of $δ_{C_\\ell}$ for even $\\ell$ is different and well understood). A natural generalisation of Nash-Williams' conjecture implies that $δ_{C_\\ell}=\\frac{\\ell}{2\\ell-2}$ for all odd $\\ell \\geq 3$. Here we prove that this conjecture holds for all $\\ell \\geq 73$.",
+ "problems": [
+  {
+   "id": "2606.21548-01",
+   "label": "conj:odd",
+   "attribution": null,
+   "statement": "All graphs are finite and simple. For an integer $\\ell\\ge 3$, a $C_\\ell$-decomposition of a graph $G$ is a set of $\\ell$-cycles in $G$ whose edge sets partition $E(G)$. $G$ is $C_\\ell$-divisible if $\\ell$ divides $|E(G)|$ and every vertex of $G$ has even degree. The $C_\\ell$-decomposition threshold $\\delta_{C_\\ell}$ is the infimum of all real $\\delta\\in[0,1]$ with this property: for every $\\varepsilon>0$ there is $n_0$ such that every $C_\\ell$-divisible graph $G$ on $n\\ge n_0$ vertices with $\\delta(G)\\ge(\\delta+\\varepsilon)n$ has a $C_\\ell$-decomposition.\n\nConjecture (Glock–Kühn–Osthus problem; generalised Nash-Williams). For every odd $\\ell\\ge 3$,\n$$\\delta_{C_\\ell}=\\frac12+\\frac{1}{2(\\ell-1)}=\\frac{\\ell}{2\\ell-2}.$$\n\nStatus: the lower bound $\\delta_{C_\\ell}\\ge \\frac{\\ell}{2\\ell-2}$ holds for every odd $\\ell$, via complete balanced bipartite graphs with an $\\frac{n}{2(\\ell-1)}$-regular graph added inside each part and a perfect matching removed. The case $\\ell=3$ is Nash-Williams' conjecture in asymptotic form, settled by Delcourt–Postle. Granet–Horsley prove the case $\\ell\\ge 73$. Bryant–Dukes–Horsley–Maenhaut–Montgomery showed $\\delta_{C_\\ell}\\le\\frac12+\\frac{1}{2(\\ell-1)-2}$ for all odd $\\ell\\ge5$. The open cases are therefore the odd $\\ell$ with $5\\le\\ell\\le 71$.",
+   "source_tex": "\\label{conj:odd}\n    For all odd $\\ell\\geq 3$, we have $\\delta_{C_\\ell}=\\frac{1}{2}+\\frac{1}{2(\\ell-1)}$.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Extremal Graph Theory"
+}

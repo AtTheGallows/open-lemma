@@ -1,0 +1,30 @@
+{
+ "arxiv": "2607.15503",
+ "version": "v1",
+ "title": "Lattice slices, Ehrhart polynomials, and magic positivity of generalized parking-function polytopes",
+ "authors": [
+  "Charlie Hill",
+  "Ambrose Luo",
+  "Vu Trinh",
+  "Andrés R. Vindas-Meléndez"
+ ],
+ "date": "2026-07-16",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "For $\\mathbf{b}=(b_1,\\dots,b_n)\\in\\mathbb{Z}_{>0}^n$, a $\\mathbf{b}$-parking function is a sequence $(β_1,\\dots,β_n)$ of positive integers whose nondecreasing rearrangement $β_1'\\leβ_2'\\le\\cdots\\leβ_n'$ satisfies $β_i'\\le b_1+\\cdots+b_i$. The $\\mathbf{b}$-parking-function polytope $\\mathfrak{X}_n(\\mathbf{b})$ is the convex hull of all $\\mathbf{b}$-parking functions of length $n$ in $\\mathbb{R}^n$. We prove that every lattice slice of $\\mathfrak{X}_n(\\mathbf{b})$, obtained by fixing one coordinate at an integer value, is itself a $\\mathbf{b}'$-parking-function polytope of one dimension less, with an explicit parameter vector $\\mathbf{b}'$; this yields a recursion for the number of lattice points of $\\mathfrak{X}_n(\\mathbf{b})$. We further show that every dilate of a $\\mathbf{b}$-parking-function polytope is a translate of another such polytope, that the number of lattice points is a polynomial function of $\\mathbf{b}$, and we deduce an explicit formula for the Ehrhart polynomial of $\\mathfrak{X}_n(\\mathbf{b})$ for arbitrary $\\mathbf{b}$ as a finite sum indexed by draconian sequences, resolving a problem of Hanada, Lentfer, and Vindas-Meléndez; an equivalent formula was recently obtained, independently, by Liu and Thawinrak in a closely related setting. In the special case $\\mathbf{b}=(a,b,\\dots,b)$, we obtain an explicit closed form and a generating function for the Ehrhart polynomial. As an application, we classify magic positivity in the two-parameter family $\\mathfrak{X}_n(a,b)=\\mathfrak{X}_n(a,b,\\dots,b)$: the polytope $\\mathfrak{X}_n(a,b)$ is magic positive if and only if $(n,a,b)\\ne(2,1,1)$. Thus, we answer a problem posed by Ferroni and Higashitani for $\\mathfrak{X}_n(a,b)$. Our result extends recent work of Liu and Zhang on partial permutahedra and leads us to conjecture that magic positivity holds for every $\\mathfrak{X}_n(\\mathbf{b})$ with $n\\ge3$.",
+ "problems": [
+  {
+   "id": "2607.15503-01",
+   "label": "conj:magicgeneral",
+   "attribution": null,
+   "statement": "**Definitions.** Let $n\\ge1$ and $\\mathbf b=(b_1,\\dots,b_n)\\in\\mathbb Z_{>0}^n$. A $\\mathbf b$-parking function of length $n$ is a sequence $(\\beta_1,\\dots,\\beta_n)$ of positive integers whose nondecreasing rearrangement $\\beta'_1\\le\\cdots\\le\\beta'_n$ satisfies $\\beta'_i\\le b_1+\\cdots+b_i$ for every $i$. The $\\mathbf b$-parking-function polytope $\\mathfrak X_n(\\mathbf b)\\subset\\mathbb R^n$ is the convex hull of all $\\mathbf b$-parking functions of length $n$. It is a lattice polytope of dimension $d=n$ (full-dimensional, since $b_1\\ge1$ gives $(1,\\dots,1)$ and the points $(1,\\dots,1)+e_i$).\n\nLet $P$ be a $d$-dimensional lattice polytope with Ehrhart polynomial $\\mathrm{ehr}_P(t)=\\#(tP\\cap\\mathbb Z^n)$. Since $t^i(1+t)^{d-i}$, $i=0,\\dots,d$, form a basis of the polynomials of degree $\\le d$, we can write uniquely\n$$\\mathrm{ehr}_P(t)=\\sum_{i=0}^{d} m_i\\,t^i(1+t)^{d-i},\\qquad m_i\\in\\mathbb Q .$$\nThe \"magic transform\" is $\\sum_i m_i y^i$. $P$ is **magic positive** if $m_i\\ge0$ for all $i$. This is the notion of Ferroni–Higashitani and Liu–Zhang. Our reconstruction is consistent with the paper's data: $\\mathrm{ehr}_{PF_2}(t)=(t+1)(t+2)/2$ gives $m_1=-1/2$, and the transform $1+\\tfrac{59}{6}y+\\tfrac{115}{3}y^2+54y^3$ reported for $\\mathbf b=(2,3,1)$ has $m_0=1$. By Brändén, magic positivity implies that the $h^*$-polynomial is real-rooted.\n\n**Conjecture.** For every $n\\ge3$ and every $\\mathbf b\\in\\mathbb Z_{>0}^n$, $\\mathfrak X_n(\\mathbf b)$ is magic positive. Equivalently, since the paper proves the case $n\\le2$ (where every $\\mathbf b=(a,b)$), $PF_2=\\mathfrak X_2(1,1)$ is the only $\\mathbf b$-parking-function polytope that is not magic positive.\n\n**Already known.**\n- The paper proves the case $\\mathbf b=(a,b,\\dots,b)$ for all $n$.\n- The case $\\mathbf b=(a,1,\\dots,1)$ is Liu–Zhang's result for partial permutahedra.\n- Avila–Ferroni–Morales cover cases with large coefficients.",
+   "source_tex": "\\label{conj:magicgeneral}\nFor every $n\\ge3$ and every $\\vb\\in\\Z_{>0}^n$, the polytope $\\X_n(\\vb)$ is magic positive.\nEquivalently, the classical parking-function polytope $PF_2=\\X_2(1,1)$ is the only $\\vb$-parking-function polytope that is not magic positive.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Polytopes & Discrete Geometry"
+}

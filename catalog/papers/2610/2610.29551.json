@@ -1,0 +1,27 @@
+{
+ "arxiv": "2610.29551",
+ "version": "v1",
+ "title": "Subsequential Version of Breiman's Conjecture",
+ "authors": [
+  "Volodymyr Pavlenkov"
+ ],
+ "date": "2026-10-21",
+ "category": "math.PR",
+ "area": "Probability & Statistics",
+ "abstract": "We study randomly weighted sums \\[ T_n=\\frac{\\sum_{i=1}^n X_iY_i}{\\sum_{i=1}^n Y_i}, \\] where $(X_i)$ and $(Y_i)$ are independent sequences of i.i.d. random variables, with nonnegative weights $Y_i$, motivated by Breiman's conjecture. We introduce the class $ISSV$ of $I$-subsequentially slowly varying tails and establish a subsequential analogue of Darling's maximum--sum theorem. This provides a subsequential generalization of Breiman's slowly varying theorem and, as a corollary, resolves the slowly varying case of his conjecture. We also establish a subsequential analogue of Breiman's nonzero-index theorem, characterizing the existence of nondegenerate subsequential limits, distinct in distribution from $X_1,$ by the failure of slow variation of the integrated tail, for weight $Y_1$ with tail distributions outside the class $ISSV$. Finally, we formulate the subsequential separation principle, prove it under a finite-second-moment assumption, and show that its general validity would imply the nonzero-index case of Breiman's conjecture.",
+ "problems": [
+  {
+   "id": "2610.29551-01",
+   "label": "conj_subsequential_separation",
+   "attribution": "Subsequential separation principle",
+   "statement": "Setting. Let $Y,Y_1,Y_2,\\dots$ be i.i.d. nonnegative random variables, nondegenerate at $0$, with tail $H(x)=\\mathbb P(Y_1>x)$. Let $X,X_1,X_2,\\dots$ be i.i.d. copies of a nondegenerate integrable real random variable $X$, independent of $(Y_i)$. Put $S_n=\\sum_{i=1}^n Y_i$ and\n$$T_n(X)=\\frac{\\sum_{i=1}^n X_iY_i}{S_n}\\quad\\text{on }\\{S_n>0\\}$$\n(with a fixed convention on $\\{S_n=0\\}$, e.g. $T_n=0$; this event has vanishing probability). Define the quadratic concentration\n$$d_n=\\mathbb E\\Big[\\frac{\\sum_{i=1}^n Y_i^2}{S_n^2}\\,\\mathbf 1\\{S_n>0\\}\\Big]\\in[0,1].$$\n(This is the definition consistent with the identity $\\mathbb E T_n(X)^2=\\operatorname{Var}(X)\\,d_n+\\mu^2\\mathbb P(S_n>0)$, $\\mu=\\mathbb E X$, used in the paper; the exact definition of $d_n$ is not shown in the excerpt.)\n\nConjecture (subsequential separation principle). Fix the law of $Y$ and a nondegenerate integrable $X$. Suppose that for two deterministic sequences $n_k\\uparrow\\infty$, $m_k\\uparrow\\infty$,\n$$T_{n_k}(X)\\xrightarrow{d}Z_1,\\quad T_{m_k}(X)\\xrightarrow{d}Z_2,\\quad d_{n_k}\\to d_1,\\quad d_{m_k}\\to d_2.$$\nThen $d_1\\neq d_2\\implies \\mathcal L(Z_1)\\neq\\mathcal L(Z_2)$.\n\nKnown: true if $\\mathbb E X^2<\\infty$ (then $\\lim d=\\operatorname{Var}(Z)/\\operatorname{Var}(X)$ along the subsequence), and for $X=U_\\alpha+\\sigma G$ (symmetric $\\alpha$-stable, $1<\\alpha<2$, plus an independent Gaussian). Open for general integrable $X$. Its validity would imply the nonzero-index case of Breiman's conjecture: if $T_n(X)\\Rightarrow Z$ nondegenerate with $\\mathcal L(Z)\\neq\\mathcal L(X)$, then $H\\in RV_{-\\beta}$ for some $\\beta\\in(0,1)$.",
+   "source_tex": "\\label{conj_subsequential_separation}\nLet $X$ be a nondegenerate integrable random variable.\nSuppose that, for two deterministic sequences\n$n_k,m_k\\uparrow\\infty$,\n\\[\nT_{n_k}(X)\\dto Z_1,\n\\qquad\nT_{m_k}(X)\\dto Z_2,\n\\]\nand\n\\[\nd_{n_k}\\to d_1,\n\\qquad\nd_{m_k}\\to d_2.\n\\]\nThen\n\\[\nd_1\\ne d_2\n\\quad\\Longrightarrow\\quad\n\\Law(Z_1)\\ne\\Law(Z_2).\n\\]",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Probability"
+}

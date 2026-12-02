@@ -1,0 +1,39 @@
+{
+ "arxiv": "2610.17988",
+ "version": "v1",
+ "title": "The equivariant Ehrhart theory of polytopes with order-two symmetries: Part II",
+ "authors": [
+  "Oliver Clarke"
+ ],
+ "date": "2026-10-13",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "We give two counterexamples to Stapledon's Effectiveness Conjecture. Each counterexample is a $6$-dimensional lattice polytope with an order-two symmetry whose equivariant $H^*$-series $\\varphi[t]$ is a polynomial with one coefficient that is not effective. For polytopes with a symmetry of order two, the goal of this paper is to build up a picture of the landscape of results for when the Effectiveness Conjecture holds. Our main result is a criterion, in terms of the faces of $P$, that determines when the Ehrhart ring of $P$ admits an invariant linear system of parameters of the correct representation type. We use these results to reduce the space of possible counterexamples to one of two cases. A randomised computer search produced counterexamples in each case. We also give an example where the equivariant $H^*$-series is effective but admits no invariant linear system of parameters, neither for $P$ nor any invariant subdivision of it, answering a question of Stapledon in the case of groups of order two.",
+ "problems": [
+  {
+   "id": "2610.17988-02",
+   "label": "conj:ineq",
+   "attribution": "Coefficient-wise inequality",
+   "statement": "Setting. Let $M\\cong\\mathbb Z^d$ be a lattice and $P\\subset M_\\mathbb R$ a $d$-dimensional lattice polytope. Let $\\sigma$ be an affine lattice automorphism of order two with $\\sigma(P)=P$; call $P$ \"$\\sigma$-invariant\". Homogenise: $\\sigma$ acts linearly on $\\widetilde M=M\\oplus\\mathbb Z$ (the cone over $P\\times\\{1\\}$). This gives an integral representation $\\rho$ of $\\mathbb Z/2$ of rank $d+1$. Let $p$ be the dimension of its invariant (+1) eigenspace and $q$ the dimension of its anti-invariant (−1) eigenspace, so $p+q=d+1$. Equivalently, $p-1=\\dim P^\\sigma$, where $P^\\sigma=\\{x\\in P:\\sigma x=x\\}$ is the fixed polytope. $P^\\sigma$ is a rational polytope whose vertices have denominators dividing 2.\n\nLet $h^*_P(t)$ be the usual $h^*$-polynomial: $\\sum_{m\\ge0}|mP\\cap M|t^m = h^*_P(t)/(1-t)^{d+1}$. Let $H(t)$ be the polynomial defined by $\\sum_{m\\ge0}|mP^\\sigma\\cap M|\\,t^m = H(t)/(1-t^2)^{p}$. Equivalently, $\\sum_m |(mP\\cap M)^\\sigma|t^m$. The paper (its Lemma Hform) states that $H$ has nonnegative integer coefficients.\n\nConjecture. For every such $(P,\\sigma)$ and every $i$:\n- if $p\\ge q$: $[(1+t)^{p-q}h^*_P(t)]_i \\ge [H(t)]_i$;\n- if $p<q$: $[h^*_P(t)]_i \\ge [(1+t)^{q-p}H(t)]_i$.\n\nHere $[f]_i$ is the coefficient of $t^i$.\n\nContext. The $\\sigma$-trace of the equivariant $H^*$-series is $\\varphi_\\sigma(t)=H(t)(1+t)^{q-p}$. If $\\varphi[t]$ is an effective polynomial, then $h^*_i\\ge|\\varphi_{\\sigma,i}|$, and the conjecture follows. The conjecture strengthens a known inequality (Prop. known-ineq, which this triage text does not include).\n\nAmbiguity. The precise definitions of $p$, $q$ and $H$ are not in the quoted excerpt; they are reconstructed from context. In particular, it is assumed that $p$ is the rank of the invariant part of $\\rho$ on $\\widetilde M$, and that $H$ is defined using the Ehrhart series of $P^\\sigma$ in $M$ with denominator $(1-t^2)^p$. These should be checked against the paper's Lemma Hform.",
+   "source_tex": "\\label{conj:ineq}\nFor any $\\sigma$-invariant lattice polytope $P$, we have\n\\[\n\\left[(1+t)^{p-q}h^*_P(t)\\right]_i \\ge [H(t)]_i \\quad \\text{if } p \\ge q\n\\qquad\n\\text{and}\n\\qquad \\left[h^*_P\\right]_i \\ge [(1+t)^{q-p}H(t)]_i \\quad \\text{if } p < q,\n\\]\nwhere $[f(t)]_i$ denotes the coefficient of $t^i$ of the polynomial $f(t)$.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2610.17988-03",
+   "label": "conj:dilate",
+   "attribution": "Effectiveness of dilates",
+   "statement": "Setting (Stapledon's equivariant Ehrhart theory, specialised to groups of order two). Let $M\\cong\\mathbb Z^d$ be a lattice and $P\\subset M_{\\mathbb R}$ a $d$-dimensional lattice polytope. Let $G=\\{1,\\sigma\\}$ act on $M$ by affine lattice automorphisms preserving $P$. Write $\\rho:G\\to GL(M)$ for the induced linear representation (the linear part, acting on the translates of $M$ parallel to $\\operatorname{aff}(P)$), and let $p,q$ be the multiplicities of the eigenvalues $+1,-1$ of $\\rho(\\sigma)$, so that $\\det(I-t\\rho(\\sigma))=(1-t)^p(1+t)^q$. For $m\\ge 0$ let $\\chi_{mP}$ be the permutation character of $G$ on the finite set $mP\\cap M$: $\\chi_{mP}(1)=|mP\\cap M|$ and $\\chi_{mP}(\\sigma)=\\#\\{x\\in mP\\cap M:\\sigma x=x\\}$. The equivariant $H^*$-series $\\varphi_P[t]=\\sum_{i\\ge0}\\varphi_i t^i$, with $\\varphi_i$ in the representation ring $R(G)$, is defined by\n$$\\sum_{m\\ge0}\\chi_{mP}\\,t^m=\\frac{\\varphi_P[t]}{(1-t)\\det(I-t\\rho)}$$\n(evaluated at each $g\\in G$). $\\varphi_P[t]$ is effective if every coefficient $\\varphi_i$ is the character of a genuine representation, i.e. $\\varphi_i=a_i\\cdot\\mathbf 1+b_i\\cdot\\varepsilon$ with integers $a_i,b_i\\ge0$ ($\\mathbf 1$ trivial, $\\varepsilon$ sign character); equivalently $\\varphi_i(1)\\ge|\\varphi_i(\\sigma)|$ for all $i$. (Stapledon showed effectiveness implies $\\varphi_P[t]$ is a polynomial.)\n\nConjecture (Clarke). If $\\varphi_P[t]$ is effective, then $\\varphi_{mP}[t]$ is effective for every positive integer $m$ (with $G$ acting on $mP$ via the same linear action, the translation part scaled by $m$).\n\nKnown: for even $m$, $\\varphi_{mP}$ is always effective (Stapledon 2011, Cor. 7.14), so the content is odd $m\\ge3$; the paper also shows the conjecture holds when $P$ has no 'obstructing face' (a notion defined in the paper, not reproduced here). Ambiguity note: the source states the conjecture in the context of order-two symmetries; it is unclear whether the author intends it for general finite groups too; here it is stated for $|G|=2$.",
+   "source_tex": "\\label{conj:dilate}\nIf $\\varphi_P$ is effective, then $\\varphi_{mP}$ is effective for each positive integer $m$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Polytopes & Discrete Geometry"
+}

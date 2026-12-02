@@ -1,0 +1,28 @@
+{
+ "arxiv": "2607.24738",
+ "version": "v1",
+ "title": "Long antipaths in oriented graphs",
+ "authors": [
+  "Yuping Gao",
+  "Allan Lo"
+ ],
+ "date": "2026-07-27",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "An antidirected path is an oriented path in which every vertex sees either just incoming or just outgoing edges. We prove that every oriented graph with minimum semidegree at least $k$ contains an antidirected path of length $2 k -1$. This confirms a conjecture of Stein.",
+ "problems": [
+  {
+   "id": "2607.24738-01",
+   "label": "conj:Stein",
+   "attribution": "Stein",
+   "statement": "An oriented graph is a finite loopless digraph with no multiple arcs and no directed 2-cycle (for any two vertices $u,v$ at most one of the arcs $uv$, $vu$ is present). For a digraph $G$, the minimum semidegree is $\\delta^0(G)=\\min_{v\\in V(G)}\\min\\{d^+(v),d^-(v)\\}$. An oriented path of length $\\ell$ is a sequence of $\\ell+1$ distinct vertices $v_0,\\dots,v_\\ell$ together with, for each $1\\le i\\le \\ell$, exactly one of the arcs $v_{i-1}v_i$ or $v_iv_{i-1}$, with any pattern of directions; its length is its number of arcs. $G$ contains an oriented path $P$ if $G$ has a (not necessarily induced) subgraph isomorphic to $P$ as an oriented graph, i.e. the orientation pattern is preserved (up to reversing the order of the path).\n\nConjecture (Stein, 2020). Let $G$ be an oriented graph and let $k=\\delta^0(G)$, where $k\\ge 1$ (for $k=0$ the statement is vacuous). Then $G$ contains every oriented path of length $2k-1$, whatever its orientation pattern.\n\nRemarks (context only, not part of the statement): the paper says the bound would be best possible \"by considering (disjoint unions of) regular tournaments on $2\\delta^0(G)-1$ vertices\". As written this is inconsistent, because a regular tournament on $2m+1$ vertices has $\\delta^0=m$, and the exact extremal construction is not fixed here. Known cases mentioned in the source: directed paths (Jackson 1981); paths with one change of direction (Chen–Hou–Zhou 2025); all orientations when $\\delta^0(G)\\ge 3n/8+o(n)$ with $n$ large (Kelly); all orientations when $G$ has no oriented 4-cycle (Stein–Trujillo-Negrete). The paper itself studies the antidirected case.",
+   "source_tex": "\\label{conj:Stein}\nEvery oriented graph~$G$ contains all oriented paths of length~$2\\delta^{0}(G)-1$.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Directed Graphs"
+}

@@ -1,0 +1,54 @@
+{
+ "arxiv": "2607.17150",
+ "version": "v2",
+ "title": "Highly connected spanning oriented subdigraphs in generalizations of semicomplete digraphs",
+ "authors": [
+  "Jia Zhou",
+  "Jørgen Bang-Jensen",
+  "Tong Zhou",
+  "Jin Yan"
+ ],
+ "date": "2026-07-19",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "Let $k$ be a positive integer. Jackson and Thomassen conjectured in 1989 that there exists an integer function $f(k)$ such that every $f(k)$-strong digraph admits a spanning $k$-strong oriented subdigraph. They even conjectured that one can take $f(k)=2k$ [Ann. N. Y. Acad. Sci. 555 (1989) 402-412]. Already the existence of $f(2)$ is open for general digraphs. Thomassen proved that $f(2)=4$ for symmetric digraphs. For general $k$, the existence of $f(k)$ was only known for locally semicomplete digraphs and quasi-transitive digraphs. Guo proved that every ${(3k-2)}$-strong locally semicomplete digraph contains a spanning $k$-strong local tournament [Discrete Appl. Math. 79 (1997) 119--125]. One can deduce from Guo's result that we have $f(k)\\leq 3k-2$ for quasi-transitive digraphs. In this paper, we prove the existence of $f(k)$ for two subclasses of the semicomplete multipartite digraphs, namely extended semicomplete digraphs and semicomplete split digraphs. We prove that every $(4k+1)$-strong extended semicomplete digraph contains a spanning $k$-strong oriented subdigraph and every $5k$-strong semicomplete split digraph contains a spanning $k$-strong oriented subdigraph. The first result implies that for the large class of digraphs which can be obtained from some semicomplete digraph $S$ on at least 3 vertices by substituting arbitrary digraphs for each vertex of $S$ we also have $f(k)\\leq 4k+1$.",
+ "problems": [
+  {
+   "id": "2607.17150-02",
+   "label": "conj1",
+   "attribution": null,
+   "statement": "All digraphs are finite, with no loops and no parallel arcs. Opposite arcs $uv$ and $vu$ are allowed; together they form a directed 2-cycle. A digraph $D$ is \\emph{$r$-strong} if $|V(D)|\\ge r+1$ and $D-X$ is strongly connected for every $X\\subseteq V(D)$ with $|X|\\le r-1$. An \\emph{oriented graph} is a digraph with no directed 2-cycle. A \\emph{spanning oriented subdigraph} of $D$ is an oriented graph $H$ with $V(H)=V(D)$ and $A(H)\\subseteq A(D)$. Equivalently, for the purpose of the conjecture, one may take an orientation of $D$: delete exactly one arc from each 2-cycle of $D$. This is equivalent because adding arcs preserves $k$-strong connectivity.\n\nConjecture (Jackson–Thomassen, 1989): For every integer $k\\ge 1$, every $2k$-strong digraph $D$ contains a spanning oriented subdigraph that is $k$-strong.\n\nRemarks: The case $k=1$ is known; it follows from the theorem of Boesch–Tindell / Jackson / Frank that every $2k$-arc-strong digraph has a $k$-arc-strong orientation. The case $k=2$ is open for general digraphs. Even the weaker version is open already for $k=2$: there is some $f(k)$ such that every $f(k)$-strong digraph on at least $2k+1$ vertices has a spanning $k$-strong oriented subdigraph. The conjecture is known for symmetric digraphs when $k=2$ (Thomassen). It is also known for some classes (semicomplete, locally semicomplete, quasi-transitive, extended semicomplete, semicomplete split) with bounds weaker than $2k$ in general.",
+   "source_tex": "\\label{conj1}\n(Jackson and Thomassen \\cite{thomassen1989}) Every $2k$-strong digraph contains a spanning $k$-strong oriented graph.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2607.17150-03",
+   "label": "conj2",
+   "attribution": null,
+   "statement": "Digraphs are finite, without loops or parallel arcs, but may contain directed 2-cycles (pairs of arcs $xy$ and $yx$). A digraph $D$ is \\emph{strong} if for every ordered pair of vertices $u,v$ there is a directed $u$–$v$ path. For an integer $r\\ge1$, $D$ is \\emph{$r$-strong} if $|V(D)|\\ge r+1$ and $D-X$ is strong for every $X\\subseteq V(D)$ with $|X|<r$. An \\emph{oriented graph} is a digraph with no directed 2-cycle. A \\emph{spanning} subdigraph of $D$ has vertex set $V(D)$ and arc set contained in $A(D)$.\n\nConjecture (weak form of the Jackson–Thomassen conjecture, 1989): there exists a function $f:\\mathbb{Z}_{\\ge1}\\to\\mathbb{Z}_{\\ge1}$ such that for every integer $k\\ge1$, every $f(k)$-strong digraph $D$ with $|V(D)|\\ge 2k+1$ contains a spanning $k$-strong oriented subdigraph.\n\n(The strong form, Conjecture of Jackson and Thomassen, asks for $f(k)=2k$. The weak form is known for $k=1$ (with $f(1)=2$, via Boesch–Tindell / Jackson / Frank), for symmetric digraphs (Thomassen; $320k^2$ suffices), and for several classes such as locally semicomplete, quasi-transitive, extended semicomplete and semicomplete split digraphs; it is open for general digraphs already for $k=2$, i.e. it is unknown whether any constant $f(2)$ works.)",
+   "source_tex": "\\label{conj2}\nThere exists a function $f(k)$ so that every $f(k)$-strong digraph on at least $2k+1$ vertices contains a spanning $k$-strong oriented graph.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2607.17150-04",
+   "label": "conj:SDcase",
+   "attribution": null,
+   "statement": "Definitions. A digraph $D=(V,A)$ is finite, without loops or parallel arcs, but may contain 2-cycles (both $uv$ and $vu$ are arcs). $D$ is semicomplete if every pair of distinct vertices is joined by at least one arc. A tournament is a semicomplete digraph with no 2-cycles. For an integer $k\\ge 1$, $D$ is $k$-strong (k-vertex-strongly connected) if $|V|\\ge k+1$ and $D-X$ is strongly connected for every $X\\subseteq V$ with $|X|\\le k-1$. A spanning tournament of a semicomplete digraph $D$ is a tournament $T$ with $V(T)=V(D)$ and $A(T)\\subseteq A(D)$; equivalently, it is obtained by deleting exactly one arc from each 2-cycle of $D$.\n\nConjecture (Bang-Jensen and Jordán, 2010). For every integer $k\\ge 1$, every $(2k-1)$-strong semicomplete digraph $D$ on at least $2k+1$ vertices contains a spanning $k$-strong tournament.\n\nKnown: true for $k=1$ (trivial/Robbins-type), $k=2$ (Bang-Jensen–Jordán: every 3-strong semicomplete digraph on $\\ge 5$ vertices has a spanning 2-strong tournament) and $k=3$ (Wang). It is sharp in the sense that there are infinitely many $(2k-2)$-strong semicomplete digraphs with no spanning $k$-strong tournament. Guo's theorem gives the weaker bound $3k-2$ in place of $2k-1$.",
+   "source_tex": "\\label{conj:SDcase}\\cite{bangDM310}\n     Every $(2k-1)$-strong semicomplete digraph on at least $2k+1$ vertices contains a spanning $k$ strong tournament.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Directed Graphs"
+}

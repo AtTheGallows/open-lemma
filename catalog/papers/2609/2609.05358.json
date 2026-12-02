@@ -1,0 +1,51 @@
+{
+ "arxiv": "2609.05358",
+ "version": "v2",
+ "title": "Purely Periodic Three-move Subtraction Games",
+ "authors": [
+  "Hikaru Manabe"
+ ],
+ "date": "2026-09-04",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "We determine the full Sprague-Grundy sequence and its least period for a class of three-move subtraction games whose sequences are periodic from the start. Write the move set as $S=\\{a,b,c\\}$, with $0<a<b<c$ and $\\gcd(a,b,c)=1$. The case $a=1$ is known and is summarized separately. For $a\\ge2$ and $c\\ne a+b$, we give three explicit sufficient tests for pure periodicity, associated with the candidate periods $a+b$, $c+a$, and $c+b$. For fixed $a,b$, the tests depend only on $c\\bmod(a+b)$ and are computed from the losing positions of the two-move game $\\{a,b\\}$. Whenever a test succeeds, we give the losing positions in closed form, reconstruct the remaining values, and prove that the least period is the smallest candidate whose test succeeds. The construction shows how the added move $c$ modifies the two-move pattern to form a repeating block. We also give a uniform formulation of the known additive case $c=a+b$. For $a\\ge2$, we conjecture that the tests cover every purely periodic non-additive game. In this range, when $c\\ge2(a+b)$, we prove necessity for purely periodic games with least period at most $a+b$.",
+ "problems": [
+  {
+   "id": "2609.05358-01",
+   "label": "conj:necessity",
+   "attribution": null,
+   "statement": "Let $S=\\{a,b,c\\}$ with $0<a<b<c$ integers and $\\gcd(a,b,c)=1$. The subtraction game on $S$: from a heap of $n\\ge0$ tokens a move removes $s\\in S$ tokens with $s\\le n$. Its Sprague–Grundy sequence is $\\mathcal G_S(n)=\\operatorname{mex}\\{\\mathcal G_S(n-s): s\\in S,\\ s\\le n\\}$. The sequence is *purely periodic* if there is $p\\ge1$ with $\\mathcal G_S(n+p)=\\mathcal G_S(n)$ for all $n\\ge0$ (pre-period $0$); $p$ is then the least such period. Put $\\rho=c\\bmod(a+b)$ (the \"angle\").\n\nFor each candidate period $P\\in\\{a+b,\\,c+a,\\,c+b\\}$ the paper defines a set $\\Theta_P\\subseteq\\{0,\\dots,a+b-1\\}$ of *admissible angles*, depending only on $a,b$ (and on $P$) and computed from the losing positions (P-positions) of the two-move game $\\{a,b\\}$; Theorem (main) of the paper proves that $\\rho\\in\\Theta_P$ implies $\\mathcal G_S$ is purely periodic with period $P$, and that the least period is the least admissible $P$. **The precise definitions of $\\Theta_{a+b},\\Theta_{c+a},\\Theta_{c+b}$ are not reproduced in the excerpt** (partial description given: for $b\\le 2a$ the uncovered angles are $0<\\rho<\\delta$, presumably $\\delta=b-a$; for $b>2a$, $a\\nmid b$, they are the complement of $\\{a,b,b-2a\\}\\cup C_{a,b}$ with $C_{a,b}$ undefined here; for $b=ka$, $k\\ge3$ odd, every primitive angle is covered; for even $k\\ge4$ none is).\n\n**Conjecture.** Let $a\\ge2$, $\\gcd(a,b,c)=1$, $c\\ne a+b$. Then $\\mathcal G_S$ is purely periodic iff $\\rho\\in\\Theta_{a+b}\\cup\\Theta_{c+a}\\cup\\Theta_{c+b}$, and in that case the least period is $\\min\\{P\\in\\{a+b,c+a,c+b\\}:\\rho\\in\\Theta_P\\}$. Since sufficiency and the period formula are proved in the paper, the open part is necessity: every purely periodic such game has an admissible angle. (Checked by the author for $2\\le a\\le8$, $b\\le40$, $c\\le100$; necessity is proved when $c\\ge2(a+b)$ and the least period is $\\le a+b$.)",
+   "source_tex": "\\label{conj:necessity}\nLet $a\\ge2$, $\\gcd(a,b,c)=1$ and $c\\neq a+b$. Then $\\G_S$ is purely periodic if and only if\nthe angle is admissible for at least one candidate period, that is, if and only if\n\\[\n  \\rho\\ \\in\\ \\Th_{a+b}\\cup\\Th_{c+a}\\cup\\Th_{c+b} ,\n\\]\nand in that case the least period is the least admissible one,\n\\[\n  p=\\min\\big\\{P\\in\\{a+b,\\,c+a,\\,c+b\\}:\\ \\rho\\in\\Th_P\\big\\}.\n\\]",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2609.05358-02",
+   "label": "conj:period",
+   "attribution": "period restriction",
+   "statement": "Let $S=\\{a,b,c\\}$ with integers $0<a<b<c$. The subtraction game on $S$ is played on a heap of $x\\in\\mathbb{N}=\\{0,1,2,\\dots\\}$ tokens: a move removes $s\\in S$ tokens with $s\\le x$; under normal play the player who cannot move loses. The Sprague–Grundy function is $\\mathcal G_S(x)=\\operatorname{mex}\\{\\mathcal G_S(x-s): s\\in S,\\ s\\le x\\}$, where $\\operatorname{mex}$ is the least nonnegative integer not in the set. $\\mathcal G_S$ is purely periodic with period $p\\ge1$ if $\\mathcal G_S(x+p)=\\mathcal G_S(x)$ for all $x\\ge0$ (no preperiod); the least such $p$ is the least period. The game is called additive if $c=a+b$, and non-additive otherwise.\n\nConjecture: Suppose $a\\ge2$, $c\\ne a+b$ and $\\gcd(a,b,c)=1$. If $\\mathcal G_S$ is purely periodic, then its least period $p$ satisfies $p\\in\\{a+b,\\ c+a,\\ c+b\\}$.\n\nRemarks (context, not part of the claim):\n- The hypothesis $\\gcd(a,b,c)=1$ is needed: for $S=\\{2,14,c\\}$ with $c>14$, $c\\equiv2\\pmod 4$, one has $\\mathcal G_S(x)=\\lfloor x/2\\rfloor\\bmod 2$, which is purely periodic with least period $4$.\n- The paper proves: if $c\\ge2(a+b)$, then $\\mathcal G_S$ is purely periodic with least period $p\\le a+b$ if and only if $\\mathcal G_S=\\mathcal G_{\\{a,b\\}}$ (an explicit angle condition), in which case $p$ is the least period of $\\mathcal G_{\\{a,b\\}}$, a divisor of $a+b$.\n- The cases left open are least period $p>a+b$ and the range $b<c<2(a+b)$.\n- Pure periodicity with period $p$ can be checked finitely: if $\\mathcal G_S(x+p)=\\mathcal G_S(x)$ for all $0\\le x<c$, then it holds for all $x\\ge0$ (induction, since for $x\\ge c$ every move is available at both $x$ and $x+p$). Checking a window $[x_0,x_0+c)$ with $x_0>0$ only proves periodicity from $x_0$ on, not pure periodicity.",
+   "source_tex": "\\label{conj:period}\nLet $S$ be non-additive with $a\\ge2$ and $\\gcd(a,b,c)=1$. If $\\G_S$ is purely periodic then\nits least period satisfies $p\\in\\{a+b,\\,c+a,\\,c+b\\}$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2609.05358-03",
+   "label": "conj:residue",
+   "attribution": "admissible angle",
+   "statement": "Let $S=\\{a,b,c\\}$ with integers $0<a<b<c$ and $\\gcd(a,b,c)=1$. The subtraction game $S$ is played on a heap of $n\\ge0$ tokens: a move removes $s\\in S$ tokens with $s\\le n$. Its Sprague–Grundy sequence is $\\mathcal G_S(n)=\\operatorname{mex}\\{\\mathcal G_S(n-s): s\\in S,\\ s\\le n\\}$. $\\mathcal G_S$ is purely periodic with period $p$ if $\\mathcal G_S(n+p)=\\mathcal G_S(n)$ for all $n\\ge0$ (pre-period $0$). $S$ is called additive if $c=a+b$, and non-additive otherwise. The angle is $\\rho = c \\bmod (a+b)$, with $0\\le\\rho<a+b$.\n\nThe paper defines, for fixed $a,b$, sets of residues $\\Theta_{c+a},\\Theta_{c+b}\\subseteq\\{0,\\dots,a+b-1\\}$, the \"admissible angles\". They come from explicit sufficient tests for pure periodicity with candidate period $c+a$ (resp. $c+b$). The tests are computed from the losing positions (P-positions) of the two-move game $\\{a,b\\}$ and depend only on $c\\bmod(a+b)$. **The exact definitions of $\\Theta_{c+a}$ and $\\Theta_{c+b}$ are not reproduced in the excerpt and must be taken from the paper (Manabe, \"Purely Periodic Three-move Subtraction Games\", 2026).**\n\nConjecture. Let $S$ be non-additive with $a\\ge2$ and $\\gcd(a,b,c)=1$, and suppose $\\mathcal G_S$ is purely periodic with least period $p$. If $p=c+a$ then $\\rho\\in\\Theta_{c+a}$, and if $p=c+b$ then $\\rho\\in\\Theta_{c+b}$.",
+   "source_tex": "\\label{conj:residue}\nLet $S$ be non-additive with $a\\ge2$ and $\\gcd(a,b,c)=1$, and suppose that\n$\\G_S$ is purely periodic with least period $p$. If $p=c+a$ then\n$\\rho\\in\\Th_{c+a}$, and if $p=c+b$ then $\\rho\\in\\Th_{c+b}$.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Games on Graphs"
+}

@@ -1,0 +1,28 @@
+{
+ "arxiv": "2609.27972",
+ "version": "v1",
+ "title": "A multiscale front-decoupling criterion for threshold cascades on unimodular random trees",
+ "authors": [
+  "Achyut Kumar",
+  "Abhinav Duddala"
+ ],
+ "date": "2026-08-24",
+ "category": "math.PR",
+ "area": "Probability & Statistics",
+ "abstract": "This is the third paper in a series on threshold cascades of coupled Ornstein-Uhlenbeck diffusions on graphs converging Benjamini-Schramm to a unimodular Galton-Watson tree. In arXiv:2608.15987 the reduction of the cascade to a finite-type Galton-Watson process (front decoupling) was proved unconditionally in the dissipative regime kappa < 1, where kappa = gamma L_sigma Delta_max / alpha_min is the single-step dissipation ratio. At kappa >= 1 the single-step echo bound resonates, and the reduction was left conjectural. We replace it by a multiscale (renormalisation-group) analysis. Coarse-graining into space-time blocks of depth L and duration T, we record each block's boundary-to-boundary gains in a 2x2 matrix with a trajectory channel and a stored-mass channel, fan-out absorbed. Three theorems result. The gain matrices compose under depth and time concatenation, so a renormalised per-level dissipation ratio kappa_eff exists and equals its infimum (Fekete). If the spectral radius of the gain matrix is below 1 at a single finite scale, a finite-horizon, finite-volume condition in principle certifiable numerically, then front decoupling holds at all scales with a quantitative total-variation bound; echoes may resonate locally, yet independence is recovered macroscopically. Finally we split influence steps into front, quiescent and saturated phases, price each step by the adapted band occupation of its source rather than by a global worst case, and deduce kappa_eff <= rho(T) for an explicit channel matrix T. The region rho(T) < 1 strictly contains kappa < 1: near criticality the effective condition degrades from gamma L_sigma Delta_max / alpha < 1 to gamma L_sigma / alpha < 1, and the degree disappears. We do not prove kappa_eff < 1 throughout kappa >= 1, and give a heuristic for why the resonance regime should be a genuine phase boundary.",
+ "problems": [
+  {
+   "id": "2609.27972-01",
+   "label": "conj:phaseboundary",
+   "attribution": "Decoupling phase boundary",
+   "statement": "Setting (from the series arXiv:2608.15987 [K1] and its companions; not fully reproducible from this text). There is a sequence of finite graphs with bounded maximum degree $\\Delta_{\\max}$, converging in the Benjamini–Schramm sense to a unimodular Galton–Watson tree. Each vertex $v$ carries an Ornstein–Uhlenbeck-type diffusion $dX_v=-\\alpha_v X_v\\,dt+\\gamma\\sum_{u\\sim v}\\sigma(X_u)\\,dt+\\text{noise}$, where $\\alpha_v\\ge\\alpha_{\\min}>0$ are dissipation rates, $\\gamma\\le\\gamma_{\\max}$ is the coupling strength, and $\\sigma$ is a Lipschitz coupling nonlinearity (e.g. logistic) with Lipschitz constant $L_\\sigma$. A vertex fails when $X_v$ crosses a threshold, giving a threshold cascade. \"Front decoupling\" is Hypothesis 2.4 of [K1]: conditionally on the front, the failure times of siblings become asymptotically conditionally independent, so that the cascade reduces to a finite-type Galton–Watson process. $M$ is a mean-offspring-type matrix of that finite-type Galton–Watson process. Its spectral radius is $\\rho(M)$, and $\\rho(M)=1$ is the critical, \"saturated\" regime. Define $r=\\gamma_{\\max}L_\\sigma/\\alpha_{\\min}$.\n\nConjecture. Fix $\\rho(M)=1$, the saturated regime and bounded degrees. Then there is a critical value $r_c\\in(0,\\infty)$ such that:\n(i) front decoupling in the sense of [K1, Hyp. 2.4] holds for $r<r_c$;\n(ii) it fails for $r>r_c$, with asymptotically non-vanishing correlations between sibling failure times along the front.\nIn addition, $1\\le r_c<\\infty$. The paper claims that $r_c\\ge1$ follows from its Theorem (mainestimate) \"with the band, noise and margin choices available\".\n\nAmbiguities:\n- The precise model (noise, thresholds, the parameters $b$, $\\Lambda_b$, $\\nu_b$, $\\varepsilon(\\delta)$, $C_K$) and Hypothesis 2.4 are defined only in [K1].\n- It is unclear whether $r_c$ depends on the remaining parameters, or whether it is a single universal constant.\n- The main estimate prices the front channel at $(\\rho(M)+\\nu_b)\\,r$. At $\\rho(M)=1$ this suggests that it only gives $r<1/(1+\\nu_b)$, with $\\nu_b\\to0$ in a limit. So \"$r_c\\ge1$\" seems to require a limit argument rather than following directly.\n- The existence of a sharp threshold (monotonicity of decoupling in $r$) is part of the claim.",
+   "source_tex": "\\label{conj:phaseboundary}\nThere is a critical value $r_c\\in(0,\\infty)$ of $r=\\gmax\\Ls/\\amin$ (at fixed $\\rho(M)=1$, saturated regime, bounded degrees) such that front decoupling in the sense of \\cite[Hyp.~2.4]{K1} holds for $r<r_c$ and fails, with asymptotically non-vanishing sibling failure-time correlations along the front, for $r>r_c$. Moreover $r_c\\ge1$ by Theorem~\\ref{thm:mainestimate} (with the band, noise, and margin choices available), and $r_c<\\infty$.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Probability"
+}

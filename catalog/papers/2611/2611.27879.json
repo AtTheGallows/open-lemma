@@ -1,0 +1,69 @@
+{
+ "arxiv": "2611.27879",
+ "version": null,
+ "title": "On the chromatic splitting conjecture in coheight $1$",
+ "authors": [
+  "Tobias Barthel",
+  "Lucas Mann",
+  "Rin Ray",
+  "Tomer M. Schlank",
+  "Andrew Senger",
+  "Jared Weinstein",
+  "Xinyu Zhou"
+ ],
+ "date": "2026-11-20",
+ "category": "math.AT",
+ "area": "Geometry & Topology",
+ "abstract": "This article confirms predictions made by Hopkins' chromatic splitting conjecture in stable homotopy theory. A consequence of our main theorem is that a certain map of $K(h-1)$-local $\\mathbb{E}_\\infty$-rings $\\mathbb{S}_{K(h-1)}^{B\\mathbb{Z}}\\to L_{K(h-1)}\\mathbb{S}_{K(h)}$ admits a retract, so long as $p-1$ does not divide $h-1$. If $h=2$ and $p$ is odd, we show this map is an isomorphism. We use methods from the theory of $p$-divisible groups and $p$-adic geometry. Along the way we prove an entirely new kind of \"two-tower isomorphism,\" in analogy with Faltings' isomorphism between the Lubin--Tate and Drinfeld towers, which parametrizes $p$-divisible groups over characteristic $p$ perfectoid spaces with fixed generic fiber in terms of negative Banach--Colmez spaces. Using the two-tower isomorphism, we gain control over the continuous cohomology of the Morava stabilizer group $\\mathbb{G}_h$ with coefficients in $π_*L_{K(h-1)}E_h$. To study the continuous action of $\\mathbb{G}_h$ on $L_{K(h-1)} E_h$, it was necessary to develop the theory of solid Lubin--Tate spectra. Adapting Lurie's constructions, we attach a solid Lubin--Tate spectrum to $p$-divisible groups over a broad class of solid rings in characteristic $p$.",
+ "problems": [
+  {
+   "id": "2611.27879-01",
+   "label": "ConjStrongSplitting",
+   "attribution": "The half sphere chromatic splitting conjecture in coheight 1",
+   "statement": "Fix a prime $p$ and a height $h\\ge 2$. Let $K(n)$ denote the Morava $K$-theory at height $n$ and prime $p$, $\\mathbb{S}_{K(n)} = L_{K(n)}\\mathbb{S}$ the $K(n)$-local sphere, $E_h$ the Lubin–Tate (Morava $E$-) theory of height $h$, and $\\mathbb{G}_h$ the extended Morava stabilizer group, so that $\\mathbb{S}_{K(h)} \\simeq E_h^{h\\mathbb{G}_h}$ (Devinatz–Hopkins). The reduced norm/determinant gives a surjection $\\mathbb{G}_h \\to \\mathbb{Z}_p^\\times \\to \\mathbb{Z}_p$ (projection onto the torsion-free part $1+p\\mathbb{Z}_p\\cong\\mathbb{Z}_p$ for $p$ odd). Its kernel $\\mathbb{G}_h^1$ gives the *half sphere* (Iwasawa extension) $\\widehat{\\mathbb{S}}_{K(h)} := E_h^{h\\mathbb{G}_h^1}$, a $K(h)$-local pro-Galois extension of $\\mathbb{S}_{K(h)}$ with Galois group $\\mathbb{Z}_p$, so that $\\mathbb{S}_{K(h)} \\simeq \\widehat{\\mathbb{S}}_{K(h)}^{h\\mathbb{Z}_p}$. Since $L_{K(h-1)}\\widehat{\\mathbb{S}}_{K(h)}$ is a $K(h-1)$-local $\\mathbb{E}_\\infty$-ring, there is a unique $\\mathbb{E}_\\infty$-map $\\mathbb{S}_{K(h-1)} \\to L_{K(h-1)}\\widehat{\\mathbb{S}}_{K(h)}$.\n\n**Conjecture.** If $p > h \\ge 2$, this unit map $\\mathbb{S}_{K(h-1)} \\to L_{K(h-1)}\\widehat{\\mathbb{S}}_{K(h)}$ is an equivalence of $\\mathbb{E}_\\infty$-ring spectra.\n\n(Remarks: the paper proves the case $h=2$, $p$ odd, and proves that a proxy map $L_{K(h-1)}\\mathbb{S}\\to \\mathbb{A}_h$ is an equivalence whenever $p-1\\nmid h-1$; the conjecture remains open for $h\\ge 3$. The precise definition of the half sphere is given in §\\ref{ssec:csc} of the paper and is only summarized here.)",
+   "source_tex": "\\label{ConjStrongSplitting}\nAssume that $p > h \\geq 2$.   The unit map $\\SS_{K(h-1)} \\to L_{K(h-1)}\\hS{h}$ of $\\EE_\\infty$-ring spectra is an isomorphism.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2611.27879-02",
+   "label": "conj:CSC",
+   "attribution": "Hopkins' chromatic splitting conjecture",
+   "statement": "Let $p$ be a prime, $h\\ge 1$, $K(h)$ the height-$h$ Morava K-theory at $p$, $L_{K(h)}$ Bousfield localization at $K(h)$, and $L_{n}$ Bousfield localization at $E(n)$ (equivalently $K(0)\\vee\\cdots\\vee K(n)$). Let $\\mathbb{S}_p^{m}$ denote the $p$-complete sphere spectrum of dimension $m$. Conjecture (Hopkins' chromatic splitting conjecture): for every $h\\ge 1$ and every \"sufficiently generic\" prime $p$, there is an equivalence of spectra\n$$L_{h-1}L_{K(h)}\\mathbb{S}^0 \\simeq \\bigoplus_{\\substack{0\\le j\\le h\\\\ 1\\le i_1<\\dots<i_j\\le h}} \\Big(\\bigotimes_{k=1}^{j} L_{h-i_k}\\mathbb{S}_p^{1-2i_k}\\Big),$$\nwhere the tensor products are taken in $L_{h-1}\\mathbb{S}_p^0$-modules (the $j=0$ term is $L_{h-1}\\mathbb{S}_p^0$). Ambiguity: \"sufficiently generic prime\" is not made precise; the statement is known to fail for $p=2=h$, and the source gives no uniform formulation for small primes when $h\\ge 3$ (it is expected at least for $p$ large relative to $h$, e.g. $p-1\\nmid h$ or similar). It holds for $h\\le 1$ and for $h=2$, $p$ odd (by prior work and this paper); it is open in general for $h\\ge 3$.",
+   "source_tex": "\\label{conj:CSC}\n    For every $h \\geq 1$ and sufficiently generic\n    prime $p$, there is an equivalence of spectra\n    \\begin{equation}\\label{eq:CSC}\n        L_{h-1}L_{K(h)}\\SS^0 \\cong\n            \\bigoplus_{0\\leq j\\leq h \\atop 1 \\leq i_1 < \\ldots < i_j \\leq h} \\left (\\bigotimes_{k=1}^j L_{h-i_k}\\SS_p^{1-2i_k} \\right ),\n    \\end{equation}\n    where the tensor product is taken in the category of $L_{h-1}\\SS_p^0$-modules.",
+   "self_contained": false,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2611.27879-03",
+   "label": "conj:CSCcoht1",
+   "attribution": "Hopkins' chromatic splitting conjecture in coheight 1",
+   "statement": "Fix a prime $p$ and a height $h\\ge 1$. Let $K(n)$ be the $n$-th Morava K-theory at $p$ (with $K(0)=H\\mathbb{Q}$), $L_{K(n)}$ Bousfield localization at $K(n)$, $\\mathbb{S}$ the sphere spectrum, $\\mathbb{S}_p^k$ the $p$-complete sphere in degree $k$. Conjecture (Hopkins' chromatic splitting conjecture, coheight-1 form): for every $h\\ge1$ and every sufficiently generic prime $p$ (the exact range of primes is not specified; it is known to fail for $p=2=h$), there is an equivalence of spectra\n$$L_{K(h-1)}L_{K(h)}\\mathbb{S}^0 \\simeq L_{K(h-1)}\\mathbb{S}_p^0 \\oplus L_{K(h-1)}\\mathbb{S}_p^{-1}.$$\n(For $h>1$, $L_{K(h-1)}\\mathbb{S}\\simeq L_{K(h-1)}\\mathbb{S}_p$.) Ambiguity: 'sufficiently generic prime' is not made precise. The paper proves, as a consequence, that the map $\\mathbb{S}_{K(h-1)}^{B\\mathbb{Z}}\\to L_{K(h-1)}L_{K(h)}\\mathbb{S}$ admits a retract when $(p-1)\\nmid(h-1)$ and is an equivalence for $h=2$, $p$ odd; the full conjecture for general $h$ remains open.",
+   "source_tex": "\\label{conj:CSCcoht1}\n    For every $h \\geq 1$ and sufficiently generic prime $p$, there is an equivalence of spectra\n    \\begin{equation}\\label{eq:CSCcoht1}\n        L_{K(h-1)}L_{K(h)}\\SS^0 \\cong L_{K(h-1)}\\SS_p^0 \\oplus L_{K(h-1)}\\SS_p^{-1}.\n    \\end{equation}",
+   "self_contained": false,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2611.27879-04",
+   "label": "conj:strongCSC",
+   "attribution": "The half sphere chromatic splitting conjecture in coheight 1",
+   "statement": "Fix a prime $p$ and a height $h \\ge 2$ with $p > h$. Let $E_h$ be the Morava (Lubin–Tate) $E$-theory at height $h$ and prime $p$, and let $\\mathbb{G}_h = \\mathrm{Aut}(\\Gamma_h/\\overline{\\mathbb{F}}_p) \\rtimes \\mathrm{Gal}$ be the (extended) Morava stabilizer group, acting on $E_h$ by $\\mathbb{E}_\\infty$-maps (Goerss–Hopkins–Miller). Let $\\det\\colon \\mathbb{G}_h \\to \\mathbb{Z}_p^\\times$ be the determinant, and let $\\zeta_h\\colon \\mathbb{G}_h \\to \\mathbb{Z}_p$ be the reduced determinant, i.e. the composite of $\\det$ with the projection $\\mathbb{Z}_p^\\times \\cong \\mu \\times \\mathbb{Z}_p \\to \\mathbb{Z}_p$ ($\\mu = C_{p-1}$ for odd $p$). Set $\\mathbb{G}_h^1 := \\ker(\\zeta_h)$, a closed subgroup with $\\mathbb{G}_h/\\mathbb{G}_h^1 \\cong \\mathbb{Z}_p$. The chromatic half sphere is the $K(h)$-local $\\mathbb{E}_\\infty$-ring $\\widehat{\\mathbb{S}}_h := E_h^{h\\mathbb{G}_h^1}$ (continuous homotopy fixed points in the sense of Devinatz–Hopkins); it is a $K(h)$-local pro-Galois extension of $L_{K(h)}\\mathbb{S}$ with group $\\mathbb{Z}_p$, and $L_{K(h)}\\mathbb{S} \\simeq \\widehat{\\mathbb{S}}_h^{h\\mathbb{Z}_p}$.\n\nConjecture: for $p > h \\ge 2$, the unit map $L_{K(h-1)}\\mathbb{S} \\to L_{K(h-1)}\\widehat{\\mathbb{S}}_h$ of $\\mathbb{E}_\\infty$-ring spectra is an equivalence. (Here $K(h-1)$ is Morava $K$-theory at height $h-1$, with $K(0)=H\\mathbb{Q}$ as the convention, although $h \\ge 2$ means $h-1 \\ge 1$.)\n\nStatus: the paper proves that a related map $\\mathbb{S}_{K(h-1)}^{B\\mathbb{Z}} \\to L_{K(h-1)}\\mathbb{S}_{K(h)}$ has a retract whenever $(p-1)\\nmid(h-1)$, and proves the conjecture for $h=2$ and $p$ odd (the case $h=2$, $p>3$ was already known through Shimomura–Yabe, Hopkins and Behrens). The cases $h \\ge 3$ stay open. The conjecture fails for $h=1$.",
+   "source_tex": "\\label{conj:strongCSC}\nAssume that $p > h \\ge 2$. The unit map $L_{K(h-1)}\\SS \\to L_{K(h-1)}\\hS{h}$ of $\\EE_\\infty$-ring spectra is an isomorphism.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Algebraic Topology"
+}

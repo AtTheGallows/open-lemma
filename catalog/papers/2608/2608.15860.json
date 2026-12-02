@@ -1,0 +1,77 @@
+{
+ "arxiv": "2608.15860",
+ "version": "v1",
+ "title": "Linking invariants of spatial graphs",
+ "authors": [
+  "E. Alkin",
+  "Yu. Khromin",
+  "A. Skopenkov"
+ ],
+ "date": "2026-08-16",
+ "category": "math.GT",
+ "area": "Geometry & Topology",
+ "abstract": "We recall definitions of linking numbers and Wu--Simon numbers for spatial graphs. We expose a `converse' to the Conway--Gordon--Sachs theorem (i.e. description of linking functions for embeddings $K_6\\to\\mathbb{R}^3$), and some results on Wu--Simon numbers. We conjecture and discuss a generalization of the Conway--Gordon--Sachs theorem to multiple linking. The exposition is based on plane diagrams, so no knowledge of spatial geometry is required.",
+ "problems": [
+  {
+   "id": "2608.15860-01",
+   "label": "t:div3mp",
+   "attribution": null,
+   "statement": "Let $K$ be a finite simple graph. An embedding $f:K\\to\\mathbb R^3$ is a (piecewise-linear, or tame) injective map of the 1-dimensional complex $K$. For two vertex-disjoint cycles $C,D$ of $K$ with chosen orientations, let $\\mathrm{lk}(f(C),f(D))\\in\\mathbb Z$ be the linking number of the images. Changing an orientation only changes the sign, so the absolute values and the gcds below do not depend on the orientations. A cycle of length 3 is a triangle of $K$.\n\nConjecture: For every finite graph $K$ there is an embedding $f:K\\to\\mathbb R^3$ with the following property. For any three pairwise vertex-disjoint triangles $T_1,T_2,T_3$ of $K$,\n$$\\gcd\\big(\\mathrm{lk}(fT_1,fT_2),\\ \\mathrm{lk}(fT_1,fT_3),\\ \\mathrm{lk}(fT_2,fT_3)\\big)=1.$$\n\nRemarks. (i) The usual convention $\\gcd(0,0,0)=0$ is assumed, so not all three numbers may be $0$. (ii) Restricting an embedding to a subgraph keeps the property, so the statement is equivalent to the case $K=K_n$ for all $n$. It is only meaningful for $n\\ge 9$. (iii) Context from the paper: the Conway–Gordon–Sachs theorem says that for every embedding of $K_6$ the sum of the linking numbers of the 10 pairs of disjoint triangles is odd. Nikkuni (2026) showed that for every $K$ there is an embedding in which every linking number of two disjoint triangles is divisible by 3, and the same holds for any odd modulus. The authors also state that an embedding exists in which all these linking numbers are nonzero. The analogue for cycles of arbitrary length is false by Negami's theorem.",
+   "source_tex": "\\label{t:div3mp}\n\nДля любого графа $K$ существует вложение $K\\to\\R^3$ такое, что для любых трех попарно непересекающихся циклов длины 3\nнаибольший общий делитель их попарных коэффициентов зацепления равен 1.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2608.15860-02",
+   "label": "c:borr",
+   "attribution": null,
+   "statement": "Let $K_{11}$ be the complete graph on 11 vertices and let $f: K_{11}\\to\\mathbb{R}^3$ be a (tame, e.g. piecewise-linear) embedding. Every 3-cycle (triangle) of $K_{11}$ is then mapped to a knot, and any family of pairwise vertex-disjoint triangles is mapped to a link. Fix any orientation of each triangle (the conditions below do not depend on this choice).\n\nHypothesis: for every two vertex-disjoint triangles $\\sigma,\\tau$ of $K_{11}$, the linking number $\\mathrm{lk}(f\\sigma,f\\tau)$ is divisible by $3$.\n\nConjecture: then there exist three pairwise vertex-disjoint triangles $\\sigma_1,\\sigma_2,\\sigma_3$ in $K_{11}$ whose mod-3 triple linking number is nonzero. Here, for an oriented 3-component link $L=(L_1,L_2,L_3)$ whose pairwise linking numbers are all divisible by $3$, the mod-3 triple linking number is Milnor's invariant $\\bar\\mu_{123}(L)$, which is defined modulo $\\gcd(\\mathrm{lk}(L_1,L_2),\\mathrm{lk}(L_1,L_3),\\mathrm{lk}(L_2,L_3))$. Since this gcd is divisible by 3, $\\bar\\mu_{123}(L)\\bmod 3$ is well defined. (Changing orientations changes only its sign, so whether it is nonzero does not depend on orientations.) For the Borromean rings this invariant is $\\pm1$.\n\nContext from the source: the paper's Theorem div3, whose statement is not quoted, is what makes the hypothesis non-vacuous. It presumably says that embeddings of $K_n$ in which all such linking numbers are divisible by 3 exist. The paper notes that the hypothesis cannot be dropped, even if \"mod 3\" is weakened to \"mod $m$ for some $m>1$\". The source does not explain why $n=11$ is the chosen threshold.",
+   "source_tex": "\\label{c:borr}\nПусть $K_{11}\\to\\R^3$ --- вложение такое, что коэффициент зацепления любых двух непересекающихся циклов длины $3$ делится на $3$.\nТогда существует <<борромеева по модулю 3>> тройка попарно непересекающихся циклов длины $3$ в $K_{11}$, т.е. тройка, у которой тройной коэффициент зацепления по модулю $3$ не равен нулю.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2608.15860-03",
+   "label": "t:div3mp",
+   "attribution": null,
+   "statement": "Let $K$ be any finite simple graph. An embedding $f:K\\to\\mathbb{R}^3$ is a (tame, e.g. piecewise-linear) topological embedding of the 1-dimensional complex $K$. For two vertex-disjoint cycles $C_1,C_2$ of $K$, $\\mathrm{lk}(f(C_1),f(C_2))\\in\\mathbb{Z}$ denotes the linking number of their images (after choosing orientations; it is only defined up to sign, which does not affect the gcd below).\n\nConjecture. For every finite graph $K$ there exists an embedding $f:K\\to\\mathbb{R}^3$ such that for every three pairwise vertex-disjoint cycles $C_1,C_2,C_3$ of length 3 (triangles) in $K$,\n$$\\gcd\\big(\\mathrm{lk}(fC_1,fC_2),\\ \\mathrm{lk}(fC_2,fC_3),\\ \\mathrm{lk}(fC_1,fC_3)\\big)=1.$$\n(Convention: $\\gcd(0,0,0)=0\\neq1$.) Since every graph is a subgraph of some $K_n$ and restricting an embedding preserves the condition, the conjecture is equivalent to: for every $n$ there is an embedding $K_n\\to\\mathbb{R}^3$ with this property. It is vacuous for $n\\le 8$; the first substantive case is $K_9$. Useful known facts: realizable linking functions of $K_n$ form a coset $c+L$ where $L\\subset\\mathbb{Z}^{\\{\\text{pairs of disjoint triangles}\\}}$ is spanned by the effects of crossing changes between two disjoint edges $e,f$ (which change $\\mathrm{lk}(T_1,T_2)$ by $\\pm1$ for every pair with $e\\subset T_1,f\\subset T_2$); for $K_6$ the realizable functions are exactly those with odd total sum (Conway–Gordon–Sachs and its converse). The analogue for arbitrary-length cycles is false (Negami).",
+   "source_tex": "\\label{t:div3mp}\n\nFor any graph $K$ there is an embedding $K\\to\\R^3$ such that for any three pairwise disjoint cycles of length 3,\nthe greatest common divisor of their pairwise linking numbers is 1.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2608.15860-04",
+   "label": "c:borr",
+   "attribution": null,
+   "statement": "Let $K_{11}$ be the complete graph on 11 vertices and let $f: K_{11}\\to\\mathbb{R}^3$ be a (tame, e.g. piecewise-linear) embedding. A 3-cycle (triangle) of $K_{11}$ is mapped by $f$ to an oriented knot once an orientation is chosen. For two disjoint oriented triangles $\\sigma,\\tau$ let $\\mathrm{lk}(f\\sigma,f\\tau)\\in\\mathbb{Z}$ be the linking number. For an oriented 3-component link $L=(L_1,L_2,L_3)$ whose three pairwise linking numbers are all divisible by $3$, the mod 3 (Milnor) triple linking number $\\bar\\mu_{123}(L)\\in\\mathbb{Z}/3$ is defined (as Milnor's $\\bar\\mu(123)$ taken modulo $\\gcd$ of the pairwise linking numbers, here reduced mod 3); whether it is nonzero does not depend on the choice of orientations of the components.\n\nHypothesis: for every pair of disjoint triangles $\\sigma,\\tau$ of $K_{11}$, $3\\mid \\mathrm{lk}(f\\sigma,f\\tau)$. (Such embeddings exist; this is Theorem \"div3\" of the paper.)\n\nConjecture (Alkin–Khromin–Skopenkov): Under this hypothesis there exist three pairwise vertex-disjoint triangles $\\sigma_1,\\sigma_2,\\sigma_3$ in $K_{11}$ such that $\\bar\\mu_{123}(f\\sigma_1,f\\sigma_2,f\\sigma_3)\\not\\equiv 0\\pmod 3$ (a \"mod 3 Borromean\" triple).\n\nRemarks/ambiguities: the paper defines the mod $m$ triple linking number only by analogy with the integer Milnor invariant (which is defined when pairwise linking numbers vanish); the precise normalization of the mod 3 version is taken from Milnor's $\\bar\\mu$-invariant with indeterminacy $\\gcd(\\mathrm{lk}_{12},\\mathrm{lk}_{13},\\mathrm{lk}_{23})$, reduced mod 3. Only its vanishing/nonvanishing matters. The choice $n=11$ is the authors'; the analogous statement for some larger $n$ is also stated as non-trivial and open.",
+   "source_tex": "\\label{c:borr}\nLet $K_{11}\\to\\R^3$ be an embedding such that the linking number of any two disjoint cycles of length 3 is divisible by 3.\nThen there is a\n`mod 3 Borromean' triple of pairwise disjoint cycles of length 3 in $K_{11}$, i.e. a triple whose mod 3 triple linking number is non-zero.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2608.15860-05",
+   "label": "c:borrb",
+   "attribution": null,
+   "statement": "Let $r\\ge 3$ be an integer (the source does not state the range of $r$; for $r=2$ the hypothesis is vacuous and the statement would contradict the paper's Theorem div3, which gives embeddings with all triangle linking numbers divisible by $3=2!+1$, so presumably $r\\ge3$ is intended, matching Remark (b)). Let $m=r!+1$. Let $f:K_{6r}\\to\\mathbb R^3$ be a (PL or smooth, tame) embedding of the complete graph on $6r$ vertices. A cycle of length 3 is a triangle of $K_{6r}$; fix an orientation of each triangle. For $s$ pairwise vertex-disjoint triangles, their images form an oriented $s$-component link. The $s$-fold linking number is the Milnor invariant $\\bar\\mu(1 2\\cdots s)$ (for $s=2$ the usual linking number; for $s=3$ the Milnor triple linking number $\\bar\\mu(123)$), taken mod $m$; it is well defined mod $m$ provided all lower-order Milnor invariants of all sub-links vanish mod $m$ (the paper defines this only by analogy: \"analogously one defines the mod $m$ triple linking number for a link whose pairwise linking numbers are divisible by $m$\"; the precise choice of $s$-fold invariant for $s\\ge4$ — e.g. $\\bar\\mu(12\\cdots s)$ versus other length-$s$ Milnor invariants, and its indeterminacy — is not specified, which is an ambiguity).\nHypothesis: for every $s=2,\\dots,r-1$ and every $s$ pairwise disjoint triangles of $K_{6r}$, the $s$-fold linking number of their images is divisible by $m$.\nConjecture: then there exist $r$ pairwise vertex-disjoint triangles in $K_{6r}$ whose $r$-fold linking number is nonzero mod $m=r!+1$ (a \"Brunnian mod $(r!+1)$\" $r$-tuple).\nThe authors remark they would not be surprised if it is true for $r$ a prime power and false otherwise. Non-vacuity requires a further conjecture: for every $r\\ge3$ there exists an embedding $K_{6r}\\to\\mathbb R^3$ satisfying the hypothesis.",
+   "source_tex": "\\label{c:borrb} Let  $K_{6r}\\to\\R^3$  be an embedding such that for every $s=2,\\ldots,r-1$\nthe $s$-fold linking number of any $s$ pairwise disjoint cycles of length 3 is divisible by $r!+1$.\nThen there is a `Brunnian mod $(r!+1)$' $r$-tuple of  pairwise disjoint cycles of length 3 in $K_{6r}$,\ni.e. an $r$-tuple whose $r$-fold linking number mod $(r!+1)$  is non-zero.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Geometric Topology"
+}

@@ -1,0 +1,66 @@
+{
+ "arxiv": "2606.20256",
+ "version": "v1",
+ "title": "Tree-independence number of $K_{1,d}$-free graph classes",
+ "authors": [
+  "Kenny Bešter Štorgel",
+  "Mujin Choi",
+  "Hidde Koerts",
+  "Ðorđe Vasić"
+ ],
+ "date": "2026-06-18",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "In this paper, we investigate the tree-independence number of graph classes that do not contain $K_{1,d}$ as an induced subgraph. Dallard et al. conjectured that for any positive integer $d$ and any planar graph $H$, the class of all $K_{1,d}$-free graphs without $H$ as an induced minor has bounded tree-independence number. Our main contribution towards this conjecture is showing that the conjecture holds for outerstring graphs. Additionally we give linear and quadratic bounds for the tree-independence number of various $K_{1,d}$-free graph classes, sharpening previous bounds. Finally, we bound the tree-independence number of $K_{2,d}$-free graphs additionally forbidding holes of length at least $5$.",
+ "problems": [
+  {
+   "id": "2606.20256-01",
+   "label": "conj:inducedgridequiv",
+   "attribution": null,
+   "statement": "All graphs are finite, simple and undirected. A graph class $\\mathcal{G}$ is \\emph{hereditary} if it is closed under taking induced subgraphs. $K_{1,d}$ is the star with $d$ leaves, and $G$ is \\emph{$K_{1,d}$-free} if it has no induced subgraph isomorphic to $K_{1,d}$. A graph $H$ is an \\emph{induced minor} of $G$ if $H$ can be obtained from $G$ by a sequence of vertex deletions and edge contractions. The $(k\\times k)$-grid is the Cartesian product $P_k \\square P_k$.\n\nA tree decomposition of $G$ is a pair $(T,\\{X_t\\}_{t\\in V(T)})$ where $T$ is a tree and the bags $X_t\\subseteq V(G)$ satisfy three conditions: every vertex lies in some bag; every edge has both ends in some bag; and for each $v$ the set $\\{t : v\\in X_t\\}$ induces a subtree of $T$. Its \\emph{independence number} is $\\max_t \\alpha(G[X_t])$. The \\emph{tree-independence number} $\\alpha\\text{-}\\mathsf{tw}(G)$ is the minimum of this quantity over all tree decompositions of $G$. A class has bounded tree-independence number if there is a constant $c$ with $\\alpha\\text{-}\\mathsf{tw}(G)\\le c$ for all $G$ in the class.\n\nConjecture (Dallard, Milanič, Štorgel). Let $d$ be a positive integer and let $\\mathcal{G}$ be a hereditary class of $K_{1,d}$-free graphs. Then $\\mathcal{G}$ has bounded tree-independence number if and only if there is a positive integer $k$ such that no graph in $\\mathcal{G}$ contains the $(k\\times k)$-grid as an induced minor.\n\n(Remark: the \"only if\" direction is standard. $\\alpha\\text{-}\\mathsf{tw}$ does not increase under induced minors, and grids have unbounded $\\alpha\\text{-}\\mathsf{tw}$. So the real content is the \"if\" direction. An equivalent form: for every $d$ and $k$ there is a constant $c(d,k)$ such that every $K_{1,d}$-free graph with no $(k\\times k)$-grid induced minor has $\\alpha\\text{-}\\mathsf{tw}\\le c(d,k)$.)",
+   "source_tex": "\\label{conj:inducedgridequiv}\n    Let $d$ be a positive integer and let $\\mathcal{G}$ be a hereditary $K_{1,d}$-free graph class.\n    Then $\\mathcal{G}$ has bounded tree-independence number if and only if there exists a positive integer $k$ such that $\\mathcal{G}$ excludes the $(k\\times k)$-grid as an induced minor.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2606.20256-02",
+   "label": null,
+   "attribution": null,
+   "statement": "All graphs are finite and simple. A graph $G$ is $K_{1,d}$-free if it has no induced subgraph isomorphic to the star $K_{1,d}$ (a vertex with $d$ pairwise non-adjacent neighbours). $H$ is an induced minor of $G$ if $H$ can be obtained from $G$ by deleting vertices and contracting edges. The $d\\times d$ grid is the Cartesian product $P_d\\square P_d$. For a tree decomposition $(T,\\{X_t\\}_{t\\in V(T)})$ of $G$, its independence number is $\\max_t \\alpha(G[X_t])$; the tree-independence number $\\alpha\\text{-}\\mathsf{tw}(G)$ is the minimum of this over all tree decompositions of $G$.\n\nQuestion: Is there a polynomial $f$ such that for every integer $d\\ge 2$ and every $K_{1,d}$-free graph $G$ that does not contain the $d\\times d$ grid as an induced minor, $\\alpha\\text{-}\\mathsf{tw}(G)\\le f(d)$?\n\n(Note: this strengthens the conjecture of Dallard, Milanič and Štorgel that $K_{1,d}$-free graphs excluding a fixed planar graph as an induced minor have bounded tree-independence number; even mere boundedness by some function of $d$ is, as far as the paper indicates, open in general. Using the same parameter $d$ for both the star and the grid is a convention of the question; it is equivalent up to polynomial reparametrization to using independent parameters.)",
+   "source_tex": "Is there a polynomial $f$ such that for any integer $d\\geq 2$, if a $K_{1,d}$-free graph $G$ does not contain a $d\\times d$ grid as an induced minor, then $\\atw(G)\\leq f(d)$?",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2606.20256-03",
+   "label": "ques:sim-width",
+   "attribution": null,
+   "statement": "All graphs are finite, simple and undirected. For a graph $H$, a graph $G$ is \\emph{$H$-free} if no induced subgraph of $G$ is isomorphic to $H$. $K_{1,d}$ denotes the star with $d$ leaves.\n\n\\textbf{Tree-independence number.} A tree decomposition of $G$ is a pair $(T,\\{X_t\\}_{t\\in V(T)})$, where $T$ is a tree and the bags $X_t\\subseteq V(G)$ satisfy three conditions: every vertex lies in some bag, every edge has both ends in some bag, and for each vertex $v$ the set $\\{t : v\\in X_t\\}$ induces a subtree of $T$. The independence number of the decomposition is $\\max_t \\alpha(G[X_t])$. The tree-independence number $\\alpha\\text{-}\\mathsf{tw}(G)$ is the minimum of this quantity over all tree decompositions of $G$.\n\n\\textbf{Sim-width} (Kang, Kwon, Strømme, Telle). A branch decomposition of $G$ is a pair $(T,\\delta)$, where $T$ is a subcubic tree and $\\delta$ is a bijection from $V(G)$ to the leaves of $T$. Each edge $e$ of $T$ splits the leaves into two parts, which gives a partition $(A_e,\\overline{A_e})$ of $V(G)$. An \\emph{induced matching} across $(A,\\overline A)$ is a set of edges $a_1b_1,\\dots,a_kb_k$ of $G$ with $a_i\\in A$ and $b_i\\in\\overline A$, such that $G$ has no edge $a_ib_j$ with $i\\neq j$. Edges inside $A$ or inside $\\overline A$ are allowed. Let $\\mathrm{simval}_G(A)$ be the maximum size of such a matching. The sim-width of $(T,\\delta)$ is $\\max_e \\mathrm{simval}_G(A_e)$, and the sim-width of $G$ is the minimum of this over all branch decompositions (by convention it is 0 if $|V(G)|\\le 1$).\n\n\\textbf{Question.} Fix an integer $d\\ge 2$ and let $\\mathcal G$ be a class of $K_{1,d}$-free graphs. Suppose there is a constant $s$ such that every graph in $\\mathcal G$ has sim-width at most $s$. Must there be a constant $c=c(d,s)$ such that every graph in $\\mathcal G$ has $\\alpha\\text{-}\\mathsf{tw}\\le c$?\n\nEquivalently: is there, for every $d$ and $s$, a bound on $\\alpha\\text{-}\\mathsf{tw}(G)$ that holds for all $K_{1,d}$-free graphs $G$ of sim-width at most $s$?\n\nContext: the analogous question with $K_{t,t}$-free in place of $K_{1,d}$-free was left open in BMPY2023. The present question is a weaker version of that one. It is posed as a question in the paper, not proved there.",
+   "source_tex": "\\label{ques:sim-width}\n    For each $d \\geq 2$, does a $K_{1,d}$-free graph class with bounded sim-width have bounded tree-independence number?",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2606.20256-04",
+   "label": "ques:twin-width",
+   "attribution": null,
+   "statement": "All graphs are finite, simple and undirected. A graph $G$ is $K_{1,d}$-free if it has no induced subgraph isomorphic to the star $K_{1,d}$ (one centre adjacent to $d$ pairwise non-adjacent leaves).\n\nTree-independence number: for a tree decomposition $(T,\\{X_t\\}_{t\\in V(T)})$ of $G$, its independence number is $\\max_t \\alpha(G[X_t])$. Then $\\alpha\\text{-}\\mathsf{tw}(G)$ is the minimum of this over all tree decompositions of $G$.\n\nTwin-width: a trigraph has black edges, red edges and non-edges. Contracting two vertices $u,v$ replaces them by one vertex $w$. For each other vertex $x$, the edge $wx$ is black if $x$ is joined to both $u$ and $v$ by black edges. It is absent if $x$ is adjacent to neither. Otherwise it is red. A contraction sequence reduces $G$ to a single vertex, and it is a $k$-sequence if every intermediate trigraph has maximum red degree at most $k$. $\\mathrm{tww}(G)$ is the least $k$ for which a $k$-sequence exists.\n\nQuestion (posed as open by Bešter Štorgel, Choi, Koerts and Vasić, 2026): for each integer $d\\ge 2$, is there a constant $c(d)$ such that every $K_{1,d}$-free graph $G$ with $\\mathrm{tww}(G)\\le 3$ has $\\alpha\\text{-}\\mathsf{tw}(G)\\le c(d)$? The paper also implicitly raises the case $\\mathrm{tww}\\le 2$.\n\nContext:\n- For $\\mathrm{tww}\\le 1$ the answer is yes, because twin-width-1 graphs are permutation graphs.\n- For $\\mathrm{tww}\\le 4$ the answer is no, because $n\\times n$ grids have twin-width 4 and unbounded $\\alpha\\text{-}\\mathsf{tw}$.\n- The case $d=2$ is trivial, since $K_{1,2}$-free graphs are disjoint unions of cliques.\n\nA negative answer requires an infinite family of $K_{1,d}$-free graphs (for some fixed $d$) with $\\mathrm{tww}\\le 3$ and unbounded $\\alpha\\text{-}\\mathsf{tw}$. One example would be graphs of bounded degree with unbounded treewidth and twin-width $\\le 3$, such as subdivided walls.",
+   "source_tex": "\\label{ques:twin-width}\n    For each $d \\geq 2$, does a $K_{1,d}$-free graph class with twin-width at most $3$ have bounded tree-independence number?",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Structural Graph Theory"
+}

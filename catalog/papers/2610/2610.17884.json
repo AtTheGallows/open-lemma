@@ -1,0 +1,30 @@
+{
+ "arxiv": "2610.17884",
+ "version": "v1",
+ "title": "The chromatic number of $G$-stable Kneser graphs",
+ "authors": [
+  "Carmen Arana",
+  "Penny Haxell",
+  "Tomáš Kaiser",
+  "Matěj Stehlík"
+ ],
+ "date": "2026-10-13",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "Extending the notions of Kneser graphs and Schrijver graphs, we define the $G$-stable Kneser graph $KG(G,k)$ (where $k\\geq 2$ and $G$ is a graph on $n\\geq 2k$ vertices) as the graph whose vertices are the $k$-element independent sets in $G$ and whose edges join pairs of disjoint independent sets. The well-known result of Lovász on the chromatic number of Kneser graphs implies that $χ(KG(G,k)) \\leq n-2k+2$ for any $G$. We call $G$ $k$-tight if equality holds, and we study the following question: Which graphs are $k$-tight? A result of Daneshpajouh et al.\\ implies a characterization of $2$-tight graphs. We prove a necessary condition for a graph to be $k$-tight for $k\\geq 3$ which extends this characterization, and we conjecture it to be sufficient. Another result gives a lower bound to the chromatic number of the $G$-stable Kneser graphs when $G$ is a disjoint union of cycles. We use this result to give a short proof of the fact that $4$-regular graphs on $3k$ vertices consisting of two vertex-disjoint cycles and $k$ cycles of length $3$ admit an independent set of size $k$.",
+ "problems": [
+  {
+   "id": "2610.17884-01",
+   "label": "conj:main",
+   "attribution": null,
+   "statement": "All graphs are finite and simple. Let $k\\ge 2$ and let $G$ be a graph on $n\\ge 2k$ vertices. The $G$-stable Kneser graph $\\mathrm{KG}(G,k)$ has as vertices the $k$-element independent sets of $G$, and two of them are adjacent iff they are disjoint. By Lovász's theorem, $\\chi(\\mathrm{KG}(G,k))\\le n-2k+2$ for every such $G$. Call $G$ \\emph{$k$-tight} if $\\chi(\\mathrm{KG}(G,k)) = n-2k+2$.\n\nConjecture. For every $k\\ge 2$ and every graph $G$ on $n\\ge 2k+1$ vertices, $G$ is $k$-tight if and only if either (a) $G$ is a cycle $C_n$, or (b) every connected component of $G$ is a path (an isolated vertex $K_1$ counts as a path) or a cycle of length at least $4k-3$.\n\nKnown facts: the case $k=2$ is a theorem (Daneshpajouh et al.). The \"only if\" direction is proved in the paper: a graph on $\\ge 2k+1$ vertices with a vertex of degree $\\ge 3$, or that properly contains a cycle of length $\\le 4k-4$, is not $k$-tight. Spanning subgraphs of $C_n$ are $k$-tight by Schrijver's theorem. So what remains open is the \"if\" direction for $k\\ge 3$: every disjoint union of paths and cycles of length $\\ge 4k-3$ that is not a spanning subgraph of a single cycle, for example $C_{n-1}\\sqcup K_1$ with $n-1\\ge 4k-3$ or $C_a\\sqcup C_b$ with $a,b\\ge 4k-3$, satisfies $\\chi(\\mathrm{KG}(G,k))=n-2k+2$. Even the case $C_{n-1}\\sqcup K_1$ is open, except for $n\\ge n(k)$ sufficiently large.",
+   "source_tex": "\\label{conj:main}\n  For any $k\\geq 2$, a graph $G$ on at least $2k+1$ vertices is $k$-tight if and only if either $G$ is a cycle, or every component of $G$ is a path or a cycle of length at least $4k-3$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Polytopes & Discrete Geometry"
+}

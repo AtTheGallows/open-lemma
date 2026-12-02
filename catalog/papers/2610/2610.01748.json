@@ -1,0 +1,39 @@
+{
+ "arxiv": "2610.01748",
+ "version": "v1",
+ "title": "Uniform estimate of Lang-Weil type for counting points of schemes over finite rings",
+ "authors": [
+  "Kien Huu Nguyen"
+ ],
+ "date": "2026-10-01",
+ "category": "math.NT",
+ "area": "Number Theory",
+ "abstract": "In this paper, we study the number of points of $\\mathbb{Z}$-schemes $X$ of finite type over the finite rings $\\mathbb{Z}/p^m\\mathbb{Z}$ for positive integers $m$ and prime numbers $p$. Motivated by Igusa's conjecture for exponential sums and the Lang-Weil estimate, we establish an estimate of $X(\\mathbb{Z}/p^m\\mathbb{Z})$ in terms of $m$, $X(\\mathbb{Z}/p^{m-1}\\mathbb{Z})$ and poles of the $p$-adic Igusa local zeta function of $X$ uniformly in $m\\geq 2$ and $p$. Our estimate might be viewed as an inductive version for counting points of schemes over finite rings of the Lang-Weil estimate. Our estimate agrees with the expected bound of Igusa's conjecture for exponential sums if $X_{\\mathbb{Q}}$ is not a locally complete intersection having only rational singularities. This can be regarded as an analogous version of the estimate of exponential sums modulo powers of primes of polynomials with non-rational singularities given by Cluckers, Mustaţǎ and the author in 2019. In the case that $X_{\\mathbb{Q}}$ is a locally complete intersection having only rational singularities, our estimate is very close to the expected bound of Igusa's conjecture for exponential sums. To prove our estimate, beside using the usual tools such as resolutions of singularities and Denef's formula for Igusa local zeta functions, we also use the Hermit interpolation formula to study the numerators of Igusa local zeta functions. By the same method, we are able to approach Igusa's conjecture for exponential sums in the case of rational singularities. Lastly, to have further applications of our result in the future, we study heavily on $p$-adic analysis to give an upper bound of the real parts of non-trivial poles of Igusa local zeta functions in terms of suitable generalized log canonical thresholds.",
+ "problems": [
+  {
+   "id": "2610.01748-01",
+   "label": "Iguconj",
+   "attribution": "Igusa's conjecture for exponential sums",
+   "statement": "Setting (following Cluckers–Mustaţă–Nguyen, \"Igusa's conjecture for exponential sums: optimal estimates for non-rational singularities\", 2019). Let $K$ be a number field with ring of integers $\\mathcal O_K$, let $f\\in\\mathcal O_K[x_1,\\dots,x_n]$ be a non-constant polynomial and let $Z\\subseteq\\mathbb A^n_{\\mathcal O_K}$ be a closed subscheme. For an integer $M$, let $\\tilde{\\mathcal L}_{K,M}$ be the class of non-archimedean local fields $L$ (of any characteristic) equipped with an $\\mathcal O_K$-algebra structure, whose residue field $k_L$ has characteristic $>M$; write $\\mathcal O_L$, $\\mathcal M_L$, $q_L=\\#k_L$. For an additive character $\\psi:L\\to\\mathbb C^\\times$, its conductor $m_\\psi$ is the smallest integer $m$ such that $\\psi$ is trivial on $\\mathcal M_L^{m}$. Define\n$$E_{f,L,Z,\\psi}=\\int_{\\{x\\in\\mathcal O_L^n:\\ \\bar x\\in Z(k_L)\\}}\\psi(f(x))\\,|dx|=\\frac{1}{q_L^{m_\\psi n}}\\sum_{\\substack{x\\in(\\mathcal O_L/\\mathcal M_L^{m_\\psi})^n\\\\ x \\bmod \\mathcal M_L\\in Z(k_L)}}\\psi(f(x)),$$\nwith $|dx|$ the normalized Haar measure. Let $\\operatorname{moi}_{K,Z}(f)$ be the motivic oscillation index of $f$ along $Z$ as defined in CMN (it is $+\\infty$ if $f$ has no critical point in $Z(\\overline K)$; it equals $\\min_{a\\in\\overline K}\\operatorname{lct}_{Z_{\\overline K}}(f-a)\\le 1$ when some $f-f(x_0)$, $x_0\\in Z(\\overline K)$, has a non-rational singularity at $x_0$; in general it is the minimum over critical points in $Z$ of a local oscillation index, expected to coincide with Saito's minimal exponent of $f-f(x_0)$ at $x_0$; the precise definition is not reproduced in the given excerpt).\n\nConjecture (Igusa's conjecture for exponential sums). There exist positive constants $c,M$ depending only on $f,Z$ such that\n$$|E_{f,L,Z,\\psi}|\\le c\\,m_\\psi^{\\,n-1}\\,q_L^{-m_\\psi\\operatorname{moi}_{K,Z}(f)}$$\nfor all $L\\in\\tilde{\\mathcal L}_{K,M}$ and all additive characters $\\psi$ of $L$ with conductor $m_\\psi\\ge 2$.\n\nRemarks: known in the non-rational singularity case (CMN 2019) and in various special cases (e.g. $n$ small, non-degenerate $f$); open in general, in particular when $\\operatorname{moi}>1$ (rational singularities). The excerpt does not define $\\operatorname{moi}$ itself, so the statement depends on the CMN reference.",
+   "source_tex": "\\label{Iguconj}Let $f, Z$ be as above.\n Then there are positive constants $c,M$ depending only on $f,Z$ such that\n$$\\left|E_{f,L,Z,\\psi}\\right|\\leq cm_{\\psi}^{n-1}q_L^{-m_\\psi\\moi_{K,Z}(f)}$$\nfor all local fields $L\\in\\tilde{\\cL}_{K,M}$ and all additive characters $\\psi$ of $L$ of conductor $m_{\\psi}\\geq 2$.",
+   "self_contained": false,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2610.01748-02",
+   "label": "avelocIgu",
+   "attribution": "Averaged Igusa conjecture for exponential sums",
+   "statement": "Setting (reconstructed; the excerpt does not define all objects). Let $K$ be a number field with ring of integers $\\mathcal O_K$, let $\\mathcal I\\subset \\mathcal O_K[x_1,\\dots,x_n]$ be an ideal generated by $f_1,\\dots,f_r$ (in the source the index is written somewhat confusingly), and let $Z\\subset \\mathbb A^n_{\\mathcal O_K}$ be a closed subscheme of finite type. $\\tilde{\\mathcal L}_{K,M}$ denotes the set of non-archimedean local fields $L$ obtained by completing $K$ (or finite extensions of such completions, per the source's convention) whose residue characteristic exceeds $M$; $q_L$ is the cardinality of the residue field $k_L$, $\\mathcal O_L$ its valuation ring and $\\varpi_L$ a uniformizer. For $m\\ge 2$, $E^{(r)}_{L,Z,\\mathcal I}(m)$ is the exponential sum attached to the ideal $\\mathcal I$ at $Z$, defined in Cluckers–Nguyen [MoiIde, Remark 3.18] through the polynomial $f(x,y)=\\sum_{i=1}^r y_i f_i(x)$ in $n+r$ variables and the subscheme $Z^{(r)}=Z\\times\\mathbb A^r$. Roughly, it is the normalized sum $q_L^{-m(n+r)}\\sum_{(x,y)\\in(\\mathcal O_L/\\varpi_L^m)^{n+r},\\ \\bar x\\in Z(k_L)}\\psi(f(x,y)/\\varpi_L^m)$ for a primitive additive character $\\psi$ (exact normalization and averaging as in [MoiIde]). $\\mathrm{moi}^{(r)}_{K,Z}(\\mathcal I)$ is the motivic oscillation index of $\\mathcal I$ at $Z$ (equivalently, of $f$ at $Z^{(r)}$), defined via log canonical thresholds / poles of Igusa zeta functions in [MoiIde].\n\nConjecture. For every positive integer $r$ there exist an integer $M$ (depending on $\\mathcal I$ and $Z$) and a constant $c_r>0$ (depending on $\\mathcal I$ and $r$) such that for every $L\\in\\tilde{\\mathcal L}_{K,M}$ and every $m\\ge 2$:\n$$\\bigl|E^{(r)}_{L,Z,\\mathcal I}(m)\\bigr|\\le c_r\\, m^{n+r-1}\\, q_L^{-m\\,\\mathrm{moi}^{(r)}_{K,Z}(\\mathcal I)}.$$\n(Note: this corrects [MoiIde, Conj. 3.17], where $M$ was allowed to depend only on $\\mathcal I$. The excerpt does not give the precise definitions of $E^{(r)}$ and $\\mathrm{moi}^{(r)}$, so they must be taken from [MoiIde].)",
+   "source_tex": "\\label{avelocIgu}\nLet $\\cI,Z$ be as above.\nFor each positive integer $r$, there is an integer $M$ depending on $\\cI, Z$ and a positive constant $c_r$ depending on $\\cI,r$ such that for all local fields $L\\in\\tilde{\\cL}_{K,M}$ and all $m\\geq 2$, we have\n$$\\left|E_{L,Z,\\cI}^{(r)}(m)\\right|\\leq c_rm^{n+r-1}q_L^{-m\\moi_{K,Z}^{(r)}(\\cI)}.$$",
+   "self_contained": false,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Arithmetic Geometry"
+}

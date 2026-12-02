@@ -1,0 +1,28 @@
+{
+ "arxiv": "2611.23333",
+ "version": "v1",
+ "title": "Classification of Forbidden 0-1 Patterns by Their Extremal Function",
+ "authors": [
+  "Jesse Geneson",
+  "Seth Pettie"
+ ],
+ "date": "2026-11-16",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "This paper concerns the maximum weight of $n\\times n$ 0-1 matrices that avoid some pattern $P$, denoted $\\operatorname{ex}(n,P)$. Furedi and Hajnal initiated a research program of classifying all patterns according to their extremal function, but to date, only the weight-4 patterns are completely understood. In this paper we make progress on several fronts of the classification problem. A pattern is light if its columns have weight 1 and linear if $\\operatorname{ex}(n,P)=O(n)$. We characterize the set of weight-5 linear light patterns, and the set of weight-5 linear patterns more generally. Along the way we identify several new infinite classes of linear patterns, which support the Pettie-Tardos conjecture on characterizing all linear light patterns. It was known that there exist infinitely many minimally nonlinear patterns. We identify a specific infinite set of minimally nonlinear patterns. We also prove that there are $2^{Ω(r)}$ weight-$r$ minimally nonlinear patterns, and that every minimally nonlinear pattern has extremal function $O(n\\log n)$, with the exception of the 4-cycle. We classify many of the outstanding weight-5 patterns according to their extremal function, leaving only a small set remaining. The newly classified weight-5 patterns have extremal function $Θ(n)$ or $Θ(nα(n))$. We also exhibit a large number of weight-6 patterns with extremal function $Θ(n\\log n/\\log\\log n)$, which is notable in that this function had not been encountered before for any single pattern $P$, though it was known to be the correct extremal function for a pair of forbidden patterns.",
+ "problems": [
+  {
+   "id": "2611.23333-01",
+   "label": "conj:PT",
+   "attribution": "Pettie and Tardos",
+   "statement": "Setting: a 0-1 matrix A contains a pattern P (a 0-1 matrix) if some submatrix of A (choose rows and columns, keeping their order) has a 1 wherever P has a 1 (0s in P are wildcards); otherwise A avoids P. ex(n,P) is the maximum number of 1s in an n x n 0-1 matrix avoiding P. P is linear if ex(n,P)=O(n). P is light if every column of P has weight exactly 1. P ≺ P' denotes containment.\n\nConjecture (Pettie–Tardos, Conjecture 4.2 in PettieT25). Let Q be the set of patterns containing Q_3 or Q_3' or any of their reflections (rotations/reflections of the matrices). Here Q_3 and Q_3' are specific light patterns defined in Pettie–Tardos [PettieT25]; they are NOT defined in the text provided, so the statement is not fully pinned down here. The wording 'set of patterns containing Q_3, Q_3' and their reflections' is ambiguous; the intended meaning is that Q is the set {Q_3, Q_3'} closed under reflection, and 'P is Q-free for all Q in Q' means P does not contain any such Q. Claim: for every light pattern P, ex(n,P)=O(n) if and only if P contains none of Q_3, Q_3' or their reflections. Equivalently, the minimally nonlinear light patterns form a finite list (Q_3, Q_3' and their reflections).",
+   "source_tex": "{PettieT25}}]\\label{conj:PT}\nDefine $\\mathcal{Q}$ to be the set of patterns containing $Q_3,Q_3'$ and\ntheir reflections.  If $P$ is a light pattern, then $\\ex(n,P)=O(n)$ if and only if $P$ is $Q$-free for all $Q\\in\\mathcal{Q}$.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Permutations & Patterns"
+}

@@ -1,0 +1,28 @@
+{
+ "arxiv": "2609.28966",
+ "version": "v1",
+ "title": "A Combinatorial Proof of Hilton's Conjecture and Beyond",
+ "authors": [
+  "Thomas Lesgourgues",
+  "Luke Postle"
+ ],
+ "date": "2026-09-24",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "Using refined absorption, we prove that for every integer $g\\ge 1$ and real $γ> 0$, and for sufficiently large $n$, there exists an $n^{-1+γ}$-spread distribution on Latin squares of order $n$ and girth at least $g$ that have no proper subsquares. This implies a combinatorial proof of Hilton's conjecture from the 1970s (recently proved algebraically by Allsop and Wanless) that for all sufficiently large $n$, there exists a subsquare-free Latin square of order $n$; indeed, it implies there exist at least $n^{(1-o(1))n^2}$ subsquare-free squares. Simultaneously it also implies the existence of high girth Latin squares (recently proved by Kwan, Sah, Sawhney and Simkin) and even an $n^{-1+γ}$-spread distribution on high girth Latin squares.",
+ "problems": [
+  {
+   "id": "2609.28966-01",
+   "label": null,
+   "attribution": null,
+   "statement": "**Setup.** A Latin square of order $n$ is identified with a decomposition of the complete tripartite graph $K_{n,n,n}$ (parts: rows $R$, columns $C$, symbols $S$, each of size $n$) into $n^2$ edge-disjoint triangles. Equivalently, it is a set $P$ of $n^2$ triples $(r,c,s)$ in which every pair (row, column), (row, symbol) and (column, symbol) occurs exactly once.\n\n**Girth.** Following the Kwan–Sah–Sawhney–Simkin convention, an *Erdős configuration* in $P$ is a set of $j\\ge 2$ triples of $P$ that together span at most $j+2$ vertices of $K_{n,n,n}$. For example, an intercalate (a $2\\times 2$ subsquare) is 4 triples on 6 vertices. $P$ has *girth at least $g$* if it contains no Erdős configuration with $2\\le j<g$ triples. The exact off-by-one indexing is taken from KSSS / the paper and is not restated in the excerpt. It does not affect the asymptotic content.\n\n**Spread.** A probability distribution $\\mu$ on a family of Latin squares of order $n$ is *$q$-spread* if, for every set $S$ of triangles of $K_{n,n,n}$ (equivalently, every partial Latin square / $K_3$-packing),\n$$\\Pr_{P\\sim\\mu}[S\\subseteq P]\\le q^{|S|}.$$\n\n**Conjecture (Lesgourgues–Postle).** For every fixed integer $g\\ge 4$ and every $\\varepsilon>0$, there is $n_0$ such that for all $n\\ge n_0$ there exists a $\\frac{(1+\\varepsilon)e^2}{n}$-spread probability distribution supported on the Latin squares of order $n$ with girth at least $g$. That is, the spread parameter is $(1+o(1))e^2/n$ as $n\\to\\infty$ with $g$ fixed.\n\n**Context.** The constant $e^2/n$ matches the spread of the uniform distribution on all Latin squares, which follows from the counting $L(n)=((1+o(1))n/e^2)^{n^2}$. The paper proves this statement only with the weaker spread $n^{-1+\\gamma}$.",
+   "source_tex": "For every integer $g\\geq4$, there exists a $\\frac{(1+o(1))e^2}{n}$-spread distribution over the family of Latin squares of order $n$ and girth at least $g$.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Designs & Codes"
+}

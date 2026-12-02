@@ -1,0 +1,29 @@
+{
+ "arxiv": "2608.23260",
+ "version": "v1",
+ "title": "Counterexamples to the Albertson-Berman conjecture: minimum order, connectivity and an improved ratio bound",
+ "authors": [
+  "Wouter Cames van Batenburg",
+  "Jan Goedgebeur",
+  "Jorik Jooken"
+ ],
+ "date": "2026-08-24",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "In 1979, Albertson and Berman conjectured that every planar graph $G$ contains an induced forest of order at least $|V(G)|/2$. This long-standing conjecture was recently disproved by several explicit counterexamples, which naturally led to several extremal and structural questions that we answer. We combine mathematical arguments and exhaustive computations to show that the minimum order of a counterexample is $29$. We also construct infinitely many $4$-connected $5$-edge-connected counterexamples (and show that the unique such counterexample of minimum order has order $41$), whereas previously all known counterexamples had vertex-connectivity at most $3$. Furthermore, we construct an infinite family of planar graphs on $n$ vertices whose maximum induced forests have order at most $\\frac{25}{52}n$, thereby improving the previous best upper bound. This family also yields infinitely many counterexamples (for every integer $d \\geq 7$) to a conjecture of Chappell and Pelsmajer concerning induced forests of maximum degree at most $d$.",
+ "problems": [
+  {
+   "id": "2608.23260-02",
+   "label": "conj:CP",
+   "attribution": "Chappell and Pelsmajer",
+   "statement": "All graphs are finite and simple. For a graph $G$ and an integer $d\\ge 2$, let $f_d(G)$ denote the maximum of $|F|$ over all vertex subsets $F\\subseteq V(G)$ such that the induced subgraph $G[F]$ is a forest (acyclic) with maximum degree at most $d$.\n\nConjecture (Chappell–Pelsmajer, as stated in the source): Let $d\\ge 2$ be an integer and let $G$ be a planar graph on $n\\ge 1$ vertices. Then\n$$f_d(G) > \\frac{2dn}{4d+1}.$$\n(The inequality is strict. The hypothesis $n\\ge 1$ makes explicit an implicit convention: for $n=0$ the inequality reads $0>0$.)\n\nStatus, as given in the source: the source refutes this conjecture for every integer $d\\ge 7$. It uses disjoint unions of $k$ copies of a planar graph $G_{52}$ on $52$ vertices with maximum induced forest of order $25$, and $25k<\\frac{2d\\cdot 52k}{4d+1}$ for $d\\ge 7$. The remaining open problem, and the intended target of further work, is the restricted statement: for every $d\\in\\{2,3,4,5,6\\}$ and every planar graph $G$ on $n\\ge 1$ vertices, $f_d(G)>\\frac{2dn}{4d+1}$. The thresholds are $4n/9$, $6n/13$, $8n/17$, $10n/21$ and $12n/25$ respectively. A counterexample for a given $d$ is a planar graph $G$ with $f_d(G)\\le \\lfloor 2dn/(4d+1)\\rfloor$.",
+   "source_tex": "\\label{conj:CP}\nLet $d\\geq 2$ be an integer and let $G$ be a planar graph on $n$ vertices. Then we have $f_d(G)>\\frac{2dn}{4d+1}$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Structural Graph Theory"
+}

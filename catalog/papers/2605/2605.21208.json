@@ -1,0 +1,53 @@
+{
+ "arxiv": "2605.21208",
+ "version": "v3",
+ "title": "On degree bounds of $k$-uniform hypergraphs with bounded matching number",
+ "authors": [
+  "Haixiang Zhang",
+  "Mengyu Cao",
+  "Mei Lu"
+ ],
+ "date": "2026-05-20",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "We study the connection between the degree sequence of a $k$-uniform hypergraph and the size of its largest matching. Let $\\mathcal{F}$ be a $k$-uniform hypergraph on $n$ vertices and let $d_1(\\mathcal{F})\\ge d_2(\\mathcal{F})\\ge\\cdots\\ge d_n(\\mathcal{F})$ be the vertex degrees arranged in non-increasing order. For integers $k\\ge 2$, $s\\ge 2$ and $n > 2sk$, we prove that if the $2sk$-th largest degree satisfies $d_{2sk} > \\binom{n-1}{k-1} - \\binom{n-s}{k-1},$ then $\\mathcal{F}$ contains a matching of size at least $s$. Moreover, by relaxing the range of $n$, we obtain the same bound for the $(k+2s-2)$-th largest degree vertex. Note that the number $k+2s-2$ is optimal. For a $k$-set of vertices $S \\subseteq [n]$, the degree of $S$ is defined as $°(S) = \\sum_{v \\in S} °(v)$, and the minimum of $°(S)$ over all non-edge $k$-subsets $S \\notin E(\\mathcal{F})$ of $V(\\mathcal{F})$ is the \\textit{Ore-degree} of $\\mathcal{F}$, denoted by $σ_k(\\mathcal{F})$. Balogh, Palmer and Raeisi proved: for $s \\ge 2$ and $n \\ge 3k^2(s-1)$, if $σ_k(\\mathcal{F}) > k\\left(\\binom{n-1}{k-1} - \\binom{n-s}{k-1}\\right),$ then $\\mathcal{F}$ contains a matching of size $s$. They also conjectured that the result holds when $n > sk$. As a corollary, we prove that the bound on $n$ can be taken to be linear in $sk$ ($ n \\geq 3sk $).",
+ "problems": [
+  {
+   "id": "2605.21208-01",
+   "label": null,
+   "attribution": "Erdős matching conjecture",
+   "statement": "Let $k\\ge 1$, $s\\ge 1$ and $n\\ge (s+1)k-1 = sk+k-1$ be integers. A family $\\mathcal F\\subseteq\\binom{[n]}{k}$ (a $k$-uniform hypergraph on vertex set $[n]$, edges are distinct $k$-subsets) has matching number $\\nu(\\mathcal F)$ equal to the maximum number of pairwise disjoint members of $\\mathcal F$. For $1\\le i\\le k$ let $\\mathcal A_i=\\{F\\in\\binom{[n]}{k}: |F\\cap[(s+1)i-1]|\\ge i\\}$; each satisfies $\\nu(\\mathcal A_i)\\le s$ (with equality in the relevant range). Conjecture (Erdős, 1965): if $\\nu(\\mathcal F)\\le s$ (the source writes $\\nu(\\mathcal F)=s$, which gives the same maximization problem since the extremal families have $\\nu=s$), then\n$$|\\mathcal F|\\le \\max\\{|\\mathcal A_1|,|\\mathcal A_k|\\}=\\max\\left\\{\\binom{n}{k}-\\binom{n-s}{k},\\ \\binom{(s+1)k-1}{k}\\right\\}.$$\nNote: for $n<(s+1)k$ the condition is vacuous, and when $n=(s+1)k-1$ the bound is $\\binom nk$, so the statement is trivial there. Known cases: $k\\le 3$ (Erdős–Gallai for $k=2$; Frankl for $k=3$), and every $n\\ge \\frac53 sk-\\frac23 s$ (Frankl–Kupavskii), plus small $s$ results.",
+   "source_tex": "Let $\\mathcal{F}\\subseteq \\binom{[n]}{k}$ with $\\nu(\\mathcal{F})=s$, $n\\geq sk+k-1$. Then $|\\mathcal{F}|\\leq \\max\\{|\\mathcal{A}_1|,|\\mathcal{A}_k|\\} = \\max\\left\\{\\binom{n}{k}-\\binom{n-s}{k}, \\binom{sk+k-1}{k}\\right\\}$, where $\\mathcal{A}_i=\\{F\\in \\binom{[n]}{k}:|F\\cap [is+i-1]|\\geq i\\}$ for $1\\leq i \\leq k$ and $\\nu(\\mathcal{A}_i)=s$.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2605.21208-02",
+   "label": "Erdos1965",
+   "attribution": "Erdős",
+   "statement": "Let $k\\ge 2$ and $s\\ge 1$ be integers, and let $n\\ge sk-1$. Let $\\mathcal{F}\\subseteq\\binom{[n]}{k}$ be a $k$-uniform hypergraph on vertex set $[n]$ (a family of distinct $k$-subsets; no multiple edges). Conjecture (Erdős, 1965): if\n$$|\\mathcal{F}|>\\max\\left\\{\\binom{sk-1}{k},\\ \\binom{n}{k}-\\binom{n-(s-1)}{k}\\right\\},$$\nthen $\\mathcal{F}$ contains $s$ pairwise disjoint edges, i.e. its matching number satisfies $\\nu(\\mathcal{F})\\ge s$.\nEquivalently, every family with $\\nu(\\mathcal{F})\\le s-1$ has at most $\\max\\{|\\mathcal{A}_1|,|\\mathcal{A}_k|\\}$ edges, where $\\mathcal{A}_1=\\{F:F\\cap[s-1]\\neq\\emptyset\\}$ and $\\mathcal{A}_k=\\binom{[sk-1]}{k}$. Both extremal families show the bound would be tight.\nNotes: for $n<sk$ there can be no $s$ disjoint edges, and at $n=sk-1$ the bound equals $\\binom{n}{k}$, so that case holds trivially. The paper also gives this conjecture in an equivalent shifted form, with $\\nu(\\mathcal{F})=s$ and the bound $\\max\\{\\binom{n}{k}-\\binom{n-s}{k},\\binom{sk+k-1}{k}\\}$. In the source this statement sits inside an \\iffalse block and is quoted only as background.",
+   "source_tex": "\\label{Erdos1965}\n\tLet $ n \\geq sk - 1 $. If $ \\mathcal{F} $ is an $ n $-vertex $ k $-uniform hypergraph such that\n\t$\n\t|\\mathcal{F}| > \\max \\left\\{ \\binom{sk-1}{k}, \\binom{n}{k} - \\binom{n-(s-1)}{k} \\right\\},\n\t$\n\tthen $ \\mathcal{F} $ contains $ s $ pairwise disjoint edges.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2605.21208-03",
+   "label": null,
+   "attribution": "Sunflower conjecture",
+   "statement": "**Definitions.** An $r$-sunflower (also called a $\\Delta$-system with $r$ petals) is a collection of $r$ distinct sets $A_1,\\dots,A_r$ for which there is a set $K$ (the kernel) with $A_i\\cap A_j=K$ for all $i\\neq j$. The kernel $K$ may be empty, so $r$ pairwise disjoint sets count as an $r$-sunflower. A family $\\mathcal F$ is $k$-uniform if every member has exactly $k$ elements. Equivalently, every member may have at most $k$ elements, since short sets can be padded with new elements without creating or destroying sunflowers.\n\n**Conjecture (Erdős–Rado, 1960).** For every integer $r\\ge 3$ there is a constant $c=c(r)$, depending only on $r$, with the following property. For every $k\\ge 1$, every $k$-uniform family $\\mathcal F$ (of sets over any ground set) with $|\\mathcal F|\\ge c^k$ contains an $r$-sunflower.\n\n**Known results.** Erdős and Rado showed that $|\\mathcal F|> k!\\,(r-1)^k$ suffices. Alweiss–Lovett–Wu–Zhang (2020), followed by Rao, Tao and Bell–Chueluecha–Warnke, improved this to $(C\\,r\\log k)^k$. Note that the paper's sentence about the ALWZ bound (\"size $Cr^3\\log k\\log\\log k$\") is garbled: the correct bound has the form $(C r^3 \\log k\\log\\log k)^k$, later improved to $(Cr\\log k)^k$. The conjecture asks to remove the dependence of the base on $k$. It remains open even for $r=3$.",
+   "source_tex": "Let $ r \\geq 3 $. There exists $ c = c(r) $ such that any $k$-uniform family $ \\mathcal{F}$ of size $ |\\mathcal{F}| \\geq c^k $ contains an $ r $-sunflower.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Hypergraphs & Set Systems"
+}

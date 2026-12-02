@@ -1,0 +1,27 @@
+{
+ "arxiv": "2611.28840",
+ "version": null,
+ "title": "Congruences modulo powers of $2$ and $3$ for Lin's function $\\text{PDO}_t(n)$",
+ "authors": [
+  "Manjil P. Saikia"
+ ],
+ "date": "2026-11-21",
+ "category": "math.NT",
+ "area": "Number Theory",
+ "abstract": "Let $\\text{PDO}_t(n)$ denote the total number of tagged parts over all partitions of $n$ into odd parts with designated summands. Confirming a conjecture of Singh and Barman (2025), Tang (2026) recently proved that $\\text{PDO}_t(3\\times2^{2m-1}n)\\equiv0\\pmod{2^{3m+1}}$ for all $m\\geq1$ and $n\\geq0$. Using elementary techniques, we obtain explicit polynomial expansions for the generating functions of $\\text{PDO}_t(3\\times2^{m+2}n)$, and we use them to determine $\\text{PDO}_t(3\\times2^{k}n)$ modulo one further power of $2$. More precisely, we show that the quotient of $\\text{PDO}_t(3\\times2^{k}n)$ by the relevant power of $2$ is odd exactly when $n$ is an odd square, or $2$, $3$ or $6$ times an odd square, depending on $k$. As a consequence, we obtain several new infinite families of congruences modulo arbitrary powers of $2$, such as \\[ \\text{PDO}_t\\bigl(3\\times4^{m}(3n+2)\\bigr)\\equiv0\\pmod{2^{3m+4}}, \\] and \\[\\text{PDO}_t\\bigl(3\\times4^{m}(6n+5)\\bigr)\\equiv0\\pmod{2^{3m+5}}. \\] We also obtain an analogous improvement of a result of Li and Tang (2026) modulo powers of $3$, and an infinite family of internal congruences modulo powers of $2$.",
+ "problems": [
+  {
+   "id": "2611.28840-01",
+   "label": "conj:sharp",
+   "attribution": null,
+   "statement": "A partition of $n$ into odd parts with designated summands is a partition $\\lambda$ of $n$ into odd parts together with a choice of exactly one designated (tagged) occurrence among the copies of each distinct part size. If $\\lambda$ has distinct part sizes with multiplicities $m_1,\\dots,m_d$, it has $\\prod_i m_i$ such designations, and each has exactly $d$ tagged parts. Lin's function is\n$$\\mathrm{PDO}_t(n)=\\sum_{\\lambda\\vdash n,\\ \\text{all parts odd}} d(\\lambda)\\prod_{i} m_i(\\lambda),$$\nthe total number of tagged parts over all partitions of $n$ into odd parts with designated summands. Equivalently, it is the coefficient extraction $\\partial_z\\big|_{z=1}$ of $\\prod_{j\\ \\text{odd}}\\bigl(1+z\\,q^j/(1-q^j)^2\\bigr)$.\n\n**Conjecture (Saikia 2026).** For every integer $k\\ge 3$ there is an odd integer $\\lambda_k$ such that for all $n\\ge 0$,\n$$\\mathrm{PDO}_t\\bigl(3\\cdot 2^{k+2}n\\bigr)\\equiv 8\\lambda_k\\,\\mathrm{PDO}_t\\bigl(3\\cdot 2^{k}n\\bigr)\\pmod{2^{\\lfloor 7(k+1)/2\\rfloor}}.$$\n\nThe paper verifies this for $3\\le k\\le 11$ through its finite-dimensional polynomial (vector $\\mathbf{x}_m$) representation of the generating functions, and shows the modulus is best possible there. It proves in general only the weaker modulus $2^{3\\lfloor k/2\\rfloor+9}$ for $k\\ge4$.",
+   "source_tex": "\\label{conj:sharp}\nFor any $k\\geq3$, there exists an odd integer $\\lambda_k$ such that \\eqref{eq:sharp} holds for any $n\\geq0$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Modular & Automorphic Forms"
+}

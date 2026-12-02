@@ -1,0 +1,28 @@
+{
+ "arxiv": "2609.11599",
+ "version": "v1",
+ "title": "Some results on Archdeacon's conjecture for rotation systems",
+ "authors": [
+  "Arahat Chikkatur",
+  "Ji Zeng"
+ ],
+ "date": "2026-09-10",
+ "category": "cs.CG",
+ "area": "Geometry & Topology",
+ "abstract": "A rotation system on $n$ elements assigns to each element a cyclic order of the other $n-1$ elements. A four-element subset is non-planar if its induced rotation system cannot be realized by a crossing-free drawing of $K_4$. As a combinatorial strengthening of Hill's conjecture on the crossing number of the complete graph, Archdeacon conjectured that every rotation system on $n$ elements has at least $H(n)=\\frac{1}{4} \\lfloor\\frac {n}{2}\\rfloor \\lfloor\\frac{n-1}{2}\\rfloor \\lfloor\\frac{n-2}{2}\\rfloor \\lfloor\\frac{n-3}{2}\\rfloor$ non-planar four-element subsets. We computationally verify Archdeacon's conjecture for $n\\leq 10$ and show that every extremal rotation system in these orders is realizable by a simple drawing. With computer assistance, we prove that every rotation system on $n$ elements has at least $(8/9 - o(1)) H(n)$ non-planar four-element subsets. We also present a proof by hand for a weaker lower bound of $(2/3-o(1)) H(n)$. Finally, extending recent work of Felsner on antipodal pairs in drawings, we show that Archdeacon's conjecture holds for antipodally shellable rotation systems.",
+ "problems": [
+  {
+   "id": "2609.11599-01",
+   "label": "archdeacon",
+   "attribution": "Archdeacon",
+   "statement": "Let $V$ be a set of $n\\ge 4$ elements. A \\emph{rotation system} $R$ on $V$ assigns to each $v\\in V$ a cyclic permutation (cyclic order) $p_v$ of $V\\setminus\\{v\\}$. Rotation systems are abstract combinatorial objects; they need not be realizable by any drawing. For $U\\subseteq V$, the induced subsystem $R[U]$ is obtained by restricting each $p_v$, $v\\in U$, to $U\\setminus\\{v\\}$. A four-element subset $Q\\subseteq V$ is \\emph{planar} if $R[Q]$ equals the rotation system (clockwise cyclic order of the edges around each vertex) induced by some crossing-free drawing of $K_4$ in the plane (equivalently, sphere), and \\emph{non-planar} otherwise. Let $\\operatorname{np}(R)$ denote the number of non-planar four-subsets of $R$.\n\nConjecture (Archdeacon). For every $n$ and every rotation system $R$ on $n$ elements,\n$$\\operatorname{np}(R)\\ \\ge\\ H(n)=\\tfrac14\\left\\lfloor\\tfrac n2\\right\\rfloor\\left\\lfloor\\tfrac{n-1}2\\right\\rfloor\\left\\lfloor\\tfrac{n-2}2\\right\\rfloor\\left\\lfloor\\tfrac{n-3}2\\right\\rfloor.$$\n\nContext: for a simple drawing $D$ of $K_n$ (adjacent edges do not cross, any two edges cross at most once), $\\operatorname{cr}(D)=\\operatorname{np}(R(D))$, so the conjecture implies Hill's conjecture $\\operatorname{cr}(K_n)=H(n)$ (lower bound). The paper verifies it for $n\\le 10$ by computer, proves $\\operatorname{np}(R)\\ge(8/9-o(1))H(n)$ in general, and proves it for antipodally shellable rotation systems; the general case is open.",
+   "source_tex": "\\label{archdeacon}\nEvery rotation system on \\(n\\) elements contains at least \\(H(n)\\)\nnon-planar four-element subsets.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Computational Geometry"
+}

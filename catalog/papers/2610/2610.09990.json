@@ -1,0 +1,51 @@
+{
+ "arxiv": "2610.09990",
+ "version": "v1",
+ "title": "A relation between Mahler volume and flag number for convex polytopes",
+ "authors": [
+  "Martin Winter"
+ ],
+ "date": "2026-10-07",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "Given a convex polytope $P\\subset\\Bbb R^d$ with $\\mathcal F(P)$ many flags, we prove $$\\operatorname{vol}(P) \\operatorname{vol}(P-P)^\\circ \\le \\frac{\\mathcal F(P)}{(d!)^2}.$$ This implies the following relation between Mahler volume and the number of flag conjectured by Freij, Schmitt, Schymura and Ziegler: for a centrally symmetric polytope $P\\subset\\Bbb R^d$ holds $$\\operatorname{vol}(P)\\operatorname{vol}(P^\\circ) \\le \\frac{2^d}{(d!)^2} \\mathcal F(P).$$ This shows that the Mahler conjecture implies Kalai's flag conjecture.",
+ "problems": [
+  {
+   "id": "2610.09990-01",
+   "label": "conj:equality_case",
+   "attribution": null,
+   "statement": "Let $P\\subset\\mathbb R^d$ be a full-dimensional convex polytope. A flag of $P$ is a maximal chain of faces $F_0\\subset F_1\\subset\\cdots\\subset F_d=P$ with $\\dim F_i=i$; let $\\mathcal F(P)$ be the number of flags. For a convex body $K$ containing the origin in its interior, $K^\\circ=\\{y:\\langle x,y\\rangle\\le 1\\ \\forall x\\in K\\}$. $P-P=\\{x-y:x,y\\in P\\}$ is the difference body, which is centrally symmetric about $0$. Winter proves (Theorem) that for every polytope $P\\subset\\mathbb R^d$:\n$$\\operatorname{vol}(P)\\,\\operatorname{vol}\\big((P-P)^\\circ\\big)\\le \\frac{\\mathcal F(P)}{(d!)^2}, \\tag{main}$$\nand as a corollary, for every centrally symmetric polytope ($P=-P$):\n$$\\operatorname{vol}(P)\\,\\operatorname{vol}(P^\\circ)\\le \\frac{2^d}{(d!)^2}\\,\\mathcal F(P). \\tag{cs}$$\nHanner polytopes are defined recursively: a symmetric segment $[-a,a]\\subset\\mathbb R^1$ is Hanner; if $H_1\\subset\\mathbb R^{d_1}$, $H_2\\subset\\mathbb R^{d_2}$ are Hanner, then (images under linear isomorphisms of) $H_1\\times H_2$ and the free sum $H_1\\oplus H_2=\\operatorname{conv}(H_1\\times\\{0\\}\\cup\\{0\\}\\times H_2)$ are Hanner (e.g. cubes and cross-polytopes). Since both sides of (main) are affine-invariant, \"Hanner polytopes and their faces\" should be understood up to affine transformations (faces of a $D$-dimensional Hanner polytope with $D\\ge d$ that are $d$-dimensional, e.g. simplices, triangular prisms, square pyramids).\n\nConjecture. (i) For a centrally symmetric polytope $P$, equality holds in (cs) if and only if $P$ is (a linear image of) a Hanner polytope. (ii) For an arbitrary full-dimensional polytope $P$, equality holds in (main) if and only if $P$ is affinely equivalent to a Hanner polytope or to a face of a Hanner polytope.\n\n(Ambiguity noted: the source does not spell out the affine/linear invariance or whether \"faces\" means faces of Hanner polytopes of any higher dimension; the above is the natural reading.)",
+   "source_tex": "\\,\n    \\label{conj:equality_case}\n    \\begin{myenumerate}\n        \\item Equality in \\eqref{eq:cs} is attained exactly for the Hanner polytopes.\n        \\item Equality in \\eqref{eq:main} is attained exactly for the Hanner polytopes and their faces.\n    \\end{myenumerate}",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2610.09990-02",
+   "label": null,
+   "attribution": null,
+   "statement": "Let $P\\subset\\mathbb R^d$ be a full-dimensional convex polytope. Let $\\mathcal F(P)$ be its number of complete flags $F_0\\subset F_1\\subset\\cdots\\subset F_{d-1}$ ($F_i$ an $i$-dimensional face). Let $P-P=\\{x-y: x,y\\in P\\}$ be the difference body and $(P-P)^\\circ=\\{t\\in\\mathbb R^d: \\max_{x\\in P}\\langle t,x\\rangle-\\min_{x\\in P}\\langle t,x\\rangle\\le 1\\}$ its polar. The paper proves $\\operatorname{vol}(P)\\,\\operatorname{vol}((P-P)^\\circ)\\le \\mathcal F(P)/(d!)^2$ (an affine-invariant inequality).\n\nConjecture: equality holds if and only if $P$ is (affinely equivalent to) a \"Hanner face\", i.e. a face of some Hanner polytope. Hanner polytopes are the centrally symmetric polytopes obtained from $[-1,1]$ by repeatedly taking Cartesian products and free sums (convex hull of the union in complementary subspaces). According to the paper, Hanner faces can equivalently be generated recursively starting from $[0,1]$ by \"products and sums\". For faces, \"sum\" presumably means the join (the faces of $P\\oplus Q$ are joins $F*G$ of proper faces). This is not made precise.\n\nExamples: segments, all simplices (faces of cross-polytopes), parallelotopes, triangular prisms, and square pyramids (facets of cube$\\oplus$segment) are Hanner faces. For instance, the triangle gives $\\tfrac12\\cdot 3=6/4$, with equality.\n\nCaveats: (i) The conjecture appears inside an \\iffalse block of the source, so it was commented out of the posted version. (ii) The definition of Hanner face (the \"sum\" operation, and that affine equivalence is intended) is only sketched.",
+   "source_tex": "A polytope $P\\subset\\RR^d$ satisfies \\eqref{eq:main} with equality,\n\n    $$\\vol(P)\\vol(P-P)^\\circ = \\frac{\\mathcal F(P)}{(d!)^2},$$\n\n    if and only if it is a Hanner face.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2610.09990-03",
+   "label": null,
+   "attribution": null,
+   "statement": "Let $P\\subset\\mathbb R^d$ be a $d$-dimensional convex polytope that is centrally symmetric about the origin ($P=-P$). Let $P^\\circ=\\{y:\\langle x,y\\rangle\\le 1\\ \\forall x\\in P\\}$ be its polar body, and let $\\mathcal F(P)$ be the number of complete flags $F_0\\subset F_1\\subset\\cdots\\subset F_{d-1}$ of faces of $P$, where $\\dim F_i=i$. The paper proves that $\\operatorname{vol}(P)\\operatorname{vol}(P^\\circ)\\le \\frac{2^d}{(d!)^2}\\mathcal F(P)$. This follows from the more general inequality $\\operatorname{vol}(P)\\operatorname{vol}((P-P)^\\circ)\\le \\mathcal F(P)/(d!)^2$, which holds for all polytopes, because $P-P=2P$ when $P$ is centrally symmetric.\n\n**Conjecture.** Equality $\\operatorname{vol}(P)\\operatorname{vol}(P^\\circ)=\\frac{2^d}{(d!)^2}\\mathcal F(P)$ holds if and only if $P$ is a Hanner polytope. Hanner polytopes are, up to linear transformation, the polytopes built recursively from the segment $[-1,1]$ by taking Cartesian products $P\\times Q$ and free sums $\\operatorname{conv}(P\\times\\{0\\}\\cup\\{0\\}\\times Q)$.\n\nThe \"if\" direction is immediate: for a Hanner polytope $\\mathcal F=2^d d!$ and $\\operatorname{vol}\\cdot\\operatorname{vol}^\\circ=4^d/d!$. The open part is the \"only if\" direction.\n\n**Note.** In the source, this conjecture sits inside an `\\iffalse` block, together with an unproved theorem marked TODO stating that equality forces $P$ to be 2-level. So it is a draft that does not appear in the compiled article.",
+   "source_tex": "A centrally symmetric polytope $P\\subset\\RR^d$ satisfies \\eqref{eq:cs} with equality,\n\n    $$\\vol(P)\\vol(P^\\circ) = \\frac{2^d}{(d!)^2}\\mathcal F(P),$$\n\n    if and only if it is a Hanner polytope.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Polytopes & Discrete Geometry"
+}

@@ -1,0 +1,42 @@
+{
+ "arxiv": "2604.23188",
+ "version": "v1",
+ "title": "Binary Words Containing Few Abelian Squares",
+ "authors": [
+  "Szilard Zsolt Fazekas",
+  "Adam Mammoliti",
+  "Robert Mercas",
+  "Jamie Simpson"
+ ],
+ "date": "2026-04-25",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "Fici and Saarela ([2]) conjectured that a binary word of length n contains at least $\\lfloor n/4 \\rfloor$ abelian squares. We slightly extend this conjecture and show that it holds in some special cases. In all other cases we have the following: given a Parikh vector over a two letter alphabet we produce a word with that Parikh vector which we conjecture contains the least possible number of abelian squares.",
+ "problems": [
+  {
+   "id": "2604.23188-01",
+   "label": "FSconj",
+   "attribution": null,
+   "statement": "Let $w=w[1..n]$ be a word over the alphabet $\\{a,b\\}$. For a word $u$, its Parikh vector is $\\mathcal P(u)=[|u|_a,|u|_b]$. A factor $x=w[i+1..i+2p]$ ($p\\ge1$) is an \\emph{abelian square} if $\\mathcal P(w[i+1..i+p])=\\mathcal P(w[i+p+1..i+2p])$. Let $\\theta(w)$ be the number of abelian squares contained in $w$, counted as distinct factors, i.e. the number of distinct words $x$ that occur as factors of $w$ and are abelian squares. (Ambiguity: the source does not explicitly say \"distinct\" in the stated conjecture. However, its examples list abelian squares as distinct words, and the original Fici–Saarela conjecture counts distinct ones. Counting occurrences would make the statement nearly trivial: for example, $a^n$ has $\\sim n^2/4$ occurrences but only $\\lfloor n/2\\rfloor$ distinct abelian squares.)\n\nConjecture (Fici–Saarela). For every $n\\ge1$ and every binary word $w$ of length $n$, $\\theta(w)\\ge\\lfloor n/4\\rfloor$.\n\n(The paper also states a slightly stronger extension whose second clause is cut off in the excerpt. It also conjectures that certain explicit words are minimizers for each Parikh vector. Only the inequality above is stated here.)",
+   "source_tex": "\\label{FSconj} Any binary word of length $n$ contains at least $\\lfloor \\frac{n}{4}\\rfloor$ abelian squares.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2604.23188-03",
+   "label": null,
+   "attribution": null,
+   "statement": "Let $w$ be a finite word over $\\{a,b\\}$ and let $|w|_a, |w|_b$ be the numbers of occurrences of $a$ and $b$. An abelian square is a nonempty word $uv$ with $|u|=|v|$ where $v$ is a permutation of $u$. We count the number of distinct factors of $w$ (as words, so $abba$ and $abab$ count separately) that are abelian squares. Trivial abelian squares are $a^{2m}$ and $b^{2m}$.\n\nFor a positive integer $m$, the paper defines an \"effective partition\" $e(m)=[p,q]$ with $p+q=m$ and $p<q$ (the definition is in a theorem not reproduced in the excerpt). The excerpt shows that $\\lfloor q/2\\rfloor = \\lfloor (m+2)/4\\rfloor$ for the larger part $q$. The proof that effective words have only trivial squares suggests that $q$ is odd. The reconstruction $q=2\\lfloor (m+2)/4\\rfloor+1$, $p=m-q$ fits these facts but has not been confirmed.\n\nA word is called \"non-boundary\" (this definition is not given in the excerpt). Probably it means $4\\le |w|_a\\le |w|-4$, i.e. the word is not in the cases with $0,1,2,3$ occurrences of a letter (or of its complement), which the paper settles.\n\nConjecture: let $w$ be a non-boundary binary word. Let $i$ be the larger part of $e(|w|_a)$ and $j$ the larger part of $e(|w|_b)$. Then $w$ contains at least $\\lfloor i/2\\rfloor+\\lfloor j/2\\rfloor = \\lfloor (|w|_a+2)/4\\rfloor+\\lfloor (|w|_b+2)/4\\rfloor$ distinct abelian squares. This bound is attained by the \"effective word\" $a^h b^i a^j b^k$, so the conjecture says that this word minimizes the number of abelian squares among words with its Parikh vector. The bound is $\\ge \\lfloor |w|/4\\rfloor$, so the conjecture implies the Fici–Saarela conjecture for these Parikh vectors.\n\nNote: the source literally writes $e(|w|_a)=[i,k]$, $e(|w|_b)=[j,k]$, reusing $k$. This is almost certainly a typo; the intended statement uses the larger parts $i,j$ as above.",
+   "source_tex": "If $w$ is a non-boundary binary word,  $e(|w|_a)=[i,k]$ and $e(|w|_b)=[j,k]$ then $w$ contains at least $\\lfloor i/2 \\rfloor +\\lfloor j/2 \\rfloor$ abelian squares.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Permutations & Patterns"
+}

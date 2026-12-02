@@ -1,0 +1,27 @@
+{
+ "arxiv": "2609.15813",
+ "version": "v1",
+ "title": "NP-hardness of ideal lattice problems",
+ "authors": [
+  "Daniel E. Martin"
+ ],
+ "date": "2026-09-14",
+ "category": "cs.CC",
+ "area": "Computer Science",
+ "abstract": "We establish the worst-case hardness of several ideal lattice problems (including SVP and CVP) in the $\\ell_2$ norm by providing a dimension-preserving, deterministic polynomial time reduction from their generic lattice versions. The reduction constructs an ideal lattice in the canonical embedding of a number field that approximates some input lattice up to scaling and orthogonal transformation. The integers defining the ideal and the ambient number ring, in particular its discriminant, are all polynomial in bit length relative to the generic input lattice. Furthermore, the ideal is invertible, the ring is monogenic, and the number field is totally real. If the number ring is also required to be a full ring of integers, the reduction conjecturally succeeds in bounded-error quantum polynomial time.",
+ "problems": [
+  {
+   "id": "2609.15813-01",
+   "label": "conj",
+   "attribution": null,
+   "statement": "For $A\\in\\mathrm{Mat}_n(\\mathbb{Z})$ and real $r>0$, let $B(A,r)$ be the open $\\ell_\\infty$-ball of radius $r$ around $A$ in $\\mathbb{R}^{n^2}$. Let $S(A,r)$ be the (finite) set of symmetric matrices $M\\in B(A,r)\\cap\\mathrm{Mat}_n(\\mathbb{Z})$, and for $M\\in S(A,r)$ let $f_M(x)=\\det(xI-M)\\in\\mathbb{Z}[x]$. Define\n- $P_1(A,r)$ = proportion of $M\\in S(A,r)$ such that $\\operatorname{disc} f_M$ is squarefree (in particular nonzero);\n- $P_2(A,r)$ = proportion of $M\\in S(A,r)$ such that $f_M$ has \"trivial conductor\", i.e. $\\mathbb{Z}[x]/(f_M)$ is the full ring of integers of $\\mathbb{Q}[x]/(f_M)$ (presumably requiring $f_M$ irreducible, so that $\\mathbb{Z}[\\lambda]=\\mathcal{O}_{\\mathbb{Q}(\\lambda)}$; the paper does not specify how reducible $f_M$ are treated, or the precise meaning of \"conductor\" — ambiguity).\n\nConjecture: there exist absolute constants $c,c'>0$ and, for each $n$ and $i=1,2$, numbers $p_i(n)>0$ such that for all $n$, all $A\\in\\mathrm{Mat}_n(\\mathbb{Z})$ (it is not stated whether $A$ must be symmetric; if $A$ is not symmetric, $S(A,r)$ may be empty for small $r$) and all $r>0$,\n$$|P_i(A,r)-p_i(n)|<2^{n^c}r^{-c'},$$\nand moreover $\\inf_n p_1(n)>0$ and $\\inf_n p_2(n)>0$ (uniform positive lower bound independent of $n$).",
+   "source_tex": "\\label{conj}For $i=1,2$, there exists $p_i(n)>0$ such that the proportion $P_i(A,r)$ of symmetric matrices in $B(A,r)\\cap\\Mat_n(\\bZ)$ with characteristic polynomial of squarefree discriminant ($P_1$) or trivial conductor ($P_2$) satisfies \\[\\left|P_i(A,r)-p_i(n)\\right|<2^{n^c}r^{-c'}\\] for any $A$ and $r$ and some absolute constants $c,c'>0$. Both sequences $\\{p_i(n)\\}_n$ are bounded below by positive constants.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Complexity"
+}

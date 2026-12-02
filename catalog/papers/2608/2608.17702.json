@@ -1,0 +1,40 @@
+{
+ "arxiv": "2608.17702",
+ "version": "v1",
+ "title": "Positive definite, positive semidefinite and totally positive matrices over finite fields",
+ "authors": [
+  "Arvind Ayyer",
+  "Shubhanshu Prasad"
+ ],
+ "date": "2026-08-18",
+ "category": "math.RA",
+ "area": "Algebra",
+ "abstract": "Motivated by the equivalent definitions of positive definite (resp. positive semidefinite) matrices over real and complex fields, we give four (resp. five) inequivalent definitions for these matrices over finite fields. Our starting point is the recent definition due to Cooper--Hanna--Whitlatch (RMJ. Math., 2024) of positive elements in finite fields. We also use this definition to study totally positive matrices over finite fields. For all of these cases, we give explicit enumeration formulae or give bounds. Most of our formulas are new, but we summarize results from the existing literature for completeness. For positive semidefinite matrices of type 5 and totally positive matrices, we give structural formulas using the rationality of the Weil zeta function, i.e. Dwork's theorem, and conjecture a quasipolynomial-type formula.",
+ "problems": [
+  {
+   "id": "2608.17702-01",
+   "label": null,
+   "attribution": null,
+   "statement": "Setting (reconstructed from the proof shown; the excerpt does not contain the definition of $\\PSD_5$ itself). Let $q=p^m$ with $p$ prime. Following Cooper–Hanna–Whitlatch, an element $a\\in\\mathbb{F}_q$ is called *positive* if it is a nonzero square in $\\mathbb{F}_q$. For a symmetric matrix $X\\in\\mathrm{Sym}_n(\\mathbb{F}_q)$ and a nonempty subset $S\\subseteq[n]$, let $X_S$ be the principal submatrix on rows and columns $S$; there are $2^n-1$ such subsets $S_1,\\dots,S_{2^n-1}$. The set $\\PSD_5(n)$ over $\\mathbb{F}_q$ is (inferred) the set of symmetric $n\\times n$ matrices $X$ over $\\mathbb{F}_q$ such that every principal minor $\\det(X_{S_i})$ is either $0$ or a nonzero square in $\\mathbb{F}_q$. (This matches the proof: for a zero pattern $\\epsilon\\in\\{0,1\\}^{2^n-1}$, the minors with $i\\notin T$ vanish and those with $i\\in T$ satisfy $y_i^2\\det(X_{S_i})=1$, and each fibre has size $2^{|T|}$, which needs $p$ odd.) Let $\\psd_5(n)(q)=|\\PSD_5(n)|$ over $\\mathbb{F}_q$. By Dwork's theorem the paper proves that $\\psd_5(n)(p^m)=2^{-(2^n-1)}\\sum_{i=1}^r c_{i,p}\\gamma_{i,p}^m$ for some algebraic numbers $c_{i,p},\\gamma_{i,p}$.\n\nConjecture. For every prime $p$ and every positive integer $n$ there exist a positive integer $t$ and polynomials $f_0,\\dots,f_{t-1}\\in\\mathbb{Q}[x]$, each of degree $\\binom{n+1}{2}$, such that for every $m\\ge1$, $\\psd_5(n)(p^m)=f_i(p^m)$ whenever $m\\equiv i\\pmod t$. Equivalently, every $\\gamma_{i,p}$ with nonzero total coefficient has the form $\\zeta p^{\\ell}$, where $\\zeta$ is a root of unity and $\\ell\\in\\mathbb{Z}_{\\ge0}$.\n\nAmbiguities: (1) The source mixes up the indices: it writes \"over $\\mathbb{F}_{p^m}$ … is $f_i(p^k)$ when $k\\equiv i \\pmod t$\". Here $k$ is read as $m$. (2) The precise definition of $\\PSD_5$ (symmetric matrices, the meaning of \"positive\", and whether $p=2$ is included) is inferred and not quoted. For $p=2$ every element is a square, so the count is trivially $q^{\\binom{n+1}{2}}$. (3) The polynomials $f_i$ may depend on $p$.",
+   "source_tex": "For a prime $p$ and positive integer $n$, there exists a positive integer $t$ and rational polynomials $f_0(x),\\dots,f_{t-1}(x)\\in \\mathbb{Q}[x]$ of degree $\\binom{n+1}{2}$, such that the number of matrices in $\\PSD_5(n)$ over $\\mathbb{F}_{p^m}$ is $f_i(p^k)$ when $k\\equiv i\\pmod{t}$.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2608.17702-02",
+   "label": null,
+   "attribution": null,
+   "statement": "Let $q=p^k$ with $p$ prime and $k\\ge 1$. Following Cooper–Hanna–Whitlatch (Rocky Mountain J. Math., 2024), as used in this paper, an element $a\\in\\mathbb{F}_q$ is called *positive* if it is a nonzero square, i.e. $a=y^2$ for some $y\\in\\mathbb{F}_q^\\times$. (This reading comes from the proof of the structural theorem, where each minor is written as $y_{I,J}^2$ and the sign choices $\\sigma\\in\\{\\pm1\\}^{|\\mathcal I|}$ give fibres of size $2^{|\\mathcal I|}$. The definition is not quoted verbatim in the excerpt. For $p=2$ every nonzero element is a square, so 'positive' just means 'nonzero'.) A matrix $X\\in M_{m,n}(\\mathbb{F}_q)$ is *totally positive* if every minor $\\det X_{I,J}$ is positive. Here $I\\subseteq[m]$ and $J\\subseteq[n]$ range over all subsets with $|I|=|J|\\ge 1$. Let $\\mathrm{TP}_{m,n}(\\mathbb{F}_q)$ be the set of such matrices.\n\n**Conjecture.** Fix a prime $p$ and positive integers $m,n$. Then there exist a positive integer $t$ and polynomials $g_0,\\dots,g_{t-1}\\in\\mathbb{Q}[x]$, each of degree $mn$, such that for every $k\\ge1$,\n$$|\\mathrm{TP}_{m,n}(\\mathbb{F}_{p^k})| = g_i(p^k)\\quad\\text{whenever } k\\equiv i \\pmod t.$$\nHere $t$ and the $g_i$ may depend on $p,m,n$.\n\nContext: the paper proves, for odd $p$ only, that $|\\mathrm{TP}_{m,n}(\\mathbb{F}_{p^k})| = 2^{-|\\mathcal I|}\\sum_j c_j\\gamma_j^k$ for some integers $c_j$ and algebraic numbers $\\gamma_j$. This follows from the rationality of the zeta function (Dwork). The conjecture is equivalent to saying that every $\\gamma_j$ with $c_j\\neq0$ has the form $\\zeta\\, p^{e}$, where $\\zeta$ is a root of unity and $e$ is a nonnegative integer.",
+   "source_tex": "For a prime $p$ and positive integers $m, n$, there exists a positive integer $t$ and rational polynomials $g_0(x),\\dots,g_{t-1}(x)\\in \\mathbb{Q}[x]$ of degree $m n$, such that the number of totally positive matrices in $M_{m,n}(\\mathbb{F}_{p^k})$ is $g_i(p^k)$ when $k\\equiv i\\pmod{t}$.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Rings & Algebras"
+}

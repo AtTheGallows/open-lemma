@@ -1,0 +1,39 @@
+{
+ "arxiv": "2610.29659",
+ "version": "v1",
+ "title": "Small and Large Quasi-Kernels in General Digraphs",
+ "authors": [
+  "Daniel Rutschmann"
+ ],
+ "date": "2026-10-21",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "In a digraph $D$, a set $Q$ of vertices is a quasi-kernel if $Q$ is an independent set and every vertex in $D$ can be reached from $Q$ via at most two edges. The small quasi-kernel conjecture by Erdős and Székely predicts that every source-free $n$-vertex digraph contains a quasi-kernel of size at most $n - n/2$. Chvátal and Lovász' 1974 work implies a bound of $n - \\sqrt{n}+1$. In 2024, Sprio shows the bound $n - \\frac{1}{4} \\sqrt{n \\log_2 n}$. We show that there always is a quasi-kernel of size at most $n - \\frac{1}{51}n^{2/3} / \\ln^{2/3}(n)$. For the related large quasi-kernel conjecture by Spiro, we show that there always is a quasi-kernel $Q$ with $|N^+[Q]| \\ge 0.2917 \\cdot n^{2/3} / \\ln^{2/3}(n)$.",
+ "problems": [
+  {
+   "id": "2610.29659-01",
+   "label": null,
+   "attribution": "Small Quasi-Kernel Conjecture",
+   "statement": "Let $D=(V,E)$ be a finite digraph with $n=|V|$ vertices, with no loops and no multiple arcs. (Convention: 'simple digraph'. The source does not say explicitly whether a pair of opposite arcs $uv, vu$, i.e. a digon, is allowed. The standard convention in this literature allows digons, and the conjecture is usually stated for that setting. Allowing digons gives the more general statement.) For $S\\subseteq V$ let $N^+[S]=S\\cup\\{v:\\exists s\\in S,\\ sv\\in E\\}$. A set $Q\\subseteq V$ is **independent** if no arc joins two vertices of $Q$, in either direction. $Q$ is a **quasi-kernel** if it is independent and $N^+[N^+[Q]]=V$, i.e. every vertex can be reached from $Q$ by a directed path of length at most 2. $D$ is **source-free** if every vertex has in-degree at least $1$.\n\n**Conjecture (Erdős–Székely, 1976).** Every source-free $n$-vertex digraph $D$ has a quasi-kernel $Q$ with $|Q|\\le n/2$.\n\n(Chvátal–Lovász 1974: every digraph has a quasi-kernel. The best known general bound, from this paper, is $|Q|\\le n-\\tfrac{1}{51}n^{2/3}/\\ln^{2/3} n$.)",
+   "source_tex": "Every source-free $n$-vertex digraph $D$ has a quasi-kernel $Q$ of size at most $n / 2$.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2610.29659-02",
+   "label": null,
+   "attribution": "Large Quasi-Kernel Conjecture",
+   "statement": "Let $D=(V,E)$ be a finite digraph on $n$ vertices (loopless; no source-freeness or other assumption is required). For $S\\subseteq V$ let $N^+[S]=S\\cup\\{v: \\exists s\\in S,\\ sv\\in E\\}$ be the closed out-neighbourhood. A set $Q\\subseteq V$ is *independent* if no edge (in either direction) joins two vertices of $Q$. $Q$ is a *quasi-kernel* if it is independent and $N^+[N^+[Q]]=V$, i.e. every vertex can be reached from $Q$ by a directed path of length at most 2. (Chvátal–Lovász 1974: every digraph has a quasi-kernel.)\n\n**Conjecture (Large Quasi-Kernel Conjecture, Spiro 2024).** Every $n$-vertex digraph $D$ has a quasi-kernel $Q$ with $|N^+[Q]|\\ge n/2$.\n\nNote: the source LaTeX says $|Q^+[N]|\\ge n/2$, which is clearly a typo for $|N^+[Q]|\\ge n/2$ (consistent with the surrounding text and with Theorem 1 of the paper). Whether multiple/antiparallel edges are allowed does not matter for the statement; 2-cycles are allowed.",
+   "source_tex": "Every $n$-vertex digraph $D$ has a quasi-kernel $Q$ with $|Q^+[N]| \\ge n/2$.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Directed Graphs"
+}

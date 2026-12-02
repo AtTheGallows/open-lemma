@@ -1,0 +1,32 @@
+{
+ "arxiv": "2608.22870",
+ "version": "v1",
+ "title": "Three-edge-coloring apex cubic graphs",
+ "authors": [
+  "Yuta Inoue",
+  "Ken-ichi Kawarabayashi",
+  "Rintaro Matsuo",
+  "Atsuyuki Miyashita",
+  "Bojan Mohar",
+  "Tomohiro Sonobe"
+ ],
+ "date": "2026-08-24",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "A graph $G$ is \\emph{apex} if $G$ has a vertex $v$ such that $G-v$ is planar. We prove that every $2$-connected apex cubic graph is three-edge-colorable. This result gives the final piece of the proof for the well-known Tutte's three-edge-coloring conjecture from 1966 \\cite{tutte}. The proof, as well as the result, generalizes that of the Four Color Theorem, which requires computer checks. As in the previous proof of the Four Color Theorem, the proof is constructive. More precisely, given a $2$-connected apex cubic graph $G$ on $n$ vertices, our reducibility and discharging procedure yields a three-edge-coloring of $G$ in $O(n^2)$ time. As an additional reproducibility check for our computer checks, independent implementations reconstructed from the detailed pseudocode (given in the appendix) using generative AI systems reproduced the required computational results. These reconstructions are not part of the mathematical justification of the theorem, but provide additional evidence for the reproducibility of the computations.",
+ "problems": [
+  {
+   "id": "2608.22870-01",
+   "label": "conj:Tutte4Flow",
+   "attribution": "Tutte",
+   "statement": "Let $G$ be a finite graph (parallel edges allowed; loops are irrelevant to flows). A nowhere-zero 4-flow on $G$ is an orientation of $G$ together with a map $\\phi: E(G)\\to \\Gamma\\setminus\\{0\\}$ for some abelian group $\\Gamma$ of order 4 (equivalently, by Tutte, $\\Gamma=\\mathbb{Z}_2\\times\\mathbb{Z}_2$, where orientation is irrelevant) such that at every vertex the sum of the values on outgoing edges equals the sum on incoming edges (equivalently, for $\\mathbb{Z}_2^2$: $\\sum_{e\\in C}\\phi(e)=0$ for every edge cut $C$). Conjecture (Tutte, 1966): every 2-connected graph that does not contain the Petersen graph as a minor admits a nowhere-zero 4-flow. Remark: the usual formulation in the literature is for bridgeless (2-edge-connected) graphs; since a graph has a nowhere-zero $k$-flow iff each of its blocks does, and the Petersen graph is 3-connected (so a Petersen minor lies in a single block), the 2-connected and bridgeless versions are equivalent. The cubic special case (Tutte's three-edge-coloring conjecture) is claimed proved via Robertson–Seymour–Thomas plus the doublecross and apex cases (this paper); the general (non-cubic) 4-flow conjecture remains open.",
+   "source_tex": "\\label{conj:Tutte4Flow}\n   Every 2-connected graph without Petersen graph as a minor admits a nowhere-zero $4$-flow.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Structural Graph Theory"
+}

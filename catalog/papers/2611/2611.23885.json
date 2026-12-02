@@ -1,0 +1,42 @@
+{
+ "arxiv": "2611.23885",
+ "version": "v1",
+ "title": "Quasi-Bisections of Cubic Graphs with Tree and Circuit Decompositions",
+ "authors": [
+  "Xixiong Tang",
+  "Rong-Xia Hao",
+  "Yilun Luo",
+  "Cun-Quan Zhang"
+ ],
+ "date": "2026-11-18",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "A $2$-quasi-bisection of a graph is a vertex $2$-coloring in which the color classes differ in size by at most two and every monochromatic component has at most two vertices. Esperet, Mazzuoccolo, and Tarsi in [J. Graph Theory, 86(2017), 149-158] conjectured that every cubic graph admits such a coloring. DeVos and Nurse proved the conjecture for cubic graphs whose edge sets can be partitioned into a tree and a circuit. This result is generalized in this paper for a larger family of cubic graphs. The conjecture is verified for cubic graphs whose edge set can be partitioned into two subsets $E(T)$ and $E(J)$, where $T$ is a tree of $G$ and $J$ is an even subgraph containing at most two odd circuit components.",
+ "problems": [
+  {
+   "id": "2611.23885-01",
+   "label": "conj:ban-linial",
+   "attribution": null,
+   "statement": "Conventions: graphs are finite and cubic (3-regular); multigraphs are not explicitly excluded in the excerpt, and the source text does not say whether graphs are simple (ambiguity: Ban and Linial's original setting is bridgeless cubic graphs, possibly allowing parallel edges). A graph is bridgeless if it has no cut-edge. A 2-bisection of a graph G (with an even number of vertices) is a vertex 2-coloring c: V(G) -> {red, blue} such that (i) every monochromatic connected component (component of the subgraph induced by each color class) has at most 2 vertices, and (ii) the two color classes have equal size.\n\nConjecture (Ban–Linial): Every bridgeless cubic graph admits a 2-bisection, except for the Petersen graph.\n\nNote: in the paper this is the well-known Ban–Linial conjecture, cited from Ban and Linial; the paper does not prove it, it only proves the related 2-quasi-bisection conjecture (color classes differ by at most 2) for cubic graphs whose edge set splits into a tree and an even subgraph with at most two odd circuit components.",
+   "source_tex": "\\label{conj:ban-linial}\n\\emergencystretch=1em\nEvery bridgeless cubic graph admits a \\(2\\)-bisection, except for the Petersen graph.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2611.23885-02",
+   "label": "conj:quasi-bisection",
+   "attribution": null,
+   "statement": "Let G be a cubic graph (every vertex has degree 3; the source does not state whether multigraphs/loops are allowed, nor whether G must be connected; the intended setting is presumably finite, and bridges are allowed, which is the point of the conjecture). A 2-quasi-bisection of G is a map c: V(G) -> {red, blue} such that (i) every monochromatic connected component (connected component of the subgraph induced by each color class) has at most two vertices, and (ii) the color classes differ in size by at most two: ||c^{-1}(red)| - |c^{-1}(blue)|| <= 2. Conjecture (Esperet, Mazzuoccolo, Tarsi, J. Graph Theory 86 (2017) 149-158): every cubic graph admits a 2-quasi-bisection.",
+   "source_tex": "\\label{conj:quasi-bisection}\nEvery cubic graph admits a \\(2\\)-quasi-bisection.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Graph Colouring"
+}

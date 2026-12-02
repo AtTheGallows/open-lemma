@@ -1,0 +1,28 @@
+{
+ "arxiv": "2611.11574",
+ "version": "v1",
+ "title": "On the $Δ$-primitive squares conjecture",
+ "authors": [
+  "Franco Golfieri",
+  "Victor N. Schvöllner"
+ ],
+ "date": "2026-11-08",
+ "category": "math.NT",
+ "area": "Number Theory",
+ "abstract": "A natural number $n$ has the $Δ$ property if some difference of complementary divisors of $n$ is the sum of two such differences; equivalently, if some split graph has a factor graph containing an $n$-simple triangle. In additive terms, $n$ has the $Δ$ property exactly when the positive part of the factor-difference set of $n$, introduced by Erdős and Rosenfeld, is not sum-free. The set $\\mathbb{N}(Δ)$ of such numbers is closed under multiplication by squares, and it was conjectured that it contains infinitely many $Δ$-primitive perfect squares. We prove this conjecture, and show that these squares can be chosen to avoid any prescribed finite set of primes but $3$.",
+ "problems": [
+  {
+   "id": "2611.11574-02",
+   "label": "conj:unique",
+   "attribution": null,
+   "statement": "**Definitions.** For a positive integer $n$ and a divisor $d\\mid n$, put $\\delta_n(d)=n/d-d$. A *$\\Delta$-triple for $n$* is a triple $(x,y,z)$ of positive divisors of $n$ with $1<x<y\\le z<\\sqrt n$ and\n$$\\frac{n}{x}-x=\\Bigl(\\frac{n}{y}-y\\Bigr)+\\Bigl(\\frac{n}{z}-z\\Bigr).$$\n(Reconstruction: the source's equation (eq:tool-delta) is not quoted. This reading follows from the proof of Prop. common-factor, which uses $1<qx'<qy'\\le qz'<N$ for $n=N^2$, and from the abstract: a difference of complementary divisors equals the sum of two such differences. The condition $x>1$ is automatic anyway.)\n\n**The sequences.** For $k\\ge1$ write $u_k+v_k\\sqrt3=(2+\\sqrt3)^k$. For odd $k$, write $\\rho_k+\\sigma_k\\sqrt3=(1+\\sqrt3)(2+\\sqrt3)^{(k-1)/2}$, so that $\\rho_k^2-3\\sigma_k^2=-2$, $\\rho_k\\sigma_k=v_k$ and $\\rho_k^2+3\\sigma_k^2=2u_k$. Put $t_k=u_k/2$, so that $\\rho_k^2+3\\sigma_k^2=4t_k$. Put $N_k=3t_kv_k=3t_k\\rho_k\\sigma_k$. Example: $k=3$ gives $\\rho=5$, $\\sigma=3$, $t=13$, $N_3=585$, and the triple $(13,25,27)$. A direct computation using $4t_k^2-3v_k^2=1$ shows that $(t_k,\\rho_k^2,3\\sigma_k^2)$ is always a $\\Delta$-triple for $N_k^2$. (Reconstruction: the source defines $N_k$ and $t_k$ before the quoted excerpt. The formulas above are inferred from the identities $2t_k-\\rho_k^2=1$, $3\\sigma_k^2-2t_k=1$ and $\\rho_k\\sigma_k=v_k$, and they reproduce the stated triple.)\n\n**Conjecture.** For every odd prime $p$, the only $\\Delta$-triple for $N_p^2$ is $(t_p,\\rho_p^2,3\\sigma_p^2)$.\n\n(The authors report that this holds for every odd prime $p\\le 71$ and for $p\\in\\{79,89,97,101,103,107,109,137,139\\}$. It fails for some composite indices, e.g. $k=9$ and $k=15$.)",
+   "source_tex": "\\label{conj:unique}\n\tFor every odd prime $p$, the only $\\Delta$-triple for $N_p^2$ is $(t_p,\\rho_p^2,3\\sigma_p^2)$.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Elementary Number Theory"
+}

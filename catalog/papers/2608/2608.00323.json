@@ -1,0 +1,27 @@
+{
+ "arxiv": "2608.00323",
+ "version": "v1",
+ "title": "On a conjecture of Han and Xiong for fractional Gaussian binomial coefficients",
+ "authors": [
+  "Ken Ono"
+ ],
+ "date": "2026-07-31",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "Han and Xiong recently extended the Gaussian binomial coefficient $\\genfrac{[}{]}{0pt}{}{r+k}{k}_{q}$ to positive rational $r$ and conjectured that its integer trace, the integer-exponent part of the resulting power series, is coefficientwise largest at $r=1/2$. We prove a support-dominance theorem comparing rational parameters under an explicit divisibility condition. It settles the conjecture for every $r\\geq 1/2$ and reduces the full conjecture to the unit fractions $r=\\frac{1}{2m}$, only finitely many of which are nontrivial for each fixed $k$. A computer computation then verifies the conjecture for every positive rational $r$ and every $k\\leq 200$. The theoretical results were autonomously produced and verified in Lean by AxiomProver.",
+ "problems": [
+  {
+   "id": "2608.00323-01",
+   "label": "conj:HX",
+   "attribution": "Han–Xiong",
+   "statement": "Let $(x;q)_k=\\prod_{i=0}^{k-1}(1-xq^i)$. For a positive rational $r=a/b$ in lowest terms and an integer $k\\ge 0$, define\n$$G_{r,k}(q)=\\frac{(q^{r+1};q)_k}{(q;q)_k},$$\na formal power series in $q^{1/b}$ with integer coefficients. Its integer trace $\\mathcal T_{r,k}(q)=\\operatorname{Tr}_{\\mathbb Z}(G_{r,k})\\in\\mathbb Z[[q]]$ is obtained by deleting every monomial whose exponent is not an integer. Equivalently, by the $q$-binomial theorem $(z;q)_k=\\sum_{s=0}^k(-1)^s q^{\\binom s2}\\begin{bmatrix}k\\\\s\\end{bmatrix}_q z^s$ with $z=q^{r+1}$, the trace is\n$$\\mathcal T_{r,k}(q)=\\frac{1}{(q;q)_k}\\sum_{\\substack{0\\le s\\le k\\\\ b\\mid s}}(-1)^s q^{\\binom s2+s(r+1)}\\begin{bmatrix}k\\\\s\\end{bmatrix}_q .$$\nFor $F,G\\in\\mathbb Q[[q]]$, write $F\\succeq_q G$ when $[q^n](F-G)\\ge 0$ for every $n\\ge 0$.\n\nConjecture (Han–Xiong, Conj. 2.2): for every positive rational $r$ and every integer $k\\ge 1$, $\\mathcal T_{1/2,k}(q)\\succeq_q \\mathcal T_{r,k}(q)$.\n\nStatus (Ono, 2026): proved for all $r\\ge 1/2$. In general the conjecture reduces to $r=1/(2m)$ with $m\\ge 2$, and for each fixed $k$ only finitely many of these cases are nontrivial. It has been verified by computer for every $r$ and every $k\\le 200$. What remains open is the case $r=1/(2m)$ for $k>200$.",
+   "source_tex": "\\label{conj:HX}\nFor every positive rational number $r$ and every integer $k\\geq 1$, we have\n\\begin{equation}\\label{eq:HX-conjecture}\n  \\T_{\\frac{1}{2},k}(q)\\geqcoef \\T_{r,k}(q).\n\\end{equation}",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Partitions & q-Series"
+}

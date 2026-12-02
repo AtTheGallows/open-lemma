@@ -1,0 +1,43 @@
+{
+ "arxiv": "2606.16571",
+ "version": "v2",
+ "title": "Quasi-kernels in Hereditary Classes and Applications to Break",
+ "authors": [
+  "Jiangdong Ai",
+  "Tianyu Huang",
+  "Xiangzhou Liu",
+  "Chaoliang Tang",
+  "Zongqun Xu"
+ ],
+ "date": "2026-06-15",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "Recently, Nguyen, Seymour and Scott verified the small quasi-kernel conjecture for split digraphs, and initiated the study of quasi-kernels in break digraphs. Following their research, we introduce a weighted half-neighborhood property for hereditary classes of oriented graphs and show that it gives a \\(2n/3\\) bound of small quasi-kernel for break digraphs. We also record two stronger \\(n/2\\) results for special classes of break digraphs. Finally, using the same framework we also prove that every digraph on \\(n\\) vertices has a quasi-kernel \\(Q\\) with \\(|N_D^+[Q]|\\ge \\sqrt n\\).",
+ "problems": [
+  {
+   "id": "2606.16571-01",
+   "label": "small",
+   "attribution": "Small Quasi-kernel Conjecture , 1976",
+   "statement": "Let $D$ be a finite digraph (loopless; no restriction on 2-cycles or multiple arcs is needed). A set $Q\\subseteq V(D)$ is \\emph{independent} if no arc of $D$ joins two vertices of $Q$. $Q$ is a \\emph{quasi-kernel} if it is independent and every vertex $v\\in V(D)$ is reachable from some vertex of $Q$ by a directed path of length at most $2$ (i.e. $V(D)=N^+[Q]\\cup N^+(N^+(Q))$; the opposite orientation convention, \"every vertex reaches $Q$ in at most 2 steps\", is equivalent after reversing all arcs, and then sink-free becomes source-free). By Chvátal–Lovász every finite digraph has a quasi-kernel. $D$ is \\emph{sink-free} if every vertex has out-degree at least $1$ (with the source's \"reachable from $Q$\" convention, the natural hypothesis for the bound is that every vertex has in-degree at least 1, i.e. source-free; the two formulations are equivalent under arc reversal, and the source states \"sink-free\" together with the convention that every vertex can be reached from $Q$ — one should fix a consistent pairing: $Q$ absorbs every vertex in $\\le 2$ steps and $D$ has no sinks).\n\n\\textbf{Conjecture (Small Quasi-kernel Conjecture, P. L. Erdős–Székely 1976).} Every sink-free digraph $D$ on $n$ vertices has a quasi-kernel $Q$ with $|Q|\\le n/2$.",
+   "source_tex": "\\label{small}\nIf $D$ is a sink-free digraph, then $D$ has a quasi-kernel $Q$ with $|Q|\\leq \\frac{1}{2}|V(D)|$.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2606.16571-02",
+   "label": null,
+   "attribution": null,
+   "statement": "Let $D$ be a finite digraph (presumably an oriented graph: no loops, no parallel arcs, no 2-cycles) on $n$ vertices. A set $Q\\subseteq V(D)$ is a \\emph{quasi-kernel} if $Q$ is independent (no arc between two vertices of $Q$) and every vertex of $D$ is reachable from $Q$ by a directed path of length at most 2, i.e. $V(D)=N^+_D[N^+_D[Q]]$. (Conventions vary in the literature: Chvátal–Lovász use the reverse orientation; this paper uses out-neighbourhoods, $N^+_D[Q]$.) By Chvátal–Lovász every digraph has a quasi-kernel.\n\\textbf{Conjecture.} Every break digraph $D$ on $n$ vertices has a quasi-kernel of size at most $n/2$.\n\\textbf{Ambiguities.} (1) The notion of \\emph{break digraph} comes from Nguyen–Scott–Seymour, ``Distant digraph domination'', and is NOT defined in the excerpt provided; the statement cannot be pinned down without that definition (it is a structured class related to split digraphs, i.e. digraphs whose vertex set splits into a tournament and a stable set, but the exact definition must be taken from NSS or from Section 2 of this paper). (2) The general Small Quasi-kernel Conjecture (Erdős–Székely) requires $D$ to have no sources (vertices of in-degree 0); without that hypothesis it is false in general (e.g. an edgeless digraph). The excerpt does not say whether \"source-free\" is implicitly assumed, or whether the definition of break digraph rules out the counterexamples; the paper's $2n/3$ theorem is stated for source-free digraphs, so the intended statement is most likely: every \\emph{source-free} break digraph on $n$ vertices has a quasi-kernel of size at most $n/2$.",
+   "source_tex": "Every break digraph on \\(n\\) vertices has a quasi-kernel of size at most\n\\(\\frac n2\\).",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Directed Graphs"
+}

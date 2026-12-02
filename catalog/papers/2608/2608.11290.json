@@ -1,0 +1,27 @@
+{
+ "arxiv": "2608.11290",
+ "version": "v2",
+ "title": "Solutions to Five Challenge Problems in Enumerative and Algorithmic Combinatorics, with an Account of the Human-Machine Methodology Employed",
+ "authors": [
+  "Jaideep Sai Padhi"
+ ],
+ "date": "2026-08-11",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "We report solutions to five challenge problems posed by Doron Zeilberger and his collaborators, together with substantial partial progress on two further problems, and we describe the method by which they were obtained. The solved problems are: the Second Computational Chomp Challenge of Ekhad and Zeilberger, for which we exhibit a bar with three winning opening moves; the third challenge of Spahn and Zeilberger, asking whether the restricted permutation counts a_{r,s} and b_{r,s} are holonomic for all r,s>1, answered affirmatively; the First Rigorous Solid Standard Young Tableaux Challenge, for which we prove the conjectured second-order recurrence; the five-dimensional Geode Challenge of Amdeberhan, Kauers and Zeilberger; and Conjectures 2a and 2b of Kauers and Zeilberger, which we obtain from a local limit theorem for excursions of Markov-modulated random walks in cones. Several results of independent interest arise along the way: a staircase theorem constraining the winning opening moves of any Chomp bar, together with a parity theorem for square bars; an explicit algebraic generating function for reverse-Kreweras diagonal walks and a closed form for their diagonal-endpoint counts; a one-dimensional integral representation for diagonal Geode coefficients; and the identity that each Kauers-Zeilberger constant is a universal factor times the square of the apex value of a discrete cone-harmonic function. All of the work reported here was carried out in collaboration with a large language model. The paper sets out the division of labour, records the verification protocol this mode of work required, and documents the failures, which we regard as an essential part of the report.",
+ "problems": [
+  {
+   "id": "2608.11290-01",
+   "label": null,
+   "attribution": null,
+   "statement": "**Setting.** A three-row Chomp position is a Young diagram with row lengths $x\\ge y\\ge z\\ge 0$, written $(x,y,z)$ (the paper's notation; it is not fully specified whether the triple lists rows or columns). The cell $(1,1)$ is poisoned. A move chooses a remaining cell $(i,j)$ and deletes every cell $(i',j')$ with $i'\\ge i$ and $j'\\ge j$. The player who has to take the poisoned cell loses. Equivalently, the player who leaves only the poisoned cell wins. A $P$-position is a position that is a loss for the player about to move.\n\n**Families.** The family $(2,1)$ is the set of $P$-positions of the form $(w,w,t)$ with $w>t$. List them by increasing $w$ as $(w_n,t_n)$, $n=1,2,\\dots$. The family $(1,2)$ is the set of $P$-positions of the form $(w,t,t)$ with $w>t$.\n\n**Conjecture (Padhi, 2026, stated informally).** The diagonal families of three-row Chomp are quasi-periodic with bounded discrepancy, and their rotation numbers lie in $\\mathbb{Q}(\\sqrt2)$. For the two families above the paper's numerical evidence makes this concrete:\n1. $w_n=(1+\\sqrt2)\\,n+O(1)$ and $t_n=\\tfrac{2+\\sqrt2}{2}\\,n+O(1)$, i.e. $\\sup_n |w_n-(1+\\sqrt2)n|<\\infty$ and $\\sup_n |t_n-\\tfrac{2+\\sqrt2}{2}n|<\\infty$.\n2. For the family $(1,2)$, for essentially every $t$ there is a $P$-position $(w(t),t,t)$, and $w(t)=\\tfrac{2+\\sqrt2}{2}\\,t+O(1)$.\n\n**Ambiguities.**\n- The phrase \"diagonal families\" is not defined beyond these two examples. It is unclear whether the conjecture is meant for every family of $P$-positions with two equal rows, or for other \"families $(a,b)$\" as well. The census mentions families $(5,2),(6,1),(3,4)$ and others without defining them.\n- \"Quasi-periodic with bounded discrepancy\" is taken to mean linear growth along an irrational slope with uniformly bounded error, as in (1)–(2).\n- Whether \"essentially every $t$\" allows finitely many exceptions is not stated.",
+   "source_tex": "The diagonal families of three-row Chomp are quasi-periodic with bounded\ndiscrepancy and rotation numbers in $\\mathbb{Q}(\\sqrt2)$.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Games on Graphs"
+}

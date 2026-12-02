@@ -1,0 +1,63 @@
+{
+ "arxiv": "2608.12531",
+ "version": "v1",
+ "title": "An upper bound for the type of a numerical semigroup, and a reduction of Wilf's conjecture",
+ "authors": [
+  "Mohammad F. Marashdeh"
+ ],
+ "date": "2026-08-12",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "Let $S$ be a numerical semigroup with multiplicity $\\mult$, conductor $\\cc$, embedding dimension $\\ee$, type $\\typ$ and genus $\\gnus$, and let $\\nn=\\cc-\\gnus$. Wilf's conjecture asserts that $\\ee\\,\\nn\\ge\\cc$; the inequality $\\gnus\\le\\typ\\,\\nn$ of Fröberg, Gottlieb and Häggkvist settles it when $\\typ\\le\\ee-1$. The Apéry set of $S$ with respect to any $s\\in S\\setminus\\{0\\}$ carries a partial order whose maximal elements are the pseudo-Frobenius numbers translated by $s$; for $s=\\mult$ its minimal elements are the minimal generators other than $\\mult$. Comparing the two extremal statistics bounds the type by $\\typ\\le\\ee-1+\\Xii(S)\\le\\ee-1+Θ(S)$, where $Θ(S)$ measures the redundancy of the covering of the gaps of $S$ by the pseudo-Frobenius numbers and $\\Xii(S)$ refines it. With an exact decomposition of the Wilf number this yields the genus bound $\\gnus\\le\\ee-1+\\typ(\\nn-1)$, strictly stronger than $\\gnus\\le\\typ\\,\\nn$ precisely when $\\typ\\ge\\ee$, and reduces Wilf's conjecture to an inequality free of $\\cc$ and $\\nn$. We determine the equality case of $\\gnus\\le\\typ\\,\\nn$, recovering a classification of Singhal; answer a question of Moscariello and Sammartano whenever $\\ee\\ge\\typ+1$; and correct Kaplan's classification of the equality case for $\\cc\\le2\\mult$, from which an infinite family is missing.",
+ "problems": [
+  {
+   "id": "2608.12531-01",
+   "label": "conj:wilf",
+   "attribution": "Wilf",
+   "statement": "A numerical semigroup is a submonoid $S\\subseteq\\mathbb{N}=\\{0,1,2,\\dots\\}$ (closed under addition, containing $0$) with $\\mathbb{N}\\setminus S$ finite. Let $\\mathrm{F}(S)=\\max(\\mathbb{Z}\\setminus S)$ be the Frobenius number and $\\mathrm{c}(S)=\\mathrm{F}(S)+1$ the conductor. Let $\\mathrm{g}(S)=|\\mathbb{N}\\setminus S|$ be the genus and $\\mathrm{n}(S)=|S\\cap[0,\\mathrm{c}(S))|=\\mathrm{c}(S)-\\mathrm{g}(S)$ the number of \"sporadic\" elements below the conductor. Let $\\mathrm{e}(S)$ be the embedding dimension, i.e. the cardinality of the unique minimal generating set $(S\\setminus\\{0\\})\\setminus\\big((S\\setminus\\{0\\})+(S\\setminus\\{0\\})\\big)$. Wilf's conjecture (1978): for every numerical semigroup $S\\neq\\mathbb{N}$,\n$$\\mathrm{e}(S)\\,\\mathrm{n}(S)\\ \\ge\\ \\mathrm{c}(S).$$\nKnown cases include $\\mathrm{e}\\le 3$, $\\mathrm{c}\\le 3\\mathrm{m}$, $3\\mathrm{e}\\ge \\mathrm{m}$ ($\\mathrm{m}$ = multiplicity), $\\mathrm{n}\\le 12$, $\\mathrm{m}\\le 19$, genus $\\le 100$, and almost symmetric semigroups.",
+   "source_tex": "\\label{conj:wilf}\nFor every numerical semigroup $S\\neq\\N$,\n\\[\n\\ee(S)\\,\\nn(S)\\;\\ge\\;\\cc(S).\n\\]",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2608.12531-02",
+   "label": "conj:sigma",
+   "attribution": null,
+   "statement": "Let $S\\subseteq\\mathbb N$ be a numerical semigroup ($0\\in S$, closed under addition, finite complement), $S\\ne\\mathbb N$. Notation: multiplicity $m=\\min(S\\setminus\\{0\\})$; Frobenius number $F=\\max(\\mathbb N\\setminus S)$; conductor $c=F+1$; genus $g=|\\mathbb N\\setminus S|$; $n=c-g=|\\{s\\in S: s<c\\}|$; embedding dimension $e$ = number of minimal generators. The pseudo-Frobenius numbers are $\\mathrm{PF}(S)=\\{x\\in\\mathbb Z\\setminus S: x+s\\in S\\ \\text{for all } s\\in S\\setminus\\{0\\}\\}$, and the type is $t=|\\mathrm{PF}(S)|$. For $f\\in\\mathrm{PF}(S)$ let $\\lambda_S(f)=|\\{s\\in S: s<f\\}|$ (so $1\\le\\lambda_S(f)\\le\\lambda_S(F)=n$), and define the dominance defect\n$$\\sigma(S)=\\sum_{f\\in\\mathrm{PF}(S)}\\bigl(n-\\lambda_S(f)\\bigr)=t\\,n-\\Lambda(S),\\qquad \\Lambda(S)=\\sum_{f\\in\\mathrm{PF}(S)}\\lambda_S(f),$$\ni.e. $\\sigma(S)$ counts the pairs $(f,s)$ with $f\\in\\mathrm{PF}(S)$, $s\\in S$, $f<s<F$.\n\nConjecture: for every numerical semigroup $S\\ne\\mathbb N$, $t(S)\\le e(S)-1+\\sigma(S)$.\n\n(Caveat: the excerpt does not give the definitions of $\\lambda_S$ and $\\sigma$ explicitly; they were reconstructed from the identities $\\Lambda(S)=t\\,n-\\sigma(S)$, $\\Theta(S)=\\Lambda(S)-g\\ge0$ (the redundancy of the covering of the gaps by the PF numbers) and the check $\\lambda_S(f)=1=n$ on $T_{m,1}=\\{0\\}\\cup[m,\\infty)$. The reading $\\lambda_S(f)=|\\{s\\in S:s<f\\}|$ is consistent with all of these, but it should be checked against the paper.) The author reports verifying it for all $S$ of genus $\\le 35$; equality holds at $T_{m,1}$.",
+   "source_tex": "\\label{conj:sigma}\nFor every numerical semigroup $S\\ne\\N$, $\\typ(S)\\le\\ee(S)-1+\\sigma(S)$.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2608.12531-03",
+   "label": "conj:R",
+   "attribution": null,
+   "statement": "Let $S\\subseteq\\mathbb N$ be a numerical semigroup (contains 0, closed under addition, finite complement), $S\\ne\\mathbb N$. Notation: multiplicity $m$ = least positive element; embedding dimension $e$ = number of minimal generators; genus $g=|\\mathbb N\\setminus S|$; Frobenius number $F=\\max(\\mathbb N\\setminus S)$; conductor $c=F+1$; $L=S\\cap[0,c)$ and $n=|L|=c-g$. The pseudo-Frobenius numbers are $\\mathrm{PF}(S)=\\{x\\in\\mathbb Z\\setminus S: x+s\\in S\\ \\forall s\\in S\\setminus\\{0\\}\\}$, and the type is $t=|\\mathrm{PF}(S)|$. Write $\\mathrm{PF}(S)=\\{f_1<\\dots<f_t\\}$ (so $f_t=F$).\n\nFor $f\\in\\mathrm{PF}(S)$ let $\\lambda_S(f)=\\#\\{s\\in S: s<f\\}$. This equals the number of gaps $x$ dominated by $f$ (i.e. with $f-x\\in S$), it is nondecreasing in $f$, and $\\lambda_S(f)\\le n$. Put $\\Lambda(S)=\\sum_{i=1}^t\\lambda_S(f_i)$ and $\\Theta(S)=\\Lambda(S)-g$, which is $\\ge0$ since every gap is dominated by some pseudo-Frobenius number. (Caution: the excerpt does not quote the definitions of $\\lambda_S$ and $\\Theta$. These were reconstructed so that they agree with every identity in the text: $\\lambda=1$, $\\Lambda=g$, $\\Theta=0$ for $\\{0\\}\\cup[m,\\infty)$; $\\sigma=\\sum_i(n-\\lambda_S(f_i))$; and $W=en-c=(e-t-1)n+\\sigma+\\Theta$. Check them against the paper's own definitions.)\n\nConjecture R: if $t\\ge e$ and $d=t+1-e$, then\n$$\\Theta(S)\\ge\\sum_{i=1}^{d}\\lambda_S(f_i).$$\nEquivalently, under the definitions above, $\\sum_{i=d+1}^{t}\\lambda_S(f_i)\\ge g$: the $e-1$ largest pseudo-Frobenius numbers together dominate, counted with multiplicity, at least $g$ gaps. The paper shows that this implies Wilf's conjecture $e\\,n\\ge c$, and that it is pointwise at least as strong as Wilf on the range $t\\ge e$.",
+   "source_tex": "\\label{conj:R}\nLet $S\\ne\\N$ be a numerical semigroup with $\\typ(S)\\ge\\ee(S)$, write\n$\\PF(S)=\\{f_1<\\dots<f_{\\typ}\\}$ and put $d=\\typ(S)+1-\\ee(S)$. Then\n\\[\n\\Theta(S)\\;\\ge\\;\\sum_{i=1}^{d}\\lam_S(f_i).\n\\]",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2608.12531-04",
+   "label": "conj:final",
+   "attribution": null,
+   "statement": "A numerical semigroup is a submonoid $S\\subseteq\\mathbb N=\\{0,1,2,\\dots\\}$ with finite complement. For $S\\ne\\mathbb N$ define: the multiplicity $m=\\min(S\\setminus\\{0\\})$; the Frobenius number $F=\\max(\\mathbb N\\setminus S)$; the conductor $c=F+1$; the genus $g=|\\mathbb N\\setminus S|$; $n=c-g=|S\\cap[0,c)|$; the embedding dimension $e$ = number of minimal generators of $S$; the pseudo-Frobenius numbers $\\mathrm{PF}(S)=\\{x\\in\\mathbb Z\\setminus S: x+s\\in S\\ \\forall s\\in S\\setminus\\{0\\}\\}$; and the type $t=|\\mathrm{PF}(S)|$. The Wilf number is $W(S)=e\\,n-c$ (Wilf's conjecture says $W(S)\\ge 0$).\n\nFor $m\\ge 3$, $k\\ge1$ let $T_{m,k}=m\\mathbb N\\cup[km+1,\\infty)=\\langle m,km+1,km+2,\\dots,km+m-1\\rangle$. (This definition is not given in the excerpt; it is reconstructed from the paper's remark that $T_{m,2}$ is the semigroup with $\\mathrm{Ap}(S,m)=\\{0,2m+1,\\dots,3m-1\\}$ and $T_{m,1}=\\langle m,\\dots,2m-1\\rangle$. One checks $c=km$, $n=k$, $e=m$, $t=m-1$, so $W(T_{m,k})=0$.)\n\nConjecture. Let $S\\ne\\mathbb N$ be a numerical semigroup with $W(S)=0$. Then $e(S)=t(S)+1$. Consequently (by results of the paper) either $e(S)=2$, or $S=T_{m,k}$ for some $m\\ge3$, $k\\ge1$.\n\nThe second assertion is Question 8 of Moscariello–Sammartano; the paper proves the conjecture when $t\\le e-1$ (FGH range) and when $c\\le 2m$.",
+   "source_tex": "\\label{conj:final}\nLet $S\\ne\\N$ be a numerical semigroup with $\\W(S)=0$. Then $\\ee(S)=\\typ(S)+1$;\nconsequently $\\ee(S)=2$, or $S=T_{\\mult,k}$ for some $\\mult\\ge3$ and $k\\ge1$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Additive Combinatorics"
+}

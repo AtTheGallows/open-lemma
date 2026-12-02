@@ -1,0 +1,29 @@
+{
+ "arxiv": "2611.05531",
+ "version": "v1",
+ "title": "Hamilton cycles in bicirculants with non-coprime connection sets",
+ "authors": [
+  "Simona Bonvicini",
+  "Tomaž Pisanski",
+  "Arjana Žitnik"
+ ],
+ "date": "2026-11-03",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "A bicirculant is a regular graph that admits an automorphism having two vertex-orbits of the same size. A bicirculant can be described as follows. Given an integer $m \\ge 1$ and sets $R, S, T \\subseteq \\mathbb{Z}_m$ such that $R=-R$, $T=-T$, $0 \\not\\in R \\cup T$ and $0 \\in S$, the graph $B(m;R,S,T)$ has vertex set $V=\\{u_0,\\dots,u_{m-1},v_0,\\dots,v_{m-1}\\}$ and edge set $E=\\{u_iu_{i+j}| \\ i \\in \\mathbb{Z}_m, j \\in R\\} \\cup \\{v_iv_{i+j}| \\ i \\in \\mathbb{Z}_m, j \\in T\\} \\cup \\{u_iv_{i+j}| \\ i \\in \\mathbb{Z}_m, j \\in S\\}.$ Some of the well known bicirculants include the generalized Petersen graphs and Cayley graphs of dihedral groups. In 1983, Brian Alspach proved that the only non-hamiltonian generalized Petersen graphs are $G(m,2)$ where $m \\equiv 5 \\pmod 6$. In a recent paper we conjectured that this is the only exception among regular connected bicirculants of degree at least two, and we have verified the conjecture for bicirculants with $|S|\\le 3$. Results of Alspach, Chen and Dean imply that the conjecture also holds for all bicirculants with $m$ even and $\\gcd(m,S)=1$. In this paper, we show that the conjecture holds for all bicirculants with $|S| \\geq 4$ and $\\gcd(m,S)>1$ such that $R\\cup T$ contains an element that is not coprime to $\\gcd(m,S)$ and, if $m$ is odd, is also not divisibile by $\\gcd(m, S)$ or $R \\cap T$ contains an element that is coprime to $\\gcd(m,S)$.",
+ "problems": [
+  {
+   "id": "2611.05531-01",
+   "label": "conject",
+   "attribution": null,
+   "statement": "Let $m\\ge 1$ and let $R,S,T\\subseteq\\mathbb{Z}_m$ with $R=-R$, $T=-T$, $0\\notin R\\cup T$. The bicirculant $B(m;R,S,T)$ is the simple graph with vertex set $\\{u_i,v_i: i\\in\\mathbb{Z}_m\\}$ and edge set $\\{u_iu_{i+a}: i\\in\\mathbb{Z}_m,\\ a\\in R\\}\\cup\\{v_iv_{i+b}: i\\in\\mathbb{Z}_m,\\ b\\in T\\}\\cup\\{u_iv_{i+c}: i\\in\\mathbb{Z}_m,\\ c\\in S\\}$ (indices mod $m$). Equivalently, a bicirculant is a graph with an automorphism that has exactly two orbits, both of size $m$. Following the source's convention (to be confirmed against the paper's definition, since without it the path $P_4=B(2;\\emptyset,\\{0\\},\\{1\\})$ would be a counterexample), bicirculants are regular, i.e. $|R|=|T|$, so every vertex has degree $|R|+|S|$. For connected bicirculants we may assume $0\\in S$ without loss of generality. The generalized Petersen graph $G(m,2)$ is $B(m;\\{\\pm1\\},\\{0\\},\\{\\pm2\\})$.\n\nConjecture: Every connected (regular) bicirculant has a Hamilton cycle (a cycle through all $2m$ vertices), unless it is isomorphic to $K_2$ or to a generalized Petersen graph $G(m,2)$ with $m\\equiv 5\\pmod 6$.",
+   "source_tex": "\\label{conject}\nEvery connected bicirculant, except for $K_2$ and the generalized Petersen graphs $G(m, 2)$ with $m\\equiv 5\\pmod 6$, is hamiltonian.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Structural Graph Theory"
+}

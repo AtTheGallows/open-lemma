@@ -1,0 +1,42 @@
+{
+ "arxiv": "2609.07728",
+ "version": "v2",
+ "title": "The Loopy Polynomial: from Tutte's Universal $V$-Function to Bizonotopal Geometry",
+ "authors": [
+  "Anatol Kirillov",
+  "Gleb Nenashev",
+  "Boris Shapiro",
+  "Arkady Vaintrob"
+ ],
+ "date": "2026-09-07",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "We study the loopy polynomial L_G, a multivariate graph invariant arising from bizonotopal graphical algebras and defined by deletion and loopy contraction, in which the contracted edge is retained as a loop. It determines the Tutte polynomial and admits a spanning-forest expansion recording external activity componentwise. It also determines Stanley's chromatic symmetric function for every graph; the degree sequence, induced edge count profile, and independence polynomial for loopless graphs; and the clique and matching polynomials for simple graphs. Separating component size from external activity gives a refinement that is equivalent to the extended U-polynomial and the extended polychromate. The ordinary U-polynomial, Tutte's universal $V$-function, and Stanley's Tutte symmetric function are specializations of this refinement. We conjecture that L_G and U_G have the same distinguishing power on simple graphs, and verify this through eleven vertices. We exhibit five-vertex loopless multigraphs with equal U-polynomials but distinct loopy and extended U-polynomials, solving a problem of Merino and Noble. We also disprove Loebl's conjecture for chordal graphs and its restriction to split graphs, with counterexamples on eleven and fourteen vertices, respectively. For the score polytope P_G of the external bizonotopal algebra, we give a geometric realization of loopy deletion-contraction. The resulting forest-indexed geometric parking complexes partition the lattice points of P_G and are piecewise integral-affinely parametrized by boxes whose interval lengths are the component indices in the forest expansion.",
+ "problems": [
+  {
+   "id": "2609.07728-01",
+   "label": "conj:L-XB-equivalence",
+   "attribution": "Equivalence conjecture",
+   "statement": "All graphs are finite. A graph $G=(V,E)$ with $n=|V|$, $m=|E|$; *simple* means no loops and no multiple edges.\n\n**Loopy polynomial.** Fix a total order on $E$. For a spanning forest $F\\subseteq E$ of a loopless graph $G$ and a tree component $T$ of $F$ (single vertices count as components), let $\\mathrm{ext}_F(T)$ be the number of edges $e\\in E\\setminus F$ with both ends in $V(T)$ that are externally active, i.e. $e$ is the smallest edge of the unique cycle in $F\\cup\\{e\\}$. Then (reconstructed from the paper's forest expansion and the specialization $u_{s,r}\\mapsto t^{-(s-1+r)}x_{s-1+r}$)\n$$\\widehat{\\mathcal L}_G(\\mathbf u)=\\sum_{F}\\ \\prod_{T\\in\\mathrm{comp}(F)} u_{|V(T)|,\\ \\mathrm{ext}_F(T)},\\qquad \\mathcal L_G(t,\\mathbf x)=t^{m}\\,\\widehat{\\mathcal L}_G\\big|_{u_{s,r}=t^{-(s-1+r)}x_{s-1+r}},$$\nwith the sum over all spanning forests $F$ of $G$. Equivalently, $\\mathcal L_G$ is defined by deletion–\"loopy contraction\": for a non-loop edge $e$, $\\mathcal L_G=t\\,\\mathcal L_{G\\setminus e}+\\mathcal L_{G/\\!\\!/e}$, where $G/\\!\\!/e$ contracts $e$ but keeps it as a loop at the merged vertex; a graph whose edges are all loops, with $\\ell(v)$ loops at $v$, gets $\\prod_v x_{\\ell(v)}$. The result is independent of the edge order. (Ambiguity: the exact normalization, e.g. whether $x_0$ is a separate variable or is set to 1, and the exact role of $t$, are reconstructed; they do not affect which graphs share the invariant once $n,m$ are fixed.)\n\n**U-polynomial** (Noble–Welsh): $U_G(\\mathbf z,y)=\\sum_{A\\subseteq E}(y-1)^{|A|-n+k(A)}\\prod_{i=1}^{k(A)} z_{n_i(A)}$, where $k(A)$ is the number of components of $(V,A)$ and $n_i(A)$ are their sizes. **$\\eta_G$** is Sarmiento's polychromate and **$\\mathsf{XB}_G$** is Stanley's Tutte symmetric function (Stanley's chromatic symmetric function generalization $\\mathsf{XB}_G(q;\\mathbf w)=\\sum_{\\kappa:V\\to\\mathbb P}(1+q)^{\\#\\text{monochromatic edges}}\\prod_v w_{\\kappa(v)}$). It is classically known that $U_G=U_H \\iff \\eta_G=\\eta_H\\iff \\mathsf{XB}_G=\\mathsf{XB}_H$.\n\n**Conjecture (Kirillov–Nenashev–Shapiro–Vaintrob).** For all simple graphs $G,H$: $\\ \\mathcal L_G=\\mathcal L_H \\iff U_G=U_H$ (and hence $\\iff\\eta_G=\\eta_H\\iff\\mathsf{XB}_G=\\mathsf{XB}_H$).\n\nThe authors verified it for all simple graphs with at most 11 vertices. It fails for graphs with loops and for loopless multigraphs (5-vertex examples).",
+   "source_tex": "\\label{conj:L-XB-equivalence}\nFor simple graphs $G$ and $H$,\n\\[\n  \\LL_G=\\LL_H  \\quad\\Longleftrightarrow\\quad U_G=U_H  \\quad\\Longleftrightarrow\\quad\n  \\eta_G=\\eta_H  \\quad\\Longleftrightarrow\\quad  \\XB_G=\\XB_H.\n\\]\nThe hypothesis that $G$ and $H$ be simple cannot be dropped: loops already\ngive a counterexample in Example~\\ref{ex:loop-necessary}, while multiple\nedges give one in Theorem~\\ref{thm:MN-solved}.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2609.07728-02",
+   "label": "conj:root-injectivity",
+   "attribution": "Root injectivity",
+   "statement": "Let $(H,\\rho)$ be a finite rooted tree (a tree $H$ with a distinguished vertex $\\rho$), and let $n_H=|V(H)|$. For $J\\subseteq E(H)$, let $c(J)$ be the set of connected components of the spanning subgraph $(V(H),J)$; isolated vertices count as components. Let $R_J\\in c(J)$ be the component containing $\\rho$. For an integer $g\\ge 1$, define the polynomial in the commuting variables $z_1,z_2,\\dots$\n$$\\Psi_{H,g}(\\mathbf z)=\\sum_{J\\subseteq E(H)} z_{\\,g-1+|V(R_J)|}\\prod_{D\\in c(J),\\,D\\neq R_J} z_{|V(D)|}\\in\\mathbb Z[z_1,z_2,\\dots].$$\nEquivalently, $\\Psi_{H,g}$ is the image of the rooted $U$-polynomial $\\Omega_H(w;\\mathbf z)=\\sum_{J} w^{|V(R_J)|}\\prod_{D\\ne R_J} z_{|V(D)|}$ (Aliste-Prieto–de Mier–Zamora) under the $\\mathbb Z[\\mathbf z]$-linear map $w^a\\mapsto z_{g-1+a}$. This map is not a ring homomorphism, so the factor coming from the root component cannot in general be told apart from a factor coming from a non-root component of size $g-1+a$.\n\n**Conjecture (root injectivity).** For every integer $g\\ge 3$ and every $n\\ge 1$: if $(H,\\rho)$ and $(H',\\rho')$ are rooted trees with $|V(H)|=|V(H')|=n$ and $\\Psi_{H,g}=\\Psi_{H',g}$, then $(H,\\rho)\\cong(H',\\rho')$ as rooted trees.\n\nRemarks: (i) When $g-1+1>n-1$, i.e. $g\\ge n-1$, the root index can never coincide with the size of a non-root component. In that range $\\Psi_{H,g}$ recovers $\\Omega_H$, which determines the rooted tree [ADZ, Thm 9]. So for each $n$ only finitely many $g$ (namely $3\\le g\\le n-2$) are nontrivial. (ii) The paper states that the analogous claim fails for $g=2$. (iii) The conjecture implies that the loopy polynomial $\\mathcal L_G$ and the $U$-polynomial $U_G$ have the same distinguishing power on simple connected unicyclic graphs.",
+   "source_tex": "\\label{conj:root-injectivity}\nFor every $g\\ge 3$, the invariant $\\Psi_{H,g}$ separates rooted trees with a fixed number of vertices.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Graph Theory"
+}

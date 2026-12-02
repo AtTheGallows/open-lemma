@@ -1,0 +1,27 @@
+{
+ "arxiv": "2609.28507",
+ "version": "v1",
+ "title": "A proof of the Athanasiadis-Chapoton ordinal-sum conjecture",
+ "authors": [
+  "Congyi Luo"
+ ],
+ "date": "2026-09-19",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "Given a finite preorder $τ$, we study how its order relation determines the $h^*$-polynomial of the associated polar preorder polytope. Let $\\mathcal R_τ^{\\vee}$ be the convex hull of the negative standard basis vectors and the indicator vectors of nonempty order ideals, and write $h_τ^*(t)=h^*(\\mathcal R_τ^{\\vee},t)$. Athanasiadis and Chapoton conjectured that this enumerative invariant takes ordinal sums to products: $$h_{τ_1\\oplusτ_2}^*(t)=h_{τ_1}^*(t)\\,h_{τ_2}^*(t).$$ We prove the conjecture for arbitrary finite preorders, including those with nontrivial equivalence classes. More precisely, we construct a positively homogeneous piecewise unimodular shear from the free sum $\\mathcal R_{τ_1}^{\\vee}\\oplus\\mathcal R_{τ_2}^{\\vee}$ onto $\\mathcal R_{τ_1\\oplusτ_2}^{\\vee}$, giving lattice-point bijections at every nonnegative real dilation scale. The key is a formula for the Minkowski functional in terms of the least nonnegative order-reversing majorant: after the shear, the functional becomes the sum of the two factor functionals. Together with the Ehrhart product formula for free sums, this proves the conjecture and the corresponding product formula for normalized volume.",
+ "problems": [
+  {
+   "id": "2609.28507-01",
+   "label": "dualconjecture",
+   "attribution": null,
+   "statement": "Let $E$ be a nonempty finite set, $d=|E|$, and let $\\tau$ be a preorder on $E$, i.e. a reflexive and transitive relation $\\le_\\tau$ (not necessarily antisymmetric). An order ideal of $\\tau$ is a subset $I\\subseteq E$ such that $j\\in I$ and $i\\le_\\tau j$ imply $i\\in I$. For $S\\subseteq E$ let $\\mathbf 1_S\\in\\mathbb R^E$ be its indicator vector, and let $e_i$ be the standard basis vectors. Define the polar preorder polytope\n$$\\mathcal R_\\tau^{\\vee}=\\operatorname{conv}\\bigl(\\{-e_i: i\\in E\\}\\cup\\{\\mathbf 1_I : I \\text{ a nonempty order ideal of } \\tau\\}\\bigr)\\subset\\mathbb R^E.$$\nIt is a full-dimensional lattice polytope with the origin in its interior (reflexive). Its Ehrhart series is $\\sum_{m\\ge0}|m\\mathcal R_\\tau^{\\vee}\\cap\\mathbb Z^E|\\,t^m = h^*_\\tau(t)/(1-t)^{d+1}$, which defines the $h^*$-polynomial $h^*_\\tau(t)$. Let $\\tau^{\\mathrm{op}}$ be the opposite preorder: $i\\le_{\\tau^{\\mathrm{op}}} j$ iff $j\\le_\\tau i$ (so the order ideals of $\\tau^{\\mathrm{op}}$ are the order filters of $\\tau$).\n\nConjecture (Athanasiadis–Chapoton, Conj. 6.2): for every finite preorder $\\tau$, $h^*_\\tau(t)=h^*_{\\tau^{\\mathrm{op}}}(t)$; equivalently, $\\mathcal R_\\tau^{\\vee}$ and $\\mathcal R_{\\tau^{\\mathrm{op}}}^{\\vee}$ have the same Ehrhart polynomial.\n\nKnown: by the proven ordinal-sum product formula $h^*_{\\tau_1\\oplus\\tau_2}=h^*_{\\tau_1}h^*_{\\tau_2}$, it suffices to treat preorders that are not ordinal sums of two nonempty preorders; it holds when the quotient poset is a chain, and trivially when $\\tau\\cong\\tau^{\\mathrm{op}}$.",
+   "source_tex": "\\label{dualconjecture}\nFor every finite preorder $\\tau$,\n\\[\n h_\\tau^*(t)=h_{\\tau^{\\mathrm{op}}}^*(t).\n\\]",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Posets & Lattices"
+}

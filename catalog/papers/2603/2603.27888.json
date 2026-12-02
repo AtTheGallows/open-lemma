@@ -1,0 +1,65 @@
+{
+ "arxiv": "2603.27888",
+ "version": "v2",
+ "title": "Log-concavity from enumerative geometry of planar curve singularities",
+ "authors": [
+  "Tao Su",
+  "Baiting Xie",
+  "Chenglong Yu"
+ ],
+ "date": "2026-03-29",
+ "category": "math.AG",
+ "area": "Algebraic Geometry",
+ "abstract": "We propose a log-concavity conjecture for BPS invariants arising in the enumerative geometry of planar curve singularities, identified with the local Euler obstructions of Severi strata in their versal deformations. We further extend this conjecture to ruling polynomials of Legendrian links and to E-polynomials of character varieties. We establish these conjectures for irreducible weighted-homogeneous singularities (torus knots) and for ADE singularities, and prove a multiplicative property for ruling polynomials compatible with log-concavity.",
+ "problems": [
+  {
+   "id": "2603.27888-01",
+   "label": "conj:log-concavity_for_local_BPS_invariants",
+   "attribution": null,
+   "statement": "Let $\\mathbf{k}$ be an algebraically closed field (the paper writes $\\field$; presumably $\\mathbb{C}$, or at least characteristic $0$. This is not stated explicitly in the excerpt). Let $(C,0)$ be a reduced planar curve singularity over $\\mathbf{k}$, with complete local ring $R=\\widehat{\\mathcal O}_{C,0}$, normalization $\\widetilde R$, $\\delta$-invariant $\\delta=\\dim_{\\mathbf{k}}(\\widetilde R/R)$, number of local branches $b$, and Milnor number $\\mu=2\\delta+1-b$. For $\\tau\\ge 0$ let $\\mathrm{Hilb}^{[\\tau]}(C,0)=\\{I\\subset R \\text{ ideal} : \\dim_{\\mathbf{k}} R/I=\\tau\\}$ be the punctual Hilbert scheme, and let $\\chi$ denote the topological Euler characteristic. By Shende (Def. 7, Cor. 10 of 'Hilbert schemes of points on a locally planar curve and the Severi strata of its versal deformation'), there are unique integers $n_0(C,0),\\dots,n_\\delta(C,0)$ such that\n$$q^{-\\delta}(1-q)^b\\sum_{\\tau\\ge0}\\chi(\\mathrm{Hilb}^{[\\tau]}(C,0))\\,q^\\tau=\\sum_{h=0}^{\\delta} n_h(C,0)\\,z^{2h},\\qquad z=q^{1/2}-q^{-1/2}.$$\nThese are the local BPS invariants. The paper also identifies them, up to sign conventions, with local Euler obstructions of Severi strata in the versal deformation.\n\nConjecture: for every reduced planar curve singularity $(C,0)$, the sequence $n_0(C,0),\\dots,n_\\delta(C,0)$ is log-concave, i.e. $n_h^2\\ge n_{h-1}n_{h+1}$ for $1\\le h\\le\\delta-1$, and has no internal zeros, i.e. there are no $i<j<k$ with $n_i,n_k\\neq0$ and $n_j=0$. In particular it is unimodal. (The excerpt does not say explicitly that the $n_h$ are nonnegative, but this is implicitly expected.)\n\nThe paper proves the conjecture for irreducible weighted-homogeneous singularities $x^p=y^q$ with $\\gcd(p,q)=1$ (torus knots) and for ADE singularities. It states the general case as an open conjecture and shows it is equivalent to a global version for integral projective locally planar curves.",
+   "source_tex": "\\label{conj:log-concavity_for_local_BPS_invariants}\nThe sequence $n_0(C,0),\\cdots,n_{\\delta}(C,0)$ is log-concave with no internal zeros.\nIn particular, it is unimodal.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2603.27888-02",
+   "label": "conj:log-concavity_for_global_BPS_invariants",
+   "attribution": null,
+   "statement": "Let $\\mathbf{k}$ be the ground field (the paper does not say so explicitly, but it is presumably algebraically closed of characteristic $0$, e.g. $\\mathbb{C}$; $\\chi$ is the topological Euler characteristic, or the compactly supported $\\ell$-adic one). Let $C$ be an integral projective curve over $\\mathbf{k}$ that is locally planar (every singularity is a planar curve singularity). Let $g=g(C)$ be its arithmetic genus and $\\tilde g$ the genus of its normalization $\\tilde C$, and set $\\delta(C)=g-\\tilde g$. Let $\\mathrm{Hilb}^{[\\tau]}(C)$ be the Hilbert scheme of $\\tau$ points on $C$. By Shende (Def. 2, Cor. 11 of \"Hilbert schemes of points on a locally planar curve and the Severi strata of its versal deformation\"), there are unique integers $n_0(C),\\dots,n_{\\delta(C)}(C)$ such that\n$$q^{-g}(1-q)^2\\sum_{\\tau\\ge0}\\chi(\\mathrm{Hilb}^{[\\tau]}(C))\\,q^\\tau=\\sum_{h=0}^{\\delta(C)} n_h(C)\\,z^{2(\\tilde g+h)},\\qquad z=q^{1/2}-q^{-1/2}.$$\n(The indexing is shifted relative to Shende: his $n_h$ is our $n_{h-\\tilde g}$.)\n\nConjecture: the sequence $n_0(C),\\dots,n_{\\delta(C)}(C)$ is log-concave, meaning $n_h^2\\ge n_{h-1}n_{h+1}$ for $0<h<\\delta(C)$, and it has no internal zeros. In particular it is unimodal. (The statement does not say explicitly that the $n_h$ are nonnegative. They are known to be nonnegative because they are Euler obstructions / multiplicities of Severi strata, and log-concavity is meant in that setting.)\n\nEquivalence noted in the paper: this is equivalent to the local conjecture. For a reduced planar germ $(C,0)$ with $\\delta$-invariant $\\delta$ and $b$ branches, define $n_h(C,0)$ by $q^{-\\delta}(1-q)^b\\sum_\\tau\\chi(\\mathrm{Hilb}^{[\\tau]}(C,0))q^\\tau=\\sum_{h=0}^{\\delta}n_h(C,0)z^{2h}$, where the sum runs over punctual Hilbert schemes. The local conjecture says $(n_h(C,0))_h$ is log-concave with no internal zeros. Globally, $n_h(C)=\\sum_{\\sum h_i=h}\\prod_i n_{h_i}(C,c_i)$ over the singular points $c_i$, and every germ occurs as the only singularity of a rational integral curve.",
+   "source_tex": "\\label{conj:log-concavity_for_global_BPS_invariants}\nThe sequence $n_0(C),\\cdots,n_{\\delta(C)}(C)$ is log-concave with no internal zeros.\nIn particular, it is unimodal.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2603.27888-03",
+   "label": "conj:log-concavity_of_ruling_polynomials",
+   "attribution": null,
+   "statement": "Let $n\\ge 1$, $W=S_n$ with simple transpositions $s_i=(i\\ i{+}1)$, $1\\le i\\le n-1$, Bruhat order $<$ and longest element $w_0$. Let $\\beta=\\sigma_{i_1}\\sigma_{i_2}\\cdots\\sigma_{i_\\ell}$ be a positive braid word in $\\mathrm{Br}_n^+$, and let $\\Lambda=\\beta^{>}$ be its rainbow closure, a Legendrian link in standard contact $\\mathbb{R}^3$ (Shende–Treumann–Zaslow, §6.1). Let $b=|\\pi_0(\\Lambda)|$ be its number of components. This equals the number of cycles, including fixed points, of the permutation $s_\\beta=s_{i_\\ell}\\cdots s_{i_1}$.\n\n**Walks.** A $w_0$-$w_0$-walk is a tuple $p=(p_\\ell,\\dots,p_0)\\in W^{\\ell+1}$ with $p_0=p_\\ell=w_0$ such that for each $1\\le m\\le\\ell$:\n- if $s_{i_m}p_{m-1}>p_{m-1}$, then $p_m=s_{i_m}p_{m-1}$;\n- if $s_{i_m}p_{m-1}<p_{m-1}$, then $p_m\\in\\{s_{i_m}p_{m-1},\\,p_{m-1}\\}$.\n\nHere the product is left multiplication, i.e. composition. Let $S_p=\\{m: p_m=p_{m-1}\\}$, and let $\\mathcal W(\\beta)$ be the set of all such walks. These walks are in canonical bijection with the $\\mathbb Z/2$-graded normal rulings of $\\Lambda$, and $S_p$ corresponds to the set of switches. The ruling polynomial is\n$$R_\\Lambda(z)=\\sum_{p\\in\\mathcal W(\\beta)} z^{|S_p|-n}.$$\nThe normalized ruling polynomial is $\\widetilde R_\\Lambda(z)=z^{b}R_\\Lambda(z)$. This is a polynomial in $z^2$ with nonnegative integer coefficients.\n\nThe normalization is inferred, not stated verbatim in the excerpt. The paper writes $\\widetilde R=zR$ for knots ($b=1$), and the example with $b=3$ is consistent with the factor $z^{b}$. Since only the coefficient sequence matters, any shift by a power of $z$ is harmless.\n\n**Conjecture.** Write $\\widetilde R_\\Lambda(z)=\\sum_{j=0}^{\\delta}a_j z^{2j}$ with $a_\\delta\\neq 0$. Then $(a_0,\\dots,a_\\delta)$ is log-concave, i.e. $a_j^2\\ge a_{j-1}a_{j+1}$ for $0<j<\\delta$, and has no internal zeros. In particular it is unimodal.\n\nExample: for $\\beta=\\sigma_1^2\\sigma_2^2\\sigma_3^2\\sigma_4^2\\sigma_3^2\\sigma_2\\sigma_1$ one gets $4+20z^2+33z^4+24z^6+8z^8+z^{10}$.\n\nThe authors prove the conjecture for torus knots (irreducible weighted-homogeneous singularities) and for ADE singularities. In general it is open.",
+   "source_tex": "\\label{conj:log-concavity_of_ruling_polynomials}\nLet $\\Lambda = \\beta^{>}$ be the rainbow closure \\cite[\\S 6.1]{STZ17} of a positive braid $\\beta$.\nWrite\n\\[\n\\widetilde{R}_{\\Lambda}(z) = \\sum_{j=0}^{\\delta} a_j z^{2j}.\n\\]\nThen the sequence $(a_0,\\ldots,a_{\\delta})$ is log-concave with no internal zeros.\nIn particular, it is unimodal.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2603.27888-04",
+   "label": "conj:log-concavity_of_E-polynomials_of_character_varieties",
+   "attribution": null,
+   "statement": "Let $g\\ge 0$, $k\\ge 1$ with $2-2g-k<0$, $n\\ge 1$, $G=\\mathrm{GL}_n(\\mathbb{C})$, $T$ the diagonal torus. Fix $C_1,\\dots,C_k\\in T$ with $\\prod_i \\det C_i=1$, satisfying the generic condition of Hausel–Letellier–Rodriguez-Villegas (HLRV11): if $\\{\\lambda_{i,1},\\dots,\\lambda_{i,n}\\}$ are the eigenvalues of $C_i$ (with multiplicity), then for every $1\\le n'<n$ and every choice of subsets $S_i\\subset\\{1,\\dots,n\\}$ with $|S_i|=n'$, one has $\\prod_{i}\\prod_{j\\in S_i}\\lambda_{i,j}\\ne 1$. Let $\\mu^i\\in\\mathcal P_n$ be the partition of eigenvalue multiplicities of $C_i$ and $\\boldsymbol\\mu=(\\mu^1,\\dots,\\mu^k)$. Define the tame character variety\n$$\\mathcal M_B=\\Big\\{A_j,B_j\\in G,\\ M_i\\in G\\cdot C_i : \\prod_{j=1}^g [A_j,B_j]\\prod_{i=1}^k M_i=I_n\\Big\\}/\\!\\!/G,$$\na smooth connected affine variety of dimension $d=n^2(2g-2+k)-\\sum_{i,j}(\\mu^i_j)^2+2$ (when nonempty). Its compactly supported cohomology is Hodge–Tate, and its E-polynomial $E(\\mathcal M_B;q)=\\sum_{i,j}\\dim \\mathrm{Gr}^W_{2i}H^j_c(\\mathcal M_B)\\,q^i(-1)^j$ equals the point count over $\\mathbb F_q$ (Katz) and equals $q^{d/2}\\mathbb H_{\\boldsymbol\\mu}(q^{1/2},q^{-1/2})$ with $\\mathbb H_{\\boldsymbol\\mu}$ the HLRV function built from modified Macdonald symmetric functions. By curious hard Lefschetz (Mellit) $E$ is palindromic, so there is a unique $\\widetilde R(z)\\in\\mathbb Z[z^2]$ with $q^{-d/2}E(\\mathcal M_B;q)=\\widetilde R(z)$, $z=q^{1/2}-q^{-1/2}$. Write $\\widetilde R(z)=\\sum_{h=0}^{d/2}a_h z^{2h}$.\n\nConjecture: the sequence $(a_0,\\dots,a_{d/2})$ is nonnegative, log-concave ($a_h^2\\ge a_{h-1}a_{h+1}$), and has no internal zeros; in particular it is unimodal.\n\n(Note: the indexing $h\\le d/2$ with powers $z^{2h}$ gives degree $d$ in $z$, consistent with $\\deg_q E=d$. The example $(g,k,n)=(2,2,3)$ with regular semisimple $C_i$ gives $d=32$ and leading term $z^{32}$.)",
+   "source_tex": "\\label{conj:log-concavity_of_E-polynomials_of_character_varieties}\nWrite\n\\[\n\\widetilde{R}(\\modulispace_{\\Betti};z)\n= \\sum_{h=0}^{d/2} a_h z^{2h}.\n\\]\nThen the sequence $(a_0,\\cdots,a_{d/2})$ is nonnegative, log-concave, and has no internal zeros.\nIn particular, it is unimodal.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Enumerative & Moduli"
+}

@@ -1,0 +1,39 @@
+{
+ "arxiv": "2604.26531",
+ "version": "v1",
+ "title": "A stellated tetrahedron that is probably not Rupert",
+ "authors": [
+  "Tony Zeng"
+ ],
+ "date": "2026-04-29",
+ "category": "math.MG",
+ "area": "Geometry & Topology",
+ "abstract": "A convex polyhedron is Rupert if a hole can be cut into it (making its genus $1$) such that an identical copy of the polyhedron can pass through the hole. Resolving a conjecture of Jerrard-Wetzel-Yuan, Steininger and Yurkevich recently constructed a convex polyhedron which is not Rupert. We propose a search for the simplest possible non-Rupert polyhedron and provide numerical evidence suggesting that a particular stellated tetrahedron is not Rupert. The computational techniques utilize linear program solvers to compute the largest possible scalings of polygons that can be translated to fit in other polygons. The relative simplicity of the stellated tetrahedron as compared to other polyhedra allows this more rudimentary check to be computationally tractable. In particular, we show that over 88% of a particular encoding of $\\text{SO}(3) \\times \\text{SO}(3)$ equipped with the standard measure does not yield a Rupert passage.",
+ "problems": [
+  {
+   "id": "2604.26531-02",
+   "label": null,
+   "attribution": "Steininger-Yurkevich",
+   "statement": "Let $\\mathcal{P}\\subset\\mathbb{R}^3$ be a convex polyhedron (compact convex set with nonempty interior, finitely many vertices), and let $P:\\mathbb{R}^3\\to\\mathbb{R}^2$, $P(x,y,z)=(x,y)$, be the orthogonal projection. $\\mathcal{P}$ is called \\emph{Rupert} if there exist rotations $R_1,R_2\\in SO(3)$ and a translation $t\\in\\mathbb{R}^2$ such that\n$$P(R_1\\mathcal{P})+t\\subset \\operatorname{int}\\big(P(R_2\\mathcal{P})\\big),$$\ni.e. some orthogonal projection (shadow) of $\\mathcal{P}$, after translation, fits in the interior of another orthogonal projection of $\\mathcal{P}$ (equivalently, a hole can be bored through $\\mathcal{P}$ so that a congruent copy passes through it). Equivalently, the Nieuwland number $\\sup\\{s: \\exists R_1,R_2,t,\\ P(R_1(s\\mathcal{P}))+t\\subset P(R_2\\mathcal{P}^\\circ)\\}$ is $>1$ (strict containment for $s=1$).\n\nConjecture (Steininger–Yurkevich, 2023): The rhombicosidodecahedron — the Archimedean solid with 60 vertices (the even permutations of $(\\pm1,\\pm1,\\pm\\varphi^3)$, $(\\pm\\varphi^2,\\pm\\varphi,\\pm2\\varphi)$, $(\\pm(2+\\varphi),0,\\pm\\varphi^2)$, $\\varphi=(1+\\sqrt5)/2$), 120 edges, and 62 faces (20 triangles, 30 squares, 12 pentagons) — is not Rupert.\n\nRemark: the solid is centrally symmetric, so the translation $t$ may be taken to be $0$ without loss of generality (standard argument). A disproof is a finite certificate: explicit $R_1,R_2$ (e.g. with rational/algebraic entries) and $t$ with exactly verified strict containment of the convex hull of the 60 projected vertices.",
+   "source_tex": "The rhombicosidodecahedron is not Rupert.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2604.26531-03",
+   "label": null,
+   "attribution": null,
+   "statement": "For $a\\in(0.5,0.57)$ let $\\mathcal{P}_a\\subset\\mathbb{R}^3$ be the convex hull of the eight points\n$$p_0=(1,1,1),\\ p_1=(1,-1,-1),\\ p_2=(-1,1,-1),\\ p_3=(-1,-1,1),$$\n$$q_0=(-a,-a,-a),\\ q_1=(-a,a,a),\\ q_2=(a,-a,a),\\ q_3=(a,a,-a).$$\n(This is a regular tetrahedron with a low pyramid erected on each face. Its edges are $p_ip_j$ and $p_iq_j$ for $i\\ne j$. It is convex for $1/3<a<0.6$, and $a=0.6$ gives the Triakis tetrahedron.)\n\nA convex polyhedron $P$ is called **Rupert** if a hole can be cut through it so that an identical copy of $P$ passes through. Equivalently, with $\\pi:\\mathbb{R}^3\\to\\mathbb{R}^2$ the orthogonal projection $(x,y,z)\\mapsto(x,y)$, $P$ is Rupert if there exist rotations $R_1,R_2\\in SO(3)$ and a translation $t\\in\\mathbb{R}^2$ such that\n$$\\pi(R_1P)+t\\subset \\operatorname{int}\\,\\pi(R_2P).$$\n\n**Conjecture (Zeng, 2026).** The polyhedron $\\mathcal{P}_{11/20}$ (that is, $a=11/20$) is not Rupert.\n\nThe author states that the value $a=11/20$ is somewhat arbitrary and conjectures the same for all $a\\in(0.5,0.57)$. The statement above concerns only $a=11/20$.",
+   "source_tex": "The stellated tetrahedron \\(\\mathcal{P}_{11/20}\\) is not Rupert.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Metric & Discrete Geometry"
+}

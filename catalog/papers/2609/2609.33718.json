@@ -1,0 +1,41 @@
+{
+ "arxiv": "2609.33718",
+ "version": "v1",
+ "title": "A note on three-quarters circulant digraphs",
+ "authors": [
+  "C. Dalfó",
+  "M. A. Fiol",
+  "M. A. Reyes"
+ ],
+ "date": "2026-09-27",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "We introduce and study a new family of circulant digraphs associated with the cyclic group $\\Z_N$, obtained by restricting admissible combinations of two generators $a$ and $b$ to three coordinate sectors. The resulting distance-like function differs from the standard directed distance in circulant digraphs and gives rise to new geometric and combinatorial phenomena. Using planar lattice representations and periodic tessellations, we analyze the growth of reachable sets and derive Moore-type upper bounds for the corresponding order/diameter problem. We construct explicit infinite families of three-quarters circulant structures with the prescribed diameter and provide lattice-based methods for determining admissible generator pairs. Separate constructions are obtained for even and odd diameters. In addition, computational experiments for small and moderate orders suggest improved families for even diameters and motivate a conjectural asymptotic formula for the maximum attainable order. The paper highlights the interplay between constrained lattice representations, periodic tilings, and extremal problems for circulant networks.",
+ "problems": [
+  {
+   "id": "2609.33718-01",
+   "label": null,
+   "attribution": null,
+   "statement": "**Setting (reconstructed; the excerpt does not give the formal definition, see the ambiguity note).** Let $N\\ge 1$ and $a,b\\in\\mathbb Z_N$. Define the admissible set of the plane\n$$S=\\{(x,y)\\in\\mathbb Z^2:\\ \\text{not}(x<0\\ \\text{and}\\ y<0)\\},$$\ni.e. three of the four closed coordinate quadrants. The three-quarters distance from $0$ to $v\\in\\mathbb Z_N$ is\n$$d(v)=\\min\\{|x|+|y|:\\ (x,y)\\in S,\\ xa+yb\\equiv v \\pmod N\\}$$\n($=\\infty$ if there is no such pair). The distance from $u$ to $v$ is $d(v-u)$. The three-quarters circulant digraph $TQ(N,a,b)$ has diameter $k=\\max_{v\\in\\mathbb Z_N} d(v)$. The ideal ball $\\{(x,y)\\in S: |x|+|y|\\le k\\}$ has $\\tfrac32k^2+\\tfrac52k+1$ points, which is the paper's Moore-type bound. That count agrees with this reconstruction.\n\n**Conjecture.** Let $k\\ge 2$ be even.\n1. **Existence.**\n   - If $k=4s$ ($s\\ge1$), then $TQ(N,1,b)$ with $N=18s^2+11s+1$ and $b=18s^2+5s-1$ has diameter exactly $k$.\n   - If $k=4s+2$ ($s\\ge0$), then $TQ(N,1,b)$ with $N=18s^2+29s+11$ and $b=18s^2+23s+7$ has diameter exactly $k$.\n\n   In both cases $N=\\tfrac98k^2+\\tfrac{22}{8}k+1$.\n2. **Optimality.** For every $N'>N(k)$ and all $a,b\\in\\mathbb Z_{N'}$, $TQ(N',a,b)$ has diameter $>k$. Equivalently, $N(k)$ is the maximum order of a three-quarters circulant digraph with diameter at most $k$.\n\n**Ambiguities.**\n- The exact definition of $TQ(N,a,b)$ (which quadrant is excluded; whether the sectors are closed) is not in the excerpt. The choice is inferred from the Moore count $\\tfrac32k^2+\\tfrac52k+1$. The other choices are equivalent up to $a\\mapsto -a$ and/or $b\\mapsto -b$, but this changes the specific step $b(k)$.\n- The optimality claim is presumably over all $a,b$, with no coprimality condition and not only $a=1$.\n- It is unclear whether \"diameter $k$\" means exactly $k$ or at most $k$. For the maximum this makes no difference.\n\nSanity checks: $k=2$ gives $(11,1,7)$ and $k=4$ gives $(30,1,22)$, which match the paper.",
+   "source_tex": "For every even diameter $k$, there exists a three-quarter circulant digraph\n    $TQ(N,a,b)$ with\n    \\[\n        N(k)=\\frac98k^2+\\frac{22}{8}k+1,\n    \\]\n    and steps indicated as above. More precisely: if $k=4s$ we have $N(k)=18s^2+11s+1$, $a=1$, and $b(k)=18s^2+5s-1$; and if $k=4s+2$ we have $N(k)=18s^2+29s+11$, $a=1$, and $b(k)=18s^2+23s+7$. Moreover, such numbers of vertices $N(k)$ are optimal among all three-quarter circulant digraphs of such diameters $k$.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2609.33718-02",
+   "label": "propo:even(b)",
+   "attribution": null,
+   "statement": "**Setting (reconstructed; the excerpt does not restate the definition).** Let $N\\ge 2$ and $a,b\\in\\mathbb Z_N$. Call a pair $(i,j)\\in\\mathbb Z^2$ *admissible* if it lies in the three closed \"quarters\" of the plane that remain after removing the open quadrant $\\{i<0,\\ j<0\\}$. So $(i,j)$ is admissible iff $\\neg(i<0 \\wedge j<0)$. The three-quarters distance from $0$ to $x\\in\\mathbb Z_N$ is\n$$\\delta(x)=\\min\\{|i|+|j| : (i,j)\\text{ admissible},\\ ia+jb\\equiv x \\pmod N\\}.$$\nThe three-quarters circulant digraph $TQ(N,a,b)$ is vertex-transitive with $\\delta(y-x)$ as the distance from $x$ to $y$. Its diameter is $D(N,a,b)=\\max_{x\\in\\mathbb Z_N}\\delta(x)$. As a consistency check, the ideal ball $\\{(i,j)\\text{ admissible}: |i|+|j|\\le k\\}$ has $\\tfrac32k^2+\\tfrac52k+1$ points, which matches the Moore-type bound in the paper.\n\n**Ambiguity.** The paper only says \"three coordinate sectors\". Removing the quadrant $\\{i>0,j>0\\}$ instead gives the same diameter, because of the symmetry $x\\mapsto -x$. Removing a mixed-sign quadrant, however, amounts to replacing $b$ by $-b$, and the result changes. For example, with $k=2$, $N=10$, $a=1$, $b=4$: removing $\\{i,j<0\\}$ gives diameter $2$, while removing $\\{i>0,j<0\\}$ leaves the residue $7$ unreachable within distance $2$. The statement below uses the convention \"remove $\\{i<0,j<0\\}$\", which is the one under which the claim holds for $k=2$.\n\n**Conjecture.** For every integer $k\\ge1$, let $N=k^2+4k-2$. Then $TQ(N,1,-k-4)$ has diameter exactly $k$: every $x\\in\\mathbb Z_N$ has $\\delta(x)\\le k$, and some $x$ has $\\delta(x)=k$. In addition, the authors claim that the lattice $\\Lambda=\\langle (k+2,-k+1),(2,k)\\rangle\\subset\\mathbb Z^2$, which has $\\det=N$ and is the kernel of $(i,j)\\mapsto i+jb \\bmod N$, comes from a tile of this digraph. That is, some set of admissible points of norm $\\le k$, one per residue class, tessellates $\\mathbb Z^2$ by $\\Lambda$-translates.",
+   "source_tex": "\\label{propo:even(b)}\nGiven an integer $k\\ge 1$, the lattice generated by the vectors $(u_1,v_1)=(k+2,-k+1)$ and $(u_2,v_2)=(2,k)$ corresponds to a tile of a three-quarters digraph with diameter $k$.\nThen, there exists a three-quarter digraph $TQ(N,a,b)$ with diameter $k$, $N=k^2+4k-2$ vertices, and steps $a=1$ and $b=-k-4$.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Posets & Lattices"
+}

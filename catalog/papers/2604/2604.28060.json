@@ -1,0 +1,30 @@
+{
+ "arxiv": "2604.28060",
+ "version": "v1",
+ "title": "Turán-Type Extremal Results for Distance-$k$ Graphs",
+ "authors": [
+  "Zhen He",
+  "Nika Salia",
+  "Casey Tompkins",
+  "Xiutao Zhu"
+ ],
+ "date": "2026-04-30",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "We study Turán-type extremal problems for distance graphs, motivated by work of Csikvári, Bollobás, Tyomkyn, and Uzzell. We determine the maximum number of vertex pairs at distance three in an $n$-vertex graph with no triangle formed by these pairs, resolving the first case of a conjecture of Tyomkyn and Uzzell. We also determine the maximum number of vertex pairs at distance two in an $n$-vertex graph with no triangle formed by these pairs and give a complete characterization of the extremal graphs, settling another problem of Tyomkyn and Uzzell.",
+ "problems": [
+  {
+   "id": "2604.28060-01",
+   "label": null,
+   "attribution": "Tyomkyn–Uzzell",
+   "statement": "All graphs are finite and simple. For a graph $G$ and an integer $k\\ge 1$, the distance-$k$ graph $G_k$ has vertex set $V(G)$, and $uv\\in E(G_k)$ iff $\\mathrm{dist}_G(u,v)=k$, where distance is the shortest-path distance in $G$ (pairs in different components have infinite distance, so they are never adjacent in $G_k$). $G$ is not assumed connected. $\\omega(\\cdot)$ denotes the clique number.\n\nBrooms (for $n$ vertices in total):\n- Even $k\\ge 4$: a $t$-broom consists of a central vertex $c$ joined to one endpoint of each of $t$ vertex-disjoint paths $P_1,\\dots,P_t$, each on $(k-2)/2$ vertices, with an arbitrary number of pendant leaves attached to the other endpoint of each $P_i$. Every leaf is at distance $k/2$ from $c$.\n- Odd $k\\ge 3$: a $t$-broom consists of a clique $\\{c_1,\\dots,c_t\\}$ in which each $c_i$ is joined to one endpoint of a path $P_i$ on $(k-3)/2$ vertices, with pendant leaves attached to the other endpoint of $P_i$. For $k=3$ the paths are empty and the leaves are attached directly to $c_i$.\nIn both cases leaves in different branches are at distance exactly $k$. So $G_k$ contains a complete $t$-partite graph on the leaf classes, and $\\omega(G_k)=t$ as long as every branch has a leaf.\n\nConjecture (Tyomkyn–Uzzell 2013). Let $k\\ge 3$ and $t\\ge 2$. There is a function $h(k,t)$ such that for every $n\\ge h(k,t)$,\n$$\\max\\{|E(G_k)| : |V(G)|=n,\\ \\omega(G_k)\\le t\\}$$\nis attained by a graph $G$ for which $G_k$ is isomorphic to the distance-$k$ graph of a broom on $n$ vertices (with a suitable choice of the number of branches and of the leaf distribution).\n\nAmbiguity: the source says “$p$-broom” without defining $p$, while the surrounding text says “a $t$-broom for an appropriate choice of $t$”. The natural reading is that the broom has $p\\le t$ branches, presumably $p=t$, with the leaves distributed as evenly as possible. The leaf distribution is not specified. The conjecture also asserts only that the maximum is attained by a broom, not that brooms are the unique extremal graphs.",
+   "source_tex": "Let $k\\ge 3$ and $t\\ge 2$. There is a function $h(k,t)$ such that if $n\\ge h(k,t)$, then the maximum of $|E(G_k)|$ over $n$-vertex graphs $G$ with $\\omega(G_k)\\le t$ is attained when $G_k$ is isomorphic to the $k$-distance graph of a $p$-broom.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Extremal Graph Theory"
+}

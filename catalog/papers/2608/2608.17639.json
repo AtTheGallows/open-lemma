@@ -1,0 +1,39 @@
+{
+ "arxiv": "2608.17639",
+ "version": "v2",
+ "title": "Prescribed Complex Multiplication in Reductions of Elliptic Curves",
+ "authors": [
+  "Tian Wang"
+ ],
+ "date": "2026-08-18",
+ "category": "math.NT",
+ "area": "Number Theory",
+ "abstract": "We study primes at which the reduction of an elliptic curve admits complex multiplication by an order in a prescribed imaginary quadratic field, a problem closely related to the Lang--Trotter conjecture for Frobenius fields. For certain non-CM elliptic curves $E/\\mathbb{Q}$ and imaginary quadratic fields $K$, we show that either the number of primes $p\\leq x$ at which $E$ has Frobenius field $K$ satisfies a logarithmic-type lower bound in $x$, or there are infinitely many supersingular primes at which the reduction of $E$ has CM by $K$. Assuming a $p$-adic approximation conjecture for singular moduli, we further obtain a quantitative lower bound in the supersingular case. Our approach extends Elkies's method for proving the infinitude of supersingular primes, combining a combinatorial argument with refined local estimates for singular moduli and Deuring's theory of complex multiplication. Finally, we use arithmetic intersection theory on modular curves to establish power-saving upper bounds for a restricted counting function.",
+ "problems": [
+  {
+   "id": "2608.17639-01",
+   "label": "conj:L-T",
+   "attribution": "Lang–Trotter conjecture",
+   "statement": "Let $E/\\mathbb{Q}$ be an elliptic curve of conductor $N_E$ without complex multiplication, i.e. $\\mathrm{End}_{\\overline{\\mathbb{Q}}}(E)\\cong\\mathbb{Z}$. For a prime $p\\nmid N_E$ let $E_p$ be the reduction of $E$ mod $p$, let $a_p(E)=p+1-\\#E_p(\\mathbb{F}_p)$, and let $\\pi_p(E_p)$ be a root of $X^2-a_p(E)X+p$ (the Frobenius endomorphism). By Hasse, $|a_p|\\le 2\\sqrt p$, so the Frobenius field $\\mathbb{Q}(\\pi_p(E_p))$ is an imaginary quadratic field. For a fixed integer $t$ and a fixed squarefree integer $\\Delta\\ge 1$ define\n$$\\pi_E(x,t)=\\#\\{p\\le x:\\ p\\nmid N_E,\\ a_p(E)=t\\},\\qquad \\pi_E(x,\\mathbb{Q}(\\sqrt{-\\Delta}))=\\#\\{p\\le x:\\ p\\nmid N_E,\\ \\mathbb{Q}(\\pi_p(E_p))=\\mathbb{Q}(\\sqrt{-\\Delta})\\}.$$\nConjecture (Lang–Trotter, 1976): there exist constants $C(t,E)\\ge 0$ (depending only on $E,t$) and $C(\\Delta,E)>0$ (depending only on $E,\\Delta$) such that, as $x\\to\\infty$,\n$$\\pi_E(x,t)\\sim C(t,E)\\frac{x^{1/2}}{\\log x},\\qquad \\pi_E(x,\\mathbb{Q}(\\sqrt{-\\Delta}))\\sim C(\\Delta,E)\\frac{x^{1/2}}{\\log x}.$$\n(Convention: when $C(t,E)=0$, the asymptotic is to be read as $\\pi_E(x,t)=o(x^{1/2}/\\log x)$; in Lang–Trotter's formulation $\\pi_E(x,t)$ is then bounded/finite. The paper does not specify the explicit constants, which in Lang–Trotter are given by an Euler-product/Galois-image formula.)",
+   "source_tex": "\\label{conj:L-T} Let $E/\\Q$ be a non-CM elliptic curve. Then there exist constants  $C(t, E)\\ge 0$ and  $C(\\Delta, E)>0$, depending only on \\(E\\) and \\(t\\), and on \\(E\\) and \\(\\Delta\\), respectively, such that\n\\[\n\\pi_E(x, t)\\sim C(t, E)\\frac{x^{\\frac{1}{2}}}{\\log x}, \\quad \\pi_E(x, \\Q(\\sqrt{-\\Delta}))\\sim C(\\Delta, E)\\frac{x^{\\frac{1}{2}}}{\\log x}\n\\]\nas $x\\to \\infty$.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2608.17639-02",
+   "label": "conj:super",
+   "attribution": null,
+   "statement": "Notation. For an integer $D>0$ with $-D\\equiv 0,1 \\pmod 4$, let $\\mathcal O_D$ be the imaginary quadratic order of discriminant $-D$ and $h(D)$ its class number. A singular modulus of discriminant $-D$ is the $j$-invariant of an elliptic curve over $\\mathbb C$ with CM by $\\mathcal O_D$; there are exactly $h(D)$ of them, $j_1,\\dots,j_{h(D)}$, and they are Galois conjugate algebraic integers. For a prime $p$, let $\\mathbb C_p$ be the completion of an algebraic closure of $\\mathbb Q_p$, with the absolute value $|\\cdot|_p$ normalized so that $|p|_p=p^{-1}$. Fix an embedding $\\overline{\\mathbb Q}\\hookrightarrow\\mathbb C_p$. We say $\\alpha\\in\\mathbb C_p$ is badly approximable in $\\mathbb C_p$ by singular moduli if there are constants $A(\\alpha,p)>0$ and $B(\\alpha,p)$ such that every singular modulus $j\\ne\\alpha$ of any discriminant $-D$ satisfies $-\\log|j-\\alpha|_p\\le A(\\alpha,p)\\log h(D)+B(\\alpha,p)$.\n\nConjecture. Let $p$ be a prime.\n(1) Every algebraic number $\\alpha\\in\\overline{\\mathbb Q}\\subset\\mathbb C_p$ is badly approximable in $\\mathbb C_p$ by singular moduli. (This is a special case of Conjecture 3 of Herrero–Menares–Rivera-Letelier.)\n(2) (Uniform/average version) For every fixed algebraic number $\\alpha$ there are constants $C(\\alpha)>0$ and $\\mu\\in(0,1)$ such that for every discriminant $-D$,\n$$-\\sum_{\\substack{1\\le i\\le h(D)\\\\ j_i\\ne\\alpha}}\\log|j_i-\\alpha|_p\\;\\le\\;h(D)\\,C(\\alpha)\\,(\\log p)^{\\mu}.$$\n\nAmbiguities: in (2) the source fixes $p$ first but the bound contains $(\\log p)^\\mu$. That only makes sense if $C(\\alpha)$ and $\\mu$ are independent of $p$ (and of $D$), i.e. the bound is uniform over all primes $p$ and all $D$. Otherwise, for fixed $p$, the statement just says the average is $O_{\\alpha,p}(1)$. The source does not say whether $\\mu$ may depend on $\\alpha$, and it does not say how the result depends on the choice of embedding $\\overline{\\mathbb Q}\\hookrightarrow\\mathbb C_p$ when $\\alpha\\notin\\mathbb Q$.",
+   "source_tex": "\\label{conj:super}\n   Let $p$ be a prime number.\n   \\begin{enumerate}\n       \\item  Every algebraic number is badly approximable in $\\C_p$ by singular moduli.\n  \\item (Uniform Version) Every algebraic number  $\\alpha$ is badly approximable by singular moduli in $\\C_p$ on average.\n  More precisely, for every fixed algebraic number \\(\\alpha\\), there exist constants $C(\\alpha)>0$ and $\\mu\\in (0, 1)$ such that\n  \\[\n-\\sum_{1\\le i\\le h(D)}\\log|j_i-\\alpha|_p\\leq h(D) C(\\alpha) (\\log p)^\\mu,\n\\]\nwhere $j_i\\neq \\alpha$ are the CM $j$-invariants with CM by $\\mathcal{O}_D$.\n   \\end{enumerate}",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Arithmetic Geometry"
+}

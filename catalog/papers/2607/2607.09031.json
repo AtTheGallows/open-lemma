@@ -1,0 +1,28 @@
+{
+ "arxiv": "2607.09031",
+ "version": "v1",
+ "title": "Three Results on Generalized Quasikernels in Digraphs",
+ "authors": [
+  "Zejun Huang",
+  "Chenxi Yang"
+ ],
+ "date": "2026-07-10",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "A $q$-kernel of a digraph $D$ is an independent set $Q\\subseteq D$ such that every vertex of $D$ is reachable from $Q$ by a directed path of length at most $q$, which is a natural generalization of kernels and quasikernels. In this paper, we establish three results on generalized quasikernels. Firstly, we prove that any $n$-vertex source-free bipartite oriented graph with no directed 4-cycles has a quasikernel of size at most $17n/35$. Secondly, we show that every digraph with no $(r-1)$-source set contains $r$ pairwise disjoint $(3r-2)$-kernels, where $r\\ge 2$. At last, we consider unicyclic digraph with a directed cycle of length $2\\ell$ and bipartition $U\\cup V$, and we prove that for every odd integer $q\\ge 3$, there exist two $q$-kernels $Q_U\\subseteq U$ and $Q_V\\subseteq V$ such that \\[ |Q_U|+|Q_V| \\le 2\\cdot \\frac{\\lceil \\ell/(q+1)\\rceil}{\\ell} |V(D)|. \\] These results confirm two conjectures and give an affirmative answer to a question posed by Spiro in European Journal of Combinatorics 133 (2026), 104307.",
+ "problems": [
+  {
+   "id": "2607.09031-01",
+   "label": "conj:small-qk",
+   "attribution": null,
+   "statement": "Let $D$ be a finite digraph on $n$ vertices (no loops; standard convention in this literature: no multiple arcs; 2-cycles, i.e. pairs of opposite arcs, are allowed in a general digraph). For $u,v\\in V(D)$, $\\operatorname{dist}_D(u,v)$ is the length of a shortest directed path from $u$ to $v$, with $\\operatorname{dist}_D(u,u)=0$. For $S\\subseteq V(D)$, $\\operatorname{dist}_D(S,v)=\\min_{s\\in S}\\operatorname{dist}_D(s,v)$. A set $S$ is independent if no arc joins two vertices of $S$. A quasikernel of $D$ is an independent set $Q\\subseteq V(D)$ with $\\operatorname{dist}_D(Q,v)\\le 2$ for every $v\\in V(D)$; that is, every vertex lies in $Q$, is an out-neighbour of $Q$, or is an out-neighbour of an out-neighbour of $Q$. (Chvátal–Lovász: every digraph has a quasikernel.) $D$ is source-free if every vertex has in-degree at least $1$.\n\nConjecture (Erdős–Székely, 1976): every source-free digraph $D$ on $n$ vertices has a quasikernel $Q$ with $|Q|\\le n/2$.",
+   "source_tex": "\\label{conj:small-qk}\\cite{E}\nEvery $n$-vertex source-free digraph has a quasikernel of size at most $n/2$.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Directed Graphs"
+}

@@ -1,0 +1,28 @@
+{
+ "arxiv": "2606.12181",
+ "version": "v2",
+ "title": "Matrix Discrepancy for Representations of Finite Groups",
+ "authors": [
+  "Afonso S. Bandeira",
+  "Helmut Bölcskei"
+ ],
+ "date": "2026-06-10",
+ "category": "math.PR",
+ "area": "Probability & Statistics",
+ "abstract": "We prove the group version of the Matrix Spencer conjecture. For every finite group $G$, there exist signs $\\varepsilon\\in\\{\\pm1\\}^G$ such that $$\\left\\| \\sum_{g\\in G} \\varepsilon_gρ(g) \\right\\|\\leq C\\, \\sqrt{|G|},$$ where $ρ$ is the left regular representation of $G$ and $C$ is a universal constant. This conjecture was posed in [BKMZ24], which settled it for simple groups; we establish it for all finite groups, combining the Peter--Weyl decomposition with the intrinsic-freeness inequalities of [BBvH23] in an iterated partial-coloring argument.",
+ "problems": [
+  {
+   "id": "2606.12181-01",
+   "label": "conj:matrixspencer",
+   "attribution": null,
+   "statement": "\\textbf{Matrix Spencer Conjecture.} There exists a universal constant $C>0$ such that for every positive integer $n$ and every collection $A_1,\\dots,A_n$ of self-adjoint (Hermitian) $n\\times n$ complex matrices with $\\|A_k\\|\\le 1$ for all $k$, where $\\|\\cdot\\|$ is the spectral (operator) norm,\n\\[\n\\min_{\\varepsilon\\in\\{\\pm1\\}^n}\\Big\\|\\sum_{k=1}^n \\varepsilon_k A_k\\Big\\|\\le C\\sqrt{n}.\n\\]\n(The self-adjointness hypothesis is cosmetic: the Hermitian dilation $A\\mapsto\\begin{pmatrix}0&A\\\\A^*&0\\end{pmatrix}$ reduces the general case to it. Random signs only give $O(\\sqrt{n\\log n})$ by noncommutative Khintchine. The commuting (diagonal) case is Spencer's theorem. In the cited paper the special case $A_g=\\rho(g)$, $g\\in G$, with $\\rho$ the left regular representation of a finite group $G$ and $n=|G|$, is proved; the general conjecture remains open.)",
+   "source_tex": "\\label{conj:matrixspencer}\\cite{Zouzias:12,Meka:14,10L42OP-Bandeira}\n There exists a universal constant $C$ such that for any integer $n$ and any set of self-adjoint\\footnote{Note that the self-adjoint requirement is cosmetic, as the Hermitian dilation $A\\mapsto\\left[\\begin{array}{cc} 0 & A \\\\ A^\\ast & 0 \\end{array}\\right]$ reduces the general case to the self-adjoint one.} $n\\times n$ matrices $A_1,\\dots,A_n$ each with spectral norm at most one,\n \\[\n\\min_{\\eps\\in\\{\\pm1\\}^n} \\left\\| \\sum_{k=1}^n \\eps_k A_k \\right\\| \\leq C\\sqrt{n}.\n \\]",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Probability"
+}

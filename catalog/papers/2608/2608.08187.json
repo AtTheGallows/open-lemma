@@ -1,0 +1,28 @@
+{
+ "arxiv": "2608.08187",
+ "version": "v1",
+ "title": "Universal Hilbert series coefficients of the superspace coinvariant ring",
+ "authors": [
+  "Sylvie Corteel",
+  "John Lentfer"
+ ],
+ "date": "2026-08-08",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "The coefficients that determine the Hilbert series of the superspace coinvariant ring are indexed by hook-shaped partitions. We give a manifestly positive combinatorial interpretation of these coefficients, together with several generating functions for them. Specializing this Hilbert series at $u=-q^2$, we show that its coefficients are differences of binomial coefficients. Consequently, this proves a conjecture of Sagan--Swanson (2024) that these coefficients are palindromic up to sign. More generally, for every $m \\geq 1$ we obtain closed-form expressions for the $u = -q^m$ specialization.",
+ "problems": [
+  {
+   "id": "2608.08187-01",
+   "label": null,
+   "attribution": null,
+   "statement": "Let $[k]_q = 1+q+\\dots+q^{k-1}$, $[k]_q! = [1]_q[2]_q\\cdots[k]_q$, and let the $q$-Stirling numbers of the second kind be defined by $\\mathrm{Stir}_q(0,0)=1$, $\\mathrm{Stir}_q(n,k)=0$ if $k<0$ or $k>n$ or ($n>0$, $k=0$), and $\\mathrm{Stir}_q(n,k)=\\mathrm{Stir}_q(n-1,k-1)+[k]_q\\,\\mathrm{Stir}_q(n-1,k)$. The superspace coinvariant ring $R_n^{(1,1)} = \\mathbb{C}[x_1,\\dots,x_n,\\theta_1,\\dots,\\theta_n]/\\langle \\text{$S_n$-invariants with zero constant term}\\rangle$ (the $x_i$ commuting, the $\\theta_i$ anticommuting), bigraded by $x$-degree ($q$) and $\\theta$-degree ($u$), has Hilbert series (theorem of Angarone–Commins–Karn–Murai–Rhoades, formerly a conjecture of Zabrocki / Rhoades–Wilson)\n$$\\mathrm{Hilb}(R_n^{(1,1)};q,u)=\\sum_{k=1}^{n} u^{\\,n-k}\\,[k]_q!\\,\\mathrm{Stir}_q(n,k).$$\nFor an integer $m\\ge 1$ define $\\mathcal H_n^{(m)}(q) = \\mathrm{Hilb}(R_n^{(1,1)};q,u)\\big|_{u=-q^m}\\in\\mathbb{Z}[q]$. (Check: $\\mathcal H_3^{(2)}=1+2q-2q^3$, $\\mathcal H_3^{(3)}=1+2q+2q^2-q^3-3q^4-q^5+q^6$, agreeing with the paper's data.) For a nonzero polynomial $P=\\sum_i c_i q^i$, list its nonzero coefficients in order of increasing degree (zero coefficients are skipped); the *signed regions* are the maximal consecutive runs of this list having the same sign, so the number of signed regions equals $1+$ (number of sign changes in the sequence of nonzero coefficients).\n\nConjecture (Corteel–Lentfer). Fix $m\\ge 2$. Then for every $n\\ge 1$, the polynomial $\\mathcal H_n^{(m)}(q)$ (including its constant term $1$) has exactly $\\min(n,m)$ signed regions. (Verified by the authors for all $n,m\\le 13$. The case $m=2$ is consistent with the Sagan–Swanson theorem proved in the paper. Small remark: the paper's tables show $\\mathcal H_n^{(m)}-1$, but the conjecture is stated for $\\mathcal H_n^{(m)}$ itself; since the coefficient of $q$ is $n-1>0$ for $n\\ge2$, adding the constant $1$ does not change the count.)",
+   "source_tex": "Fix $m \\geq 2$. Then for all $n \\geq 1$, there are $\\min(n,m)$ signed regions of the polynomial $\\Hilb(R_n^{(1,1)}; q;u) |_{u=-q^m} = \\mathcal H_n^{(m)}$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Partitions & q-Series"
+}

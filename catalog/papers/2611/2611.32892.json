@@ -1,0 +1,28 @@
+{
+ "arxiv": "2611.32892",
+ "version": "v1",
+ "title": "Shared information governs multi-view planted matching",
+ "authors": [
+  "Ruiqi Wang",
+  "Jingtong Hu"
+ ],
+ "date": "2026-11-24",
+ "category": "cs.LG",
+ "area": "Computer Science",
+ "abstract": "We study when the rows of $K$ shuffled views of the same $n$ objects can be matched, where each object is observed once in every view through a Gaussian feature vector with known covariance. For every fixed $K$, all views can be matched up to $o(n)$ errors if the shared information $J$ of one object's $K$ observations exceeds $(1+ε)\\log n$, and not if it is below $(1-ε)\\log n$; this can hold although no two views can be matched on their own. Below the threshold, two views can still be matched if some set of views containing both has shared information above $\\log n$; otherwise every estimator, even one that reads all views, has vanishing overlap between them. Matching every row is governed by the weakest bipartition of the views: with weak correlations the threshold is $2\\log n$ for the mutual information across it. For a weak common signal observed through independent noise, the two thresholds are $4/K$ and $4/(K-1)$ in units of $\\sum_\\ellρ_\\ell^2/\\log n$, which answers a question of Wee, Yang, Fan and Mao. Beyond weak correlations the bipartition condition is not sufficient: rare subpopulations impose a Rényi condition for every partition into at least three blocks. We conjecture that the two conditions together characterize exact recovery for Gaussian laws, and prove this for three views with equal correlations and in several further cases, in part with computer assistance. With equal correlations, layered screening attains $4/K$ for $K=3,4$ in $O(Kn^2d)$ operations, and for general laws a recursive decoder attains $J$. The almost-exact thresholds extend to known product laws and to objects observed in random subsets of the views.",
+ "problems": [
+  {
+   "id": "2611.32892-01",
+   "label": "conj:c1prime",
+   "attribution": "Exact recovery for Gaussian coordinate laws",
+   "statement": "Model: fix $K\\ge2$. There are $n$ objects; object $i$ has $K$ observations $(X^{(1)}_i,\\dots,X^{(K)}_i)\\in(\\mathbb R^d)^K$, independent across $i$, whose $d$ coordinates are i.i.d. with joint law $p=N(0,R)$ on $\\mathbb R^K$ (one coordinate per view), where $R\\succ0$ is a known $K\\times K$ covariance matrix. Each view $k$ is presented with its rows shuffled by an unknown uniformly random permutation $\\pi_k\\in\\mathfrak S_n$. The goal (exact recovery) is to recover all relative permutations $\\pi_k\\pi_l^{-1}$ exactly. Asymptotics: $n\\to\\infty$, $d=d(n)$, $K$ and $R$ fixed.\n\nQuantities: $I_*=\\min_{\\emptyset\\ne S\\subsetneq[K]} I(X_S;X_{S^c})$, the minimum over bipartitions of the views of the mutual information (per coordinate) across the cut (presumably $I(X_S;X_{S^c})=\\tfrac12\\log\\frac{\\det R_{SS}\\det R_{S^cS^c}}{\\det R}$). For a partition $\\mathcal P$ of $[K]$ into at least three blocks, $R_{\\mathcal P}$ is a Rényi-type dependence measure from the paper (for bipartitions it is related to the order-1/2 measure $R_{1|2}=-\\log\\max_i a_i$ of Lapidoth–Pfister, where $a_i$ are the singular values of the kernel $\\sqrt{p(x,y)}$). **Its exact definition for $|\\mathcal P|\\ge3$ is not given in the excerpt**; for $K=3$, equal correlations $r\\in(-1/2,0)$ the paper gives $R_{1|2|3}=-\\tfrac14\\log(1-2x)-\\log[(1+x)(1-x/2)]$ with $x\\in(0,1/2)$ solving $r=-3x/(2+x+2x^2)$.\n\nLet $L(R)=\\min\\{I_*/2,\\ \\min_{|\\mathcal P|\\ge3}R_{\\mathcal P}\\}$.\n\nConjecture: for every fixed $\\epsilon>0$, the maximum likelihood estimator recovers all relative permutations exactly with probability $\\to1$ if $dL(R)\\ge(1+\\epsilon)\\log n$, and every estimator fails with probability $\\to1$ if $dL(R)\\le(1-\\epsilon)\\log n$. (The impossibility half is proved in the paper; the open part is sufficiency of ML.)",
+   "source_tex": "\\label{conj:c1prime}\nLet $K$ be fixed and $p=N(0,R)$ with $R\\succ0$. Put\n\\[\nL(R)=\\min\\Big\\{\\frac{I_*}{2},\\ \\min_{|\\cP|\\ge3}R_\\cP\\Big\\}.\n\\]\nWith fixed margins, maximum likelihood recovers all relative permutations exactly if $dL>\\log n$, and no estimator does if $dL<\\log n$.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Learning Theory"
+}

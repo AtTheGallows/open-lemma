@@ -1,0 +1,28 @@
+{
+ "arxiv": "2607.23960",
+ "version": "v1",
+ "title": "Counting large cliques in graphs with a forbidden tree",
+ "authors": [
+  "Junpeng Zhou",
+  "Xiying Yuan"
+ ],
+ "date": "2026-07-27",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "Given graphs $H$ and $F$, the generalized Turán number ${\\rm ex}(n,H,F)$ is the maximum number of copies of $H$ in an $n$-vertex $F$-free graph. Alon and Shikhelman (J. Combin. Theory Ser. B, 2016) initiated the systematic study of generalized Turán problems. Let $T$ be a tree on $k$ vertices, and write $n=a(k-1)+b$, where $0\\leq b<k-1$. Recently, Gerbner and Palmer (Electron. J. Combin., 2026) proposed the following conjecture: for every $r\\geq3$, the graph $aK_{k-1}\\cup K_b$ maximizes the number of copies of $K_r$ among all $n$-vertex $T$-free graphs. In this paper, we verify their conjecture when $r=k-2$ or $r=k-3\\geq5$. More precisely, we show that ${\\rm ex}(n,K_r,T)=a\\binom{k-1}{r}+\\binom{b}{r}$ and characterize all extremal graphs.",
+ "problems": [
+  {
+   "id": "2607.23960-01",
+   "label": "con:GP",
+   "attribution": "Gerbner and Palmer",
+   "statement": "All graphs are finite, simple and undirected. For graphs $H,F$, a graph $G$ is $F$-free if it contains no (not necessarily induced) subgraph isomorphic to $F$. Let $\\mathcal N(H,G)$ be the number of copies of $H$ in $G$ (for $H=K_r$, the number of $r$-subsets of $V(G)$ that span cliques), and let $\\mathrm{ex}(n,H,F)=\\max\\{\\mathcal N(H,G): |V(G)|=n,\\ G\\text{ is }F\\text{-free}\\}$.\n\nConjecture (Gerbner–Palmer). Let $r\\ge 3$ and let $T$ be any tree on $k$ vertices. For every $n\\ge 1$, write $n=a(k-1)+b$ with integers $a\\ge 0$ and $0\\le b<k-1$. Then\n$$\\mathrm{ex}(n,K_r,T)=\\mathcal N(K_r,aK_{k-1}\\cup K_b)=a\\binom{k-1}{r}+\\binom{b}{r}.$$\n\nKnown: this is trivial for $r\\ge k-1$. The source paper proves it for $r=k-2\\ge 3$ and for $r=k-3\\ge 5$. Stars, paths and double stars are covered by earlier work: Chase for stars, Chakraborti–Chen for paths, Gerbner for double stars. Still open, for example: $r=k-3\\in\\{3,4\\}$, i.e. $(k,r)=(6,3),(7,4)$, and all $3\\le r\\le k-4$ for general trees. Gerbner, Methuku and Palmer proved the upper bound $\\frac{n}{k-1}\\binom{k-1}{r}$ for $3\\le r\\le k-3$, but only for trees $T$ such that the Erdős–Sós conjecture holds for $T$ and all its subtrees.",
+   "source_tex": "\\label{con:GP}\nLet $r\\geq3$ and $T$ be a tree on $k$ vertices. For $n=a(k-1)+b$ with $0\\leq b<k-1$,\n$$\n \\ex(n,K_r,T)=\\cN\\bigl(K_r,aK_{k-1}\\cup K_b\\bigr)\n =a\\binom{k-1}{r}+\\binom{b}{r}.\n$$",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Extremal Graph Theory"
+}

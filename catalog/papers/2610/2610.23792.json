@@ -1,0 +1,30 @@
+{
+ "arxiv": "2610.23792",
+ "version": "v1",
+ "title": "Revisiting separators in string graphs, region intersection graphs, and induced-minor-free graphs",
+ "authors": [
+  "James Davies",
+  "Paweł Rzążewski",
+  "Jack Spalding-Jamieson",
+  "Bartosz Walczak"
+ ],
+ "date": "2026-10-16",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "String graphs are intersection graphs of continuous curves in the plane. In 2010, Fox and Pach proved that string graphs with $m$ edges admit balanced vertex separators of size $\\mathcal{O}(m^{3/4}\\sqrt{\\log m})$ and conjectured that this bound can be improved to $\\mathcal{O}(\\sqrt{m})$, which would be optimal. After partial progress, Lee claimed in 2017 to prove this conjecture, and more generally to prove analogous separator theorems for region intersection graphs over minor-closed graph families. A key intermediate step in Lee's approach was a padded decomposition scheme for region intersection graphs. In 2024, Korhonen and Lokshtanov extended Lee's approach to the broader setting of graph classes excluding a fixed graph as an induced minor. These results have since found applications in a wide range of works. Later in 2024, a flaw was discovered in the construction of Lee's padded decomposition scheme, invalidating Lee's as well as Korhonen and Lokshtanov's separator results, and many works relying on them. In this work, we prove that string graphs with $m$ edges admit balanced separators of size $\\mathcal{O}(\\sqrt{m})$, and more generally obtain analogous $\\mathcal{O}(\\sqrt{m})$ bounds for region intersection graphs over fixed minor-closed graph families and for graphs excluding a fixed graph as an induced minor, thereby repairing the vast majority of the affected works. Furthermore, our balanced separators can be found in polynomial time. Our proof uses a different approach from Lee's and does not rely on padded decompositions. Since padded decompositions have also found applications independent of the separator theorems, particularly for string graphs, we also prove a padded decomposition result for region intersection graphs that is optimal for string graphs. We have formalized both the balanced separator and the padded decomposition results in Lean 4 with mathlib.",
+ "problems": [
+  {
+   "id": "2610.23792-02",
+   "label": null,
+   "attribution": null,
+   "statement": "Notation. For an integer $h\\ge 1$, $K_h^{(1)}$ is the graph obtained from $K_h$ by subdividing every edge exactly once. A graph $H$ is an induced minor of $G$ if $H$ can be obtained from an induced subgraph of $G$ by contracting edges. Equivalently, there are pairwise disjoint connected vertex sets (branch sets) $B_u$, $u\\in V(H)$, such that $B_u$ and $B_v$ are joined by an edge iff $uv\\in E(H)$. Graphs are finite and simple.\n\nEndpoint-light vertex-weighted metric. Let $G=(V,E)$ be a graph and $w\\colon V\\to\\mathbb R_{\\ge 0}$. For a $u$–$v$ path $P=(u=p_0,\\dots,p_k=v)$, define its endpoint-light length as $\\tfrac12 w(u)+\\sum_{0<i<k} w(p_i)+\\tfrac12 w(v)$. Set $d_w^G(u,v)$ to be the minimum of this over all $u$–$v$ paths, with $d_w^G(u,u)=0$ and $d_w^G(u,v)=\\infty$ if no path exists. This is the convention used by Lee and by the paper; the precise definition is in the source and is not reproduced in the excerpt. In general this is a pseudometric.\n\nPadded decomposition scheme. This uses the standard convention, e.g. Filtser and Conroy–Filtser; the excerpt does not restate it. A metric space $(X,d)$ admits a $(\\beta,\\delta)$-padded decomposition scheme if the following holds for every $\\Delta>0$. There is a probability distribution over partitions $\\mathcal P$ of $X$ such that:\n(i) every cluster $C\\in\\mathcal P$ has diameter at most $\\Delta$;\n(ii) for every $x\\in X$ and every $0\\le\\gamma\\le\\delta$, $\\Pr[B_d(x,\\gamma\\Delta)\\subseteq \\mathcal P(x)]\\ge e^{-\\beta\\gamma}$, where $\\mathcal P(x)$ is the cluster containing $x$.\nSome authors use the equivalent-up-to-constants form $\\Pr\\ge 1/2$ for $\\gamma=\\Theta(1/\\beta)$. Ambiguity: the excerpt does not say whether the diameter is weak (measured in $d_w^G$ on all of $V$) or strong (measured in the induced metric on the cluster). Conroy–Filtser's analogous result for $K_h$-minor-free graphs is strong-diameter.\n\nConjecture. There are absolute constants $c,\\delta_0>0$ with the following property. For every $h$, every graph $G$ that excludes $K_h^{(1)}$ as an induced minor, and every $w\\colon V\\to\\mathbb R_{\\ge 0}$, the metric $d_w^G$ admits a $(c\\log h,\\delta_0)$-padded decomposition scheme. In other words, the scheme is $(O(\\log h),\\Omega(1))$-padded.",
+   "source_tex": "Let\\/ $G$ be a\\/ $\\Ksubdiv{h}$-induced-minor-free graph, and let\\/ $w\\colon V\\to\\RR_{\\geq 0}$ be an assignment of vertex weights.\nThen the endpoint-light vertex-weighted shortest-path metric\\/ $d_w^G$ admits an\\/ $\\bigl(\\Oh(\\log h),\\Omega(1)\\bigr)$-padded decomposition scheme.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Structural Graph Theory"
+}

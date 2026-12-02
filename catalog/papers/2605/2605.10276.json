@@ -1,0 +1,66 @@
+{
+ "arxiv": "2605.10276",
+ "version": "v1",
+ "title": "Principal specializations of Grothendieck polynomials",
+ "authors": [
+  "Haojun Bai",
+  "Feng Gu",
+  "Peter L. Guo",
+  "Jiaji Liu"
+ ],
+ "date": "2026-05-11",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "Motivated by Stanley's ``Schubert shenanigans'' paper, commendable attempts have been made to understand the principal specializations of Schubert or Grothendieck polynomials. In this paper, we prove that when a permutation $w$ does not contain the $1423$ pattern, the principal specialization of the corresponding $β$-Grothendieck polynomial can be expressed nonnegatively in terms of the occurrences of patterns in $w$. Using an inverse conservation principle, we further obtain the nonnegativity expansion for permutations avoiding the $1342$ pattern. Our results partially resolve conjectures raised respectively by Gao (independently observed by Gaetz), Meśzáros--Tanjaya, and Dennin. The proofs are achieved based upon a reduction algorithm performing on the classic pipe dream model of $β$-Grothendieck polynomials.",
+ "problems": [
+  {
+   "id": "2605.10276-01",
+   "label": "conj:Gao",
+   "attribution": null,
+   "statement": "For $w\\in S_n$ let $\\mathfrak S_w(x_1,\\dots,x_n)$ be the Schubert polynomial of $w$, and let $\\Upsilon_w:=\\mathfrak S_w(1,1,\\dots,1)$ be its principal specialization. By Macdonald's identity this equals $\\Upsilon_w=\\frac{1}{\\ell!}\\sum_{(a_1,\\dots,a_\\ell)\\in\\mathrm{Red}(w)}a_1\\cdots a_\\ell$, where $\\ell=\\ell(w)$ is the length of $w$ and the sum runs over the reduced words of $w$. (The excerpt cuts off the start of this formula; we assume the standard normalization $\\Upsilon_w=\\mathfrak S_w(1^n)$, i.e. the factor $1/\\ell!$. Note that $\\Upsilon_w$ is stable under $S_n\\hookrightarrow S_{n+1}$.) Set $S_0=\\{\\emptyset\\}$ and $\\Upsilon_\\emptyset=1$.\nFor permutations $v\\in S_m$ and $w\\in S_n$, let $p_v(w)$ be the number of index sets $i_1<\\dots<i_m$ such that $w(i_1)\\cdots w(i_m)$ has the same relative order as $v$. By convention $p_\\emptyset(w)=1$.\nDefine $c_w$ recursively by $c_\\emptyset=1$ and, for $n\\ge1$, $c_w=\\Upsilon_w-\\sum_{m<n}\\sum_{v\\in S_m}c_v\\,p_v(w)$. Equivalently, $c_w=\\sum_{\\emptyset\\le u\\le w}(-1)^{|w|-|u|}\\Upsilon_{\\mathrm{perm}(u)}$, where the sum runs over all subwords $u$ of the one-line word of $w$ (all $2^n$ position subsets) and $\\mathrm{perm}(u)$ is the standardization of $u$.\nConjecture (Gao; observed independently by Gaetz): $c_w\\ge0$ for every permutation $w$. Equivalently, $\\Upsilon_w=\\sum_v c_v\\,p_v(w)$ with all $c_v\\in\\mathbb Z_{\\ge0}$.",
+   "source_tex": "\\label{conj:Gao}\nFor any permutation $w$, we have\n$c_{w}\\geq 0$. Equivalently,\n\\[\n\\Upsilon_w=\\sum_{v} c_v\\cdot p_v(w), \\ \\ \\ \\text{where $c_v\\in \\mathbb{Z}_{\\geq 0}$}.\n\\]",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2605.10276-02",
+   "label": "conj:mes",
+   "attribution": null,
+   "statement": "Let $S_n$ be the set of permutations of $\\{1,\\dots,n\\}$ (with $S_0=\\{\\emptyset\\}$), written in one-line notation. For $w\\in S_n$ let $\\mathfrak S_w(x_1,\\dots,x_n)$ be the Schubert polynomial of Lascoux–Schützenberger, defined by $\\mathfrak S_{w_0}=x_1^{n-1}x_2^{n-2}\\cdots x_{n-1}$ for $w_0=n\\,n{-}1\\cdots 1$, and $\\mathfrak S_{ws_i}=\\partial_i\\mathfrak S_w$ whenever $w(i)>w(i+1)$, where $\\partial_i f=(f-s_if)/(x_i-x_{i+1})$. Define the principal specialization $\\Upsilon_w:=\\mathfrak S_w(1,1,\\dots,1)$ (the number of reduced pipe dreams of $w$), with $\\Upsilon_\\emptyset=1$. (This definition of $\\Upsilon_w$ is the standard one from the cited literature (Gao; Mészáros–Tanjaya); it is not spelled out in the excerpt itself.)\n\nFor words $u,v$ of distinct positive integers, write $u\\le v$ if $u$ is a subword of $v$ (not necessarily consecutive), with $\\emptyset\\le v$ for all $v$. Let $\\mathrm{perm}(v)$ be the permutation with the same relative order as $v$ (e.g. $\\mathrm{perm}(2574)=1342$), and let $|v|$ be the length of $v$.\n\nConjecture (Mészáros–Tanjaya). For every permutation $w$ and every subword $u\\le w$ (including $u=\\emptyset$),\n$$\\sum_{u\\le v\\le w}(-1)^{|w|-|v|}\\,\\Upsilon_{\\mathrm{perm}(v)}\\;\\ge\\;0,$$\nwhere the sum is over subwords $v$ of $w$ that contain $u$ as a subword (equivalently, over subsets of positions of $w$ that contain the positions of $u$).\n\nFor $u=\\emptyset$ this is Gao's conjecture $c_w\\ge 0$, where $c_\\emptyset=1$ and $c_w$ is defined recursively by $\\Upsilon_w=\\sum_{v} c_v\\,p_v(w)$ (the sum over all permutations $v\\in S_m$, $0\\le m\\le n$), and $p_v(w)$ is the number of occurrences of the pattern $v$ in $w$ (with $p_\\emptyset(w)=1$). Known case (per the source): Mészáros–Tanjaya proved the conjecture when $w$ avoids both $1423$ and $1432$.",
+   "source_tex": "\\label{conj:mes}\nFor any permutation $w$ and  a subword $u$ of $w$,\n\\[\n \\sum_{u\\le v\\le w} (-1)^{|w|-|v|}\\Upsilon_{\\mathrm{perm}(v)}\\ge0.\n\\]\nThis reduces to Conjecture \\ref{conj:Gao} in the case when $u=\\emptyset$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2605.10276-03",
+   "label": "Conj:Hugn",
+   "attribution": null,
+   "statement": "**Grothendieck polynomials.** For $w\\in S_n$, the $\\beta$-Grothendieck polynomial $\\mathfrak G^{(\\beta)}_w(x_1,\\dots,x_n)\\in\\mathbb Z[\\beta][x]$ is defined by $\\mathfrak G^{(\\beta)}_{w_0}=x_1^{n-1}x_2^{n-2}\\cdots x_{n-1}$ for the longest element $w_0$. If $\\ell(ws_i)<\\ell(w)$, then $\\mathfrak G^{(\\beta)}_{ws_i}=\\pi_i\\mathfrak G^{(\\beta)}_w$, where $\\pi_i f=\\partial_i\\big((1+\\beta x_{i+1})f\\big)$ and $\\partial_i f=(f-s_if)/(x_i-x_{i+1})$. With this sign convention the polynomial is stable under the embedding $S_n\\hookrightarrow S_{n+1}$. Its coefficients lie in $\\mathbb Z_{\\ge0}[\\beta]$, and $\\mathfrak G^{(0)}_w$ is the Schubert polynomial $\\mathfrak S_w$. Equivalently, $\\mathfrak G^{(\\beta)}_w=\\sum_P\\beta^{|P|-\\ell(w)}x^{\\mathrm{wt}(P)}$, where $P$ ranges over the (not necessarily reduced) pipe dreams of $w$ whose Demazure product is $w$.\n\n**Principal specialization.** Define $\\Upsilon_w(\\beta):=\\mathfrak G^{(\\beta)}_w(1,1,\\dots,1)\\in\\mathbb Z_{\\ge0}[\\beta]$. In particular $\\Upsilon_{\\mathrm{id}}=1$, and by convention $\\Upsilon_\\emptyset=1$ for the empty permutation.\n\n**Patterns.** Write $w=w_1\\cdots w_n$ as a word. A subword $v$ of $w$ is a choice of a set of positions $i_1<\\dots<i_m$, $0\\le m\\le n$; the notation $u\\le v\\le w$ means containment of position sets. $\\mathrm{perm}(v)\\in S_m$ is the standardization of $v$, and $|v|=m$. For $v\\in S_m$, $p_v(w)$ is the number of subwords of $w$ whose standardization is $v$. This is the number of occurrences of the pattern $v$; note that $p_\\emptyset(w)=1$.\n\n**Coefficients.** Define $c_v(\\beta)$ recursively by $c_\\emptyset=1$ and, for $w\\in S_n$ with $n\\ge1$,\n$$c_w(\\beta)=\\Upsilon_w(\\beta)-\\sum_{m=0}^{n-1}\\sum_{v\\in S_m}c_v(\\beta)\\,p_v(w).$$\nEquivalently, by inclusion–exclusion,\n$$c_w(\\beta)=\\sum_{\\emptyset\\le v\\le w}(-1)^{|w|-|v|}\\,\\Upsilon_{\\mathrm{perm}(v)}(\\beta),$$\nwhere the sum runs over all subwords (sets of positions) $v$ of $w$.\n\n**Conjecture (Dennin).** For every permutation $w$, $c_w(\\beta)\\in\\mathbb Z_{\\ge0}[\\beta]$. Equivalently, $\\Upsilon_w(\\beta)=\\sum_v c_v(\\beta)\\,p_v(w)$ with all $c_v(\\beta)$ having nonnegative integer coefficients.\n\nAt $\\beta=0$ this is the Gao conjecture (also observed by Gaetz) on the principal specialization of Schubert polynomials. Known cases:\n- Dennin: $w$ avoiding both $1243$ and $2143$.\n- This paper: $w$ avoiding $1423$, and $w$ avoiding $1342$.\n\nThe general case remains open.",
+   "source_tex": "\\label{Conj:Hugn}\n    For any permutation \\( w\\), we have \\( c_w{(\\beta)} \\in \\mathbb{Z}_{\\geq 0}[\\beta] \\). Equivalently,\\[\n\\Upsilon_w(\\beta)=\\sum_{v} c_v(\\beta)\\cdot p_v(w), \\ \\ \\ \\text{where $c_v(\\beta)\\in \\mathbb{Z}_{\\geq 0}[\\beta]$}.\n\\]",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2605.10276-04",
+   "label": "1-7",
+   "attribution": null,
+   "statement": "**Setup.** For a permutation $w\\in S_n$, let $\\mathfrak G^{(\\beta)}_w(x_1,\\dots,x_n)$ be the $\\beta$-Grothendieck polynomial. It is defined by $\\mathfrak G^{(\\beta)}_{w_0}=x_1^{n-1}x_2^{n-2}\\cdots x_{n-1}$ and $\\mathfrak G^{(\\beta)}_{ws_i}=\\pi_i\\,\\mathfrak G^{(\\beta)}_w$ whenever $\\ell(ws_i)<\\ell(w)$. Here $\\pi_i f=\\partial_i\\big((1+\\beta x_{i+1})f\\big)$ and $\\partial_i f=(f-s_if)/(x_i-x_{i+1})$.\n\nEquivalently, in the pipe dream model, $\\mathfrak G^{(\\beta)}_w=\\sum_P \\beta^{|P|-\\ell(w)}x^{\\mathrm{wt}(P)}$. The sum runs over all pipe dreams $P$ (possibly non-reduced) whose Demazure product is $w$. Under this convention all coefficients are nonnegative and $\\beta=0$ gives the Schubert polynomial $\\mathfrak S_w$.\n\nThe principal specialization is $\\Upsilon_w(\\beta):=\\mathfrak G^{(\\beta)}_w(1,1,\\dots,1)\\in\\mathbb Z_{\\ge0}[\\beta]$. It does not depend on the embedding $S_n\\subset S_{n+1}$. For the empty permutation, $\\Upsilon_\\emptyset=1$.\n\n**Subwords.** Write $w=w_1w_2\\cdots w_n$ in one-line notation. A subword of $w$ is a subsequence $v=w_{i_1}\\cdots w_{i_k}$ with $i_1<\\dots<i_k$. Subwords are identified with their position sets $\\{i_1,\\dots,i_k\\}\\subseteq[n]$, and $|v|=k$ (so $|w|=n$). We write $u\\le v$ when $u$ is a subword of $v$, meaning the position set of $u$ is contained in that of $v$. $\\mathrm{perm}(v)\\in S_k$ is the standardization (flattening) of $v$.\n\n**Conjecture (Bai–Gu–Guo–Liu, Conj. 1.7).** For every $n$, every $w\\in S_n$ and every subword $u$ of $w$,\n$$\\sum_{u\\le v\\le w}(-1)^{|w|-|v|}\\,\\Upsilon_{\\mathrm{perm}(v)}(\\beta)\\in\\mathbb Z_{\\ge0}[\\beta].$$\nThe sum runs over all position sets $V$ with $U\\subseteq V\\subseteq[n]$.\n\n**Known cases and consequences.** The paper proves the conjecture for $w$ avoiding $1423$, and the remaining text suggests the case of $1342$-avoiders via $w\\mapsto w^{-1}$.\n- Setting $u=\\emptyset$ gives Dennin's conjecture: the coefficients $c_w(\\beta)$ in $\\Upsilon_w=\\sum_v c_v(\\beta)\\,p_v(w)$ are nonnegative, where $p_v(w)$ counts occurrences of the pattern $v$.\n- Setting $\\beta=0$ gives the Mészáros–Tanjaya conjecture.\n- Both of these imply Gao's conjecture (also observed by Gaetz).\n\n**Possible ambiguity.** The text read here does not explicitly fix the sign convention for $\\beta$ or whether subwords are taken as position sets. The reading above is the natural one and is consistent with the stated $\\mathbb Z_{\\ge0}[\\beta]$ positivity.",
+   "source_tex": "\\label{1-7}\n For a permutation $w \\in S_n$ and  a subword $u$ of $w$, we have\n\\[\n \\sum_{u\\le v\\le w} (-1)^{|w|-|v|}\\Upsilon_{\\mathrm{perm}(v)}(\\beta) \\in \\mathbb{Z}_{\\geq 0}[\\beta].\n\\]",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Symmetric Functions"
+}

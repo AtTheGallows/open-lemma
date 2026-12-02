@@ -1,0 +1,76 @@
+{
+ "arxiv": "2609.03081",
+ "version": "v1",
+ "title": "Non-attacking rook placements on crossword grids",
+ "authors": [
+  "Joel Brewster Lewis",
+  "Robert Won"
+ ],
+ "date": "2026-09-02",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "We introduce the notion of a non-attacking rook placement on a crossword grid. A crossword grid is a collection of white squares (which comprise across and down words) and black squares (which separate the words), and a complete non-attacking rook placement on such a grid is a subset of white squares which intersects every across and every down word exactly once. We prove an upper bound on the number of rook placements that a general grid can admit. We then study sparse grids in which no two black squares share an edge and show that rook placements on certain sparse grids correspond bijectively to alternating sign matrices with prescribed $-1$ entries. Specializing further to permutation grids, we prove that every permutation grid admits at least one rook placement, and characterize the permutations whose grids admit exactly one placement in terms of the Robinson--Schensted correspondence. Throughout, we pose a variety of conjectures and open questions.",
+ "problems": [
+  {
+   "id": "2609.03081-01",
+   "label": null,
+   "attribution": null,
+   "statement": "A crossword grid $G$ of size $n\\times n$ is a colouring of the cells of the $n\\times n$ board black/white. An across word is a maximal horizontal run of consecutive white cells in a row; a down word is a maximal vertical run of consecutive white cells in a column (runs have length $\\ge 1$). A complete non-attacking rook placement is a set $S$ of white cells such that every across word and every down word contains exactly one cell of $S$. Let $\\RP(G)$ be the set of such placements; equivalently $|\\RP(G)|=\\operatorname{perm}(B_G)$, where $B_G$ is the across-word × down-word biadjacency matrix (word $b$ and word $d$ are adjacent iff they share a cell), and it is $0$ when the numbers of across and down words differ.\n\nConjecture (Lewis–Won). Let $G$ be an $n\\times n$ crossword grid with $k$ black squares. If $k=k(n)=o(n)$, then\n$$|\\RP(G)|\\le \\frac{n^{4k}}{2^{4k}}\\,(n-3k)!,$$\nand the bound is achieved asymptotically for some family of grids $G$ (i.e. there are grids whose ratio $|\\RP(G)|\\big/\\big(\\tfrac{n^{4k}}{2^{4k}}(n-3k)!\\big)\\to 1$).\n\nAmbiguity: the source does not say whether the inequality must hold exactly for every sufficiently large $n$, or only up to a factor $1+o(1)$ (or $e^{o(\\cdot)}$). It also does not say whether \"achieved asymptotically\" means a ratio tending to 1 or agreement at the logarithmic scale. For small $n$ the right-hand side is not even defined (when $n<3k$), so the statement only makes sense asymptotically. Heuristic for the conjectured extremal grids: $k$ isolated black squares in the centre of distinct rows and columns give exactly $\\prod_i (c_i-1)(n-c_i)(r_i-1)(n-r_i)\\cdot(n-3k)!\\approx (n/2)^{4k}(n-3k)!$.",
+   "source_tex": "Let $G$ be an $n \\times n$ crossword grid with $k$ black squares. If $k = o(n)$ then\n    \\[\n    |\\RP(G)| \\leq \\frac{n^{4k}}{2^{4k}} \\cdot (n - 3k)!,\n    \\]\nand this bound is achieved asymptotically for some $G$.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2609.03081-02",
+   "label": "conj:skewmerged",
+   "attribution": null,
+   "statement": "**Crossword grids.** A crossword grid is a finite rectangular array of cells. Each cell is either white or black. An *across word* is a maximal horizontal run of consecutive white cells in a row, of length at least 1. A *down word* is a maximal vertical run of consecutive white cells in a column, of length at least 1. A *complete non-attacking rook placement* is a set $R$ of white cells such that every across word contains exactly one cell of $R$ and every down word contains exactly one cell of $R$. Write $\\mathrm{RP}(G)$ for the set of such placements on a grid $G$.\n\nEquivalently, let $B$ be the bipartite graph whose two sides are the across words and the down words, with one edge for each white cell joining the across word and the down word that contain it. Then $\\mathrm{RP}(G)$ is in bijection with the perfect matchings of $B$.\n\n**Permutation grids.** For $w\\in S_n$, $\\mathrm{Grid}(w)$ is the $n\\times n$ grid whose black cells are exactly $(i,w(i))$ for $i=1,\\dots,n$; every other cell is white. The paper proves that $|\\mathrm{RP}(\\mathrm{Grid}(w))|\\ge 1$ for every $w$.\n\n**Skew-merged permutations.** A permutation is *skew-merged* if it is the union of an increasing subsequence and a decreasing subsequence. Equivalently (Stankova), it avoids the patterns $3412$ and $2143$.\n\n**Conjecture (Lewis–Won).** For $w\\in S_n$, $w$ is skew-merged if and only if $|\\mathrm{RP}(\\mathrm{Grid}(w))|\\in\\{1,2\\}$.\n\nThe paper already proves the forward direction (Proposition \"skewmerged\"), so the open part is the converse: if $w$ contains $3412$ or $2143$, then $|\\mathrm{RP}(\\mathrm{Grid}(w))|\\ge 3$.\n\n**Consequence.** The number of $w\\in S_n$ with exactly two placements would be $\\binom{2n}{n}-\\binom{2n-2}{n-1}-\\sum_{m=0}^{n-1}2^{n-m-1}\\binom{2m}{m}$.\n\n**Points to check against the source.** Convention: as above, a word is any maximal white run of length at least 1, and a black cell on the border creates no empty word. This should be checked against the paper's formal definition.",
+   "source_tex": "\\label{conj:skewmerged}\n    A permutation $w \\in S_n$ is skew-merged if and only if $\\Grid{w}$ admits exactly one or two rook placements.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2609.03081-03",
+   "label": "conj:rookcounts",
+   "attribution": null,
+   "statement": "**Crossword grids.** A crossword grid is a finite rectangular array of cells, each white or black. An *across word* is a maximal horizontal run of consecutive white cells in a row. A *down word* is a maximal vertical run of consecutive white cells in a column. A *(complete non-attacking) rook placement* is a set $R$ of white cells that meets every across word in exactly one cell and every down word in exactly one cell. Equivalently, it is a perfect matching of the bipartite graph whose two vertex classes are the across words and the down words, where an across word and a down word are adjacent when they share a cell. $\\mathrm{RP}(G)$ denotes the set of rook placements of a grid $G$.\n\n**Permutation grids.** For $w\\in S_n$, $\\mathrm{Grid}(w)$ is the $n\\times n$ grid whose black cells are exactly the cells $(i,w(i))$ for $1\\le i\\le n$; all other cells are white. Every row and every column contains exactly one black cell, and no two black cells share an edge.\n\n**Assumed conventions.** The excerpt does not give these definitions explicitly; they are reconstructed from the paper's context. In particular:\n- The orientation, i.e. whether cell $(i,w(i))$ means (row, column), is irrelevant up to symmetry.\n- It is assumed that words of length 1 also count as words. This is consistent with the definition \"a subset of white squares which intersects every across and every down word exactly once\".\n\n**Conjecture (Lewis–Won).** A positive integer $r$ equals $|\\mathrm{RP}(\\mathrm{Grid}(w))|$ for some $n\\ge1$ and some $w\\in S_n$ if and only if $r\\ne4$, $r\\ne12$, and $r\\not\\equiv 3\\pmod 4$.\n\n**Evidence given by the authors.** Exhaustive search for $n\\le 8$ realizes every $r\\le108$ allowed by the conjecture, and none of the excluded values. The paper also proves that every permutation grid admits at least one placement.",
+   "source_tex": "\\label{conj:rookcounts}\nA positive integer $r$ occurs as the rook placement count of a permutation grid if and only if $r \\neq 4$, $r \\neq 12$, and $r \\not \\equiv 3 \\pmod{4}$.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2609.03081-04",
+   "label": "conj:maxlayered",
+   "attribution": null,
+   "statement": "**Rejillas de crucigrama.** Una rejilla de crucigrama es una rejilla rectangular cuyas casillas son blancas o negras. Una *palabra horizontal* es un tramo horizontal maximal de casillas blancas consecutivas dentro de una fila; una *palabra vertical* es un tramo vertical maximal de casillas blancas consecutivas dentro de una columna. Una *colocación completa de torres que no se atacan* es un conjunto $R$ de casillas blancas tal que cada palabra horizontal y cada palabra vertical contiene exactamente una casilla de $R$. Sea $\\mathrm{RP}(G)$ el conjunto de esas colocaciones en la rejilla $G$. De forma equivalente, $|\\mathrm{RP}(G)|$ es el número de emparejamientos perfectos del grafo bipartito con un vértice por cada palabra horizontal, un vértice por cada palabra vertical y una arista por cada casilla blanca (la que une su palabra horizontal con su palabra vertical).\n\n**Rejillas de permutación.** Para $w \\in S_n$, $\\mathrm{Grid}(w)$ es la rejilla $n\\times n$ cuyas casillas negras son exactamente $(i, w(i))$, $1\\le i\\le n$, y cuyas demás casillas son blancas. Esta convención no aparece en el extracto y la hemos reconstruido. Es coherente con los datos del artículo: por ejemplo, $\\mathrm{Grid}(123)$ tiene exactamente una colocación, en línea con $r(3)=1$.\n\n**Permutaciones estratificadas.** Una permutación estratificada de forma $(c_1,\\dots,c_k)$, con $\\sum_j c_j=n$, es la permutación diagonal por bloques cuyos bloques tienen tamaños $c_1,\\dots,c_k$. Cada bloque es una antidiagonal (decreciente dentro del bloque) y los bloques aparecen en orden creciente. Por ejemplo, la forma $(2,1,2)$ da $2\\,1\\,3\\,5\\,4$.\n\nSea $r(n)=\\max_{w\\in S_n}|\\mathrm{RP}(\\mathrm{Grid}(w))|$. Según el artículo, los valores calculados son $1,1,1,5,17,73,469,3493$ para $n=1,\\dots,8$.\n\n**Conjetura (Lewis–Won).** Para todo $n$, el máximo $r(n)$ se alcanza en $\\mathrm{Grid}(w)$, donde $w\\in S_n$ es una permutación estratificada de forma $(m,1,1,\\dots,1,m)$ para algún $m\\ge 1$ con $2m\\le n$. Hay $n-2m$ unos centrales; con $m=1$, $w$ es la identidad. Para $m>1$ el artículo demuestra que $|\\mathrm{RP}| = \\sum_{k=1}^m \\big[S(m,k)\\,k^{\\,n-2m}\\,k!\\big]^2$, donde $S$ son los números de Stirling de segunda especie. Así, la conjetura equivale a\n$$r(n)=\\max_{m}\\ \\sum_{k=1}^m \\big[S(m,k)\\,k^{\\,n-2m}\\,k!\\big]^2.$$\n\n**Ambigüedades.**\n1. El artículo dice \"the\" grid. No queda claro si la conjetura afirma que algún maximizador tiene esa forma o que todos los maximizadores la tienen (salvo las simetrías evidentes de la rejilla).\n2. Los casos de borde ($n$ impar, $m=1$) se interpretan como arriba.",
+   "source_tex": "\\label{conj:maxlayered}\nFor each $n$, the $n \\times n$ permutation grid admitting the most rook placements is given by $\\Grid{w}$ where $w \\in S_n$ is a layered permutation of shape $(m,1,1,\\dots, 1,m)$ for some $m$.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2609.03081-05",
+   "label": null,
+   "attribution": null,
+   "statement": "Let $S(m,k)$ denote Stirling numbers of the second kind. For a positive integer $n$ (presumably $n\\ge 3$) and an integer $m$ with $1\\le m\\le \\lfloor n/2\\rfloor$ (the admissible range of $m$ is not restated in the excerpt; it is the range of the symmetric layered construction in the source, and the condition $n-2m\\ge 0$ is needed for the exponents to be nonnegative), define\n$$T_n(m)=\\sum_{k=1}^{m}\\Bigl(S(m,k)\\,k^{\\,n-2m}\\,k!\\Bigr)^2 .$$\n(In the paper this is the number of rook placements on a certain symmetric permutation grid, which gives a lower bound on $r(n)=\\max_{w\\in S_n}|\\mathrm{RP}(\\mathrm{Grid}(w))|$.) Let $m_*>0$ be the unique real number with\n$$n=\\frac{\\ln(m_*+1)}{\\ln(1+1/m_*)}+2m_* .$$\n**Conjecture (Lewis–Won).** For every $n$, every maximiser $m$ of $T_n(m)$ over the admissible range satisfies $m_*<m<m_*+2$.\n(Ambiguities: the exact range of $m$, the meaning when there are ties, and the minimum $n$ are not pinned down in the excerpt. The paper proves that the maximiser lies in $(m_*,m^*]$, where $m^*$ is defined by $n=\\frac{\\ln((3m^*+1)(m^*-1)/4)}{2\\ln(1+1/m^*)}+2m^*+1$.)",
+   "source_tex": "For a fixed positive integer $n$,\nthe maximum value of the expression in \\eqref{eq:sum in symmetic case} is obtained when $m \\in (m_*, m_* + 2)$.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Permutations & Patterns"
+}

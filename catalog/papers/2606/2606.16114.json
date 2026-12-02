@@ -1,0 +1,29 @@
+{
+ "arxiv": "2606.16114",
+ "version": "v1",
+ "title": "The number of cycles of a given length in dense hamiltonian graphs: proving Hilton's conjecture",
+ "authors": [
+  "Chengli Li",
+  "Leyou Xu",
+  "Bo Zhou"
+ ],
+ "date": "2026-06-15",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "A classical theorem of Sheehan in 1977 states that every hamiltonian graph $G$ of order $n$ satisfying $e(G)>\\left\\lfloor \\frac{n^2}{4}\\right\\rfloor+1$ contains at least two cycles of every length $\\ell$, $3\\le \\ell\\le n$. In the same paper, Sheehan recorded a conjecture of Hilton, which strengthens this conclusion by asserting that such a graph contains at least $n-\\ell+2$ cycles of length $\\ell$ for each $3\\le \\ell\\le n$. We prove Hilton's conjecture for all hamiltonian graphs of order at least $440$.",
+ "problems": [
+  {
+   "id": "2606.16114-01",
+   "label": "conj:Hilton",
+   "attribution": "Hilton",
+   "statement": "All graphs are finite, simple and undirected. A graph $G$ of order $n$ is hamiltonian if it contains a cycle through all $n$ vertices. Let $e(G)$ be the number of edges and, for $3\\le \\ell\\le n$, let $c_\\ell(G)$ be the number of distinct cycles of length $\\ell$ in $G$ (as subgraphs, i.e. unlabelled cycles; a cycle is counted once regardless of its starting vertex and direction).\n\nConjecture (Hilton, recorded by Sheehan 1977). Let $G$ be a hamiltonian graph of order $n$ with $e(G) > \\lfloor n^2/4\\rfloor + 1$. Then $c_\\ell(G) \\ge n-\\ell+2$ for every integer $\\ell$ with $3\\le \\ell\\le n$.\n\nStatus: Li, Xu and Zhou (2026) prove this for all $n\\ge 440$. The cases $\\ell=n$ (Sheehan) and $\\ell=3$ (from Erdős' triangle count) are known for all $n$. What remains open is $n<440$; their stronger Theorem leaves only finite exceptional ranges, for lengths $6\\le \\ell\\le 10$. (The hypothesis forces $n\\ge 4$, since $e(G)\\le \\binom n2$.)",
+   "source_tex": "\\label{conj:Hilton}\nLet $G$ be a hamiltonian graph of order $n$ satisfying \\eqref{eq1}. Then, for every integer $\\ell$ with $3\\le \\ell\\le n$, $c_\\ell(G) \\ge n-\\ell+2$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Extremal Graph Theory"
+}

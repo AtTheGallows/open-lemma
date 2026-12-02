@@ -1,0 +1,39 @@
+{
+ "arxiv": "2609.09391",
+ "version": "v1",
+ "title": "On the Hamiltonicity of generating graphs of almost simple groups",
+ "authors": [
+  "Luigi Iorio"
+ ],
+ "date": "2026-09-08",
+ "category": "math.GR",
+ "area": "Algebra",
+ "abstract": "The generating graph $Γ(G)$ of a finite group $G$ has vertex set $G\\setminus\\{1\\}$, and two distinct vertices are adjacent if and only if they generate $G$. Breuer, Guralnick, Lucchini, Maroti and Nagy [Bull. Lond. Math. Soc. 42 (2010), 621--633] conjectured that, for every finite group $G$ with at least four elements, $Γ(G)$ contains a Hamiltonian cycle if and only if every proper quotient of $G$ is cyclic. They proved their conjecture for sufficiently large almost simple groups with alternating socle and for all almost simple groups with sporadic socle. In this paper, we complete the asymptotic picture for almost simple groups by proving the conjecture for sufficiently large almost simple groups with socle of Lie type.",
+ "problems": [
+  {
+   "id": "2609.09391-01",
+   "label": "MarotiConj",
+   "attribution": "Conjecture 1.6 - Breuer, Guralnick, Lucchini, Maróti, Nagy",
+   "statement": "Let $G$ be a finite group. The generating graph $\\Gamma(G)$ is the simple undirected graph (no loops, no multiple edges) with vertex set $G\\setminus\\{1\\}$, where two distinct vertices $x\\neq y$ are adjacent if and only if $\\langle x,y\\rangle = G$. A Hamiltonian cycle is a cycle in $\\Gamma(G)$ that passes through every vertex exactly once.\n\nConjecture (Breuer, Guralnick, Lucchini, Maróti, Nagy 2010, Conj. 1.6). Let $G$ be a finite group with $|G|\\ge 4$. Then $\\Gamma(G)$ contains a Hamiltonian cycle if and only if $G/N$ is cyclic for every normal subgroup $N\\neq\\{1\\}$ of $G$ (i.e. every proper quotient of $G$ is cyclic).\n\nThe implication \"Hamiltonian $\\Rightarrow$ every proper quotient cyclic\" is elementary (a Hamiltonian cycle forces every vertex to have a neighbour). The open direction is: if every proper quotient of $G$ is cyclic (and $|G|\\ge 4$), then $\\Gamma(G)$ is Hamiltonian. By the Burness–Guralnick–Harper theorem this hypothesis is equivalent to $\\Gamma(G)$ having no isolated vertices. Known cases: solvable groups, sufficiently large simple groups, sufficiently large almost simple groups with alternating, sporadic and (by this paper) Lie-type socle, some wreath products $S\\wr C_p$; the general case remains open.",
+   "source_tex": "\\label{MarotiConj} \\ \\\\\n    Let $G$ be a finite group with at least four elements. Then the graph $\\Gamma(G)$ contains a Hamiltonian cycle if and only if $G/N$ is cyclic for all non-trivial normal subgroups $N$ of~$G$.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2609.09391-02",
+   "label": "ConjMon",
+   "attribution": null,
+   "statement": "Let $G$ be a finite group. Its generating graph $\\Gamma(G)$ is the simple undirected graph with vertex set $G\\setminus\\{1\\}$, where two distinct vertices $x,y$ are adjacent iff $\\langle x,y\\rangle = G$. A group $G$ is monolithic if it has a unique minimal normal subgroup $N$ (the monolith). Suppose $N$ is non-abelian, so $N\\cong S^k$ for some $k\\ge 1$ and some non-abelian finite simple group $S$. Assume moreover that $G/N$ is cyclic.\n\nConjecture: there is a constant $C$ such that, for every such $G$ with $|S|>C$, $\\Gamma(G)$ has a Hamiltonian cycle. (Stronger version, which the author proposes only as a possibility: the same holds under the weaker hypothesis $|G|>C$, equivalently $|N|>C'$, so $k$ may grow while $S$ stays small.)\n\nContext: this is a special case of the conjecture of Breuer–Guralnick–Lucchini–Maróti–Nagy (2010): for every finite group $G$ with $|G|\\ge 4$, $\\Gamma(G)$ is Hamiltonian iff every proper quotient of $G$ is cyclic. When $G$ is monolithic with $G/N$ cyclic, every proper quotient of $G$ is a quotient of $G/N$, so it is cyclic. The case $k=1$ (almost simple groups) has been proved asymptotically: for alternating and sporadic socles by BGLMN, and for Lie-type socles in this paper. Note that $\\Gamma(G)$ can have edges only if $G$ is 2-generated. This needs checking, because for fixed $S$ and large $k$ the group $S^k$ is not 2-generated; but since $G/N$ is cyclic, $G$ embeds in $\\mathrm{Aut}(S)\\wr S_k$ with a cyclic top, and the author's hypotheses are taken to imply that $G$ is 2-generated.",
+   "source_tex": "\\label{ConjMon}\nLet $G$ be a finite monolithic group with a non-abelian monolith $N$. Write $N=S^k$, where $k$ is a positive integer and $S$ is a non-abelian simple group. Assume that $G/N$ is cyclic. Then, for $S$ sufficiently large, the generating graph $\\Gamma(G)$ of $G$ is Hamiltonian. Possibly, the weaker assumption that $G$ (equivalently, $N$) is sufficiently large already suffices.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Group Theory"
+}

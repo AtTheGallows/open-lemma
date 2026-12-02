@@ -1,0 +1,40 @@
+{
+ "arxiv": "2610.12222",
+ "version": "v1",
+ "title": "On Igusa's conjectures for weighted homogeneous polynomials with isolated singularities",
+ "authors": [
+  "Kien Huu Nguyen",
+  "Takehiko Yasuda"
+ ],
+ "date": "2026-10-08",
+ "category": "math.NT",
+ "area": "Number Theory",
+ "abstract": "In 1991, Denef introduced an explicit formula for Igusa's local zeta functions in terms of embedded resolutions of singularities over $p$-adic fields with good reduction. In this paper, by slightly generalizing the $p$-adic McKay correspondence given by the second author in 2017, we extend Denef's result to the setting of $\\mathbb{Q}$-embedded resolutions of singularities. Consequently, the strong monodromy conjecture with respect to Igusa's local zeta functions holds for weighted homogeneous polynomials with isolated singularities. Moreover, we use our formula to prove Igusa's conjecture for exponential sums in the case of non-degenerate weighted homogeneous polynomials with isolated singularities.",
+ "problems": [
+  {
+   "id": "2610.12222-01",
+   "label": "conjmono",
+   "attribution": "Strong monodromy conjecture",
+   "statement": "Let $K$ be a number field with ring of integers $\\mathcal{O}_K$, and let $f\\in\\mathcal{O}_K[x_1,\\dots,x_n]$ be non-constant. The Bernstein–Sato polynomial $b_f(s)$ is the monic polynomial of smallest degree such that there is an operator $P\\in K[x_1,\\dots,x_n,\\partial_{x_1},\\dots,\\partial_{x_n},s]$ with $P f^{s+1}=b_f(s)f^s$.\n\nA local field over $\\mathcal{O}_K$ is a non-archimedean local field $L$ of characteristic 0 together with an embedding $K\\hookrightarrow L$ (so $\\mathcal{O}_K\\to\\mathcal{O}_L$). Write $\\mathcal{O}_L$ for its valuation ring, $k_L$ for its residue field, $q_L=|k_L|$, $p_L=\\operatorname{char}k_L$, $|\\cdot|$ for the normalized absolute value, $|dx|$ for the Haar measure on $L^n$ normalized so that $\\mathcal{O}_L^n$ has measure 1, and $\\mathrm{ac}(z)\\in\\mathcal{O}_L^\\times$ for the angular component $z\\,\\varpi^{-\\mathrm{ord}(z)}$, where $\\varpi$ is a fixed uniformizer. For a subscheme $Y\\subseteq\\mathbb{A}^n_{\\mathcal{O}_K}$, let $\\Phi_{L,Y}$ be the characteristic function of $\\{x\\in\\mathcal{O}_L^n : \\bar x\\in Y(k_L)\\}$, where $\\bar x$ is the reduction mod the maximal ideal. (This is the standard definition in this literature. The paper defines it in a section not reproduced here, so this reading is assumed.) For a multiplicative character $\\chi$ of $\\mathcal{O}_L^\\times$, Igusa's local zeta function is\n$$\\mathcal{Z}_{f,\\Phi_{L,Y},\\chi}(s)=\\int_{L^n}\\Phi_{L,Y}(x)\\,\\chi(\\mathrm{ac}\\,f(x))\\,|f(x)|^s\\,|dx|,\\qquad \\operatorname{Re}(s)>0.$$\nIt is a rational function of $q_L^{-s}$ and extends meromorphically to $\\mathbb{C}$.\n\n**Conjecture (strong monodromy conjecture, Igusa/Denef):** For every subscheme $Y\\subseteq\\mathbb{A}^n_{\\mathcal{O}_K}$ there is a natural number $M$ with the following property. For every local field $L$ over $\\mathcal{O}_K$ with $p_L>M$, every multiplicative character $\\chi$ of $\\mathcal{O}_L^\\times$ and every pole $s_0$ of $\\mathcal{Z}_{f,\\Phi_{L,Y},\\chi}(s)$, we have $b_f(\\operatorname{Re}(s_0))=0$.",
+   "source_tex": "\\label{conjmono}  Let $Y$ be a subscheme of $\\AA_{\\cO_K}^n$. Then there is a natural number $M$ such that for all local fields $L$ over $\\cO_K$ of large enough residue field characteristic, all multiplicative characters $\\chi$ of $\\cO_L^{\\times}$ and all poles $s_0$ of $\\cZ_{f,\\Phi_{L,Y},\\chi}(s)$, one has $b_f(\\Re(s_0))=0$, where $\\Phi_{L,Y}$ was defined in Section \\ref{bano}.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2610.12222-02",
+   "label": "conjex",
+   "attribution": "Igusa's conjecture for exponential sums",
+   "statement": "Let $K$ be a number field with ring of integers $\\mathcal O_K$, and $f\\in\\mathcal O_K[x_1,\\dots,x_n]$ non-constant. A local field $L$ over $\\mathcal O_K$ is a non-archimedean local field with a ring map $\\mathcal O_K\\to\\mathcal O_L$; write $\\mathcal O_L$, uniformizer $\\varpi_L$, residue field $k_L$ with $q_L$ elements and characteristic $p_L$. For a subscheme $Y\\subseteq\\mathbb A^n_{\\mathcal O_K}$, let $\\Phi_{L,Y}$ be the characteristic function of $\\{x\\in\\mathcal O_L^n : \\bar x\\in Y(k_L)\\}$ (the paper defines $\\Phi_{L,Y}$ in an earlier section; this is the standard convention of Cluckers–Mustaţă–Nguyen, assumed here). For a nontrivial additive character $\\psi$ of $L$, its conductor $m_\\psi$ is the smallest integer $m$ such that $\\psi$ is trivial on $\\varpi_L^{m}\\mathcal O_L$ (convention as in CMN / Nguyen–Veys). Set\n$$E_{f,\\Phi,\\psi}=\\int_{L^n}\\Phi(x)\\,\\psi(f(x))\\,|dx|,$$\nwith $|dx|$ the normalized Haar measure ($\\mathcal O_L^n$ has volume 1). For $Y$ with $f(Y(\\mathbb C))=0$, $\\sigma(f,\\Phi_{L,Y})$ is the number from the paper's Corollary \"upperbound\" (the exponent such that $|E_{f,\\Phi_{L,Y},\\psi}|\\le c\\, m_\\psi^{n-1} q_L^{-\\sigma m_\\psi}$; essentially determined by the minimum of $-\\Re(s_0)$ over poles $s_0$ of the twisted Igusa zeta functions $\\mathcal Z_{f,\\Phi_{L,Y},\\chi}(s)$ for nontrivial-type contributions; the exact definition is in the paper and is not reproduced in the excerpt). The motivic oscillation index is\n$$\\operatorname{moi}_K(f,Y)=\\lim_{M\\to\\infty}\\inf\\{\\sigma(f,\\Phi_{L,Y}) : L \\text{ local field over }\\mathcal O_K,\\ p_L>M\\}.$$\nConjecture: there exist an integer $M$ and a constant $c$, depending only on $f$, such that\n$$|E_{f,\\Phi_{L,Y},\\psi}|\\le c\\, m_\\psi^{\\,n-1}\\, q_L^{-\\operatorname{moi}_K(f,Y)\\, m_\\psi}$$\nfor all subschemes $Y\\subseteq\\mathbb A^n_{\\mathcal O_K}$ with $f(Y(\\mathbb C))=0$, all local fields $L$ over $\\mathcal O_K$ with $p_L\\ge M$, and all additive characters $\\psi$ of $L$ with $m_\\psi\\ge2$.\n(Ambiguity: the excerpt does not define $\\sigma(f,\\Phi)$, $\\Phi_{L,Y}$ or the conductor normalisation explicitly; the standard conventions from Cluckers–Mustaţă–Nguyen are assumed.)",
+   "source_tex": "\\label{conjex}\nThere exist an integer  $M$ and a constant $c$ depending only on $f$ such that\n$$|E_{f,\\Phi_{L,Y},\\psi}|\\leq cm_\\psi^{n-1}q_L^{-\\moi_{K}(f,Y)m_\\psi}$$\nfor all subschemes $Y$ of $\\AA_{\\cO_K}^n$ with $f(Y(\\CC))=0$, all  local fields $L$ over $\\cO_K$ of residue field characteristic at least $M$ and all additive characters $\\psi$ of $L$ of conductor $m_\\psi\\geq 2$.",
+   "self_contained": false,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Arithmetic Geometry"
+}

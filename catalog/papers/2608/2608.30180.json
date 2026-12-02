@@ -1,0 +1,39 @@
+{
+ "arxiv": "2608.30180",
+ "version": "v1",
+ "title": "A requested analytic proof of an identity of Dixit, Kumar, and Srivastava",
+ "authors": [
+  "Philip Cuthbertson"
+ ],
+ "date": "2026-08-31",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "Recently Dixit, Kumar, and Srivastava investigated what they called Rascoe and non-Rascoe partitions. These are defined to be the set of distinct partitions where the length of the partition is a part of the partition and is not a part respectively. In this note we provide a $q$-series theoretic proof of two identities regarding the generating function for unrestricted Rascoe and non-Rascoe partitions fulfilling a request of Dixit, Kumar, and Srivastava. We also prove a conjecture of Beck relating non-Rascoe partitions and the rank of a partition.",
+ "problems": [
+  {
+   "id": "2608.30180-01",
+   "label": "Conjecture DKS",
+   "attribution": "Conjecture 1",
+   "statement": "A partition into distinct parts $\\lambda=(\\lambda_1>\\lambda_2>\\dots>\\lambda_\\ell)$ of $n$, with length $\\ell=\\ell(\\lambda)$, is called a \\emph{Rascoe partition} if $\\ell$ is one of its parts, and a \\emph{non-Rascoe partition} if $\\ell$ is not a part. (Convention to fix: the empty partition of $0$ has length $0$, and $0$ is not a part, so it counts as non-Rascoe. This only affects $b(0)$ and plays no role below.) Let $b(n)$ be the number of non-Rascoe partitions of $n$.\n\nConjecture (Dixit–Kumar–Srivastava, Conjecture 1): for every integer $k\\ge 1$ with $29\\nmid k$,\n$$ b(29k+21)\\equiv 0 \\pmod 4. $$\n\nContext: DKS proved that $b(n)$ is odd iff $n=m(5m+1)/2$ for some $m\\in\\mathbb Z$, i.e. iff $40n+1$ is a perfect square. This gives the mod-2 version, because $40(29k+21)+1=29(40k+29)$. Cuthbertson also conjectures the companion statement $b(29^2 j+21)+b(j)\\equiv 0 \\pmod 4$ for $j\\ge1$. Both statements have been checked numerically for $n\\le 10^6$.",
+   "source_tex": "\\label{Conjecture DKS}\n    Let $b(n)$ denote the number of non-Rascoe partitions of an integer $n$. For $k \\geq 1$ and $k$ not a multiple of 29, the following congruence holds:\n    \\[b(29k + 21) \\equiv 0 \\pmod 4.\\]",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2608.30180-02",
+   "label": "Conjecture C",
+   "attribution": null,
+   "statement": "A partition into distinct parts of a nonnegative integer $n$ is a finite set of distinct positive integers summing to $n$; its length $\\ell$ is the number of parts. Call such a partition \\emph{non-Rascoe} if $\\ell$ is not one of its parts (Dixit–Kumar–Srivastava). Let $b(n)$ be the number of non-Rascoe partitions of $n$. Equivalently, $b(n)$ is the number of distinct partitions of $n$ minus the number of distinct partitions of $n$ that contain their own length as a part. (Convention for $n=0$ does not matter here since only $j\\ge 1$ appears.)\n\nConjecture (Cuthbertson): for every integer $j\\ge 1$,\n\\[ b(29^2 j + 21) + b(j) \\equiv 0 \\pmod 4. \\]\n\nContext: DKS proved $b(n)$ is odd iff $n=m(5m+1)/2$ for some integer $m$, i.e. iff $40n+1$ is a perfect square; this gives the statement mod 2. The related DKS Conjecture 1 asserts $b(29k+21)\\equiv 0 \\pmod 4$ for $k\\ge1$, $29\\nmid k$. Both were checked numerically for $n\\le 10^6$.",
+   "source_tex": "\\label{Conjecture C}\n    Let $b(n)$ denote the number of non-Rascoe partitions of an integer $n$. For $j \\geq 1$, the following congruence holds:\n    \\[b(29^2j + 21) + b(j) \\equiv 0 \\pmod 4.\\]",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Partitions & q-Series"
+}

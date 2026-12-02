@@ -1,0 +1,27 @@
+{
+ "arxiv": "2604.01061",
+ "version": "v1",
+ "title": "Edge-Isoperimetric Inequalities in Chamber Graphs of Hyperplane Arrangements",
+ "authors": [
+  "Tilen Marc"
+ ],
+ "date": "2026-04-01",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "We study edge-isoperimetric inequalities in chamber graphs of affine hyperplane arrangements. Our approach is topological: to a set of chambers we associate its thickening in Euclidean space and estimate its edge boundary through the induced stratification by intersections of arrangement hyperplanes. This yields general lower bounds for a broad class of sets. We show that a convex set of chambers of size $\\sum_{i=0}^d \\binom{k}{i}$, with $k\\ge d-1$, has edge boundary at least $\\sum_{i=0}^{d-1}\\binom{k}{i}$, and we conjecture that convex sets minimize the edge boundary among all chamber sets of a fixed size. We verify this conjecture in dimension $2$. Our main result is a three-dimensional asymptotic inequality for arbitrary subsets of chambers: for arrangements in general position, every set $S$ occupying at most a fixed proportion of the chambers satisfies $|\\partial S|=Ω(|S|^{2/3})$. As a consequence, for an arrangement of $n$ hyperplanes in general position in $\\mathbb R^3$, the lazy simple random walk on the chamber graph has $\\varepsilon$-mixing time $O(n^2\\log(n/\\varepsilon))$.",
+ "problems": [
+  {
+   "id": "2604.01061-01",
+   "label": "conj:1",
+   "attribution": null,
+   "statement": "Let $\\mathcal H=\\{H_1,\\dots,H_n\\}$ be a finite arrangement of affine hyperplanes in $\\mathbb R^d$ in general position (every $j\\le d$ hyperplanes intersect in an affine subspace of dimension $d-j$, and no $d+1$ of them share a common point; ambiguity: the source does not spell out whether parallel hyperplanes are excluded—the standard convention, under which the arrangement has exactly $\\sum_{i=0}^d\\binom{n}{i}$ chambers, requires that any $d$ hyperplanes meet in exactly one point, so no two are parallel). The chambers are the connected components of $\\mathbb R^d\\setminus\\bigcup_i H_i$. The chamber graph $G(\\mathcal H)$ has the chambers as vertices; two chambers are adjacent iff they share a facet, i.e. they are separated by exactly one hyperplane. For a set $S$ of chambers, $\\partial S$ is the set of edges of $G(\\mathcal H)$ with exactly one endpoint in $S$.\n\nConjecture. Let $S$ be any set of chambers with $|S|\\le \\tfrac12\\,|V(G(\\mathcal H))|$, and suppose $|S|=\\sum_{i=0}^d\\binom{k}{i}$ for some integer $k\\ge d-1$. Then\n$$|\\partial S|\\ \\ge\\ \\sum_{i=0}^{d-1}\\binom{k}{i}.$$\n(The paper proves this when $S$ is convex, i.e. an intersection of halfspaces bounded by hyperplanes of $\\mathcal H$, and proves the conjecture for $d=2$. The bound is attained by the chambers on one side of a hyperplane, with $k=n-1$. The case $d\\ge 3$ is open. Only an asymptotic version, $|\\partial S|=\\Omega(|S|^{2/3})$, is known for $d=3$.)",
+   "source_tex": "\\label{conj:1}\n    Let $S$ be an arbitrary subset of at most half of the chambers of a hyperplane arrangement $\\mathcal{H}$ in\n    general position in $\\R^d$. Let $|S| = \\sum_{i=0}^d {k \\choose  i}$\n    for some $k \\ge d-1$. Then\n    \\[\n        |\\partial S| \\geq \\sum_{i=0}^{d-1} {k \\choose  i}.\n    \\]",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Polytopes & Discrete Geometry"
+}

@@ -1,0 +1,29 @@
+{
+ "arxiv": "2609.08846",
+ "version": "v1",
+ "title": "Degenerating orbits of the Longest Edge Bisection process",
+ "authors": [
+  "Karim A. Adiprasito",
+  "Daniel Kalmanovich",
+  "Yaar Solomon"
+ ],
+ "date": "2026-09-08",
+ "category": "math.DS",
+ "area": "Analysis & Dynamics",
+ "abstract": "We study the Longest Edge Bisection (LEB) process as a dynamical system on the projective shape space of simplices. A long-standing conjecture going back to Adler and Rivara-Levin and motivated by finite-element mesh refinement, often taken as a standing assumption, is that this procedure is non-degenerate and, in fact, in a certain way periodic. We prove: \\begin{itemize} \\item There are 3-dimensional simplices such that the longest edge-bisection algorithm degenerates. \\item There is an open set of 4-dimensional simplices on which the longest edge-bisection algorithm degenerates. \\item If parametrizing the space of $d$-dimensional simplices by independent standard Gaussian vectors, then as $d$ increases, a random simplex degenerates asymptotically almost surely. \\end{itemize} This is realized through exhibiting hyperbolic behaviour of the LEB process. We also exhibit elliptic behaviour that is nonperiodic.",
+ "problems": [
+  {
+   "id": "2609.08846-01",
+   "label": null,
+   "attribution": null,
+   "statement": "**Longest Edge Bisection (LEB).** Let $\\Delta\\subset\\mathbb R^d$ be a nondegenerate $d$-simplex. One LEB step picks a longest edge $[v_i,v_j]$ of $\\Delta$, with midpoint $m$, and replaces $\\Delta$ by its two children $\\Delta'=\\mathrm{conv}(\\{m\\}\\cup V\\setminus\\{v_i\\})$ and $\\Delta''=\\mathrm{conv}(\\{m\\}\\cup V\\setminus\\{v_j\\})$. Here $V$ is the vertex set of $\\Delta$. Iterating this gives a binary refinement tree. If several edges tie for longest, a tie-breaking rule is needed. For Lebesgue-almost every simplex the whole tree is generically tie-free, so the rule should not matter for an a.e. statement. A *branch* is an infinite path $(\\Delta_n)_{n\\ge0}$ in this tree with $\\Delta_0=\\Delta$ and $\\Delta_{n+1}$ a child of $\\Delta_n$.\n\n**Degeneration.** Put $\\vartheta_d(\\Delta)=\\mathrm{vol}_d(\\Delta)/\\mathrm{diam}(\\Delta)^d$. This quantity is invariant under similarities. A branch *degenerates* if $\\vartheta_d(\\Delta_n)\\to 0$ as $n\\to\\infty$.\n\n**Conjecture (Adiprasito–Kalmanovich–Solomon).** There is $d_0$ such that for every $d\\ge d_0$, almost every $d$-simplex has at least one degenerating LEB branch. \"Almost every\" means with respect to Lebesgue measure on the vertex configurations $(v_0,\\dots,v_d)\\in(\\mathbb R^d)^{d+1}$, or equivalently on the shape space of simplices up to similarity. So the set of simplices with no degenerating branch would have measure zero.\n\n**Context.** The paper proves the following. If the vertices are $d+1$ i.i.d. standard Gaussian vectors in $\\mathbb R^d$, then $\\Pr(\\text{a degenerating branch exists})\\ge 1-e^{-cd}$ for $d\\ge4$. The conjecture strengthens this to probability exactly $1$ for all large $d$. The paper also exhibits open sets of $4$-simplices with a nondegenerate infinite branch, but the conjecture only asks that *some* branch degenerates.\n\n**Ambiguity.** The value of $d_0$ is not specified. The conjecture is only motivated by \"vague intuition\".",
+   "source_tex": "Almost every simplex of dimension $d\\ge d_0$ has a degenerating branch under longest edge bisection.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Dynamical Systems"
+}

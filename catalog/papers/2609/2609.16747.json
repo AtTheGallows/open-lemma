@@ -1,0 +1,27 @@
+{
+ "arxiv": "2609.16747",
+ "version": "v2",
+ "title": "Linear matroid products: a synthetic approach",
+ "authors": [
+  "Mykhaylo Tyomkyn"
+ ],
+ "date": "2026-09-15",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "The recently established duality between tensor, symmetric and exterior products of uniform matroids on the one hand, and abstract (bi-)rigidity matroids on the other hand, connects theorems and open questions from both areas, previously thought unrelated. In particular, a 1981 question of Mason asks if any two uniform matroids admit a freest product. Via duality, its reformulation due to Cruickshank, Jackson, Jordán and Tanigawa asks if the generic birigidity matroid is the freest abstract birigidity matroid for its parameters. A related conjecture of Jackson and Tanigawa asks if the generic $2$-hyperconnectivity matroid is the freest $\\{K_4,K_{3,3}\\}$-matroid. We show that these problems can be addressed effectively, and often solved completely for the class of linearly representable matroids. To this end, we introduce star-basis normal forms that allow to compare representations of abstract (bi-)rigidity matroids over the same field, resulting in a refinement of the weak order relation on the underlying matroids. Utilizing it, we prove that the generic birigidity matroid is the freest linearly representable abstract $(a,b)$-birigidity matroid. This confirms Mason's conjecture for linear matroids. We prove that every representable abstract $2$-rigidity matroid admits a rigidity matrix representation. This is a strengthening of the maximality property of the generic $2$-rigidity matroid. We also prove that every representable abstract $2$-rigidity matroid in which every copy of $K_{3,3}$ is a circuit admits a hyperconnectivity matrix representation. It follows that the generic rigidity and hyperconnectivity families $\\mathcal{R}_2$ and $\\mathcal{H}_2$ are the only linearly representable $2$-rigidity families.",
+ "problems": [
+  {
+   "id": "2609.16747-01",
+   "label": null,
+   "attribution": "Mason's conjecture",
+   "statement": "Let $U_{r,k}$ denote the uniform matroid of rank $r$ on a $k$-element set. Fix integers $m,n\\ge 1$, $0\\le a\\le m$, $0\\le b\\le n$ and let $M_1=U_{m-a,m}$ on $E_1$ ($|E_1|=m$) and $M_2=U_{n-b,n}$ on $E_2$ ($|E_2|=n$). A matroid $M$ on $E_1\\times E_2$ is a *tensor product* of $M_1$ and $M_2$ if\n(P1) for every $e_1\\in E_1$ the restriction $M|_{\\{e_1\\}\\times E_2}$ is naturally isomorphic to $M_2$, and for every $e_2\\in E_2$ the restriction $M|_{E_1\\times\\{e_2\\}}$ is naturally isomorphic to $M_1$; and\n(P2') $r_M(X_1\\times X_2)=r_{M_1}(X_1)\\,r_{M_2}(X_2)$ for all $X_1\\subseteq E_1$, $X_2\\subseteq E_2$.\nThe *generic tensor product* $G$ is the matroid on $E_1\\times E_2$ represented by the vectors $u_{e}\\otimes v_{e'}$, where $(u_e)_{e\\in E_1}\\subset K^{m-a}$ and $(v_{e'})_{e'\\in E_2}\\subset K^{n-b}$ have algebraically independent generic coordinates over $\\mathbb Q$ (i.e. $K$ a purely transcendental extension of $\\mathbb Q$; characteristic $0$). Weak order: $M\\preceq N$ iff every independent set of $M$ is independent in $N$.\nConjecture (Mason's conjecture, uniform/tensor version): for all such parameters, every matroid tensor product $M$ of $M_1$ and $M_2$ (not necessarily representable) satisfies $M\\preceq G$; i.e. $G$ is the unique freest tensor product.\nEquivalent dual form (Cruickshank–Jackson–Jordán–Tanigawa): the generic $(a,b)$-birigidity matroid on $K_{m,n}$ is the freest abstract $(a,b)$-birigidity matroid.\nRemark: the paper proves this for all *linearly representable* tensor products (over any field); the open case concerns non-representable tensor products. The statement is in characteristic 0; generic tensor products in other characteristics are a further subtlety (whether they are all comparable to the char-0 one).",
+   "source_tex": "The generic tensor product of the uniform matroids ${U}_{m-a,m}$\nand ${U}_{n-b,n}$ is their freest matroid tensor product.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Matroids"
+}

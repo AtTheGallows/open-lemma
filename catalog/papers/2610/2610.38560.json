@@ -1,0 +1,30 @@
+{
+ "arxiv": "2610.38560",
+ "version": "v1",
+ "title": "Large tight components and Dirac thresholds for tight Hamilton cycles",
+ "authors": [
+  "Hao Lin",
+  "Guanghui Wang",
+  "Jiande Zhang",
+  "Wenling Zhou"
+ ],
+ "date": "2026-10-28",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "For every odd integer $r\\ge1$, let $q_r=1-2^{-r}\\binom r{(r-1)/2}$. We show that, for every odd $r\\ge3$ and sufficiently large $n$, every $n$-vertex $r$-uniform hypergraph with at least $q_r\\binom nr$ edges contains a tight component with at least $(1/2-o(1))\\binom nr$ edges. This confirms a conjecture posed by Lang and Sanhueza-Matamala in 2024. As an application, for every odd $r\\ge1$ and every integer $k\\ge\\lceil r(3-2q_r)\\rceil$, we prove that the asymptotic minimum $(k-r)$-degree threshold for a tight Hamilton cycle in a $k$-uniform hypergraph is $q_r$, which settles, in this range, another conjecture of Lang and Sanhueza-Matamala in 2022 stating that the lower-bound construction due to Han and Zhao is asymptotically optimal. Our proof combines an isoperimetric inequality for Johnson graphs with a Kruskal-Katona-type theorem, which is of independent interest.",
+ "problems": [
+  {
+   "id": "2610.38560-01",
+   "label": "conj:HC",
+   "attribution": null,
+   "statement": "A $k$-graph is a $k$-uniform hypergraph $H=(V,E)$ with $E\\subseteq\\binom{V}{k}$. For $1\\le d<k$, the minimum $d$-degree $\\delta_d(H)$ is the minimum, over all $d$-subsets $S\\subseteq V$, of the number of edges containing $S$. A tight Hamilton cycle in an $n$-vertex $k$-graph is a cyclic ordering $v_1,\\dots,v_n$ of all vertices such that every $k$ cyclically consecutive vertices $\\{v_i,\\dots,v_{i+k-1}\\}$ (indices mod $n$) form an edge. The Dirac threshold $\\delta_d^{\\mathrm{HC}}(k)$ is the infimum of all $\\delta\\in[0,1]$ such that for every $\\varepsilon>0$ there is $n_0$ such that every $n$-vertex $k$-graph $H$ with $n\\ge n_0$ and $\\delta_d(H)\\ge(\\delta+\\varepsilon)\\binom{n-d}{k-d}$ contains a tight Hamilton cycle.\n\nConjecture (Lang–Sanhueza-Matamala 2022, Conj. 11.2; also Conj. 2.3 of their bandwidth paper). For all integers $r\\ge1$ and $k\\ge r+1$,\n\\[\n\\delta_{k-r}^{\\mathrm{HC}}(k)=1-\\binom{r}{\\lfloor r/2\\rfloor}\\frac{\\lceil r/2\\rceil^{\\lceil r/2\\rceil}(\\lfloor r/2\\rfloor+1)^{\\lfloor r/2\\rfloor}}{(r+1)^r}.\n\\]\nThe right-hand side is the asymptotic lower bound coming from the Han–Zhao constructions. For odd $r$ it equals $q_r=1-2^{-r}\\binom{r}{(r-1)/2}$. Known cases: $r=1$ (value $1/2$, Rödl–Ruciński–Szemerédi), $r=2$ (value $5/9$), and $r=3$ (value $5/8$). The source paper proves the conjecture for every odd $r$ and every $k\\ge\\lceil r(3-2q_r)\\rceil$. The remaining open cases are odd $r$ with smaller $k$ and all even $r\\ge4$.",
+   "source_tex": "\\label{conj:HC}\nFor all integers $r\\ge1$ and $k\\ge r+1$,\n\\[\n\\delta_{k-r}^{\\HC}(k)\n=\n1-\\binom r{\\lfloor r/2\\rfloor}\n\\frac{\n\\lceil r/2\\rceil^{\\lceil r/2\\rceil}\n(\\lfloor r/2\\rfloor+1)^{\\lfloor r/2\\rfloor}\n}{\n(r+1)^r\n}.\n\\]",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Hypergraphs & Set Systems"
+}

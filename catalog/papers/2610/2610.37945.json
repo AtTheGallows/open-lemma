@@ -1,0 +1,63 @@
+{
+ "arxiv": "2610.37945",
+ "version": "v1",
+ "title": "Van der Waerden's Problem for Cubic Surfaces",
+ "authors": [
+  "Evan O'Dorney"
+ ],
+ "date": "2026-10-27",
+ "category": "math.NT",
+ "area": "Number Theory",
+ "abstract": "For a smooth cubic surface $S/\\mathbb{Q}$, the absolute Galois group acts on the $27$ lines of $S_{\\overline{\\mathbb{Q}}}$, giving a subgroup \\[ G_S\\subseteq W(E_6). \\] We study the distribution of $G_S$ when the twenty coefficients of a defining cubic form are chosen independently from a large interval $[-H,H]$. We prove that, for every $\\varepsilon>0$, the number of smooth integral cubic forms of height at most $H$ for which \\[ G_S\\neq W(E_6) \\] is \\[ O_\\varepsilon\\!\\left(H^{19+1/21+\\varepsilon}\\right). \\] The principal obstruction is the unique subgroup $W(E_6)^+$ of index $2$. By a theorem of Saito, membership in this subgroup is equivalent to the signed discriminant of the cubic surface being a square. A recent square-value estimate of Bonolis, Pierce, and Woo then gives the exponent $19+1/21$. For each of the other five conjugacy classes of maximal subgroups of $W(E_6)$, recent results on rational points in projective thin sets give the sharper bound $O(H^{19})$. We also prove the lower bound \\[ N_{\\mathrm{exc}}(H)\\gg H^{16} \\] by counting cubic surfaces containing a fixed rational line, and exhibit an $H^{14}$-sized exceptional family with no rational line, arising from rational Eckardt points. These examples lead us to conjecture that \\[ N_{\\mathrm{exc}}(H)=H^{16+o(1)}. \\] Finally, we investigate whether Bhargava's proof of van der Waerden's conjecture for $S_n$ can be adapted to the index-$2$ $E_6$-problem. A double-discriminant argument gives the desired $H^{19+\\varepsilon}$ bound whenever the product of the strongly square-dividing primes is sufficiently large. The remaining difficulty comes from weak square divisibility.",
+ "problems": [
+  {
+   "id": "2610.37945-01",
+   "label": "conj:sharp",
+   "attribution": null,
+   "statement": "Let $V\\cong\\mathbb Z^{20}$ be the lattice of integral ternary... rather, quaternary cubic forms $F(x_0,x_1,x_2,x_3)\\in\\mathbb Z[x_0,\\dots,x_3]$ (homogeneous of degree 3), with $\\|F\\|_\\infty$ the maximum absolute value of the 20 coefficients. For $F$ with $S_F=\\{F=0\\}\\subset\\mathbb P^3_{\\mathbb Q}$ smooth, $\\mathrm{Gal}(\\overline{\\mathbb Q}/\\mathbb Q)$ acts on the 27 lines of $S_{F,\\overline{\\mathbb Q}}$, and its image $G_F$ is a subgroup of $W(E_6)$, well defined up to conjugacy. Define\n$$N_{\\mathrm{exc}}(H)=\\#\\{F\\in V:\\ \\|F\\|_\\infty\\le H,\\ S_F\\text{ smooth},\\ G_F\\neq W(E_6)\\}.$$\nConjecture: $N_{\\mathrm{exc}}(H)=H^{16+o(1)}$ as $H\\to\\infty$, i.e. for every $\\varepsilon>0$, $H^{16-\\varepsilon}\\ll N_{\\mathrm{exc}}(H)\\ll_\\varepsilon H^{16+\\varepsilon}$. (The lower bound $N_{\\mathrm{exc}}(H)\\gg H^{16}$ is proved in the paper using surfaces that contain a fixed rational line. The paper proves the upper bound $O_\\varepsilon(H^{19+1/21+\\varepsilon})$. So the open content is the upper bound $N_{\\mathrm{exc}}(H)\\ll_\\varepsilon H^{16+\\varepsilon}$.)",
+   "source_tex": "\\label{conj:sharp}\nOne has\n\\[\nN_{\\mathrm{exc}}(H)=H^{16+o(1)}.\n\\]",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2610.37945-02",
+   "label": null,
+   "attribution": "van der Waerden bound",
+   "statement": "Let $F(x_0,x_1,x_2,x_3)\\in\\mathbb{Z}[x_0,\\dots,x_3]$ be a ternary... more precisely a quaternary cubic form, with its 20 coefficients (w.r.t. the monomial basis) integers in $[-H,H]$; its height is the maximum absolute value of its coefficients. Suppose the surface $S_F=\\{F=0\\}\\subset\\mathbb{P}^3_{\\mathbb{Q}}$ is smooth. The absolute Galois group $\\mathrm{Gal}(\\overline{\\mathbb{Q}}/\\mathbb{Q})$ acts on the 27 lines of $S_{F,\\overline{\\mathbb{Q}}}$ through a subgroup $G_S\\subseteq W(E_6)$ (well defined up to conjugacy). Let\n$$N_{\\mathrm{exc}}(H)=\\#\\{F \\text{ integral cubic form of height}\\le H,\\ S_F \\text{ smooth},\\ G_{S_F}\\neq W(E_6)\\}.$$\nConjecture (van der Waerden-type bound): $N_{\\mathrm{exc}}(H)\\ll H^{19}$ as $H\\to\\infty$, with an absolute implied constant.\n\nContext: the paper proves $N_{\\mathrm{exc}}(H)\\ll_\\varepsilon H^{19+1/21+\\varepsilon}$ and $N_{\\mathrm{exc}}(H)\\gg H^{16}$. The contribution of the five classes of maximal subgroups other than the index-2 subgroup $W(E_6)^+$ is already $O(H^{19})$, so the conjecture is equivalent to $N_+(H)\\ll H^{19}$, where $N_+(H)$ counts smooth forms with $G_S\\subseteq W(E_6)^+$, i.e. (by Saito's theorem) those whose signed discriminant $\\pm\\Delta(F)$ (a polynomial of degree 32 in the coefficients) is a perfect square. (Small ambiguity: whether forms are counted up to sign/scaling or as raw coefficient vectors; this does not affect the exponent.)",
+   "source_tex": "\\[\nN_{\\mathrm{exc}}(H)\\ll H^{19}.\n\\]",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2610.37945-03",
+   "label": null,
+   "attribution": "sharp exponent",
+   "statement": "Let $F(x_0,x_1,x_2,x_3)\\in\\mathbb Z[x_0,\\dots,x_3]$ be a cubic form, i.e. homogeneous of degree 3. It has 20 integer coefficients. Its height $\\operatorname{Ht}(F)$ is the maximum absolute value of these coefficients. Suppose the surface $S=\\{F=0\\}\\subset\\mathbb P^3_{\\mathbb Q}$ is smooth. Then $S_{\\overline{\\mathbb Q}}$ contains exactly 27 lines. The absolute Galois group $\\operatorname{Gal}(\\overline{\\mathbb Q}/\\mathbb Q)$ acts on these lines, and the image of this action is a subgroup $G_S\\subseteq W(E_6)$, the Weyl group of $E_6$, which has order 51840. Define\n$$N_{\\mathrm{exc}}(H)=\\#\\{F\\text{ integral cubic form}: \\operatorname{Ht}(F)\\le H,\\ S=\\{F=0\\}\\text{ smooth},\\ G_S\\neq W(E_6)\\}.$$\nThis counts forms, not surfaces up to scaling or isomorphism.\n\n**Conjecture.** $N_{\\mathrm{exc}}(H)=H^{16+o(1)}$ as $H\\to\\infty$. Equivalently, for every $\\varepsilon>0$ we have $H^{16-\\varepsilon}\\ll N_{\\mathrm{exc}}(H)\\ll_\\varepsilon H^{16+\\varepsilon}$.\n\nWhat is known from the paper:\n- The lower bound $N_{\\mathrm{exc}}(H)\\gg H^{16}$ is proved, using surfaces that contain a rational line.\n- The best proved upper bound is $O_\\varepsilon(H^{19+1/21+\\varepsilon})$.\n- Every exceptional surface whose group is not contained in the index-2 subgroup $W(E_6)^+$ is counted within $O(H^{19})$.\n\nSo the open content is the upper bound $N_{\\mathrm{exc}}(H)\\ll H^{16+o(1)}$. Its main part concerns the forms whose signed discriminant $\\Delta(F)$ is a perfect square, and it also needs a sharpening of the $O(H^{19})$ bounds for the other maximal subgroups.",
+   "source_tex": "\\[\nN_{\\mathrm{exc}}(H)=H^{16+o(1)}.\n\\]",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2610.37945-04",
+   "label": null,
+   "attribution": "rational lines dominate",
+   "statement": "Let $F\\in\\mathbb Z[x_0,x_1,x_2,x_3]$ be a ternary... (precisely: quaternary) cubic form, i.e. a homogeneous cubic in 4 variables with 20 integer coefficients. Its height $\\mathrm{Ht}(F)$ is the maximum absolute value of its coefficients. If $S=V(F)\\subset\\mathbb P^3_{\\mathbb Q}$ is smooth, the absolute Galois group $\\mathrm{Gal}(\\overline{\\mathbb Q}/\\mathbb Q)$ acts on the 27 lines of $S_{\\overline{\\mathbb Q}}$, preserving their intersection pairing, and its image is a subgroup $G_S\\subseteq W(E_6)$ (Weyl group of $E_6$, order 51840), defined up to conjugation. Define\n$$N_{\\mathrm{exc}}(H)=\\#\\{F \\text{ integral cubic form with } \\mathrm{Ht}(F)\\le H,\\ V(F) \\text{ smooth},\\ G_S\\ne W(E_6)\\}.$$\n(Forms are counted, not surfaces; scalar multiples are counted separately. The paper proves $H^{16}\\ll N_{\\mathrm{exc}}(H)\\ll_\\varepsilon H^{19+1/21+\\varepsilon}$, the lower bound coming from surfaces containing a line defined over $\\mathbb Q$.)\n\nConjecture: there is a constant $c>0$ such that $N_{\\mathrm{exc}}(H)\\sim cH^{16}$ as $H\\to\\infty$, and the main term is accounted for by cubic surfaces containing a rational line, i.e. $\\#\\{F: \\mathrm{Ht}(F)\\le H,\\ V(F)\\text{ smooth},\\ V(F)\\text{ contains a line defined over }\\mathbb Q\\}\\sim cH^{16}$ and all other exceptional forms contribute $o(H^{16})$.\n\nNote on ambiguity: \"accounted for\" is interpreted as the line-containing forms having the same asymptotic $cH^{16}$ and the remainder being $o(H^{16})$; the paper itself calls this conjecture \"deliberately speculative\".",
+   "source_tex": "There exists $c>0$ such that\n\\[\nN_{\\mathrm{exc}}(H)\\sim cH^{16},\n\\]\nand the main term is accounted for by cubic surfaces containing a rational line.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Arithmetic Geometry"
+}

@@ -1,0 +1,77 @@
+{
+ "arxiv": "2611.24019",
+ "version": "v1",
+ "title": "Covering dense $r$-graphs by perfect matchings",
+ "authors": [
+  "Jingchao Lai",
+  "Danyi Li",
+  "Weigen Yan"
+ ],
+ "date": "2026-11-18",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "For a matching-covered graph $G$, let $τ(G)$ denote the minimum number of perfect matchings needed to cover all edges of $G$. An $r$-regular graph $G$ is said to be an $r$-graph if $|\\partial(X)|\\geq r$ for each odd set $X\\subseteq V(G)$, where $\\partial(X)$ denotes the set of edges with precisely one end in $X$. The generalized Berge conjecture, which was proposed by Mazzuoccolo (J. Graph Theory, 73 (2013) 377-385) and equivalent to the generalized Berge-Fulkerson Conjecture posed by Seymour (Proc. London Math. Soc., 38 (1979) 423-460), states that $τ(G)\\leq 2r-1$ for every $r$-graph $G$, while the 1-factorization conjecture, first explicitly formulated by Chetwynd and Hilton (Proc. London Math. Soc., 50 (1985) 193-206), states that $τ(G)=r$ for every $r$-graph $G$ of order $2n$ with $r\\ge n$. These conjectures are still open. In this paper, we obtain the following two main results: 1. Let $G$ be an $r$-graph of order $2n$. If $r\\ge n$, then $τ(G)\\leq 2r-1$, which implies that the generalized Berge conjecture holds for $r\\ge n$, and a linear upper bound of $τ(G)$ in the 1-factorization conjecture is obtained. 2. Let $G$ be an $r$-graph of order $2n$. If $r\\ge 2n/3$, then $τ(G)\\leq 4r$, which implies that a linear upper bound of $τ(G)$ in the generalized Berge conjecture is obtained if $r\\geq 2n/3$. Our main approach combines equitable proper edge-colorings, matching extension techniques, and applications of Edmonds's perfect matching polytope theorem.",
+ "problems": [
+  {
+   "id": "2611.24019-01",
+   "label": "B-conj",
+   "attribution": "Berge Conjecture",
+   "statement": "Berge Conjecture. Let $G$ be a bridgeless 3-regular graph (finite; multigraphs/parallel edges are allowed in the usual formulation, the source does not state this explicitly, and for simple graphs the conjecture is the same up to standard reductions). Then there exist five perfect matchings $M_1,\\dots,M_5$ of $G$ such that every edge of $G$ lies in at least one of them, i.e. $\\bigcup_{i=1}^5 M_i = E(G)$. Equivalently, $\\tau(G)\\le 5$, where $\\tau(G)$ is the minimum number of perfect matchings covering $E(G)$ (every bridgeless cubic graph is matching-covered, so $\\tau$ is defined). It is known (Mazzuoccolo 2011) to be equivalent to the Berge-Fulkerson conjecture: there exist six perfect matchings covering each edge exactly twice.",
+   "source_tex": "\\label{B-conj}\nEvery bridgeless 3-regular graph $G$ has five perfect matchings such that each edge of $G$ is contained in at least one of them. That is, $\\tau(G)\\leq 5$ for every bridgeless 3-regular graph $G$.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2611.24019-02",
+   "label": "BF-conj",
+   "attribution": "Berge-Fulkerson Conjecture",
+   "statement": "Let $G$ be a finite bridgeless 3-regular graph (cubic graph; multigraphs/parallel edges allowed in the usual setting of the source, loops not; the source does not state this explicitly, so the convention is ambiguous. Connectedness is not required, since the statement reduces to components). Berge-Fulkerson Conjecture: there exist six perfect matchings $M_1,\\dots,M_6$ of $G$ such that every edge of $G$ belongs to exactly two of them (precisely two, counted among the six matchings, which need not be distinct). Equivalent (Mazzuoccolo 2011) to the Berge Conjecture: five perfect matchings cover all edges. Note: the conjecture is a classical statement quoted by the paper as background, not proved there.",
+   "source_tex": "\\label{BF-conj}\nEvery bridgeless 3-regular graph $G$ has six perfect matchings such that each edge of $G$ is contained in precisely two of them.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2611.24019-03",
+   "label": "GBF-conj",
+   "attribution": "Generalized Berge-Fulkerson Conjecture",
+   "statement": "Let $r\\ge 1$ be an integer. A graph $G$ (loopless, multiple edges allowed in the Seymour setting; the source does not state this explicitly, so the convention is ambiguous) is an $r$-graph if it is $r$-regular and $|\\partial(X)|\\ge r$ for every odd subset $X\\subseteq V(G)$, where $\\partial(X)$ is the set of edges with exactly one end in $X$. Generalized Berge-Fulkerson Conjecture (Seymour 1979): every $r$-graph $G$ has $2r$ perfect matchings $M_1,\\dots,M_{2r}$ (repetitions allowed, as a multiset) such that every edge of $G$ lies in exactly two of them. For $r=3$ (bridgeless cubic graphs) this is the Berge-Fulkerson conjecture. It is equivalent (Mazzuoccolo) to the Generalized Berge conjecture: every $r$-graph has $2r-1$ perfect matchings covering all edges, i.e. $\\tau(G)\\le 2r-1$.",
+   "source_tex": "\\label{GBF-conj}\nEvery $r$-graph $G$ has $2r$ perfect matchings such that each edge of $G$ is contained in exactly two of them.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2611.24019-04",
+   "label": "GB-conj",
+   "attribution": "Generalized Berge Conjecture",
+   "statement": "Let $G$ be a finite graph (multigraphs allowed in Seymour's setting; the source does not state explicitly whether parallel edges are permitted, so this is an ambiguity) that is $r$-regular. $G$ is an $r$-graph if $|\\partial(X)|\\ge r$ for every odd subset $X\\subseteq V(G)$, where $\\partial(X)$ is the set of edges with exactly one end in $X$ (so $|V(G)|$ is even). Every $r$-graph is matching-covered (each edge lies in some perfect matching, Seymour). Let $\\tau(G)$ be the minimum number of perfect matchings of $G$ whose union is $E(G)$. Conjecture (Generalized Berge, Mazzuoccolo 2013; equivalent to the generalized Berge–Fulkerson conjecture of Seymour): for every $r\\ge 1$ and every $r$-graph $G$, $\\tau(G)\\le 2r-1$. For $r=3$ this is the Berge conjecture: every bridgeless cubic graph has 5 perfect matchings covering all edges.",
+   "source_tex": "\\label{GB-conj}\nEvery $r$-graph $G$ has $2r-1$ perfect matchings such that each edge of $G$ is contained in at least\none of them. That is, $\\tau(G)\\leq 2r-1$ for every $r$-graph $G$.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2611.24019-05",
+   "label": null,
+   "attribution": null,
+   "statement": "Let G be a simple r-regular graph on 2n vertices (finite, undirected, no loops or multiple edges; connectivity not assumed separately). Call G an r-graph if |\\partial(X)| \\ge r for every odd subset X \\subseteq V(G), where \\partial(X) is the set of edges with exactly one end in X. (r-graphs are matching-covered.) Let \\tau(G) be the minimum number of perfect matchings of G whose union covers all edges of G. Conjecture (1-factorization conjecture, Chetwynd–Hilton 1985): if G is an r-graph of order 2n with r \\ge n, then \\tau(G) = r, i.e. G has a 1-factorization (its edge set decomposes into r perfect matchings). Note: for r \\ge n every r-regular graph of order 2n is an r-graph, so this is equivalent to the usual formulation: every r-regular graph on 2n vertices with r \\ge n is 1-factorizable. Known: true for r \\ge (\\sqrt{7}-1)n (Chetwynd–Hilton, Niessen–Volkmann) and for n sufficiently large (Csaba–Kühn–Lo–Osthus–Treglown); open for n \\le r < (\\sqrt{7}-1)n with small n.",
+   "source_tex": "Let $G$ be an $r$-graph of order $2n$. If $r\\geq n$, then $\\tau(G)=r$.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Structural Graph Theory"
+}

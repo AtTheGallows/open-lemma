@@ -1,0 +1,27 @@
+{
+ "arxiv": "2604.09491",
+ "version": "v1",
+ "title": "Graph Energy Maximisation for Integral Circulant Graphs of Order $n = p^2q^3$",
+ "authors": [
+  "Diego Roldan"
+ ],
+ "date": "2026-04-10",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "The energy of a graph is the sum of the absolute values of its adjacency eigenvalues. For integral circulant graphs $\\ICG(n,\\mathcal{D})$ of order $n=p^2q^3$, where $p$ and $q$ are distinct odd primes, we prove that the adjacency eigenvalues of $\\ICG(p^2q^3,\\Dstar)$, for the divisor set $\\Dstar=\\{1,p^2,pq,q^2,p^2q^2,pq^3\\}$, admit an exact Kronecker factorisation in the prime exponents: they separate completely into a factor depending only on $p$ and a factor depending only on~$q$. This factorisation holds unconditionally for all pairs of distinct odd primes and constitutes the structural core of the paper. From it we derive, unconditionally, the first closed-form polynomial formula for the energy of a two-prime-order integral circulant graph evaluated at $\\Dstar$. Exhaustive computation over prime pairs $(p,q)$ confirms that $\\Dstar$ is the unique energy maximiser in every tested case; we conjecture that this universality holds for all pairs of distinct odd primes.",
+ "problems": [
+  {
+   "id": "2604.09491-01",
+   "label": "conj:universal",
+   "attribution": "Universality",
+   "statement": "Let $n\\ge 2$ and let $\\mathcal{D}$ be a nonempty set of divisors of $n$ with $n\\notin\\mathcal{D}$. The integral circulant graph $\\mathrm{ICG}(n,\\mathcal{D})$ is the simple undirected graph with vertex set $\\mathbb{Z}_n$ in which $x\\neq y$ are adjacent iff $\\gcd(x-y,n)\\in\\mathcal{D}$. Its adjacency eigenvalues are $\\lambda_j=\\sum_{d\\in\\mathcal{D}} c(j,n/d)$ for $j=0,\\dots,n-1$, where $c(j,m)=\\sum_{1\\le a\\le m,\\ \\gcd(a,m)=1}e^{2\\pi i a j/m}=\\mu\\!\\big(m/\\gcd(j,m)\\big)\\,\\varphi(m)/\\varphi\\!\\big(m/\\gcd(j,m)\\big)$ is the Ramanujan sum (so $\\lambda_j$ depends only on $\\gcd(j,n)$, and each value $\\gcd(j,n)=g$ occurs for $\\varphi(n/g)$ indices $j$). The energy is $E(n,\\mathcal{D})=\\sum_{j=0}^{n-1}|\\lambda_j|$.\n\nConjecture. For every pair of distinct odd primes $p,q$ (ordered: $p$ is the prime with exponent 2, $q$ the prime with exponent 3; both $p<q$ and $p>q$ are allowed), with $n=p^2q^3$ and $\\mathcal{D}^*=\\{1,p^2,pq,q^2,p^2q^2,pq^3\\}$, we have $E(n,\\mathcal{D}^*)>E(n,\\mathcal{D})$ for every nonempty $\\mathcal{D}\\subseteq\\mathrm{div}(n)\\setminus\\{n\\}$ with $\\mathcal{D}\\neq\\mathcal{D}^*$ (there are $2^{11}-1=2047$ such sets). By the paper (Theorem, claimed unconditional), $E(n,\\mathcal{D}^*)=(5p^2-8p+4)(q-1)(3q^2-2q+1)+(p-1)(2p-1)(q^3-2q^2+2q-2)+(p^2-2p+2)(q-1)(q^2+1)+(p-1)q^3$. The paper reports verification for all 437 pairs with $p^2q^3\\le 10^8$.",
+   "source_tex": "\\label{conj:universal}\nFor every pair of distinct odd primes $(p,q)$, the set\n$\\Dstar=\\{1,p^2,pq,q^2,p^2q^2,pq^3\\}$ is the unique maximiser of\n$E(p^2q^3,\\mathcal{D})$ over all nonempty $\\mathcal{D}\\subseteq\n\\mathrm{div}(p^2q^3)\\setminus\\{p^2q^3\\}$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Spectral Graph Theory"
+}

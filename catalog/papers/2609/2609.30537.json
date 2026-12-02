@@ -1,0 +1,51 @@
+{
+ "arxiv": "2609.30537",
+ "version": "v1",
+ "title": "On the Langlands--Kottwitz--Scholze method",
+ "authors": [
+  "Alex Youcis"
+ ],
+ "date": "2026-09-24",
+ "category": "math.NT",
+ "area": "Number Theory",
+ "abstract": "Using recent advances in the integral canonical models of Shimura varieties using syntomic methods, we give an extension of the Langlands--Kottwitz--Scholze method from Scholze's paper on the Langlands--Kottwitz method for deformation spaces of $p$-divisible groups. Namely, we define analogues $φ^{\\mathcal{G},μ}_{τ,h}$ of the local test functions from op. cit. in full generality, show they satisfy reasonable harmonic-analytic properties, and give rise to trace formulae for the Galois-Hecke action on the cohomology of Shimura varieties of bad reduction. Additionally, we use these new local test functions and the work of Fargues--Scholze to state a more robust and unconditional version of the Scholze--Shin conjecture. Along the way we study the $(\\mathcal{G},μ)$-apertures of Drinfeld and Gardner--Madapusi, in particular showing that such $(\\mathcal{G},μ)$-apertures carry no more information than a Tannakian version of Fontaine--Laffaille theory, at least over nice bases, and give a very explicit description of the universal deformations of $(\\mathcal{G},μ)$-apertures.",
+ "problems": [
+  {
+   "id": "2609.30537-01",
+   "label": null,
+   "attribution": null,
+   "statement": "Setup (following the paper): $p$ is a prime and $\\mathcal{G}$ is a (parahoric-type) integral model over $\\mathbb{Z}_p$ of a connected reductive group $G=\\mathcal{G}_{\\mathbb{Q}_p}$. $\\mu$ is a (conjugacy class of) minuscule cocharacter(s) of $G$, defined over a finite extension $K$ of $\\mathbb{Q}_p$ with residue field $k$, $|k|=q$. $\\tau\\in W_{\\mathbb{Q}_p}$ is a Weil group element projecting to $\\Frob^j$ for some integer $j\\ge1$, and $h$ is an element of the Hecke algebra of $G(\\mathbb{Q}_p)$ (compactly supported, bi-$\\mathcal{G}(\\mathbb{Z}_p)$-invariant or at least smooth). The paper constructs local test functions $\\phi^{\\mathcal{G},\\mu}_{\\tau,h}$ (generalizing Scholze's test functions on deformation spaces of $p$-divisible groups) on $G(\\mathbb{Q}_{p^{j}})$ via $(\\mathcal{G},\\mu)$-apertures and the integral canonical models of Shimura varieties. Let $f^{\\mathcal{G},\\mu}_{\\tau,h}$ be a twisted (base-change) transfer of $\\phi^{\\mathcal{G},\\mu}_{\\tau,h}$ to $G(\\mathbb{Q}_p)$.\n\nLet $\\Psi^{\\mathrm{FS}}_G:\\mathcal{Z}^{\\mathrm{spec}}(G)\\to\\mathcal{Z}(G)$ be the Fargues–Scholze map from the spectral (stable) Bernstein center to the Bernstein center. Let $z^{\\mathrm{spec}}_{\\mu,\\tau}\\in\\mathcal{Z}^{\\mathrm{spec}}(G)$ be the function on semisimple $L$-parameters $\\varphi:W_{\\mathbb{Q}_p}\\to{}^LG$ given by $z^{\\mathrm{spec}}_{\\mu,\\tau}(\\varphi)=\\mathrm{tr}(\\varphi(\\tau)\\mid r_\\mu)\\,q^{j\\langle\\rho_G,\\mu\\rangle}$, where $r_\\mu:\\widehat G\\rtimes W_K\\to\\GL(V_\\mu)$ is the Kottwitz representation of highest weight $\\mu$ and $\\rho_G$ is the half-sum of positive roots. Put $z_{\\mu,\\tau}=\\Psi^{\\mathrm{FS}}_G(z^{\\mathrm{spec}}_{\\mu,\\tau})$.\n\nConjecture (Scholze–Shin, version of Youcis): $z_{\\mu,\\tau}\\ast h =_{\\mathrm{st}} f^{\\mathcal{G},\\mu}_{\\tau,h}$, i.e. the difference of the two functions on $G(\\mathbb{Q}_p)$ has vanishing stable orbital integrals at all (strongly regular semisimple) elements.\n\n(The exact hypotheses on $\\mathcal G$, $\\mu$, $\\tau$, $h$ and the precise construction of $\\phi^{\\mathcal G,\\mu}_{\\tau,h}$ depend on the body of the paper and are not reproducible from the excerpt.)",
+   "source_tex": "One has $z_{\\mu,\\tau}\\ast h=_\\mr{st} f_{\\tau,h}^{\\mc{G},\\mu}$, where $f_{\\tau,h}^{\\mc{G},\\mu}$ is a twisted transfer of $\\phi_{\\tau,h}^{\\mc{G},\\mu}$ to a function on $G(\\Q_p)$.",
+   "self_contained": false,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2609.30537-02",
+   "label": "conj:LR-tau",
+   "attribution": null,
+   "statement": "Setting (following Kisin–Shin–Zhu, \"Cohomology of non-generic character stacks\"/\"The stable trace formula for Shimura varieties of abelian type\", \\S2): let $(\\mathbf{G},\\mathbf{X})$ be a Shimura datum, $p$ a prime, $\\mathcal{G}$ a (stabilizer/quasi-)parahoric $\\mathbb{Z}_p$-model of $\\mathbf{G}_{\\mathbb{Q}_p}$, $v\\mid p$ a place of the reflex field $E$ with residue field $k=\\mathbb{F}_q$, and $\\mathscr{S}_{\\mathsf{K}_0}=\\varprojlim_{\\mathsf{K}^p}\\mathscr{S}_{\\mathcal{G}(\\mathbb{Z}_p)\\mathsf{K}^p}$ the limit over the prime-to-$p$ Hecke tower of the integral canonical models (as constructed in the paper via syntomic methods). Let $\\mathcal{AM}$ be the set of admissible morphisms $\\varphi\\colon\\mathfrak{Q}\\to\\mathfrak{G}_{\\mathbf{G}}$ from the quasi-motivic Galois gerb, $I_\\varphi$ the associated $\\mathbb{Q}$-group, $X(\\varphi)=X^p(\\varphi)\\times X_p(\\varphi)$ the associated set with $q$-Frobenius and $\\mathbf{G}(\\mathbb{A}_f^p)$-actions (with $X_p(\\varphi)$ built from the $\\mu$-admissible locus of the affine Deligne–Lusztig-type set for $\\mathcal{G}$). Let $\\mathcal{H}_{\\mathrm{LR}}$ be the KSZ sheaf on $\\mathcal{AM}$ (stalk at $\\varphi$ a subgroup of classes in $H^1$-type data of $I_\\varphi^{\\mathrm{ad}}(\\mathbb{A}_f)$), $\\Gamma(\\mathcal{H}_{\\mathrm{LR}})_0$ the global sections descending to $\\mathcal{AM}/\\!\\approx$, and call a section tori-rational if for every $\\varphi$ and maximal $\\mathbb{Q}$-torus $T\\subseteq I_\\varphi$ its image under the KSZ obstruction map (2.6.19.1) vanishes. For $\\tau_{\\mathrm{LR}}\\in\\Gamma(\\mathcal{H}_{\\mathrm{LR}})_1$ choose $\\eta_\\varphi\\in I_\\varphi^{\\mathrm{ad}}(\\mathbb{A}_f)$ representing $\\tau_{\\mathrm{LR}}(\\varphi)$ and set $S_{\\tau_{\\mathrm{LR}}}(\\varphi)=\\varprojlim_{\\mathsf{L}^p} I_\\varphi(\\mathbb{Q})^{\\eta_\\varphi}\\backslash X(\\varphi)/\\mathsf{L}^p$ (where $I_\\varphi(\\mathbb{Q})^{\\eta_\\varphi}$ is the $\\eta_\\varphi$-twisted embedding of $I_\\varphi(\\mathbb{Q})$).\n\nConjecture (LR-$\\tau$, cf. KSZ Conj. 2.7.3): there exist a tori-rational $\\tau_{\\mathrm{LR}}\\in\\Gamma(\\mathcal{H}_{\\mathrm{LR}})_0$ and a bijection $\\mathscr{S}_{\\mathsf{K}_0}(\\overline{k})\\xrightarrow{\\sim}\\coprod_{[\\varphi]}S_{\\tau_{\\mathrm{LR}}}(\\varphi)$, equivariant for the $q$-Frobenius and $\\mathbf{G}(\\mathbb{A}_f^p)$-actions, where $[\\varphi]$ runs over $\\mathbf{G}(\\overline{\\mathbb{Q}})$-conjugacy classes of admissible morphisms. (With $\\tau_{\\mathrm{LR}}$ trivial this is the classical Langlands–Rapoport conjecture.) Note: the precise hypotheses on $(\\mathbf{G},\\mathbf{X},p,\\mathcal{G})$ (e.g. abelian/Hodge type, $p>2$, parahoric level) are inherited from the paper's setup and KSZ and are not fully reproduced in the excerpt.",
+   "source_tex": "{KSZ}}]\\label{conj:LR-tau}\nThere exist a tori-rational element $\\tau_{\\mr{LR}}$ in $\\Gamma(\\mc{H}_{\\mr{LR}})_0$ and a $q$-Frobenius/$\\mb{G}(\\A_f^p)$-equivariant bijection\n\\begin{equation}\\label{eq:LR-tau-bijection}\n\\ms{S}_{\\mathsf{K}_0}(\\ov{k})\n\\isomto\n\\coprod_{[\\varphi]}S_{\\tau_{\\mr{LR}}}(\\varphi),\n\\end{equation}\nwhere $[\\varphi]$ runs through the $\\mb{G}(\\ov{\\Q})$-conjugacy classes of admissible morphisms.",
+   "self_contained": false,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2609.30537-03",
+   "label": "conj:Scholze-Shin",
+   "attribution": "Scholze–Shin",
+   "statement": "Setting (as in Youcis, \"On the Langlands--Kottwitz--Scholze method\"): $K/\\mathbb{Q}_p$ is a $p$-adic field (unramified setting), $G$ is a connected reductive group over $\\mathbb{Q}_p$ with a parahoric (more generally, a suitable smooth) integral model $\\mathcal{G}$, and $\\mu$ is a conjugacy class of minuscule cocharacters, coming from a Shimura datum. For $\\tau\\in W_E$ (the Weil group of the local reflex field) projecting to the $j$-th power of Frobenius, and for $h$ in the Hecke algebra $\\mathcal{H}_\\mathbb{C}(\\mathcal{G}(\\mathbb{Z}_p))$ (compactly supported, $\\mathcal{G}(\\mathbb{Z}_p)$-biinvariant functions), let $\\phi_{\\tau,h}=\\phi^{\\mathcal{G},\\mu}_{\\tau,h}$ be the local test function constructed in the paper (through the cohomology of deformation spaces of $(\\mathcal{G},\\mu)$-apertures/shtukas). Its support lies in $\\mathcal{G}(W_j)\\sigma(\\mu)(p)\\mathcal{G}(W_j)$. Let $\\mathfrak{e}=(H,\\mathcal{H},s,\\eta)$ be an endoscopic datum for $G$, with chosen $z$-extension $G_1\\to H$ and character $\\chi_1$. Let $f^{\\mathfrak{e}}_{\\tau,h}\\in\\mathcal{H}_{\\chi_1}(G_1(\\mathbb{Q}_p))$ be any (twisted) $\\mathfrak{e}$-transfer of $\\phi_{\\tau,h}$, and $h^{\\mathfrak{e}}$ any $\\mathfrak{e}$-transfer of $h$. Let $z^{\\mathfrak{e}}_{\\mu,\\tau}$ be the element of the Bernstein center $\\mathcal{Z}(G_1,\\chi_1)$ obtained as the image under the Fargues–Scholze map $\\Psi^{\\mathrm{FS}}$ of the spectral function $z^{\\mathfrak{e},\\mathrm{spec}}_{\\mu,\\tau}$ on the stack of $L$-parameters (for the principal datum $\\mathfrak{e}_{\\mathrm{triv}}$: $z^{\\mathrm{spec}}_{\\mu,\\tau}([\\lambda])=\\mathrm{tr}(\\lambda(\\tau)\\mid r_\\mu)\\,q^{j\\langle\\rho_G,\\mu\\rangle}$, $r_\\mu$ the representation of ${}^L G$ of highest weight $\\mu$). Conjecture: for every endoscopic datum $\\mathfrak{e}$, $z^{\\mathfrak{e}}_{\\mu,\\tau}* h^{\\mathfrak{e}} =_{\\mathrm{st}} f^{\\mathfrak{e}}_{\\tau,h}$, where $=_{\\mathrm{st}}$ means equal stable orbital integrals at all (strongly regular semisimple) elements. The statement is well-defined independently of the choices of transfers. Note: the precise definitions of $\\phi_{\\tau,h}$, of $z^{\\mathfrak{e}}_{\\mu,\\tau}$ for nonprincipal $\\mathfrak{e}$, and of the normalizations live in the paper and are not fully reproduced here.",
+   "source_tex": "\\label{conj:Scholze-Shin}\nFor any endoscopic datum $\\mf{e}$, one has $z_{\\mu,\\tau}^\\mf{e}\\ast h^\\mf{e}=_\\mr{st} f_{\\tau,h}^\\mf{e}$.",
+   "self_contained": false,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Modular & Automorphic Forms"
+}

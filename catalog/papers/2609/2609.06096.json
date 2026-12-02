@@ -1,0 +1,27 @@
+{
+ "arxiv": "2609.06096",
+ "version": "v2",
+ "title": "On the real-rootedness of Ehrhart $h^*$-polynomials of $(132,213)$-avoiding permutahedra",
+ "authors": [
+  "Pedro M. M. de Castro"
+ ],
+ "date": "2026-09-05",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "Let $P_d$ be the convex hull of the permutations of $\\{1,\\ldots,d\\}$ that avoid the patterns $132$ and $213$, and let $H_d(t)$ be its Ehrhart $h^*$-polynomial. We prove that all zeros of $H_d(t)$ are real and negative for $3\\le d\\le1000$ and for every $d\\ge2^{62}$; for $d\\le2$ the polynomial is constant. Expanding $H_d(t)$ in refined Eulerian polynomials does not suffice, since a coordinate is already negative at $d=7$. Let $A_{d,i}(t)$ enumerate all permutations of $\\{1,\\ldots,d\\}$ with first entry $i$ by number of descents. For $c\\ge0$, we prove that every nonnegative linear combination of $A_{d,1},\\ldots,A_{d,d}$ and the adjacent differences $A_{d,r+1}-cA_{d,r}$, $2\\le r\\le d-2$, is real-rooted for all $d\\ge4$ simultaneously if and only if $c\\le2-\\sqrt3$. This reduces real-rootedness to the positivity of explicit weighted tails of the coordinates. An exact certificate checks these inequalities for $d\\le1000$, and coefficient estimates based on Darroch's theorem on the mode of a sum of Bernoulli variables prove them for $d\\ge2^{62}$; the range $1001\\le d<2^{62}$ remains open. Along the way we identify $P_d$, up to lattice equivalence, with twice a chain-poset permutahedron and with the Newton polytope of a discriminant, which transfers the known cube structure and volume of these models to $P_d$. We also show that the coefficient of $t^{d-1}$ in $H_d(t)$ counts strong tournament score sequences for $d\\ge3$, confirming a conjecture of Rehberg in this range.",
+ "problems": [
+  {
+   "id": "2609.06096-01",
+   "label": "conj:uniform",
+   "attribution": null,
+   "statement": "For $d\\ge1$ let $\\mathrm{Av}_d(132,213)$ be the set of permutations $\\sigma=\\sigma_1\\cdots\\sigma_d$ of $\\{1,\\dots,d\\}$ containing no occurrence of the pattern $132$ and none of the pattern $213$ (there are $2^{d-1}$ of them). View each $\\sigma$ as the point $(\\sigma_1,\\dots,\\sigma_d)\\in\\mathbb Z^d$ and let $P_d=\\operatorname{conv}\\{\\sigma:\\sigma\\in\\mathrm{Av}_d(132,213)\\}$. This is a lattice polytope of dimension $d-1$ (it lies in the hyperplane $\\sum x_i=d(d+1)/2$; for $d\\ge 3$ the paper treats it as full-dimensional in that hyperplane with respect to the induced lattice). Let $L_{P_d}(n)=\\#(nP_d\\cap\\mathbb Z^d)$ be its Ehrhart polynomial, and define the Ehrhart $h^*$-polynomial $H_d(t)$ by\n$$\\sum_{n\\ge0}L_{P_d}(n)\\,t^n=\\frac{H_d(t)}{(1-t)^{d}}.$$\nConjecture: for every $d\\ge3$, all zeros of $H_d(t)$ are real and negative.\n\nStatus per the source: proved for $3\\le d\\le1000$ (exact certificate) and for all $d\\ge2^{62}$ (analytic estimates); the range $1001\\le d<2^{62}$ is open. (For $d\\le2$, $H_d$ is constant.) The paper identifies $P_d$, up to lattice equivalence, with twice a chain-poset permutahedron $2R_d$, whose lattice points correspond to tournament score sequences; the leading coefficient $[t^{d-1}]H_d$ counts strong tournament score sequences.",
+   "source_tex": "\\label{conj:uniform}\nFor every $d\\ge3$, all zeros of $H_d(t)$ are real and negative.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Coxeter & Lie Combinatorics"
+}

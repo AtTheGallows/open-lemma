@@ -1,0 +1,40 @@
+{
+ "arxiv": "2604.00245",
+ "version": "v1",
+ "title": "Deficit and $(q,t)$-symmetry in triangular partitions",
+ "authors": [
+  "Viviane Pons",
+  "Loïc Le Mogne"
+ ],
+ "date": "2026-03-31",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "We study the $(q,t)$-enumeration of triangular Dyck paths considered by Bergeron and Mazin. To do so, we introduce the notion of triangular and sim-sym tableaux and the deficit statistic which is a new interpretation of the dinv. We use it to obtain new results and proofs on triangular $2$-partitions and an interesting conjecture for a certain lattice interval $(q,t,r)$-enumeration.",
+ "problems": [
+  {
+   "id": "2604.00245-01",
+   "label": "conj:schur",
+   "attribution": "Conjecture 1 of",
+   "statement": "A partition $\\lambda$ (Young diagram in English/French convention, cells $(i,j)$) is \\emph{triangular} if there is a line cutting the positive quadrant such that the cells of $\\lambda$ are exactly the lattice cells lying below the line. Equivalently, there is an open set of slope vectors $(v,1-v)$, $0<v<1$, and intercepts that cut off exactly $\\lambda$. Bergeron–Mazin (arXiv 2022, \"Combinatorics of triangular partitions\") associate to $\\lambda$ a \\emph{mean slope} $v_\\lambda\\in(0,1)$. This is a specific canonical slope in the interval of admissible slopes of $\\lambda$; e.g. $45/112$ for the example in the paper. The precise definition is not reproduced in this excerpt and must be taken from Berg1, eq. (vl).\n\nFor a partition $\\mu\\subseteq\\lambda$ and a cell $c\\in\\mu$ with arm $a(c)$ and leg $\\ell(c)$, set $v^-(c,\\mu)=\\frac{\\ell(c)}{a(c)+\\ell(c)+1}$ and $v^+(c,\\mu)=\\frac{\\ell(c)+1}{a(c)+\\ell(c)+1}$. This matches the example $a=3,\\ell=2\\Rightarrow 1/3,1/2$. The cell $c$ is \\emph{similar} if $v_\\lambda\\in[v^-(c,\\mu),v^+(c,\\mu)]$; whether the endpoints are open or closed should be checked in Berg1. Set $\\mathrm{sim}_\\lambda(\\mu)=\\#\\{\\text{similar cells of }\\mu\\}$ and $\\mathrm{area}_\\lambda(\\mu)=|\\lambda|-|\\mu|$. Define\n$$A_\\lambda(q,t)=\\sum_{\\mu\\subseteq\\lambda} q^{\\mathrm{area}_\\lambda(\\mu)}t^{\\mathrm{sim}_\\lambda(\\mu)},$$\nwhere the sum runs over all partitions $\\mu$ contained in $\\lambda$. For example, $A_{3,2}=s_5(q,t)+s_{3,1}(q,t)$. These polynomials are known to be symmetric in $q,t$ (Blasiak–Haiman–Morse–Pun–Seelinger).\n\n\\textbf{Conjecture.} For every triangular partition $\\lambda$, $A_\\lambda(q,t)$ is a nonnegative integer combination of two-variable Schur polynomials $s_{(a,b)}(q,t)=(qt)^b\\sum_{i=0}^{a-b}q^i t^{a-b-i}$. Equivalently, for each total degree $d$ the coefficient sequence of $q^k t^{d-k}$ is symmetric and unimodal.\n\nFor $\\lambda$ a staircase this is the classical $(q,t)$-Catalan $C_n(q,t)$ with dinv, where Schur positivity follows from Haiman's $GL_2$-module theory. The paper reports computer verification for triangular partitions up to size 10.",
+   "source_tex": "\\label{conj:schur}\nThe polynomials $\\Alqt$ are Schur-positive.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2604.00245-02",
+   "label": "conj:lattice",
+   "attribution": null,
+   "statement": "Setting (Pons–Le Mogne, following Bergeron–Mazin). A partition $\\lambda$ is *triangular* if its cells are exactly the lattice cells lying under some line (a cut of $\\mathbb{N}^2$ by a line). Subpartitions $\\mu\\subseteq\\lambda$ play the role of triangular Dyck paths. The set of these subpartitions carries the *$\\nu$-Tamari lattice* of $\\lambda$ (with $\\nu$ the path bounding $\\lambda$). Its covering relations are the *rotations* defined in the paper: rotating $\\mu$ at a line $i$ removes the last cell of line $i$, and also cells of earlier lines according to the comparison of $\\lambda_{i-1}-\\mu_{i-1}$ with $\\lambda_i-\\mu_i$. A standard filling $\\theta$ of $\\lambda$ (the paper's \"triangular tableau\" notion) defines a statistic $\\operatorname{sim}_\\theta$, a reinterpretation of dinv via the paper's *deficit*. $\\theta$ is called *sim-sym* if $\\sum_{\\mu\\subseteq\\lambda} q^{\\operatorname{area}_\\lambda(\\mu)}t^{\\operatorname{sim}_\\theta(\\mu)}$ is symmetric in $q,t$. The *top-down tableau* of $\\lambda$ is one particular such filling, built by the paper's top-down construction. Its label order gives a maximal chain of the $\\nu$-Tamari lattice. For an interval $\\tau\\preceq\\mu$, $\\operatorname{dist}(\\tau,\\mu)$ is a distance in the lattice (presumably the number of cells or the rank difference), and $\\operatorname{sim}_\\theta(\\tau,\\mu)$ is a relative sim statistic. The paper defines all of these precisely, but the excerpt does not reproduce the definitions.\n\nConjecture. Let $\\lambda$ be triangular and let its top-down tableau $\\theta$ be sim-sym. Then there is a Schur-positive symmetric function $A_\\lambda$ in three variables $(q,t,r)$ such that\n$$A_\\lambda(q,t,1)=\\sum_{\\tau\\preceq\\mu} q^{\\operatorname{dist}(\\tau,\\mu)}\\,t^{\\operatorname{sim}_\\theta(\\tau,\\mu)},$$\nwhere the sum runs over all intervals of the $\\nu$-Tamari lattice of $\\lambda$.\n\nAmbiguities:\n- (i) The source literally says \"a Schur-positive symmetric function $\\lambda$\", which is a typo for $A_\\lambda$.\n- (ii) It is unclear whether $A_\\lambda$ must be the specific function of Bergeron (tied to diagonal harmonics, Table al-table) or any Schur-positive function. The weak reading is a mere existence statement: $P$ symmetric and equal to $f(q,t,1)$ for some Schur-positive $f$ in $\\le 3$ variables.\n- (iii) It is not said whether $A_\\lambda$ must be homogeneous.",
+   "source_tex": "\\label{conj:lattice}\nIf $\\lambda$ is a triangular partition such that its top-down tableau $\\theta$ is a sim-sym tableau, there exists a Schur-positive symmetric function $\\lambda$ such that\n\\begin{equation}\nA_\\lambda(q,t,1) = \\sum_{\\tau \\preceq \\mu} q^{\\dist(\\tau, \\mu)} t^{\\ssim_\\theta(\\tau, \\mu)}\n\\end{equation}\nwhere the sum runs over intervals in the $\\nu$-Tamari lattice of $\\lambda$.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Partitions & q-Series"
+}

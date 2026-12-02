@@ -1,0 +1,31 @@
+{
+ "arxiv": "2609.12325",
+ "version": "v2",
+ "title": "Almost Empty Monochromatic Triangles With Many Colors",
+ "authors": [
+  "Bhaswar B. Bhattacharya",
+  "Sandip Das",
+  "Sk Samim Islam",
+  "Aashirwad Mohapatra",
+  "Saumya Sen"
+ ],
+ "date": "2026-09-11",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "Given integers $c\\geq 2$ and $s\\geq 0$, let $\\mathsf{M}_3(c,s)$ denote the least integer such that every set of at least $\\mathsf{M}_3(c,s)$ points in the plane, no three on a line, colored with $c$ colors, contains a monochromatic triangle with at most $s$ interior points. Further, let $λ_3(c)$ be the least integer such that $\\mathsf{M}_3(c,λ_3(c))<\\infty$. \\citet{colorempty} proved that, for every $c\\geq 2$, $$\\left\\lfloor\\frac{c-1}{2}\\right\\rfloor \\leq λ_3(c)\\leq c-2.$$ Later, \\citet{cravioto2019almost} improved the upper bound to $c-3$, for $c\\geq 4$. In this paper, we refine their argument to obtain the following asymptotic improvement: $$λ_3(c) \\leq c-\\sqrt{c\\log c}+o (\\sqrt{c\\log c} ),$$ for all sufficiently large $c$. We also show that every $c$-coloring of a sufficiently large Horton set contains a monochromatic triangle with at most $\\lfloor \\frac{c-1}{2} \\rfloor$ interior points. This shows that the aforementioned lower bound on $λ_3(c)$ is sharp within the class of Horton sets. We conclude with a conjecture on the large-color asymptotics of $λ_3(c)$.",
+ "problems": [
+  {
+   "id": "2609.12325-01",
+   "label": "conjecture:interiorpoints",
+   "attribution": null,
+   "statement": "A finite point set $S\\subset\\mathbb{R}^2$ is in general position if no three of its points are collinear. A $c$-coloring of $S$ is any map $\\phi:S\\to[c]=\\{1,\\dots,c\\}$. A triangle is monochromatic if its three vertices are points of $S$ with the same color. Its interior points are the points of $S$ (of any color) that lie in the open interior of the triangle. For integers $c\\ge 2$ and $s\\ge 0$, let $\\mathsf{M}_3(c,s)$ be the least integer $N$ (or $\\infty$ if none exists) such that every $c$-colored set of at least $N$ points in general position in the plane contains a monochromatic triangle with at most $s$ interior points. Let $\\lambda_3(c)$ be the least $s\\ge0$ such that $\\mathsf{M}_3(c,s)<\\infty$. Known results: $\\lfloor (c-1)/2\\rfloor\\le\\lambda_3(c)\\le c-2$ (Devillers et al.); $\\lambda_3(c)\\le c-3$ for $c\\ge4$ (Cravioto-Lagos et al.); and $\\lambda_3(c)\\le c-\\sqrt{c\\log c}+o(\\sqrt{c\\log c})$ (this paper). Also, every $c$-coloring of a sufficiently large Horton set contains a monochromatic triangle with at most $\\lfloor (c-1)/2\\rfloor$ interior points.\n\nConjecture: $\\lim_{c\\to\\infty} \\lambda_3(c)/c = 1/2$. Since the lower bound already gives $\\liminf \\lambda_3(c)/c\\ge 1/2$, this is equivalent to $\\lambda_3(c)\\le (1/2+o(1))\\,c$.",
+   "source_tex": "\\label{conjecture:interiorpoints}\n$\\lim_{c \\rightarrow \\infty} \\frac{\\lambda_3(c)}{c} = \\frac{1}{2}$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Polytopes & Discrete Geometry"
+}

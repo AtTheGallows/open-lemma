@@ -1,0 +1,39 @@
+{
+ "arxiv": "2605.02023",
+ "version": "v1",
+ "title": "A revision of Litvak's conjecture on Gaussian minima and a volumetric zone conjecture",
+ "authors": [
+  "Dmitriy Kunisky"
+ ],
+ "date": "2026-05-03",
+ "category": "math.PR",
+ "area": "Probability & Statistics",
+ "abstract": "Litvak (2018) conjectured that, for any $p > 0$, the quantity $\\mathbb{E}[\\min_{i = 1}^n |g_i|^p]$ where $g \\sim \\mathcal{N}(0, Σ)$ is a centered Gaussian random vector is minimized among $n \\times n$ correlation matrices $Σ$ by the Gram matrix of the regular simplex in $\\mathbb{R}^{n - 1}$. We disprove this conjecture: the matrix with entries $Σ^{\\mathrm{cos}}_{ij}=\\cos(π(i - j) / n)$ already achieves a smaller moment for $p = 2$ and $n = 4$. We propose that $Σ^{\\mathrm{cos}}$ is in fact the correct minimizer of these moments for all $p > 0$ and $n \\geq 1$. Towards proving this, we conjecture a volumetric extension of Fejes Tóth's zone conjecture (1973), whose covering version was proved by Jiang and Polyanskii (2017). Conditional on this conjecture, we show the stronger result that $\\min_{i = 1}^n |g_i|$ for $g \\sim \\mathcal{N}(0, Σ^{\\mathrm{cos}})$ is stochastically dominated by $\\min_{i = 1}^n |h_i|$ for $h \\sim \\mathcal{N}(0, Σ)$ for any $n \\times n$ correlation matrix $Σ$. Our counterexample $Σ^{\\mathrm{cos}}$ was found by the AlphaEvolve AI-assisted optimization system, and we also include a brief discussion of its application to such problems.",
+ "problems": [
+  {
+   "id": "2605.02023-02",
+   "label": "conj:main",
+   "attribution": null,
+   "statement": "For an $n\\times n$ correlation matrix $\\Sigma$ (symmetric positive semidefinite with all diagonal entries equal to $1$), let $g\\sim\\mathcal N(0,\\Sigma)$ be a centered Gaussian vector and define $M(\\Sigma)=\\min_{1\\le i\\le n}|g_i|$. Define the cosine covariance $\\Sigma^{\\cos}\\in\\mathbb R^{n\\times n}$ by $\\Sigma^{\\cos}_{ij}=\\cos(\\pi(i-j)/n)$. It has rank $\\le 2$: equivalently $g_i=\\langle Z,(\\cos(\\pi i/n),\\sin(\\pi i/n))\\rangle$ with $Z\\sim\\mathcal N(0,I_2)$, i.e. the $n$ lines are equally spaced in the plane.\n\nConjecture: for every $n\\ge1$, every $n\\times n$ correlation matrix $\\Sigma$, and every $t\\ge0$,\n$$\\mathbb P[M(\\Sigma^{\\cos})\\ge t]\\le \\mathbb P[M(\\Sigma)\\ge t],$$\nthat is, $M(\\Sigma^{\\cos})$ is stochastically dominated by $M(\\Sigma)$. In particular $\\mathbb E[M(\\Sigma^{\\cos})^p]\\le\\mathbb E[M(\\Sigma)^p]$ for every $p>0$. Equivalently, writing $\\Sigma=(\\langle u_i,u_j\\rangle)$ with unit vectors $u_i\\in\\mathbb S^{d-1}$: among all configurations of $n$ unit vectors in any dimension, the standard Gaussian measure of $\\{x:|\\langle x,u_i\\rangle|\\ge t\\ \\forall i\\}$ is minimized by $n$ equally spaced lines in a plane. (This revises Litvak's 2018 conjecture, which proposed the regular simplex Gram matrix as the minimizer and which the paper disproves for $p=2$, $n=4$.)",
+   "source_tex": "\\label{conj:main}\n    For every $n \\geq 1$, every correlation matrix $\\Sigma$, and every $t\\geq 0$,\n    \\[\n        \\PP[M(\\Sigma^{\\coscov})\\geq t]\n        \\leq\n        \\PP[M(\\Sigma)\\geq t].\n    \\]\n    That is, $M(\\Sigma^{\\coscov})$ is stochastically dominated by $M(\\Sigma)$.\n    In particular,\n    \\[\n        \\EE[M(\\Sigma^{\\coscov})^p]\n        \\leq\n        \\EE[M(\\Sigma)^p]\n    \\]\n    for every $p>0$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2605.02023-03",
+   "label": "conj:volumetric-zone",
+   "attribution": "Volumetric zone conjecture",
+   "statement": "Let $d\\ge 2$, $n\\ge 1$, and $\\alpha\\in[0,\\pi/2]$. Let $\\mathbb{S}^{d-1}\\subset\\mathbb{R}^d$ be the unit sphere and $\\sigma_{d-1}$ the rotation-invariant surface measure on $\\mathbb{S}^{d-1}$, normalized to be a probability measure. For a unit vector $u\\in\\mathbb{S}^{d-1}$, the spherical zone of half-width $\\alpha$ around the great subsphere $u^\\perp$ is\n$$Z(u,\\alpha)=\\{v\\in\\mathbb{S}^{d-1}: |\\langle v,u\\rangle|\\le \\sin\\alpha\\}.$$\nFor $j=1,\\dots,n$, let $v_j=(\\cos((j-1)\\pi/n),\\sin((j-1)\\pi/n),0,\\dots,0)\\in\\mathbb{S}^{d-1}$. So the normals $v_j$ are evenly spaced (by angle $\\pi/n$) in a 2-plane, and all the great subspheres $v_j^\\perp$ contain a common subsphere of codimension two.\n\nConjecture: for all unit vectors $u_1,\\dots,u_n\\in\\mathbb{S}^{d-1}$,\n$$\\sigma_{d-1}\\Big(\\bigcup_{j=1}^n Z(u_j,\\alpha)\\Big)\\le \\sigma_{d-1}\\Big(\\bigcup_{j=1}^n Z(v_j,\\alpha)\\Big).$$\nThat is, among $n$ zones of the same width $2\\alpha$, the evenly spaced \"pencil\" configuration maximizes the measure of the union. (The covering version, which is the Fejes Tóth zone conjecture, is the Jiang–Polyanskii theorem. The paper shows that this conjecture implies that $\\min_i|g_i|$ with $g\\sim N(0,\\Sigma^{\\cos})$, $\\Sigma^{\\cos}_{ij}=\\cos(\\pi(i-j)/n)$, is stochastically dominated by $\\min_i|h_i|$ with $h\\sim N(0,\\Sigma)$, for every $n\\times n$ correlation matrix $\\Sigma$.)",
+   "source_tex": "\\label{conj:volumetric-zone}\nLet $d\\geq 2$, let $u_1,\\dots,u_n\\in \\SS^{d-1}$, and let $\\alpha\\in[0,\\pi/2]$.\nFor a unit vector $u$, define the \\emph{spherical zone}\n\\[\n  Z(u,\\alpha)\n  \\colonequals\n  \\{v \\in \\SS^{d-1}: |\\langle v,u\\rangle| \\leq \\sin(\\alpha)\\}.\n\\]\nFor $j = 1, \\dots, n$, define\n\\[\n  v_j\n  \\colonequals\n  \\left(\\cos\\left(\\frac{(j - 1)\\pi}{n}\\right),\\sin\\left(\\frac{(j - 1)\\pi}{n}\\right),0,\\dots,0\\right)\n  \\in \\SS^{d-1}.\n\\]\nThen\n\\[\n  \\sigma_{d-1}\\left(\\bigcup_{j=1}^n Z(u_j,\\alpha)\\right)\n  \\leq\n  \\sigma_{d-1}\\left(\\bigcup_{j=1}^{n} Z(v_j,\\alpha)\\right),\n\\]\nwhere $\\sigma_{d-1}$ denotes the surface measure on $\\SS^{d-1}$ normalized to be a probability measure.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Probability"
+}

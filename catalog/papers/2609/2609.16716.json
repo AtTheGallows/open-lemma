@@ -1,0 +1,27 @@
+{
+ "arxiv": "2609.16716",
+ "version": "v1",
+ "title": "Distribution of squarefree integers with double congruence conditions",
+ "authors": [
+  "Tang Wuji"
+ ],
+ "date": "2026-09-15",
+ "category": "math.NT",
+ "area": "Number Theory",
+ "abstract": "Given a positive integer $M$ with reduced residue system $Φ_M$, we partition the set of squarefree integers according to some congruence conditions on the number of prime factors in each class $φ\\in Φ_M$, and prove two relevant equidsitribution results in this setting. We discover the bias phenomenon in some special cases, and formulate a conjecture with numerical support.",
+ "problems": [
+  {
+   "id": "2609.16716-01",
+   "label": null,
+   "attribution": null,
+   "statement": "Let $M\\ge 3$ be an integer, $m:=\\varphi(M)$, and let $m_1,\\dots,m_m$ be representatives of the reduced residue classes $(\\mathbb Z/M\\mathbb Z)^\\times$. For a squarefree $N$ with $\\gcd(N,M)=1$, define $n_i(N):=\\#\\{p\\mid N:\\ p \\text{ prime},\\ p\\equiv m_i \\pmod M\\}$. Fix integers $l_1,\\dots,l_m\\ge 1$ and, for $a=(a_1,\\dots,a_m)$ with $0\\le a_i\\le l_i-1$, let\n$$A_a(x):=\\{N\\le x:\\ N \\text{ squarefree},\\ \\gcd(N,M)=1,\\ n_i(N)\\equiv a_i \\pmod{l_i}\\ \\text{for all } i\\}.$$\n(The paper proves $|A_a(x)|\\sim \\frac{6x}{\\pi^2 L\\prod_{p\\mid M}(1+p^{-1})}$ with $L=\\prod l_i$, so all classes are asymptotically equidistributed.)\n\nConjecture: Suppose $\\varphi(M)\\ge 3$ and $l_i\\le 2$ for every $i$ (i.e. each $l_i\\in\\{1,2\\}$). Then for any two distinct admissible vectors $a\\ne a'$, the sign of $|A_a(x)|-|A_{a'}(x)|$ is eventually constant (and nonzero) as $x\\to\\infty$; i.e. there exists $x_0$ such that $|A_a(x)|-|A_{a'}(x)|$ has the same strict sign for all $x\\ge x_0$.\n\nAmbiguities: (i) the source says \"the sign ... always stabilizes\"; we read it as eventually constant and nonzero (strict bias), although \"stabilizes\" could also allow eventually zero. (ii) Whether some $l_i$ may equal 1 is not explicitly excluded (if all $l_i=1$ the statement is vacuous). (iii) The conjecture is claimed for all such $M$ and all choices of $(l_i)$, based only on numerical support in some special cases.",
+   "source_tex": "When $\\phi(M)\\geq 3, l_i\\leq 2$ for all $i$, there exists a strict bias among $\\{A_a(x)\\}$. That is, given distinct $a,\\ a'$, the sign of $|A_a(x)|-|A_{a'}(x)|$ always stablizes as $x\\rightarrow \\infty$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Analytic Number Theory"
+}

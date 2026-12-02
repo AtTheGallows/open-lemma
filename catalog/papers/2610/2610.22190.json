@@ -1,0 +1,28 @@
+{
+ "arxiv": "2610.22190",
+ "version": "v1",
+ "title": "Connectivity Bounds for GHZ Graphs",
+ "authors": [
+  "L. Sunil Chandran",
+  "Rishikesh Gajjala"
+ ],
+ "date": "2026-10-15",
+ "category": "quant-ph",
+ "area": "Mathematical Physics",
+ "abstract": "Greenberger-Horne-Zeilinger (GHZ) states are multipartite entangled quantum states that play a central role in quantum information theory, with applications in quantum communication, cryptography, and distributed quantum computing. A major experimental goal is to create high-dimensional GHZ states using multiple entangled parties. Krenn, Gu and Zeilinger discovered a surprising bridge between these quantum-optical experiments and graph theory: certain photonic experiments can be represented by edge-coloured, edge-weighted graphs, and the dimension of the produced GHZ state equals the number of feasible monochromatic inherited vertex colourings. This led Krenn and Gu to conjecture that every GHZ graph with more than four vertices has dimension at most $2$. A counterexample would give a new high-dimensional multipartite GHZ construction, while a proof would clarify fundamental resource limitations in quantum optics. It is known that the conjecture holds for graphs of vertex connectivity at most $2$ [MFCS 2024], and that simple GHZ graphs with $n>4$ vertices have dimension less than $n/\\sqrt{2}$ [Quantum 2024]. However, no general upper bound depending only on vertex connectivity was known. We prove that every simple connected GHZ graph $G$ with at least four vertices has dimension at most $2^{κ(G)-1}+\\binom{κ(G)}{2}$, where $κ(G)$ is the vertex connectivity of $G$. We also prove new bounds in terms of edge connectivity and maximum degree.",
+ "problems": [
+  {
+   "id": "2610.22190-01",
+   "label": "krenn_conjecture",
+   "attribution": "Krenn–Gu Conjecture",
+   "statement": "Let $G$ be a finite loopless multigraph (parallel edges allowed). An edge-colouring $c$ assigns to each edge a colour from a set of colours $\\{1,2,\\dots\\}$ (ordinary setting: each edge carries a single colour, no bichromatic edges). An edge weighting $w$ assigns to each edge a nonzero complex number. For a perfect matching $M$ of $G$, its weight is $w(M)=\\prod_{e\\in M} w(e)$, and it induces the inherited vertex colouring $vc(M)$ in which each vertex receives the colour of the unique edge of $M$ incident to it. For a vertex colouring $vc$, its weight is $W(vc)=\\sum_{M:\\,vc(M)=vc} w(M)$ (sum over all perfect matchings of $G$ inducing $vc$); $vc$ is feasible if at least one perfect matching induces it. $vc$ is monochromatic if all vertices get the same colour. $G^w_c$ is a GHZ graph if (i) every feasible monochromatic vertex colouring has weight $1$, and (ii) every non-monochromatic vertex colouring has weight $0$ (i.e. all non-monochromatic inherited colourings cancel). Its dimension $\\mu(G,c,w)$ is the number of feasible monochromatic vertex colourings. The matching index is $\\mu(G)=\\max\\{\\mu(G,c,w): G^w_c \\text{ is GHZ}\\}$ (max over the empty set $=0$), with $G$ fixed (no extra parallel edges added). Conjecture (Krenn–Gu): for every loopless multigraph $G$ with $|V(G)|>4$, $\\mu(G)\\le 2$. (Known: $\\mu(K_4)=3$; the conjecture holds for vertex connectivity $\\le 2$; this paper proves $\\mu(G)\\le 2^{\\kappa(G)-1}+\\binom{\\kappa(G)}{2}$ for simple connected GHZ graphs on $\\ge4$ vertices. Note: normalisation 'weight 1' vs 'equal nonzero weight' is equivalent up to rescaling; weights are taken complex as in the literature.)",
+   "source_tex": "\\label{krenn_conjecture}\nFor every loopless multigraph $G$ with $|V(G)|>4$, we have $\\mu(G)\\le 2$.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Quantum Information"
+}

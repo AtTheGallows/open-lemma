@@ -1,0 +1,29 @@
+{
+ "arxiv": "2608.16321",
+ "version": "v1",
+ "title": "Supersaturation for Eventown via Generator Switching",
+ "authors": [
+  "Zicheng Han",
+  "Xiande Zhang",
+  "Yuhao Zhao"
+ ],
+ "date": "2026-08-17",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "An eventown family is a family of even-sized subsets of $[n]$ in which every two distinct members have an even-sized intersection. A classical theorem of Berlekamp and Graver shows that the maximum size of such a family is $2^{\\lfloor n/2\\rfloor}$. The supersaturation problem for eventown asks how many odd-intersection pairs must occur when this extremal bound is exceeded. For a family $\\mathcal F$ of even-sized subsets of $[n]$, let $e(\\mathcal F)$ denote the number of unordered pairs whose intersection size is odd. O'Neill conjectured that if $|\\mathcal F|=2^{\\lfloor n/2\\rfloor}+s$, then $e(\\mathcal F)\\ge s\\,2^{\\lfloor n/2\\rfloor-1}$ for \\[ 1\\le s\\le 2^{\\lfloor n/2\\rfloor}-2^{\\lfloor n/4\\rfloor}. \\] Previously, the conjecture was known for $s=1,2$, and, for $s\\le 2^{\\lfloor n/8\\rfloor}/n$ with $n$ sufficiently large. We prove the conjectured bound for \\[ 1\\le s\\le \\frac{2^{\\lfloor n/2\\rfloor}}{26}, \\] extending the known range to a fixed positive proportion of the extremal eventown size. The bound is sharp throughout this range. As further consequences, we derive a lower bound valid for arbitrary excess $s$, which improves the previously known estimate in an additional range. We also establish stability and removal results for families of extremal size satisfying $e(\\mathcal F)<2^{\\lfloor n/2\\rfloor-1}$, showing that such a family is close to an extremal eventown family and can be made eventown by deleting a small number of its members.",
+ "problems": [
+  {
+   "id": "2608.16321-01",
+   "label": "conj:oneill",
+   "attribution": "O'Neill",
+   "statement": "Let $n\\ge 1$ and $[n]=\\{1,\\dots,n\\}$. For a family $\\mathcal F$ of distinct even-sized subsets of $[n]$, let\n$$e(\\mathcal F)=\\#\\{\\{A,B\\}\\subseteq\\mathcal F:\\ A\\neq B,\\ |A\\cap B|\\equiv 1\\pmod 2\\},$$\nthe number of unordered pairs of distinct members with odd-sized intersection. Equivalently, $e(\\mathcal F)$ is the number of edges induced by $\\mathcal F$ in the graph on all even-sized subsets of $[n]$, where two sets are adjacent iff their intersection is odd. (By the Berlekamp–Graver eventown theorem, the independence number of this graph is $2^{\\lfloor n/2\\rfloor}$.)\n\nConjecture (O'Neill). Let $k=\\lfloor n/2\\rfloor$. If $\\mathcal F$ is a family of $2^{k}+s$ distinct even-sized subsets of $[n]$ with $1\\le s\\le 2^{k}-2^{\\lfloor n/4\\rfloor}$, then $e(\\mathcal F)\\ge s\\,2^{k-1}$.\n\nKnown: true for $s=1,2$ (O'Neill), and for $s\\le 2^{\\lfloor n/8\\rfloor}/n$ when $n$ is large (Wei–Zhao–Zhang–Ge). The present paper proves it for $1\\le s\\le 2^{k}/26$ (all $n$). The bound is attained for all $1\\le s\\le 2^k-2$ (Niu–Hang–Cao). The open part is $2^k/26< s\\le 2^k-2^{\\lfloor n/4\\rfloor}$. Ambiguity note: the sets in $\\mathcal F$ are taken distinct (a family is a set of subsets); the empty set counts as an even-sized subset.",
+   "source_tex": "\\label{conj:oneill}\nLet \\(\\mathcal F\\) be a family of\n\\(2^{\\lfloor n/2\\rfloor}+s\\) even-sized subsets of \\([n]\\). If\n\\(1\\le s\\le\n2^{\\lfloor n/2\\rfloor}-2^{\\lfloor n/4\\rfloor}\\), then\n\\(e(\\mathcal F)\\ge s\\,2^{\\lfloor n/2\\rfloor-1}\\).",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Hypergraphs & Set Systems"
+}

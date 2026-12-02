@@ -1,0 +1,51 @@
+{
+ "arxiv": "2607.18746",
+ "version": "v2",
+ "title": "Polynomiality of Stretched Schubert Structure Constants and Key Coefficients",
+ "authors": [
+  "Per Alexandersson"
+ ],
+ "date": "2026-07-21",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "We prove that monomial coefficients in affine families of key and Schubert polynomials are eventually polynomial. These results extend to finite products. Using M.~Watanabe's Schubert duality, we deduce that stretched Schubert structure constants are eventually polynomial. This proves a conjecture stated by I.~Pak and Z.~Slonim. We also prove that the positive key expansion of every affine-code family of Schubert polynomials eventually has fixed coefficients and affine indices. The proofs combine Demazure operators and vector partition functions with P.~Magyar's orthodontic formula and the generalized Demazure character theory of V.~Lakshmibai, P.~Littelmann, and P.~Magyar.",
+ "problems": [
+  {
+   "id": "2607.18746-01",
+   "label": "conj:kostkaColumnMonotonicity",
+   "attribution": "Column-monotonicity",
+   "statement": "Fix an integer $h\\ge 1$. For a partition $\\lambda=(\\lambda_1\\ge\\dots\\ge\\lambda_h\\ge0)$ with at most $h$ parts and a weak composition $\\nu\\in\\mathbb N^h$ with $|\\nu|=|\\lambda|$, let $K_{\\lambda,\\nu}$ be the number of semistandard Young tableaux of shape $\\lambda$ and content $\\nu$ (entries in $\\{1,\\dots,h\\}$, $\\nu_i$ entries equal to $i$). It is known that $E_{\\lambda,\\nu}(N):=K_{N\\lambda,N\\nu}$ ($N\\in\\mathbb Z_{\\ge0}$) agrees with a polynomial in $N$ with rational coefficients (the stretched Kostka polynomial). For $1\\le r\\le h$ put $\\omega_r=(1^r,0^{h-r})$, and for $J\\subseteq\\{1,\\dots,h\\}$ let $\\mathbf 1_J\\in\\{0,1\\}^h$ be its indicator vector.\n\nConjecture (column-monotonicity). If $K_{\\lambda,\\nu}>0$, then for every $r\\in\\{1,\\dots,h\\}$ and every subset $J\\subseteq\\{1,\\dots,h\\}$ with $|J|=r$, the polynomial\n$$E_{\\lambda+\\omega_r,\\;\\nu+\\mathbf 1_J}(N)-E_{\\lambda,\\nu}(N)$$\nhas all coefficients nonnegative when written in the monomial basis $1,N,N^2,\\dots$ (i.e. it lies in $\\mathbb Q_{\\ge0}[N]$).\n\nRemarks: positivity of the difference at each integer $N\\ge1$ is known (injection by adding $N$ times the Gelfand–Tsetlin pattern of a column with entries $J$); the conjecture is about coefficients. The paper shows it implies the Kostka case of the King–Tollu–Toumazet conjecture (stretched Kostka polynomials have nonnegative coefficients) and that it suffices to treat the case $\\lambda_1=\\dots=\\lambda_r$.",
+   "source_tex": "\\label{conj:kostkaColumnMonotonicity}\nIf \\(K_{\\lambda,\\nu}>0\\), then for every subset \\(J\\) of size \\(r\\),\n\\[\nE_{\\lambda+\\omega_r,\\nu+\\mathbf1_J}(N)-E_{\\lambda,\\nu}(N)\n\\in\\mathbb Q_{\\geq0}[N].\n\\]",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2607.18746-02",
+   "label": "conj:stableGrothendieckLascouxExpansion",
+   "attribution": "Stable Grothendieck–Lascoux expansion",
+   "statement": "**Conventions.** Work in $\\mathbb Z[\\beta][x_1,x_2,\\dots]$. Let $\\partial_i f=(f-s_if)/(x_i-x_{i+1})$, where $s_i$ swaps $x_i$ and $x_{i+1}$.\n\n**Grothendieck polynomials.** For $w\\in S_n$, set $\\mathfrak G^{(\\beta)}_{w_0}=x_1^{n-1}x_2^{n-2}\\cdots x_{n-1}$. If $\\ell(ws_i)<\\ell(w)$, then $\\mathfrak G^{(\\beta)}_{ws_i}=\\partial_i\\big((1+\\beta x_{i+1})\\,\\mathfrak G^{(\\beta)}_w\\big)$. These polynomials are stable under the embeddings $S_n\\subset S_{n+1}$. Setting $\\beta=0$ gives Schubert polynomials. In this convention, $\\mathfrak G_{132}=x_1+x_2+\\beta x_1x_2$.\n\n**Lascoux polynomials.** For a weak composition $\\alpha$: if $\\alpha$ is weakly decreasing, then $\\mathfrak L^{(\\beta)}_\\alpha=x^\\alpha$. If $\\alpha_i>\\alpha_{i+1}$, then $\\mathfrak L^{(\\beta)}_{s_i\\alpha}=\\pi_i^{(\\beta)}\\mathfrak L^{(\\beta)}_\\alpha$, where $\\pi^{(\\beta)}_i f=\\partial_i\\big(x_i(1+\\beta x_{i+1})f\\big)$. Setting $\\beta=0$ gives key (Demazure) polynomials.\n\n**Stretching (inferred).** For a permutation $u$ and $N\\ge1$, $N\\ast u$ is the permutation whose Lehmer code is $N\\cdot\\mathrm{code}(u)$, padded with trailing zeros. This is consistent with the examples $u=2143\\mapsto$ code $(N,0,N)$ and $u=321654\\mapsto(2N,N,0,2N,N)$. The excerpt does not define it explicitly.\n\n**Conjecture.** For every permutation $u$ there exist:\n- $t\\ge0$;\n- positive integers $c_1,\\dots,c_t$ and nonnegative integers $e_1,\\dots,e_t$;\n- weak compositions $\\gamma_j$ and integer vectors $\\delta_j$ of a common fixed length.\n\nAll of these are independent of $N$, and $N\\gamma_j+\\delta_j\\ge0$ for $N\\gg0$. They satisfy\n$$\\mathfrak G^{(\\beta)}_{N\\ast u}=\\sum_{j=1}^t c_j\\,\\beta^{e_j}\\,\\mathfrak L^{(\\beta)}_{N\\gamma_j+\\delta_j}\\qquad(N\\gg0).$$\nExample from the paper: $\\mathfrak G_{N\\ast2143}=\\mathfrak L_{(N,0,N)}+\\mathfrak L_{(N+1,0,N-1)}+\\beta\\mathfrak L_{(N+1,0,N)}$.\n\n**Ambiguities.**\n- The definition of $N\\ast u$ is inferred.\n- The sign convention for $\\beta$ is chosen so that the coefficients in the Shimozono–Yu expansion are positive.\n- The finiteness of the Grothendieck→Lascoux expansion is implicit.",
+   "source_tex": "\\label{conj:stableGrothendieckLascouxExpansion}\nFor every permutation \\(u\\), there are positive integers\n\\(c_1,\\dotsc,c_t\\) and nonnegative integers \\(e_1,\\dotsc,e_t\\).  There are\nalso weak compositions \\(\\gamma_1,\\dotsc,\\gamma_t\\) and integer vectors\n\\(\\delta_1,\\dotsc,\\delta_t\\) of a common fixed length.  All these data are\nindependent of \\(N\\), and \\(N\\gamma_j+\\delta_j\\) is nonnegative for large\n\\(N\\).  Moreover,\n\\[\n\\mathfrak G_{\\stretchperm{N}{u}}^{(\\beta)}\n=\n\\sum_{j=1}^t\nc_j\\beta^{e_j}\\mathfrak L_{N\\gamma_j+\\delta_j}^{(\\beta)}\n\\qquad(N\\gg0).\n\\]",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2607.18746-03",
+   "label": "conj:keyColumnMonotonicity",
+   "attribution": "Key column-monotonicity",
+   "statement": "Notation. $\\mathbb N=\\{0,1,2,\\dots\\}$. For a weak composition $\\alpha\\in\\mathbb N^h$, the key polynomial (type-A Demazure character) $\\kappa_\\alpha\\in\\mathbb Z[x_1,\\dots,x_h]$ is defined by: $\\kappa_\\alpha=x^\\alpha$ if $\\alpha_1\\ge\\alpha_2\\ge\\dots\\ge\\alpha_h$; otherwise, if $\\alpha_i<\\alpha_{i+1}$, then $\\kappa_\\alpha=\\pi_i\\,\\kappa_{s_i\\alpha}$, where $s_i$ swaps entries $i,i+1$ and $\\pi_i f=\\dfrac{x_i f-x_{i+1}\\,s_i f}{x_i-x_{i+1}}$ is the Demazure operator. For $\\nu\\in\\mathbb N^h$, $[x^\\nu]\\kappa_\\alpha$ is the coefficient of the monomial $x^\\nu=\\prod x_j^{\\nu_j}$ in $\\kappa_\\alpha$ (a nonnegative integer).\n\nColumns. For $1\\le c\\le\\max_j\\alpha_j$, the column of $\\alpha$ at position $c$ is the row set $C=\\{j:\\alpha_j\\ge c\\}$. For $C=\\{c_1<\\dots<c_r\\}$ and $J=\\{j_1<\\dots<j_r\\}\\subseteq\\{1,\\dots,h\\}$ with $|J|=|C|$, write $J\\le C$ if $j_i\\le c_i$ for all $i$. Let $\\mathbf 1_S\\in\\{0,1\\}^h$ denote the indicator vector of $S$.\n\nConjecture (Alexandersson, key column-monotonicity). Let $\\alpha,\\nu\\in\\mathbb N^h$ with $[x^\\nu]\\kappa_\\alpha>0$, let $C$ be a (nonempty) column of $\\alpha$, and let $J\\le C$. Then the function\n$$N\\longmapsto [x^{N(\\nu+\\mathbf 1_J)}]\\,\\kappa_{N(\\alpha+\\mathbf 1_C)}\\;-\\;[x^{N\\nu}]\\,\\kappa_{N\\alpha}$$\nis given by a polynomial in $N$ with nonnegative rational coefficients, i.e. lies in $\\mathbb Q_{\\ge0}[N]$.\n\nAmbiguity: the paper proves only that each stretched coefficient $N\\mapsto[x^{N\\nu}]\\kappa_{N\\alpha}$ is eventually polynomial. The statement does not specify whether the identity with a polynomial must hold for all $N\\ge1$ (or $N\\ge0$), or only for all sufficiently large $N$. The literal reading as an element of $\\mathbb Q_{\\ge0}[N]$ suggests equality for all $N\\ge1$. That reading implicitly asserts that the difference is a genuine polynomial, not a quasi-polynomial. The conjecture generalizes an analogous column-monotonicity conjecture for stretched Kostka numbers stated earlier in the same paper.",
+   "source_tex": "\\label{conj:keyColumnMonotonicity}\nLet \\(\\alpha,\\nu\\in\\setN^h\\) satisfy\n\\([\\xvec^\\nu]\\keypoly_\\alpha>0\\), and let \\(C\\) be a nonempty column\nof \\(\\alpha\\).  For every \\(J\\leq C\\),\n\\[\n[\\xvec^{N(\\nu+\\mathbf1_J)}]\\keypoly_{N(\\alpha+\\mathbf1_C)}\n-\n[\\xvec^{N\\nu}]\\keypoly_{N\\alpha}\n\\in\\mathbb Q_{\\geq0}[N].\n\\]",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Polytopes & Discrete Geometry"
+}

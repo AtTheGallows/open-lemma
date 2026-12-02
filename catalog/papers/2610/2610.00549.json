@@ -1,0 +1,88 @@
+{
+ "arxiv": "2610.00549",
+ "version": "v1",
+ "title": "Negative Correlations for Forests and the $q<1$ Random Cluster Model",
+ "authors": [
+  "Recep Altar Çiçeksiz",
+  "Mohan Ravichandran"
+ ],
+ "date": "2026-09-30",
+ "category": "math.PR",
+ "area": "Probability & Statistics",
+ "abstract": "We study negative edge correlation for two well-known models in statistical physics, the arboreal gas and the $q < 1$ random-cluster model. We show that after the edges $e$ and $f$ are removed, their Rayleigh difference is a crossing contribution minus the covariance of two endpoint-connectivity events. For the arboreal gas on an arbitrary finite graph, we analyze the two leading coefficients of this difference. The first is the classical transfer-current square. If it vanishes, the second has an electrical sum-of-squares formula. This proves negative edge correlation at sufficiently large fugacity whenever one of the two leading coefficients of the Rayleigh difference is nonzero, and characterizes simultaneous equality by an equipotential decomposition. For the random-cluster model on the complete graph $K_n$, we prove negative edge correlation throughout $q<1$ when all edge weights are at least $2$. In the uniform case, we prove something stronger:negative correlation holds when all the weights are equal and at least $1$. In particular, distinct edges in a connected spanning subgraph of $K_n$, weighted by a fixed fugacity, are negatively correlated for every $n$. We also explore what seems to be a general phenomenon: positive correlation of connectivity events. For the arboreal gas, we prove positive correlation for connectivity events at high fugacities. On lattices, the conjectured inequality would make the two-point function supermultiplicative and produce a convex inverse correlation length. Exact computations support the graph and matroid conjectures, including the Seymour--Welsh matroid $\\mathcal S_8$, where ordinary edge-negative correlation fails. The results in this paper were derived by the authors without the use of Large Language models. The authors did benefit from using GPT-5 Pro for generating code to test out hypotheses as well as for simplifying the arguments.",
+ "problems": [
+  {
+   "id": "2610.00549-01",
+   "label": "conj:kahn",
+   "attribution": "Kahn ; see also",
+   "statement": "Let $G=(V,E)$ be a finite graph. Let $\\mathcal F(G)$ be the set of spanning forests of $G$, i.e. the acyclic edge subsets $F\\subseteq E$. For edge weights $\\mathbf z=(z_g)_{g\\in E}$, define the multivariate forest partition function\n$$Z^{\\mathcal F}_G(\\mathbf z)=\\sum_{F\\in\\mathcal F(G)}\\prod_{g\\in F} z_g,$$\nwhich is multi-affine in the variables $z_g$. For distinct edges $e\\neq f$, define the Rayleigh difference\n$$\\mathcal R_{ef}(Z)=(\\partial_{z_e}Z)(\\partial_{z_f}Z)-Z\\,\\partial_{z_e}\\partial_{z_f}Z .$$\nIt is computed from the multivariate polynomial and then evaluated at $z_g=\\lambda$ for all $g\\in E$.\n\n**Conjecture (Kahn; Grimmett–Winkler).** For every finite graph $G$, every $\\lambda>0$ and every pair of distinct edges $e,f\\in E$,\n$$\\mathcal R_{ef}(Z^{\\mathcal F}_G)(\\lambda\\mathbf 1)\\ge 0.$$\n\nEquivalently, let $\\mathbf F$ be a random forest with $\\Pr(\\mathbf F=F)\\propto\\lambda^{|F|}$ (the arboreal gas with fugacity $\\lambda$). Then $\\Pr(e,f\\in\\mathbf F)\\le\\Pr(e\\in\\mathbf F)\\Pr(f\\in\\mathbf F)$.\n\nAt $\\lambda=1$ this is the uniform spanning forest conjecture.\n\nConvention issue: the source says only \"finite graph\". Loops never lie in a forest, so they do not matter. Parallel edges do matter, because a bundle of parallel edges acts like a single edge with a modified weight. The standard formulation allows multigraphs. The statement concerns equal weights only; the version with arbitrary positive weights $\\mathbf z$ (the Rayleigh property of the graphic matroid's independent sets) is a stronger, separate question.",
+   "source_tex": "\\label{conj:kahn}\nFor every finite graph $G$, every $\\lambda>0$, and all distinct edges $e$ and $f$,\n\\[\n\\Rayleigh_{ef}(\\ForestZ_G)(\\lambda\\mathbf1)\\geq0.\n\\]",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2610.00549-02",
+   "label": "conj:sumsofsquares",
+   "attribution": null,
+   "statement": "Let $G=(V,E)$ be a finite graph (the source says just \"finite graph\"; whether multiple edges are allowed is not specified, and loops are irrelevant since they lie in no forest). Assign an indeterminate (edge weight) $y_h$ to each edge $h\\in E$. The multivariate forest generating polynomial is\n\\[ Z_G(y)=\\sum_{F\\subseteq E,\\ F \\text{ acyclic}}\\ \\prod_{h\\in F} y_h, \\]\nsumming over all spanning forests of $G$ (edge sets containing no cycle). For distinct edges $e,f\\in E$, the Rayleigh difference is\n\\[ \\mathcal R_{ef}(Z_G)=\\frac{\\partial Z_G}{\\partial y_e}\\frac{\\partial Z_G}{\\partial y_f}-Z_G\\,\\frac{\\partial^2 Z_G}{\\partial y_e\\partial y_f}, \\]\nwhich is a polynomial in the variables $\\{y_h:h\\in E\\setminus\\{e,f\\}\\}$. For the arboreal gas measure $P(F)\\propto\\prod_{h\\in F}y_h$ one has $\\mathrm{Cov}(X_e,X_f)=-\\frac{y_ey_f}{Z_G^2}\\mathcal R_{ef}(Z_G)$.\n**Conjecture (Wagner 2008).** For every finite graph $G$ and all distinct $e,f\\in E$, $\\mathcal R_{ef}(Z_G)$ can be written as a finite sum $\\sum_i c_i\\, m_i(y)\\, p_i(y)^2$, where each $m_i$ is a monomial in the edge weights, each $c_i>0$, and each $p_i$ is a polynomial in the edge weights (in Wagner's precise version, the $p_i$ have a specific combinatorial form; see Wagner, \"Negatively correlated random variables and Mason's conjecture for independent sets in matroids\", 2008).\nAmbiguities: the source does not reproduce Wagner's precise combinatorial formulation. It does not say whether the $p_i$ must have real, integer or nonnegative coefficients, though nonnegative $c_i$ are implicitly required. It also does not say whether multigraphs are included. Any version of this form implies Kahn's conjecture, namely $\\mathcal R_{ef}(Z_G)(y)\\ge0$ for all $y>0$, i.e. negative edge correlation of the arboreal gas.",
+   "source_tex": "\\label{conj:sumsofsquares}\nLet $G=(V,E)$ be a finite graph, and let $e,f\\in E$ be distinct edges. The Rayleigh difference $\\Rayleigh_{ef}(\\ForestZ_G)$ can be expressed as a finite sum of monomials in the edge weights multiplied by squares of polynomials in those weights. See Wagner~\\cite{wagner2008negatively} for the more precise combinatorial formulation.",
+   "self_contained": false,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2610.00549-03",
+   "label": "conj:grimmett-winkler",
+   "attribution": "Grimmett–Winkler",
+   "statement": "Let $G=(V,E)$ be a finite graph (loops and parallel edges are presumably allowed; the paper does not say, but the statement is natural for multigraphs/matroids). For $q>0$ and edge weights $\\mathbf z=(z_g)_{g\\in E}$ with $z_g\\ge 0$, define the random-cluster partition function\n$$Z_G^{\\mathrm{RC}}(q,\\mathbf z)=\\sum_{A\\subseteq E} q^{\\kappa(A)}\\prod_{g\\in A} z_g,$$\nwhere $\\kappa(A)$ is the number of connected components of the spanning subgraph $(V,A)$. For a multiaffine polynomial $Z$ in the variables $z_g$ and distinct edges $e,f$, the Rayleigh difference is\n$$\\mathcal R_{ef}(Z)=\\frac{\\partial Z}{\\partial z_e}\\frac{\\partial Z}{\\partial z_f}-Z\\,\\frac{\\partial^2 Z}{\\partial z_e\\,\\partial z_f}.$$\n(This is the standard definition; the paper's own definition is not given in the excerpt. With it, $\\mathcal R_{ef}\\ge0$ at positive weights is equivalent to $\\mathbb P(e\\in A, f\\in A)\\le \\mathbb P(e\\in A)\\,\\mathbb P(f\\in A)$ under the random-cluster measure $\\mathbb P(A)\\propto q^{\\kappa(A)}\\prod_{g\\in A}z_g$.)\n\nConjecture (Grimmett–Winkler 2004, pairwise version): for every $0<q<1$, every finite graph $G$, all weights $z_g\\ge0$, and all distinct edges $e,f\\in E$,\n$$\\mathcal R_{ef}(Z_G^{\\mathrm{RC}})(q,\\mathbf z)\\ge 0,$$\ni.e. the edge indicators are negatively correlated.",
+   "source_tex": "\\label{conj:grimmett-winkler}\nLet $0<q<1$ and let all edge weights be nonnegative.  Then, for every finite graph $G$ and distinct edges $e,f$,\n\\[\n\\Rayleigh_{ef}(\\RCZ_G)(q,\\mathbf z)\\geq0.\n\\]",
+   "self_contained": false,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2610.00549-04",
+   "label": "conj: forest-connectivity",
+   "attribution": null,
+   "statement": "Let $G=(V,E)$ be a finite graph. To each edge $g\\in E$ assign a fugacity $z_g>0$. The arboreal gas is the probability measure on edge sets $F\\subseteq E$ that form forests (acyclic spanning subgraphs $(V,F)$), given by\n$$\\mathbb P^{\\mathcal F}_G(F)=\\frac{\\prod_{g\\in F} z_g}{Z^{\\mathcal F}_G(\\mathbf z)},\\qquad Z^{\\mathcal F}_G(\\mathbf z)=\\sum_{F\\subseteq E\\text{ forest}}\\ \\prod_{g\\in F} z_g .$$\nFor $x,y\\in V$, let $\\{x\\leftrightarrow y\\}$ be the event that $x$ and $y$ lie in the same connected component of $(V,F)$. Let $Z_{ab}$, $Z_{cd}$ and $Z_{ab,cd}$ be the weighted sums over forests in which $a\\leftrightarrow b$, $c\\leftrightarrow d$, and both, respectively, and set\n$$\\Gamma^{\\mathcal F}_G(a,b;c,d;\\mathbf z):=Z^{\\mathcal F}_G\\,Z_{ab,cd}-Z_{ab}\\,Z_{cd}.$$\n\n**Conjecture.** For every finite graph $G$, every choice of positive fugacities $(z_g)_{g\\in E}$, and all pairwise distinct vertices $a,b,c,d\\in V$,\n$$\\Gamma^{\\mathcal F}_G(a,b;c,d;\\mathbf z)\\ge 0,\\quad\\text{equivalently}\\quad \\mathbb P^{\\mathcal F}_G(a\\leftrightarrow b,\\ c\\leftrightarrow d)\\ \\ge\\ \\mathbb P^{\\mathcal F}_G(a\\leftrightarrow b)\\,\\mathbb P^{\\mathcal F}_G(c\\leftrightarrow d).$$\n\n**Caveat on the reading (unresolved in the source).** The phrase \"positive fugacity at each edge\" allows edge-dependent fugacities, which is the reading stated above. The surrounding text (\"we conjecture that this holds for all $\\lambda$\", and the uniform statement \"$\\Gamma(\\lambda)\\ge0$ for every $\\lambda>0$\" listed among the strengthenings) suggests the authors may have meant only uniform fugacity $z_g=\\lambda>0$ for all $g$. That is the weaker statement. A counterexample with uniform weights on a simple graph refutes both readings. A counterexample that needs non-uniform weights refutes only the edge-dependent reading. The source does not say whether loops or parallel edges are allowed.\n\n(Stronger versions proposed by the authors: (1) every monomial coefficient of $\\Gamma^{\\mathcal F}_G(a,b;c,d;\\mathbf z)$ is nonnegative; (2) after setting $z_g=\\lambda$ for all $g$, every coefficient of the resulting polynomial in $\\lambda$ is nonnegative. The paper proves $\\Gamma\\ge0$ only for uniform $\\lambda$ sufficiently large, with the threshold depending on $G$.)",
+   "source_tex": "\\label{conj: forest-connectivity}\nLet $G=(V,E)$ be a finite graph, and let $a,b,c,d\\in V$ be distinct vertices. Under the arboreal gas measure with positive fugacity at each edge, we have\n\\[\\Gamma_G^{\\mathcal{F}}(a,b;c,d) \\geq 0.\\]\nIn other words,\n\\[\\Prob_G^{\\mathcal{F}}(a\\leftrightarrow b, c \\leftrightarrow d)\\geq \\Prob_G^{\\mathcal{F}}(a\\leftrightarrow b)\\Prob_G^{\\mathcal{F}}(c \\leftrightarrow d).\\]",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2610.00549-05",
+   "label": "conj: rc-connectivity",
+   "attribution": null,
+   "statement": "Let $G=(V,E)$ be a finite graph (the source says only \"finite graph\"; presumably loops/multi-edges allowed or irrelevant, and $G$ need not be connected). Fix $0<q<1$ and edge weights $w_g>0$ for $g\\in E$ (the source does not state whether weights are general or uniform; the surrounding paper works with arbitrary positive edge weights $w_g$, equivalently $p_g=w_g/(1+w_g)\\in(0,1)$; we take the general-weight reading). The random-cluster measure is\n\\[\\mathbb P^{\\mathrm{RC}}_G(A)=\\frac{q^{k(A)}\\prod_{g\\in A}w_g}{Z^{\\mathrm{RC}}_G},\\qquad A\\subseteq E,\\]\nwhere $k(A)$ is the number of connected components of the spanning subgraph $(V,A)$ (isolated vertices count) and $Z^{\\mathrm{RC}}_G$ is the normalizing sum. For $x,y\\in V$, $\\{x\\leftrightarrow y\\}$ is the event that $x$ and $y$ lie in the same component of $(V,A)$. For distinct $a,b,c,d\\in V$ define\n\\[\\Gamma^{\\mathrm{RC}}_G(a,b;c,d)=\\mathbb P(a\\leftrightarrow b,\\ c\\leftrightarrow d)-\\mathbb P(a\\leftrightarrow b)\\,\\mathbb P(c\\leftrightarrow d).\\]\nConjecture: for every finite graph $G$, every choice of positive edge weights, every $0<q<1$ and all distinct $a,b,c,d\\in V$, $\\Gamma^{\\mathrm{RC}}_G(a,b;c,d)\\ge 0$.\n(For $q\\ge 1$ this follows from FKG. The limit $q\\to0$ with $w_g=\\lambda_g q$ gives the arboreal-gas (weighted forest) version, Conjecture conj:forest-connectivity, so this conjecture implies it.)",
+   "source_tex": "\\label{conj: rc-connectivity}\nLet $G=(V,E)$ be a finite graph, and let $a,b,c,d\\in V$ be distinct vertices. For every $0<q<1$, under the random-cluster measure, we have\n\\[\\Gamma_G^{\\mathrm{RC}}(a,b;c,d) \\geq 0.\\]\nIn other words,\n\\[\\Prob_G^{\\mathrm{RC}}(a\\leftrightarrow b, c \\leftrightarrow d)\\geq \\Prob_G^{\\mathrm{RC}}(a\\leftrightarrow b)\\Prob_G^{\\mathrm{RC}}(c \\leftrightarrow d).\\]",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2610.00549-06",
+   "label": "conj: matroidcorrelation",
+   "attribution": null,
+   "statement": "Let $M$ be a finite matroid on ground set $E$ with closure operator $\\mathrm{cl}_M$, and let $e\\neq f$ be elements of $E$. Let $H=M\\setminus\\{e,f\\}$ be the deletion, with ground set $E\\setminus\\{e,f\\}$, and let $\\mathcal I(H)$ be its family of independent sets. Assign weights $z_g\\in\\mathbb R_{\\ge 0}$ to the elements $g\\in E\\setminus\\{e,f\\}$. Consider the probability measure on $\\mathcal I(H)$ given by $\\Pr(A)\\propto \\prod_{g\\in A} z_g$. (Elements with $z_g=0$ never occur, so in effect one samples independent sets of the restriction to positive-weight elements; at least $A=\\emptyset$ has positive weight, so the measure is well defined.) Conjecture: $$\\operatorname{Cov}\\big(\\mathbf 1_{\\{e\\in \\mathrm{cl}_M(A)\\}},\\ \\mathbf 1_{\\{f\\in \\mathrm{cl}_M(A)\\}}\\big)\\ \\ge 0.$$ Equivalently, define $I_{ij}(\\mathbf z)=\\sum_{A\\in\\mathcal I(H):\\ \\mathbf 1[e\\in\\mathrm{cl}_M(A)]=i,\\ \\mathbf 1[f\\in\\mathrm{cl}_M(A)]=j}\\prod_{g\\in A}z_g$. Then the conjecture says $\\Gamma^M_{ef}(\\mathbf z)=I_{11}I_{00}-I_{10}I_{01}\\ge 0$ for all $\\mathbf z\\in\\mathbb R_{\\ge0}^{E\\setminus\\{e,f\\}}$. For graphic matroids with $e=ab$ and $f=cd$, this is positive correlation of the connectivity events $\\{a\\leftrightarrow b\\}$ and $\\{c\\leftrightarrow d\\}$ in the arboreal gas (weighted random forest) on $G-e-f$. The authors also test a stronger sufficient condition, namely that every monomial coefficient of $\\Gamma^M_{ef}$ is nonnegative. That condition is not the conjecture itself.",
+   "source_tex": "\\label{conj: matroidcorrelation}\nLet $M=(E,\\mathcal{B})$ be a finite matroid with ground set $E$, and let $e,f\\in E$ be distint elements. Let $H=M-e-f$. Suppose we have weights assigned to each element $g\\in E$, $z_g \\in \\mathbb{R}_{\\geq 0}$. Sample an independent set $A$ of $H$ with probability proportional to the product of its positive weight elements. Then, we have\n\\[\\Cov(\\mathbf{1}_{e\\in \\operatorname{cl}_M(A)},\\mathbf{1}_{f\\in \\operatorname{cl}_M(A)})\\geq 0.\\]",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Probability"
+}

@@ -1,0 +1,38 @@
+{
+ "arxiv": "2606.02210",
+ "version": "v2",
+ "title": "Vertex-colored Turán theorems with applications in extremal hypergraph problems",
+ "authors": [
+  "Wanfang Chen",
+  "Jinghua Deng",
+  "Jianfeng Hou",
+  "Xizhi Liu",
+  "Yixiao Zhang"
+ ],
+ "date": "2026-06-01",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "Balogh, Clemen, and Lidický proved that the $\\ell_{2}$-norm Turán problem for $K_{5}^{3}$ is asymptotically solved by the balanced bipartite construction, and they further conjectured that this construction is uniquely extremal for all sufficiently large $n$. We confirm this conjecture. We also determine exactly the maximum number of cliques in an $n$-vertex $K_{5}^{3}$-free $3$-uniform hypergraph for all sufficiently large $n$, thereby verifying the corresponding case of a conjecture of Frankl, Gryaznov, and Talebanfard. The main ingredients are Turán-type theorems for vertex-colored graphs forbidding balanced cliques, including an edge bound, an $\\ell_{2}$-norm bound, and a sharp crossing-triangle theorem in the two-colored balanced $K_{4}$-free case. We also use a local modification procedure within the stability method. This reduces the exact hypergraph problems to proving that the relevant objective function increases under suitable local changes near the bipartite construction.",
+ "problems": [
+  {
+   "id": "2606.02210-02",
+   "label": "CONJ:cliques-exact-K53",
+   "attribution": null,
+   "statement": "Let $r\\ge 2$, $\\ell\\ge 1$, $n\\ge 1$ be integers. An $r$-graph $\\mathcal H$ on an $n$-element vertex set $V$ is a family of $r$-subsets of $V$. A clique of $\\mathcal H$ is a set $S\\subseteq V$ such that either $|S|<r$, or $|S|\\ge r$ and every $r$-subset of $S$ is an edge of $\\mathcal H$. In particular the empty set and every set of size $<r$ is a clique. Let $k(\\mathcal H)$ denote the total number of cliques of $\\mathcal H$. For real $x$ and integer $t\\ge 0$, let $V(x,t)=\\sum_{j=0}^{t}\\binom{x}{j}$, where $\\binom{x}{j}=x(x-1)\\cdots(x-j+1)/j!$.\n\nConjecture (Frankl–Gryaznov–Talebanfard, as quoted). Suppose $\\mathcal H$ is an $n$-vertex $r$-graph containing no clique of size $\\ell+1$. Then\n$$k(\\mathcal H)\\le V\\!\\left(\\tfrac{(r-1)n}{\\ell},\\,r-1\\right)^{\\ell/(r-1)}.$$\nFurthermore, when $(r-1)\\mid\\ell$ and $\\ell\\mid(r-1)n$, the unique extremal $r$-graph, up to isomorphism, is the following. Partition the $n$ vertices into $\\ell/(r-1)$ parts, each of size $(r-1)n/\\ell$, and take as edges all $r$-sets that meet each part in at most $r-1$ vertices.\n\nDomain caveat. This is not part of the quoted text and must be checked against FGT22. With the polynomial binomial, the inequality as quoted is false for some $n<\\ell$; for example, $r=3$, $\\ell=4$, $n=1$ gives $2>(11/8)^2$. The rewrite reports that FGT22 defines $\\binom{x}{k}$ only for $x\\ge k$. If so, the statement is meant only for $(r-1)n/\\ell\\ge r-1$, i.e. $n\\ge\\ell$. Downstream work should treat the hypothesis $n\\ge\\ell$ as this domain restriction and state it explicitly as such.",
+   "source_tex": "{FGT22}}]\\label{CONJ:cliques-exact-K53}\n    Suppose that $\\mathcal{H}$ is an $n$-vertex $r$-graph containing no clique of size $\\ell+1$.\n    Then the total number of cliques in $\\mathcal{H}$ is bounded by\n    \\begin{align*}\n        k(\\mathcal{H})\n        \\le V\\!\\left(\\frac{(r-1)n}{\\ell},r-1\\right)^{\\frac{\\ell}{r-1}}.\n    \\end{align*}\n    Furthermore, when $r-1 \\mid \\ell$ and $\\ell \\mid (r-1)n$, the unique extremal case is the $n$-vertex $\\frac{\\ell}{r-1}$-partite $r$-graph whose edge set consists of all $r$-sets that intersect each part in at most $r-1$ vertices.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "verified",
+   "formal": "double",
+   "novelty": "clear",
+   "kind": "partial",
+   "outcome": "Disproved for small n (n = 7, 8, 9; r = ℓ = 4)",
+   "result_url": "https://github.com/Javiops/conjeturas-resultados/tree/main/results/frankl-gryaznov-talebanfard-clique-count",
+   "lean_url": "https://github.com/Javiops/conjeturas-resultados/tree/main/lean/Conjeturas/Arxiv26060221002",
+   "solver": "Javiops",
+   "agent": "Claude",
+   "authors": "notified"
+  }
+ ],
+ "subarea": "Hypergraphs & Set Systems"
+}

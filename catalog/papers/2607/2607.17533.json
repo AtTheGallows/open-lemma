@@ -1,0 +1,41 @@
+{
+ "arxiv": "2607.17533",
+ "version": "v1",
+ "title": "Minimum degree conditions for removable matchings in $k$-connected graphs",
+ "authors": [
+  "Hojin Chu",
+  "Ringi Kim",
+  "Boram Park"
+ ],
+ "date": "2026-07-20",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "In 1969, Halin proved that every $k$-connected graph $G$ with minimum degree at least $k+1$ contains an edge $e$ such that $G-e$ is $k$-connected. As an edge is a matching of size one, it is natural to ask whether Halin's result extends to matchings of larger size, a question recently investigated by Li, Zhou, Fujita, and Mao. A matching $M$ of a $k$-connected graph $G$ is called \\emph{$k$-removable} if $G-M$ is $k$-connected. In this paper, we study minimum degree conditions that guarantee the existence of a $k$-removable matching of prescribed size. Specifically, we prove that for all positive integers $k$ and $m$, every $k$-connected graph $G$ with at least $2m$ vertices contains a $k$-removable matching of size $m$ if \\[δ(G)\\ \\ge\\ \\begin{cases} \\max\\bigl\\{k+\\bigl\\lceil\\tfrac m2\\bigr\\rceil,\\ 2m\\bigr\\} & \\text{if } k\\ge m,\\\\[2pt] k+m & \\text{if } k<m. \\end{cases}\\] As a consequence, every $k$-connected graph $G$ with $δ(G)\\ge2k+1$ contains a $k$-removable matching of size $\\bigl\\lceil(δ(G)+1)/2\\bigr\\rceil$, unless $δ(G)$ is even and $G\\cong K_{δ(G)+1}$. This verifies a conjecture of Li, Zhou, Fujita, and Mao in the range $δ(G)\\ge2k+1$. Our main tool, of independent interest, is a strengthening of Halin's result producing a $k$-removable edge that avoids a prescribed set of vertices.",
+ "problems": [
+  {
+   "id": "2607.17533-01",
+   "label": "conj:hasunuma",
+   "attribution": "Hasunuma",
+   "statement": "All graphs are finite, simple and undirected. A graph $G$ is $k$-connected if $|V(G)|>k$ and $G-X$ is connected for every $X\\subseteq V(G)$ with $|X|<k$. For $F\\subseteq E(G)$, $G-F$ is the spanning subgraph with edge set $E(G)\\setminus F$ (all vertices are kept). $\\delta(G)$ is the minimum degree.\n\nConjecture (Hasunuma). Let $k,n\\ge 1$ be integers and let $T$ be any tree on $n$ vertices. If $G$ is a $k$-connected graph with $\\delta(G)\\ge k+n-1$, then $G$ contains a subgraph $T'$ isomorphic to $T$ (not necessarily induced) such that $G-E(T')$ is still $k$-connected.\n\nKnown: true for $k\\le 2$ (Hasunuma) and $k=3$ (Liu–Liu–Hong; Yang–Tian), and true for every $k$ when $T$ is a path (Hasunuma). The general case $k\\ge 4$ is open.",
+   "source_tex": "\\label{conj:hasunuma}\nFor integers $k,n\\ge 1$, let $T$ be any tree of order $n$. If $G$ is a\n$k$-connected graph with $\\delta(G)\\ge k+n-1$, then $G$ contains a copy $T'$ of\n$T$ such that $G-E(T')$ remains $k$-connected.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2607.17533-02",
+   "label": "conj:lzfm",
+   "attribution": "Li, Zhou, Fujita, and Mao",
+   "statement": "All graphs are finite and simple. For an integer $k\\ge1$, a graph $G$ is $k$-connected if $|V(G)|\\ge k+1$ and $G-S$ is connected for every $S\\subseteq V(G)$ with $|S|\\le k-1$. A matching $M$ of a $k$-connected graph $G$ is $k$-removable if the spanning subgraph $G-M$ (same vertex set, edges $E(G)\\setminus M$) is still $k$-connected. Let $\\delta(G)$ denote the minimum degree.\n\nConjecture (Li, Zhou, Fujita, Mao): for every $k\\ge1$, every $k$-connected graph $G$ with $\\delta(G)\\ge k+1$ contains a $k$-removable matching of size $\\lceil(\\delta(G)+1)/2\\rceil$, unless $\\delta(G)$ is even and $G\\cong K_{\\delta(G)+1}$.\n\nRemark: as literally stated the conjecture is false: every cycle $C_n$, $n\\ge4$ ($k=1$, $\\delta=2$) is a counterexample, since deleting 2 disjoint edges disconnects it. The intended (corrected) version adds the exception \"$k=1$ and $G$ is a cycle\". With this correction, the source paper (Chu–Kim–Park) proves it whenever $\\delta(G)\\ge2k+1$, and previous results cover $k=1$ entirely. The open range is therefore $k\\ge2$ and $k+1\\le\\delta(G)\\le2k$ with $\\lceil(\\delta+1)/2\\rceil\\ge3$ (the case of size 2 is Li–Zhou–Fujita–Mao's theorem). The smallest open cases are $(k,\\delta)=(2,4)$ (size 3) and $(3,4),(3,5)$ (size 3) and $(3,6)$ (size 4).",
+   "source_tex": "\\label{conj:lzfm}\nFor $k\\ge 1$, every $k$-connected graph $G$ with $\\delta(G)\\ge k+1$ contains a\n$k$-removable $\\bigl\\lceil(\\delta(G)+1)/2\\bigr\\rceil$-matching, unless\n$\\delta(G)$ is even and $G\\cong K_{\\delta(G)+1}$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Structural Graph Theory"
+}

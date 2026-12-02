@@ -1,0 +1,63 @@
+{
+ "arxiv": "2606.12880",
+ "version": "v1",
+ "title": "Monochromatic $k$ in a row",
+ "authors": [
+  "Kuo-Han Ku"
+ ],
+ "date": "2026-06-11",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "We study a variant of the $k$-in-a-row game in which players alternatively claim positions until a $k$-in-a-row is created among all claimed positions. This leads to the constraint near $k$-in-a-row avoiding on configurations and the associated problem of determining their extremal densities of such configurations. We investigate this problem on two types of boards: the grid $\\mathbb{Z}^2$ and hypercubes $[k]^d$. For the grid $\\mathbb{Z}^2$, we establish nearly tight bounds on the maximum density $D(k,\\mathbb{Z}^2)$, showing that $D(k,\\mathbb{Z}^2)=1-\\frac{2}{k}$ whenever $3\\nmid k$, and determine both $D(3,\\mathbb{Z}^2)$ and $d(3,\\mathbb{Z}^2)$ exactly. We also bound the minimum density $d(k,\\mathbb{Z}^2)$ up to a gap of $(8+o(1))k^{-1}$. For hypercubes $[k]^d$, we derive asymptotic bounds on $D(k,[k]^d)$ up to order $k^{-2}$ and obtain the exact value of $d(k,[k]^d)$. Our results contrast with the classical no-$(k+1)$-in-line problem, a similar problem imposing different constraint, where the trivial upper bound is conjectured to be attainable.",
+ "problems": [
+  {
+   "id": "2606.12880-02",
+   "label": "conj:D(k,Z/kZ)",
+   "attribution": null,
+   "statement": "**Inferred setting.** The excerpt does not quote the paper's definition. It is reconstructed from the upper bound $1-2/k$, the values $D(3,(\\mathbb Z/3\\mathbb Z)^2)=1/9$ and $D(3,\\mathbb Z^2)=1/5$, and the restatement in terms of sets $A$ meeting every line in exactly 2 points.\n\n**Lines.** Fix an integer $k\\ge 2$. A *$k$-line* in $\\mathbb Z^2$ is a set $\\{x+i\\vec d: 0\\le i\\le k-1\\}$ with $x\\in\\mathbb Z^2$ and $\\vec d\\in\\{(1,0),(0,1),(1,1),(1,-1)\\}$. A *line* in the torus $(\\mathbb Z/k\\mathbb Z)^2$ is a set $\\{x+i\\vec d \\bmod k: 0\\le i\\le k-1\\}$ with the same four directions. These are the axis-parallel and diagonal lines, with wrap-around, and each has $k$ points.\n\n**Admissible configurations.** A configuration $S\\subseteq B$ (with $B=\\mathbb Z^2$ or $(\\mathbb Z/k\\mathbb Z)^2$) is *near-$k$-in-a-row avoiding* if $|L\\cap S|\\le k-2$ for every $k$-line $L$ of $B$. In other words, $S$ never contains $k-1$ of the $k$ points of a line.\n\n**Densities.**\n- $D(k,(\\mathbb Z/k\\mathbb Z)^2)=\\max |S|/k^2$, taken over admissible $S$ in the torus.\n- $D(k,\\mathbb Z^2)=\\sup_S \\limsup_{n\\to\\infty} |S\\cap[-n,n]^2|/(2n+1)^2$, taken over admissible $S\\subseteq\\mathbb Z^2$. The paper's exact density convention (limsup vs. lim, or the choice of boxes) is not given in the excerpt.\n\n**Known facts.**\n- Lifting a torus configuration $k$-periodically gives $D(k,(\\mathbb Z/k\\mathbb Z)^2)\\le D(k,\\mathbb Z^2)\\le 1-2/k$.\n- If $3\\nmid k$, equality $D=1-2/k$ holds in both.\n- For $k=3$: $1/9<1/5$.\n- For $k=6$, the paper reports that exhaustive search gives $D(6,(\\mathbb Z/6\\mathbb Z)^2)<2/3$.\n- If $3\\mid k$, then $D(k,\\mathbb Z^2)\\ge 1-2/(k-1)$.\n\n**Conjecture.** For every $k\\in 3\\mathbb N$ (i.e. $k=3,6,9,\\dots$),\n$$D(k,(\\mathbb Z/k\\mathbb Z)^2)<D(k,\\mathbb Z^2).$$",
+   "source_tex": "\\label{conj:D(k,Z/kZ)} For every $k\\in 3\\N$, $D(k,(\\Z/k\\Z)^2)<D(k,\\Z^2)$.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2606.12880-03",
+   "label": null,
+   "attribution": null,
+   "statement": "Let $k\\ge 3$ with $3\\mid k$, and consider the discrete torus $T_k=(\\mathbb{Z}/k\\mathbb{Z})^2$. The lines of $T_k$ are the $4k$ sets $\\{(x,y): x=c\\}$, $\\{(x,y): y=c\\}$, $\\{(x,y): x-y=c\\}$ and $\\{(x,y): x+y=c\\}$ for $c\\in\\mathbb{Z}/k\\mathbb{Z}$ (columns, rows, diagonals and antidiagonals, taken mod $k$). Conjecture: there is no subset $A\\subseteq T_k$ such that $|L\\cap A|=2$ for every such line $L$. (Equivalently, by the paper, $D(k,\\mathbb{Z}^2)<1-2/k$ for all $k\\in 3\\mathbb{N}$, where $D$ is the maximum density of a configuration in $\\mathbb{Z}^2$ that avoids near-$k$-in-a-row; the set $A$ is the complement of a configuration of density $1-2/k$.) This is a \"2-fold toroidal queens\" non-existence statement.",
+   "source_tex": "{(Restatement of Conjecture \\ref{conj:D(k,Z2)})}\n    For every $k\\in 3\\N$, there is no subset $A\\subseteq (\\Z/k\\Z)^2$ satisfying $|L\\cap A|=2$ for every axis-parallel or diagonal line $L$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2606.12880-04",
+   "label": "conj:ult",
+   "attribution": null,
+   "statement": "Let $k\\in 3\\mathbb{N}=\\{3,6,9,\\dots\\}$ and consider the discrete torus $T_k=(\\mathbb{Z}/k\\mathbb{Z})^2$. Its lines are the $4k$ sets $\\{(x,y): y=c\\}$ (rows), $\\{(x,y): x=c\\}$ (columns), $\\{(x,y): x-y\\equiv c\\}$ (diagonals) and $\\{(x,y): x+y\\equiv c\\}$ (anti-diagonals), for $c\\in\\mathbb{Z}/k\\mathbb{Z}$, all taken mod $k$ (with wraparound). Each line has $k$ points, and each point lies on exactly 4 lines.\n\nConjecture (as stated): for every $k\\in 3\\mathbb{N}$ there is no subset $A\\subseteq T_k$ with $|A|\\le 2k+2$ such that $|L\\cap A|\\ge 2$ for every line $L$.\n\nRemarks: (i) Double counting gives $4|A|=\\sum_L |L\\cap A|\\ge 8k$, so such an $A$ needs $|A|\\ge 2k$; the conjecture says the slack of at most 2 points never suffices. (ii) Taken literally, the statement is FALSE for $k=3$: $2k+2=8$, and $A=T_3\\setminus\\{p\\}$ has 8 points and meets every 3-point line in at least 2 points. Just before this, the paper's argument concerns $k\\in 3\\mathbb{N}\\setminus\\{3\\}$, which suggests that is the intended range. The real content is the case $k\\ge 6$, $3\\mid k$.",
+   "source_tex": "\\label{conj:ult}\n    For every $k\\in 3\\N$, there is no subset $A\\subseteq (\\Z/k\\Z)^2$ with $|A|\\leq 2k+2$ satisfying $|L\\cap A|\\geq 2$ for every axis-parallel or diagonal line $L$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2606.12880-05",
+   "label": "conj:[k]^d",
+   "attribution": null,
+   "statement": "Let $k\\ge 2$, $d\\ge 1$ and $[k]=\\{1,\\dots,k\\}$. A \\emph{line} in $[k]^d$ is a set of $k$ points $\\{(f_1(t),\\dots,f_d(t)) : t\\in[k]\\}$, where each $f_i$ is either constant, $f_i(t)=t$, or $f_i(t)=k+1-t$, and not all $f_i$ are constant. These are the winning lines of $k^d$ tic-tac-toe; there are $((k+2)^d-k^d)/2$ of them, including axis-parallel lines, face diagonals and space diagonals. A set $S\\subseteq[k]^d$ is a \\emph{configuration} (it avoids a near $k$-in-a-row) if $|L\\cap S|\\le k-2$ for every line $L$. Equivalently, the complement $A=[k]^d\\setminus S$ meets every line in at least $2$ points. Define $D(k,[k]^d)=\\max\\{|S|/k^d : S \\text{ a configuration}\\}$. The axis-parallel lines in one direction partition the board, so $D(k,[k]^d)\\le 1-2/k$ trivially.\n\\textbf{Conjecture.} For every $k\\ge 2$ and every $d\\ge 1$, $D(k,[k]^d)=1-\\frac{2}{k}$. Equivalently, there is a set $S$ with $|S|=(k-2)k^{d-1}$ that meets every line in at most $k-2$ points. Such an $S$ must meet every axis-parallel line in exactly $k-2$ points.\nAmbiguity: the excerpt does not quote the paper's definition of lines in $[k]^d$. We assume the standard tic-tac-toe (geometric/combinatorial) lines described above. The paper proves the case $d=2$ and the case where $k/2\\in\\mathbb N$ is coprime to $d!$.",
+   "source_tex": "\\label{conj:[k]^d}\n    For every $k\\in\\N_{\\geq 2}$ and $d\\in\\N$, $D(k,[k]^d)=1-\\frac{2}{k}$.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Posets & Lattices"
+}

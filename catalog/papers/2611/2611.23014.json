@@ -1,0 +1,63 @@
+{
+ "arxiv": "2611.23014",
+ "version": "v1",
+ "title": "Stratonovich Waves Driven by Space-Time Gaussian Noise",
+ "authors": [
+  "Le Chen"
+ ],
+ "date": "2026-11-17",
+ "category": "math.PR",
+ "area": "Probability & Statistics",
+ "abstract": "Motivated by Xia Chen's moment conjecture, we determine the exact second-moment asymptotics of the Stratonovich hyperbolic Anderson model in dimensions $d\\in\\{1,2,3\\}$, driven by a centered Gaussian noise with temporal covariance $|s-t|^{-α_0}$ and an even, nonnegative, positive-definite tempered Radon spatial covariance $Γ$ homogeneous of order $-α$, where $0<α_0<1$, $0<α<d$ or $α=d=1$, and $α+α_0<2$. For initial displacement one and velocity zero, our main result is that $T^{-κ}\\log\\mathbb{E}u^2(T,x)$ converges, for every fixed $x$, to a constant $C_2(Γ,α_0)$, where $κ=(4-α-α_0)/(3-α)$. The constant is given by an intrinsic variational formula: a supremum over nonnegative smooth compactly supported space-time controls of twice the time integral of the square root of a Rayleigh value built from the covariance mean, minus half of the covariance variance. The variational class includes controls that do not separate in time and space, and the formula retains the original covariance amplitude, kinetic coefficient one and Gaussian cost. The constant is positive and finite when $Γ\\neq0$. An independent upper bound establishes finiteness at the scale $T^κ$. The identification of the constant combines Gaussian phase operators, convergence from the regularized noise, estimates uniform in the spatial localization radius, and finite optimization with nonnegative Gram entries. We also bound the constant through spatial energies and occupation measures, with explicit bounds for spatial white noise in one dimension. The work was developed with AI assistance; the proofs have not yet been checked line by line by a human reader, and a public verification ledger records the status of each result.",
+ "problems": [
+  {
+   "id": "2611.23014-01",
+   "label": "Conj:allp",
+   "attribution": null,
+   "statement": "Let $d\\in\\{1,2,3\\}$ and consider the Stratonovich hyperbolic Anderson model\n$$\\partial_t^2 u(t,x)=\\Delta u(t,x)+u(t,x)\\,\\dot W(t,x),\\qquad u(0,x)=1,\\ \\partial_t u(0,x)=0,$$\non $\\mathbb R_+\\times\\mathbb R^d$, where $\\dot W$ is a centered Gaussian noise with covariance $\\mathbb E[\\dot W(s,x)\\dot W(t,y)]=|s-t|^{-\\alpha_0}\\Gamma(x-y)$, $0<\\alpha_0<1$, and $\\Gamma$ is an even, nonnegative, positive-definite tempered Radon measure (or function) homogeneous of order $-\\alpha$, i.e. $\\Gamma(cx)=c^{-\\alpha}\\Gamma(x)$, with $0<\\alpha<d$ or $\\alpha=d=1$ (1-d spatial white noise), and $\\alpha+\\alpha_0<2$; the solution is the one given by the Stratonovich chaos/Wiener-series representation in the source (X. Chen, \"time-dependency\" paper, hypotheses (1.2),(1.3),(1.8),(1.9)). Set $\\kappa=(4-\\alpha-\\alpha_0)/(3-\\alpha)$. Let\n$$L^*=(3-\\alpha)\\Big(\\frac{(4-\\alpha-2\\alpha_0)^{(4-\\alpha-2\\alpha_0)/2}}{2^3(4-\\alpha-\\alpha_0)^{4-\\alpha-\\alpha_0}}\\Big(\\frac{2\\mathcal E}{2-\\alpha}\\Big)^{(2-\\alpha)/2}\\Big)^{1/(3-\\alpha)},$$\nwhere $\\mathcal E$ is the variational quantity in (1.11)–(1.13) of the source paper (not reproduced here). Conjecture (Xia Chen, (1.22)): for every $p=1,2,\\dots$ and every $x$,\n$$\\lim_{t\\to\\infty}t^{-\\kappa}\\log\\mathbb E|u(t,x)|^p=p^{(4-\\alpha)/(3-\\alpha)}L^*.$$\nAmbiguities: the definition of $\\mathcal E$ is not given in this excerpt, and the present paper states that the printed normalization of the variational constants (hence of $L^*$) \"requires normalization clarification\"; even the case $p=1$ (existence of the limit and its equality with $L^*$) is unproved. The present paper identifies the $p=2$ limit as an intrinsic variational constant $C_2(\\Gamma,\\alpha_0)$ but does not show it equals $2^{(4-\\alpha)/(3-\\alpha)}L^*$.",
+   "source_tex": "\\label{Conj:allp}\n  For $p = 1,2,\\dots$,\n  \\[\n    \\lim_{t\\to\\infty}t^{-\\kappa}\\log\\E|u(t,x)|^p\n    =p^{\\frac{4-\\alpha}{3-\\alpha}}L^*.\n  \\]",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2611.23014-02",
+   "label": "Conj:positive-control-compactness",
+   "attribution": "Compactness of an optimizing sequence",
+   "statement": "Setting: the Stratonovich hyperbolic Anderson model in $d=1$ driven by centered Gaussian noise with temporal covariance $|s-t|^{-a}$, $0<a<1$, and spatial covariance $\\Gamma=c\\delta_0$, $c>0$ (spatial white noise). Initial displacement is 1 and initial velocity is 0. The paper proves that $T^{-\\kappa}\\log\\mathbb E u^2(T,x)\\to C_2(\\Gamma,a)$ with $\\kappa=(4-\\alpha-a)/(3-\\alpha)$, where $\\alpha=1$ here. The paper states $C_2$ as a variational formula: $C_2(c\\delta_0,a)=\\sup_{\\Psi\\in\\mathcal C_{\\mathrm{pos}}} J_a(\\Psi)$.\n\nLet $I=(0,1)$. Let $H_a$ be the completion of real $C_c^\\infty(I\\times\\mathbb R)$ functions, taken modulo covariance-null functions, under the norm\n$$\\|\\Phi\\|_{H_a}^2=c\\int_{I^2}|s-t|^{-a}\\int_{\\mathbb R}\\Phi(s,x)\\Phi(t,x)\\,dx\\,ds\\,dt.$$\nFor $\\Psi\\in\\mathcal C_{\\mathrm{pos}}$ (nonnegative smooth compactly supported space-time controls, defined in the paper's eq. (intro-control-class)), set\n$$J_a(\\Psi)=2\\int_I\\sqrt{\\mathcal R_\\Psi(s)}\\,ds-\\tfrac12\\|\\Psi\\|_{H_a}^2,$$\nwhere $\\mathcal R_\\Psi(s)$ is a \"Rayleigh value\" built from the covariance mean of $\\Psi$, defined in the paper's eq. (intro-control-rate). Write $(\\tau_y\\Psi)(s,x)=\\Psi(s,x+y)$.\n\nConjecture: for every $c>0$ and $0<a<1$ there exist $\\Psi_j\\in\\mathcal C_{\\mathrm{pos}}$, $y_j\\in\\mathbb R$ and a nonzero $\\Phi_*\\in H_a$ such that $J_a(\\Psi_j)\\to C_2(c\\delta_0,a)$ and $\\|\\tau_{y_j}\\Psi_j-\\Phi_*\\|_{H_a}\\to0$.\n\nAmbiguity: the excerpt does not give the exact definitions of $\\mathcal C_{\\mathrm{pos}}$ and of the Rayleigh value $\\mathcal R_\\Psi(s)$. They are only described as built from the covariance mean, with kinetic coefficient 1. Without them the functional is not fully pinned down.",
+   "source_tex": "\\label{Conj:positive-control-compactness}\n  For every $c > 0$ and $0 < a < 1$, there are\n  $\\Psi_j \\in \\mathcal{C}_{\\mathrm{pos}}$, spatial translations $y_j \\in \\R$\n  and a nonzero $\\Phi_* \\in H_a$ such that\n  \\[\n    J_a(\\Psi_j)\\longrightarrow C_2(c\\delta_0,a),\n    \\qquad\n    \\|\\tau_{y_j}\\Psi_j-\\Phi_*\\|_{H_a}\\longrightarrow0.\n  \\]",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2611.23014-03",
+   "label": "Conj:white-first-correction",
+   "attribution": "First correction in the spatial-white case",
+   "statement": "Setting (from Le Chen, \"Stratonovich Waves Driven by Space-Time Gaussian Noise\"). Consider the Stratonovich hyperbolic Anderson model $\\partial_t^2 u = \\partial_x^2 u + u\\,\\dot W$ in $d=1$, with initial data $u(0,\\cdot)=1$, $\\partial_t u(0,\\cdot)=0$, driven by a centered Gaussian noise with temporal covariance $|s-t|^{-a}$, $0<a<1$, and spatial covariance $\\Gamma=c\\,\\delta_0$ (spatial white noise), $c>0$. Here $\\alpha=d=1$, so $\\kappa=(3-a)/2$ and the paper proves $T^{-\\kappa}\\log\\mathbb E u^2(T,x)\\to C_2(c\\delta_0,a)\\in(0,\\infty)$.\n\nThe constant is given by the variational formula\n$$C_2(c\\delta_0,a)=\\sup_{\\Psi\\in\\mathcal C_{\\rm pos}} J_a(\\Psi),\\qquad J_a(\\Psi)=2\\int_0^1\\sqrt{\\mathcal R_\\Psi(s)}\\,ds-\\tfrac12\\|\\Psi\\|_{H_a}^2,$$\nwhere $\\mathcal C_{\\rm pos}$ is the class of nonnegative smooth compactly supported controls $\\Psi$ on $I\\times\\mathbb R$, $I=(0,1)$,\n$$\\|\\Psi\\|_{H_a}^2=c\\int_{I^2}|s-t|^{-a}\\int_{\\mathbb R}\\Psi(s,x)\\Psi(t,x)\\,dx\\,ds\\,dt,$$\nand $\\mathcal R_\\Psi(s)$ is a Rayleigh value (kinetic coefficient one) built from the covariance mean of $\\Psi$ at time $s$ (i.e. from the potential $x\\mapsto c\\int_I|s-t|^{-a}\\Psi(t,x)\\,dt$), defined precisely in equation (E:intro-control-rate) of the paper — NOT reproduced in the available excerpt, so the exact definition of $\\mathcal R_\\Psi$ is missing here. The static limit is $C_2(c\\delta_0,a)\\to 2\\sqrt c/3$ as $a\\downarrow0$ (common limit of the paper's upper and lower bounds).\n\nConjecture. For each fixed $c>0$,\n$$\\lim_{a\\downarrow0}\\frac1a\\left(\\frac{3\\,C_2(c\\delta_0,a)}{2\\sqrt c}-1\\right)=\\frac34,$$\ni.e. $C_2(c\\delta_0,a)=\\frac{2\\sqrt c}{3}\\bigl(1+\\tfrac34 a+o(a)\\bigr)$.",
+   "source_tex": "\\label{Conj:white-first-correction}\n  For each fixed $c > 0$,\n  \\[\n    \\lim_{a\\downarrow0}\\frac1a\n    \\left(\\frac{3C_2(c\\delta_0,a)}{2\\sqrt c}-1\\right)\n    =\\frac34.\n  \\]",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2611.23014-04",
+   "label": "Conj:intrinsic-even-moments",
+   "attribution": "Higher even-moment asymptotics",
+   "statement": "Setting (Hypothesis H:homog of the source). Let $d\\in\\{1,2,3\\}$. Let $\\dot W$ be a centered Gaussian noise on $\\mathbb{R}_+\\times\\mathbb{R}^d$ with covariance $\\mathbb{E}[\\dot W(s,x)\\dot W(t,y)] = |s-t|^{-\\alpha_0}\\,\\Gamma(x-y)$, where $0<\\alpha_0<1$ and $\\Gamma\\neq 0$ is an even, nonnegative, positive-definite tempered Radon measure on $\\mathbb{R}^d$, homogeneous of order $-\\alpha$ (i.e. $\\Gamma(c\\,\\cdot)=c^{-\\alpha}\\Gamma$ in the distributional sense), with either $0<\\alpha<d$ or $\\alpha=d=1$ (spatial white noise in $d=1$), and $\\alpha+\\alpha_0<2$. Let $u$ be the canonical Stratonovich solution (defined in the source as the limit of solutions driven by regularized noise) of the hyperbolic Anderson model\n$$\\partial_t^2 u(t,x) = \\Delta u(t,x) + u(t,x)\\,\\dot W(t,x),\\qquad u(0,\\cdot)=1,\\ \\partial_t u(0,\\cdot)=0.$$\nSet $\\kappa=(4-\\alpha-\\alpha_0)/(3-\\alpha)$. The source's main theorem proves that for every fixed $x$, $\\lim_{t\\to\\infty} t^{-\\kappa}\\log\\mathbb{E}[u(t,x)^2] = C_2(\\Gamma,\\alpha_0)\\in(0,\\infty)$, where $C_2$ is given by an intrinsic variational formula: a supremum over nonnegative smooth compactly supported space-time controls $\\Psi$ of $I_\\Psi - v_\\Psi/2$, with $I_\\Psi$ equal to twice the time integral of the square root of a Rayleigh quotient (top of the spectrum of $\\Delta$ plus a potential built from the covariance mean of the Gaussian shift associated to $\\Psi$, kinetic coefficient one) and $v_\\Psi$ the covariance variance (Gaussian cost). (The precise definitions of $I_\\Psi$, $v_\\Psi$ are in the source and not reproduced here.)\n\nConjecture. For each fixed even integer $p\\ge 4$ and each fixed $x\\in\\mathbb{R}^d$,\n$$\\lim_{t\\to\\infty} t^{-\\kappa}\\log \\mathbb{E}|u(t,x)|^p = \\Big(\\frac{p}{2}\\Big)^{\\frac{4-\\alpha}{3-\\alpha}}\\, C_2(\\Gamma,\\alpha_0).$$\n(Equivalently, the limit equals $\\sup_\\Psi\\{ p I_\\Psi - v_\\Psi/2\\}$ suitably normalized; the source proves this homogeneity of the variational values, so what is open is identifying the $p$-th moment limit with the variational value.)",
+   "source_tex": "\\label{Conj:intrinsic-even-moments}\n  Under Hypothesis~\\ref{H:homog}, let $u$ be the canonical Stratonovich\n  solution with initial data $(1,0)$. For each fixed even integer $p \\ge 4$\n  and each fixed $x \\in \\R^d$,\n  \\begin{equation}\\label{E:future-even-moments}\n    \\lim_{t\\to\\infty}t^{-\\kappa}\\log\\E|u(t,x)|^p\n    =\\left(\\frac{p}{2}\\right)^{\\frac{4-\\alpha}{3-\\alpha}}\n    C_2(\\Gamma,\\alpha_0).\n  \\end{equation}\n  Here $C_2$ is the intrinsic constant in\n  Theorem~\\ref{T:intro-second-moment}.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Probability"
+}

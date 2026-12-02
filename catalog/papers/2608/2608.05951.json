@@ -1,0 +1,29 @@
+{
+ "arxiv": "2608.05951",
+ "version": "v1",
+ "title": "Erdős--Ko--Rado and Hilton--Milner Theorems in the Partition Lattice",
+ "authors": [
+  "Mengyu Cao",
+  "Jiaqi Liao",
+  "Haixiang Zhang"
+ ],
+ "date": "2026-08-06",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "Let $M_n=M(K_{n+1})$ be the graphic matroid of the complete graph, and let $\\mathcal{F}_k(M_n)$ be its rank-$k$ flats. We study families $\\mathcal{A}\\subseteq\\mathcal{F}_k(M_n)$ satisfying $\\mathrm{rk}(A\\wedge B)\\ge t$ for all $A,B\\in\\mathcal{A}$. For $t=1$, this problem is exactly equivalent to Czabarka's partition-EKR conjecture, first introduced in print by P.~L. Erdős and L.~A. Székely~\\cite{ErdosSzekelyHigher}. We prove the corresponding Erdős--Ko--Rado theorem in the explicit linear range $n+1\\ge8k$, giving a constant-factor advance toward the conjectured sharp range $n\\ge2k$. For every fixed $t$, we further prove an Erdős--Ko--Rado theorem under an explicit condition of order $O_t(k^2)$ on the block number $n+1-k$, with equality only for a full $t$-star. We also determine the largest nontrivial intersecting families under an explicit $O(k^6)$ threshold and characterize the unique extremal family up to isomorphism.",
+ "problems": [
+  {
+   "id": "2608.05951-01",
+   "label": "conj:sharp-EKR-t1",
+   "attribution": "Czabarka's partition-EKR conjecture",
+   "statement": "Let $\\Omega_n=\\{0,1,\\dots,n\\}$ and $M_n=M(K_{n+1})$ the graphic matroid of the complete graph on $\\Omega_n$. Its flats are in bijection with set partitions of $\\Omega_n$ (a flat = set of edges whose both ends lie in a common block); a flat has rank $k$ iff the partition has exactly $n+1-k$ blocks. Let $\\mathcal F_k(M_n)$ be the set of rank-$k$ flats, i.e. partitions of $\\Omega_n$ into $n+1-k$ blocks; $|\\mathcal F_k(M_n)|=S(n+1,n+1-k)$ (Stirling number of the second kind). The meet $A\\wedge B$ of two flats is their intersection as edge sets (the common refinement of the partitions); $\\mathrm{rk}(A\\wedge B)\\ge 1$ means some pair $\\{x,y\\}\\subseteq\\Omega_n$ lies in a common block of both partitions. A nonempty family $\\mathcal A\\subseteq\\mathcal F_k(M_n)$ is intersecting if $\\mathrm{rk}(A\\wedge B)\\ge1$ for all $A,B\\in\\mathcal A$. Notation $\\left[{n-1\\atop k-1}\\right]$ denotes the number of rank-$(k-1)$ flats of $M_{n-1}$, i.e. $S(n,n+1-k)$ (the paper's macro is not defined in the excerpt; this reading is the one consistent with the equality case, since a full edge-star $\\{A\\in\\mathcal F_k(M_n): xy\\in A\\}$ for a fixed edge $xy$ has exactly $S(n,n+1-k)$ members after contracting $x,y$).\n\nConjecture (Czabarka): for all $k\\ge2$ and $n\\ge 2k$, every intersecting $\\mathcal A\\subseteq\\mathcal F_k(M_n)$ satisfies $|\\mathcal A|\\le S(n,n+1-k)$. Strengthening (the paper's): equality holds only if $\\mathcal A$ is a full edge-star. Known: true (with uniqueness) when $n+1\\ge 8k$ (this paper); true for each fixed $k$ and $n$ large (Kupavskii).",
+   "source_tex": "\\label{conj:sharp-EKR-t1}\nLet $k\\ge2$ and $n\\ge2k$.  If\n$\\A\\subseteq\\F_k(M_n)$ is intersecting, then\n\\[\n |\\A|\\le\\sbinom{n-1}{k-1}.\n\\]\nThe displayed inequality is Czabarka's conjecture.  We further conjecture\nthat equality holds only for a full edge-star.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Matroids"
+}

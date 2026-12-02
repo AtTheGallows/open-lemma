@@ -1,0 +1,30 @@
+{
+ "arxiv": "2606.20043",
+ "version": "v2",
+ "title": "Improved bound on symmetric differences of intersecting families",
+ "authors": [
+  "Lihua Feng",
+  "Zejun Huang",
+  "Qifan Wang",
+  "Yongjiang Wu"
+ ],
+ "date": "2026-06-18",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "For a family $\\mathcal{F}$, it is called intersecting if $F\\cap F'\\neq \\emptyset$ for all $F,F'\\in\\mathcal{F}$. We use $\\mathcal{SD}(\\mathcal{F}) = \\{F \\triangle G : F, G \\in \\mathcal{F}\\}$ to denote the family of symmetric differences of $\\mathcal{F}$. In 2023, Frankl, Kiselev and Kupavskii conjectured that for any intersecting family $\\mathcal{F} \\subseteq \\binom{[n]}{k}$ with $n > 10k$, the inequality $|\\mathcal{SD}(\\mathcal{F})| \\le \\sum_{\\ell=0}^{k-1} \\binom{n-1}{2\\ell}$ holds. They further observed that a proof for the range $n>3k^2$ could likely be obtained via arguments similar to those in their earlier work, though no detailed derivation was given. In this paper, we establish the conjecture under the conditions $n\\ge 100k\\ln k$ and $k\\ge 50$. We also determine the extremal families, which are precisely a certain class of stars. A concentration inequality plays a central role in the proof.",
+ "problems": [
+  {
+   "id": "2606.20043-01",
+   "label": null,
+   "attribution": "Frankl, Kiselev, Kupavskii",
+   "statement": "Let $[n]=\\{1,\\dots,n\\}$ and $\\binom{[n]}{k}$ the family of all $k$-element subsets of $[n]$. A family $\\mathcal F\\subseteq\\binom{[n]}{k}$ is intersecting if $F\\cap F'\\neq\\emptyset$ for all $F,F'\\in\\mathcal F$. For a family $\\mathcal F$, define $\\mathcal{SD}(\\mathcal F)=\\{F\\triangle G : F,G\\in\\mathcal F\\}$, where $F\\triangle G=(F\\cup G)\\setminus(F\\cap G)$. Pairs with $F=G$ are allowed, so $\\emptyset\\in\\mathcal{SD}(\\mathcal F)$ whenever $\\mathcal F\\neq\\emptyset$. $\\mathcal{SD}(\\mathcal F)$ is a set, so repeated symmetric differences count once.\n\nConjecture (Frankl–Kiselev–Kupavskii, 2023): for all positive integers $k,n$ with $n>10k$, every intersecting family $\\mathcal F\\subseteq\\binom{[n]}{k}$ satisfies\n$$|\\mathcal{SD}(\\mathcal F)|\\le \\sum_{\\ell=0}^{k-1}\\binom{n-1}{2\\ell}.$$\nThe right-hand side equals $|\\mathcal{SD}(\\mathcal S_x)|$ for the full star $\\mathcal S_x=\\{F\\in\\binom{[n]}{k}: x\\in F\\}$.\n\nKnown: the paper proves this for $n\\ge 100k\\ln k$ and $k\\ge 50$, with equality only for stars $\\mathcal F\\subseteq\\mathcal S_x$ such that $|\\mathcal{SD}(\\mathcal F)|=|\\mathcal{SD}(\\mathcal S_x)|$. The open part is the remaining range: $10k<n<100k\\ln k$, or $k<50$ with $n>10k$.",
+   "source_tex": "Let $\\mathcal{F}\\subseteq\\binom{[n]}{k}$ be an intersecting family with $n>10k$. Then\n$$\n|\\mathcal{SD}(\\mathcal{F})|\\le\\sum_{\\ell=0}^{k-1}\\binom{n-1}{2\\ell}.\n$$",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Hypergraphs & Set Systems"
+}

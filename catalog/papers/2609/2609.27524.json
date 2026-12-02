@@ -1,0 +1,29 @@
+{
+ "arxiv": "2609.27524",
+ "version": "v1",
+ "title": "On the Tutte polynomial of series-parallel posets",
+ "authors": [
+  "Jianxuan Luo",
+  "Tingzeng Wu",
+  "Hong-Jian Lai"
+ ],
+ "date": "2026-09-23",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "The Tutte polynomial is a bivariate polynomial that has been extensively studied in graph and matroid theory. Gordon was the first to study the Tutte polynomial $T(P;x,y)$ of the greedoid induced by a poset $P$, including the special case of series-parallel posets. In particular, Gordon and McMahon conjectured that, for any two series-parallel posets $P$ and $Q$, the equality $T(P;x,y)=T(Q;x,y)$ holds if and only if $P\\cong Q$. In studying this conjecture, Gordon introduced a subclass $\\mathcal{P}$ of series-parallel posets and proved that this equivalence holds for all $P,Q\\in\\mathcal{P}$. In this paper, we introduce a new subclass $\\mathrm H$ of series-parallel posets and prove that $\\mathcal P\\subseteq\\mathrm H$. Moreover, we show that, for every $P\\in\\mathrm H$ and every $Q\\in\\mathrm{SP}$, the equality $T(P;x,y)=T(Q;x,y)$ holds if and only if $P\\cong Q$, thereby extending Gordon's result.",
+ "problems": [
+  {
+   "id": "2609.27524-01",
+   "label": "conj:reconstruction",
+   "attribution": null,
+   "statement": "**Posets.** All posets are finite. For disjoint posets $P,Q$: the *direct (disjoint) sum* $P+Q$ is the poset on $P\\cup Q$ where $x\\le y$ iff both lie in $P$ and $x\\le_P y$, or both lie in $Q$ and $x\\le_Q y$. The *ordinal sum* $P\\oplus Q$ has the same relations plus $x\\le y$ for every $x\\in P$, $y\\in Q$. A nonempty poset is *series-parallel* (class $\\mathrm{SP}$) if, up to isomorphism, it can be built from the one-element poset $\\mathbf 1$ by repeated direct sums and ordinal sums. Equivalently, these are the finite N-free posets.\n\n**Poset greedoid and Tutte polynomial.** Let $P$ have $n$ elements and ground set $E=P$. The greedoid induced by $P$ (the poset antimatroid) has as feasible sets the order ideals (down-sets) of $P$. The rank of $A\\subseteq E$ is $r(A)=\\max\\{|I|: I\\subseteq A,\\ I \\text{ an order ideal}\\}$. The largest ideal inside $A$ is unique, namely $\\{a\\in A: \\downarrow a\\subseteq A\\}$. The Tutte polynomial is\n$$T(P;x,y)=\\sum_{A\\subseteq E}(x-1)^{r(E)-r(A)}(y-1)^{|A|-r(A)},\\qquad r(E)=n.$$\nAn equivalent form follows by grouping subsets $A$ according to their largest contained ideal $I$. Such an $A$ is exactly $I$ together with any subset of $P\\setminus I$ that avoids $\\min(P\\setminus I)$. This gives\n$$T(P;x,y)=\\sum_{I \\text{ ideal of } P}(x-1)^{\\,n-|I|}\\,y^{\\,n-|I|-m(I)},$$\nwhere $m(I)$ is the number of minimal elements of $P\\setminus I$.\n\n**Conjecture (Gordon–McMahon 2022).** For all $P,Q\\in\\mathrm{SP}$: $T(P;x,y)=T(Q;x,y)$ if and only if $P\\cong Q$.\n\n**Convention note.** The source does not restate whether feasible sets are down-sets or up-sets. Switching conventions replaces $P$ by its dual $P^*$, and $\\mathrm{SP}$ is closed under duality, so the truth of the conjecture does not depend on this choice.\n\n**Known results.** It is known for $P,Q$ in Gordon's subclass $\\mathcal P$, which is generated from $\\mathbf 1$ by $P\\mapsto P\\oplus\\mathbf n$, $+$ and duality. The paper extends this to the case $P\\in\\mathrm H$, $Q\\in\\mathrm{SP}$.",
+   "source_tex": "(\\cite{GordonMcMahon2022})\\label{conj:reconstruction}\nLet $P$ and $Q$ be any two series-parallel posets. Then\n\\begin{eqnarray*}\\label{eq:conj}\nT(P;x,y)=T(Q;x,y)\\quad\\text{if and only if}\\quad P\\cong Q.\n\\end{eqnarray*}",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Algebraic Combinatorics"
+}

@@ -1,0 +1,51 @@
+{
+ "arxiv": "2609.15166",
+ "version": "v2",
+ "title": "On the largest prime factors less than $y$ of consecutive shifted primes",
+ "authors": [
+  "Zhiyuan Yang"
+ ],
+ "date": "2026-09-14",
+ "category": "math.NT",
+ "area": "Number Theory",
+ "abstract": "For an integer $n > 1$, let $P^+(n)$ be the largest prime factor of $n$, and let $P_y^+(n)$ denote the largest prime factor of $n$ not exceeding $y$. One of Erdős and Turán's conjectures asserts that the asymptotic density of integers $n$ satisfying $P^+(n)<P^+(n+1)$ is $1/2$. Furthermore, Wang conjectures that for $x\\rightarrow\\infty$, one has $\\#\\{p\\leq x:P^+(p-1)<P^+(p+1)\\}\\sim π(x)/2$. In this paper, we show the following results. For any $3\\leq y\\ll x^{o(1)}$, for $x\\rightarrow\\infty$, we have \\begin{align*} &\\#\\{n\\leq x:P^+_y(n)<P^+_y(n+1)\\}\\sim \\frac{1}{2}x, \\\\&\\#\\{p\\leq x:P^+_y(p-1)<P^+_y(p+1)\\}\\sim \\frac{1}{2}π(x), \\end{align*} where the first result extends a previous range $3\\leq y\\ll \\exp(\\log x/(100\\log\\log x))$ due to Rivat (2001). For any $0<α<17/32$, let $y=x^α$. Then there exists $h(α)>0$ such that \\begin{align*} \\#\\{p\\leq x:P_y^+(p-1)<P_y^+(p+1)\\}\\geq(h(α)+o(1))π(x). \\end{align*} In particular, the function $h$ satisfies $\\lim_{α\\rightarrow 0^+}h(α)=1/2$. Similar result also holds for $\\#\\{n\\leq x:P_y^+(n)<P_y^+(n+1)\\}$, which improves a previous result $\\lim_{α\\rightarrow 0^+} h(α)=1/4$ due to Wang (2019).",
+ "problems": [
+  {
+   "id": "2609.15166-01",
+   "label": null,
+   "attribution": null,
+   "statement": "For an integer $n\\ge 1$ let $P^+(n)$ denote the largest prime factor of $n$, with the convention $P^+(1)=1$. Conjecture (Erdős–Turán, 1930s): as $x\\to\\infty$,\n$$\\#\\{n\\le x:\\ P^+(n)<P^+(n+1)\\}\\sim \\tfrac12 x,$$\ni.e. the set of positive integers $n$ with $P^+(n)<P^+(n+1)$ has natural asymptotic density exactly $1/2$. (Since $P^+(n)\\ne P^+(n+1)$ for all $n\\ge1$, this is equivalent to saying that the sets $\\{P^+(n)<P^+(n+1)\\}$ and $\\{P^+(n)>P^+(n+1)\\}$ have equal density.)",
+   "source_tex": "(Erd\\H{o}s-Turán) For $x\\rightarrow\\infty$, we have\n\t\t\\begin{align*}\n\t\t\t\\#\\{n\\leq x:P^+(n)<P^+(n+1)\\}\\sim \\frac{1}{2}x.\n\t\t\\end{align*}",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2609.15166-02",
+   "label": null,
+   "attribution": null,
+   "statement": "For an integer $n>1$ let $P^+(n)$ denote the largest prime factor of $n$. Conjecture: as $x\\to\\infty$,\n$$\\#\\{p\\le x:\\ p \\text{ prime},\\ P^+(p)<P^+(p+2)\\}\\to\\infty .$$\nRemark: for a prime $p$ we have $P^+(p)=p$. Every prime factor of $p+2$ other than $p+2$ itself is at most $(p+2)/3<p$. So $P^+(p+2)>p$ holds if and only if $p+2$ is prime. The statement is therefore exactly the twin prime conjecture: there are infinitely many primes $p$ such that $p+2$ is also prime. The paper calls it \"(twin prime)\" and presents it as a reformulation, not a new conjecture.",
+   "source_tex": "(twin prime) For $x\\rightarrow\\infty$, we have\n\t\t\\begin{align*}\n\t\t\t\\#\\{p\\leq x:P^+(p)<P^+(p+2)\\}\\rightarrow \\infty.\n\t\t\\end{align*}",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2609.15166-03",
+   "label": null,
+   "attribution": null,
+   "statement": "For an integer $n>1$ let $P^+(n)$ denote the largest prime factor of $n$. Let $\\pi(x)=\\#\\{p\\le x: p \\text{ prime}\\}$. Conjecture (Wang): as $x\\to\\infty$,\n$$\\#\\{p\\le x:\\ p \\text{ prime},\\ P^+(p-1)<P^+(p+1)\\}\\sim \\tfrac12\\,\\pi(x).$$\n(For $p=2$, $p-1=1$ has no prime factor; any convention for it is irrelevant asymptotically. For odd $p$, $P^+(p-1)\\neq P^+(p+1)$ unless both equal 2, which happens only for $p=3$, since $\\gcd(p-1,p+1)=2$.) Equivalently, the relative density among primes of those $p$ with $P^+(p-1)<P^+(p+1)$ equals $1/2$. The paper also states the generalized version: for $3\\le y\\le x$, with $P_y^+(n)$ the largest prime factor of $n$ not exceeding $y$, $\\#\\{p\\le x: P_y^+(p-1)<P_y^+(p+1)\\}\\sim \\pi(x)/2$; the paper proves this only for $y\\le x^{o(1)}$.",
+   "source_tex": "(Wang) For $x\\rightarrow\\infty$, we have\n\t\t\\begin{align*}\n\t\t\t\\#\\{p\\leq x:P^+(p-1)<P^+(p+1)\\}\\sim \\frac{1}{2}\\pi(x).\n\t\t\\end{align*}",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Analytic Number Theory"
+}

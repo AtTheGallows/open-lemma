@@ -1,0 +1,51 @@
+{
+ "arxiv": "2611.32862",
+ "version": null,
+ "title": "On the Fujii conjectures",
+ "authors": [
+  "Ziyu Neroli"
+ ],
+ "date": "2026-11-24",
+ "category": "math.NT",
+ "area": "Number Theory",
+ "abstract": "Using the Riemann hypothesis for the nonprincipal character modulo four, we disprove Fujii's first conjecture on exponential weights and prove his second conjecture on iterated weights by Mellin convolution [Proc. Japan Acad. Ser. A Math. Sci. 64 (1988), 260--263]. Further, we unify the two conjectures through a two-parameter family of Mellin kernels and prove that the prime race exhibits a phase transition.",
+ "problems": [
+  {
+   "id": "2611.32862-01",
+   "label": null,
+   "attribution": null,
+   "statement": "Let $\\chi_4$ be the nonprincipal Dirichlet character modulo 4, and assume the Riemann hypothesis for $L(s,\\chi_4)$ (zeros $1/2+i\\gamma$). Let $S_{a,r}(X)$ be the weighted prime-race sum of the paper (Fujii's sum with Mellin-kernel weight $K_{a,r}$, a two-parameter family with exponential weight at $r=1$, i.e. $S_{a,1}(X)$ is a sum over primes $p$ of $\\chi_4(p)$-type terms weighted by $\\exp(-(p/X)^a)$-like factors; the precise definition is NOT given in the supplied excerpt and must be taken from the paper). Let $\\alpha_*$ be the critical exponent defined by: for $0<a\\le\\alpha_*$, $S_{a,1}(X)<0$ for all $X>0$ and $S_{a,1}(X)\\to-\\infty$ as $X\\to\\infty$; for $a>\\alpha_*$, $\\limsup_{X\\to\\infty} S_{a,1}(X)=+\\infty$ and $\\liminf=-\\infty$. Conjecture: $\\alpha_*$ is the unique positive solution $a$ of\n$$4\\sum_{\\gamma>0}\\left|\\Gamma\\!\\left(\\frac{1/2+i\\gamma}{a}\\right)\\right|=\\Gamma\\!\\left(\\frac{1}{2a}\\right),$$\nwhere $1/2+i\\gamma$ runs over the zeros of $L(s,\\chi_4)$ with positive ordinate, counted with multiplicity. (The paper shows the left side divided by $\\Gamma(1/(2a))$ is continuous and strictly increasing in $a$, and that the unique crossing of 1 is at or below $\\alpha_*$; the conjecture is that equality holds.)",
+   "source_tex": "The critical exponent $\\alpha_*$ is the unique positive solution $a$ of\n\\[\n 4\\sum_{\\gamma>0}\\left|\\Gamma\\!\\left(\\frac{1/2+i\\gamma}{a}\\right)\\right|\n =\\Gamma\\!\\left(\\frac{1}{2a}\\right),\n\\]\nwhere $1/2+i\\gamma$ runs over the zeros of $L(s,\\chi_4)$ with positive ordinate, counted with multiplicity.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2611.32862-02",
+   "label": null,
+   "attribution": null,
+   "statement": "Setting (reconstructed from the fragment; the full definitions of S_{a,r}, K_{a,q} and g(a) are NOT given in the text, so this is partly an inference). Let chi_4 be the nonprincipal Dirichlet character mod 4. S_{a,1}(X) is Fujii's exponentially weighted prime-race sum, a sum over primes p of chi_4(p) times a weight depending on p and X with exponent a, and S_{a,r}(X) for r>0 is its r-th order Mellin-convolution (fractional iterated) version, obtained by convolving with kernels K_{a,q}. The Corollary in the text says that z -> -S_{a,r}(z^{-1/a}) is completely monotone iff r >= 1+g(a). The one-step convolution has density proportional to -S_{a,q}(t^{1/a})/t, which is continuous and nonnegative precisely for q >= g(a). So g(a) is the all-scale threshold: the least q such that S_{a,q}(X) <= 0 for all X>0 (this equivalence is inferred, not stated in the fragment).\nOn the iterated slice a=1, the paper proves S_{1,1/5}(4)>0, hence g(1)>1/5. A computer-assisted interval calculation (omitted from the text) isolates a unique solution (r_f, X_f) of S_{1,r_f}(X_f)=0 and d/dX S_{1,r_f}(X_f)=0 in the box 0.21977173175 <= r <= 0.21977173177, |log(X/3.9734443)| <= 1e-4. At this point d/dr S_{1,r}(X)<0 and d^2/dX^2 S_{1,r}(X)<0, which gives g(1) >= r_f.\nConjecture: g(1) = r_f, i.e. S_{1,r_f}(X) <= 0 for every X>0. Equivalently, the only obstruction to nonpositivity of S_{1,r} at all scales is the tangency local maximum near X_f ≈ 3.9734, and no other scale X (small or large) produces a positive value at r = r_f.\nAmbiguity: the exact definition of S_{a,r} and normalization are not in the supplied text, so the statement depends on the source paper.",
+   "source_tex": "The all-scale threshold on the iterated slice is $g(1)=r_f$.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2611.32862-03",
+   "label": "conj:merger",
+   "attribution": null,
+   "statement": "Context (reconstructed; the excerpt does not define the objects, so this is partly ambiguous). Let χ_4 be the nonprincipal Dirichlet character mod 4. S_{a,q}(X) is a two-parameter family of weighted prime sums (Fujii-type, with weight in χ_4(p) over primes p, exponential-type weight with exponent a>0 and an iterated/Mellin-convolution order q>0, so that S_{a,1} is Fujii's exponential-weight sum and S_{1,k} is the k-fold iterated one), defined via Mellin kernels K_{a,q}. Sign convention: S<0 means primes ≡3 mod 4 lead. From the text: g(a) is the threshold such that the Mellin-convolution density is continuous and nonnegative precisely for q≥g(a) (complete monotonicity of x↦-S_{a,q}(1/x) for q≥g(a)), and r_c(a) is a second critical order (apparently the threshold for S_{a,r}(X)<0 for all large X / eventual lead of primes ≡3 mod 4, so r_c(a)≤g(a)). Known (Theorem): r_c(1)<1/5<g(1), and r_c(a)=g(a) on an open interval containing the critical exponent α_*. Conjecture: there exists a_m>0 such that r_c(a)<g(a) for 0<a<a_m and r_c(a)=g(a) for all a≥a_m. The precise definitions of S_{a,q}, r_c, g are not given in the excerpt and must be taken from the paper.",
+   "source_tex": "\\label{conj:merger}\nThere is an exponent $a_{\\mathrm m}>0$ such that\n\\[\n \\begin{aligned}\n r_c(a)&<g(a) &&\\text{for }0<a<a_{\\mathrm m},\\\\\n r_c(a)&=g(a) &&\\text{for }a\\ge a_{\\mathrm m}.\n \\end{aligned}\n\\]",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Analytic Number Theory"
+}

@@ -1,0 +1,65 @@
+{
+ "arxiv": "2605.21718",
+ "version": "v2",
+ "title": "Reciprocals of Partition Polynomials",
+ "authors": [
+  "Evan Chen",
+  "Ken Ono",
+  "Jujian Zhang"
+ ],
+ "date": "2026-05-20",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "Ballantine--Beck--Feigon--Maurischat introduced the subsum polynomial \\[ \\operatorname{sp}(λ,x):=\\prod_i (1+x^{λ_i}) \\] attached to an integer partition $λ$, and studied rational functions obtained by summing reciprocals of these polynomials over natural classes of partitions. They posed ten conjectures which naturally divide into coprimality and divisibility questions, special-value and recurrence formulas, and coefficient-shape problems. We prove all of the conjectures in the first two families: the ordinary and binary coprimality/divisibility conjectures, and the odd and ternary special-value/recurrence conjectures. AxiomProver autonomously produced Lean/mathlib formalizations and machine-checkable proofs of these six conjectures, and also discovered a counterexample to the statement as printed; the corrected form remains open.",
+ "problems": [
+  {
+   "id": "2605.21718-01",
+   "label": "conj:conj1",
+   "attribution": null,
+   "statement": "For an integer partition $\\lambda=(\\lambda_1,\\dots,\\lambda_k)\\vdash n$, let $m_\\lambda(i)$ be the multiplicity of the part $i$ and define the subsum polynomial $\\operatorname{sp}(\\lambda,x)=\\prod_i(1+x^{\\lambda_i})$. Put $\\operatorname{den}^*(n,x)=\\prod_{i=1}^{n}(1+x^i)^{\\lfloor n/i\\rfloor}$, which is divisible by every $\\operatorname{sp}(\\lambda,x)$ with $\\lambda\\vdash n$. Define $h_\\lambda(x)=\\operatorname{den}^*(n,x)/\\operatorname{sp}(\\lambda,x)=\\prod_{i=1}^n(1+x^i)^{\\lfloor n/i\\rfloor-m_\\lambda(i)}$, $G(n,x)=\\gcd_{\\lambda\\vdash n}h_\\lambda(x)$ (monic gcd in $\\mathbb Z[x]$, a product of factors $1+x^i$), $\\operatorname{num}^*(n,x)=\\sum_{\\lambda\\vdash n}h_\\lambda(x)$, and\n$$\\operatorname{num}(n,x)=\\operatorname{num}^*(n,x)/G(n,x),\\qquad \\operatorname{den}(n,x)=\\operatorname{den}^*(n,x)/G(n,x),$$\nso that $\\sum_{\\lambda\\vdash n}1/\\operatorname{sp}(\\lambda,x)=\\operatorname{num}(n,x)/\\operatorname{den}(n,x)$. (Example: $\\operatorname{num}(4,x)=5x^{10}+8x^9+15x^8+14x^7+24x^6+20x^5+24x^4+14x^3+15x^2+8x+5$.)\n\nConjecture (Ballantine–Beck–Feigon–Maurischat, Conjecture 1 as printed): for every $n\\ge1$, $\\operatorname{num}(n,x)$ is irreducible over $\\mathbb Z$.\n\nCaveat / ambiguity: as printed the statement is false for trivial reasons: $\\operatorname{num}(1,x)=1$ is a unit, and $\\operatorname{num}(2,x)=2+2x+2x^2=2(1+x+x^2)$ has nontrivial content, so it is reducible in $\\mathbb Z[x]$. The abstract says a counterexample to the statement as printed was found and that \"the corrected form remains open\". This is very likely the conjecture meant. The natural corrected form is: for every $n\\ge2$, $\\operatorname{num}(n,x)$ is irreducible over $\\mathbb Q$ (equivalently, its primitive part is irreducible in $\\mathbb Z[x]$). The exact corrected wording used by the paper is not given in the excerpt.",
+   "source_tex": "\\label{conj:conj1}\nFor $n\\ge1$, the polynomial $\\num(n,x)$ is irreducible over $\\ZZ$.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2605.21718-03",
+   "label": "conj:conj3",
+   "attribution": null,
+   "statement": "For an integer partition $\\lambda=(\\lambda_1,\\lambda_2,\\dots)$ let $\\operatorname{sp}(\\lambda,x)=\\prod_i(1+x^{\\lambda_i})$ and let $m_\\lambda(i)$ be the multiplicity of $i$ as a part of $\\lambda$. For $n\\ge1$ let $\\mathcal P(n)$ be the set of all partitions of $n$, and define\n$$\\operatorname{sr}(n,x)=\\sum_{\\lambda\\in\\mathcal P(n)}\\frac{1}{\\operatorname{sp}(\\lambda,x)}.$$\nPut $h_\\lambda(x)=\\prod_{i=1}^{n}(1+x^i)^{\\lfloor n/i\\rfloor-m_\\lambda(i)}$, $G(n,x)=\\gcd_{\\lambda\\in\\mathcal P(n)}h_\\lambda(x)$ (in $\\mathbb Z[x]$, monic), and\n$$\\operatorname{num}(n,x)=\\frac{1}{G(n,x)}\\sum_{\\lambda\\in\\mathcal P(n)}h_\\lambda(x),\\qquad \\operatorname{den}(n,x)=\\frac{\\prod_{i=1}^n(1+x^i)^{\\lfloor n/i\\rfloor}}{G(n,x)},$$\nso that $\\operatorname{sr}(n,x)=\\operatorname{num}(n,x)/\\operatorname{den}(n,x)$. (These definitions of the ordinary versions are inferred from the restricted-class definitions given in the paper with $A=\\{1,2,3,\\dots\\}$; the paper proves that this fraction is in lowest terms, so $\\operatorname{num}(n,x)$ is the reduced numerator of $\\operatorname{sr}(n,x)$, normalized as above.)\n\nWrite $\\operatorname{num}(n,x)=\\operatorname{num}_0(n,x)+\\operatorname{num}_1(n,x)$, where $\\operatorname{num}_0$ collects the terms with even powers of $x$ and $\\operatorname{num}_1$ the terms with odd powers.\n\nConjecture (BBFM, Conj. 3): for every $n\\ge1$, $\\operatorname{num}_0(n,x)$ is unimodal; i.e. if $\\operatorname{num}_0(n,x)=\\sum_{k} a_{2k}x^{2k}$, the sequence $(a_0,a_2,a_4,\\dots,a_{2K})$ (with $2K$ the largest even exponent appearing) weakly increases up to some index and then weakly decreases.\n\nAmbiguities: the range of $n$ is not stated explicitly (presumably all $n\\ge1$); \"unimodal\" is taken to refer to the sequence of coefficients of the even powers only, indexed by $k$ (not the sequence with interspersed zeros, which would trivially fail).",
+   "source_tex": "\\label{conj:conj3}\nWrite $\\num(n,x)=\\num_0(n,x)+\\num_1(n,x)$, where $\\num_0$ contains the even\npowers of $x$ and $\\num_1$ contains the odd powers of $x$.  Then\n$\\num_0(n,x)$ is unimodal.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2605.21718-04",
+   "label": "conj:conj4",
+   "attribution": null,
+   "statement": "For an integer partition $\\lambda$ of $n$, let $m_\\lambda(i)$ be the multiplicity of the part $i$, and let $\\operatorname{sp}(\\lambda,x)=\\prod_i(1+x^{\\lambda_i})$. Let $\\mathcal P(n)$ be the set of all partitions of $n$. The allowed parts are $A=\\{1,2,3,\\dots\\}$. This is the ordinary case of the paper's notation, which is defined explicitly only for the odd, binary and ternary classes. For $\\lambda\\in\\mathcal P(n)$ put\n$$h_\\lambda(x)=\\prod_{i=1}^{n}(1+x^i)^{\\lfloor n/i\\rfloor-m_\\lambda(i)},\\qquad G(n,x)=\\gcd_{\\lambda\\in\\mathcal P(n)}h_\\lambda(x),$$\nwhere the gcd is taken in $\\mathbb Z[x]$ and normalized to have positive leading coefficient. Define\n$$\\operatorname{den}(n,x)=\\frac{\\prod_{i=1}^n(1+x^i)^{\\lfloor n/i\\rfloor}}{G(n,x)}.$$\nThen $\\operatorname{den}(n,x)=\\operatorname{lcm}_{\\lambda\\in\\mathcal P(n)}\\operatorname{sp}(\\lambda,x)$, and $\\sum_{\\lambda\\in\\mathcal P(n)}1/\\operatorname{sp}(\\lambda,x)=\\operatorname{num}(n,x)/\\operatorname{den}(n,x)$. Since $\\Phi_d\\mid 1+x^i$ exactly when $d$ is even and $(d/2)\\mid i$ with $i/(d/2)$ odd, one gets $\\operatorname{den}(n,x)=\\prod_{d\\text{ even},\\,2\\le d\\le 2n}\\Phi_d(x)^{\\lfloor 2n/d\\rfloor}$. This identity should be re-checked independently.\n\nConjecture (Ballantine–Beck–Feigon–Maurischat, Conjecture 4): for every $n\\ge1$ with $n\\notin\\{3,5,6,7\\}$, the coefficient sequence $(a_0,\\dots,a_D)$ of $\\operatorname{den}(n,x)$ is log-concave. That is, $a_i^2\\ge a_{i-1}a_{i+1}$ for every $0<i<D$.\n\nThe paper defines log-concavity only for sequences of nonnegative numbers. If some coefficient were negative, or the sequence had internal zeros, the intended meaning would be ambiguous. Presumably $\\operatorname{den}$ has positive coefficients, but this is not proved in the text. The paper states the conjecture as open; it is not proved there.",
+   "source_tex": "\\label{conj:conj4}\nThe sequence of coefficients of $\\den(n,x)$ is log-concave except for\n$n=3,5,6,7$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2605.21718-06",
+   "label": "conj:conj6",
+   "attribution": null,
+   "statement": "Let $A_\\mathcal{B}=\\{1,2,4,8,\\dots\\}$ and let $\\mathcal{B}(n)$ be the set of binary partitions of $n$ (partitions of $n$ all of whose parts are powers of 2). For $\\lambda\\in\\mathcal{B}(n)$ let $m_\\lambda(i)$ be the multiplicity of the part $i$ in $\\lambda$. Define\n$$h_{\\lambda}(x)=\\prod_{i\\in A_\\mathcal{B}}(1+x^i)^{\\lfloor n/i\\rfloor-m_\\lambda(i)}\\in\\mathbb{Z}[x],\\qquad G_\\mathcal{B}(n,x)=\\gcd_{\\lambda\\in\\mathcal{B}(n)}h_\\lambda(x),$$\n$$\\mathrm{num}_\\mathcal{B}(n,x)=\\frac{1}{G_\\mathcal{B}(n,x)}\\sum_{\\lambda\\in\\mathcal{B}(n)}h_\\lambda(x)$$\n(so that $\\sum_{\\lambda\\in\\mathcal B(n)}\\prod_i (1+x^{\\lambda_i})^{-1}=\\mathrm{num}_\\mathcal B(n,x)/\\mathrm{den}_\\mathcal B(n,x)$ with $\\mathrm{den}_\\mathcal B=\\prod_{i\\in A_\\mathcal B}(1+x^i)^{\\lfloor n/i\\rfloor}/G_\\mathcal B$). The gcd is taken in $\\mathbb{Z}[x]$, normalized to be monic with positive leading coefficient.\n\nConjecture (as printed in the boxed statement of Chen–Ono–Zhang): for every $n>5$, the coefficient sequence of $\\mathrm{num}_\\mathcal{B}(n,x)$ is unimodal (weakly increases then weakly decreases).\n\nAMBIGUITY: the accompanying remark and abstract indicate that the original Ballantine–Beck–Feigon–Maurischat conjecture asserted LOG-CONCAVITY ($a_k^2\\ge a_{k-1}a_{k+1}$ for all internal $k$) for $n\\ge2$; this fails at $n=4$ ($\\mathrm{num}_\\mathcal B(4,x)=4+10x+18x^2+18x^3+20x^4+18x^5+18x^6+10x^7+4x^8$), and the authors say the intended, still-open form is: $\\mathrm{num}_\\mathcal{B}(n,x)$ is log-concave for all $n>5$. The boxed text says \"unimodal\", which is weaker. The open problem most likely intended is the log-concavity version; both readings should be checked (log-concavity implies unimodality for positive sequences without internal zeros).",
+   "source_tex": "\\label{conj:conj6}\n  For $n>5$, the binary numerator $\\num_\\BB(n,x)$ is unimodal.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Partitions & q-Series"
+}

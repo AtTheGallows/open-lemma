@@ -1,0 +1,31 @@
+{
+ "arxiv": "2611.29179",
+ "version": "v1",
+ "title": "Extensive-Rank Matrix Denoising Under i.i.d. Non-Gaussian Noise",
+ "authors": [
+  "Zhuohang He",
+  "Qun Chen",
+  "Junjie Ma",
+  "Haochuan Zhang",
+  "Xiaojun Yuan"
+ ],
+ "date": "2026-11-22",
+ "category": "cs.IT",
+ "area": "Computer Science",
+ "abstract": "We study extensive-rank matrix denoising for rotationally invariant signals corrupted by i.i.d. non-Gaussian noise. To exploit both the signal spectrum and the entrywise noise prior, we consider an orthogonal approximate message passing (OAMP) algorithm that alternates between a rotationally invariant spectral estimator and an entrywise denoiser. At each OAMP iteration, we conjecture a high-dimensional Gaussian equivalence property: the entrywise module admits an effective additive scalar Gaussian channel, whereas the spectral module behaves as if corrupted by i.i.d. Gaussian noise of matching variance. Under this conjecture, we formulate a state evolution (SE) recursion for the effective noise variances of both modules. Numerical simulations confirm that the SE predictions closely track the empirical mean-square errors. For robust principal component analysis (PCA), we apply this OAMP algorithm and characterize its recovery phase diagram via SE. Numerical results show that OAMP achieves a larger recovery region than several existing methods.",
+ "problems": [
+  {
+   "id": "2611.29179-01",
+   "label": "Conj:Effective",
+   "attribution": "Gaussian equivalence",
+   "statement": "Model: observe $\\bm Y = \\bm L + \\bm S \\in \\mathbb R^{m\\times n}$, $m\\le n$, $m/n\\to\\beta\\in(0,1]$, where $\\bm L$ is a rotationally invariant (bi-orthogonally invariant) extensive-rank signal with $\\bm L\\bm L^\\top/n$ having limiting spectral law $\\nu_L$ and power $p_L$, and $\\bm S$ has i.i.d. entries from a non-Gaussian prior $P_S$ with power $p_S$ (zero mean). An OAMP algorithm alternates between (a) an entrywise module: the input $\\bm R_S^t$ is passed through the entrywise posterior-mean denoiser $\\hat F_S$ for the scalar channel $\\mathsf R_\\tau = \\mathsf S + \\sqrt{\\tau}\\,\\mathsf Z$, $\\mathsf Z\\sim\\mathcal N(0,1)$ independent of $\\mathsf S\\sim P_S$, followed by the divergence-free correction $\\bm S^t=(1-a_S^t)^{-1}(\\hat F_S(\\bm R_S^t)-a_S^t\\bm R_S^t)$; and (b) a spectral module: the input $\\bm R_L^t$ is passed through the rotationally invariant estimator $\\hat F_L=\\mathrm{RIE}_{\\beta,\\tau}$ (Bayes-optimal for the Gaussian channel $\\bm{\\mathsf R}_\\tau=\\bm L+\\sqrt\\tau\\,\\bm{\\mathsf G}$ with $\\bm{\\mathsf G}$ having i.i.d. $\\mathcal N(0,1)$ entries), followed by the analogous correction with ratio $a_L(\\tau)$. Let $\\mathsf m_S(v)$ be the scalar MMSE of $\\mathsf S$ from $\\mathsf R_v$ and $\\mathsf m_L(v)=\\lim \\frac{1}{mn}\\mathbb E\\|\\bm L-\\mathrm{RIE}(\\bm{\\mathsf R}_v)\\|_F^2$. Define $\\Phi_\\bullet(v)=v\\,\\mathsf m_\\bullet(v)/(v-\\mathsf m_\\bullet(v))$ and the state evolution $\\tau_L^1=p_L$, $\\tau_S^t=\\Phi_S(\\tau_L^t)$, $\\tau_L^{t+1}=\\Phi_L(\\tau_S^t)$.\n\nConjecture: for each fixed $t\\ge1$ with $\\tau_L^t,\\tau_S^t>0$, under (unspecified) suitable regularity conditions, in probability as $m,n\\to\\infty$:\n(i) $W_2\\big(\\frac1{mn}\\sum_{i,j}\\delta_{(S_{ij},R^t_{S,ij},S^t_{ij})},\\ \\mathcal L(\\mathsf S,\\mathsf R_{\\tau_L^t},\\mathsf S^t)\\big)\\to0$, where $\\mathsf S^t$ is the corrected scalar denoiser output on the scalar channel with $\\tau=\\tau_L^t$;\n(ii) with $\\mu_n(\\bm M)=m^{-1}\\sum_i\\delta_{\\sigma_i(\\bm M)/\\sqrt n}$, $W_2(\\mu_n(\\bm R_L^t),\\mu_n(\\bm{\\mathsf R}_{\\tau_S^t}))\\to0$, and $\\frac1{mn}\\|\\bm L-\\hat F_L(\\bm R_L^t)\\|_F^2\\to\\mathsf m_L(\\tau_S^t)$.\n\nAmbiguities: the exact OAMP update equations (Section \"OAMP algorithm\"), the definition of $a_S^t$, and the \"suitable regularity conditions\" are not given in the excerpt; the statement is thus only informally pinned down.",
+   "source_tex": "\\label{Conj:Effective}\nLet $(\\tau_{\\sS}^{t},\\tau_{\\sL}^{t+1})_{t\\ge1}$ be given by\n\\eqref{Eq:SE_Recursion}, and denote by $W_2$ the $2$-Wasserstein\ndistance. For each fixed $t\\ge1$ with $\\tau_{\\sL}^{t},\\tau_{\\sS}^{t}>0$,\nunder suitable regularity conditions on the signal model, the\nfollowing hold in probability as $m,n\\to\\infty$ with $m/n\\to\\beta$:\n\n\\begin{enumerate}\n\\item[\\textup{(i)}]\nWith $\\mathsf S$ and $\\mathsf R_\\tau$ defined in\nSection~\\ref{Sec:OAMP_algorithm}, let\n$\\mathsf R_{\\sS}^{t}:=\\mathsf R_{\\tau_{\\sL}^{t}}$ and\n$\\mathsf S^{t}:=(1-a_{\\sS}^{t})^{-1}\n\\bigl(\\hat F_{\\sS}(\\mathsf R_{\\sS}^{t})\n-a_{\\sS}^{t}\\mathsf R_{\\sS}^{t}\\bigr)$,\nand denote their joint law with $\\mathsf S$ by\n$\\mathcal L(\\mathsf S,\\mathsf R_{\\sS}^{t},\\mathsf S^{t})$. Then\n\\begin{equation}\n\\label{Eq:Entrywise_Equivalence}\nW_2\\!\\left(\\frac{1}{mn}\\sum_{i,j}\n\\delta_{(S_{ij},R_{\\sS,ij}^{t},S_{ij}^{t})},\\,\n\\mathcal L(\\mathsf S,\\mathsf R_{\\sS}^{t},\\mathsf S^{t})\\right)\\to0.\n\\end{equation}\n\n\\item[\\textup{(ii)}]\nFor $\\bm M\\in\\R^{m\\times n}$, let\n$\\mu_n(\\bm M):=m^{-1}\\sum_{i=1}^{m}\n\\delta_{\\sigma_i(\\bm M)/\\sqrt n}$\nbe the empirical distribution of its normalized singular values,\nwhere $\\sigma_1(\\bm M)\\ge\\cdots\\ge\\sigma_m(\\bm M)$\n(assuming $m\\le n$).\nWith $\\bm{\\mathsf R}_{\\tau}$ defined in Section~\\ref{Sec:RIE},\n\\begin{equation}\n\\label{Eq:Spectral_ESD_Equivalence}\nW_2\\bigl(\n\\mu_n(\\bR_{\\sL}^{t}),\\,\n\\mu_n(\\bm{\\mathsf R}_{\\tau_{\\sS}^{t}})\n\\bigr)\n\\to0,\n\\end{equation}\nand the denoiser MSE satisfies\n\\begin{equation}\n\\label{Eq:Spectral_Risk_Equivalence}\n\\frac{1}{mn}\n\\bigl\\|\n\\bL-\\hat F_{\\sL}(\\bR_{\\sL}^{t})\n\\bigr\\|_{\\sF}^{2}\n\\to\n\\MMSE_{\\sL}(\\tau_{\\sS}^{t}).\n\\end{equation}\n\\end{enumerate}",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Information & Coding Theory"
+}

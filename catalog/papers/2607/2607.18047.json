@@ -1,0 +1,29 @@
+{
+ "arxiv": "2607.18047",
+ "version": "v2",
+ "title": "Towards a strengthening of the second neighborhood conjecture",
+ "authors": [
+  "Yandong Bai",
+  "Binlong Li",
+  "Boram Park"
+ ],
+ "date": "2026-07-20",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "A longstanding conjecture of Seymour, called Seymour's second neighborhood conjecture, states that every oriented graph $D$ contains a vertex $x$ with $|N^{++}_D(x)|\\geq |N^{+}_D(x)|$. The conjecture was verified in a few special classes of oriented graphs, and it remains open for general oriented graphs. We study a stronger property, asking for a vertex $x$ such that there exists a complete matching from $N^+_D(x)$ to $N^{++}_D(x)$. We prove that this stronger version holds for every oriented graph with minimum out-degree at most $5$, and also for every $5$-anti-transitive oriented graph. This implies that every oriented planar graph satisfies the stronger version.",
+ "problems": [
+  {
+   "id": "2607.18047-01",
+   "label": "conj:SSNC",
+   "attribution": null,
+   "statement": "Let $D$ be a finite oriented graph, i.e. a directed graph with no loops, no multiple arcs and no directed 2-cycles (for any $u\\neq v$, at most one of $(u,v),(v,u)$ is an arc). For a vertex $v$ let $N^+_D(v)=\\{y:(v,y)\\in A(D)\\}$ and $d^+_D(v)=|N^+_D(v)|$. The second out-neighborhood is\n$$N^{++}_D(v)=\\{z\\in V(D)\\setminus(N^+_D(v)\\cup\\{v\\}) : \\exists\\, y\\in N^+_D(v)\\text{ with }(y,z)\\in A(D)\\},$$\nand $d^{++}_D(v)=|N^{++}_D(v)|$. A vertex $v$ is a Seymour vertex if $d^{++}_D(v)\\ge d^+_D(v)$.\n\nConjecture (Seymour's Second Neighborhood Conjecture, 1990): every finite oriented graph $D$ has a Seymour vertex.\n\n(Here it is stated for general oriented graphs, with no connectivity or other restrictions. It is known for tournaments (Fisher; Havet–Thomassé), for $\\delta^+(D)\\le 6$ (Kaneko–Locke), and for $at(D)\\le 5$ (Daamouch), among other classes. The paper studies a stronger version that asks for a vertex $x$ with a matching from $N^+(x)$ into $N^{++}(x)$ that saturates $N^+(x)$, but the conjecture stated here is the original cardinality version.)",
+   "source_tex": "\\label{conj:SSNC}\nEvery oriented graph contains a Seymour vertex.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Directed Graphs"
+}

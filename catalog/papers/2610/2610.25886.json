@@ -1,0 +1,28 @@
+{
+ "arxiv": "2610.25886",
+ "version": "v1",
+ "title": "Extremal arborescences in graph orientations",
+ "authors": [
+  "Jianing Liu",
+  "Zhijun Xu"
+ ],
+ "date": "2026-10-19",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "In this paper, we study the extremal number of arborescences over orientations of a fixed graph. We prove that every alternating orientation of a plane Eulerian multigraph minimizes the rooted arborescence count among its Eulerian orientations. We also prove that every tournament of odd order maximizing the total number of arborescences is regular, and hence Eulerian. These results resolve Conjectures 5.1 and 5.4 of Bandekar et al. We further establish upper bounds for arborescence counts in orientations of complete bipartite graphs and characterize the orientations attaining them.",
+ "problems": [
+  {
+   "id": "2610.25886-03",
+   "label": "conj:ndr",
+   "attribution": null,
+   "statement": "A tournament $T$ on vertex set $[n]$ is an orientation of $K_n$; let $A$ be its $0/1$ adjacency matrix ($A_{ij}=1$ iff $i\\to j$), so $A+A^{\\mathsf T}=J-I$. $T$ is regular if every out-degree equals $(n-1)/2$ (n odd). A (spanning) arborescence rooted at $r$ is a spanning tree of $T$ all of whose arcs point away from $r$ (equivalently, towards $r$; for Eulerian digraphs such as regular tournaments both counts coincide and do not depend on $r$, by the matrix-tree theorem: the count equals any principal $(n-1)\\times(n-1)$ cofactor of the Laplacian $L=\\tfrac{n-1}{2}I-A$). The total number of arborescences is the sum over all roots, i.e. $n$ times the rooted count for regular $T$.\nLet $n=4k+1$, $k\\ge1$. For a regular tournament of order $n$ (out-degree $2k$), the number of common out-neighbours $(AA^{\\mathsf T})_{ij}$ of two distinct vertices has average $k-\\tfrac12$. $T$ is called nearly doubly regular (NDR) if $(AA^{\\mathsf T})_{ij}\\in\\{k-1,k\\}$ for all $i\\neq j$; equivalently $AA^{\\mathsf T}=H_n+B/2$ where $H_n=2kI+(k-\\tfrac12)(J-I)$ and $B$ is symmetric with zero diagonal and off-diagonal entries in $\\{\\pm1\\}$.\nConjecture: for every $k\\ge1$, every regular tournament of order $4k+1$ which maximizes the number of arborescences is nearly doubly regular.\nRemarks: (i) the paper proves that every tournament of odd order maximizing the total arborescence count is regular, so ``maximizes'' over regular tournaments or over all tournaments of order $4k+1$ give the same statement. (ii) The conjecture implicitly asserts that an NDR tournament exists at every order $4k+1$; existence at all such orders does not appear to be established (the paper says ``whenever such a tournament exists''). Verified by exhaustive exact computation for $n=5,9,13,17$.",
+   "source_tex": "\\label{conj:ndr}\nFor every $k\\geq1$, every regular tournament of order $4k+1$ that maximizes the number of arborescences is nearly doubly regular.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Spectral Graph Theory"
+}

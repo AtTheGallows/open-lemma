@@ -1,0 +1,39 @@
+{
+ "arxiv": "2608.09844",
+ "version": "v2",
+ "title": "Grothendieck weights and K-theoretic positivity for matroids",
+ "authors": [
+  "Yiyu Wang"
+ ],
+ "date": "2026-08-10",
+ "category": "math.AG",
+ "area": "Algebraic Geometry",
+ "abstract": "We introduce a method for studying $K$-theoretic positivity on permutohedral toric varieties through the topology of spaces arising in tropical geometry. The key ingredient is the theory of Grothendieck weights developed by the author. We prove two positivity results using this method. The first result is the positivity of the Euler characteristics of tautological bundles associated with an arbitrary matroid and twisted by a nef line bundle. This gives numerical evidence for a conjectural vanishing theorem. The second result generalizes the external activity complex of Berget--Fink, originally defined for a pair of matroids, to the case of any tuple of matroids with no common loop. We deduce a formula for its graded $K$-polynomial in terms of exterior powers of the dual tautological quotient classes of the matroids. After a change of variables, its coefficients alternate in sign. We also prove the Cohen--Macaulayness of each such complex using the vanishing theorems for combinatorial geometries developed by Eur--Fink--Larson. This proof is new even in the case of a pair of matroids. As an application, we interpret certain Chern numbers of tautological quotient classes as counts of facets, partially answering a question of Berget--Eur--Spink--Tseng.",
+ "problems": [
+  {
+   "id": "2608.09844-01",
+   "label": "conj:incidence-complex-shellable",
+   "attribution": null,
+   "statement": "Let $E=\\{0,1,\\dots,n\\}$ (so $|E|=n+1$), $N_\\mathbb{R}=\\mathbb{R}^E/\\mathbb{R}\\mathbf{1}$, and let $\\Pi_E$ be the permutohedron, whose normal fan is the braid fan $\\Sigma_E$ in $N_\\mathbb{R}$. For a face $F$ of $\\Pi_E$, let $\\sigma_F\\in\\Sigma_E$ be its normal cone (vertices $v$ correspond to maximal cones $\\sigma_v$, and $\\sigma_F=\\bigcap_{v\\in F}\\sigma_v$). Let $\\mathsf M$ be a loopless matroid of rank $r$ on $E$, with Bergman fan $\\Sigma_{\\mathsf M}\\subseteq N_\\mathbb{R}$ (the subfan of $\\Sigma_E$ made of cones $\\mathrm{cone}(e_{S_1},\\dots,e_{S_k})$ for chains of flats $\\emptyset\\subsetneq S_1\\subsetneq\\dots\\subsetneq S_k\\subsetneq E$; it is pure of dimension $r-1$). For $w\\in N_\\mathbb{R}$ and a cone $\\tau\\in\\Sigma_E$, put $P_\\tau=(\\Sigma_{\\mathsf M}+w)\\cap\\tau$. Define\n$$\\mathcal C_w(\\mathsf M)=\\{F \\text{ face of } \\Pi_E : P_{\\sigma_F}\\neq\\varnothing\\}$$\n(nonempty faces), a polytopal subcomplex of $\\Pi_E$. For sufficiently generic $w$ (the translate $\\Sigma_{\\mathsf M}+w$ meets every cone of $\\Sigma_E$ transversally, so it only meets cones of dimension $\\ge n-r+1$ in this normalization, i.e. faces $F$ of dimension $\\le r-1$, up to the paper's indexing), the paper proves $\\mathcal C_w(\\mathsf M)$ is pure, contractible and Cohen–Macaulay over any field.\n\nConjecture: for every loopless matroid $\\mathsf M$ on $E$ and every sufficiently generic $w\\in N_\\mathbb{R}$, the pure polytopal complex $\\mathcal C_w(\\mathsf M)$ is shellable (in the sense of polytopal complexes, e.g. Björner/Ziegler shellability of regular CW / polytopal complexes).\n\nAmbiguity note: the excerpt does not give the definition of $P_\\tau$ or $\\mathcal C$ explicitly; the reconstruction above (translated Bergman fan intersected with normal cones, possibly with a sign convention $\\tau$ vs $-\\tau$ and dimension indexing $r$ vs $r-1$) is inferred from the proof shown ($\\bigcap_{v\\in S}P_v=P_{\\gamma_S}$, $P_{\\gamma_S}\\neq\\varnothing\\iff F_S\\in\\mathcal C$, and $i_\\tau=\\mathbf 1_{P_\\tau\\ne\\varnothing}$ for $\\dim\\tau\\ge n-r$). The precise convention should be checked against the full paper.",
+   "source_tex": "\\label{conj:incidence-complex-shellable}\n  For every loopless matroid \\(\\mathsf M\\) on \\(E\\) and every sufficiently generic vector \\(w\\in N_\\R\\), the pure polytopal complex \\(\\mathcal C_w(\\mathsf M)\\) is shellable.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2608.09844-02",
+   "label": "conj:twisted-logarithmic-vanishing",
+   "attribution": null,
+   "statement": "Let $\\Bbbk$ be a field and $E=[n]$. Let $X_E$ be the permutohedral toric variety of dimension $n-1$ (the toric variety of the normal fan of the permutohedron in $\\mathbb R^E/\\mathbb R\\mathbf 1$, equivalently the iterated blow-up of $\\mathbb P^{n-1}$ along all coordinate linear subspaces). Torus-invariant nef line bundles on $X_E$ correspond to lattice generalized permutohedra $P\\subset\\mathbb R^E$, i.e. lattice polytopes whose normal fan is coarsened by the braid fan; write $\\mathcal L_P$ for the corresponding line bundle.\n\nLet $L\\subseteq \\Bbbk^E$ be a linear subspace realizing a loopless matroid $\\mathsf M$ on $E$ (loopless means no coordinate function vanishes identically on $L$). Let $W_L\\subseteq X_E$ be the wonderful compactification of $\\mathbb P(L)\\cap T$, where $T$ is the torus of $\\mathbb P^{n-1}$: it is the closure of $\\mathbb P(L)\\cap T$ in $X_E$, i.e. the De Concini–Procesi wonderful model with respect to the maximal building set. Let $D_L=W_L\\setminus(\\mathbb P(L)\\cap T)$ be its boundary, which is a simple normal crossings divisor. Let $\\Omega^p_{W_L}(\\log D_L)$ be the sheaf of logarithmic $p$-forms.\n\n**Conjecture.** For every $p\\ge 0$ and every $q>0$,\n$$H^q\\big(W_L,\\ \\Omega^p_{W_L}(\\log D_L)\\otimes \\mathcal L_P|_{W_L}\\big)=0.$$\n\nKnown cases: $p=0$ (Eur–Fink–Larson); $P=\\{0\\}$ (Liu); $P$ a realizable polymatroid in characteristic $0$ (Larson et al.). The paper proves that the Euler characteristics $\\chi(W_L,\\Omega^p(\\log D_L)\\otimes\\mathcal L_P)$ are $\\ge 0$, via $\\frac{1}{1+u}\\chi(X_E,\\lambda_u(\\mathcal S_{\\mathsf M}^\\vee)\\lambda_{-1}(\\mathcal Q_{\\mathsf M}^\\vee)\\mathcal L_P)=\\sum_p\\chi(W_L,\\Omega^p_{W_L}(\\log D_L)\\otimes\\mathcal L_P)u^p$.\n\nAmbiguity: the source only says \"fix a field $\\Bbbk$\"; it does not state explicitly whether the conjecture is meant in every characteristic or only in characteristic $0$. The known case for realizable polymatroids is stated only in characteristic $0$.",
+   "source_tex": "\\label{conj:twisted-logarithmic-vanishing}\n  Let \\(L\\subseteq\\k^E\\) realize a loopless matroid, and let \\(P\\) be a lattice generalized permutohedron.  Then, for every \\(p\\geq0\\) and \\(q>0\\),\n  \\[\n    H^q\\left(\n      W_L,\n      \\Omega^p_{W_L}(\\log D_L)\\otimes\\mathcal L_P|_{W_L}\n    \\right)=0.\n  \\]",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Toric & Tropical"
+}

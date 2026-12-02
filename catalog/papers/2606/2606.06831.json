@@ -1,0 +1,39 @@
+{
+ "arxiv": "2606.06831",
+ "version": "v2",
+ "title": "Proper edge coloring with rainbow diamonds",
+ "authors": [
+  "Runze Wang"
+ ],
+ "date": "2026-06-05",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "Motivated by the B-coloring defined by Gyárfás and Sárközy, we introduce a new edge coloring called \\emph{D-coloring}. For a graph $G$, a D-coloring of $G$ is a proper edge coloring such that every diamond subgraph is rainbow. The \\emph{D-chromatic index} of $G$, denoted by $χ'_D(G)$, is the minimum number of colors needed for a D-coloring of $G$. Denote by $Δ$ the maximum degree of $G$. We propose a Brooks-type conjecture stating that $χ'_D(G)\\le \\frac{1}{2}Δ^2+\\frac{1}{2}Δ$ and verify this conjecture for $Δ\\le 5$. We also prove a general upper bound $χ'_D(G)\\le \\frac{9}{16}Δ^2+\\frac{1}{2}Δ$.",
+ "problems": [
+  {
+   "id": "2606.06831-01",
+   "label": "conj1",
+   "attribution": null,
+   "statement": "Let $G=(V,E)$ be a finite simple graph with maximum degree $\\Delta$. For edges $e,e'$, let $d(e,e')$ be the distance between $e$ and $e'$ in the line graph $L(G)$. So incident edges are at distance 1, and two non-incident edges joined by a third edge are at distance 2. A strong edge coloring is an assignment of colors to edges such that any two distinct edges $e,e'$ with $d(e,e')\\le 2$ receive different colors. Equivalently, every color class is an induced matching. The strong chromatic index $\\chi'_s(G)$ is the minimum number of colors in a strong edge coloring of $G$.\n\nConjecture (Erdős–Nešetřil, 1985): For every graph $G$ with maximum degree $\\Delta$,\n$$\\chi'_s(G)\\le \\begin{cases}\\frac54\\Delta^2 & \\Delta \\text{ even},\\\\ \\frac54\\Delta^2-\\frac12\\Delta+\\frac14 & \\Delta\\text{ odd}.\\end{cases}$$\nThe bound is attained by balanced blow-ups of $C_5$.\n\nNote: the paper only cites this conjecture as background. The paper's own conjecture is a different one, about the D-chromatic index: $\\chi'_D(G)\\le \\frac12\\Delta^2+\\frac12\\Delta$.",
+   "source_tex": "\\label{conj1}\nFor every graph $G$ with maximum degree $\\Delta$,\n\\[\n    \\chi'_s(G)\\le\\begin{cases}\n        \\frac{5}{4}\\Delta^2 &\\text{if } \\Delta \\text{ is even}, \\\\\n        \\frac{5}{4}\\Delta^2-\\frac{1}{2}\\Delta+\\frac{1}{4} &\\text{if } \\Delta \\text{ is odd}.\n    \\end{cases}\n\\]",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2606.06831-02",
+   "label": "conj2",
+   "attribution": null,
+   "statement": "Let $G$ be a finite simple graph with maximum degree $\\Delta$. A \\emph{diamond} is the graph $K_4^-$, i.e. $K_4$ minus one edge (4 vertices, 5 edges). A \\emph{D-coloring} of $G$ is a proper edge coloring (adjacent edges get distinct colors) such that every subgraph of $G$ isomorphic to a diamond (not necessarily induced) is rainbow, i.e. its 5 edges get pairwise distinct colors. Equivalently: a proper edge coloring such that for any two disjoint edges $uv$ and $wx$, if $|\\{uw,ux,vw,vx\\}\\cap E(G)|\\ge 3$, then $uv$ and $wx$ get different colors. (The paper states the condition with $d(uv,wx)=2$, but if at least 3 of those pairs are edges, the two edges are automatically at distance 2, so the conditions agree.) The D-chromatic index $\\chi'_D(G)$ is the minimum number of colors in a D-coloring of $G$.\n\nConjecture: for every graph $G$ with maximum degree $\\Delta$, $\\chi'_D(G)\\le \\tfrac12\\Delta^2+\\tfrac12\\Delta=\\binom{\\Delta+1}{2}$.\n\nThe bound is attained by $K_{\\Delta+1}$. The paper proves it for $\\Delta\\le 5$ and proves the general bound $\\chi'_D(G)\\le\\lfloor \\tfrac{9}{16}\\Delta^2+\\tfrac12\\Delta\\rfloor$.",
+   "source_tex": "\\label{conj2}\nFor every graph $G$ with maximum degree $\\Delta$,\n\\begin{align*}\n    \\chi'_D(G)\\le \\frac{1}{2}\\Delta^2+\\frac{1}{2}\\Delta.\n\\end{align*}",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Graph Colouring"
+}

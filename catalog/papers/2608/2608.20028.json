@@ -1,0 +1,39 @@
+{
+ "arxiv": "2608.20028",
+ "version": "v1",
+ "title": "Simultaneous approximation to pairs of real numbers",
+ "authors": [
+  "Tapani Matala-aho"
+ ],
+ "date": "2026-08-20",
+ "category": "math.NT",
+ "area": "Number Theory",
+ "abstract": "Let $B_{m}$ and $D_{n}$ be the denominators of the $m$th and $n$th convergent of the real numbers $α$ and $β$, respectively. We introduce an abnormal method in the theory of simultaneous Diophantine approximation to the pair $α,β$. Namely, the question of finding simultaneous approximation is turned into study of small solutions of a linear Diophantine equation $xB_{m} + yB_{m+1} = zD_{n} + vD_{n+1}$. The Thue-Siegel's lemma guarantees the existence of a non-zero integer vector $(x,y,z,v)$ in such a way that $|x|,|y|,|z|,|v|$ are bounded above by $\\big( B_{m} + B_{m+1} + D_{n} + D_{n+1} \\big)^{1/3}$. Thereby we can construct an integer $q:=xB_{m} + yB_{m+1} = zD_{n} + vD_{n+1}\\ge 1$, a common denominator, which by the theory of continued fractions gives simultaneous approximations to $α$ and $β$. We give also a variety of explicit constructions without the Thue-Siegel's lemma. Let $\\|α\\|:=\\underset{k\\in\\mathbb{Z}}\\min\\{|α-k|\\}$. For a class of numbers, including particular equivalent numbers $α$ and $β$, we show there exist a real number $κ=κ(α,β)>1/2$ and infinitely many explicitly constructible positive integers $q$ such that $\\|qα\\| \\le \\frac{1}{q^κ}$ and $\\|qβ\\| \\le \\frac{1}{q^κ}$. As the result improves Dirichlet's theorem on simultaneous approximation it also confirms the classical Littlewood conjecture for such a pair $α,β$. In addition, we present general criteria for the classical Littlewood conjecture as well as for its $p$-adic counterpart.",
+ "problems": [
+  {
+   "id": "2608.20028-01",
+   "label": "Littlewood",
+   "attribution": null,
+   "statement": "For $x\\in\\mathbb{R}$ let $\\|x\\| := \\min_{k\\in\\mathbb{Z}} |x-k|$ denote the distance to the nearest integer. For $\\alpha,\\beta\\in\\mathbb{R}$ define $\\ell(\\alpha,\\beta) := \\liminf_{q\\to\\infty,\\, q\\in\\mathbb{Z}_{\\ge 1}} q\\,\\|q\\alpha\\|\\,\\|q\\beta\\|$. Conjecture (Littlewood, c. 1930): for every pair $\\alpha,\\beta\\in\\mathbb{R}$, $\\ell(\\alpha,\\beta)=0$. (It holds trivially unless both $\\alpha$ and $\\beta$ are badly approximable; the open case is when $\\alpha,\\beta\\in\\mathbf{Bad}$, e.g. two quadratic irrationals from different quadratic fields, or two badly approximable numbers in general.)",
+   "source_tex": "\\label{Littlewood}\nFor all pairs $\\alpha,\\beta\\in\\mathbb{R}$ holds\n\\begin{equation}\\label{Littlewoodconjecture}\n\\ell(\\alpha,\\beta) = 0.\n\\end{equation}",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2608.20028-02",
+   "label": "Littlewood",
+   "attribution": null,
+   "statement": "For a real number $x$ let $\\|x\\| := \\min_{k\\in\\mathbb{Z}} |x-k|$ denote the distance from $x$ to the nearest integer. For a prime $p$ let $|\\cdot|_p$ denote the usual $p$-adic absolute value on $\\mathbb{Z}$, so that $|q|_p = p^{-v_p(q)}$ for $q\\neq 0$. For $q\\in\\mathbb{Z}_{\\ge1}$ and $\\beta\\in\\mathbb{R}$, define $\\ell_{p,q}(\\beta) := q\\,|q|_p\\,\\|q\\beta\\|$ and $\\ell_p(\\beta) := \\liminf_{q\\to\\infty} q\\,|q|_p\\,\\|q\\beta\\|$.\n\nConjecture (p-adic Littlewood conjecture, de Mathan–Teulié 2004): for every prime $p$ and every real number $\\beta$,\n$$\\liminf_{q\\to\\infty} q\\,|q|_p\\,\\|q\\beta\\| = 0.$$\n\n(Equivalently, $\\inf_{q\\ge1} q\\,|q|_p\\,\\|q\\beta\\| = 0$. The statement holds trivially for $\\beta\\notin\\mathbf{Bad}$, where $\\mathbf{Bad}=\\{\\beta : \\inf_{q\\ge1} q\\|q\\beta\\|>0\\}$, and for rational $\\beta$, so the content is for badly approximable irrational $\\beta$, e.g. quadratic irrationals.)",
+   "source_tex": "\\label{Littlewood}\nFor all $p\\in\\mathbb{P}$ and $\\beta\\in\\mathbb{R}$ holds\n\\begin{equation*}\\label{padicLittlewoodconjecture}\n\\ell_{p}(\\beta) = 0.\n\\end{equation*}",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Diophantine Problems"
+}

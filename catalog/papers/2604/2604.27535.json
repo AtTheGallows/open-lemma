@@ -1,0 +1,29 @@
+{
+ "arxiv": "2604.27535",
+ "version": "v1",
+ "title": "Pancyclicity in Graph Families with the Ore-Type Condition",
+ "authors": [
+  "Luyi Li",
+  "Yubo Wang",
+  "Guiying Yan"
+ ],
+ "date": "2026-04-30",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "Let $ n \\in \\mathbb{N} $ with $ n \\geq 3 $, and let $\\mathcal{G} = \\{G_i:i\\in [n]\\} $ be a family of $ n $-vertex graphs on a common vertex set $V$, where the graphs in the family do not need to be distinct. A graph $H$ with vertex set $V$ is \\emph{rainbow} in $\\mathcal{G}$ if there exists an injection $ φ: E(H) \\to [n] $ such that $e \\in E(G_{φ(e)})$ for every edge $e \\in E(H)$, where $|E(H)|\\leq n$. In 2020, Joos and Kim proved that $\\mathcal{G}$ contains a rainbow Hamiltonian cycle under the Dirac-type condition. Recently, Liu, Chen, and Ma generalized this result by replacing the Dirac-type condition with a more general Ore-type condition involving degree sums of non-adjacent vertices: If $σ(\\mathcal{G}) \\geq n$, then $\\mathcal{G}$ contains a rainbow Hamiltonian cycle, where the Ore-type condition $σ(\\mathcal{G})$ is defined as follows: $ σ(\\mathcal{G}) = \\min\\{d_p(u) + d_q(v) \\mid uv \\notin E(G_i) \\text{ for some } i \\in [n] \\text{ and for all } p, q \\in [n]\\}. $ In this paper, under the Ore-type condition, we show that either each vertex of $V$ is contained in a rainbow cycle of length $\\ell$ for every $\\ell\\in[4,n]$, or $G_1=\\cdots=G_n=K_{\\frac{n}{2},\\frac{n}{2}}$. As a corollary, we deduce the rainbow pancyclicity of $\\mathcal{G}$, which supports the famous meta-conjecture posed by Bondy. Furthermore, we prove rainbow vertex-pancyclicity of $\\mathcal{G}$ under the Ore-type condition and provide an extremal graph family to show that the result is sharp.",
+ "problems": [
+  {
+   "id": "2604.27535-01",
+   "label": "Conj-Ore",
+   "attribution": null,
+   "statement": "Let $n\\ge 3$ and let $V$ be a fixed set of $n$ vertices. Let $\\mathcal{G}=\\{G_1,\\dots,G_n\\}$ be a family (multiset; repetitions allowed) of simple graphs, each with vertex set $V$. For a simple graph $G$ on $V$ define the Ore parameter\n$$\\sigma(G)=\\min\\{d_G(u)+d_G(v): u\\neq v,\\ uv\\notin E(G)\\}$$\n(with $\\sigma(G)=\\infty$ if $G$ is complete). A subgraph $H$ on $V$ with $|E(H)|\\le n$ is *rainbow* in $\\mathcal{G}$ if there is an injection $\\varphi:E(H)\\to[n]$ with $e\\in E(G_{\\varphi(e)})$ for each $e\\in E(H)$.\n\n**Conjecture (Bradshaw; Li–Li–Li).** If $\\sigma(G_i)\\ge n$ for every $i\\in[n]$, then $\\mathcal{G}$ contains a rainbow Hamiltonian cycle, i.e. a Hamiltonian cycle $C$ on $V$ whose $n$ edges can be assigned to $n$ distinct graphs $G_i$, each edge lying in its assigned graph.\n\n(Remark: this is the per-graph Ore condition. The paper only cites a proof under the stronger \"family\" condition $\\sigma(\\mathcal{G})=\\min\\{d_p(u)+d_q(v): uv\\notin E(G_i)\\text{ for some }i,\\ p,q\\in[n]\\}\\ge n$ (Liu–Chen–Ma); the per-graph version is stated as unsolved.)",
+   "source_tex": "\\label{Conj-Ore}\nLet $n\\in \\mathbb{N}$ and $n\\geq 3$. Suppose $\\mathcal{G}=\\{G_{i}: i\\in [n]\\}$ is a family of $n$-vertex graphs with the same vertex set, and the graphs in the family can be identical. If for each $i\\in[n]$, $\\sigma(G_{i})\\geq n$, then there exists a rainbow Hamiltonian cycle in $\\mathcal{G}$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Extremal Graph Theory"
+}

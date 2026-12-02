@@ -1,0 +1,87 @@
+{
+ "arxiv": "2609.28097",
+ "version": "v1",
+ "title": "An Introduction to the Lagrange and Markov Spectra through the Lens of Generalized Markov Numbers",
+ "authors": [
+  "Yasuaki Gyoda"
+ ],
+ "date": "2026-09-23",
+ "category": "math.NT",
+ "area": "Number Theory",
+ "abstract": "This text is a self-contained expository survey of the Lagrange and Markov spectra, centered on a comprehensive exposition of Markov's theorem and its generalizations. Its purpose is to provide a systematic text for learning the theory, with detailed proofs and explanations of the connections among its arithmetic, combinatorial, and geometric descriptions. The necessary background in continued fractions, quadratic irrationals, binary quadratic forms, and bi-infinite sequences is developed step by step, followed by an exposition of generalized Markov numbers, fence posets, curve lengths, and generalized Cohn matrices. One goal of this exposition is to explain the formula connecting generalized Markov numbers with the two spectra. For nonnegative integer parameters $(k_1,k_2,k_3)$, a permutation $σ\\in\\mathfrak S_3$, and a fraction label $t\\in\\mathbb Q_{\\geq0}\\cup\\{\\infty\\}$, let $m_t$ be the associated generalized Markov number and let $k_t=k_{i_t}$ be the parameter assigned to its position $i_t\\in\\{1,2,3\\}$. The text explains the construction of an associated finite sequence $S(t)$ of positive integers and the identity \\[ \\mathcal L(α_{S(t)}) =\\mathcal M(Q_{S(t)}) =\\frac{\\sqrt{((3+k_1+k_2+k_3)m_t-k_t)^2-4}}{m_t}, \\] where $α_{S(t)}=[\\overline{S(t)}]$ and $Q_{S(t)}=(x-α_{S(t)}y)(x-α'_{S(t)}y)$, with the prime denoting quadratic conjugation. Here $\\mathcal L$ and $\\mathcal M$ denote the Lagrange and Markov constants, respectively. The survey explains how this identity relates generalized discrete Markov spectra to the classical theory and how Markov's theorem is recovered when the parameters vanish. The account also includes boundary values arising from irrational slopes and generalizations of Frobenius's uniqueness conjecture, providing a unified perspective on the classical theorem and its extensions.",
+ "problems": [
+  {
+   "id": "2609.28097-01",
+   "label": null,
+   "attribution": "Frobenius's Uniqueness Conjecture",
+   "statement": "A Markov number is a positive integer that appears as a component of some positive integer solution $(a,b,c)$ of the Markov equation $a^2+b^2+c^2=3abc$. Conjecture (Frobenius, 1913; uniqueness conjecture): for every Markov number $c$ there is, up to permutation of components, exactly one positive integer solution $(a,b,c)$ of $a^2+b^2+c^2=3abc$ with $c=\\max(a,b,c)$.\n\nEquivalent fraction-label form: for a reduced fraction $t=p/q$ with $p>q\\ge1$, let $r_i$ be the remainder of $iq$ modulo $p$ ($0\\le i\\le p$). For $i=1,\\dots,p-2$ write $c$ if $r_i<r_{i+1}$ and $d$ if $r_i>r_{i+1}$, giving a word $s$. Replace each $c$ by $1,1$ and each $d$ by $2,2$ to get a sequence $S$. Let $m_t$ be the numerator of the reduced continued fraction $[2;S,2]$; also set $m_1=2$. Then $t\\mapsto m_t$ is a surjection from the reduced fractions $t\\ge1$ onto the Markov numbers other than $1$, and the conjecture says this map is injective.",
+   "source_tex": "For any Markov number $c$, a positive integer solution of the Markov equation whose largest component is $c$ is uniquely determined up to permutation of its components.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2609.28097-02",
+   "label": null,
+   "attribution": null,
+   "statement": "A Markov number is a positive integer appearing as a coordinate of a positive integer solution of $x^2+y^2+z^2=3xyz$. For a reduced fraction $t=p/q\\ge 1$ with $p\\ge 2$ (so $\\gcd(p,q)=1$, $p>q\\ge1$), define $m_t$ as follows: for $i=0,1,\\dots,p$ let $r_i=iq \\bmod p$. For $i=1,\\dots,p-2$ write the letter $c$ if $r_i<r_{i+1}$ and $d$ if $r_i>r_{i+1}$, giving a word $s$ of length $p-2$. Replace each $c$ by $1,1$ and each $d$ by $2,2$ to get an integer sequence $S$, and let $m_t$ be the numerator of the reduced fraction equal to the continued fraction $[2;S,2]$ (for $p=2$, $S$ is empty and the continued fraction is $[2;2]$, so $m_2=5$). E.g. $m_3=13$, $m_{3/2}=29$. It is known (Frobenius) that $t\\mapsto m_t$ is a surjection from these reduced fractions onto the Markov numbers other than $1$ (the text includes $t=1$ in the domain, but the construction as written requires $p>q$; presumably $m_1=2$ by the convention of the Markov tree — a minor ambiguity in the source that does not affect the substance).\n\nConjecture (Frobenius uniqueness conjecture, 1913): the map $t\\mapsto m_t$ is injective on reduced fractions $t\\ge1$. Equivalently: for every Markov number $c$, the positive integer solution of $x^2+y^2+z^2=3xyz$ with largest coordinate $c$ is unique up to permutation of coordinates.",
+   "source_tex": "The fraction-label map $t\\mapsto m_t$ on reduced fractions $t\\geq1$ is injective.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2609.28097-03",
+   "label": "uniqueness-conjecture",
+   "attribution": null,
+   "statement": "A Markov triple is a triple $(a,b,c)$ of positive integers satisfying the Markov equation $a^2+b^2+c^2=3abc$. A Markov number is a positive integer that occurs as a component of some Markov triple (1, 2, 5, 13, 29, 34, 89, 169, 194, ...). Conjecture (Frobenius, 1913): for every Markov number $c$ there is exactly one Markov triple $(a,b,c)$ with $a\\le b\\le c$. Equivalently, every Markov number is the maximum of exactly one nondecreasingly ordered Markov triple. (The survey states this as the classical conjecture and then discusses analogues for generalized $(k_1,k_2,k_3)$-Markov numbers. It does not prove it.)",
+   "source_tex": "\\label{uniqueness-conjecture}\\index{Frobenius's uniqueness conjecture}\nFor every Markov number $c$, there is a unique Markov triple $(a,b,c)$ with $a\\le b\\le c$.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2609.28097-04",
+   "label": "conj:injectivity-conjecture",
+   "attribution": null,
+   "statement": "A Markov triple is a triple of positive integers $(x,y,z)$ with $x^2+y^2+z^2=3xyz$; a Markov number is any entry of a Markov triple. Index Markov numbers by $t\\in\\mathbb Q_{\\ge0}\\cup\\{\\infty\\}$ (written as reduced fractions $p/q$, with $\\infty=1/0$) as follows. Two reduced fractions $a/b<c/d$ are Farey neighbours if $bc-ad=1$; their mediant is $(a+c)/(b+d)$. Set $m_{0/1}=m_{1/0}=1$ and $m_{1/1}=2$. Every $t\\in\\mathbb Q_{>0}\\setminus\\{1\\}$ is obtained uniquely in the Stern–Brocot tree as the mediant $r\\oplus s$ of Farey neighbours $r<s$; define $m_t$ recursively as the unique Markov number such that $(m_r,m_t,m_s)$ is a Markov triple with $m_t>\\max(m_r,m_s)$, i.e. $m_{r\\oplus s}=3m_rm_s-m_u$, where $u$ is the fraction such that $(m_r,m_u,m_s)$ was the triple at the parent vertex (the other Vieta root). Equivalently, this is the Markov number tree $\\mathrm M\\mathbb T(0,0,0,\\sigma)$ of the paper with root triple $(1,2,1)$ labelled $1$ (for $k_1=k_2=k_3=0$ the numerical tree does not depend on $\\sigma\\in\\mathfrak S_3$; $\\sigma$ only permutes the position labels). One has $m_t=m_{1/t}$.\n\nConjecture (Frobenius 1913, uniqueness conjecture): for reduced fractions $t,s\\in[1,\\infty]$ (i.e. $t,s\\in(\\mathbb Q\\cap[1,\\infty))\\cup\\{\\infty\\}$), $m_t=m_s$ implies $t=s$. Equivalently: every Markov number is the maximum entry of exactly one Markov triple up to permutation. Equivalently (by Markov's theorem): for each value $L<3$ of the Lagrange spectrum, any two irrationals $\\alpha,\\beta$ with $\\mathcal L(\\alpha)=\\mathcal L(\\beta)=L$ are $GL(2,\\mathbb Z)$-equivalent.",
+   "source_tex": "\\label{conj:injectivity-conjecture}\\index{Frobenius's uniqueness conjecture}\nFix $\\sigma\\in\\mathfrak S_3$ and consider $\\mathrm M\\mathbb T(0,0,0,\\sigma)$. For reduced fractions $t,s\\in[1,\\infty]$, let $m_t,m_s$ be the Markov numbers with labels $t,s$. Then $m_t=m_s$ implies $t=s$.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2609.28097-05",
+   "label": "uniqueness-conjecture2",
+   "attribution": null,
+   "statement": "For an irrational real number $\\alpha$, its Lagrange constant is\n$$\\mathcal L(\\alpha)=\\limsup_{q\\to\\infty}\\Big(q\\,\\|q\\alpha\\|\\Big)^{-1}=\\sup\\{c>0:\\ |\\alpha-p/q|<1/(c q^2)\\text{ for infinitely many } p/q\\in\\mathbb Q\\}.$$\nTwo irrationals $\\alpha,\\beta$ are $GL(2,\\mathbb Z)$-equivalent if $\\beta=(a\\alpha+b)/(c\\alpha+d)$ for some integers $a,b,c,d$ with $ad-bc=\\pm1$. Equivalently, their continued fraction expansions have the same tail.\n\nA Markov number is a positive integer $m$ that occurs in a positive integer solution of $x^2+y^2+z^2=3xyz$. Let\n$$\\mathcal M_{0,0,0}=\\Big\\{\\tfrac{\\sqrt{9m^2-4}}{m}:\\ m \\text{ a Markov number}\\Big\\}=\\{\\sqrt5,\\sqrt8,\\tfrac{\\sqrt{221}}{5},\\dots\\}.$$\nThis is the part of the Lagrange (and Markov) spectrum lying below $3$, by Markov's theorem. In the paper it is the generalized discrete Markov spectrum with parameters $(k_1,k_2,k_3)=(0,0,0)$.\n\n**Conjecture.** For every $L\\in\\mathcal M_{0,0,0}$: if $\\alpha,\\beta$ are irrationals with $\\mathcal L(\\alpha)=\\mathcal L(\\beta)=L$, then $\\alpha$ and $\\beta$ are $GL(2,\\mathbb Z)$-equivalent.\n\nBy Markov's theorem, this is equivalent to Frobenius's uniqueness conjecture (1913). That conjecture states that every Markov number $m$ is the largest entry of exactly one Markov triple $(a,b,m)$ with $a\\le b\\le m$, up to permutation. Equivalently, in the Markov tree indexed by Farey fractions $t\\in[1,\\infty]$, the map $t\\mapsto m_t$ is injective.",
+   "source_tex": "\\label{uniqueness-conjecture2}\nFor every $L\\in\\mathcal M_{0,0,0}$, if $L=\\mathcal L(\\alpha)=\\mathcal L(\\beta)$, then $\\alpha$ and $\\beta$ are $GL(2,\\mathbb Z)$-equivalent.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2609.28097-06",
+   "label": "uniqueness-conjecture-gen",
+   "attribution": null,
+   "statement": "Fix an integer $k\\ge 0$ and consider the generalized Markov equation (Gyoda–Maruyama type, equal parameters $k_1=k_2=k_3=k$)\n\\[\nx^2+y^2+z^2+k(yz+zx+xy)=(3+3k)\\,xyz,\\qquad x,y,z\\in\\mathbb Z_{>0}.\n\\]\nIts positive solutions form a tree (the GM tree $\\mathrm M\\mathbb T(k,k,k,\\sigma)$; for equal parameters the numerical recurrence is independent of $\\sigma\\in\\mathfrak S_3$) generated from the root $(1,1,1)$ by Vieta mutations such as $x\\mapsto (y^2+kyz+z^2)/x$. The vertices are labelled by Farey/Stern–Brocot labels: each reduced fraction $t\\in\\mathbb Q_{\\ge0}\\cup\\{\\infty\\}$ gets a GM number $m_t$, and the labels $t$ and $1/t$ give the same numbers up to the dual tree. Each solution triple, sorted increasingly, corresponds to exactly one label $t\\in[0,1]$, and its largest entry is $m_t$ (e.g. $m_0=1$, $m_1=k+2$).\n\nConjecture: for reduced fractions $t,s\\in[0,1]$, $m_t=m_s$ implies $t=s$. Equivalently (as stated in the source), for every $k\\ge0$: if two positive integer solutions of the equation above have the same maximum entry, they are equal up to permutation.\n\nFor $k=0$ this is exactly Frobenius's classical Markov uniqueness conjecture (1913). Note: for unequal parameters, e.g. $(0,0,k)$, the analogous statement is false (counterexamples come from Fibonacci numbers). Caveat: the exact construction of the tree and labelling is defined earlier in the source, and here it has been reconstructed from context. The reformulation in terms of solution triples is the one the source asserts to be equivalent.",
+   "source_tex": "\\label{uniqueness-conjecture-gen}\\index{Generalized uniqueness conjecture}\nFix $k\\in\\mathbb Z_{\\geq0}$ and $\\sigma\\in\\mathfrak S_3$, and consider $\\mathrm M\\mathbb T(k,k,k,\\sigma)$. For reduced fractions $t,s\\in[0,1]$, let $m_t,m_s$ be the corresponding GM numbers. Then $m_t=m_s$ implies $t=s$.",
+   "self_contained": false,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Diophantine Problems"
+}

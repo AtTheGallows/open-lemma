@@ -1,0 +1,99 @@
+{
+ "arxiv": "2607.16356",
+ "version": "v3",
+ "title": "A proof of the cycle double cover conjecture by OpenAI: An exposition",
+ "authors": [
+  "Sang-il Oum"
+ ],
+ "date": "2026-07-17",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "The cycle double cover conjecture states that every bridgeless graph has a list of cycles such that every edge is in exactly two of them. In July 2026, OpenAI announced a proof. This exposition presents the proof with slight modifications intended to make it more accessible.",
+ "problems": [
+  {
+   "id": "2607.16356-01",
+   "label": "conj:strong",
+   "attribution": "Strong Embedding Conjecture",
+   "statement": "Let $G$ be a finite $2$-connected graph. Convention: loops are not allowed; whether parallel edges are allowed is not specified in the source, and the usual statement covers both readings. A \\emph{cycle} of $G$ is a connected $2$-regular subgraph. An \\emph{embedding} of $G$ on a surface $\\Sigma$ (a closed $2$-manifold, orientable or not) is a drawing of $G$ on $\\Sigma$ in which no two edges cross. It is a \\emph{$2$-cell embedding} if every face is homeomorphic to an open disk. It is a \\emph{strong} (also called \\emph{circular} or \\emph{closed $2$-cell}) embedding if it is $2$-cell and the boundary of every face is a cycle of $G$.\n\nConjecture (Strong Embedding Conjecture, Haggard / Jaeger / Little–Ringeisen): every $2$-connected graph has a strong embedding on some surface.\n\nThis implies the Cycle Double Cover Theorem: the face boundaries form a CDC. The source notes that the CDC theorem, now proved, gives the cubic case, while the general case is still open.",
+   "source_tex": "\\label{conj:strong}\n    Every $2$-connected graph has a strong embedding on a surface.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2607.16356-02",
+   "label": "conj:small-cdc",
+   "attribution": "Bondy",
+   "statement": "Let $G$ be a finite simple graph (no loops, no parallel edges) on $n$ vertices that is $2$-edge-connected (connected, and has no bridge). A *cycle* is a connected $2$-regular subgraph, i.e. a circuit. A *cycle double cover* (CDC) of $G$ is a finite list (multiset) $C_1,\\dots,C_m$ of cycles of $G$ such that every edge of $G$ lies in exactly two of the $C_i$ (counted with multiplicity). Conjecture (Bondy, small cycle double cover conjecture): every such $G$ has a CDC with $m \\le n-1$ cycles. The bound is tight for $K_n$: the $2(n-1)$ edge occurrences at a fixed vertex must be paired into $n-1$ cycles through it. Notes on interpretation: (i) \"cycle\" means a circuit, not an arbitrary Eulerian (even) subgraph; with even subgraphs the problem would be a different, weaker statement. (ii) Repeating a cycle in the list is allowed in principle. (iii) The source text dates the proposal to 1980 but cites Bondy 1990; this does not affect the statement. Context: the existence of a CDC for every bridgeless graph (the CDC conjecture) is claimed proved in the source exposition, but this quantitative strengthening is explicitly said not to follow from that method. The cubic analogue (at most $n/2$ cycles for simple $2$-connected cubic graphs other than $K_4$) does follow, by Lai–Yu–Zhang.",
+   "source_tex": "\\label{conj:small-cdc}\n    Every simple $2$-edge-connected graph on $n$ vertices has a cycle double\n    cover consisting of at most $n-1$ cycles.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2607.16356-03",
+   "label": "conj:5-cdc",
+   "attribution": "Celmins, Preissmann",
+   "statement": "Let $G$ be a finite graph; parallel edges are allowed (and loops, which are harmless: a loop can be placed in any two subgraphs). $G$ is \\emph{bridgeless} if no edge is a cut-edge, i.e. deleting any single edge does not increase the number of connected components. An \\emph{Eulerian subgraph} (also called a cycle in the binary cycle-space sense) is a set of edges $C\\subseteq E(G)$ such that every vertex of $G$ has even degree in $(V(G),C)$. Equivalently, it is an edge-disjoint union of circuits. The empty set is allowed. A \\emph{$k$-cycle double cover} ($k$-CDC) of $G$ is a list $C_1,\\dots,C_k$ of at most $k$ Eulerian subgraphs, some possibly empty, such that every edge of $G$ lies in exactly two of the $C_i$.\n\nConjecture (Celmins 1984; Preissmann 1981): every bridgeless graph has a $5$-cycle double cover.\n\nRemarks: a standard reduction shows it suffices to prove the conjecture for cubic graphs, and in fact for snarks: cyclically 4-edge-connected cubic graphs that are not 3-edge-colourable and have girth at least 5. A cubic graph has a 4-CDC if and only if it has a 3-CDC, and this holds if and only if it is 3-edge-colourable (Jaeger). So the Petersen graph shows that 5 cannot be replaced by 4. The exposited paper (OpenAI's proof of the CDC conjecture, as presented by Oum) proves that every bridgeless graph has an 8-CDC. The case $k=5$ remains open.",
+   "source_tex": "\\label{conj:5-cdc}\n    Every bridgeless graph has a $5$-cycle double cover.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2607.16356-04",
+   "label": null,
+   "attribution": "Archdeacon and Jaeger",
+   "statement": "Let $G$ be a finite graph (multiple edges allowed; the source does not explicitly fix the convention on loops, but loops are irrelevant and can be removed) that is bridgeless, i.e. no edge whose removal increases the number of connected components. An \\emph{Eulerian subgraph} of $G$ is a subgraph (possibly empty) in which every vertex has even degree. An \\emph{orientable cycle double cover} of $G$ is a list $C_1,\\dots,C_m$ of Eulerian subgraphs of $G$, each equipped with an orientation of its edges making it a directed Eulerian graph (in-degree equals out-degree at every vertex), such that every edge of $G$ belongs to exactly two of the $C_i$ and is traversed in opposite directions by those two. An \\emph{orientable $k$-cycle double cover} is such a list with $m\\le k$.\n\nConjecture (Archdeacon 1984; Jaeger 1988): Every bridgeless graph admits an orientable $5$-cycle double cover.\n\n(By Jaeger's reductions it suffices to consider bridgeless cubic graphs, and non-3-edge-colorable ones (snarks) are the essential case, since a 3-edge-colorable cubic graph has an orientable 4-CDC. The conjecture implies Tutte's 5-flow conjecture and the 5-CDC conjecture.)",
+   "source_tex": "Every bridgeless graph admits an orientable $5$-cycle double cover.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2607.16356-05",
+   "label": null,
+   "attribution": "Berge and Fulkerson",
+   "statement": "Let $G$ be a finite cubic (3-regular) graph that is bridgeless, i.e. no edge whose removal increases the number of connected components. Parallel edges are allowed under the usual convention for this conjecture (loops are excluded, since a cubic graph with a loop has a bridge). The source does not say explicitly whether multigraphs are allowed; the standard formulation allows them, and the simple-graph case is the essential one. A perfect matching is a set $M \\subseteq E(G)$ such that every vertex is incident with exactly one edge of $M$.\n\nConjecture (Berge–Fulkerson, 1971): every bridgeless cubic graph $G$ has perfect matchings $M_1,\\dots,M_6$, with repetitions allowed, such that every edge $e \\in E(G)$ lies in exactly two of the $M_i$.\n\nEquivalent form: taking complements $E(G)\\setminus M_i$, which are 2-regular spanning subgraphs and hence cycles, gives a 6-cycle 4-cover of $G$. This is a list of 6 Eulerian subgraphs (edge sets in which every vertex has even degree) such that every edge belongs to exactly 4 of them.",
+   "source_tex": "Every bridgeless cubic graph admits $6$ perfect matchings such that\n    every edge is in exactly two of them.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2607.16356-06",
+   "label": null,
+   "attribution": "Berge and Fulkerson",
+   "statement": "Let $G$ be a finite cubic (3-regular) graph with no bridge (a bridge is an edge whose removal increases the number of connected components). Loops are excluded, since a cubic graph with a loop has a bridge. Multiple edges are allowed in the source's setting. An *Eulerian subgraph* (a \"cycle\" in the binary-matroid sense) is a set of edges $C \\subseteq E(G)$ in which every vertex has even degree. The empty set is allowed. In a cubic graph such a set is a disjoint union of circuits. An *$m$-cycle $k$-cover* is a list $C_1,\\dots,C_m$ of Eulerian subgraphs, repetitions allowed, such that every edge of $G$ lies in exactly $k$ of them.\n\n**Conjecture (Berge–Fulkerson, equivalent form).** Every bridgeless cubic graph admits a $6$-cycle $4$-cover.\n\nThis is equivalent to the original form: every bridgeless cubic graph has $6$ perfect matchings $M_1,\\dots,M_6$, repetitions allowed, such that every edge lies in exactly two of them. Take $C_i = E(G)\\setminus M_i$. In a cubic graph, the complement of a perfect matching is a 2-factor, so it is Eulerian. Conversely, if each edge is covered 4 times by 6 even subgraphs, then each vertex has total degree $12$ split into six even numbers that are at most $3$, so each is $0$ or $2$. Each $C_i$ then misses exactly one edge at every vertex, so its complement is a perfect matching.",
+   "source_tex": "Every bridgeless cubic graph admits a\n    $6$-cycle $4$-cover.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2607.16356-07",
+   "label": "con:5cdc-matroid",
+   "attribution": null,
+   "statement": "Let $M$ be a graphic matroid, i.e. $M = M(G)$ is the cycle matroid of a finite graph $G$ (loops and parallel edges allowed). A coloop of $M(G)$ is exactly a bridge (cut-edge) of $G$, so \"graphic matroid without coloops\" is the same as \"cycle matroid of a bridgeless graph\". A *cycle* of a binary matroid is a disjoint union of circuits (the empty set is allowed); in $M(G)$ the cycles are exactly the edge sets of Eulerian subgraphs of $G$ (every vertex has even degree). A *$k$-cycle double cover* of $M$ is a family (multiset) $C_1,\\dots,C_m$ of cycles with $m \\le k$ such that every element of the ground set belongs to exactly two of the $C_i$.\n\n**Conjecture (5-cycle double cover conjecture, matroid form).** Every graphic matroid without coloops has a $5$-cycle double cover. Equivalently: every bridgeless graph $G$ has Eulerian subgraphs $C_1,\\dots,C_5$ (some possibly empty) such that every edge of $G$ lies in exactly two of them.\n\n(This is equivalent to the classical 5-CDC conjecture of Celmins and Preissmann; the paper's context notes that the cycle double cover conjecture itself is now a theorem (OpenAI's proof, 2026) and that every bridgeless graph has an 8-cycle double cover, and that no fixed bound works for regular/cographic matroids, since $M^*(K_n)$ needs $n$ cycles.)",
+   "source_tex": "\\label{con:5cdc-matroid}\n    Every graphic matroid without coloops has a $5$-cycle double cover.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Structural Graph Theory"
+}

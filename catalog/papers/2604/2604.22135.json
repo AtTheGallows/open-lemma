@@ -1,0 +1,39 @@
+{
+ "arxiv": "2604.22135",
+ "version": "v1",
+ "title": "On 132-Avoiding Permutations with an Adjacency Constraint",
+ "authors": [
+  "Nathaniel Nadler"
+ ],
+ "date": "2026-04-24",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "We study permutations in $S_n$ that simultaneously avoid the pattern $132$ and satisfy the adjacency bound $|π_{i+1} - π_i| \\leq m$ for all $i$, denoting their number by $A_n^{(m)}$. This combination of a global pattern restriction and a local bounded-difference condition produces a strong structural collapse: whereas unrestricted $132$-avoiding permutations are counted by the Catalan numbers with exponential growth rate $4$, the adjacency constraint forces the maximum element $n$ to occupy only positions in $\\{1, 2, \\ldots, m\\} \\cup \\{n\\}$. We give a complete solution for $m = 2$ by partitioning the class according to the position of the maximum element. This yields explicit recurrences and a rational generating function, from which we derive asymptotic growth of the form $A_n^{(2)} \\sim C α^n$ with $α\\approx 1.4656$. We conjecture that for each fixed $m$, the class admits a finite-state structural decomposition leading to linear recurrences with constant coefficients and rational generating functions, with growth constants increasing to $4$.",
+ "problems": [
+  {
+   "id": "2604.22135-01",
+   "label": "conj:finite-state",
+   "attribution": "Finite-state structure",
+   "statement": "For integers $m\\ge 1$ and $n\\ge 0$ let\n$$\\mathcal{A}_n^{(m)}=\\{\\pi\\in S_n:\\ \\pi \\text{ avoids the pattern } 132,\\ |\\pi_{i+1}-\\pi_i|\\le m \\text{ for all } 1\\le i<n\\},\\qquad A_n^{(m)}=|\\mathcal{A}_n^{(m)}|.$$\n($\\pi$ avoids 132 if there are no indices $i<j<k$ with $\\pi_i<\\pi_k<\\pi_j$.)\n\nConjecture (as stated in the source, informal): for every fixed $m\\ge1$, the class $\\bigcup_n\\mathcal{A}_n^{(m)}$ admits a finite structural decomposition into a bounded collection of states, determined by the local configuration near the beginning of the permutation, with transitions between states depending only on this local information.\n\nAmbiguity: \"finite structural decomposition\", \"state\" and \"local configuration\" are not defined in the source, so the statement as written is not a precise mathematical claim. The authors state the intended consequence, which is the natural rigorous version: for every fixed $m\\ge1$ the sequence $(A_n^{(m)})_{n\\ge0}$ satisfies a linear recurrence with constant coefficients, i.e. $\\sum_{n\\ge0}A_n^{(m)}x^n$ is a rational function of $x$. (A stronger rigorous reading: $\\mathcal{A}^{(m)}$ is in bijection, preserving size, with the words of a regular language / the paths of a finite automaton.) Known: $m=1$ gives $A_n^{(1)}=2$ for $n\\ge2$; $m=2$ gives a rational GF with denominator $(1-x)^2(1-x-x^3)$.",
+   "source_tex": "\\label{conj:finite-state}\nFor every fixed integer $m \\ge 1$, the class\n\\[\nA_n^{(m)} =\n\\{\\pi \\in S_n : \\pi \\text{ avoids } 132 \\text{ and }\n|\\pi_{i+1}-\\pi_i| \\le m \\}\n\\]\nadmits a finite structural decomposition into a bounded collection of\nstates determined by the local configuration near the beginning of the\npermutation. Transitions between these states depend only on this local\ninformation.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2604.22135-02",
+   "label": "conj:monotonic-growth",
+   "attribution": "Monotonic growth constants",
+   "statement": "For integers $m\\ge 1$ and $n\\ge 1$ let $A_n^{(m)}$ denote the number of permutations $\\pi=\\pi_1\\cdots\\pi_n\\in S_n$ such that (i) $\\pi$ avoids the pattern $132$ (there are no indices $i<j<k$ with $\\pi_i<\\pi_k<\\pi_j$), and (ii) $|\\pi_{i+1}-\\pi_i|\\le m$ for all $1\\le i\\le n-1$. Conjecture: (a) for each fixed $m\\ge1$ the limit $\\alpha_m=\\lim_{n\\to\\infty}(A_n^{(m)})^{1/n}$ exists; (b) $1=\\alpha_1<\\alpha_2<\\alpha_3<\\cdots<4$, i.e. the sequence is strictly increasing and every $\\alpha_m$ is strictly less than $4$; (c) $\\lim_{m\\to\\infty}\\alpha_m=4$. (Known from the paper: $A_n^{(1)}=2$ for $n\\ge2$, so $\\alpha_1=1$; $\\alpha_2\\approx1.46557$ is the real root of $x^3=x^2+1$. The value $4$ is the growth rate of the Catalan numbers $|\\mathrm{Av}_n(132)|$.)",
+   "source_tex": "\\label{conj:monotonic-growth}\nFor fixed $m$, the limit\n\\[\n\\alpha_m = \\lim_{n\\to\\infty} (A_n^{(m)})^{1/n}\n\\]\nexists, and\n\\[\n1 = \\alpha_1 < \\alpha_2 < \\alpha_3 < \\cdots < 4.\n\\]\nMoreover,\n\\[\n\\lim_{m\\to\\infty} \\alpha_m = 4.\n\\]",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Permutations & Patterns"
+}

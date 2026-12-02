@@ -1,0 +1,54 @@
+{
+ "arxiv": "2609.24707",
+ "version": "v1",
+ "title": "On infinite families of $[P_n]$-irregular graphs",
+ "authors": [
+  "Tatiana Dovzhenok",
+  "Ilya Lukashenko",
+  "Andrei Mikhalev",
+  "Yahor Filiuta"
+ ],
+ "date": "2026-09-21",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "This paper presents the first systematic study of $[F]$-irregular graphs, a concept that parallels classical $F$-irregularity. For a fixed graph $F$, a graph $G$ is $[F]$-irregular if the numbers of its induced subgraphs isomorphic to $F$ containing a given vertex are pairwise distinct for all vertices of $G$. We prove that there exist infinitely many $[P_n]$-irregular graphs for any path $P_n$ of order $n \\ge 3$. We establish that a non-trivial $[P_3]$-irregular graph of order $k$ exists if and only if $k \\ge 7$. Finally, we propose the Strong Conjecture on $[F]$-irregular graphs.",
+ "problems": [
+  {
+   "id": "2609.24707-01",
+   "label": "con1",
+   "attribution": "Chartrand et al., 1987",
+   "statement": "All graphs are finite, simple and undirected. For graphs $F$ and $G$ and a vertex $v\\in V(G)$, the $F$-degree of $v$ in $G$ is the number of subgraphs of $G$ (not necessarily induced; a subgraph is a pair $(V',E')$ with $V'\\subseteq V(G)$ and $E'\\subseteq E(G)\\cap\\binom{V'}{2}$, counted as distinct subgraphs) that are isomorphic to $F$ and contain $v$. A graph $G$ is $F$-irregular if the $F$-degrees of its vertices are pairwise distinct. A graph is non-trivial if it has at least 2 vertices.\n\nConjecture (Chartrand, Holbert, Oellermann, Swart, 1987). For every connected graph $F$ with $|V(F)|\\ge 3$, there exists a non-trivial $F$-irregular graph $G$.\n\nAmbiguity: the excerpt does not say whether $G$ must be connected. In the original setting $G$ is usually taken to be connected. Without that requirement, at most one vertex of $G$ can have $F$-degree $0$, so the difference between the two readings is minor.\n\nKnown results (as cited): the conjecture holds for complete graphs and stars (Chartrand et al.), for 2-connected $F$ with $\\delta(F)=2$ (Dovzhenok–Filuta–Chuhai 2024), for paths and for all $F$ of diameter 2 (Dovzhenok). The general case is open.",
+   "source_tex": "\\label{con1}\n\tFor every connected graph $F$ of order $|F| \\ge 3$, there exists a non-trivial $F$-irregular graph.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2609.24707-02",
+   "label": "con2",
+   "attribution": null,
+   "statement": "All graphs are finite, simple and undirected. Let $F$ be a fixed graph. For a graph $G$ and a vertex $v\\in V(G)$, the $F$-degree of $v$ is the number of subgraphs of $G$ (not necessarily induced; i.e. pairs $(V',E')$ with $V'\\subseteq V(G)$, $E'\\subseteq E(G[V'])$) that are isomorphic to $F$ and contain $v$. $G$ is called $F$-irregular if the $F$-degrees of its vertices are pairwise distinct. The one-vertex graph is trivially $F$-irregular, so only non-trivial graphs (at least 2 vertices) are of interest.\n\nStrong Conjecture (Dovzhenok, Filiuta, Chuhai, 2024): For every connected graph $F$ with $|V(F)|\\ge 3$, there are infinitely many (pairwise non-isomorphic) $F$-irregular graphs.\n\nThis strengthens the conjecture of Chartrand, Holbert, Oellermann and Swart (1987) that a non-trivial $F$-irregular graph exists for every such $F$. Known cases: all 2-connected $F$ with minimum degree 2, and all $F$ of diameter 2; the weak conjecture is known for paths.\n\nAmbiguity: the source does not say whether $G$ must be connected. The classical literature usually assumes $G$ is connected. If disconnected $G$ were allowed, small trivial extensions might be possible (for example, adding one isolated vertex when every $F$-degree is positive), though this does not obviously give infinitely many. The intended reading is presumably connected $G$.",
+   "source_tex": "\\label{con2}\n\tFor every connected graph $F$ of order $|F| \\ge 3$, there are infinitely many $F$-irregular graphs.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2609.24707-03",
+   "label": "con3",
+   "attribution": null,
+   "statement": "All graphs are finite and simple. For a fixed graph $F$ and a graph $G$, the $[F]$-degree of a vertex $v\\in V(G)$ is the number of vertex subsets $S\\subseteq V(G)$ with $v\\in S$ such that the induced subgraph $G[S]$ is isomorphic to $F$. $G$ is called $[F]$-irregular if the $[F]$-degrees of its vertices are pairwise distinct. (The trivial one-vertex graph satisfies this vacuously; \"non-trivial\" means order $\\ge 2$.)\n\nConjecture (Strong Conjecture on $[F]$-irregular graphs, Dovzhenok–Lukashenko–Mikhalev–Filiuta): for every connected graph $F$ with $|V(F)|\\ge 3$, there exist infinitely many pairwise non-isomorphic $[F]$-irregular graphs.\n\nAmbiguity: the excerpt does not say whether $G$ must be connected. In the related literature on classical $F$-irregularity (Chartrand et al.) $G$ is usually taken connected, and the paper's constructions $G(m,n)$ look connected. Note that at most one vertex of an $[F]$-irregular graph can have $[F]$-degree $0$. So disjoint unions with isolated vertices do not trivially give infinitely many examples, and the conjecture is non-trivial under either reading. The paper proves the conjecture for $F=P_n$, $n\\ge 3$.",
+   "source_tex": "$-irregular graphs}]\n\t\\label{con3}\n\tFor every connected graph $F$ of order $|F| \\ge 3$, there exist infinitely many $[F]$-irregular graphs.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Graph Theory"
+}

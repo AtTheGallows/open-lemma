@@ -1,0 +1,52 @@
+{
+ "arxiv": "2607.24724",
+ "version": "v1",
+ "title": "Exponentially Many Circuit Double Covers",
+ "authors": [
+  "Radek Hušek",
+  "Robert Šámal"
+ ],
+ "date": "2026-07-27",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "The cycle double cover conjecture of Szekeres and Seymour, the proof of which was recently announced by OpenAI, states that every bridgeless graph has a collection of cycles covering every edge exactly twice. We study the counting version of this statement for cubic graphs, where we count circuit double covers --- collections of circuits (connected 2-regular subgraphs) covering every edge twice. We show that every 2-edge-connected 3-edge-colorable cubic graph on $n$ vertices has at least $2^{n/2-1}$ circuit double covers, matching our previously conjectured general lower bound. For every 3-edge-connected cubic graph with girth at least 16 we show a weaker exponential lower bound on circuit double covers. For both of these results we use the same system of linear equations used by OpenAI in their proof, however, we provide additional combinatorial interpretation. We characterize planarity of a cubic graph by solvability of this system of equations for arbitrary nowhere-zero $\\mathbb Z_2^k$-flow. We give a condition on the flow that is equivalent to existence of a 5-cycle double cover.",
+ "problems": [
+  {
+   "id": "2607.24724-02",
+   "label": "conj:manyCiDCs",
+   "attribution": "Hušek, Šámal",
+   "statement": "Let $G=(V,E)$ be a finite cubic (3-regular) graph on $n$ vertices that is 2-connected. (For loopless cubic graphs this is equivalent to $G$ being connected and bridgeless, i.e. 2-edge-connected; a disconnected bridgeless cubic graph is NOT included.) Whether $G$ must be simple or may be a loopless multigraph is not specified in the source; see the ambiguities. A \\emph{circuit} of $G$ is a connected 2-regular subgraph, i.e. the edge set of a cycle (of length $\\ge 2$ if parallel edges are allowed). A \\emph{circuit double cover} (CiDC) of $G$ is a finite family of circuits of $G$ such that every edge of $G$ lies in exactly two members of the family. In a cubic graph no circuit can occur twice in a CiDC, so a CiDC is a set of circuits, and CiDCs are counted as unordered sets.\n\nConjecture (Hušek–Šámal): every such $G$ has at least $2^{n/2-1}$ distinct CiDCs.\n\n(Remark, not part of the statement: the paper announces a bound for 2-connected 3-edge-colorable cubic graphs that it says \"matches\" this conjecture; the exact form of that theorem was not visible in the excerpt.)",
+   "source_tex": "\\label{conj:manyCiDCs}\nEvery 2-connected cubic graph on $n$ vertices has at least $2^{n/2 - 1}$ CiDCs.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2607.24724-03",
+   "label": "conj:5CDC",
+   "attribution": "Celmins , Preissmann",
+   "statement": "Let $G$ be a finite cubic (3-regular) graph that is bridgeless (no edge whose removal disconnects its component). Loops are presumably excluded, since a loop at a cubic vertex forces a bridge; whether parallel edges are allowed is not stated, but bridgeless cubic multigraphs are the usual setting. A *cycle* here is an even subgraph: a set of edges in which every vertex has even degree (it need not be connected and may be empty). A *$k$-cycle double cover* ($k$-CyDC) is a family $C_1,\\dots,C_k$ of cycles such that every edge of $G$ lies in exactly two of them.\n\n**Conjecture (Celmins; Preissmann).** Every bridgeless cubic graph has a 5-CyDC.\n\n(Equivalently, by the standard reduction, every bridgeless graph has a 5-cycle double cover. The paper does not prove this. It only gives a condition on a $\\mathbb Z_2^3$-flow that is equivalent to the existence of a 5-CyDC.)",
+   "source_tex": "\\label{conj:5CDC}\n  Every bridgeless cubic graph has a 5-CyDC.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2607.24724-04",
+   "label": "conj:5cydc-flow",
+   "attribution": "Equivalent flow formulation",
+   "statement": "Let $G=(V,E)$ be a bridgeless cubic graph (finite; the paper does not say explicitly whether parallel edges are allowed — loops are excluded automatically since a cubic graph with a loop has a bridge; the 5-CDC conjecture is usually stated for multigraphs as well). A nowhere-zero (NZ) $\\mathbb{Z}_2^3$-flow is a map $f:E\\to\\mathbb{Z}_2^3\\setminus\\{000\\}$ such that at every vertex $v$ the sum of $f(e)$ over the three edges $e$ incident to $v$ equals $000$ (orientation is irrelevant in characteristic 2). For $x\\in\\mathbb{Z}_2^3$ let $\\langle x,100\\rangle$ be its first coordinate. Define\n$$F=\\{e\\in E:\\ \\langle f(e),100\\rangle=1\\},\\qquad Z=\\{v\\in V:\\ \\exists e\\ni v,\\ f(e)=100\\}.$$\n(Then $F$ is an even subgraph, so each vertex has degree 0 or 2 in $F$, and degree 3 or 1 in $E\\setminus F$.)\n\nConjecture: every bridgeless cubic graph $G$ admits a NZ $\\mathbb{Z}_2^3$-flow $f$ such that every connected component of the spanning subgraph $(V,E\\setminus F)$ contains an even number of vertices of $Z$.\n\nThe paper proves this is equivalent to the 5-cycle double cover conjecture (Celmins–Preissmann): every bridgeless graph has a family of 5 even subgraphs (cycles) covering every edge exactly twice.",
+   "source_tex": "\\label{conj:5cydc-flow}\n  Every bridgeless cubic graph has a NZ $\\Z_2^3$-flow~$f$ such that,\n  with\n  \\[\n    F=\\{e\\in E:\\ip{f(e)}{100}=1\\}\n    \\quad\\text{and}\\quad\n    Z=\\{v\\in V:\\exists e\\in E(v),\\ f(e)=100\\},\n  \\]\n  every component of $(V,E\\setminus F)$ contains an even number of\n  vertices from~$Z$.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Structural Graph Theory"
+}

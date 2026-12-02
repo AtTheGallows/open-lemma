@@ -1,0 +1,53 @@
+{
+ "arxiv": "2610.02065",
+ "version": "v1",
+ "title": "Linear arboricity conjecture for infinite graphs",
+ "authors": [
+  "Leandro Aurichi",
+  "Rodrigo Santos Monteiro",
+  "Caio Fernando Rodrigues"
+ ],
+ "date": "2026-10-01",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "The linear arboricity $\\la(G)$ of a graph $G$ is the least cardinality of linear forests, that is, forests of maximum degree at most $2$, into which its edge set $E(G)$ can be decomposed. The Linear Arboricity Conjecture asserts that $\\la(G)\\leq\\lceil(Δ(G)+1)/2\\rceil$ for every finite graph $G$, where $Δ(G)$ denotes the maximum degree of $G$. We extend this conjecture to infinite graphs of finite maximum degree and prove that its finite and infinite versions are equivalent. We introduce topological linear arboricity $\\latop (G)$ by requiring the linear forests to contain no topological circle, and show that it differs from linear arboricity by at most one. Finally, we prove that every $2k$-regular graph of girth at least $2k$ has topological linear arboricity at most $k+1$.",
+ "problems": [
+  {
+   "id": "2610.02065-01",
+   "label": "conj",
+   "attribution": "Linear Arboricity Conjecture",
+   "statement": "Let $G$ be a finite simple graph (not necessarily connected) with maximum degree $\\Delta(G)$. A linear forest is a forest in which every vertex has degree at most 2, i.e. a disjoint union of paths. The linear arboricity $\\operatorname{la}(G)$ is the least number of linear forests whose edge sets partition $E(G)$. Conjecture (Linear Arboricity Conjecture, Akiyama–Exoo–Harary 1980/81): for every finite simple graph $G$,\n$$\\left\\lceil \\tfrac{\\Delta(G)}{2}\\right\\rceil \\le \\operatorname{la}(G) \\le \\left\\lceil \\tfrac{\\Delta(G)+1}{2}\\right\\rceil.$$\n(The lower bound is trivial; the open content is the upper bound. Equivalently, it suffices to prove $\\operatorname{la}(G)=\\lceil(\\Delta+1)/2\\rceil$ for $\\Delta$-regular graphs with $\\Delta$ odd... more precisely, it is known to reduce to $\\Delta$-regular graphs with $\\Delta$ even, where the claim is $\\operatorname{la}(G)\\le \\Delta/2+1$.) The paper shows this is equivalent to the same statement for infinite graphs of finite maximum degree.",
+   "source_tex": "\\label{conj}\nFor every finite graph $G$,\n\\[\n\\left\\lceil\\frac{\\Delta(G)}{2}\\right\\rceil\\leq \\la(G)\\leq \\left\\lceil\\frac{\\Delta(G)+1}{2}\\right\\rceil\n\\]",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2610.02065-02",
+   "label": "arbinf",
+   "attribution": null,
+   "statement": "All graphs are simple (no loops, no multiple edges); presumably this is the convention in the source, since it is the standard setting of the Akiyama–Exoo–Harary conjecture. A \\emph{ray} is a one-way infinite path and a \\emph{double ray} is a two-way infinite path. A \\emph{linear forest} is a forest of maximum degree at most $2$, so each of its components is a finite path, a ray or a double ray. An \\emph{edge decomposition} of $G$ is a family of pairwise edge-disjoint subgraphs whose edge sets partition $E(G)$. The \\emph{linear arboricity} $\\operatorname{la}(G)$ is the least cardinality of an edge decomposition of $G$ into linear forests.\n\nConjecture. For every infinite graph $G$ (of any cardinality, not necessarily connected) whose maximum degree $\\Delta(G)$ is finite,\n\\[\\left\\lceil \\tfrac{\\Delta(G)}{2}\\right\\rceil \\le \\operatorname{la}(G) \\le \\left\\lceil \\tfrac{\\Delta(G)+1}{2}\\right\\rceil.\\]\nThe lower bound is trivial, because every linear forest has at most two edges at each vertex. The content of the conjecture is the upper bound. The same paper proves that this conjecture is equivalent to the classical Linear Arboricity Conjecture for finite graphs (Akiyama–Exoo–Harary, 1980/81).",
+   "source_tex": "\\label{arbinf}\nFor every infinite graph $G$ with finite maximum degree $\\Delta(G)$,\n\\[\n\\left\\lceil\\frac{\\Delta(G)}{2}\\right\\rceil\\leq \\la(G)\\leq \\left\\lceil\\frac{\\Delta(G)+1}{2}\\right\\rceil.\n\\]",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2610.02065-03",
+   "label": "conj2",
+   "attribution": "Javadi–Miralaei",
+   "statement": "Let $n\\ge 1$ and let $K_{2n+1}$ be the complete simple graph on $2n+1$ vertices. A Hamiltonian decomposition of $K_{2n+1}$ is a partition of its edge set into $n$ Hamilton cycles; equivalently, it is an edge-colouring $c:E(K_{2n+1})\\to\\{1,\\dots,n\\}$ in which every colour class is the edge set of a Hamilton cycle. A linear forest is a forest with maximum degree at most $2$, i.e. a disjoint union of paths.\n\nConjecture (Javadi–Miralaei). Let $H\\subseteq K_{2n+1}$ be a subgraph with exactly $n$ edges (presumably \"at most $n$\" is equivalent, since one can always delete precoloured edges), and let $\\varphi:E(H)\\to\\{1,\\dots,n\\}$ be an edge-colouring such that, for every colour $i$, the edges of colour $i$ form a linear forest. Then there is an edge-colouring $c:E(K_{2n+1})\\to\\{1,\\dots,n\\}$ with $c|_{E(H)}=\\varphi$ in which every colour class is a Hamilton cycle of $K_{2n+1}$.\n\nAmbiguity note: the source does not say explicitly which palette $H$ is coloured from. The statement above takes it to be the same $n$ colours used in the extension, which is forced if the colours of $H$ are to be kept. Colour classes of $H$ that receive no edges are allowed.",
+   "source_tex": "\\label{conj2}\nLet $H$ be a subgraph of $K_{2n+1}$ with $n$ edges, and suppose that its edges are colored so that every color class induces a linear forest. Then the coloring extends to an edge-coloring of $K_{2n+1}$ with $n$ colors in which every color class induces a Hamilton cycle.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Graph Theory"
+}

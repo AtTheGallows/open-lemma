@@ -1,0 +1,28 @@
+{
+ "arxiv": "2605.02314",
+ "version": "v2",
+ "title": "A Characterization for Spectral and Trace Positivity of Matrix Words",
+ "authors": [
+  "Frederik Garbe",
+  "Fan Wei"
+ ],
+ "date": "2026-05-04",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "In this paper, we provide a complete structural characterization of which words in noncommuting matrix variables and their formal transposes universally evaluate to matrices with nonnegative eigenvalues or nonnegative trace, regardless of the dimension or entries of the substituted matrices. Crucially, we establish that in this pure monomial setting, both spectral and trace positivity exhibit an exact rigidity phenomenon analogous to Hermitian-square representations. This contrasts sharply with the broader polynomial setting, where tracial rigidity is known to fail even for approximation. Furthermore, we establish that this structural rigidity extends seamlessly to the complex and infinite-dimensional domains. We show that the exact same purely combinatorial conditions completely characterize matrix words evaluated over complex matrices, bounded operators on arbitrary Hilbert spaces, and positive tracial states on $C^*$-algebras and von Neumann algebras. As one application of our main theorems, we fully resolve open questions initially posed by Lieb and Pierce, and later conjectured by Hillar and Johnson, concerning the underlying algebraic structure of the summands in Bessis-Moussa-Villani (BMV) trace polynomials from quantum statistical mechanics. We achieve these results by establishing a surprising connection to graph theory, leading to a matrix analogue of the positive graph conjecture posed by Camarena, Csóka, Hubai, Lippner, and Lovász.",
+ "problems": [
+  {
+   "id": "2605.02314-01",
+   "label": "conj:posgraph",
+   "attribution": null,
+   "statement": "Let $G$ be a finite simple graph (undirected, no loops, no multiple edges; isolated vertices allowed). For a weighted graph $H$, take a finite vertex set $[n]$ and a real symmetric matrix $W\\in\\mathbb{R}^{n\\times n}$ of edge weights. Entries may be negative, and a nonzero diagonal (weighted loops) is allowed in the standard formulation. Define\n$$t(G,W)=\\frac{1}{n^{|V(G)|}}\\sum_{\\varphi:V(G)\\to[n]}\\ \\prod_{uv\\in E(G)} W_{\\varphi(u)\\varphi(v)}.$$\n$G$ is called **positive** if $t(G,W)\\ge 0$ for every $n\\ge1$ and every real symmetric $W$. Here \"positive\" means nonnegative. By density and continuity this is equivalent to $t(G,W)\\ge0$ for every bounded symmetric measurable kernel $W:[0,1]^2\\to\\mathbb{R}$.\n\n$G$ is called **symmetric** if $V(G)$ can be partitioned as $S\\cup A\\cup B$ such that:\n- $S$ is an independent set;\n- there are no edges between $A$ and $B$;\n- there is a graph isomorphism $G[S\\cup A]\\to G[S\\cup B]$ that fixes every vertex of $S$.\n\n**Conjecture.** A graph $G$ is positive if and only if it is symmetric.\n\nThe direction \"symmetric $\\Rightarrow$ positive\" is easy and known: $t(G,W)$ becomes an integral of a square. The open direction is \"positive $\\Rightarrow$ symmetric\".\n\nAmbiguity note: the source only says \"edge-weighted graph (allowing also negative weights)\". Whether loops or vertex weights are allowed does not change the class of positive graphs in the standard references.",
+   "source_tex": "{PosGr16}}]\\label{conj:posgraph}\nA graph $G$ is positive if and only if it is symmetric.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Extremal Graph Theory"
+}

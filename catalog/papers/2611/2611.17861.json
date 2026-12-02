@@ -1,0 +1,40 @@
+{
+ "arxiv": "2611.17861",
+ "version": "v4",
+ "title": "Ergodicity without monotonicity: patch-positive spin systems",
+ "authors": [
+  "Maciej Głuchowski",
+  "Georg Menz"
+ ],
+ "date": "2026-11-13",
+ "category": "math.PR",
+ "area": "Probability & Statistics",
+ "abstract": "Monotonicity is the standard tool for proving that an interacting particle system is ergodic. What can replace it when the system is not monotone and its invariant measure is unknown? The simplest such systems are kinetically constrained models such as FA-1f and East exposed to noise. In these models vacancies enable updates, so adding vacancies should help the system forget its initial state. We prove this for a broad class of spin systems, which we call patch-positive. If vacancies are created spontaneously at a uniformly positive rate, the system converges to the same equilibrium from a large class of initial states, and from every initial state if the threshold density is at most $\\tfrac12$ or the interactions are oriented. In particular, the East model with noise is ergodic at every density, and we obtain new cases of the positive-rates conjecture. The key idea is to compare the dual processes of the system with and without the added deaths.",
+ "problems": [
+  {
+   "id": "2611.17861-01",
+   "label": "conj:fa1f",
+   "attribution": null,
+   "statement": "Let $\\Omega=\\{0,1\\}^{\\mathbb Z}$ with the product topology; a site $x$ with $\\eta(x)=0$ is a *vacancy*. Fix $p\\in(0,1)$ and let $\\mu_p$ be the product Bernoulli measure on $\\Omega$. Convention (from the source): \"refresh density $p$\" means the resampling law is $\\mathrm{Bern}(p)$, i.e. $\\mu_p(\\eta(x)=1)=p$. This is an assumption: some papers use the opposite convention. The conjecture is stated for every $p\\in(0,1)$, so its content does not depend on which convention is used.\n\n**FA-1f (Fredrickson–Andersen one-spin facilitated model) on $\\mathbb Z$.** This is the Markov process on $\\Omega$ with generator\n$$\\mathcal L f(\\eta)=\\sum_{x\\in\\mathbb Z} c_x(\\eta)\\,\\big(\\mu_p^{(x)}[f](\\eta)-f(\\eta)\\big),\\qquad c_x(\\eta)=\\mathbf 1\\{\\eta(x-1)=0\\ \\text{or}\\ \\eta(x+1)=0\\}.$$\nHere $\\mu_p^{(x)}[f]$ is $f$ averaged over the value at $x$ under $\\mathrm{Bern}(p)$, with all other coordinates held fixed. Equivalently, each site has an independent rate-1 Poisson clock. When the clock at $x$ rings and at least one neighbour of $x$ is a vacancy, the spin at $x$ is replaced by an independent $\\mathrm{Bern}(p)$ value. Otherwise nothing happens. Let $P_t$ be the semigroup and $\\nu P_t$ the law at time $t$ when the initial law is $\\nu$. The measure $\\mu_p$ is reversible. The configuration $\\mathbf 1$ (all ones) is frozen.\n\n**Conjecture** (Martinelli–Shapira–Toninelli 2025, Conjecture 1). For every $p\\in(0,1)$ and every probability measure $\\nu$ on $\\Omega$ with $\\nu(\\{\\eta:\\exists x,\\ \\eta(x)=0\\})=1$, we have $(\\nu P_t)(f)\\to\\mu_p(f)$ as $t\\to\\infty$ for every local function $f$, i.e. one depending on finitely many coordinates. Equivalently, $\\nu P_t\\to\\mu_p$ weakly.\n\nThere are no additional noise or death transitions. This is the plain FA-1f model.",
+   "source_tex": "{MartinelliShapiraToninelli2025}}]\n\\label{conj:fa1f}\n{Consider FA-1f on~$\\Z$ with refresh density~$p\\in(0,1)$.\nFor every initial law~$\\nu$ that gives probability one to configurations\nwith at least one vacancy, we have~$(\\nu P_t)(f)\\to\\mu_p(f)$ for every\nlocal function~$f$.}",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2611.17861-03",
+   "label": "conj:simple-positive-rates",
+   "attribution": "Positive rates for simple spin systems",
+   "statement": "Let $\\Omega=\\{0,1\\}^{\\mathbb Z}$ with the product topology. Fix four parameters $p_{1|ab}\\in[0,1]$, $a,b\\in\\{0,1\\}$, and set $p_{0|ab}=1-p_{1|ab}$. The \\emph{simple spin system} with these parameters is the translation-invariant Feller spin system on $\\Omega$ in which each site $i\\in\\mathbb Z$ carries an independent rate-one Poisson clock; when the clock at $i$ rings and the current configuration is $\\eta$ with $\\eta(i)=a$, $\\eta(i+1)=b$, the spin at $i$ is set to $1$ with probability $p_{1|ab}$ and to $0$ with probability $p_{0|ab}$. Equivalently, the flip rate at $i$ is\n$$c_i(\\eta)=\\begin{cases}p_{1|0\\,\\eta(i+1)} & \\text{if } \\eta(i)=0 \\ (0\\to1),\\\\ 1-p_{1|1\\,\\eta(i+1)} & \\text{if } \\eta(i)=1\\ (1\\to0).\\end{cases}$$\n(The neighbourhood is one-sided: the rate at $i$ depends only on $\\eta(i)$ and $\\eta(i+1)$.) Assume the positive-rates condition\n$$p_{1|11}<1,\\quad p_{1|10}<1,\\quad p_{1|01}>0,\\quad p_{1|00}>0,$$\ni.e. both flips have strictly positive rate whatever the right neighbour is.\n\n\\textbf{Conjecture.} Every such system is ergodic: it has a unique invariant probability measure $\\pi$ on $\\Omega$, and for every initial distribution $\\mu$, $\\mu P_t\\to\\pi$ weakly as $t\\to\\infty$ (equivalently $P_tf(\\eta)\\to\\pi(f)$ for every local $f$ and every $\\eta$).\n\nNotes: (1) The paper uses \"ergodic\" in the standard sense of Liggett (unique invariant measure plus convergence from every initial law); its partial result even gives uniform convergence $\\sup_\\eta|P_tf(\\eta)-\\pi(f)|\\to0$. (2) The paper proves the conjecture under the extra condition $p_{1|01}(1-p_{1|10})\\ge p_{1|00}(1-p_{1|11})$, together with earlier works (Głuchowski–Menz 2025, 2026) covering other parts of parameter space; the remaining open region consists of \"noisy East\" models that are not patch-positive. The precise boundaries of the previously covered regions are not given in the excerpt.",
+   "source_tex": "\\label{conj:simple-positive-rates}\nEvery simple spin system satisfying~\\eqref{eq:simple-positive-rates} is ergodic.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Probability"
+}

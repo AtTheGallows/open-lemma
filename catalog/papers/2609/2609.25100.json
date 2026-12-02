@@ -1,0 +1,28 @@
+{
+ "arxiv": "2609.25100",
+ "version": "v1",
+ "title": "Latin Eulerian Numbers",
+ "authors": [
+  "Madjid Mirzavaziri",
+  "Daniel Yaqubi"
+ ],
+ "date": "2026-09-19",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "We introduce \\emph{Latin Eulerian numbers} $\\LE{n\\atop k_1,\\dots,k_n}$, a multivariate refinement of classical Eulerian numbers counting order-$n$ Latin squares by column ascents. We establish their fundamental symmetries, univariate marginals, and an exact multiplicity divisibility property. For the total ascent statistic $Σ(L)=\\sum_i k_i(L)$, we prove the sharp, isolated bounds $n-1 \\le Σ(L) \\le (n-1)^2$, demonstrating that the adjacent values $n$ and $(n-1)^2-1$ are strictly unattainable. To analyze intermediate values, we show that symbol permutations typically ignored in classical enumeration directly govern $Σ$ via an exact formula. This insight yields explicit constructions for the interior range, motivates a unimodality conjecture for the total ascent distribution.",
+ "problems": [
+  {
+   "id": "2609.25100-01",
+   "label": "conj:interior",
+   "attribution": null,
+   "statement": "A Latin square of order $n$ is an $n\\times n$ array $L=(L(r,c))$ with entries in $\\{1,\\dots,n\\}$ in which every symbol occurs exactly once in each row and in each column. For column $i$, let $k_i(L)=\\#\\{r\\in\\{1,\\dots,n-1\\}: L(r,i)<L(r+1,i)\\}$ be the number of ascents of column $i$, read from top to bottom (assumed convention: the paper says \"column ascents\"; the orientation and the symbol order $1<\\dots<n$ are inferred). Let $\\Sigma(L)=\\sum_{i=1}^n k_i(L)$ and $T_n(m)=\\#\\{L \\text{ Latin of order } n: \\Sigma(L)=m\\}$. The paper proves $n-1\\le\\Sigma(L)\\le(n-1)^2$ and that $\\Sigma(L)\\notin\\{n,(n-1)^2-1\\}$.\nConjecture: for every $n\\ge3$ (for $n=3$ the range is empty) and every integer $m$ with $n+1\\le m\\le (n-1)^2-2$:\n(a) $T_n(m)>0$;\n(b) the sequence $(T_n(m))_{m=n+1}^{(n-1)^2-2}$ is unimodal.\nThe paper already proves (a) for every $m$ that is not a multiple of $n$ (via row reorderings $L_\\pi$ of the cyclic square) and checks (a) for $n\\le 11$. So what is open is (a) for multiples of $n$ when $n\\ge12$, and (b) in general. The paper has data for (b) only for $n\\le5$. The final sentence of the conjecture (attainment by $\\tau(L_\\pi)$, with $\\tau$ a symbol transposition or the identity and $L_\\pi$ the row-reordering of the cyclic square $L(r,c)=r+c \\bmod n$ by $\\pi$) is a stronger form of (a), and its exact definitions depend on the paper.",
+   "source_tex": "\\label{conj:interior}\nFor every $n\\ge 3$ and every integer $m$ with $n+1\\le m\\le (n-1)^2-2$, $T_n(m)>0$; moreover the sequence $\\bigl(T_n(m)\\bigr)_{n+1\\le m\\le (n-1)^2-2}$ is unimodal. In particular, every such $m$ is attained by $\\tau(L_\\pi)$ for some permutation $\\pi$ and some transposition (or the identity) $\\tau$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Designs & Codes"
+}

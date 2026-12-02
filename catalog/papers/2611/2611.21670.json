@@ -1,0 +1,40 @@
+{
+ "arxiv": "2611.21670",
+ "version": "v1",
+ "title": "Resistance-regular graphs need not be regular",
+ "authors": [
+  "Murad ul Islam Khan",
+  "Ghulam Haidar"
+ ],
+ "date": "2026-11-12",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "A connected graph is resistance-regular if the sum of the effective resistances from a vertex to all other vertices does not depend on the vertex, or equivalently if the Moore-Penrose inverse of its Laplacian has constant diagonal. Walk-regular graphs have this property, and Zhou, Wang and Bu asked in 2016 whether every resistance-regular graph is regular, a question that also arises in the study of graphs with constant resistance curvature. We answer this question in the negative and examine both what resistance-regularity forces and how far from regular such graphs can be. On the spectral side, we prove that a connected graph is walk-regular if and only if the first $m-1$ powers of its Laplacian pseudoinverse have constant diagonal, where $m$ is the number of distinct nonzero Laplacian eigenvalues. Because resistance-regularity constrains only the first power, it forces regularity when $m\\le2$ and allows at most two vertex degrees when $m=3$. Any non-regular resistance-regular graph has minimum degree at least $3$ and a connected complement, and an exhaustive computer search shows that it must have at least $13$ vertices. For every even $p\\ge4$, we construct a resistance-regular graph on $4p$ vertices with degrees $2p-2$ and $2p-1$, obtaining closed formulas for its Laplacian spectrum and for all pairwise effective resistances. Using module blow-ups, we then construct $n$-vertex resistance-regular graphs whose two degrees differ by $(\\sqrt{4n+1}-5)/4$ for infinitely many $n$, as well as examples with three and four distinct degrees, whereas the maximum and minimum degrees of any resistance-regular graph on $n$ vertices differ by less than $n/2$. We close by conjecturing that in a resistance-regular graph the sum of squared resistances at a vertex increases strictly with its degree.",
+ "problems": [
+  {
+   "id": "2611.21670-01",
+   "label": "conj:rows",
+   "attribution": null,
+   "statement": "Let G=(V,E) be a finite, simple, connected, undirected graph on n vertices. For u,v in V let r_{vu} denote the effective resistance between v and u (unit resistors on edges), i.e. r_{vu} = L^†_{vv} + L^†_{uu} - 2 L^†_{vu}, where L = D - A is the Laplacian and L^† its Moore-Penrose pseudoinverse (r_{vv}=0). Let R=(r_{vu}) be the resistance matrix. Suppose that the multiset {{ r_{vu} : u in V }} is the same for every vertex v in V (equivalently, all rows of R are permutations of one another). Conjecture: then G is regular (all vertices have the same degree). Note: such a G is automatically resistance-regular (constant row sums of R). The paper shows resistance-regular graphs need not be regular, and proves the conjecture when L has at most 3 distinct nonzero eigenvalues, and that such a graph can have at most two consecutive degrees.",
+   "source_tex": "\\label{conj:rows}\n\t\tLet $G$ be a connected graph in which the multiset $\\{\\!\\{\\rres{v}{u}:u\\in V\\}\\!\\}$ is the same for every vertex $v\\in V$. Then $G$ is regular.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2611.21670-02",
+   "label": "conj:moment",
+   "attribution": null,
+   "statement": "Let $G=(V,E)$ be a finite, simple, connected, undirected (unweighted) graph on $n$ vertices with Laplacian $L=D-A$, and let $L^\\dagger$ be its Moore–Penrose pseudoinverse. The effective resistance is $r_{uv}=L^\\dagger_{uu}+L^\\dagger_{vv}-2L^\\dagger_{uv}$. $G$ is called resistance-regular if $\\sum_{u\\in V} r_{vu}$ does not depend on $v$; equivalently, $L^\\dagger$ has constant diagonal. For a vertex $v$ let $S_2(v)=\\sum_{u\\in V} r_{vu}^2$, and let $d_v$ denote the degree of $v$. Conjecture: if $G$ is a connected resistance-regular graph and $u,v\\in V$ satisfy $d_u<d_v$, then $S_2(u)<S_2(v)$; equivalently, $\\bigl((L^\\dagger)^2\\bigr)_{uu}<\\bigl((L^\\dagger)^2\\bigr)_{vv}$. (The two forms are equivalent because, if $L^\\dagger_{ww}=a$ for all $w$, then $S_2(v)=4na^2+4\\bigl((L^\\dagger)^2\\bigr)_{vv}$.)",
+   "source_tex": "\\label{conj:moment}\n\t\tLet $G$ be a connected resistance-regular graph and let $u,v\\in V$. If $d_u<d_v$, then $S_2(u)<S_2(v)$; equivalently, $\\bigl((\\Lp)^2\\bigr)_{uu}<\\bigl((\\Lp)^2\\bigr)_{vv}$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Spectral Graph Theory"
+}

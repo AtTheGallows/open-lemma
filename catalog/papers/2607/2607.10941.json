@@ -1,0 +1,31 @@
+{
+ "arxiv": "2607.10941",
+ "version": "v1",
+ "title": "Neighborhood Complexity and Radius-1 Merge-Width in Monadically Dependent Graph Classes",
+ "authors": [
+  "Jan Dreier",
+  "Nikolas Mählmann",
+  "Rose McCarty",
+  "Michał Pilipczuk",
+  "Szymon Toruńczyk"
+ ],
+ "date": "2026-07-12",
+ "category": "cs.DM",
+ "area": "Combinatorics",
+ "abstract": "Monadic dependence is a proposed structural dividing line for fixed-parameter tractability of first-order model checking on hereditary graph classes. A graph class is \\emph{monadically dependent} if the class of all graphs cannot be interpreted in its vertex-colored members using a fixed first-order formula. We prove two structural consequences of monadic dependence. First, every monadically dependent class has \\emph{almost linear neighborhood complexity}: for every graph $G$ in the class and every set $A\\subseteq V(G)$, the family $\\{N_G(v)\\cap A : v\\in V(G)\\}$ has size $|A|^{1+o(1)}$. Second, every $n$-vertex graph in a monadically dependent class has radius-1 merge-width $n^{o(1)}$. Here, merge-width is the decomposition parameter of Dreier and Toruńczyk based on construction sequences; its radius-$r$ version measures local reachability among parts through already resolved pairs. This settles the radius-1 case of the conjectured connection between monadic dependence and almost bounded merge-width and provides the first decomposition-based structural description of monadically dependent graph classes. Our proof is algorithmic: we give an $\\mathcal{O}(n^5)$-time algorithm that, given an $n$-vertex graph $G$ such that $|\\{N_G(v)\\cap A : v\\in V(G)\\}|\\le O(|A|^d)$ for every $A\\subseteq V(G)$, computes a construction sequence witnessing radius-1 merge-width $\\mathcal{O}(n^{1-1/d}\\log n)$.",
+ "problems": [
+  {
+   "id": "2607.10941-01",
+   "label": "conj:main",
+   "attribution": "e.g",
+   "statement": "All graphs are finite, simple, undirected. A graph class $\\mathscr C$ is \\emph{hereditary} if it is closed under taking induced subgraphs (and isomorphism). $\\mathscr C$ is \\emph{monadically dependent} (monadically NIP) if there is no first-order formula $\\varphi(x,y)$ in the language of graphs extended by finitely many unary predicates (vertex colors) such that for every finite graph $H$ there exist $G\\in\\mathscr C$, a coloring $G^+$ of $G$, and a set $S\\subseteq V(G)$ with $H\\cong (S,\\{uv: u\\neq v,\\ G^+\\models\\varphi(u,v)\\})$; i.e., the class of all graphs cannot be (simply) FO-interpreted in vertex-colored members of $\\mathscr C$. The \\emph{first-order model checking problem} on $\\mathscr C$: given $G\\in\\mathscr C$ and an FO sentence $\\varphi$ (parameter $|\\varphi|$), decide whether $G\\models\\varphi$. It is \\emph{fixed-parameter tractable} on $\\mathscr C$ if there is an algorithm running in time $f(|\\varphi|)\\cdot |V(G)|^{c}$ for some computable $f$ and constant $c$ (depending on $\\mathscr C$).\n\nConjecture: For every hereditary graph class $\\mathscr C$, FO model checking is fixed-parameter tractable on $\\mathscr C$ if and only if $\\mathscr C$ is monadically dependent.\n\n(Status per the paper: the 'only if' direction is known under the assumption FPT $\\neq$ AW[$*$] (AW[$*$]-hardness for non-monadically-dependent hereditary classes); the 'if' direction is open, known for nowhere dense, structurally nowhere dense, monadically stable classes, bounded twin-width with given decompositions, etc. Minor ambiguity: whether the algorithm may assume a decomposition is given and the exact uniformity of $f$; standard reading as above.)",
+   "source_tex": "\\label{conj:main}\nLet $\\CC$ be a hereditary class of graphs. Then the first-order model checking problem is fixed-parameter tractable on $\\CC$ if and only if $\\CC$ is monadically dependent.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Structural Graph Theory"
+}

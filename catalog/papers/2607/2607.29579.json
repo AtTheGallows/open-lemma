@@ -1,0 +1,52 @@
+{
+ "arxiv": "2607.29579",
+ "version": "v2",
+ "title": "Bipartite Extremal Numbers of Trees",
+ "authors": [
+  "Lucas Waite",
+  "Nuh Aydin"
+ ],
+ "date": "2026-07-31",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "We study a restriction of the classical Erdős--Sós problem, the extremal number of trees, to the class of bipartite host graphs, both when only the order of the host is prescribed and when its two part-sizes are fixed. We give natural lower-bound constructions and formulate corresponding linear upper-bound conjectures. We apply a weighted variant of $k$-minimality to prove upper bounds for a broad family of trees including brooms, trees with part-sizes obeying certain inequalities, and all trees on at most seven vertices, resolving part of a problem of Caro, Patkós and Tuza up to additive constants. We also relate the fixed-part extremal number of a tree to the ordinary extremal number, and consider an oriented bipartite extremal function analogous to the Zarankiewicz function.",
+ "problems": [
+  {
+   "id": "2607.29579-01",
+   "label": "conj:erdos-sos",
+   "attribution": "Erdős–Sós",
+   "statement": "All graphs are finite and simple (undirected, no loops or multiple edges); the host graph $G$ need not be connected. A graph $G$ is $T$-free if it has no subgraph isomorphic to $T$. Subgraphs need not be induced. Conjecture (Erdős–Sós, 1964): let $T$ be any tree on $t \\ge 2$ vertices, so it has $t-1$ edges. Then every $T$-free graph $G$ on $N$ vertices satisfies $e(G) \\le \\frac{t-2}{2}N$. Equivalently, every graph with average degree greater than $t-2$ contains every tree with $t-1$ edges. The bound is tight whenever $(t-1)\\mid N$, as shown by the disjoint union of copies of $K_{t-1}$. The paper only cites this as background and motivation: it is not proved there, and the paper's own conjectures are about bipartite host graphs.",
+   "source_tex": "\\label{conj:erdos-sos}\nIf $T$ is a tree on $t$ vertices, then every $T$-free graph $G$ on $N$ vertices satisfies\n\\[\ne(G)\\leq \\frac{t-2}{2}N.\n\\]",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2607.29579-02",
+   "label": "conj:order",
+   "attribution": "Order form",
+   "statement": "All graphs are finite and simple. For a graph $H$, $\\mathrm{ex}_{\\mathrm{bip}}(N;H)$ denotes the maximum number of edges in a bipartite graph $G$ on $N$ vertices that contains no subgraph isomorphic to $H$ (not necessarily induced). Every tree $T$ is bipartite, and its bipartition $\\{A,B\\}$ is unique up to swapping the parts. Write $T=T_{a,b}=(A,B)$ with $|A|=a\\ge b=|B|$, so $T$ has $a+b$ vertices.\n\nConjecture (order form). For every tree $T_{a,b}$ and every $N\\ge 1$:\n$$\\mathrm{ex}_{\\mathrm{bip}}(N;T_{a,b})\\le \\begin{cases}\\tfrac12(a-1)N & \\text{if } a\\ge 2b-1,\\\\ (b-1)N & \\text{if } a\\le 2b-1.\\end{cases}$$\n(The two expressions agree when $a=2b-1$.) The inequality is non-strict and exact, with no additive constant, and is claimed for all $N$.\n\nRemarks (context only, not part of the conjecture): Disjoint copies of $K_{a-1,a-1}$ are $T_{a,b}$-free and give exactly $\\tfrac12(a-1)N$ edges when $2(a-1)\\mid N$. Copies of $K_{b-1,M}$ are $T_{a,b}$-free and give asymptotically $(b-1)N$ edges as $M\\to\\infty$. The conjecture would follow from the paper's fixed-part conjecture, $\\mathrm{ex}_{\\mathrm{bip}}(m,n;T_{a,b})\\le (b-1)n+(a-b)m$ if $a\\ge 2b-1$ and $\\le (b-1)n+(b-1)m$ if $a\\le 2b-1$, for all $n\\ge m$, by maximizing over $m+n=N$. The paper proves the fixed-part form for trees with $\\sigma(T_{a,b})\\ge\\min\\{a-b,b-1\\}$, where $\\sigma(T_{a,b})=\\max_{x\\in B}|\\mathcal S_T(x)|$ and $\\mathcal S_T(x)=\\{y\\in N_T(x): N_T(y)\\setminus\\{x\\}\\text{ consists entirely of leaves}\\}$.",
+   "source_tex": "\\label{conj:order}\nFor every tree $T_{a,b}$,\n\\[\n    \\exbip(N;T_{a,b})\\le\\begin{cases}\n        \\frac12(a-1)N& \\text{if}\\ a\\geq2b-1,\\\\\n        (b-1)N& \\text{if}\\ a\\leq2b-1.\n    \\end{cases}\n\\]",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2607.29579-03",
+   "label": "conj:fixed-parts",
+   "attribution": "Fixed-part form",
+   "statement": "All graphs are finite and simple. Let $T$ be a tree. Being a tree, $T$ is bipartite with a unique bipartition $(A,B)$. Write $T=T_{a,b}$ with $|A|=a\\ge b=|B|$, so $T$ has $a+b$ vertices. For integers $m,n\\ge 1$, let $\\operatorname{ex}_{\\mathrm{bip}}(m,n;T)$ be the maximum number of edges of a bipartite graph $G$ with a fixed bipartition $(X,Y)$, $|X|=m$, $|Y|=n$, such that $G$ contains no subgraph isomorphic to $T$. Here 'contains' means containment as a not-necessarily-induced subgraph. Either part of $T$ may embed into either side of $G$.\n\nConjecture (Waite–Aydin, fixed-part form). For every tree $T_{a,b}$ and all integers $n\\ge m\\ge 1$,\n$$\\operatorname{ex}_{\\mathrm{bip}}(m,n;T_{a,b})\\le (b-1)n+\\begin{cases}(a-b)m & \\text{if } a\\ge 2b-1,\\\\ (b-1)m & \\text{if } a\\le 2b-1.\\end{cases}$$\nThe two cases agree when $a=2b-1$.\n\nThe paper proves this conjecture whenever $\\sigma(T)\\ge\\min\\{a-b,b-1\\}$. Here $\\sigma(T)=\\max_{x\\in B}|\\{y\\in N_T(x): N_T(y)\\setminus\\{x\\}\\text{ consists only of leaves}\\}|$. Covered cases include stars, paths, double stars, brooms, trees with $a\\le b+1$, $a\\ge b(b-1)+1$ or $b\\le 2$, and all trees on at most 7 vertices. It remains open in general.",
+   "source_tex": "\\label{conj:fixed-parts}\nFor every tree $T_{a,b}$ and all $n\\geq m$,\n\\[\n    \\exbip(m,n;T_{a,b})\\le(b-1)n+\\begin{cases}\n    (a-b)m&\\text{if}\\ a\\geq2b-1,\\\\\n    (b-1)m&\\text{if}\\ a\\leq2b-1.\n    \\end{cases}\n\\]",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Extremal Graph Theory"
+}

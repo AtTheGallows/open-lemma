@@ -1,0 +1,28 @@
+{
+ "arxiv": "2610.04209",
+ "version": "v2",
+ "title": "The Right Wing of the SABR Smile with an Absorbing Boundary: Resolution of Conjectures of Henry-Labordère",
+ "authors": [
+  "Zeyu Cao",
+  "Shaosai Huang"
+ ],
+ "date": "2026-10-03",
+ "category": "math.PR",
+ "area": "Probability & Statistics",
+ "abstract": "We determine the fixed-maturity right tail of the SABR model with $β\\in(0,1)$ absorbed at zero, for every correlation $ρ$: the probability $P(k)$ that the forward ends above $f_0e^k$ satisfies $-k^{-2}\\ln P(k)\\to(1-β)^2/(2ν^2T(1-(ρ\\wedge0)^2))$. The implied volatility therefore tends to $ν\\sqrt{1-(ρ\\wedge0)^2}/(1-β)$. Henry-Labordère's conjectured limit $ν/(1-β)$, which Hagan's leading-order formula also gives, holds for $ρ\\ge0$ and fails for $ρ<0$, where survival keeps the noise orthogonal to volatility above a moving square-root barrier. The Gaussian estimate behind his second conjecture does not hold for $ρ<0$; the rate is instead given by the intrinsic distance within the survival domain.",
+ "problems": [
+  {
+   "id": "2610.04209-03",
+   "label": "conj:subleading",
+   "attribution": "Singular-Drift Subleading Correction",
+   "statement": "Let $T>0$, $\\nu>0$, $\\alpha>0$, $f_0>0$, $\\beta\\in(0,1)$, $\\rho\\in(-1,0)$. The SABR model is\n\\[ dF_t=\\sigma_t F_t^{\\beta}\\,dW_t,\\qquad d\\sigma_t=\\nu\\sigma_t\\,dZ_t,\\qquad d\\langle W,Z\\rangle_t=\\rho\\,dt,\\qquad F_0=f_0,\\ \\sigma_0=\\alpha, \\]\nwith the forward $F$ absorbed at $0$ (once $F$ reaches $0$ it stays there). For $k>0$ let $P(k)=\\mathbb P(F_T\\ge f_0e^{k})$. The paper proves (as a theorem) that $-k^{-2}\\ln P(k)\\to c_-$, where $c_-=\\frac{(1-\\beta)^2}{2\\nu^2T(1-\\rho^2)}$ for $\\rho<0$.\nConjecture: as $k\\to\\infty$,\n\\[ -\\ln P(k)=c_-k^2+c_{3/2}k^{3/2}+o(k^{3/2}),\\qquad c_{3/2}=\\frac{\\sqrt{2\\beta}\\,(1-\\beta)\\,|\\rho|}{\\nu(1-\\rho^2)\\sqrt T}. \\]\n(The value of $c_{3/2}$ comes from a formal, unproved eigenvalue expansion $\\Theta_{\\mathrm{fib}}(\\lambda)=\\frac{\\nu^2\\bar\\rho^2}{2}\\lambda^2-2\\nu^2|\\rho|\\bar\\rho\\sqrt b\\,\\lambda^{3/2}+O(\\lambda^{5/4})$, with $\\bar\\rho=\\sqrt{1-\\rho^2}$ and $b$ a drift constant depending on $\\beta$ that is not defined in the excerpt; this expansion is followed by a Legendre inversion. The conjecture as stated does not depend on $b$.)",
+   "source_tex": "\\label{conj:subleading}\nFor $\\beta\\in(0,1)$ and $\\rho\\in(-1,0)$,\n\\[\n-\\ln P(k)\n=c_-k^2+c_{3/2}k^{3/2}+o(k^{3/2}),\n\\qquad\nc_{3/2}\n=\\frac{\\sqrt{2\\beta}(1-\\beta)|\\rho|}{\\nu(1-\\rho^2)\\sqrt T}.\n\\]",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Probability"
+}

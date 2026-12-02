@@ -1,0 +1,29 @@
+{
+ "arxiv": "2611.30566",
+ "version": "v1",
+ "title": "Virasoro operators for relative Gromov--Witten theory",
+ "authors": [
+  "Shuai Guo",
+  "Longting Wu",
+  "Lei You"
+ ],
+ "date": "2026-11-23",
+ "category": "math.AG",
+ "area": "Algebraic Geometry",
+ "abstract": "Let $D$ be a smooth divisor in a smooth projective variety $X$. We construct relative Virasoro operators acting on the relative descendant potential of $(X,D)$. Each operator is the logarithmic Virasoro operator of $(X,D)$ plus a boundary correction determined only by $D$ and its normal bundle in $X$. Assuming the Virasoro conjecture for $D$, we prove that the relative constraints are equivalent to the absolute constraints for $X$. Under the same assumption, we establish compatibility with the degeneration formula for two-component projective semistable degenerations satisfying a completeness condition. Consequently, the Virasoro conjecture for the two components and the gluing divisor implies the conjecture for the general fiber. As an application, we prove the Virasoro conjecture for Enriques surfaces in every integral curve class.",
+ "problems": [
+  {
+   "id": "2611.30566-01",
+   "label": "conj:absolute-virasoro",
+   "attribution": "Virasoro conjecture",
+   "statement": "Let $X$ be a smooth complex projective variety of complex dimension $d$. Choose a homogeneous basis $\\phi_0=1,\\phi_1,\\dots,\\phi_N$ of $H^*(X,\\mathbb C)$ (even and odd cohomology, with the usual super-sign conventions), with $\\phi_a\\in H^{p_a,q_a}$ in the Hodge decomposition. Descendant variables are $t_m^a$ ($m\\ge0$), with $\\mathbf t(z)=\\sum_{m,a}t_m^a\\phi_a z^m$. Let $\\langle\\prod_i\\tau_{m_i}(\\phi_{a_i})\\rangle^X_{g,\\beta}$ be the descendant Gromov–Witten invariants of $X$ (integrals over $[\\overline M_{g,n}(X,\\beta)]^{vir}$ of $\\prod\\psi_i^{m_i}\\mathrm{ev}_i^*\\phi_{a_i}$). Set $F_g^X=\\sum_\\beta Q^\\beta\\sum_n\\frac1{n!}\\langle\\prod_{i=1}^n\\mathbf t(\\psi_i)\\rangle_{g,\\beta}^X$, $F^X=\\sum_g\\hbar^{g-1}F^X_g$ and $Z^X=\\exp(F^X)$.\n\nLet $\\eta_{ab}=\\int_X\\phi_a\\cup\\phi_b$ with inverse $\\eta^{ab}$. Let $b_a=p_a+\\frac{1-d}{2}$ and $\\rho(\\gamma)=c_1(X)\\cup\\gamma$. Write $\\rho^i\\phi_a=\\sum_b(\\rho^i)_a{}^b\\phi_b$, $(\\rho^i)_{ab}=\\int_X\\phi_a\\cup\\rho^i\\phi_b$ and $(\\rho^i)^{ab}=\\sum_c\\eta^{ac}(\\rho^i)_c{}^b$. Use the dilaton shift $\\tilde t_m^a=t_m^a-\\delta_{m,1}\\delta_{a,0}$, write $\\partial_{m,a}=\\partial/\\partial t^a_m$, and set $\\partial_{m,a}=0$ for $m<0$. For $k\\ge0$ and $0\\le i\\le k+1$ let $[x]^k_i=e_{k+1-i}(x,x+1,\\dots,x+k)$, where $e_r$ is the elementary symmetric polynomial. Set $[x]^{-1}_0=1$ and $[x]^{-1}_i=0$ for $i>0$. For $k\\ge-1$ define\n$$L_k^X=\\sum_{m\\ge0}\\sum_{i=0}^{k+1}\\sum_{a,b}[m+b_a]^k_i(\\rho^i)_a{}^b\\tilde t^a_m\\partial_{m+k-i,b}+\\frac\\hbar2\\sum_{i=0}^{k-1}\\sum_{m=0}^{k-i-1}\\sum_{a,b}(-1)^{m+1}[-m-b_a]^k_i(\\rho^i)^{ab}\\partial_{m,a}\\partial_{k-i-1-m,b}+\\frac1{2\\hbar}\\sum_{a,b}(\\rho^{k+1})_{ab}t_0^bt_0^a+\\frac{\\delta_{k,0}}{48}\\int_X\\big((3-d)c_d(X)-2c_1(X)c_{d-1}(X)\\big).$$\nThese satisfy $[L_k,L_l]=(k-l)L_{k+l}$.\n\nConjecture (Virasoro conjecture): for every smooth projective variety $X$, $L_k^XZ^X=0$ for all $k\\ge-1$.\n\n(The $k=-1$ case is the string equation and is known. The $k=0$ case follows from the dilaton and divisor equations together with the degree axiom. The general case is open.)",
+   "source_tex": "\\label{conj:absolute-virasoro}\nFor every smooth projective variety $X$, the descendant partition\nfunction satisfies\n\\begin{equation*}\n L_k^XZ^X=0\\qquad(k\\ge-1).\n\\end{equation*}",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Enumerative & Moduli"
+}

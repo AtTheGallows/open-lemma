@@ -1,0 +1,27 @@
+{
+ "arxiv": "2607.27452",
+ "version": "v2",
+ "title": "Counterexamples, Spectral Obstructions, and Deletion Stability for WOW-284",
+ "authors": [
+  "Samuil Petkov"
+ ],
+ "date": "2026-07-29",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "WOW-284 is a Graffiti conjecture asserting that every connected graph of order at least three and girth at least five has minimum dual degree at most $-λ_{\\min}(D)$, where $D$ is the distance matrix and the dual degree of a vertex is the average degree of its neighbors. We refute it with exact counterexamples on $38$, $39$, $40$, $42$ and $50$ vertices and study the structure of regular counterexamples. For a connected $k$-regular graph $G$ of girth at least five and diameter three, we prove that $δ^*(G)+λ_{\\min}(D)=2k-2-\\max_θ(θ+1)^2$, the maximum being over the nonprincipal adjacency eigenvalues, so strict failure is a spectral window condition. The closed window $|θ+1|\\le\\sqrt{2k-2}$ alone, without any diameter assumption, forces $|V(G)|<(k+2)(k^2+3)/6$ when $k\\ge4$, and an integral excess matrix derived from the optimal polynomial sharpens this bound for diameter-three counterexamples. Every regular strict counterexample has degree at least six and diameter at most four, and in degree six it has at most $50$ vertices. Under vertex deletion, the Hoffman-Singleton graph remains a strict counterexample after the removal of any five vertices, while an explicit six-vertex deletion destroys strictness. A degree-$57$ Moore graph, if one exists, remains a connected strict counterexample after the removal of any $56$ vertices. Every strict counterexample has at least $15$ vertices, and an exhaustive search excludes orders up to $19$. The strict induced subgraphs of the Hoffman-Singleton graph of orders $36$ to $50$ are classified up to automorphism; among them are three further irregular counterexamples of order $40$.",
+ "problems": [
+  {
+   "id": "2607.27452-02",
+   "label": "conj:edge-deletion",
+   "attribution": "conjectured",
+   "statement": "All graphs are finite and simple. For a connected graph $G$, let $D=D(G)$ be its distance matrix and $\\lambda_{\\min}(D)$ its least eigenvalue. For a vertex $x$, the dual degree is $d^*(x)=\\frac{1}{\\deg x}\\sum_{y\\sim x}\\deg y$ (the average degree of the neighbours of $x$), and $\\delta^*(G)=\\min_x d^*(x)$. Set $\\Phi(G)=\\delta^*(G)+\\lambda_{\\min}(D(G))$. A *strict counterexample* (to the Graffiti conjecture WOW-284) is a connected graph of order $\\ge 3$ and girth $\\ge 5$ with $\\Phi(G)>0$.\n\nConjecture. Let $G$ be a connected $6$-regular graph of girth exactly $5$ and diameter $3$ with $\\Phi(G)>0$. Then for every pair of distinct vertices $u,v$ of $G$, the induced subgraph $G-\\{u,v\\}$ is a strict counterexample if and only if $u\\sim v$.\n\n(Implicit convention: if $G-\\{u,v\\}$ is disconnected it is not a strict counterexample. It has girth $\\ge5$ automatically. The paper shows that such $G$ have at most 50 vertices. The only known examples are a 40-vertex graph $R$ and a 42-vertex graph $X_{42}$, both induced subgraphs of the Hoffman–Singleton graph, and for both of them the statement was verified by computer.)",
+   "source_tex": "\\label{conj:edge-deletion}\nLet \\(G\\) be a connected \\(6\\)-regular graph of girth five and diameter three\nwith \\(\\Phi(G)>0\\). Then, for distinct vertices \\(u,v\\), the graph\n\\(G-\\{u,v\\}\\) is a strict counterexample if and only if \\(u\\sim v\\).",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Spectral Graph Theory"
+}

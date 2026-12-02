@@ -1,0 +1,27 @@
+{
+ "arxiv": "2610.18235",
+ "version": "v1",
+ "title": "On Chen's conjecture for the log-concavity of the longest increasing subsequence distribution",
+ "authors": [
+  "Ernest X. W. Xia"
+ ],
+ "date": "2026-10-13",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "Let $P_{n,k}$ count permutations of $[n]=\\{1,\\ldots,n\\}$ whose longest increasing subsequence has length $k$. Chen conjectured that $(P_{n,k})_{k=1}^n$ is log-concave for every positive integer $n$. In this paper, we prove that Chen's conjecture is true when $n\\ge 10^{10^{65}}$. The proof combines Gessel's determinantal formula with quantitative coefficient extraction, Tracy--Widom density estimates, and exact inequalities for the extreme lengths.",
+ "problems": [
+  {
+   "id": "2610.18235-01",
+   "label": "conj:chen",
+   "attribution": "Chen",
+   "statement": "For a permutation $w=w_1\\cdots w_n\\in\\mathfrak S_n$, let $\\mathrm{LIS}(w)$ be the maximum length $k$ of an increasing subsequence $w_{i_1}<\\cdots<w_{i_k}$ with $i_1<\\cdots<i_k$. Define $P_{n,k}=\\#\\{w\\in\\mathfrak S_n:\\mathrm{LIS}(w)=k\\}$ for $1\\le k\\le n$, and set $P_{n,k}=0$ for $k\\le 0$ or $k\\ge n+1$. Equivalently, by Robinson–Schensted, $P_{n,k}=\\sum_{\\lambda\\vdash n,\\ \\lambda_1=k}(f^\\lambda)^2$, where $f^\\lambda$ is the number of standard Young tableaux of shape $\\lambda$.\n\nConjecture (W. Y. C. Chen): for every integer $n\\ge 1$ and every $1\\le k\\le n$,\n$$P_{n,k}^2\\ \\ge\\ P_{n,k-1}\\,P_{n,k+1}.$$\n(The cases $k=1$ and $k=n$ hold trivially because of the zero convention.) Status: the source paper proves this for all $n\\ge 10^{10^{65}}$. The conjecture remains open for $n<10^{10^{65}}$ beyond the range already checked by computation.",
+   "source_tex": "\\label{conj:chen}\nFor every integer $n\\ge1$ and every $1\\le k\\le n$,\n\\begin{equation*}\n P_{n,k}^2\\ge P_{n,k-1}P_{n,k+1}.\n\\end{equation*}",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Symmetric Functions"
+}

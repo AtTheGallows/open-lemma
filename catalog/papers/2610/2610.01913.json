@@ -1,0 +1,75 @@
+{
+ "arxiv": "2610.01913",
+ "version": "v1",
+ "title": "Ideals of homomorphic images of the enveloping algebra of the Witt algebra",
+ "authors": [
+  "Tuan Anh Pham"
+ ],
+ "date": "2026-10-01",
+ "category": "math.RA",
+ "area": "Algebra",
+ "abstract": "Let $W_{\\geq -1} = \\mathbb{C}[t]\\partial$ and $W = \\mathbb{C}[t, t^{-1}]\\partial$ be the Witt algebra of algebraic vector fields on $\\mathbb{C}$ and $\\mathbb{C}^*$ respectively. In this paper, we make significant progress toward the open conjecture that the enveloping algebras $\\mathrm{U}(W_{\\geq -1})$ and $\\mathrm{U}(W)$ satisfy the ascending chain condition (ACC) on two-sided ideals. We show that all homomorphic images of $\\mathrm{U}(W_{\\geq -1})$ and $\\mathrm{U}(W)$ under the family of ``orbit homomorphisms'' of arbitrary Gelfand-Kirillov dimension satisfy ACC on ideals. These orbit homomorphisms were the key ingredient allowing us to ``lift'' the Dixmier map from finite-dimensional solvable settings to infinite-dimensional settings of the Witt and Virasoro algebras in our recent work [Pham, 2025, arXiv:2504.14670]. As a result, we completely classify the prime and primitive spectra of these homomorphic images. As these images approximate $\\mathrm{U}(W_{\\geq -1})$ better as their GK-dimension increases, this classification sheds new light on the two-sided and prime ideal structures of $\\mathrm{U}(W_{\\geq -1})$. Finally, we discuss several applications of our results to the Dixmier map for $W_{\\geq -1}$.",
+ "problems": [
+  {
+   "id": "2610.01913-01",
+   "label": "conj: UW ACC",
+   "attribution": null,
+   "statement": "Let $W_{\\geq -1} = \\mathrm{Der}(\\mathbb{C}[t]) = \\mathbb{C}[t]\\partial$ (with $\\partial = d/dt$) be the one-sided Witt algebra, i.e. the complex Lie algebra with basis $e_n = t^{n+1}\\partial$, $n \\geq -1$, and bracket $[e_m, e_n] = (n-m)e_{m+n}$. Let $U(W_{\\geq -1})$ be its universal enveloping algebra. Conjecture (Sierra–Walton): $U(W_{\\geq -1})$ satisfies the ascending chain condition on two-sided ideals. That is, every ascending chain $I_1 \\subseteq I_2 \\subseteq \\cdots$ of two-sided ideals of $U(W_{\\geq -1})$ stabilizes. Equivalently, every two-sided ideal is finitely generated as a two-sided ideal. (The analogous statement for the full Witt algebra $W = \\mathbb{C}[t,t^{-1}]\\partial$ is also conjectured.) It is known that $U(W_{\\geq -1})$ is neither left nor right Noetherian.",
+   "source_tex": "\\label{conj: UW ACC}\n    The enveloping algebra $\\Ua(\\W{-1})$ satisfies ACC on two-sided ideals.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2610.01913-02",
+   "label": null,
+   "attribution": null,
+   "statement": "Let $W_{\\geq -1} = \\mathbb{C}[t]\\partial$, with $\\partial = d/dt$, be the Lie algebra of polynomial vector fields on $\\mathbb{C}$. It has basis $e_i = t^{i+1}\\partial$ for $i \\geq -1$ and bracket $[e_i, e_j] = (j-i)e_{i+j}$. Let $U(W_{\\geq -1})$ be its universal enveloping algebra over $\\mathbb{C}$.\n\nA two-sided ideal $P \\subsetneq U$ is *prime* if, for all two-sided ideals $I, J$ with $IJ \\subseteq P$, we have $I \\subseteq P$ or $J \\subseteq P$. It is *completely prime* if $U/P$ is a domain, i.e. $ab \\in P$ implies $a \\in P$ or $b \\in P$.\n\n**Conjecture** (Pham, Conjecture 8.7 of arXiv:2504.14670): every prime ideal of $U(W_{\\geq -1})$ is completely prime.\n\nContext: for the images $B_n = \\Psi_n(U(W_{\\geq -1})) \\subseteq A_1 \\otimes U(W_{\\geq 0}/W_{\\geq n})$ under the orbit homomorphisms $\\Psi_n$, all prime ideals are completely prime. This is proved in the paper and is offered as evidence for the conjecture.",
+   "source_tex": "{pham2025orbit}}]\n    All prime ideals of $\\Ua(\\W{-1})$ are completely prime.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2610.01913-03",
+   "label": null,
+   "attribution": null,
+   "statement": "Let $W_{\\geq -1} = \\mathbb{C}[t]\\partial$ be the Lie algebra of polynomial vector fields on $\\mathbb{C}$, with basis $e_n = t^{n+1}\\partial$ ($n \\ge -1$) and bracket $[e_m, e_n] = (n-m)e_{m+n}$. Let $U = U(W_{\\geq -1})$ be its universal enveloping algebra over $\\mathbb{C}$. A two-sided ideal $P \\subsetneq U$ is prime if $aUb \\subseteq P$ implies $a \\in P$ or $b \\in P$. $\\operatorname{Spec} U$ carries the Jacobson (Zariski-type) topology.\n\nFor a prime ideal $P$ of $U$, consider the following properties:\n- (LC) $P$ is locally closed: $P \\subsetneq \\bigcap \\{ Q \\in \\operatorname{Spec} U : Q \\supsetneq P \\}$.\n- (P) $P$ is primitive: $P$ is the annihilator of a simple left $U$-module.\n- (R) $P$ is rational: the extended center of $U/P$ is $\\mathbb{C}$. Here this means the center of the classical ring of fractions $Q(U/P)$ when $U/P$ is an Ore domain/Goldie ring (as in the paper, where primes are completely prime and the quotients have finite GK-dimension, so $Q(U/P)$ exists by Krause–Lenagan Thm 4.15). In general one may use the center of the symmetric Martindale quotient ring. **Ambiguity:** $U$ is not Noetherian (Sierra–Walton), so for an arbitrary nonzero prime $P$ the existence of $Q(U/P)$ is not automatic; the source does not say which notion of extended center is meant in general.\n\n**Conjecture (Pham).** $U(W_{\\geq -1})$ satisfies the Dixmier–Moeglin equivalence on nonzero prime ideals. That is, for every nonzero prime ideal $P$ of $U(W_{\\geq -1})$, (LC) $\\iff$ (P) $\\iff$ (R).\n\n(Known: the conjecture fails for $P = 0$, which is rational but not locally closed. The paper proves the DME for the images $B_n$ of $U$ under the \"orbit homomorphisms\" for every $n$.)",
+   "source_tex": "The enveloping algebra $\\Ua(\\W{-1})$ satisfies the DME on nonzero prime ideals.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2610.01913-04",
+   "label": null,
+   "attribution": null,
+   "statement": "Let $W_{\\geq -1} = \\mathbb{C}[t]\\partial$ (with $\\partial = d/dt$) be the Lie algebra of polynomial vector fields on $\\mathbb{C}$, with bracket $[f\\partial, g\\partial] = (fg' - f'g)\\partial$, and let $U(W_{\\geq -1})$ be its universal enveloping algebra. In [Pham, arXiv:2504.14670] a \"Dixmier map\" $\\mathrm{Dx}$ was constructed. It sends \"pseudo-orbits\" in $W_{\\geq -1}^*$, built from local functions $\\chi \\in W_{\\geq -1}^*$ (finite combinations of functionals $f\\partial \\mapsto$ linear combinations of derivatives of $f$ at finitely many points $x_i\\in\\mathbb{C}$), to primitive ideals of $U(W_{\\geq -1})$. The construction is via \"orbit homomorphisms\" $U(W_{\\geq -1}) \\to$ (localized) Weyl-type algebras $T_n$ with images $B_n$, analogous to the Dixmier map for finite-dimensional solvable Lie algebras. **Conjecture (Pham 2025, Conj. 8.6):** the Dixmier map for $W_{\\geq -1}$ is surjective. That is, every primitive ideal of $U(W_{\\geq -1})$ equals $\\mathrm{Dx}(\\chi)$ for some local function / pseudo-orbit $\\chi$, possibly together with whatever ideals the cited paper's convention includes in the domain, such as the zero ideal or ideals coming from the trivial representation. Ambiguity: the precise domain of $\\mathrm{Dx}$ (which local functions are allowed, and the pseudo-orbit equivalence) and the exact target set are defined only in arXiv:2504.14670, not in this text. The statement cannot be fully fixed without that reference.",
+   "source_tex": "{pham2025orbit}}]\n    The Dixmier map for $\\W{-1}$ is surjective.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2610.01913-05",
+   "label": null,
+   "attribution": null,
+   "statement": "Let $W=\\mathbb{C}[t,t^{-1}]\\partial$ be the Witt algebra with basis $e_n=t^{n+1}\\partial$ ($n\\in\\mathbb{Z}$) and bracket $[e_m,e_n]=(n-m)e_{m+n}$. Let $W_{\\geq -1}=\\mathbb{C}[t]\\partial$ be the subalgebra spanned by $e_n$, $n\\geq -1$. Let $\\mathrm{Vir}=W\\oplus\\mathbb{C}c$ be the Virasoro algebra, with $c$ central and $[e_m,e_n]=(n-m)e_{m+n}+\\delta_{m+n,0}\\frac{m^3-m}{12}c$ (up to the usual sign/normalisation convention). For a Lie algebra $\\mathfrak g$, $S(\\mathfrak g)$ is the symmetric algebra (a polynomial ring in a basis of $\\mathfrak g$) with the Lie–Poisson bracket extending $\\{x,y\\}=[x,y]$ for $x,y\\in\\mathfrak g$. A Poisson ideal is an ideal $I$ with $\\{S(\\mathfrak g),I\\}\\subseteq I$. \"Graded\" is taken to mean homogeneous for the standard polynomial-degree grading of $S(\\mathfrak g)$ (elements of $\\mathfrak g$ have degree 1). This is the grading of the associated graded $\\mathrm{gr}\\,U(\\mathfrak g)\\cong S(\\mathfrak g)$, and it is the one the paper uses to pass from ACC on graded Poisson ideals to ACC on two-sided ideals of $U(\\mathfrak g)$.\n\nConjecture: each of the Poisson algebras $S(W_{\\geq -1})$, $S(W)$ and $S(\\mathrm{Vir})$ satisfies the ascending chain condition on graded Poisson ideals. That is, every ascending chain $I_1\\subseteq I_2\\subseteq\\cdots$ of graded Poisson ideals stabilizes.\n\nAmbiguity: the source does not define \"graded\" explicitly at this point. The other natural grading is the $\\mathbb Z$-weight grading $\\deg e_n=n$ (eigenvalues of $\\mathrm{ad}\\,e_0$), which could also be intended. The polynomial-degree reading matches the paper's strategy, since that is how ACC on two-sided ideals of $U$ would follow. These rings are not Noetherian, so ordinary ACC on ideals fails.",
+   "source_tex": "The Poisson algebras $\\Sa(\\W{-1})$, $\\Sa(W)$ and $\\Sa(\\Vir)$ satisfy ACC on graded Poisson ideals.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Rings & Algebras"
+}

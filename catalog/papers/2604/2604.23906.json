@@ -1,0 +1,40 @@
+{
+ "arxiv": "2604.23906",
+ "version": "v3",
+ "title": "Eleven, twelve, and thirteen lonely runners",
+ "authors": [
+  "Touch Sungkawichai",
+  "Tanupat Trakulthongchai"
+ ],
+ "date": "2026-04-26",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "Wills conjectured that, for any non-zero integers $u_1,\\ldots,u_k$, there is a real number $t$ such that, for all $i=1,\\ldots,k$, \\[\\lVert tu_i\\rVert\\geq\\frac{1}{k+1},\\] where $\\lVert x\\rVert$ is the distance from $x$ to the closest integer. This statement is known as the Lonely Runner Conjecture. A computational method developed by Rosenfeld and the second author verified the conjecture for $k\\leq9$. We further refine this method with new sieving techniques and employ a polynomial method argument to show that any $(u_1,\\ldots,u_k)\\equiv(1,2,\\ldots,k)\\pmod{p}$ with $\\gcd(u_1,\\ldots,u_k)=1$ satisfies the conjecture when $k+1$ and $p > k^2+k$ are both odd primes. Ultimately, we provide a computer-assisted proof of the Lonely Runner Conjecture for $k\\in\\{10,11,12\\}$.",
+ "problems": [
+  {
+   "id": "2604.23906-01",
+   "label": "lonelyconj",
+   "attribution": null,
+   "statement": "For $x\\in\\mathbb{R}$ let $\\|x\\| = \\min(x-\\lfloor x\\rfloor, \\lceil x\\rceil - x)$ denote the distance from $x$ to the nearest integer.\n\n**Lonely Runner Conjecture (Wills 1965; Cusick; Goddyn).** Let $k\\ge 1$ and let $u_1,\\dots,u_{k+1}$ be distinct real numbers. Then for every $i\\in\\{1,\\dots,k+1\\}$ there exists $t\\in\\mathbb{R}$ such that\n$$\\|t u_i - t u_j\\| \\ge \\frac{1}{k+1}\\quad\\text{for all } j\\neq i.$$\n\nEquivalent standard form (known reduction, Bohman et al., Henze–Malikiosis): for every $k\\ge1$ and every $(u_1,\\dots,u_k)\\in\\mathbb{Z}_{>0}^k$ there exists $t\\in\\mathbb{R}$ with $\\|t u_i\\|\\ge \\frac{1}{k+1}$ for all $i=1,\\dots,k$ (statement $LRC(k)$, i.e. $k+1$ runners). The bound $1/(k+1)$ is sharp (e.g. $u=(1,2,\\dots,k)$).\n\nStatus: proved for $k\\le 9$ in earlier work (Rosenfeld–Trakulthongchai) and, in this paper (computer-assisted), for $k\\in\\{10,11,12\\}$. The general case for all $k$ remains open.",
+   "source_tex": "\\label{lonelyconj}\n  Let $u_1, \\ldots,u_{k+1}$ be distinct real numbers. For each $i \\in\\{1,\\ldots,k+1\\}$, there is a real number $t$ such that\n  \\[ \\norm{t u_i-tu_j} \\ge \\frac{1}{k+1} \\quad \\text{for all } j \\ne i. \\]",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2604.23906-02",
+   "label": "lonelyconjred",
+   "attribution": null,
+   "statement": "For real $x$ let $\\|x\\| = \\min(x-\\lfloor x\\rfloor, \\lceil x\\rceil - x)$ be the distance from $x$ to the nearest integer. A tuple $(u_1,\\dots,u_k)$ of positive integers has the LR property if there is a real $t$ with $\\|t u_i\\| \\ge \\frac{1}{k+1}$ for all $i=1,\\dots,k$.\n\nLonely Runner Conjecture $LRC(k)$ (Wills 1965; Cusick): for every integer $k\\ge 1$, every $(u_1,\\dots,u_k)\\in\\mathbb{Z}_{>0}^k$ has the LR property. (Known reductions show this is equivalent to the version with $k+1$ distinct real speeds, where each runner is at some time at distance $\\ge 1/(k+1)$ from all the others.) The source paper proves it, with computer assistance, for $k\\le 12$ (that is, up to 13 runners). The conjecture remains open for all $k\\ge 13$.",
+   "source_tex": "\\label{lonelyconjred}\n  Every $(u_1,\\ldots,u_k)\\in\\Z_{>0}^k$ has the LR property.\n\n  We denote this statement by $LRC(k)$ or, as customary, the Lonely Runner Conjecture for $k+1$ runners.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Other Combinatorics"
+}

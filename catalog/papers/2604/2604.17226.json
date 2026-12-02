@@ -1,0 +1,28 @@
+{
+ "arxiv": "2604.17226",
+ "version": "v1",
+ "title": "Separating Matchings in Cubic Graphs",
+ "authors": [
+  "Juan Gutiérrez",
+  "Renzo Gómez"
+ ],
+ "date": "2026-04-19",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "We study separating matchings in graphs, that is, matchings whose removal increases the number of connected components, and focus on determining the maximum size of such a matching in a graph $G$, denoted by $\\mathrm{mms}(G)$. We show that every subcubic graph admits a separating matching, except for exactly eight graphs, which allows us to focus on bounding $\\mathrm{mms}(G)$ for cubic graphs. Our main results show that every cubic graph $G$ on $n$ vertices that admits a separating matching satisfies $\\mathrm{mms}(G) \\ge n/2 - 2$. For bipartite cubic graphs, assuming a conjecture of Funk, the problem reduces to a recursively defined class $\\mathcal{F}$, for which we prove that $\\mathrm{mms}(G) \\ge n/2 - 1$, up to four exceptional graphs. In contrast, we show that every claw-free cubic graph satisfies $\\mathrm{mms}(G) = n/2$. These results extend previous work on matching cuts and disconnected $2$-factors, and provide the first systematic study of maximum separating matchings.",
+ "problems": [
+  {
+   "id": "2604.17226-01",
+   "label": "conj:Funk",
+   "attribution": "Funk, 2003",
+   "statement": "All graphs are finite and simple. A 2-factor of a graph $G$ is a spanning subgraph in which every vertex has degree 2. $G$ is called 2-factor Hamiltonian if every 2-factor of $G$ is a Hamiltonian cycle, i.e. consists of a single cycle. A $k$-regular bipartite graph with $k\\ge 1$ always has a perfect matching (König), so for $k\\ge 2$ it has a 2-factor; a 2-factor Hamiltonian graph with a 2-factor is therefore connected.\n\nStar product: let $G_1,G_2$ be cubic graphs, $u\\in V(G_1)$ and $v\\in V(G_2)$. The graph $(G_1,u)*(G_2,v)$ is formed from the disjoint union $G_1\\cup G_2$ by deleting $u$ and $v$ and adding a perfect matching (3 edges, chosen arbitrarily) between the three neighbours of $u$ in $G_1$ and the three neighbours of $v$ in $G_2$.\n\nLet $H_0$ be the Heawood graph (the bipartite incidence graph of the Fano plane, with 14 vertices). The class $\\mathcal F$ is the smallest class of graphs that contains $H_0$ and $K_{3,3}$ and is closed under star products with $H_0$ or $K_{3,3}$. Equivalently, $G\\in\\mathcal F$ iff there is a sequence $G_0,\\dots,G_n=G$ with $G_0\\in\\{H_0,K_{3,3}\\}$ and each $G_{i+1}=(G_i,u)*(X,v)$ for some $X\\in\\{H_0,K_{3,3}\\}$, some vertices $u,v$, and some choice of the joining matching. Gorsky et al. (2025) showed that every graph in $\\mathcal F$ is 2-factor Hamiltonian.\n\nConjecture (Funk, Jackson, Labbate, Sheehan, 2003): Let $G$ be a $k$-regular bipartite graph that is 2-factor Hamiltonian, with $k\\ge 2$. Then either $k=2$ and $G$ is a cycle, or $k=3$ and $G\\in\\mathcal F$.\n\nNotes: (i) The case $k=1$ has to be excluded, because a perfect matching has no 2-factor and is vacuously 2-factor Hamiltonian. The paper's statement does not mention this; the original work assumes $k\\ge2$. (ii) Funk et al. already proved that no such graph exists for $k\\ge4$, so only the cubic (bicubic) case $k=3$ remains open: every 2-factor Hamiltonian bicubic graph should lie in $\\mathcal F$.",
+   "source_tex": "\\label{conj:Funk}\n    Let $G$ be a $2$-factor Hamiltonian $k$-regular bipartite graph.\n    Then, either $k = 2$ and $G$ is a circuit or $k = 3$ and $G \\in \\mathcal{F}$.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Structural Graph Theory"
+}

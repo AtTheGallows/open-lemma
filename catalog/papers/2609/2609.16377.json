@@ -1,0 +1,29 @@
+{
+ "arxiv": "2609.16377",
+ "version": "v1",
+ "title": "Rational Points near Monofractal Curves and the Strong Oscillation Principle",
+ "authors": [
+  "Faustin Adiceam",
+  "Volodymyr Pavlenkov",
+  "Evgeniy Zorin"
+ ],
+ "date": "2026-09-14",
+ "category": "math.NT",
+ "area": "Number Theory",
+ "abstract": "In their previous work devoted to the distribution of rational points near Brownian motion, the authors conjectured the existence of an \\emph{oscillation principle} governing the asymptotic behavior of the number of rational points with bounded denomi\\-nators near the graph of a monofractal curve. In this note, a weaker form of this conjecture is shown to hold for a broad class of deterministic fractal curves. These include the classical Takagi and Weierstrass nowhere differentiable functions, and indeed a prevalent (i.e.~\"large\") class of functions among those which are Hölder continuous with a given exponent of regularity. This constitutes the first instance of deterministic fractal curves for which a precise count of the rational points under consideration is established.",
+ "problems": [
+  {
+   "id": "2609.16377-01",
+   "label": "conjoscprin",
+   "attribution": "Oscillation Principle",
+   "statement": "Let $I\\subset\\mathbb{R}$ be a compact interval and $f:I\\to\\mathbb{R}$ continuous.\n\n**Local Hölder exponent.** For $x\\in I$ and $\\eta>0$ put $\\omega_f(x,\\eta)=\\sup\\{|f(x)-f(y)|: y\\in I,\\ 0<|x-y|\\le\\eta\\}$ and $h_f(x)=\\liminf_{\\eta\\to0^+}\\log\\omega_f(x,\\eta)/\\log\\eta$ (with $h_f(x)=\\infty$ if $f$ is locally constant near $x$). $f$ is *monofractal with exponent* $\\gamma$ if $h_f(x)=\\gamma$ for every $x\\in I$.\n\n**Uniform oscillation.** For an interval $\\tilde J$, $\\operatorname{osc}(f,\\tilde J)=\\sup_{x,y\\in\\tilde J}|f(x)-f(y)|$. For a subinterval $J\\subset I$ and $k\\ge1$, let $J^{(1)}_k,\\dots,J^{(2^k)}_k$ be the partition of $J$ into $2^k$ closed subintervals of equal length, and $S_f(J,k)=2^{-k}\\sum_{j=1}^{2^k}\\operatorname{osc}(f,J^{(j)}_k)$. Let $\\mathfrak D(I)$ be the set of dyadic subintervals of $I$, i.e. those obtained from $I$ by repeated bisection, with $I\\in\\mathfrak D(I)$. $f$ is *uniformly oscillating with exponent* $\\beta\\in(0,1]$ if for every $J\\in\\mathfrak D(I)$ we have $S_f(J,k)\\asymp(|J|/2^k)^\\beta$ as $k\\to\\infty$. The implied constants may depend on $f$ and $J$ but not on $k$. The paper states that this forces $\\beta=\\gamma$.\n\n**Counting function.** The source excerpt does not define this. It comes from the earlier paper [APZ]. The intended definition, consistent with the main term, is\n$\\mathcal N_f(\\delta,Q)=\\#\\{(a,b,q)\\in\\mathbb Z^2\\times\\mathbb N:\\ 1\\le q\\le Q,\\ a/q\\in I,\\ |f(a/q)-b/q|<\\delta/q\\}$,\ni.e. the number of rational points with denominator at most $Q$ lying within vertical distance $\\delta/q$ of the graph of $f$. The source does not specify whether pairs must be in lowest terms or the exact normalisation; this is an ambiguity.\n\n**Conjecture (Oscillation Principle, Adiceam–Pavlenkov–Zorin).** Suppose $f:I\\to\\mathbb R$ is continuous, monofractal with exponent $\\gamma\\in(0,1)$, and uniformly oscillating. Then there is $\\alpha>0$ such that\n$$\\mathcal N_f(\\delta,Q)\\asymp\\left(\\frac{\\delta}{Q}\\right)^{\\gamma}Q^3$$\nuniformly in the range $\\delta\\gg Q^{-\\alpha}$ (with $\\delta$ bounded above, e.g. $\\delta\\le 1$) as $Q\\to\\infty$, with implied constants depending only on $f$.",
+   "source_tex": "\\label{conjoscprin}\nAssume that the map $f: I\\rightarrow \\R$  is continuous,  monofractal with exponent $\\gamma\\in (0, 1)$, and that it is also   uniformly oscillating. Then, the Area Heuristic holds in the sense that there exists an exponent $\\alpha>0$ such that $$\\mathcal{N}_f(\\delta, Q)\\;\\asymp\\; \\left(\\frac{\\delta}{Q}\\right)^\\gamma\\cdot Q^3\\qquad \\textrm{whenever }\\qquad \\delta\\gg Q^{-\\alpha}.$$",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Arithmetic Geometry"
+}

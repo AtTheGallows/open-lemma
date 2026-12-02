@@ -1,0 +1,39 @@
+{
+ "arxiv": "2611.35499",
+ "version": null,
+ "title": "On Support Enumerators of Polymatroids",
+ "authors": [
+  "Warut Thawinrak"
+ ],
+ "date": "2026-11-26",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "We generalize the strong Mason conjecture to integral polymatroids (also known as independence polytopes). Specifically, we introduce the support enumerator of an integral polymatroid as the polynomial $c_0 + c_1t + \\cdots$, whose coefficient $c_k$ is the number of lattice points in the polymatroid with exactly $k$ positive coordinates, and conjecture that these coefficients form a strongly log-concave sequence. We show that our conjecture holds for polymatroids that are Minkowski sums of simplices, and provide alternative descriptions of their support enumerators. Beyond log-concavity, we also study the palindromicity, $γ$-positivity, and real-rootedness of the support enumerators. We provide several characterizations of palindromic support enumerators. In particular, we show that the palindromicity holds precisely when the polymatroid is a preorder polytope. We further show that these palindromic support enumerators are $γ$-positive, are the $h$-polynomials of simplicial polytopes, and are not real-rooted in general. Our results resolve several conjectures of Athanasiadis and Chapoton.",
+ "problems": [
+  {
+   "id": "2611.35499-01",
+   "label": "conj:mason-polymatroid",
+   "attribution": null,
+   "statement": "Let $f:2^{[n]}\\to\\mathbb{Z}_{\\ge0}$ be an integer-valued, monotone, submodular function with $f(\\emptyset)=0$. The associated integral polymatroid is $P=\\{x\\in\\mathbb{R}^n_{\\ge0}:\\ \\sum_{i\\in S}x_i\\le f(S)\\ \\text{for all } S\\subseteq[n]\\}$. For $0\\le k\\le n$ let $c_k$ be the number of lattice points $x\\in P\\cap\\mathbb{Z}^n$ with exactly $k$ strictly positive coordinates (so $c_0=1$). The support enumerator is $F_P(t)=\\sum_{k=0}^n c_kt^k$. Conjecture: for every such $P$ and every $1\\le k\\le n-1$,\n$$\\left(\\frac{c_k}{\\binom nk}\\right)^2\\ \\ge\\ \\frac{c_{k+1}}{\\binom n{k+1}}\\cdot\\frac{c_{k-1}}{\\binom n{k-1}}.$$\n(The ultra-log-concavity above is what is stated in the conjecture. The abstract speaks of 'strongly log-concave', which is a stronger notion, and the displayed inequality is only the ultra-log-concavity part. This mismatch is not resolved in the text.) For matroids, with $P$ the independence polytope, this is the strong Mason conjecture, which is known. The paper proves the conjecture for Minkowski sums of simplices $P_G$ with $G$ bipartite.",
+   "source_tex": "\\label{conj:mason-polymatroid}\n    Given an integral polymatroid $P$ in $\\R^n$, let $F_P(t):= c_0 + c_1t +\\cdots +c_nt^n$ denote the support enumerator of $P.$ Then, the coefficients of $F_P$ satisfy\n    \\begin{equation}\\label{eq:ultra-log-concave-polymatroid}\n        \\left(\\frac{c_k}{\\binom{n}{k}}\\right)^2 \\geq \\frac{c_{k+1}}{\\binom{n}{k+1}}\\frac{c_{k-1}}{\\binom{n}{k-1}}\n    \\end{equation}\n    for all $1 \\leq k \\leq n-1.$",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2611.35499-06",
+   "label": "conj:log-concavity-of-gamma-polynomials",
+   "attribution": null,
+   "statement": "Let $\\tau$ be a preorder (reflexive, transitive relation $\\preceq_\\tau$) on $[n]$. Let $G_\\tau$ be the bipartite graph associated with $\\tau$, which I read as follows: the left copy $[n]$ and the right copy $[n]$ are joined by an edge $(u,v)$ iff $u\\preceq_\\tau v$. For disjoint $S,T\\subseteq[n]$, $G_\\tau[S,T]$ is the induced bipartite graph with $S$ on the left and $T$ on the right. The paper's Theorems 2 and 6, which are not reproduced in the supplied text, define $\\gamma_k(\\tau)$. From the proof of Lemma `support-enumerator-gamma-polynomial` it appears that\n$$\\gamma_k(\\tau)=\\#\\{(S,T): S,T\\subseteq[n]\\text{ disjoint},\\ |S|=|T|=k,\\ G_\\tau[S,T]\\text{ has a perfect matching}\\},$$\nand $\\gamma_\\tau(t)=\\sum_{k=0}^{\\lfloor n/2\\rfloor}\\gamma_k(\\tau)t^k$. This is the $\\gamma$-polynomial of the preorder polytope, with $F_\\tau(t)=(1+t)^n\\gamma_\\tau(t/(1+t)^2)$. AMBIGUITY: the definition of $\\gamma_k$ and the exact edge convention of $G_\\tau$ are reconstructed from the lemma, not quoted from the source. Check them against the paper's Theorems 2 and 6 before computing.\n\nConjecture. Put $q=\\lfloor n/2\\rfloor$. For every preorder $\\tau$ on $[n]$ and every $1\\le k\\le q-1$,\n$$\\left(\\frac{\\gamma_k(\\tau)}{\\binom{q}{k}}\\right)^2\\ \\ge\\ \\frac{\\gamma_{k-1}(\\tau)}{\\binom{q}{k-1}}\\cdot\\frac{\\gamma_{k+1}(\\tau)}{\\binom{q}{k+1}}.$$\nThat is, $(\\gamma_k(\\tau))_{k=0}^{q}$ is ultra-log-concave of order $q$. The paper says only that \"extensive computational evidence\" supports it. It is posed as a conjecture.",
+   "source_tex": "\\label{conj:log-concavity-of-gamma-polynomials}\nLet $\\tau$ be a preorder on $[n]$, and set\n$q=\\lfloor n/2\\rfloor$. Then, for every\n$1\\le k\\le q-1$\n\\[\n\\left(\\frac{\\gamma_k(\\tau)}{\\binom{q}{k}}\\right)^2\n\\ge\n\\frac{\\gamma_{k-1}(\\tau)}{\\binom{q}{k-1}}\n\\frac{\\gamma_{k+1}(\\tau)}{\\binom{q}{k+1}}.\n\\]",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Matroids"
+}

@@ -1,0 +1,27 @@
+{
+ "arxiv": "2610.00599",
+ "version": "v1",
+ "title": "A Combinatorial Approach to the CUE Joint Moment Problem",
+ "authors": [
+  "George Snape"
+ ],
+ "date": "2026-09-30",
+ "category": "math.PR",
+ "area": "Probability & Statistics",
+ "abstract": "In this paper, we give exact combinatorial expressions for all CUE joint moments on the unit circle, in the case that all exponents are even positive integers, yielding the corresponding asymptotics. We offer two equivalent expressions for these quantities: the first is a sum involving Kostka numbers; the second is related to counting integer matrices (magic squares). As an application of our results, we unify many results in the literature, which were previously disconnected. Moreover, we prove a conjecture of Basor et al. (2018) regarding an irregular conformal block structure.",
+ "problems": [
+  {
+   "id": "2610.00599-01",
+   "label": "zeta conjecture",
+   "attribution": null,
+   "statement": "Let $k,h,l\\in\\mathbb{N}_0$ with $h\\le k$, and let $h_1,\\dots,h_l\\ge 0$ be integers with $\\sum_{i=1}^l h_i=h$. Let $\\alpha=\\langle 1^{h_1}2^{h_2}\\cdots l^{h_l}\\rangle$ be the partition with exactly $h_i$ parts equal to $i$, so it has length $h\\le k$. Pad it with zeros to a $k$-tuple $(\\alpha_1,\\dots,\\alpha_k)$; then $|\\alpha|=\\sum_i i\\,h_i$. Hardy's function is $Z(t)=\\pi^{-it/2}\\frac{\\Gamma(1/4+it/2)}{|\\Gamma(1/4+it/2)|}\\zeta(1/2+it)$. The arithmetic factor is\n$$a_k=\\prod_p\\Big(1-\\tfrac1p\\Big)^{k^2}\\sum_{m\\ge0}\\Big(\\tfrac{\\Gamma(m+k)}{m!\\,\\Gamma(k)}\\Big)^2p^{-m}.$$\n**Conjecture.** As $T\\to\\infty$,\n$$\\frac1T\\int_0^T|\\zeta(\\tfrac12+it)|^{2k-2h}\\prod_{i=1}^l|\\zeta^{(i)}(\\tfrac12+it)|^{2h_i}\\,dt\\sim a_k\\,|\\Lambda|(k;2\\cdot\\alpha)\\,(\\log T)^{k^2+2|\\alpha|},$$\n$$\\frac1T\\int_0^T|Z(t)|^{2k-2h}\\prod_{i=1}^l|Z^{(i)}(t)|^{2h_i}\\,dt\\sim a_k\\,|\\mathcal{Z}|(k;2\\cdot\\alpha)\\,(\\log T)^{k^2+2|\\alpha|}.$$\nHere $|\\Lambda|(k;2\\cdot\\alpha)$ and $|\\mathcal{Z}|(k;2\\cdot\\alpha)$ are the leading constants of the CUE joint moments: $\\lim_{N\\to\\infty}N^{-k^2-2|\\alpha|}\\,\\mathbb{E}_{A\\in U(N)}\\prod_{j=1}^k|\\Lambda_A^{(\\alpha_j)}(1)|^2$, and the analogous limit for the rotated characteristic polynomial $\\mathcal{Z}_A$ (the random-matrix analogue of $Z$). Here $\\Lambda_A$ is the characteristic polynomial of a Haar-distributed unitary matrix, and the source's exact normalisation is not reproduced in the excerpt. The paper gives these constants explicitly:\n$$|\\Lambda|(k;2\\cdot\\alpha)=\\alpha!\\sum_{\\beta\\le\\alpha}\\frac{(-1)^{|\\beta|}}{(\\alpha-\\beta)!}\\sum_{\\substack{\\mathfrak m=(m_1,\\dots,m_k)\\\\ \\sum m_i=|\\alpha|+|\\beta|}}N_{\\alpha\\cup\\beta,\\mathfrak m}\\frac{\\prod_{i<j}(m_i-m_j+j-i)}{\\prod_i(m_i+2k-i)!},$$\n$$|\\mathcal{Z}|(k;2\\cdot\\alpha)=(-1)^{|\\alpha|}(\\alpha!)^2\\sum_{\\beta\\le2\\cdot\\alpha}\\Big(-\\tfrac12\\Big)^{2|\\alpha|-|\\beta|}\\frac{1}{(2\\cdot\\alpha-\\beta)!}\\sum_{\\sum m_i=|\\beta|}N_{\\beta,\\mathfrak m}\\frac{\\prod_{i<j}(m_i-m_j+j-i)}{\\prod_i(m_i+2k-i)!}.$$\nIn these formulas $\\beta\\le\\alpha$ is the componentwise order on $k$-tuples, $\\alpha!=\\prod\\alpha_i!$, and $N_{\\gamma,\\mathfrak m}$ is a combinatorial count (Kostka numbers / magic squares) defined in the paper's Corollary B; that definition is NOT given in the excerpt. Ambiguities: the exact definition of $N_{\\gamma,\\mathfrak m}$, the meaning of $\\alpha\\cup\\beta$, and the normalisation of the CUE moments all have to be taken from the original paper.",
+   "source_tex": "\\label{zeta conjecture}\nFor $k,h,l\\in\\mb{N}_0$ with $h\\leq k$ and $(h_i)_{i=1}^l$ a sequence of non-negative integers which satisfy $\\sum_{i=1}^l h_i =h$, set $\\alpha$ to be the partition given by $\\alpha=\\langle1^{h_1}2^{h_2}\\ldots l^{h_l}\\rangle$. Then,\n    \\begin{align*}\n        \\frac{1}{T}\\int_{0}^T\\left|\\zeta(1/2+\\mf{i}t\n    )\\right|^{2k-2h}\\prod_{i=1}^{l}\\left|{\\zeta^{(i)}(1/2+\\mf{i}t)}\\right|^{2h_i}\\mathrm{d}t\\sim a_k \\left|\\Lambda\\right|\\!(k;2\\!\\cdot\\!\\alpha)\\left(\\log T\\right)^{k^2+2|\\alpha|},\n    \\end{align*}\n    and\n    \\begin{align*}\n         \\frac{1}{T}\\int_{0}^T\\left|Z(t\n    )\\right|^{2k-2h}\\prod_{i=1}^{l}\\left|{Z^{(i)}(t)}\\right|^{2h_i}\\mathrm{d}t\\sim a_k \\left|\\mathcal{Z}\\right|\\!(k;2\\!\\cdot\\!\\alpha)\\left(\\log T\\right)^{k^2+2|\\alpha|},\n    \\end{align*}\n    where $a_k$ is the arithmetic factor\n    \\[a_k=\n\\prod_p\n\\left(1-\\frac{1}{p}\\right)^{k^2}\n\\sum_{m=0}^{\\infty}\n\\left(\n\\frac{\\Gamma(m+k)}{m!\\,\\Gamma(k)}\n\\right)^2\np^{-m},\\]\n    and\n    $\\left|\\Lambda\\right|\\!(k;2\\!\\cdot\\!\\alpha)$ and $\\left|\\mathcal{Z}\\right|\\!(k;2\\!\\cdot\\!\\alpha)$ are given by \\eqref{conj1 eq} and \\eqref{conj2 eq}, respectively.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Probability"
+}

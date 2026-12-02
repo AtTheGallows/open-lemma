@@ -1,0 +1,27 @@
+{
+ "arxiv": "2611.02191",
+ "version": "v1",
+ "title": "Graphs versus loopless digraphs with a given degree sequence, and convergence of uniformly random graphs at every density",
+ "authors": [
+  "Behzad Mehrdad"
+ ],
+ "date": "2026-11-01",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "For a degree sequence d on n vertices with M edges, let G(d) be the number of simple graphs and D(d) the number of loopless digraphs with in-degree = out-degree = d. We conjecture that G(d) >= sqrt(D(d)) exp(-C n log(2+M/n)) for every graphical d, a single inequality across all densities, and prove it up to an extra factor log n: G(d) >= sqrt(D(d)) exp(-C n log n log(2+M/n)) for every graphical d. The proof compares pairs of graphs with Eulerian digraphs by alternately colouring closed trails; the failure of injectivity is measured exactly, shared edges cancel against 2-cycles, and parity is handled by merging trails and by a parity argument on Eulerian circuits of odd components. No asymptotic enumeration and no bound on the maximum-entropy multipliers is used. When the maximum-entropy edge probabilities lie in [delta, 1-delta], the same method gives the conjecture itself, G(d) >= sqrt(D(d)) exp(-C n log n / delta). Combined with the exact identity G(d) = exp(g*(d)) pi(d), where pi(d) is the probability that the maximum-entropy beta-model has degrees exactly d, and a van der Waerden-type bound for D(d), this shows that uniformly random graphs with degree sequence d are close in the normalized cut metric to their beta-model whenever M >> n log n log(M/n), at every density, with no tameness and no cap on the degrees. We also record the conjecture in the sparse regime and, with constant 1/2+o(1), in the dense tame regime, from the asymptotic enumerations of McKay-Wormald and Barvinok-Hartigan.",
+ "problems": [
+  {
+   "id": "2611.02191-01",
+   "label": "conj:main",
+   "attribution": null,
+   "statement": "Let $d=(d_1,\\dots,d_n)$ be integers with $d_i\\ge 1$ for all $i$, and let $M=\\tfrac12\\sum_i d_i$. Let $G(d)$ be the number of simple graphs (no loops, no multiple edges) on the labelled vertex set $[n]$ with degree sequence $d$. Let $D(d)$ be the number of loopless digraphs on $[n]$ (no loops, no repeated arcs; the antiparallel pair $i\\to j$, $j\\to i$ is allowed) in which every vertex $i$ has out-degree $d_i$ and in-degree $d_i$; equivalently, the number of $n\\times n$ 0-1 matrices with zero diagonal whose row sums and column sums are both equal to $d$. Call $d$ graphical if $G(d)\\ge 1$.\n\nConjecture: there is an absolute constant $C>0$ (independent of $n$ and $d$) such that for every $n$ and every graphical $d$ with all $d_i\\ge 1$,\n\\[ G(d)\\ \\ge\\ \\sqrt{D(d)}\\,\\exp\\!\\big(-C\\,n\\log(2+M/n)\\big). \\]\n\nRemarks: the matching upper bound $G(d)^2\\le D(d)\\,e^{O(n\\log(2+M/n))}$ is proved in the paper. The paper also proves the weaker bound with an extra factor $\\log n$ in the exponent for all graphical $d$, and proves the conjecture itself, with constant $O(1/\\delta)$ and loss $e^{-Cn\\log n/\\delta}$, when the maximum-entropy edge probabilities lie in $[\\delta,1-\\delta]$. The sparse case and the dense tame case are also covered (via McKay–Wormald and Barvinok–Hartigan). The statement is asymptotic in nature: because $C$ is an unspecified absolute constant, no single finite $d$ can refute it.",
+   "source_tex": "\\label{conj:main}\nThere is an absolute constant $C$ such that for every graphical $d$ with all $d_i\\ge1$,\n\\[\nG(d)\\;\\ge\\;\\sqrt{D(d)}\\,\\exp\\!\\big(-C\\,n\\Lg\\big).\n\\]",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Enumerative Combinatorics"
+}

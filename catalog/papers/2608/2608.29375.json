@@ -1,0 +1,41 @@
+{
+ "arxiv": "2608.29375",
+ "version": "v1",
+ "title": "Proper Conflict-Free Choosability for Graphs with Bounded Average Degree",
+ "authors": [
+  "Zhijun Lu",
+  "Qirui Ying",
+  "Huimin Song"
+ ],
+ "date": "2026-08-29",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "For a graph $G$, a proper coloring of $G$ is called proper conflict-free if for every non-isolated vertex $u$, there is at least one color appearing exactly once in $N_G(u)$. A graph $G$ is proper conflict-free $f$-choosable if for every list assignment $L$ with $|L(v)|\\ge f(v)$ for each vertex $v$, $G$ admits a proper conflict-free $L$-coloring. Recently, Kashima, Škrekovski, and Xu proposed a conjecture on proper conflict-free list coloring. For a graph $G$, let $κ_G:V(G)\\to \\mathbb{N}$ be defined by \\[ κ_G(v)= \\begin{cases} 4, & \\text{if } d_G(v)=2,\\\\[4pt] d_G(v)+1, & \\text{if } d_G(v)\\neq 2. \\end{cases} \\] They conjectured that every connected graph other than $C_5$ is proper conflict-free $κ_G$-choosable. In this paper, we confirm this conjecture in two classes of graphs with bounded average degree, thereby generalizing results of Kashima, Škrekovski, and Xu and of Wang and Zhang. We prove that every connected graph $G\\neq C_5$ with either $\\operatorname{mad}(G)<\\frac{12}{5}$ or $Δ(G)\\le3$ is proper conflict-free $κ_G$-choosable. To prove these results, we introduce a method based on systems of proper conflict-free representatives and develop a construction of auxiliary graphs that preserves the maximum average degree bound.",
+ "problems": [
+  {
+   "id": "2608.29375-01",
+   "label": "con:maximum-degree-pcf",
+   "attribution": null,
+   "statement": "All graphs are finite and simple. For a graph $G$ and a vertex $u$, $N_G(u)$ denotes the open neighbourhood of $u$. A proper coloring $\\varphi: V(G)\\to\\{1,\\dots,k\\}$ (adjacent vertices get distinct colors) is called \\emph{proper conflict-free} (pcf) if for every non-isolated vertex $u$ there is a color $c$ such that exactly one vertex of $N_G(u)$ receives color $c$. The \\emph{proper conflict-free chromatic number} $\\chi_{\\mathrm{pcf}}(G)$ is the least $k$ for which $G$ admits a pcf coloring with $k$ colors. Let $\\Delta(G)$ denote the maximum degree.\n\nConjecture (Caro, Petruševski, Škrekovski 2023): If $G$ is a connected graph with $\\Delta(G)\\ge 3$, then $\\chi_{\\mathrm{pcf}}(G)\\le \\Delta(G)+1$.\n\n(The hypothesis $\\Delta\\ge3$ is needed: e.g. $C_5$ has $\\Delta=2$ and $\\chi_{\\mathrm{pcf}}(C_5)=5$. The bound is tight for complete graphs $K_{\\Delta+1}$. The case $\\Delta=3$ is known; the conjecture is open for $\\Delta\\ge4$.)",
+   "source_tex": "\\label{con:maximum-degree-pcf}\nIf \\(G\\) is a connected graph with \\(\\Delta(G)\\ge3\\), then \\(\\chi_{\\mathrm{pcf}}(G)\\le\\Delta(G)+1\\).",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2608.29375-02",
+   "label": "con1",
+   "attribution": null,
+   "statement": "All graphs are finite and simple. For a graph $G$ and vertex $u$, $N_G(u)$ is the open neighbourhood and $d_G(u)=|N_G(u)|$. A coloring $\\varphi:V(G)\\to\\mathbb{N}$ is \\emph{proper conflict-free (pcf)} if it is proper ($\\varphi(u)\\ne\\varphi(v)$ for every edge $uv$) and for every non-isolated vertex $u$ some color appears exactly once on $N_G(u)$, i.e. $\\exists c$ with $|\\{w\\in N_G(u):\\varphi(w)=c\\}|=1$. Given $f:V(G)\\to\\mathbb{N}$, $G$ is \\emph{pcf $f$-choosable} if for every list assignment $L$ with $|L(v)|\\ge f(v)$ for all $v$, there is a pcf coloring $\\varphi$ with $\\varphi(v)\\in L(v)$ for all $v$. Define $\\kappa_G(v)=4$ if $d_G(v)=2$, and $\\kappa_G(v)=d_G(v)+1$ otherwise.\n\\textbf{Conjecture (Kashima, Škrekovski, Xu).} Every connected graph $G$ with $G\\not\\cong C_5$ is pcf $\\kappa_G$-choosable.\n(Known from the source: true if $\\operatorname{mad}(G)<12/5$. The earlier subcubic result only gives pcf $(\\mathrm{degree}+2)$-choosability, which is weaker than $\\kappa_G$ at vertices of degree $3$. Taking all lists equal shows the conjecture implies $\\chi_{\\mathrm{pcf}}(G)\\le\\Delta(G)+1$ for connected $G$ with $\\Delta(G)\\ge3$.)",
+   "source_tex": "\\label{con1}\nEvery connected graph other than $C_5$ is proper conflict-free $\\kappa_G$-choosable.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Graph Colouring"
+}

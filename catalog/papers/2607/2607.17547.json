@@ -1,0 +1,28 @@
+{
+ "arxiv": "2607.17547",
+ "version": "v1",
+ "title": "Latin Squares whose transversals intersect in unusual ways",
+ "authors": [
+  "Afsane Ghafari",
+  "Ian M. Wanless"
+ ],
+ "date": "2026-07-20",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "A latin square of order $n$ is an $n\\times n$ array in which each of $n$ symbols occurs exactly once in each row and column. A transversal in such a square is a selection of $n$ entries that includes one representative of each row and column, and one of each symbol. For all even orders $n\\ge 28$ except $n=30$, we construct a latin square of order $n$ in which every pair of transversals share at least one entry. We conjecture that in our squares there is no single entry that is common to all transversals. We prove this conjecture for $n\\le10\\,000$ by finding transversals using an algorithm that is likely to be of independent interest. We say that a transversal is dominant if it intersects every other transversal of the same latin square. We show that there exist latin squares of order $n$ that have a dominant transversal for $n\\in\\{5,7\\}$ and also for all $n\\ge8$ such that $n\\not\\equiv3\\bmod4$.",
+ "problems": [
+  {
+   "id": "2607.17547-01",
+   "label": "cj:main",
+   "attribution": null,
+   "statement": "A latin square $L$ of order $n$ over a symbol set $S$ with $|S|=n$ is an $n\\times n$ array in which each symbol occurs exactly once in each row and each column. An entry of $L$ is a triple $(r,c,s)$ such that $s$ is the symbol in cell $(r,c)$. A transversal of $L$ is a set of $n$ entries containing exactly one entry from each row, one from each column, and one with each symbol. Two transversals are disjoint if they share no entry. An entry is pinned if $L$ has at least one transversal and the entry lies in every transversal of $L$.\n\nConjecture (Ghafari–Wanless). For every even integer $n\\ge 28$ there exists a latin square $L$ of order $n$ such that (i) $L$ has at least one transversal, and no two transversals of $L$ are disjoint (every pair of transversals shares at least one entry); and (ii) $L$ has no pinned entry, i.e. for every entry $e$ of $L$ there is a transversal that avoids $e$.\n\nStatus according to the paper: proved for $n=28$ and for all even $n$ with $32\\le n\\le 10\\,000$. The authors' construction does not work for $n=30$. For even $n>10\\,000$ they prove that their squares have no two disjoint transversals, but they cannot show that no entry is pinned. So the open cases are $n=30$ and every even $n>10\\,000$. The abstract also states a stronger, construction-specific version: in the authors' own squares (for even $n\\ge 28$, $n\\ne 30$) no entry is common to all transversals. Even orders below 28 are not part of the conjecture.",
+   "source_tex": "\\label{cj:main}\n  Let $n \\ge 28$ be an even integer. There is a latin square of order\n  $n$ that has no two disjoint transversals, but also has no pinned entry.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Designs & Codes"
+}

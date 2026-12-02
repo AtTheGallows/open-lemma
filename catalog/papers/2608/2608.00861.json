@@ -1,0 +1,27 @@
+{
+ "arxiv": "2608.00861",
+ "version": "v1",
+ "title": "Intersecting families of sets are usually trivial for $n\\ge 2k+3$",
+ "authors": [
+  "Jiabao Yang"
+ ],
+ "date": "2026-08-01",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "A family of subsets of $[n]$ is called intersecting if it contains no pair of disjoint sets. It is called trivial if all its members contain a common element. Frankl and Kupavskii, and independently Balogh, Das, Liu, Sharifzadeh, and Tran, proved that there is a constant $c>0$ such that, whenever $n \\geq 2k+2+c\\sqrt{k\\ln k}$, almost all $k$-uniform intersecting families are trivial. Balogh, Garcia, Li, and Wagner later improved this range to $n \\geq 2k+100\\ln k$. In this paper, we prove that the same conclusion holds for every $n\\geq 2k+3$. This verifies the conjectured conclusion of Balogh, Garcia, Li, and Wagner throughout this range.",
+ "problems": [
+  {
+   "id": "2608.00861-01",
+   "label": "conj:BaloghGarciaLiWagner2024",
+   "attribution": "Balogh, Garcia, Li, and Wagner",
+   "statement": "Let $[n]=\\{1,\\dots,n\\}$ and $k\\ge 1$. A family $\\mathcal F\\subseteq\\binom{[n]}{k}$ is *intersecting* if $A\\cap B\\neq\\emptyset$ for all $A,B\\in\\mathcal F$. (The empty family and single-set families count as intersecting.) $\\mathcal F$ is *trivial* if $\\bigcap_{F\\in\\mathcal F}F\\neq\\emptyset$, i.e. all members contain a common element; otherwise it is *non-trivial*. Let $I(n,k)$ be the number of intersecting families $\\mathcal F\\subseteq\\binom{[n]}{k}$, and $I(n,k,\\ge 1)$ the number of non-trivial ones.\n\nConjecture (Balogh–Garcia–Li–Wagner 2024): for $n=n(k)\\ge 2k+2$, as $k\\to\\infty$,\n$$I(n,k,\\ge 1)=o\\big(I(n,k)\\big).$$\nThat is, for any function $n(k)\\ge 2k+2$, the ratio $I(n(k),k,\\ge1)/I(n(k),k)\\to 0$ as $k\\to\\infty$.\n\nStatus: Yang (2026) proves it for all $n\\ge 2k+3$ (in fact $I(n,k,\\ge1)=o(2^{\\binom{n-1}{k-1}})$ and $I(n,k)=(n+o(1))2^{\\binom{n-1}{k-1}}$). The only remaining open case is the boundary $n=2k+2$: show $I(2k+2,k,\\ge1)=o(I(2k+2,k))$ as $k\\to\\infty$. (For $n=2k+1$ the statement is known to fail; for $n=2k$ it fails trivially.)",
+   "source_tex": "\\label{conj:BaloghGarciaLiWagner2024}\nFor $n\\ge 2k+2$ and $k\\to\\infty$, we have\n$$I(n,k,\\geq 1)=o(I(n,k)).$$",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Hypergraphs & Set Systems"
+}

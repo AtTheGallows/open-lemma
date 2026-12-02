@@ -1,0 +1,46 @@
+{
+ "arxiv": "2610.18713",
+ "version": "v1",
+ "title": "A proof of the rational exponents conjecture",
+ "authors": [
+  "David Conlon",
+  "Oliver Janzer",
+  "Tao Jiang",
+  "Jaehoon Kim",
+  "Joonkyung Lee",
+  "Hong Liu",
+  "Sean Longbrake",
+  "Liana Yepremyan"
+ ],
+ "date": "2026-10-13",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "The rational exponents conjecture of Erdős and Simonovits asserts that for every rational $r\\in [1,2]$ there exists a graph $H$ such that $\\mathrm{ex}(n,H)=Θ(n^r)$. We present a proof of this conjecture claimed by Epoch AI, explaining how it builds upon ideas and methods developed by many researchers.",
+ "problems": [
+  {
+   "id": "2610.18713-01",
+   "label": "conj:bukh-conlon",
+   "attribution": "Bukh–Conlon",
+   "statement": "All graphs are finite and simple. For a graph $H$, $\\mathrm{ex}(n,H)$ is the maximum number of edges of an $n$-vertex graph that contains no copy of $H$ as a subgraph (not necessarily induced).\n\n**Rooted trees.** A rooted tree is a pair $(T,R)$ where $T$ is a tree and $R\\subsetneq V(T)$ is a nonempty proper subset of vertices, called the roots. In Bukh–Conlon's setting $R$ is usually taken to be an independent set; the source does not restate this convention. For $S\\subseteq V(T)\\setminus R$ with $S\\neq\\emptyset$, let $e_S$ be the number of edges of $T$ that have at least one endpoint in $S$, and let $\\rho_S=e_S/|S|$. The density of $T$ is $\\rho(T)=\\rho_{V(T)\\setminus R}=e(T)/(v(T)-|R|)$. The rooted tree is called **balanced** if $\\rho_S\\ge \\rho(T)$ for every nonempty $S\\subseteq V(T)\\setminus R$.\n\n**Rooted powers.** For a positive integer $\\ell$, $T^{\\ell}$ is the graph formed by taking $\\ell$ copies of $T$ that are vertex-disjoint except that they share the root set $R$: each root is identified across all copies, and the non-root vertices of different copies are distinct.\n\n**Conjecture (Bukh–Conlon 2018).** For every balanced rooted tree $(T,R)$ and every positive integer $\\ell$,\n$$\\mathrm{ex}(n,T^{\\ell})=O_{\\ell,T}\\!\\left(n^{2-1/\\rho(T)}\\right).$$\n\nKnown context: Bukh–Conlon proved the matching lower bound $\\mathrm{ex}(n,T^{\\ell})=\\Omega(n^{2-1/\\rho(T)})$ for all sufficiently large $\\ell$, so the conjecture would give $\\Theta$. The conjecture implies the Erdős–Simonovits rational exponents conjecture, which the paper says has now been proved by another route. The paper states only \"$O_\\ell$\"; the dependence on $T$ is implicit.",
+   "source_tex": "\\label{conj:bukh-conlon}\n    For any balanced rooted tree $T$ and any positive integer $\\ell$, $\\ex(n,T^{\\ell})=O_{\\ell}(n^{2-1/\\rho(T)})$.",
+   "self_contained": false,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2610.18713-02",
+   "label": "conj:KKL",
+   "attribution": "Kang–Kim–Liu",
+   "statement": "All graphs are finite and simple. For a graph $F$, the Turán (extremal) number $\\mathrm{ex}(n,F)$ is the maximum number of edges in an $n$-vertex graph containing no subgraph (not necessarily induced) isomorphic to $F$. The $1$-subdivision $F'$ of $F$ is the graph obtained by replacing every edge $uv$ of $F$ with a path $u\\,w_{uv}\\,v$ of length 2, where $w_{uv}$ is a new vertex.\n\nConjecture (Kang–Kim–Liu, 2021). Let $F$ be a bipartite graph and let $\\alpha>0$ be a real number such that $\\mathrm{ex}(n,F)=O(n^{1+\\alpha})$ as $n\\to\\infty$. Then $\\mathrm{ex}(n,F')=O(n^{1+\\alpha/2})$, where the implied constant may depend on $F$ and $\\alpha$.\n\nRemarks: the statement is asymptotic; the hypothesis is only an upper bound (not a $\\Theta$), so it must hold for every admissible $\\alpha$ (the interesting case is $0<\\alpha<1$). It was known (Kang–Kim–Liu) that this conjecture implies the Erdős–Simonovits rational exponents conjecture, which the present paper proves by other means.",
+   "source_tex": "\\label{conj:KKL}\n    Let $F$ be a bipartite graph with $\\ex(n,F)=O(n^{1+\\alpha})$ for some $\\alpha>0$. Then $\\ex(n,F')=O(n^{1+\\alpha/2})$, where $F'$ is the $1$-subdivision of $F$.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Extremal Graph Theory"
+}

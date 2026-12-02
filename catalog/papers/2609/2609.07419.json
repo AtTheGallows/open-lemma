@@ -1,0 +1,39 @@
+{
+ "arxiv": "2609.07419",
+ "version": "v1",
+ "title": "On Dynamical Mordell-Lang Conjecture for Split Map",
+ "authors": [
+  "Zhang Yuanming"
+ ],
+ "date": "2026-09-07",
+ "category": "math.NT",
+ "area": "Number Theory",
+ "abstract": "In this article, we prove the dynamical Mordell-Lang conjecture for product of endomorphisms on curves defined over complex number field. Moreover, we proved that there is some effectively computable on the the common difference of the arithmetic progressions.",
+ "problems": [
+  {
+   "id": "2609.07419-01",
+   "label": null,
+   "attribution": null,
+   "statement": "**Dynamical Mordell–Lang Conjecture (Ghioca–Tucker).** Let $K$ be an algebraically closed field of characteristic $0$, let $X$ be a quasi-projective variety over $K$, let $\\Phi: X \\to X$ be a $K$-morphism (an endomorphism), let $V \\subseteq X$ be a closed subvariety, and let $\\alpha \\in X(K)$. Then the return set\n$$\\{\\, n \\in \\mathbb{N} : \\Phi^{n}(\\alpha) \\in V(K) \\,\\}$$\nis a finite union of arithmetic progressions $\\{a + kb : k \\in \\mathbb{N}\\}$ with $a, b \\in \\mathbb{N}$. Here $\\Phi^n$ is the $n$-th iterate, and $\\Phi^0 = \\mathrm{id}$.\n\nConvention: an arithmetic progression may have common difference $b = 0$, so singletons count as progressions. The return set is therefore allowed to be finite. Without this convention the statement is false in trivial cases. The source does not state the convention explicitly, but it is the standard one.\n\nThe source paper does not prove this general statement. It proves only the special case of split maps $F = f_1 \\times \\cdots \\times f_n$ on $C_1 \\times \\cdots \\times C_n$ over $\\mathbb{C}$, where each $C_i$ is a curve and $f_i$ is an endomorphism of $C_i$.",
+   "source_tex": "Let \\(X\\) be a quasi-projective variety over an algebraically closed field \\(K\\) of characteristic zero, \\(\\Phi: X \\to X\\) an endomorphism, \\(V \\subset X\\) a closed subvariety, and \\(\\alpha \\in X(K)\\) a starting point. Then set \\(\\{n \\in \\mathbb{N} : \\Phi^n(\\alpha) \\in V\\}\\) is a finite union of arithmetic progressions.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2609.07419-02",
+   "label": null,
+   "attribution": null,
+   "statement": "Let $K$ be a number field, $f\\in K(z)$ a rational function of degree $d\\ge 2$ (the degree hypothesis is implicit in the source), and $x\\in\\mathbb{P}^1(K)$. For $n\\ge 1$ let $f^{-n}(x)\\subset\\mathbb{P}^1(\\overline K)$ be the set of $n$-th preimages of $x$, $K_n=K(f^{-n}(x))$, and $G_n(f,x)=\\mathrm{Gal}(K_n/K)$, which acts on the finite set $f^{-n}(x)$. Define\n$$\\rho(f,x)=\\lim_{n\\to\\infty}\\frac{\\#\\{\\sigma\\in G_n(f,x):\\ \\sigma \\text{ fixes at least one point of } f^{-n}(x)\\}}{\\#G_n(f,x)}$$\n(the sequence is non-increasing, so the limit exists). Conjecture (as stated in the source): if $x$ is not periodic under $f$, then $\\rho(f,x)=0$.\n\nRemarks on ambiguity: the source imposes no hypothesis such as \"$f$ is not post-critically finite\" or \"$x$ is not post-critical\", which appear in R. Jones's original formulations of the zero-density question. Without such hypotheses the statement seems false: for $f(z)=z^2$ and $x=2$ over $\\mathbb{Q}$, $G_n$ is an open subgroup, of bounded index, of the affine group $\\{k\\mapsto ak+b\\}$ over $\\mathbb{Z}/2^n$, which acts on the roots $\\zeta_{2^n}^k 2^{1/2^n}$. An element has a fixed point iff $2^{v_2(a-1)}\\mid b$, and that fraction tends to a positive constant ($1/3$ in the full affine group). The source also says the sequence is \"non-decreasing\", which contradicts the inequality $\\rho\\le M<1$; in fact the sequence is non-increasing.",
+   "source_tex": "(zero density) If $x$ is not periodic under $f$, then we have the density\n    \\begin{equation*}\n        \\rho(f,x):=\\lim_{n\\rightarrow \\infty} \\frac{\\#\\{ \\sigma\\in G_n(f,x) : \\sigma \\ \\text{fixes at least one point in}\\ f^{-n}(x) \\}}{\\# G_n(f,x)}\n    \\end{equation*}\n    equals to $0$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Arithmetic Geometry"
+}

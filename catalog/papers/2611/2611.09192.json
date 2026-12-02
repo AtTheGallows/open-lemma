@@ -1,0 +1,51 @@
+{
+ "arxiv": "2611.09192",
+ "version": "v1",
+ "title": "Elliptic units, derived Heegner classes and the p-adic Birch and Swinnerton-Dyer quotient of CM elliptic curves of rank two",
+ "authors": [
+  "Miquel Calonge Fabregat"
+ ],
+ "date": "2026-11-06",
+ "category": "math.NT",
+ "area": "Number Theory",
+ "abstract": "Let $E\\colon y^2=x^3-Dx$ have rank two and let $p\\equiv1\\pmod4$ be a prime of good reduction. We study the conjecture that the $p$-adic quotient $q_p$, the leading coefficient of the cyclotomic $p$-adic $L$-function divided by the Euler factor and the $p$-adic regulator, equals the complex quotient $q_\\infty=L''(E,1)/(2Ω_E\\mathrm{Reg}_\\infty)$, and that the latter is rational. In rank one the analogous statement is a theorem of Perrin-Riou and Rubin, because a Heegner point computes both sides; in rank two there is no such point. We show that $q_p$ is the constant of the quadratic term of the two-variable Katz measure; this is how the conjecture arises, and it computes $q_p$ modulo any power of $p$ from critical Hecke $L$-values. We then show that $q_p$ is the coordinate of two global classes: Rubin's rank-two elliptic-unit class, whose position in $E(\\mathbb{Q})\\otimes\\mathbb{Q}_p$ is $q_p$ times an explicit vector, and the derived Heegner class over an auxiliary imaginary quadratic field $F$, for which we prove an exact identity. As consequences, whenever such a field $F$ satisfying our hypotheses exists, $q_p$ is a square in $\\mathbb{Q}_p$ times the product of the Tamagawa numbers of $E$, so that the unit $q_p/A_E$ of the $p$-adic Birch and Swinnerton-Dyer formula is a square when Sha is finite; if moreover the derived Heegner class has non-zero formal logarithm, the conjecture of Agboola and Castella for $E/F$ holds up to a $p$-adic unit, and with a theorem of Burungale, Castella and Skinner the anticyclotomic main conjecture holds integrally; and our conjecture is equivalent to the analytic form of theirs, with the products of anticyclotomic heights read sesquilinearly, which differs by a sign from its literal formulation. The conjecture is verified modulo $p^3$ for 5520 pairs $(E,p)$ with conductors up to $3.9\\cdot10^{12}$, including curves with analytic Sha of order 4 and 9.",
+ "problems": [
+  {
+   "id": "2611.09192-01",
+   "label": "conj:AC",
+   "attribution": "Agboola–Castella, analytic form",
+   "statement": "Setting. Let $E=E_D\\colon y^2=x^3-Dx$ be an elliptic curve over $\\mathbf{Q}$ (CM by $\\mathbf{Z}[i]$) with $\\operatorname{rank}E(\\mathbf{Q})=2$. Let $f$ be the associated weight-2 newform, and $p\\equiv 1\\pmod 4$ a prime of good (ordinary) reduction with $a_p=a_p(E)$. Let $F$ be an auxiliary imaginary quadratic field satisfying the hypotheses of the paper's §\"Heegner\" (Heegner-type hypotheses relative to the conductor of $E$, $p$ split in $F$, $u_F=\\#\\mathcal{O}_F^\\times/2=1$, and such that the quadratic twist $E^\\chi$ by the character $\\chi$ of $F$ has rank one, so that $E(F)$ has complex-conjugation eigenspace ranks $(r^+,r^-)=(2,1)$). Let $\\Lambda^a=\\mathbf{Z}_p[[\\Gamma^a]]$ be the Iwasawa algebra of the anticyclotomic $\\mathbf{Z}_p$-extension of $F$, $I$ its augmentation ideal, $\\iota$ the involution induced by $\\gamma\\mapsto\\gamma^{-1}$ (so $\\iota=-1$ on $I/I^2$). Let $L_p^{\\mathrm{BDP}}(f)\\in\\Lambda^a$ (after extending scalars as needed) be the Bertolini–Darmon–Prasanna anticyclotomic $p$-adic $L$-function, normalised as in Agboola–Castella [AC21, (1.1)], so that $L_p^{\\mathrm{BDP}}(f)(\\mathbf 1)=c_E^{-2}\\bigl(\\tfrac{1-a_p+p}{p}\\bigr)^2\\log_E(z_F)^2$ with $z_F$ the Heegner point (torsion here, so $L_p^{\\mathrm{BDP}}(f)\\in I$).\n\nRegulator. Let $P_1,P_2,P_3\\in E(F)$ be linearly independent, $t=[E(F):\\mathbf{Z}P_1+\\mathbf{Z}P_2+\\mathbf{Z}P_3]$ (index in $E(F)$ including torsion). Let $h^F_a$ be the anticyclotomic $p$-adic height pairing with values in $I/I^2$ (via $\\sigma_a-1\\mapsto \\ell_a(\\sigma_a)$). With $R_{ik}$ the $(i,k)$-minor of the $3\\times3$ matrix $(h^F_a(P_i,P_k))$, where products of two elements $x,y\\in I/I^2$ are taken sesquilinearly as $x\\,y^\\iota\\in I^2/I^3$ (so $=-xy$), set\n$\\operatorname{Reg}^\\iota=t^{-2}\\sum_{i,k}(-1)^{i+k}P_i\\otimes P_k\\,R_{ik}\\in (E(F)\\otimes E(F))\\otimes I^2/I^3$.\nLet $\\log_E$ be the formal logarithm of $E$ at $p$, $c_\\ell(E)$ the Tamagawa numbers of $E/\\mathbf{Q}$, and $\\Sha_{\\mathrm{an}}(E/F)$ the analytic order of Sha of $E/F$ predicted by the complex BSD formula (defined in the paper's Theorem bsdF, involving $L''(E,1)L'(E^\\chi,1)$, periods, regulators, Tamagawa factors and $\\#E(F)_{\\mathrm{tors}}^{-2}$).\n\nConjecture. $\\Sha_{\\mathrm{an}}(E/F)\\in\\mathbf{Q}$, $L_p^{\\mathrm{BDP}}(f)\\in I^2$, and its image $\\bar L_p^{\\mathrm{BDP}}\\in I^2/I^3$ satisfies\n$$\\bar L_p^{\\mathrm{BDP}}=\\Bigl(\\frac{1-a_p+p}{p}\\Bigr)^2(\\log_E\\otimes\\log_E)(\\operatorname{Reg}^\\iota)\\,\\Sha_{\\mathrm{an}}(E/F)\\prod_\\ell c_\\ell(E)^2.$$\n\nNotes/ambiguities: this is the square of [AC21, Conj. 4.3] with $\\#\\Sha$ replaced by its analytic value; the paper claims the literal form [AC21, Conj. 4.2] (with the ring product, $\\operatorname{Reg}=-\\operatorname{Reg}^\\iota$) differs by a sign. The precise hypotheses on $F$ and the exact normalisations of heights, $\\Sha_{\\mathrm{an}}$ and $L_p^{\\mathrm{BDP}}$ are taken from the paper and are not fully reproduced in the excerpt.",
+   "source_tex": "\\label{conj:AC}\n$\\Shan(E/F)\\in\\Q$, $L^\\BDP_p(f)\\in I^2$, and its image $\\bar L^\\BDP_p$ in $I^2/I^3$ satisfies\n\\[\\bar L^\\BDP_p=\\Bigl(\\frac{1-a_p+p}{p}\\Bigr)^2\\,(\\log_E\\otimes\\log_E)(\\Reg^\\iota)\\,\\Shan(E/F)\\,{\\textstyle\\prod_\\ell} c_\\ell(E)^2 .\\]",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2611.09192-02",
+   "label": null,
+   "attribution": null,
+   "statement": "Let $D$ be a fourth-power-free integer such that $E=E_D\\colon y^2=x^3-Dx$ has Mordell–Weil rank $2$ over $\\mathbf{Q}$ ($E$ has CM by $\\mathbf{Z}[i]$). Let $p\\equiv 1\\pmod 4$ be a prime of good reduction (so $E$ is ordinary at $p$), and let $\\alpha\\in\\mathbf{Z}_p^\\times$ be the unit root of $X^2-a_pX+p$. Define\n$$q_\\infty=\\frac{L''(E,1)}{2\\,\\Omega_E\\,\\mathrm{Reg}_\\infty}\\in\\mathbf{R},$$\nwhere $\\Omega_E$ is the real Néron period and $\\mathrm{Reg}_\\infty$ the Néron–Tate regulator of $E(\\mathbf{Q})$, and\n$$q_p=\\frac{c_2(p)}{(1-\\alpha^{-1})^2\\,\\mathrm{Reg}_\\gamma}\\in\\mathbf{Q}_p,$$\nwhere $c_2(p)$ is the coefficient of $T^2$ of the cyclotomic Mazur–Tate–Teitelbaum $p$-adic $L$-function of $E$ (in the variable $T=\\gamma-1$ for a fixed topological generator $\\gamma$ of $1+p\\mathbf{Z}_p$) and $\\mathrm{Reg}_\\gamma$ is the cyclotomic $p$-adic (Schneider/Mazur–Tate) regulator of $E(\\mathbf{Q})$, both normalised compatibly as in §(Katz) of the paper (normalisations of $\\log_p$, of $\\gamma$ and of the height are fixed there and not fully reproduced in the excerpt).\n\nConjecture: $q_\\infty\\in\\mathbf{Q}$, and $q_p=q_\\infty$ in $\\mathbf{Q}_p$.\n\n(Both are predicted by BSD and the $p$-adic BSD conjecture of Mazur–Tate–Teitelbaum to equal $\\#\\text{Ш}(E/\\mathbf{Q})\\prod_v c_v/\\#E(\\mathbf{Q})_{\\rm tors}^2$; the statement avoids Ш.)",
+   "source_tex": "$q_\\infty$ is a rational number, and $q_p=q_\\infty$ in $\\Qp$.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2611.09192-03",
+   "label": "conj:main",
+   "attribution": null,
+   "statement": "Let $D\\in\\mathbf{Z}\\setminus\\{0\\}$ and let $E=E_D\\colon y^2=x^3-Dx$. This curve has complex multiplication by $K=\\mathbf{Q}(i)$. Assume $E(\\mathbf{Q})$ has rank $2$, with generators of the free part $P_1,P_2$. Let $p\\equiv 1\\pmod 4$ be a prime of good reduction for $E$. Then $p$ splits in $K$, so $E$ has ordinary reduction at $p$; write $p=\\mathfrak p\\bar{\\mathfrak p}$ and let $\\alpha$ be the unit root of Frobenius at $p$.\n\nDefinitions:\n- $\\mathrm{Reg}_\\infty=\\det(\\langle P_i,P_j\\rangle_\\infty)$ is the Néron–Tate regulator.\n- $\\Omega_E$ is the real period.\n- $q_\\infty = \\dfrac{L''(E,1)}{2\\,\\Omega_E\\,\\mathrm{Reg}_\\infty}\\in\\mathbf{R}$.\n- $H=(\\langle P_i,P_j\\rangle_p)$ is the $2\\times2$ matrix of cyclotomic $p$-adic heights (Mazur–Tate–Teitelbaum / Perrin-Riou normalisation) of $P_1,P_2$, and $\\mathrm{Reg}_p=\\det H$.\n- $q_p\\in\\mathbf{Q}_p$ is the $p$-adic BSD quotient: the leading coefficient (at order $2$) of the cyclotomic $p$-adic $L$-function $L_p(E,s)$ of Mazur–Tate–Teitelbaum, normalised by the Néron period, divided by the Euler factor $(1-\\alpha^{-1})^2$ and by $\\mathrm{Reg}_p$. In the paper this equals the constant of the quadratic term of the two-variable Katz measure.\n\nConjecture: if $\\det H\\neq 0$, then $q_\\infty\\in\\mathbf{Q}$ and $q_p=q_\\infty$ in $\\mathbf{Q}_p$.\n\nCaveat: the exact normalisations of the $p$-adic height, of $L_p$ (the factor $\\log_p(\\kappa(\\gamma))$ for the variable $s$, any factor $2$ from the order of vanishing) and of the Euler factor are fixed in the paper outside the given excerpt. The statement is only unambiguous with those conventions, which make it equivalent to the MTT formula $q_p=A_E$ with $\\#\\text{Ш}$ replaced by $\\text{Ш}_{\\mathrm{an}}$.",
+   "source_tex": "\\label{conj:main}\nLet $E=E_D$ have rank two and $p\\equiv1\\pmod4$ be a prime of good reduction with $\\det H\\ne0$. Then $q_\\infty\\in\\Q$ and $q_p=q_\\infty$ in $\\Qp$.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Arithmetic Geometry"
+}

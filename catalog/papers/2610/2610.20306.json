@@ -1,0 +1,39 @@
+{
+ "arxiv": "2610.20306",
+ "version": "v1",
+ "title": "The zero divisor and augmentation conjectures for medial quandle rings",
+ "authors": [
+  "Luc Ta"
+ ],
+ "date": "2026-10-14",
+ "category": "math.RA",
+ "area": "Algebra",
+ "abstract": "For quandle rings, Bardakov--Passi--Singh and Elhamdadi--Nunez--Singh respectively formulated an analogue of Kaplansky's zero divisor conjecture and a weakened analogue of Kaplansky's idempotent conjecture involving the augmentation map. In this note, we verify these conjectures for medial quandles. The latter holds for a larger class of quandles; we characterize integral domains over which the statement holds for this class. We also characterize integral domains of characteristic 0 over which the statement holds for a given finite Alexander quandle.",
+ "problems": [
+  {
+   "id": "2610.20306-01",
+   "label": "conj:zd",
+   "attribution": null,
+   "statement": "A quandle is a set $Q$ with a binary operation $\\triangleleft$ such that (i) $x\\triangleleft x=x$; (ii) for each $y$, the right translation $S_y:x\\mapsto x\\triangleleft y$ is a bijection of $Q$; (iii) $(x\\triangleleft y)\\triangleleft z=(x\\triangleleft z)\\triangleleft(y\\triangleleft z)$. For a commutative ring $k$, the quandle ring $k[Q]$ is the free $k$-module with basis $Q$ and the (generally nonassociative, nonunital) bilinear product extending $\\triangleleft$. A nonzero $u\\in k[Q]$ is a zero divisor if $uv=0$ or $vu=0$ for some nonzero $v$.\n$Q$ is semi-latin if every left translation $L_x:y\\mapsto x\\triangleleft y$ is injective.\n$Q$ is inert: defined in the source paper (Definition \"defn:props\"), whose text is NOT given here. From the surrounding remarks (finite $Q$ with $|Q|\\ge2$ is inert by taking $X=Q$; non-semi-latin quandles are inert; inert quandle rings have zero divisors by BPS Prop. 3.1) the most plausible reading is: $Q$ is inert iff there exist a finite nonempty subset $X\\subseteq Q$ and distinct $a,b\\in Q$ with $X\\triangleleft a=X=X\\triangleleft b$ (then $(\\sum_{x\\in X}x)(a-b)=0$). This reading is an inference, not verified.\nConjecture (BPS, Conj. 3.15): Let $k$ be an integral domain and $Q$ a quandle. If $Q$ is semi-latin and not inert, then $k[Q]$ has no zero divisors.\n(Since finite quandles with $|Q|\\ge2$ are inert, the conjecture concerns only infinite quandles. The paper proves it for medial quandles, $(x\\triangleleft y)\\triangleleft(z\\triangleleft w)=(x\\triangleleft z)\\triangleleft(y\\triangleleft w)$; the general case remains open.)",
+   "source_tex": "\\label{conj:zd}\n    Let $k$ be an integral domain, and let $Q$ be a quandle. If $Q$ is semi-latin and not inert, then the quandle ring $k[Q]$ contains no zero divisors.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2610.20306-02",
+   "label": "conj:aug",
+   "attribution": null,
+   "statement": "A \\emph{quandle} is a set $Q$ with a binary operation $\\triangleright$ such that (Q1) $x\\triangleright x=x$ for all $x$; (Q2) for each $y$, the map $x\\mapsto x\\triangleright y$ is a bijection of $Q$; (Q3) $(x\\triangleright y)\\triangleright z=(x\\triangleright z)\\triangleright(y\\triangleright z)$ for all $x,y,z$. (Using the mirror convention instead gives an equivalent statement.) The \\emph{integral quandle ring} $\\mathbb Z[Q]$ is the free abelian group with basis $Q$, with multiplication defined by bilinear extension of $p\\cdot q:=p\\triangleright q$; it is in general nonassociative and nonunital. The \\emph{augmentation map} $\\varepsilon:\\mathbb Z[Q]\\to\\mathbb Z$, $\\varepsilon(\\sum_q a_q q)=\\sum_q a_q$, is a ring homomorphism, so $\\varepsilon(u)\\in\\{0,1\\}$ for every idempotent $u$.\n\\\\\n\\textbf{Conjecture} (Elhamdadi--Nunez--Singh, Conj. 6.2). For every quandle $Q$ (finite or infinite), every nonzero $u\\in\\mathbb Z[Q]$ with $u\\cdot u=u$ satisfies $\\varepsilon(u)=1$. Equivalently: there is no nonzero $u\\in\\mathbb Z[Q]$ with $u^2=u$ and $\\sum_q a_q=0$.\n\\\\\nKnown: the paper under discussion proves this for medial quandles ($(x\\triangleright y)\\triangleright(z\\triangleright w)=(x\\triangleright z)\\triangleright(y\\triangleright w)$) and for a larger class of quandles. It also characterizes, for that class and for finite Alexander quandles in characteristic 0, the integral domains $k$ over which the analogous statement for $k[Q]$ holds. So over some domains the analogue fails. The general case over $\\mathbb Z$ remains open.",
+   "source_tex": "\\label{conj:aug}\n    Let $Q$ be a quandle. Then every nonzero idempotent element $u\\in\\Z[Q]$ has augmentation $\\eps(u)=1$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Rings & Algebras"
+}

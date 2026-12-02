@@ -1,0 +1,41 @@
+{
+ "arxiv": "2610.04110",
+ "version": "v1",
+ "title": "Restrictions of the dot action representation",
+ "authors": [
+  "Hsin-Chieh Liao",
+  "Martha Precup",
+  "John Shareshian"
+ ],
+ "date": "2026-10-02",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "Regular semisimple Hessenberg varieties are subvarieties of flag varieties defined for any reductive group. Their cohomology carries a representation of the associated Weyl group, known as the dot action representation. In type $A$, these representations can be computed using the chromatic quasisymmetric functions of naturally labeled unit interval graphs. We prove that restricting the dot action representation of any Weyl group to a type $A$ parabolic subgroup yields a representation isomorphic to a direct sum of type $A$ dot action representations. This work is motivated by the conjecture that an analogous property holds for all parabolic subgroups. In particular, for classical Weyl groups of types $B/C$ and $D$, we use chromatic symmetric functions to provide a streamlined, combinatorial formula for the restriction to a specific maximal type $A$ parabolic subgroup. As an application, we prove a conjecture of Lesnevich regarding the representations associated with ideals of types $B$ and $C$ identified under the standard poset isomorphism. Specifically, we show that the corresponding dot action representations are isomorphic if and only if the ideals determine the same reflection sets in their respective root systems. Furthermore, we show that a Catalan number counts the total number of such ideals.",
+ "problems": [
+  {
+   "id": "2610.04110-01",
+   "label": "maincon",
+   "attribution": null,
+   "statement": "Let $G$ be a connected complex reductive group with Borel subgroup $B$, maximal torus $T\\subseteq B$, Lie algebras $\\mathfrak g\\supseteq\\mathfrak b\\supseteq\\mathfrak t$, root system $\\Phi$ with positive roots $\\Phi^+$ (roots of $\\mathfrak b$), simple roots $\\Delta$, Weyl group $W=N_G(T)/T$ with Coxeter length $\\ell$. A Hessenberg space is a $B$-stable subspace $H\\subseteq\\mathfrak g$ containing $\\mathfrak b$; write $H=\\mathfrak b\\oplus\\bigoplus_{\\alpha\\in\\Phi_H^-}\\mathfrak g_\\alpha$ with $\\Phi_H^-\\subseteq\\Phi^-$. For regular semisimple $s\\in\\mathfrak t$, the regular semisimple Hessenberg variety is $\\mathrm{Hess}(s,H)=\\{gB\\in G/B:\\mathrm{Ad}(g^{-1})s\\in H\\}$. Its cohomology $H^{*}(\\mathrm{Hess}(s,H);\\mathbb C)$ (concentrated in even degrees) carries Tymoczko's dot action of $W$ (defined via GKM / equivariant cohomology: $(w\\cdot p)(u)=w\\,p(w^{-1}u)$ on $H_T^*$, descended to ordinary cohomology).\nFor $J\\subseteq\\Delta$ let $W_J=\\langle s_\\alpha:\\alpha\\in J\\rangle$, $\\Phi_J=\\mathbb ZJ\\cap\\Phi$, $L_J$ the standard Levi subgroup with Lie algebra $\\mathfrak l_J=\\mathfrak t\\oplus\\bigoplus_{\\alpha\\in\\Phi_J}\\mathfrak g_\\alpha$, and ${}^JW=\\{v\\in W:\\ell(s_\\alpha v)=\\ell(v)+1\\ \\forall\\alpha\\in J\\}$ the minimal-length right coset representatives of $W_J$ in $W$. For $v\\in{}^JW$ with representative $\\dot v\\in N_G(T)$, $H_v:=\\mathrm{Ad}(\\dot v)H\\cap\\mathfrak l_J$ is a Hessenberg space in $\\mathfrak l_J$ w.r.t. $\\mathfrak b\\cap\\mathfrak l_J$ (Precup), and $s$ is regular semisimple in $\\mathfrak l_J$, so $\\mathrm{Hess}(s,H_v)\\subseteq L_J/(B\\cap L_J)$ has a dot action of $W_J$ (the Weyl group of $L_J$). Define $\\ell_H(w)=|\\{\\alpha\\in\\Phi_H^-: w(\\alpha)\\in\\Phi^+\\}|$. Convention: $H^{2m}=0$ for $m<0$.\nConjecture: for every such $G$, every regular semisimple $s\\in\\mathfrak t$, every Hessenberg space $H\\subseteq\\mathfrak g$, every $J\\subseteq\\Delta$, and every $j\\ge0$,\n$$H^{2j}(\\mathrm{Hess}(s,H))\\big\\downarrow^W_{W_J}\\;\\cong\\;\\bigoplus_{v\\in{}^JW}H^{2(j-\\ell_H(v))}(\\mathrm{Hess}(s,H_v))$$\nas $W_J$-representations (with respect to the dot actions); equivalently, as graded $W_J$-representations, $\\sum_{j\\ge0} H^{2j}(\\mathrm{Hess}(s,H))\\downarrow^W_{W_J} t^j\\cong\\sum_{v\\in{}^JW}t^{\\ell_H(v)}\\sum_{k\\ge0} H^{2k}(\\mathrm{Hess}(s,H_v))t^k$.\nStatus note (not part of the conjecture): the paper proves this when every irreducible component of $\\Phi_J$ is of type $A$. Cases with a non-type-$A$ component are not covered by that theorem, although some are trivially true (e.g. $J=\\Delta$, $H=\\mathfrak b$, $H=\\mathfrak g$).",
+   "source_tex": "\\label{maincon}\nIf $s \\in \\ft$ is regular semisimple, $H \\subseteq \\fg$ is a Hessenberg space, and $J \\subseteq \\Delta$, then for each $j \\geq 0$, we have an isomorphism of $W_J$-representations (with respect to the various dot actions),\n$$\nH^{2j}(\\Hess(s,H))\\downarrow^W_{W_J} \\cong \\bigoplus_{v \\in {^J}W}H^{2(j-\\ell_H(v))}(\\Hess(s,H_v)).\n$$\nEquivalently,\n$$\n\\sum_{j \\geq 0}H^{2j}(\\Hess(s,H))\\downarrow^W_{W_J}t^j \\cong \\sum_{v \\in {^J}W}t^{\\ell_H(v)}\\sum_{k \\geq 0}H^{2k}(\\Hess(s,H_v))t^k\n$$\nas graded $W_J$-representations.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2610.04110-02",
+   "label": "hposq",
+   "attribution": null,
+   "statement": "Let $G$ be a complex reductive group with Borel $B$, maximal torus $T$ with Lie algebra $\\mathfrak t$, root system $\\Phi$ with simple roots $\\Delta$ and Weyl group $W$. A Hessenberg space is a $B$-stable subspace $H\\subseteq\\mathfrak g$ containing $\\mathfrak b$. For regular semisimple $s\\in\\mathfrak t$, the regular semisimple Hessenberg variety is $\\mathrm{Hess}(s,H)=\\{gB\\in G/B : \\mathrm{Ad}(g^{-1})s\\in H\\}$. Its cohomology $H^{*}(\\mathrm{Hess}(s,H);\\mathbb C)$ (concentrated in even degrees) carries Tymoczko's dot action of $W$, graded by degree. For $J\\subseteq\\Delta$ let $W_J$ be the standard parabolic subgroup.\n\nConjecture: if $W_J$ is isomorphic to a symmetric group (i.e. as stated; in particular whenever $\\Phi_J$ is of type $A$), then for every $j\\ge0$ the restriction $H^{2j}(\\mathrm{Hess}(s,H))\\downarrow^W_{W_J}$ is isomorphic to a direct sum of permutation representations $\\mathbf 1_{W_K}\\uparrow_{W_K}^{W_J}$ with $W_K$ parabolic subgroups of $W_J$ (i.e. its Frobenius characteristic is $h$-positive, degree by degree).\n\nRemarks: (i) For the ungraded total cohomology this follows from the paper's Theorem (restriction to type-A parabolics is a shifted sum of type-A dot actions) plus Hikita's proof of Stanley–Stembridge. (ii) Taking $G=GL_n$ and $J=\\Delta$, the statement is exactly the Shareshian–Wachs refined conjecture that the chromatic quasisymmetric function $X_G(x,t)$ of every natural unit interval graph is $e$-positive coefficientwise in $t$ (via $\\omega$ and the Brosnan–Chow/Guay-Paquet theorem). Conversely, by the paper's Theorem it follows from that conjecture. So it is equivalent to the graded Stanley–Stembridge (Shareshian–Wachs) conjecture. Ambiguity: \"isomorphic to a symmetric group\" presumably means $\\Phi_J$ has all components... actually a product of symmetric groups would also be covered by the paper's theorem; the statement as written requires $W_J\\cong S_m$ abstractly (e.g. irreducible type A, or e.g. type $B_2$? no; $W(A_1)\\cong S_2$; note $W(G_2)$ etc. are not symmetric groups, but $W(A_1\\times A_1)$ is not $S_m$ either).",
+   "source_tex": "\\label{hposq}\nLet $\\Hess(s,H)$ be any regular semisimple Hessenberg variety in flag variety $G/B$ and let $W$ be the Weyl group of $G$.  If $W_J \\leq W$ is a parabolic subgroup that is isomorphic to a symmetric group, then for each $j \\geq 0$ the restriction of the dot action of $W$ on $H^{2j}(\\Hess(s,H))$ to $W_J$ is the direct sum of representations arising from permutation actions on coset spaces of parabolic subgroups of $W_J$.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Coxeter & Lie Combinatorics"
+}

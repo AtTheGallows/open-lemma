@@ -1,0 +1,42 @@
+{
+ "arxiv": "2606.24529",
+ "version": "v1",
+ "title": "An Erdős Matching Conjecture for Vector Spaces",
+ "authors": [
+  "Baoyan Feng",
+  "Chong Shangguan",
+  "Yulin Yang",
+  "Chenyang Zhang"
+ ],
+ "date": "2026-06-23",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "We study a vector-space analogue of the Erdős Matching Conjecture. Let $m_q(n,k,s)$ denote the maximum cardinality of a family of $k$-dimensional subspaces of an $n$-dimensional vector space over $\\mathbb F_q$ with no $s+1$ members whose sum is direct. Two natural constructions provide lower bounds. The first consists of all $k$-subspaces contained in a fixed $((s+1)k-1)$-dimensional subspace; the second consists of all $k$-subspaces that intersect a fixed $s$-dimensional subspace nontrivially. These constructions motivate the following vector-space analogue of the Erdős Matching Conjecture: for all $n\\ge (s+1)k$, $$m_q(n,k,s)=\\max\\left\\{\\genfrac{[}{]}{0pt}{}{(s+1)k-1}{k}_q,~\\genfrac{[}{]}{0pt}{}{n}{k}_q-q^{ks}\\genfrac{[}{]}{0pt}{}{n-s}{k}_q\\right\\}.$$ We prove this conjecture when $k=2$, when $n=(s+1)k$, and when $n$ is sufficiently large. In particular, the case $k=2$ may be viewed as a vector-space analogue of the Erdős--Gallai theorem. In the large-$n$ range, we also prove a Hilton--Milner-type stability theorem, determining the largest nontrivial families with this property. Finally, we connect this problem with $t$-cover-free families in vector spaces and determine their extremal number up to a lower-order term, extending a recent result of Shan and Zhou for the special case $t=2$. The proofs combine Lovász's minimax theorem for matroid matchings, a high-dimensional Hoffman bound for uniform hypergraphs, and packing-design arguments in vector spaces.",
+ "problems": [
+  {
+   "id": "2606.24529-01",
+   "label": "conj:emc",
+   "attribution": "Erdős Matching Conjecture",
+   "statement": "Let $n,k,s$ be positive integers. For a family $\\mathcal F\\subseteq\\binom{[n]}{k}$ of $k$-element subsets of $[n]=\\{1,\\dots,n\\}$, the matching number $\\nu(\\mathcal F)$ is the largest number of pairwise disjoint members of $\\mathcal F$. Let $m(n,k,s)=\\max\\{|\\mathcal F|:\\mathcal F\\subseteq\\binom{[n]}{k},\\ \\nu(\\mathcal F)\\le s\\}$, i.e. the largest $k$-uniform family on $[n]$ with no $s+1$ pairwise disjoint edges. Conjecture (Erdős, 1965): for all $n\\ge (s+1)k$,\n$$m(n,k,s)=\\max\\left\\{\\binom{(s+1)k-1}{k},\\ \\binom{n}{k}-\\binom{n-s}{k}\\right\\}.$$\nThe two values are attained by $\\mathcal A=\\binom{[(s+1)k-1]}{k}$ and by $\\mathcal B=\\{F:F\\cap[s]\\ne\\varnothing\\}$. (Note: this is the classical set version quoted in the introduction. The paper's own subject is the $\\mathbb F_q$-vector-space analogue, with $m_q(n,k,s)=\\max\\{\\binom{(s+1)k-1}{k}_q,\\ \\binom{n}{k}_q-q^{ks}\\binom{n-s}{k}_q\\}$, which the paper proves for $k=2$, for $n=(s+1)k$, and for large $n$.)",
+   "source_tex": "\\label{conj:emc}\nFor all $n\\ge (s+1)k$,\n\\begin{equation*}\nm(n,k,s)=\\max\\left\\{\\binom{(s+1)k-1}{k},~\\binom{n}{k}-\\binom{n-s}{k}\\right\\}.\n\\end{equation*}",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2606.24529-02",
+   "label": "conj:vsemc",
+   "attribution": "vector-space EMC",
+   "statement": "Let $q$ be a prime power, $n,k,s$ positive integers, and $V=\\mathbb F_q^n$. Let $\\left[{V \\atop k}\\right]$ denote the set of all $k$-dimensional subspaces of $V$, and $\\left[{n \\atop k}\\right]_q$ its cardinality (the Gaussian binomial coefficient). For $\\mathcal F\\subseteq\\left[{V \\atop k}\\right]$, let $\\nu_q(\\mathcal F)$ be the largest $t$ such that there exist distinct $F_1,\\dots,F_t\\in\\mathcal F$ whose sum is direct, i.e. $\\dim(F_1+\\cdots+F_t)=tk$. Let $m_q(n,k,s)=\\max\\{|\\mathcal F|:\\mathcal F\\subseteq\\left[{V \\atop k}\\right],\\ \\nu_q(\\mathcal F)\\le s\\}$.\n\nConjecture: for all $n\\ge (s+1)k$,\n$$m_q(n,k,s)=\\max\\left\\{\\left[{(s+1)k-1 \\atop k}\\right]_q,\\ \\left[{n \\atop k}\\right]_q-q^{sk}\\left[{n-s \\atop k}\\right]_q\\right\\}.$$\nThe first value is attained by all $k$-subspaces of a fixed $((s+1)k-1)$-dimensional subspace. The second is attained by all $k$-subspaces meeting a fixed $s$-dimensional subspace nontrivially.\n\nStatus in the source paper: proved for $s=1$ (vector-space EKR), $k=1$, $k=2$ (all $n\\ge 2s+2$), $n=(s+1)k$, and $n$ sufficiently large. The open range is $k\\ge3$, $s\\ge2$, $(s+1)k<n<n_0(k,s,q)$.",
+   "source_tex": "\\label{conj:vsemc}\nFor all $n\\ge (s+1)k$,\n\\begin{equation*}\n    m_q(n,k,s)=\\max\\left\\{\\qbinom{(s+1)k-1}{k}_q,~\\qbinom{n}{k}_q-q^{sk}\\qbinom{n-s}{k}_q\\right\\}.\n\\end{equation*}",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Hypergraphs & Set Systems"
+}

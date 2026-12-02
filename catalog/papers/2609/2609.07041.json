@@ -1,0 +1,52 @@
+{
+ "arxiv": "2609.07041",
+ "version": "v2",
+ "title": "Gaussian Convolution, Internal Energies, and the Kneser--Poulsen Conjecture",
+ "authors": [
+  "Gautam Aishwarya",
+  "Dongbin Li"
+ ],
+ "date": "2026-09-07",
+ "category": "math.PR",
+ "area": "Probability & Statistics",
+ "abstract": "We study to what extent the majorisation order between a probability measure and its $1$-Lipschitz image is preserved when both measures undergo Gaussian convolution. We show that the majorisation order is fully preserved in dimensions $n\\leq 2$, and obtain dimension-dependent partial preservation in higher dimensions. The perspective taken is that majorisation between densities amounts to comparison through internal energies satisfying a certain pressure condition. Accordingly we introduce a notion of iterated nonnegativity of pressure, closely related to iterated pressures arising in optimal transport, placing the majorisation order within a graded hierarchy of internal energy comparisons. Using the observation that the volume of Euclidean neighbourhoods can be detected from internal energy measurements along the heat flow, we show that our results imply several principal known cases of the Kneser--Poulsen conjecture.",
+ "problems": [
+  {
+   "id": "2609.07041-01",
+   "label": "con: mainheat",
+   "attribution": null,
+   "statement": "Let $n\\ge 1$. For $s>0$ let $\\gamma_s(x)=(2\\pi s)^{-n/2}e^{-|x|^2/(2s)}$ be the centred Gaussian density on $\\mathbb{R}^n$ with covariance $sI$, where $|\\cdot|$ is the Euclidean norm. For a probability density $\\rho$ on $\\mathbb{R}^n$ and a convex function $U:[0,\\infty)\\to\\mathbb{R}$ (the energy density), the internal energy is $\\mathcal U(\\rho)=\\int_{\\mathbb{R}^n}U(\\rho(x))\\,dx$. (Convexity of $U$ is equivalent to the pressure law $P(\\rho)=\\rho U'(\\rho)-U(\\rho)$ being nondecreasing.) For any probability measure $\\nu$ on $\\mathbb{R}^n$, the convolution $\\nu*\\gamma_s$ is a smooth, strictly positive probability density.\n\n**Conjecture.** For every probability measure $\\mu$ on $\\mathbb{R}^n$, every $1$-Lipschitz map $T:\\mathbb{R}^n\\to\\mathbb{R}^n$ (that is, $|T(x)-T(y)|\\le|x-y|$ for all $x,y$), every $s>0$, and every internal energy $\\mathcal U$ with convex energy density $U$,\n$$\\mathcal U(\\mu*\\gamma_s)\\le\\mathcal U(T_\\#\\mu*\\gamma_s).$$\nEquivalently (this is the paper's terminology), $\\mu*\\gamma_s$ is majorised by $T_\\#\\mu*\\gamma_s$.\n\nConvention note (not fixed by the source): the source does not say which convex $U$ are admissible, or how to read $\\mathcal U$ when the integral is infinite or undefined. One natural reading takes the inequality whenever both integrals are well defined in $[-\\infty,+\\infty]$. If $U(0)\\neq 0$, both sides equal the same infinite value, so the substantive case is $U(0)=0$.\n\nRemark (not part of the conjecture; needs justification before use): under $U(0)=0$ and suitable integrability, a standard majorisation argument should reduce the statement to the test functions $U(\\rho)=(\\rho-t)_+$, $t\\ge 0$, i.e. to $\\int(\\mu*\\gamma_s-t)_+\\le\\int(T_\\#\\mu*\\gamma_s-t)_+$ for all $t\\ge0$.",
+   "source_tex": "\\label{con: mainheat}\n    For every probability measure $\\mu$ on $\\R^n$, every $1$-Lipschitz map $T:\\R^n\\to\\R^n$, and every $s>0$, we have\n    \\begin{equation} \\label{eq: mainheat}\n    \\energy{\\mu* \\gamma_{s}} \\leq \\energy{T_{\\#}\\mu * \\gamma_{s}},\n    \\end{equation}\n    for every internal energy $\\mathcal{U}$ with a \\textbf{convex energy density} $\\edensity$, that is, with a \\textbf{nondecreasing pressure} law.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2609.07041-02",
+   "label": "con: KPsameradii",
+   "attribution": "Kneser–Poulsen conjecture",
+   "statement": "Let $n\\ge 1$, $k\\ge 1$, and let $x_1,\\dots,x_k$ and $y_1,\\dots,y_k$ be points in $\\mathbb{R}^n$ such that $\\|y_i-y_j\\|_2\\le\\|x_i-x_j\\|_2$ for all $i,j\\in\\{1,\\dots,k\\}$. Then for every $r>0$,\n$$\\Big|\\bigcup_{i=1}^k B(y_i,r)\\Big|\\le\\Big|\\bigcup_{i=1}^k B(x_i,r)\\Big|,$$\nwhere $|\\cdot|$ is $n$-dimensional Lebesgue measure and $B(x,r)$ is the closed Euclidean ball of radius $r$ centred at $x$. Equivalent form: for every compact $K\\subseteq\\mathbb{R}^n$, every 1-Lipschitz map $T:K\\to\\mathbb{R}^n$ and every $r>0$, $|T[K]+rB|\\le|K+rB|$. The case $n\\le 2$ is known (Bezdek–Connelly 2002); the case $n\\ge 3$ is open.",
+   "source_tex": "\\label{con: KPsameradii}\nLet $\\{x_{1} , \\ldots , x_{k}\\}$ and $\\{y_{1}, \\cdots , y_{k}\\}$ be two sets of points in $\\mathbb{R}^n$ such that $\\Vert y_{i} - y_{j} \\Vert_{2} \\leq \\Vert x_{i} - x_{j} \\Vert_{2}$ for all $i, j \\in \\{1, \\ldots, k\\}$. If $r> 0$, then we have\n\\begin{equation} \\label{eq: KPsameradii}\n\\vol{\\bigcup_{i=1}^{k} \\ball (y_{i}, r)} \\leq \\vol{ \\bigcup_{i=1}^{k} \\ball (x_{i}, r)},\n\\end{equation}\nwhere $\\vol{\\cdot}$ is the Lebesgue measure on $(\\R^n, \\Vert \\cdot \\Vert_{2})$ and $\\mathcal{B}(x,r)$ is the closed ball of radius $r$ centred at $x$.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2609.07041-03",
+   "label": "con: KPtubeform",
+   "attribution": null,
+   "statement": "Let $n\\ge 1$, let $K\\subseteq\\mathbb{R}^n$ be a compact set, and let $T:K\\to\\mathbb{R}^n$ be a contraction, i.e. $\\|T(x)-T(y)\\|_2\\le\\|x-y\\|_2$ for all $x,y\\in K$. Note that $T$ is only defined on $K$; it need not extend to all of $\\mathbb{R}^n$. Let $\\mathcal{B}=\\{z:\\|z\\|_2\\le 1\\}$ be the closed Euclidean unit ball and let $|\\cdot|$ denote Lebesgue measure on $\\mathbb{R}^n$. Conjecture: for every $r>0$,\n$$|T[K]+r\\mathcal{B}|\\le|K+r\\mathcal{B}|.$$\nBy approximating $K$ from within by finite sets, this is equivalent to the classical Kneser–Poulsen conjecture: if $x_1,\\dots,x_k,y_1,\\dots,y_k\\in\\mathbb{R}^n$ satisfy $\\|y_i-y_j\\|\\le\\|x_i-x_j\\|$ for all $i,j$, then $\\left|\\bigcup_i\\mathcal{B}(y_i,r)\\right|\\le\\left|\\bigcup_i\\mathcal{B}(x_i,r)\\right|$ for every $r>0$. Known cases: $n\\le 2$ (Bezdek–Connelly 2002), continuous contractions (Csikós), and several other special cases. The general case for $n\\ge 3$ is open.",
+   "source_tex": "\\label{con: KPtubeform}\nFor every contraction (that is, a $1$-Lipschitz map)\n$T:(K,\\Vert\\cdot\\Vert_2)\\to(\\R^n,\\Vert\\cdot\\Vert_2)$ defined on a compact set\n$K\\subseteq\\R^n$, and every $r>0$, we have\n\\begin{equation} \\label{eq: KPtubeform}\n    \\vol{T[K]+r\\ball}\\leq \\vol{K+r\\ball},\n\\end{equation}\nwhere $\\ball=\\ball(0,1)$ denotes the Euclidean unit ball.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Probability"
+}

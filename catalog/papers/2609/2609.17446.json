@@ -1,0 +1,27 @@
+{
+ "arxiv": "2609.17446",
+ "version": "v2",
+ "title": "Relaxed coparking functions and Stanley's conjecture for matroid $h$-vectors",
+ "authors": [
+  "SuHo Oh"
+ ],
+ "date": "2026-09-15",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "Stanley's conjecture asserts that the $h$-vector of a matroid is a pure $O$-sequence. Corry, Dochtermann, McClain, Perkinson and Yi introduced cycle systems, which give a bijective proof for the matroids that admit one, through coparking functions, and proposed generalized cycle systems. Every matroid admitting a cycle system is regular, and the Wagner and Petersen graphs admit no generalized cycle system consisting of circuits. We propose a relaxation. Where the coparking recursion breaks down, at the strata whose unique union is independent, the coparking functions are replaced by a fibre: a pure multicomplex with the $h$-vector of the dead node, the minor of the matroid attached to the stratum. We prove, for any matroid with a fixed basis, that whenever the required fibres exist the relaxed coparking functions form a pure multicomplex whose degree sequence is the $h$-vector of the matroid, so Stanley's conjecture follows. The proof rests on a version of Dhar's burning algorithm for a matroid with a fixed basis, which gives the purity, and on a deletion-contraction identity that computes the gap between the $h$-vector and the coparking functions as a sum of local $h$-vectors, one per dead node. Coned, biconed and triconed graphs carry a fibre system with their canonical spanning trees, as do the Wagner and Petersen graphs. Beyond graphs, every basis of a matroid of corank two, of a matroid of rank at most four or of a uniform matroid carries a fibre system, so Stanley's conjecture follows for those classes. We also give a graph of radius two on twelve vertices which, with its breadth-first spanning tree, carries no fibre system.",
+ "problems": [
+  {
+   "id": "2609.17446-01",
+   "label": null,
+   "attribution": "Stanley",
+   "statement": "Let $M$ be a matroid of rank $d$ on a finite ground set $E$, and let $\\Delta(M)$ be its independence complex (the simplicial complex of independent sets). Let $f_{i-1}$ be the number of independent sets of size $i$, and define the $h$-vector $h(M)=(h_0,\\dots,h_d)$ by $\\sum_{i=0}^d h_i x^{d-i} = \\sum_{i=0}^d f_{i-1}(x-1)^{d-i}$ (equivalently, $T_M(x,1)=\\sum_i h_{d-i}x^{i}$, up to the standard convention for loops and coloops). A finite set $\\mathcal O$ of monomials in variables $y_1,\\dots,y_n$ (for some $n$) is an order ideal (multicomplex) if $m\\in\\mathcal O$ and $m'\\mid m$ imply $m'\\in\\mathcal O$. It is pure if all its maximal elements under divisibility have the same degree. Its degree sequence is $(F_0,F_1,\\dots)$ where $F_i$ is the number of monomials of degree $i$ in $\\mathcal O$. A sequence is a pure $O$-sequence if it is the degree sequence of some finite pure order ideal of monomials.\n\nConjecture (Stanley, 1977): For every matroid $M$, $h(M)$ is a pure $O$-sequence, i.e. there is a pure order ideal of monomials with exactly $h_i$ monomials of degree $i$ for each $0\\le i\\le d$ (the maximal monomials then have degree equal to the largest $i$ with $h_i\\neq 0$).\n\nStatus: open in general; known for cographic, lattice-path, cotransversal, positroid, paving, internally perfect matroids, rank $\\le 4$, corank $\\le 2$, all matroids on $\\le 9$ elements, among others. The paper only proves it for further classes (via fibre systems) and does not claim the general case.",
+   "source_tex": "The $h$-vector of a matroid is a \\emph{pure} $O$-sequence: the degree sequence of a finite order\nideal of monomials all of whose maximal elements have the same degree.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Matroids"
+}

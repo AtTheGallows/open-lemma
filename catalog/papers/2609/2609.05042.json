@@ -1,0 +1,27 @@
+{
+ "arxiv": "2609.05042",
+ "version": "v1",
+ "title": "$L_2$ Turán Problems for Small Tournaments and Stability",
+ "authors": [
+  "Daniel Iľkovič"
+ ],
+ "date": "2026-09-04",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "We investigate the $L_2$ Turán problems for various small directed graphs, specifically focusing on self-converse tournaments and stability versions. First, we determine the exact maximum $L_2$ norm squared of the out-degree sequence for digraphs avoiding the transitive tournament $TT_4$ and the strongly connected tournament $R_4$, answering open questions from recent paper. We prove that the complete directed 3-partite Turán graph $T_3(m)$ exactly maximizes the $L_2$ norm squared for $TT_4$-free digraphs. For $R_4$-free digraphs, the maximum is achieved by $T_3(m)$ except when $m \\equiv 1 \\pmod 3$, where peeling off a terminal sink vertex to form $T_3(m-1) \\to v$ strictly increases the objective. We complement these results with exact values and a conjecture for the regular tournament $Reg_5$. Furthermore, we prove a stability version for $\\vec{C}_3$-free digraphs: any sequence of digraphs asymptotically achieving the maximum $L_2$ density must have an edit distance of $O(δ^{1/2})m^2$ to the extremal ordered digon-chain $\\vec{F}_{m,2}$.",
+ "problems": [
+  {
+   "id": "2609.05042-01",
+   "label": null,
+   "attribution": null,
+   "statement": "**Conventions (inferred from the paper; see the remark on ambiguity).** A digraph $D=(V,E)$ is loopless and has no parallel arcs. Both arcs $u\\to v$ and $v\\to u$ may be present; such a pair is a digon. $d^+_D(v)$ is the out-degree of $v$. For a fixed tournament $H$, $D$ is $H$-free if it contains no subgraph (not necessarily induced) isomorphic to $H$, meaning there is no injective map $\\phi:V(H)\\to V(D)$ with $\\phi(x)\\to\\phi(y)\\in E(D)$ for every arc $x\\to y$ of $H$. Define\n$$\\mathrm{ex}^+_{L_2}(m,H)=\\max\\Big\\{\\sum_{v\\in V(D)} d^+_D(v)^2 : |V(D)|=m,\\ D \\text{ is } H\\text{-free}\\Big\\}.$$\n$Reg_5$ is the regular tournament on 5 vertices, which is unique up to isomorphism: vertex set $\\mathbb Z_5$ with arcs $i\\to i+1$ and $i\\to i+2$. Every vertex has out-degree 2. $T_4(m)$ is the complete symmetric 4-partite Turán digraph on $m$ vertices. Its vertex set is split into 4 parts whose sizes differ by at most 1. There are no arcs inside a part, and every pair of vertices in different parts is joined by a digon.\n\n**Conjecture.** For every $m\\ge 1$, $\\mathrm{ex}^+_{L_2}(m,Reg_5)=\\|d^+_{T_4(m)}\\|_2^2$. Writing $m=4q+r$ with $0\\le r<4$, this equals:\n- $36q^3$ if $r=0$;\n- $36q^3+27q^2+3q$ if $r=1$;\n- $36q^3+54q^2+22q+2$ if $r=2$;\n- $36q^3+81q^2+57q+12$ if $r=3$.\n\nThese four formulas were checked to agree with $\\|d^+_{T_4(m)}\\|_2^2$. $T_4(m)$ is $Reg_5$-free because it has no 5 pairwise adjacent vertices.\n\n**Remark on ambiguity.** The excerpt does not define $T_4(m)$, and it does not say whether digons are allowed. The reading above is the only one consistent with the stated formulas and with $\\mathrm{ex}^+_{L_2}(3q,R_4)=12q^3$ for $T_3$. The statement only claims that the value is attained by $T_4(m)$. It does not claim uniqueness.",
+   "source_tex": "For all $m \\ge 1$, the maximum $L_2$ norm squared of the out-degree sequence for a $Reg_5$-free digraph is exactly achieved by the Tur\\'an graph $T_4(m)$. That is, $\\text{ex}^+_{L_2}(m, Reg_5) = \\|d^+_{T_4(m)}\\|_2^2$.\nSpecifically, writing $m = 4q + r$ with $0 \\le r < 4$, the exact algebraic formula is:\n\\begin{itemize}\n    \\item If $r = 0$: $\\text{ex}^+_{L_2}(m, Reg_5) = 36q^3$.\n    \\item If $r = 1$: $\\text{ex}^+_{L_2}(m, Reg_5) = 36q^3 + 27q^2 + 3q$.\n    \\item If $r = 2$: $\\text{ex}^+_{L_2}(m, Reg_5) = 36q^3 + 54q^2 + 22q + 2$.\n    \\item If $r = 3$: $\\text{ex}^+_{L_2}(m, Reg_5) = 36q^3 + 81q^2 + 57q + 12$.\n\\end{itemize}",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Directed Graphs"
+}

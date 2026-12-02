@@ -1,0 +1,28 @@
+{
+ "arxiv": "2608.19686",
+ "version": "v1",
+ "title": "Clique number and triangle densities in $C_4$-free graphs",
+ "authors": [
+  "Gunnar Fløystad",
+  "Andreas F. Holmsen"
+ ],
+ "date": "2026-08-20",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "For a $C_4$-free graph $G$ on $n$ vertices --- one with no induced cycle on four vertices --- we study the two-sided extremal problem for the triangle density $τ$: How large and how small can $τ$ be for given edge density $\\varepsilon$ and clique-number density $κ= ω(G)/n$? We give lower and upper bounds for $τ$ in terms of $κ$ and $\\varepsilon$. The two bounds sandwich $τ$, and their compatibility forces a lower bound for $κ$ in terms of $\\varepsilon$. When the clique complex of $G$ is $2$-Leray over a field $\\Bbbk$, the resulting bound on the clique-number density lies between the previous best $C_4$-free bound and the sharp chordal bound. It improves on the former {\\it for every} $\\varepsilon \\in (0,1)$. The lower bound is elementary. The upper bound is homological, obtained by passing to the Stanley--Reisner ring of the clique complex. When the complex is $2$-Leray, its Betti table has at most two linear strands. The two first entries in the first strand encode edge and triangle densities, and the strong structural form of a Boij--Söderberg decomposition constrains what these entries can be, yielding the upper bound. For $2$-Leray graphs with no holes in the range $[4,g]$ we give a conjecturally sharp bound. We further ask questions concerning the triangle bound for any $C_4$-free graph.",
+ "problems": [
+  {
+   "id": "2608.19686-01",
+   "label": null,
+   "attribution": null,
+   "statement": "Setting. Graphs are finite and simple. For a graph $G$ on $n$ vertices, let $\\omega(G)$ be its clique number, $\\kappa=\\omega(G)/n$ the clique density, and $\\varepsilon=|E(G)|/\\binom n2$ the edge density. A hole of length $\\ell$ is an induced cycle $C_\\ell$ with $\\ell\\ge4$. $G$ has no holes in the range $[4,g]$ if it has no induced $C_\\ell$ for $4\\le\\ell\\le g$. The clique complex $X(G)$ is $2$-Leray over a field $\\Bbbk$ if $\\tilde H_i(X(G[W]);\\Bbbk)=0$ for every $W\\subseteq V(G)$ and every $i\\ge2$.\n\nConjecture (Fløystad–Holmsen). Fix an integer $g\\ge3$ and a field $\\Bbbk$. Let $G$ range over graphs whose clique complex is $2$-Leray over $\\Bbbk$ and which have no holes in $[4,g]$. If $\\varepsilon\\in(2/g,1)$, then asymptotically as $n\\to\\infty$\n$$\\kappa\\;\\ge\\;1-\\sqrt{\\tfrac{(g-1)^2}{g^2-2g}}\\,\\sqrt{1-\\varepsilon}.$$\nThe intended meaning, which the paper does not formalize, is probably this. For every $\\varepsilon_0\\in(2/g,1)$ and every sequence $G_n$ in the class with $|V(G_n)|\\to\\infty$ and $\\varepsilon(G_n)\\to\\varepsilon_0$, we have $\\liminf\\kappa(G_n)\\ge 1-\\frac{g-1}{\\sqrt{g(g-2)}}\\sqrt{1-\\varepsilon_0}$. Equivalently, the inequality holds up to an $o(1)$ error. The constant is attained by the joins $C^k_{gk+1}*K_r$, where $C^k_N$ is the circulant graph on $\\mathbb Z_N$ in which $i\\sim j$ iff the cyclic distance is $\\le k$.\n\nAmbiguity. The paper works throughout with $C_4$-free graphs, but this statement does not say whether $C_4$-freeness is assumed when $g=3$, where the range $[4,3]$ is empty.\n- **Without $C_4$-freeness:** the case $g=3$ is false. Take $K_{a,a}*K_r$. Its clique complex is a cone or a bipartite graph on every induced subset, so it is $2$-Leray. It gives $\\kappa\\approx1-\\sqrt2\\sqrt{1-\\varepsilon}$ for all $\\varepsilon\\in(1/2,1)$, which beats the constant $\\sqrt{4/3}$.\n- **With $C_4$-freeness:** the case $g=3$ follows from the case $g=4$.\n\nEquivalent finite form (my derivation). Blowing vertices up into true twins (cliques) and joining with $K_r$ preserves the class. So for $\\varepsilon$ near $1$ the conjecture is equivalent to the following: every finite $H$ in the class, with $m$ vertices, $\\bar e$ non-edges, and any vertex weights $x$ in the probability simplex, satisfies\n$$\\frac{(1-\\omega_x(H))^2}{2\\sum_{uv\\notin E}x_ux_v}\\le\\frac{(g-1)^2}{g(g-2)},$$\nwhere $\\omega_x$ is the weighted clique number. For uniform weights this reads $(m-\\omega)^2/(2\\bar e)\\le (g-1)^2/(g(g-2))$.",
+   "source_tex": "Let $g \\geq 3$ be an integer. For $2$-Leray graphs over a field $\\Bbbk$\nwith no holes in the range $[4,g]$, if the edge density $\\varepsilon \\in (\\frac{2}{g}, 1)$,\nthe clique density is asymptotically (as $n \\to \\infty$) bounded by\n\\[ \\kappa \\geq 1 - \\sqrt{\\frac{(g-1)^2}{g^2-2g}} \\sqrt{1-\\varepsilon}.\\]",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Extremal Graph Theory"
+}

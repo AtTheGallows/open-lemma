@@ -1,0 +1,52 @@
+{
+ "arxiv": "2611.39867",
+ "version": "v1",
+ "title": "Restricting representations of finite and p-adic reductive groups to unipotent subgroups",
+ "authors": [
+  "Dongwen Liu",
+  "Dipendra Prasad"
+ ],
+ "date": "2026-11-29",
+ "category": "math.RT",
+ "area": "Algebra",
+ "abstract": "We formulate a conjecture about nonvanishing of $π_{N,ψ}$ , where $ψ: N \\rightarrow {\\mathbb C}^\\times$ is any character of any unipotent subgroup N of a quasi-split connected reductive group G over a finite or nonarchimedean local field, and $π$ is any irreducible generic representation of G. In characteristic zero or sufficiently large positive characteristic, we prove the conjecture for $GL_n$ and for the Steinberg representation of any connected reductive group. We also consider the restriction of any irreducible representation of G to a maximal unipotent subgroup U , or to a maximal F-split connected solvable subgroup $B_0 = AU$, where A is a maximal F-split torus of G normalizing U . We formulate two conjectures about these restrictions in appropriate Grothendieck groups, for stable representations over local fields and uniform representations over finite fields.",
+ "problems": [
+  {
+   "id": "2611.39867-01",
+   "label": "conj:degenerate",
+   "attribution": null,
+   "statement": "Let $p$ be a prime and $F$ either a nonarchimedean local field of residual characteristic $p$ or a finite field of characteristic $p$. Representations are complex and smooth. Let $\\mathbf G$ be a connected quasi-split reductive group over $F$, $G=\\mathbf G(F)$. For a representation $\\pi$ of $G$, a closed subgroup $N\\subset G$ and a character $\\psi:N\\to\\mathbb C^\\times$, set $\\pi_{N,\\psi}=\\pi/\\mathrm{Span}\\{\\pi(u)v-\\psi(u)v : u\\in N, v\\in\\pi\\}$ (so $\\pi_{N,\\psi}\\neq0$ iff $\\mathrm{Hom}_N(\\pi,\\psi)\\neq0$); write $\\pi_N$ when $\\psi=1$. For $a\\in\\mathbf G_{\\mathrm{ad}}(F)$ let $c_a$ be the induced conjugation automorphism of $G$ and $\\pi^a(g)=\\pi(c_a^{-1}(g))$.\n\nConjecture. There is a constant $n_{\\mathbf G}>0$, depending only on the absolute root datum of $\\mathbf G$, such that the following holds whenever $\\mathrm{char}\\,F=0$ or $\\mathrm{char}\\,F=p\\ge n_{\\mathbf G}$. Let $\\pi$ be an irreducible representation of $G$ that is generic with respect to some Whittaker datum, let $\\mathbf N$ be a smooth connected unipotent $F$-subgroup of $\\mathbf G$, $N=\\mathbf N(F)$, and let $\\psi$ be any character of $N$. Then there exists $a\\in\\mathbf G_{\\mathrm{ad}}(F)$ with $(\\pi^a)_{N,\\psi}\\neq\\{0\\}$, unless there is a proper $F$-parabolic subgroup of $\\mathbf G$ with unipotent radical $\\mathbf N'$ such that $N'=\\mathbf N'(F)\\subseteq N$, $\\psi|_{N'}=1$ and $\\pi_{N'}=\\{0\\}$.\n\n(The paper proves it for $\\mathrm{GL}_n$ with $p\\ge n$ and for the Steinberg representation of any $\\mathbf G$; for finite $F$ and $\\mathrm{GL}_n$ even arbitrary $p$-subgroups $N$ are allowed.)",
+   "source_tex": "\\label{conj:degenerate}\nThere is a constant $n_{\\mathbf G}>0$, depending only on the absolute root datum of $\\mathbf G$, with the following property. Suppose that $\\operatorname{char}F=0$ or $\\operatorname{char}F=p\\ge n_{\\mathbf G}$. Let $\\pi$ be an irreducible representation of $G$ which is generic for some Whittaker datum, let $\\mathbf N$ be a smooth connected unipotent $F$-subgroup of $\\mathbf G$, and let $\\psi$ be a character of $N=\\mathbf N(F)$. Then there exists $a\\in\\mathbf G_{\\mathrm{ad}}(F)$ such that\n\\[\n(\\pi^a)_{N,\\psi}\\ne\\{0\\},\n\\]\nunless some proper $F$-parabolic subgroup of $\\mathbf G$ has unipotent radical $\\mathbf N'$ for which\n\\[\nN':=\\mathbf N'(F)\\subseteq N,\\qquad \\psi|_{N'}=1,\\qquad \\pi_{N'}=\\{0\\}.\n\\]",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2611.39867-02",
+   "label": "conj:restriction-A",
+   "attribution": null,
+   "statement": "Let $F$ be either a finite field $\\mathbb F_q$ or a nonarchimedean local field, and let $\\mathbf G$ be a quasi-split connected reductive group over $F$, $G=\\mathbf G(F)$. Fix a maximal $F$-split torus $\\mathbf A$, put $\\mathbf M=Z_{\\mathbf G}(\\mathbf A)$, and let $\\mathbf B=\\mathbf M\\mathbf U$ be a minimal parabolic $F$-subgroup with unipotent radical $\\mathbf U$. Set $A=\\mathbf A(F)$, $U=\\mathbf U(F)$, $B_0=AU$ (so $B_0=B$ iff $\\mathbf G$ is split). Let $Z_A$ denote the relevant central part of $A$ (the intersection of $A$ with the centre of $G$).\n\nLet $K_0(G)_\\mathbb C$ be the Grothendieck group (tensored with $\\mathbb C$) of finite-length smooth representations of $G$. Let $\\Pi\\in K_0(G)_\\mathbb C$ be:\n- if $F$ is finite: a uniform virtual representation, i.e. its character lies in the $\\mathbb C$-span of the Deligne–Lusztig characters $R_{\\mathbf T}^{\\theta}$;\n- if $F$ is local: stable, in the sense defined in the paper (roughly, its character distribution is stable, i.e. constant on stable conjugacy classes of strongly regular semisimple elements; the precise definition is in an earlier section of the source, not reproduced).\nWrite $\\Pi=\\sum_\\omega \\Pi_\\omega$ grouping irreducible constituents by central character $\\omega$.\n\nConjecture A. For each central character $\\omega$ occurring in $\\Pi$ there exist finitely many closed subgroups $H_i$ with $A\\subseteq H_i\\subseteq B_0$, smooth characters $\\chi_i:A\\to\\mathbb C^\\times$ agreeing with $\\omega$ on $Z_A$, inflated to $H_i$ via $H_i\\to H_i/(H_i\\cap U)\\cong A$, and constants $c_i\\in\\mathbb C$, such that\n$$[\\Pi_\\omega|_{B_0}]=\\sum_i c_i\\,[\\mathrm{c\\text{-}Ind}_{H_i}^{B_0}\\chi_i]\\in K_0^{\\omega}(B_0)_\\mathbb C,$$\nwhere $K_0^\\omega(B_0)$ is a Grothendieck group (defined in the paper) of a category $\\mathcal R^\\omega_G(B_0)$ of smooth $B_0$-representations with central character $\\omega$ containing restrictions of finite-length $G$-representations and these inducing terms.\n\nFinite-field reformulation (unambiguous): for $G=\\mathbf G(\\mathbb F_q)$, $K_0(B_0)_\\mathbb C$ is the space of class functions on $B_0$, and the conjecture says: for every uniform class function $\\Pi$ on $G$ (split by central character), $\\Pi_\\omega|_{B_0}$ lies in the $\\mathbb C$-span of $\\{\\mathrm{Ind}_{H}^{B_0}\\chi : A\\subseteq H\\subseteq B_0,\\ \\chi\\in\\widehat A,\\ \\chi|_{Z_A}=\\omega|_{Z_A}\\}$, with $H=A\\cdot(H\\cap U)$ and $H\\cap U$ an $A$-stable subgroup of $U$.\n\nAmbiguity note: the precise notions of “stable” (local case), $\\mathcal R_G^\\omega(B_0)$, $K_0^\\omega(B_0)$ and $Z_A$ are fixed in sections of the paper not included here.",
+   "source_tex": "\\label{conj:restriction-A}\nLet $\\Pi\\in K_0(G)_\\C$ be stable when $F$ is local and $\\Pi\\in K_{\\mathrm{unif}}(G)_\\C$ when $F$ is finite.\nFor each central character $\\omega$ occurring in $\\Pi$, there are finitely many closed subgroups $H_i$ with $A\\subseteq H_i\\subseteq B_0$, smooth characters\n$\\chi_i:A\\to\\C^\\times$ agreeing with $\\omega$ on $Z_A$ and inflated along $H_i\\to A$, and $c_i\\in\\C$ such that\n\\begin{equation}\\label{Bres}\n [\\Pi_\\omega|_{B_0}]=\\sum_i c_i [\\cind^{B_0}_{H_i} \\chi_i] \\in K_0^{\\omega}(B_0)_\\C.\n\\end{equation}",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2611.39867-03",
+   "label": "conj:restriction-B",
+   "attribution": null,
+   "statement": "Let $F$ be either a finite field or a nonarchimedean local field, and $\\mathbf G$ a quasi-split connected reductive group over $F$ with $G=\\mathbf G(F)$. Fix a Borel subgroup $\\mathbf B=\\mathbf M\\mathbf U$ defined over $F$, with $\\mathbf M$ a maximal torus (centralizer of a maximal $F$-split torus $\\mathbf A$) and $\\mathbf U$ the unipotent radical. Put $U=\\mathbf U(F)$, $A=\\mathbf A(F)$, $B_0=AU$.\n\nConjecture (Liu–Prasad, Conj. B). Let $\\Pi\\in K_0(G)\\otimes\\mathbb C$ be a virtual representation that is (a) stable when $F$ is local (i.e. its distribution character is a stable distribution), or (b) uniform when $F$ is finite (i.e. its character lies in the $\\mathbb C$-span of the Deligne–Lusztig characters $R_T^\\theta$). Then there are finitely many closed subgroups $V_i\\subseteq U$ normalized by $A$ and constants $c_i\\in\\mathbb C$ such that\n$$[\\Pi|_U]=\\sum_i c_i\\,[\\mathrm{c\\text{-}Ind}_{V_i}^U\\mathbf 1]\\quad\\text{in }K_0(U)_{\\mathbb C}.$$\n\nFor $F$ finite, $K_0(U)_{\\mathbb C}$ is just the space of class functions on the finite $p$-group $U$, so the statement says: the restriction to $U$ of any uniform class function lies in the span of the permutation characters $\\mathrm{Ind}_V^U 1$ with $V\\le U$ an $A$-stable subgroup. Since every element of $U$ is unipotent and $R_T^\\theta$ on unipotent elements equals the Green function $Q_T$, this is equivalent to: for every $F$-stable maximal torus $T$ (up to $G^F$-conjugacy, indexed by $F$-twisted classes of $W$), $Q_T|_U\\in\\mathrm{span}_{\\mathbb C}\\{\\mathrm{Ind}_V^U1: V\\le U,\\ A\\text{-stable}\\}$.\n\nAmbiguity: in the local case, $K_0(U)$ is the Grothendieck group of a specific category $\\mathcal R_G(U)$ of smooth $U$-representations defined in a section of the paper not reproduced here (likely modulo some relations ensuring finiteness); the precise meaning of the identity in the $p$-adic case depends on that definition. The paper also notes some characteristic restrictions (char 0 or large positive char) for its theorems; whether the conjecture is intended for small characteristic is not explicit here.",
+   "source_tex": "\\label{conj:restriction-B}\nLet $\\Pi\\in K_0(G)_\\C$ be stable when $F$ is local, and $\\Pi\\in K_{\\mathrm{unif}}(G)_\\C$ when $F$ is finite.\nThen there are finitely many closed subgroups $V_i \\subset U$ normalized by $A$ and $c_i\\in\\C$ such that\n\\begin{equation}\\label{eq:conjecture-B}\n [\\Pi|_U]=\\sum_i c_i [\\cind^U_{V_i}\\mathbf 1]\\in K_0(U)_\\C.\n\\end{equation}",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Representation Theory"
+}

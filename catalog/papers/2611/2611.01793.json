@@ -1,0 +1,39 @@
+{
+ "arxiv": "2611.01793",
+ "version": "v1",
+ "title": "Groups of Prime Units",
+ "authors": [
+  "Trey Li"
+ ],
+ "date": "2026-11-01",
+ "category": "math.NT",
+ "area": "Number Theory",
+ "abstract": "We study groups of units modulo $n$ whose nonidentity elements are all primes in $\\{1,\\ldots,n-1\\}$. We prove that there are only nine groups of prime units which are the full group of units modulo $n$, and there are fewer than $10^{22}$ groups of prime units containing all prime units in the possible range $(\\sqrt n,n-\\sqrt n)\\cup\\{n-1\\}$. We prove under Dickson's conjecture that there are infinitely many groups of prime units of arbitrary order $d \\ge 2$ modulo composite integers. We prove under Schinzel's Hypothesis H that there are infinitely many groups of prime units of order 3 modulo a prime $r$. We prove that the number of such prime moduli $r$ smaller than $X$ is $\\ll X/(\\log X)^3$.",
+ "problems": [
+  {
+   "id": "2611.01793-01",
+   "label": "conj:dickson",
+   "attribution": "Dickson's conjecture",
+   "statement": "Dickson's conjecture (1904). Let $k\\ge 1$ and let $f_i(x)=a_i x+b_i\\in\\mathbb Z[x]$ for $i=1,\\dots,k$, with $a_i\\ge 1$. Assume there is no prime $p$ such that $p\\mid f_1(x)f_2(x)\\cdots f_k(x)$ for every integer $x$ (the \"no fixed prime divisor\" condition). Then there are infinitely many positive integers $x$ such that $f_1(x),\\dots,f_k(x)$ are all prime at the same time. (Here \"prime\" means a positive rational prime; since the leading coefficients are positive, every $f_i(x)$ is positive for all large $x$.) In the source this is quoted as a hypothesis from the literature, not as a new conjecture. The paper uses it to prove that, for each $d\\ge 2$, there are infinitely many composite moduli $n$ with a subgroup of $(\\mathbb Z/n\\mathbb Z)^\\times$ of order $d$ whose nonidentity elements, taken as representatives in $\\{1,\\dots,n-1\\}$, are all prime.",
+   "source_tex": "\\label{conj:dickson}\nLet $f_1,\\ldots,f_k\\in\\mathbb Z[x]$ be linear polynomials with positive leading coefficients. Suppose no prime divides $f_1(x)\\cdots f_k(x)$ for every integer $x$. Then all the polynomials take prime values simultaneously for infinitely many positive integers $x$.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2611.01793-02",
+   "label": "conj:schinzel",
+   "attribution": "Schinzel's Hypothesis H",
+   "statement": "Schinzel's Hypothesis H. Let $k\\ge 1$ and let $f_1,\\ldots,f_k\\in\\mathbb Z[x]$ be polynomials that are irreducible over $\\mathbb Z$ (equivalently, nonconstant, irreducible over $\\mathbb Q$ and primitive) and have positive leading coefficients. Suppose there is no fixed prime divisor, that is, no prime $\\ell$ divides $f_1(x)f_2(x)\\cdots f_k(x)$ for every integer $x$. Then there are infinitely many positive integers $x$ such that $f_1(x),\\ldots,f_k(x)$ are all prime at once.\n\nNotes: the case where every $f_i$ is linear is Dickson's conjecture, which contains the twin prime conjecture ($x$, $x+2$). The case $k=1$ is Bunyakovsky's conjecture, which contains the open question of whether $x^2+1$ is prime infinitely often. The paper does not pose this as a new conjecture. It uses it as an assumption to show that there are infinitely many \"trey primes\" $r$, meaning primes for which both roots of $x^2+x+1\\equiv 0 \\pmod r$, taken as standard representatives in $\\{1,\\ldots,r-1\\}$, are prime.",
+   "source_tex": "\\label{conj:schinzel}\nLet $f_1,\\ldots,f_k\\in\\mathbb Z[x]$ be irreducible polynomials with positive leading coefficients. Suppose no prime divides $f_1(x)\\cdots f_k(x)$ for every integer $x$. Then all the polynomials take prime values simultaneously for infinitely many positive integers $x$.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Analytic Number Theory"
+}

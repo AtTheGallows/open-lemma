@@ -1,0 +1,28 @@
+{
+ "arxiv": "2604.03718",
+ "version": "v5",
+ "title": "Magnitude homology of real hyperplane arrangements",
+ "authors": [
+  "Junnosuke Koizumi",
+  "Ye Liu"
+ ],
+ "date": "2026-04-04",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "We define and study the magnitude and magnitude homology of real hyperplane arrangements by regarding their tope graphs as metric spaces. Since magnitude is a refinement of the cardinality, this may be viewed as a natural generalization of the classical problem of counting the chambers of an arrangement. Our central result is a structure theorem asserting that the magnitude and magnitude homology of an arrangement decompose into contributions indexed by its faces. In particular, the magnitude is determined by the intersection lattice of the arrangement. We also observe several interesting phenomena, including a characterization of Boolean arrangements in terms of diagonality and a reciprocity theorem reminiscent of Ehrhart--Macdonald reciprocity. Finally, based on explicit computations, we conjecture that the magnitude homology of an arrangement is torsion-free and determined by its intersection lattice.",
+ "problems": [
+  {
+   "id": "2604.03718-01",
+   "label": "conjectures",
+   "attribution": null,
+   "statement": "Let $\\mathcal A$ be a finite arrangement of $n=\\#\\mathcal A$ distinct hyperplanes in $\\mathbb R^m$, of rank $r$ (the codimension of the intersection of all hyperplanes). Presumably the arrangement is central (all hyperplanes linear), which is the usual setting for tope graphs; the excerpt does not restate this, so it is an ambiguity. The chambers $\\mathrm{Ch}(\\mathcal A)$ are the connected components of $\\mathbb R^m\\setminus\\bigcup\\mathcal A$. The tope graph $\\mathcal T(\\mathcal A)$ has vertex set $\\mathrm{Ch}(\\mathcal A)$, with two chambers adjacent when they are separated by exactly one hyperplane. Its graph metric $d(C,D)$ is the number of hyperplanes separating $C$ and $D$. The magnitude is $\\mathrm{Mag}(\\mathcal A,q)=\\sum_{C,D}(Z^{-1})_{C,D}\\in\\mathbb Q(q)$, where $Z=(q^{d(C,D)})_{C,D}$ is invertible over $\\mathbb Q(q)$. Write $\\mathrm{Mag}(\\mathcal A,q)=P(q)/Q(q)$ with $P,Q\\in\\mathbb Z[q]$ coprime (reduced form). $\\Phi_k$ denotes the $k$-th cyclotomic polynomial. Expanding as a power series, $\\mathrm{Mag}(\\mathcal A,q)=\\sum_{\\ell\\ge0}\\chi_\\ell(\\mathcal A)q^\\ell$, where $\\chi_\\ell(\\mathcal A)=\\sum_k(-1)^k\\operatorname{rank}MH_{k,\\ell}(\\mathcal A)$ is the Euler characteristic of the magnitude homology of the graph $\\mathcal T(\\mathcal A)$ in length $\\ell$.\n\nConjecture (Koizumi–Liu; parts 1–3 remain open; parts 4–6 about magnitude homology were proved by Koizumi 2026):\n(1) If $r\\ge3$ is odd, then $\\mathcal T(\\mathcal A)$ is not vertex-transitive if and only if $\\Phi_{2n}(q)\\mid Q(q)$.\n(2) If $r\\ge4$ is even, then $\\mathcal T(\\mathcal A)$ is not vertex-transitive if and only if $\\Phi_n(q)\\mid Q(q)$.\n(3) $(-1)^\\ell\\chi_\\ell(\\mathcal A)\\ge0$ for all sufficiently large $\\ell$.\n(4)–(6) Already resolved: $MH_{k,\\ell}$ is determined by $L(\\mathcal A)$ and is torsion-free, and $MH^\\circ_{k,\\ell}\\cong MH_{k-r,\\ell-n}$ for $k\\ge r$ and $\\ell\\ge n$ (zero otherwise).",
+   "source_tex": "\\label{conjectures}\n    Let $\\A$ be an arrangement of rank $r$ and $n=\\#\\A$. Let $\\Mag(\\A,q)=P(q)/Q(q)$ be the reduced form. Then\n    \\begin{enumerate}\n        \\item Suppose $r\\geq 3$ is odd. Then $\\T(\\A)$ is not vertex-transitive if and only if $\\Phi_{2n}(q)$ divides $Q(q)$.\n        \\item Suppose $r\\geq 4$ is even. Then $\\T(\\A)$ is not vertex-transitive if and only if $\\Phi_n(q)$ divides $Q(q)$.\n        \\item $(-1)^{\\ell}\\chi_\\ell(\\A)\\geq0$ for sufficiently large $\\ell$.\n        \\item $MH_{k,\\ell}(\\A)$ is determined by $L(\\A)$.\n        \\item $MH_{k,\\ell}(\\A)$ is torsion-free.\n        \\item $MH^\\circ_{k,\\ell}(\\A)\\cong MH_{k-r,\\ell-n}(\\A)$ if $k\\geq r$ and $\\ell\\geq n$, and $MH^\\circ_{k,\\ell}(\\A)=0$ otherwise.\n    \\end{enumerate}",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Matroids"
+}

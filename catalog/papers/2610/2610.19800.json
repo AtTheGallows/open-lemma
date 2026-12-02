@@ -1,0 +1,40 @@
+{
+ "arxiv": "2610.19800",
+ "version": "v1",
+ "title": "On several judicious partitioning problems of graphs and hypergraphs",
+ "authors": [
+  "Siwei Lin",
+  "Qinghou Zeng"
+ ],
+ "date": "2026-10-14",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "Judicious partition problems ask for vertex partitions of graphs or hypergraphs that optimize several quantities simultaneously. In this paper, we investigate judicious partitions of graphs and hypergraphs in which each class meets many edges and establish the following results. (1) Every hypergraph with nonnegative edge weights and all edges of size at most $2$ has a bipartition in which each vertex class meets edges of total weight at least $(w_1-Δ_1)/2+2w_2/3$, where $w_i$ is the total weight of the edges of size $i$, and $Δ_1$ is the maximum weight of an edge of size $1$. (2) Every hypergraph with all edges of size at most $3$ has a bipartition in which each vertex class meets at least $m_1/2+3m_2/4+7m_3/8+o(m_1+m_2+m_3)$ edges, where $m_i$ is the number of edges of size $i$. (3) For any integer $k\\ge4$, every graph with $m\\ge2(k-1)(k-2)$ edges has a partition into $k$ classes, each meeting at least $2m/(2k-1)$ edges. Both the coefficient of $m$ and the edge threshold are best possible. (4) For all sufficiently large $m$, every $4$-uniform hypergraph with $m$ edges has a partition into four classes, each meeting at least $4m/7$ edges. The first three statements are conjectures of Bollobás and Scott, and the last is a conjecture of Bollobás and Thomason on 4-uniform hypergraphs. All of the above results are best possible.",
+ "problems": [
+  {
+   "id": "2610.19800-02",
+   "label": null,
+   "attribution": "Bollobás and Scott",
+   "statement": "Let $r\\ge 1$ be a fixed integer. A (mixed) hypergraph $H$ has a finite vertex set $V(H)$ and a finite edge set, where every edge is a nonempty subset of $V(H)$ of size at most $r$. For $1\\le j\\le r$, $m_j$ is the number of edges of size $j$, and $m=m_1+\\cdots+m_r$. A vertex class $V_i$ meets an edge $e$ if $e\\cap V_i\\neq\\emptyset$.\n\nConjecture (Bollobás–Scott, 2002): every such $H$ has a bipartition $V(H)=V_1\\cup V_2$ in which each $V_i$ ($i=1,2$) meets at least\n$$\\frac{m_1}{2}+\\frac{3m_2}{4}+\\frac{7m_3}{8}+\\cdots+\\Bigl(1-\\frac{1}{2^r}\\Bigr)m_r+o(m)$$\nedges. Here the $o(m)$ term depends only on $r$ (and on $m$) and satisfies $o(m)/m\\to 0$ as $m\\to\\infty$, uniformly over all such $H$.\n\nEquivalently, each class contains at most $\\sum_j 2^{-j}m_j+o(m)$ edges, i.e. edges entirely inside it.\n\nStatus: the case $r\\le 2$ was proved earlier (Ma–Yen–Yu; Hou–Zeng gave the exact error term), and the paper proves $r=3$ with error $O(m^{6/7})$. So the conjecture is open only for $r\\ge 4$.\n\nAmbiguities: the text does not say whether multiple edges, i.e. repeated copies of the same set, are allowed. The standard reading is that $H$ is simple. Edges of size 1 count as edges.",
+   "source_tex": "Every hypergraph $H$ with $m_j$ edges of size $j$, $1\\le j\\le r$, has a bipartition $V(H)=V_1\\cup V_2$ such that each class meets at least\n\\begin{align*}\n\\frac{m_1}{2}+\\frac{3m_2}{4}+\\frac{7m_3}{8}\n +\\cdots+\\left(1-\\frac{1}{2^r}\\right)m_r+o(m)\n\\end{align*}\nedges, where $m=m_1+\\cdots+m_r$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2610.19800-04",
+   "label": null,
+   "attribution": "Bollobás and Thomason",
+   "statement": "Let $r\\ge 2$ be an integer and let $H=(V,E)$ be an $r$-uniform hypergraph (every edge is a set of exactly $r$ distinct vertices) with $m=|E|$ edges. Say that a set $S\\subseteq V$ meets an edge $e$ if $S\\cap e\\neq\\emptyset$. Conjecture (Bollobás–Thomason): there is a partition $V=V_1\\cup\\cdots\\cup V_r$ into $r$ pairwise disjoint sets such that for every $i$, the number of edges meeting $V_i$ is at least $\\frac{rm}{2r-1}$.\n\nRemarks: the complete $r$-graph on $2r-1$ vertices shows the constant $r/(2r-1)$ cannot be improved. The source does not say explicitly whether $H$ must be simple (no repeated edges). The theorem proved in the paper for $r=4$ assumes simplicity. Since the bound has to hold for every $m$, a finite counterexample would refute the conjecture. Known cases: $r=2$ is classical (take a maximum cut), and $r=3$ holds for all $m$ (Haslegrave, $0.6m$). For $r=4$, the paper proves the bound $37m/64-O(m^{8/9})$, which gives the conjecture only for sufficiently large $m$. The case $r=4$ with small $m$, and every case $r\\ge5$, remain open. The best general bound is $rm/(3r-4)$ (Haslegrave).",
+   "source_tex": "For every integer \\(r\\ge2\\), every $r$-uniform hypergraph with \\(m\\) edges has a partition into \\(r\\) sets, each of which meets at least\n    \\[\n     \\frac{rm}{2r-1}\n    \\]\n    edges.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Partitions & q-Series"
+}

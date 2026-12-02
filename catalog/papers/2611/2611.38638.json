@@ -1,0 +1,30 @@
+{
+ "arxiv": "2611.38638",
+ "version": "v1",
+ "title": "The Proof of the Faudree--Gyárfás--Schelp--Tuza Conjecture",
+ "authors": [
+  "Zhijun Lu",
+  "Chengshuo Qiao",
+  "Qirui Ying",
+  "Huimin Song"
+ ],
+ "date": "2026-11-28",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "In 1990, Faudree, Gyárfás, Schelp and Tuza proposed a relaxation of their multigraph version of the Erdős--Nešetřil conjecture on strong edge coloring. They conjectured that every finite loopless multigraph $G$ satisfies $ω(L(G)^2)\\leqΔ^2+\\lfloor\\fracΔ{2}\\rfloor^2$, where $Δ=Δ(G)$ is the maximum degree, $L(G)$ is the line graph of $G$, and $ω$ is the clique number. In this paper, we prove this conjecture. We first introduce the weighted flag algebra method, which generalizes the local flag algebra method of Davey et al. [arXiv:2607.12461], to show that $ω(L(G)^2)\\leq\\frac{5}{4}Δ^2$ for every finite loopless multigraph $G$. This settles the even-degree case. For odd $Δ\\geq 9$, we show that if $ω(L(G)^2)>Δ^2+\\lfloor\\fracΔ{2}\\rfloor^2$, then $L(G)^2$ has a clique exceeding this bound whose vertices correspond to a set of edges of $G$ that includes both a pair of parallel edges and five edges forming an induced five-cycle in the underlying simple graph of $G$. Counting around such cycles gives a bound that contradicts the weighted flag inequalities. The remaining small degrees are handled separately, thereby completing the proof.",
+ "problems": [
+  {
+   "id": "2611.38638-01",
+   "label": "conj:strong-edge-coloring",
+   "attribution": null,
+   "statement": "Let $G$ be a finite loopless multigraph (parallel edges allowed, no loops) with maximum degree $\\Delta=\\Delta(G)$ (degree counts edges with multiplicity). The line graph $L(G)$ has one vertex per edge of $G$ (parallel edges are distinct vertices), two distinct edges being adjacent iff they share an endpoint. The square $H^2$ of a graph $H$ joins two distinct vertices iff they are at distance at most 2 in $H$. A strong edge coloring of $G$ is a proper vertex coloring of $L(G)^2$, i.e. an edge coloring in which any two edges that share an endpoint, or are joined by a third edge, get distinct colors. The strong chromatic index is $\\chi(L(G)^2)$. For an integer $d\\ge 0$ let $f(d)=d^2+\\lfloor d/2\\rfloor^2$ (so $f(d)=5d^2/4$ for even $d$ and $(5d^2-2d+1)/4$ for odd $d$).\n\nConjecture (Faudree–Gyárfás–Schelp–Tuza 1990, multigraph form of the Erdős–Nešetřil conjecture): every finite loopless multigraph $G$ satisfies $\\chi(L(G)^2)\\le f(\\Delta(G))$.\n\n(Note: the paper under consideration proves the weaker clique version $\\omega(L(G)^2)\\le f(\\Delta(G))$; the coloring statement above is NOT proved there and remains open.)",
+   "source_tex": "\\label{conj:strong-edge-coloring}\nEvery finite loopless multigraph $G$ satisfies\n$\\chi(L(G)^2)\\leq f(\\Delta(G))$.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Graph Colouring"
+}

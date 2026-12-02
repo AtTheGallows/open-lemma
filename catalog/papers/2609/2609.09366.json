@@ -1,0 +1,123 @@
+{
+ "arxiv": "2609.09366",
+ "version": "v2",
+ "title": "Regular Arithmetic Functions, Volume I. Theory, Applications, Examples",
+ "authors": [
+  "Benoit Cloitre"
+ ],
+ "date": "2026-09-08",
+ "category": "math.NT",
+ "area": "Number Theory",
+ "abstract": "This is the first of two volumes on regular arithmetic functions, and an introduction to their theory. A regular arithmetic function (RAF) is a kernel whose properties come from a single defining equation. Let $G(n,k)$ be a function of two integer variables with $G(n,n)\\neq 0$, and for each $β$ define a sequence $(a_k)$ by $\\sum_{k\\le n} a_k G(n,k)=n^{-β}$, solved rank by rank with nothing to assume and no convergence to establish. Then $G$ is regular when the partial sums $\\sum_{k\\le n} a_k$ change behaviour at one exponent. Below it they reproduce the forced rate, above it they absorb it. That tipping point is the regularity index $α(G)$, a quantity belonging to the kernel itself. The index came out of analogies, experiment and observation, and it is arithmetic by nature. Its most visible application is the Riemann hypothesis, which holds if and only if Ingham's kernel $G(n,k)=(k/n)\\lfloor n/k\\rfloor$ is a RAF of index $1/2$. It is not the only one. On a problem of a quite different kind the same theory improves the known decay bound for the orthorecursive expansion of unity. Seventeen kernels are worked out in a gallery, so that the notion can be handled by the reader. What is conjectural, conditional or open is marked as such and collected in a register. Volume II is given over to that kernel alone, with its connection to the world of Hasse-Weil zeta functions through a gauged system.",
+ "problems": [
+  {
+   "id": "2609.09366-01",
+   "label": "conj:fgv_membership",
+   "attribution": null,
+   "statement": "Setting (reconstructed; several definitions are only referenced in the source, see the caveats below). Let $g:(0,1]\\to\\mathbb{R}$ be a profile with $g(1)\\neq 0$. For each real $\\beta$ define $(a_n)_{n\\ge1}$ recursively through the defining equation\n$$\\sum_{k=1}^{n} a_k\\, g(k/n) = n^{-\\beta}\\qquad (n\\ge 1),$$\nwhich is uniquely solvable rank by rank because $g(1)\\neq0$. Put $A(n)=\\sum_{k\\le n}a_k$. Roughly, an exponent $\\beta$ is called *transparent* (Definition def:transparency_fgv) when $n^{\\beta}A(n)$ tends to a finite constant $\\Xi_g(\\beta)$. The partial sums thus \"reproduce the forced rate\" $n^{-\\beta}$. The *threshold* $\\tau(g)$ (Definition def:reg_index_fgv) is the exponent where this behaviour switches: below it the exponents are transparent, and above it the partial sums are \"absorbed\", i.e. they have a different, slower-than-forced decay that does not depend on $\\beta$ in the same way. $g$ is a *function of good variation* (FGV) if $\\tau(g)$ is finite and the partial sums are absorbed above it. Its index is then $\\alpha(g)=\\tau(g)$. Known example: $g(x)=c_1x+c_0$ with $c_0,c_1>0$ is an FGV with $\\alpha=c_0/(c_0+c_1)$.\n\nConjecture. Let $g:(0,1]\\to(0,\\infty)$ be a strictly positive, nonconstant, recurrence-admissible profile. Suppose that either (i) $g$ is bounded and Riemann integrable on $(0,1]$, or (ii) $g$ is Riemann integrable on $[\\delta,1]$ for every $\\delta>0$, and $u\\mapsto g(1/u)$ is slowly varying at $\\infty$. Then $g$ is a function of good variation: $\\tau(g)$ is finite, and the partial sums $A(n)$ are absorbed for every $\\beta>\\tau(g)$.\n\nCaveats and ambiguities. The source excerpt does not state the exact definitions of \"recurrence-admissible\", of transparency (whether it requires $n^\\beta A(n)\\to\\Xi_g(\\beta)$ with $\\Xi_g(\\beta)\\neq0$, or only boundedness), or of \"absorbed\". The statement cannot be made fully precise without them. Positivity is essential: the diagonal profile $g=\\mathbf 1_{\\{1\\}}$ is admissible but not an FGV.",
+   "source_tex": "\\label{conj:fgv_membership}\nLet $g:(0,1]\\to(0,\\infty)$ be a nonconstant recurrence-admissible profile. Suppose that\neither\n\\begin{enumerate}[label=\\textup{(\\roman*)}]\n\\item $g$ is bounded and Riemann integrable on $(0,1]$, or\n\\item $g$ is Riemann integrable on $[\\delta,1]$ for every $\\delta>0$ and is slowly varying at\nthe origin, in the sense that $u\\mapsto g(1/u)$ is slowly varying at infinity.\n\\end{enumerate}\nThen $g$ is a function of good variation\\index[terms]{function of good variation}: the threshold\n$\\tau(g)$ of Definition~\\ref{def:reg_index_fgv} is finite and the partial sums are absorbed\nabove it.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2609.09366-02",
+   "label": "conj:rh",
+   "attribution": "Riemann hypothesis",
+   "statement": "**Riemann Hypothesis.** Every nontrivial zero $\\rho$ of the Riemann zeta function $\\zeta(s)$ (i.e. every zero with $0<\\Re\\rho<1$) satisfies $\\Re\\rho=\\tfrac12$.\n\n**Reformulation from the paper (claimed equivalent via the paper's Theorem `thm:tauberian_rh`).** Let $\\Phi(y)=y\\lfloor 1/y\\rfloor$ (the Ingham function), with the corresponding kernel $G(n,k)=(k/n)\\lfloor n/k\\rfloor$. For a real forcing exponent $\\beta$, define $(a_k)_{k\\ge1}$ recursively by the triangular system $\\sum_{k\\le n} a_k\\,G(n,k)=n^{-\\beta}$ for all $n\\ge1$. The kernel is called *regular* with regularity index $\\alpha(G)$ if the partial sums $A(x)=\\sum_{k\\le x}a_k$ change behaviour at the single exponent $\\alpha$: for $\\beta<\\alpha$ they reproduce the forced rate $x^{-\\beta}$, and for $\\beta>\\alpha$ they \"absorb\" it, i.e. $A(x)\\ll_\\varepsilon x^{-\\alpha+\\varepsilon}$. (The precise notion of a \"function of good variation\" and of \"reproduce/absorb\" is fixed in earlier chapters of the paper and is not fully reproduced here.) The claim is that RH is equivalent to $\\Phi$ being regular with $\\alpha(\\Phi)=\\tfrac12$. For example, at $\\beta=1$ one gets $k a_k=\\mu(k)$, so $A(x)=\\sum_{n\\le x}\\mu(n)/n$, and the bound $A(x)\\ll_\\varepsilon x^{-1/2+\\varepsilon}$ is equivalent to RH.",
+   "source_tex": "\\label{conj:rh}\nAll nontrivial zeros of the Riemann zeta function lie on the line $\\Re s=\\tfrac12$.\nEquivalently, by Theorem~\\ref{thm:tauberian_rh}, $\\alpha(\\Phi)=\\tfrac12$.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2609.09366-03",
+   "label": "conj:homogeneity",
+   "attribution": null,
+   "statement": "Setting (Cloitre, \"Regular Arithmetic Functions\", Vol. I). Let $G:\\{(n,k):1\\le k\\le n\\}\\to\\mathbb{R}$ with $G(n,n)\\neq0$ for all $n$. For each real $\\beta$, define $(a_k)=(a_k(\\beta))$ recursively (triangular system) by $\\sum_{k=1}^n a_k G(n,k)=n^{-\\beta}$ for all $n\\ge1$, and let $A_\\beta(n)=\\sum_{k\\le n}a_k(\\beta)$. $G$ is called a regular arithmetic function (RAF) with regularity index $\\alpha(G)$ if the behaviour of $A_\\beta(n)$ changes at exactly one exponent $\\alpha(G)$: for $\\beta<\\alpha(G)$ the partial sums \"reproduce the forced rate\", i.e. $A_\\beta(n)\\sim n^{-\\beta}/g^*(\\beta)$, with $g^*$ the transform of the kernel (the transparent constant), and for $\\beta>\\alpha(G)$ they \"absorb it\", i.e. they decay no faster than about $n^{-\\alpha(G)}$ (roughly $A_\\beta(n)=O(n^{-\\alpha(G)+\\varepsilon})$ and not $o(n^{-\\alpha(G)-\\varepsilon})$). The transform $G^*(z)$ is, roughly, the Mellin-type limit of the profile of $G$ as a function of $k/n$ (e.g. $G^*(z)=\\lim_n \\frac1n\\sum_{k\\le n}G(n,k)(k/n)^{z-1}$ or its measure analogue). [AMBIGUITY: the exact definitions of RAF, of $\\alpha(G)$ (precise asymptotic conditions below/above the threshold) and of the transform $G^*$ are given in earlier chapters of the book and are NOT reproduced in the excerpt; the above is a reconstruction from the abstract.]\n\nConjecture. Let $G$ be a RAF whose transform is constant, $G^*(z)=c\\neq0$ for all $z$. Let $(a_k)$ solve the homogeneous system $a_1=1$, $\\sum_{k=1}^n a_kG(n,k)=0$ for $n\\ge2$, and let $A_0(n)=\\sum_{k\\le n}a_k$. If $A_0(n)\\sim C_0 n^{-\\gamma}$ for some $\\gamma>0$ and $C_0\\neq0$, then $\\alpha(G)=\\gamma$.\n\n(The author notes the RAF hypothesis cannot be dropped: a bounded kernel with constant zero-free transform and homogeneous decay exactly $n^{-2}$ exists that has no index.)",
+   "source_tex": "\\label{conj:homogeneity}\nLet $G$ be a RAF with constant transform $G^*(z)=c\\neq0$ for all $z$.\nConsider the homogeneous equation $\\sum_{k=1}^{n}a_kG(n,k)=0$ for $n\\ge2$\nwith $a_1=1$. If the homogeneous partial sums satisfy\n$A_0(n)\\sim C_0\\,n^{-\\gamma}$ for some $\\gamma>0$ and $C_0\\neq0$, then\n$\\alpha(G)=\\gamma$.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2609.09366-04",
+   "label": "conj:sqrt2_collapse",
+   "attribution": null,
+   "statement": "Setting (Cloitre, \"Regular Arithmetic Functions, Vol. I\"). Let $G(n,k)$ ($1\\le k\\le n$) be a kernel with $G(n,n)\\neq0$. For each real $\\beta$ define $(a_k)=(a_k^{(\\beta)})$ recursively by\n$$\\sum_{k\\le n} a_k\\,G(n,k)=n^{-\\beta}\\qquad(n\\ge1),$$\nand set $A(N)=\\sum_{k\\le N}a_k$. Let $g^*$ be the associated continuous transform of the kernel (if $G(n,k)=g(k/n)$-type, $g^*(\\beta)=\\int_0^1 g(x)\\,x^{\\beta-1}\\,dx$ or similar; the exact normalisation is in the paper). $G$ is called *regular* (a RAF) with *regularity index* $\\alpha(G)$ if there is one exponent $\\alpha$ at which the behaviour of $A(N)$ switches: for $\\beta<\\alpha$ the partial sums are \"transparent\", i.e. $A(N)=\\frac{N^{-\\beta}}{g^*(\\beta)}(1+o(1))$ (they reproduce the forced rate), and for $\\beta\\ge\\alpha$ they \"absorb\" the forcing, i.e. $A(N)=O_\\varepsilon(N^{-\\alpha+\\varepsilon})$ (or a comparable bound). The paper gives the precise definition, which these excerpts do not reproduce.\n\nConjecture. For the specific kernel $G_{\\sqrt2}$ (written $g_{\\sqrt2}$, a kernel with parameter $q=\\sqrt2$ whose continuous transform has analytic index $\\eta(g_{\\sqrt2})=1$), $G_{\\sqrt2}$ is a RAF and $\\alpha(G_{\\sqrt2})=1/2$. By the paper's Lemma (trace equivalence) and Conditional Theorem, this is equivalent to two estimates on a block variable $Q_n^{(p)}$ with $p=1-\\beta$: (LOW) $Q_n^{(p)}=o(n^p)$ for $1/2<p\\le1$, and (ABS) $Q_n^{(p)}=O_{p,\\varepsilon}(n^{1/2+\\varepsilon})$ for $p\\le1/2$.\n\nAMBIGUITY / MISSING DATA: the excerpt does not define the kernel $G_{\\sqrt2}$ (it involves a \"layer pairing\" and an \"odd core\", which suggests a construction built from floor functions with $q=\\sqrt2$). It also omits the block variable $Q_n$, the transform $g^*$, and the exact form of the \"absorbed\" condition. The statement cannot be fixed without the paper.",
+   "source_tex": "\\label{conj:sqrt2_collapse}\n$\\alpha(g_{\\sqrt2})=\\tfrac12$.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2609.09366-05",
+   "label": "conj:anti_hlr",
+   "attribution": "Anti-HLR",
+   "statement": "**Broken harmonic function (BHF).** A bounded function $g:(0,1]\\to\\mathbb R$ is a BHF if there are a real sequence $1=u_1>u_2>\\cdots$ with $u_n\\to0$ and an increasing sequence $v_n>0$ with $\\sup_n u_nv_n<\\infty$ such that $g(x)=v_nx$ for $u_{n+1}<x\\le u_n$. Examples: the Ingham function $g(x)=x\\lfloor 1/x\\rfloor$ ($u_i=1/i$, $v_i=i$), and $g_\\lambda$ ($u_i=\\lambda^{1-i}$, $v_i=\\lambda^{i-1}$).\n\n**Associated sequence.** (The excerpt does not give this definition; it is taken from Cloitre 2016 / the book's Definition \"HLR\", and its exact normalisation should be checked against the source.) Define $(a_n)_{n\\ge1}$ recursively by $\\sum_{k=1}^{n} a_k\\, g(k/n)=1$ for all $n\\ge1$. This is solvable because $g(1)=v_1\\neq0$.\n\n**HLR criterion.** $g$ satisfies HLR if $n a_n=o(n^{\\varepsilon})$ for every $\\varepsilon>0$. The strong form asks $na_n=O(1)$.\n\n**Transform.** $g^*(z)$ is the Mellin-type transform of $g$ used in the source, presumably $g^*(z)=\\int_0^1 g(x)x^{-z-1}\\,dx$ or a normalised variant. For the Ingham function this makes $(1-z)g^*(z)$ proportional to $\\zeta(z)$ up to elementary factors. The excerpt does not give the exact formula.\n\n**Conjecture (Anti-HLR, Cloitre 2016, §3).** Let $g$ be a BHF such that $\\lim_{x\\to0^+}g(x)$ exists and is nonzero, and such that $(1-z)g^*(z)$ satisfies a \"functional equation of Riemann type\", meaning symmetry under $z\\mapsto 1-z$ with gamma factors. The excerpt does not make this precise. If $g^*$ has a zero in the half plane $\\operatorname{Re} z<1/2$, then $g$ does not satisfy the HLR criterion.\n\nEquivalent contrapositive: if such a $g$ satisfies HLR, then all nontrivial zeros of $g^*$ lie on $\\operatorname{Re} z=1/2$.\n\nThe source says the open content is the critical-strip range $1/2<\\operatorname{Re}s\\le1$ (equivalently, by symmetry, zeros in $0\\le\\operatorname{Re}<1/2$). Zeros with $\\operatorname{Re}s>1$ are handled unconditionally for the Davenport–Heilbronn kernel. That kernel is only an instance once the monotonicity of $v_n$ is relaxed.",
+   "source_tex": "{Cloitre2016}}]\n\\label{conj:anti_hlr}\nLet $g$ be a broken harmonic function\\index[terms]{broken harmonic function} for which the limit\n$\\lim_{x\\to0}g(x)$ exists and is nonzero, and for which the product\n$(1-z)g^*(z)$ satisfies a functional equation of Riemann\\index[names]{Riemann, B.} type. If $g^*$ has a zero in\nthe half plane $\\Re z<\\tfrac12$, then $g$ does not satisfy the HLR\ncriterion.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2609.09366-06",
+   "label": "conj:ingham_equilibrium",
+   "attribution": "Equilibrium of the Ingham function",
+   "statement": "Setting (Cloitre, Regular Arithmetic Functions). For a kernel $G(n,k)$ on integers $1\\le k\\le n$ with $G(n,n)\\neq0$ and a real $\\beta$, define $(a_k)$ recursively by $\\sum_{k\\le n} a_k G(n,k)=n^{-\\beta}$ for all $n\\ge1$. $G$ is called regular with index $\\alpha(G)$ if the partial sums $A(n)=\\sum_{k\\le n}a_k$ switch behaviour at a single exponent $\\alpha(G)$: for $\\beta<\\alpha(G)$ they reproduce the forced rate $n^{-\\beta}$, and for $\\beta>\\alpha(G)$ they decay at the fixed rate $n^{-\\alpha(G)}$ (the threshold rate absorbs the forcing). The Ingham kernel is $G(n,k)=\\Phi(n/k)$ with $\\Phi(x)=\\lfloor x\\rfloor/x$, i.e. $G(n,k)=(k/n)\\lfloor n/k\\rfloor$. The paper proves that $\\alpha(\\Phi)=1/2$ iff the Riemann hypothesis holds. For a gauge $f$ (here $f(x)=q^x+1$, $q\\ge2$ an integer) the paper defines a gauged recurrence, in which the ratios $n/k$ and the forcing $n^{-\\beta}$ are replaced by expressions in $f(n)$ and $f(k)$ (for example the forcing $f(n)^{-\\beta}$ and the rate $f(n)^{-1/2}$). From it comes a gauged index $\\alpha_f(\\Phi)$, which the paper proves equal to $1/2$ unconditionally. AMBIGUITY: the excerpt does not give the exact form of the gauged relation, nor a rigorous definition of 'regular' or of the index (limit, lim sup, or something else). Conjecture: for every integer $q\\ge2$ and $f(x)=q^x+1$, $\\alpha_f(\\Phi)=\\alpha(\\Phi)$. Since $\\alpha_f(\\Phi)=1/2$ is proved, the conjecture is equivalent to $\\alpha(\\Phi)=1/2$, that is, to the Riemann hypothesis, as the author states.",
+   "source_tex": "\\label{conj:ingham_equilibrium}\nLet $f(x)=q^{x}+1$ with $q\\ge2$ an integer. Then the Ingham function is in\nequilibrium with respect to $f$,\n\\[\n\\alpha_f(\\Phi)=\\alpha(\\Phi).\n\\]",
+   "self_contained": false,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2609.09366-07",
+   "label": "conj:ortho_spectral",
+   "attribution": null,
+   "statement": "Setting (reconstructed; the excerpt does not restate the definition). The orthorecursive expansion of unity (Kalmynin–Kosenko) is the real sequence $(c_n)_{n\\ge1}$ obtained by expanding the constant function $1$ orthorecursively in $L^2[0,1]$ with respect to the monomials $x^{n-1}$: $c_N$ is chosen so that $\\langle 1-\\sum_{n\\le N}c_n x^{n-1},\\,x^{N-1}\\rangle=0$. Equivalently, it is the unique solution of the triangular system $\\sum_{n=1}^{N} \\frac{c_n}{N+n-1}=\\frac1N$ for all $N\\ge1$. The excerpt's identities, which involve $1/(N+n-1)$ and $1/(N+n)$, are consistent with this normalization, but it should be checked against Kalmynin–Kosenko and Cloitre's \"CloitreOrtho\". Let $C_N=\\sum_{n\\le N}c_n$. In the paper, $\\rho_1=\\alpha_1+i\\beta_1$ is the \"first zero\" (with $1<\\alpha_1<2$, $\\alpha_1=1.34651\\ldots$) of an auxiliary Mellin-type function $g^*$ attached to the kernel (Proposition prop:ortho_first_zero). Neither $g^*$ nor the exact characterization of $\\rho_1$ (which pair, the conjugate convention, the value of $\\beta_1$) appears in the excerpt. This is an ambiguity the source must resolve.\n\nConjecture. There exist $\\kappa\\in\\mathbb C\\setminus\\{0\\}$ and $\\sigma>\\alpha_1$ such that\n$$c_n=2\\,\\mathrm{Re}\\big(\\kappa\\,n^{-1-\\rho_1}\\big)+O\\big(n^{-1-\\sigma}\\big)=B\\,n^{-1-\\alpha_1}\\sin(\\beta_1\\log n+\\varphi)+O\\big(n^{-1-\\sigma}\\big)$$\nfor some real $B\\ne0$ and some $\\varphi$. In particular the exact pointwise decay exponent of $c_n$ is $1+\\alpha_1=2.34651\\ldots$ and not $7/3$. Known results: $c_N=O(N^{-2})$, and the partial-sum analogue $C_N$ (equivalently $A(x)=-2\\mathrm{Re}(C_1x^{-\\rho_1})+O(x^{-2}\\log x)$) is proved in the paper. What is missing is control of the first differences of the remainder and the non-vanishing of the amplitude.",
+   "source_tex": "\\label{conj:ortho_spectral}\nThere exist a nonzero constant $\\kappa\\in\\C$ and $\\sigma>\\alpha_1$ such that\n\\begin{equation}\\label{eq:ortho_spectral}\nc_n=2\\Re\\big(\\kappa\\,n^{-1-\\rho_1}\\big)+\\mathcal{O}\\big(n^{-1-\\sigma}\\big)\n=B\\,n^{-1-\\alpha_1}\\sin\\big(\\beta_1\\log n+\\varphi\\big)\n+\\mathcal{O}\\big(n^{-1-\\sigma}\\big)\n\\end{equation}\nfor some real constants $B\\neq0$ and $\\varphi$. In particular the pointwise\ndecay exponent is $1+\\alpha_1=2.34651\\ldots$ and not $7/3=2.33333\\ldots$",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2609.09366-08",
+   "label": "conj:G_index_revised",
+   "attribution": null,
+   "statement": "Fix a real $\\beta$. Define $a_1,a_2,\\dots$ and $A(n)=\\sum_{k\\le n}a_k$ (with $A(0)=0$) recursively by $a_1=1$ and, for $p\\ge1$,\n$$2p\\,a_{2p}+A(p-1)=d_\\beta(2p),\\qquad (2p+1)\\,a_{2p+1}+A(p)+\\tfrac p2\\,a_p=d_\\beta(2p+1),$$\nwhere $d_\\beta(n)=n^{1-\\beta}-(n-1)^{1-\\beta}$ for $n\\ge2$. Equivalently, the generating function $F_\\beta(z)=\\sum a_nz^n$ satisfies $zF_\\beta'(z)+\\frac{z}{1-z}F_\\beta(z^2)+\\frac{z^3}{2}F_\\beta'(z^2)=(1-z)\\mathrm{Li}_{\\beta-1}(z)$. Equivalently, $(\\mathcal L A)_n=d_\\beta(n)$ with $(\\mathcal LU)_1=U_1$, $(\\mathcal LU)_{2p}=2p(U_{2p}-U_{2p-1})+U_{p-1}$, $(\\mathcal LU)_{2p+1}=(2p+1)(U_{2p+1}-U_{2p})+U_p+\\frac p2(U_p-U_{p-1})$. This sequence comes from a kernel $g$ that the excerpt does not define explicitly. Put $P(z)=z-(1-z/4)2^z$. Note that $P(2)=0$ and $P'(2)=2-2\\log 2$.\n\nConjecture (Cloitre):\n(i) For every $\\beta<2$, $A(n)=\\frac{1}{g^*(\\beta)}n^{-\\beta}+o(n^{-\\beta})$.\n(ii) At $\\beta=2$, $A(n)=-\\frac{1}{2-2\\log 2}\\,n^{-2}\\log n+O(n^{-2})$.\n(iii) For every $\\beta>2$, $A(n)=O_\\beta(n^{-2})$.\nTogether these say that the regularity index and $\\eta(g)$ both equal $2$.\n\nAmbiguity: the transform $g^*$ and the quantity $\\eta(g)$ are not defined in the excerpt. A heuristic averaging of the recurrence gives $1/g^*(\\beta)=(\\beta-1)/P(\\beta)$, i.e. $g^*(\\beta)=P(\\beta)/(\\beta-1)$. This is consistent with $\\beta=0$ and with the constant in (ii), but it is a reconstruction and was not checked against the source. Implicitly, (i)–(iii) require every zero of $P$ other than $2$ to satisfy $\\operatorname{Re}\\ge 2$. The text says the nonreal zeros are $2\\pm it_k$, which gives oscillating terms $n^{-2\\pm it_k}$.",
+   "source_tex": "\\label{conj:G_index_revised}\nThe kernel $g$ has $\\alpha(g)=\\eta(g)=2$. For every $\\beta<2$,\n\\[\nA(n)=\\frac{1}{g^*(\\beta)}n^{-\\beta}+o(n^{-\\beta}).\n\\]\nAt the endpoint,\n\\[\nA(n)=-\\frac{1}{2-2\\log2}\\,n^{-2}\\log n+\\mathcal O(n^{-2}).\n\\]\nFor every $\\beta>2$, one has $A(n)=\\mathcal O_\\beta(n^{-2})$.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2609.09366-09",
+   "label": "conj:J_main",
+   "attribution": null,
+   "statement": "Let $G(n,k)=\\tfrac12\\bigl(1+\\gcd(n,k)/n\\bigr)$ for integers $1\\le k\\le n$. Fix $\\beta>0$ and define the real sequence $(a_k)_{k\\ge1}$ recursively (rank by rank; this is always possible since $G(n,n)=1\\neq0$) by\n$$\\sum_{k=1}^{n} a_k\\,G(n,k)=n^{-\\beta}\\qquad(n\\ge1).$$\nLet $A(n)=\\sum_{k\\le n}a_k$. Equivalently, $A(n)+\\frac1n\\sum_{k\\le n}a_k\\gcd(n,k)=2n^{-\\beta}$; with $A_d(m)=\\sum_{\\ell\\le m}a_{d\\ell}$, this reads $A(n)+\\frac1n\\sum_{d\\mid n}\\varphi(d)A_d(n/d)=2n^{-\\beta}$.\n\nConjecture: (i) for every $0<\\beta<1$, $A(n)\\sim 2n^{-\\beta}$ as $n\\to\\infty$; (ii) for every $\\beta\\ge1$ and every $\\varepsilon>0$, $A(n)=O_{\\beta,\\varepsilon}(n^{-1+\\varepsilon})$.\n\nIn the paper's terminology this says the kernel is a \"regular arithmetic function\" with regularity index $\\alpha(G)=1$: below the exponent 1 the partial sums reproduce the forced rate (up to the constant $2=1/G^*$), and above it they are absorbed at rate $n^{-1+\\varepsilon}$. The paper's general definition of the index is not fully reproduced in the excerpt; the concrete content (i)–(ii) is taken as the statement.",
+   "source_tex": "\\label{conj:J_main}\n$\\alpha(G)=1$. For $0<\\beta<1$, $A(n)\\sim 2n^{-\\beta}$, and for $\\beta\\ge 1$,\n$A(n)=\\mathcal{O}_\\eps(n^{-1+\\eps})$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Analytic Number Theory"
+}

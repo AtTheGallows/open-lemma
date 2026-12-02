@@ -1,0 +1,65 @@
+{
+ "arxiv": "2604.02964",
+ "version": "v2",
+ "title": "The record statistic and forward stability of Schubert products",
+ "authors": [
+  "Andrew Hardt",
+  "Reuven Hodges",
+  "Hanzhang Yin"
+ ],
+ "date": "2026-04-03",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "We initiate a probabilistic study of forward stability for products of Schubert polynomials through the record statistic (left-to-right maxima) of permutations. Building on the explicit record formula for forward stability obtained by Hardt and Wallach, we study random pairs of permutations drawn from three natural families: uniform permutations, Grassmannian permutations, and Boolean permutations. For each family, we determine record probabilities and use them to analyze the asymptotic behavior of forward stability. For uniform and Grassmannian permutations, we obtain asymptotics for the mean together with limiting distribution results. For Boolean permutations, we prove linear-order growth of the mean, and our analysis also produces an explicit time-inhomogeneous Markov chain that yields an exact linear-time uniform sampler. Beyond these cases, we prove that the record-set statistic is equidistributed on the avoidance classes of $132$ and $231$, and consequently the corresponding forward stability distributions coincide. We conclude with conjectures for numerous further permutation classes and a conjectural recursive criterion for when two avoidance classes have the same record-set distribution.",
+ "problems": [
+  {
+   "id": "2604.02964-01",
+   "label": "conj:fs-rdense",
+   "attribution": "Record-dense regime",
+   "statement": "Notation. For $w\\in S_n$, a record (left-to-right maximum) is a position $i$ with $w(i)>w(j)$ for all $j<i$. For $u,v\\in S_n$, $\\mathrm{FS}(u,v)$ is the forward stability of the product of Schubert polynomials $\\mathfrak S_u\\mathfrak S_v$. Roughly, it is the least $m$ such that the Schubert expansion of $\\mathfrak S_{1^m\\times u}\\,\\mathfrak S_{1^m\\times v}$, or the equivalent shifted product, is stable in the sense of Hardt–Wallach. Hardt and Wallach give an explicit formula for $\\mathrm{FS}(u,v)$ in terms of the record sets of $u$ and $v$. **AMBIGUITY:** neither that formula nor the exact definition or normalization of FS (shift by $1^m$, the convention $\\mathrm{FS}\\in[n,2n]$) appears in the excerpt. They must be taken from Hardt–Wallach and from the paper. The excerpt only implies that $n\\lesssim \\mathbb E[\\mathrm{FS}]\\lesssim 2n$.\n\nClasses:\n- $\\mathcal B_n$: Boolean permutations, i.e. those avoiding $321$ and $3412$.\n- $\\mathrm{CoGr}_n$: coGrassmannian permutations. The excerpt does not define them. The standard reading is permutations whose inverse is Grassmannian (at most one descent), or permutations with at most one ascent; the paper's convention must be checked.\n- $\\mathrm{Av}_n(321)$: the $321$-avoiding permutations.\n\nConjecture. Let $u,v$ be independent and uniform in the class. As $n\\to\\infty$:\n(a) if the class is $\\mathcal B_n$, then $\\mathbb E[\\mathrm{FS}(u,v)] = n+3+o(1)$;\n(b) if the class is $\\mathrm{CoGr}_n$, then $\\mathbb E[\\mathrm{FS}(u,v)] = n+\\pi^{-1/2}\\sqrt n+O(1)$;\n(c) if the class is $\\mathrm{Av}_n(321)$, then there is a constant $c_{321}\\in[0.92,0.94]$ with $\\mathbb E[\\mathrm{FS}(u,v)] = n+c_{321}\\sqrt n+O(1)$.",
+   "source_tex": "\\label{conj:fs-rdense}\nAs $n\\to\\infty$, the following hold.\n\\begin{enumerate}[label=(\\alph*)]\n\\item (Boolean, refined constant term.) If $u,v\\sim \\Unif{\\mathcal B_n}$, then\n\\[\n\\E{\\FS(u,v)}\\;=\\;n+3+o(1).\n\\]\n\n\\item (CoGrassmannian.) If $u,v\\sim \\Unif{\\CoGr_n}$, then\n\\[\n\\E{\\FS(u,v)}\\;=\\;n+\\frac{1}{\\sqrt{\\pi}}\\sqrt{n}+O(1).\n\\]\n\n\\item ($321$-avoiding.) If $u,v\\sim \\Unif{\\Av_n(321)}$, then there exists a constant $c_{321}\\in[0.92,0.94]$ such that\n\\[\n\\E{\\FS(u,v)}\\;=\\;n+c_{321}\\sqrt{n}+O(1).\n\\]\n\n\\end{enumerate}",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2604.02964-02",
+   "label": "conj:fs-rint",
+   "attribution": "Intermediate record regime",
+   "statement": "Notation. For permutations $u,v\\in S_n$, $\\mathrm{FS}(u,v)$ is the forward stability of the product of Schubert polynomials $\\mathfrak S_u\\mathfrak S_v$, as defined by Hardt and Wallach. Roughly, it is the threshold beyond which the Schubert expansion of $\\mathfrak S_{1^m\\times u}\\,\\mathfrak S_{1^m\\times v}$ (shifting both permutations forward) stabilizes. Hardt and Wallach give an explicit formula for it in terms of the record sets (left-to-right maxima) of $u$ and $v$. That formula is NOT reproduced in the excerpt, so the precise definition and normalization of $\\mathrm{FS}$ must be taken from Hardt–Wallach. In the paper's normalization, $n\\le \\mathrm{FS}(u,v)\\le 2n$ (approximately).\n\nA position $i$ is a record of $w$ if $w(i)>w(j)$ for all $j<i$.\n\nThe two permutation families are:\n- $\\mathrm{Sm}_n=\\mathrm{Av}_n(3412,4231)$, the smooth permutations.\n- $\\mathrm{Lev}_n$, the maximal Levi-spherical permutations. Let $I(w)=\\{i\\in[n-1]: w^{-1}(i)>w^{-1}(i+1)\\}$, and let $w_0(I(w))$ be the longest element of the parabolic subgroup $W_{I(w)}$. Then $w\\in\\mathrm{Lev}_n$ iff $w_0(I(w))\\,w$ is Boolean, i.e. avoids $321$ and $3412$.\n\nConjecture. Draw $u,v$ independently and uniformly at random.\n(a) If $u,v\\sim\\mathrm{Unif}(\\mathrm{Sm}_n)$, there is a constant $c_{\\mathrm{sm}}\\in[1.35,1.40]$ with $\\mathbb E[\\mathrm{FS}(u,v)]=c_{\\mathrm{sm}}n+o(n)$.\n(b) If $u,v\\sim\\mathrm{Unif}(\\mathrm{Lev}_n)$, then $\\mathbb E[\\mathrm{FS}(u,v)]=\\tfrac54 n+O(1)$.",
+   "source_tex": "\\label{conj:fs-rint}\nAs $n\\to\\infty$, the following hold.\n\\begin{enumerate}[label=(\\alph*)]\n\\item (Smooth.) If $u,v\\sim \\Unif{\\Sm_n}$, then there exists a constant $c_{\\mathrm{sm}}\\in[1.35,1.40]$ such that\n\\[\n\\E{\\FS(u,v)} \\;=\\; c_{\\mathrm{sm}}\\,n + o(n).\n\\]\n\n\\item (Maximal Levi-spherical.) If $u,v\\sim \\Unif{\\Lev_n}$, then\n\\[\n\\E{\\FS(u,v)} \\;=\\; \\frac{5}{4}\\,n + O(1).\n\\]\n\\end{enumerate}",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2604.02964-03",
+   "label": "conj:fs-rsparse",
+   "attribution": "Record-sparse regime",
+   "statement": "For permutations $u,v\\in S_n$ let $\\mathrm{FS}(u,v)$ denote the forward stability of the Schubert product $\\mathfrak S_u\\mathfrak S_v$, as defined by Hardt and Wallach, i.e. the integer given by their explicit \"record formula\", which expresses $\\mathrm{FS}(u,v)$ in terms of the record indicators $\\mathcal R_j(u),\\mathcal R_j(v)$ ($\\mathcal R_j(w)=1$ iff $w(j)>w(i)$ for all $i<j$, i.e. position $j$ is a left-to-right maximum). Empirically $n\\le \\mathrm{FS}(u,v)\\le 2n$. **Caveat: the excerpt does not reproduce the definition of forward stability or the record formula; the statement depends on Hardt–Wallach's precise definition (including the indexing convention, e.g. whether $u,v\\in S_n$ are embedded in $S_\\infty$, and the exact additive normalisation), which must be taken from that paper.**\n\nClasses: $\\mathrm{Av}_n(\\pi)$ = permutations of $[n]$ avoiding the pattern $\\pi$; $\\mathcal F_n$ = \"fireworks\" permutations; $\\mathrm{Vex}_n$ = vexillary (2143-avoiding) permutations; $\\mathrm{CoVex}_n$ = covexillary (3412-avoiding) permutations. (The definitions of fireworks permutations are not given in the excerpt; standard: permutations whose decreasing runs have increasing initial elements.) $u,v$ are drawn independently and uniformly from the indicated class.\n\nConjecture (record-sparse regime). As $n\\to\\infty$:\n(a) $u,v\\sim\\mathrm{Unif}(\\mathrm{Av}_n(231))$: $\\mathbb E[\\mathrm{FS}(u,v)]=2n-5+o(1)$.\n(b) $u,v\\sim\\mathrm{Unif}(\\mathrm{Av}_n(132))$: $\\mathbb E[\\mathrm{FS}(u,v)]=2n-5+o(1)$.\n(c) $u,v\\sim\\mathrm{Unif}(\\mathcal F_n)$: $\\mathbb E[\\mathrm{FS}(u,v)]=2n-\\frac{2n}{\\log n-\\log\\log n}+o(n/\\log n)$.\n(d) $u,v\\sim\\mathrm{Unif}(\\mathrm{Vex}_n)$: $\\mathbb E[\\mathrm{FS}(u,v)]=2n-O(\\sqrt n)$.\n(e) $u,v\\sim\\mathrm{Unif}(\\mathrm{CoVex}_n)$: there is a constant $c_{\\mathrm{cov}}\\in[6,9]$ with $\\mathbb E[\\mathrm{FS}(u,v)]=2n-c_{\\mathrm{cov}}-o(1)$.\n\n(The paper proves that record sets are equidistributed on $\\mathrm{Av}_n(132)$ and $\\mathrm{Av}_n(231)$, so (a) and (b) are equivalent.)",
+   "source_tex": "\\label{conj:fs-rsparse}\nAs $n\\to\\infty$, the following hold.\n\\begin{enumerate}[label=(\\alph*)]\n\\item ($231$-avoiding.) If $u,v\\sim \\Unif{\\Av_n(231)}$, then\n\\[\n\\E{\\FS(u,v)}\\;=\\;2n-5+o(1).\n\\]\n\n\\item ($132$-avoiding.) If $u,v\\sim \\Unif{\\Av_n(132)}$, then\n\\[\n\\E{\\FS(u,v)}\\;=\\;2n-5+o(1).\n\\]\n\n\\item (Fireworks.) If $u,v\\sim \\Unif{\\mathcal F_n}$, then\n\\[\n\\E{\\FS(u,v)}\n\\;=\\;\n2n-\\frac{2n}{\\log n-\\log\\log n}\n+o\\!\\left(\\frac{n}{\\log n}\\right).\n\\]\n\n\\item (Vexillary.) If $u,v\\sim \\Unif{\\Vex_n}$, then\n\\[\n\\E{\\FS(u,v)} \\;=\\; 2n - O(\\sqrt{n}).\n\\]\n\n\\item (Covexillary.) If $u,v\\sim \\Unif{\\CoVex_n}$, then there exists a constant $c_{\\mathrm{cov}}\\in[6,9]$ such that\n\\[\n\\E{\\FS(u,v)} \\;=\\; 2n - c_{\\mathrm{cov}} - o(1).\n\\]\n\\end{enumerate}",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2604.02964-04",
+   "label": "conj:record-equivalence-recursive",
+   "attribution": "Recursive criterion for record-equivalence",
+   "statement": "**Definiciones.** Para una permutación $w\\in S_n$, escrita en notación de una línea, una posición $j\\in[n]$ es un *récord* (máximo de izquierda a derecha) si $w(j)>w(i)$ para todo $i<j$; en particular la posición 1 siempre es récord. Se escribe $\\mathrm{Rec}(w)\\subseteq[n]$ para el conjunto de posiciones récord. $\\mathrm{Av}_n(\\pi)$ denota el conjunto de las $w\\in S_n$ que evitan el patrón clásico $\\pi$. Para una palabra $a$ con entradas distintas, $\\mathrm{std}(a)$ es la permutación con el mismo orden relativo.\n\nSean $\\pi,\\sigma\\in S_k$. Decimos que son *equivalentes por récords* si para todo $n\\ge k$ y todo $R\\subseteq[n]$ se cumple\n$$|\\{w\\in\\mathrm{Av}_n(\\pi):\\mathrm{Rec}(w)=R\\}|=|\\{w\\in\\mathrm{Av}_n(\\sigma):\\mathrm{Rec}(w)=R\\}|.$$\n\nPara $i\\in[k]$ se define $\\pi^{(i)}=\\mathrm{std}(\\text{palabra obtenida al borrar la entrada de }\\pi\\text{ en la posición }i)\\in S_{k-1}$, y $m_\\pi=\\pi^{-1}(k)$ es la posición de la entrada máxima.\n\n**Conjetura.** Fijado $k\\ge 2$, sean $\\pi,\\sigma\\in S_k$. Entonces $\\pi$ y $\\sigma$ son equivalentes por récords si y solo si se cumplen todas las condiciones siguientes:\n1. $\\mathrm{Rec}(\\pi)=\\mathrm{Rec}(\\sigma)$.\n2. $|\\mathrm{Av}_n(\\pi)|=|\\mathrm{Av}_n(\\sigma)|$ para todo $n\\ge k$ (equivalencia de Wilf).\n3. Si $m_\\pi=m_\\sigma$, entonces para todo $i\\in[k]$ con $i\\ne m_\\pi$, las permutaciones $\\pi^{(i)}$ y $\\sigma^{(i)}$ son equivalentes por récords en $S_{k-1}$.\n4. Si $k\\ge4$, $\\mathrm{Rec}(\\pi)=\\mathrm{Rec}(\\sigma)=[k-1]$ y $m_\\pi=m_\\sigma=k-1$, entonces $\\pi(k)=\\sigma(k)$.\n\n**Ambigüedades.**\n- En la condición (3), tal como está escrita, si $m_\\pi\\ne m_\\sigma$ no se impone ninguna condición sobre los menores de borrado. No queda claro si esto es intencionado o si se presupone que las condiciones (1) y (2) ya fuerzan $m_\\pi=m_\\sigma$.\n- Las condiciones (1) y (2) son necesarias de forma trivial: (1) se ve tomando $n=k$, y (2) sumando sobre $R$.\n- Los autores lo comprobaron exhaustivamente para $k\\le 8$ y $n\\le 15$.",
+   "source_tex": "\\label{conj:record-equivalence-recursive}\nFix $k\\ge 2$ and let $\\pi,\\sigma\\in S_k$. Then $\\pi$ and $\\sigma$ are record-equivalent if and only if all of the following hold:\n\\begin{enumerate}[label=\\textnormal{(\\arabic*)}]\n\\item \\textbf{Record-set agreement at rank $k$:}\n\\[\n\\Rec(\\pi)=\\Rec(\\sigma).\n\\]\n\n\\item \\textbf{Wilf-equivalence at rank $k$:}\n\\[\n|\\Av_n(\\pi)|=|\\Av_n(\\sigma)|\\qquad\\text{for all }n\\ge k.\n\\]\n\n\\item \\textbf{Non-max deletion minors are record-equivalent:} if $m_\\pi=m_\\sigma$, then for every $i\\in[k]$ with $i\\neq m_\\pi$,\n\\[\n\\pi^{(i)}\\ \\text{and}\\ \\sigma^{(i)}\\ \\text{are record-equivalent in }S_{k-1}.\n\\]\n\n\\item \\textbf{Terminal step when the maximum sits at $k-1$:} if $k\\ge 4$ and\n\\[\n\\Rec(\\pi)=\\Rec(\\sigma)=[k-1]\n\\qquad\\text{and}\\qquad\nm_\\pi=m_\\sigma=k-1,\n\\]\nthen\n\\[\n\\pi(k)=\\sigma(k).\n\\]\n\\end{enumerate}",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Permutations & Patterns"
+}

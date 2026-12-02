@@ -1,0 +1,63 @@
+{
+ "arxiv": "2610.36290",
+ "version": "v1",
+ "title": "Cops and Robbers on Graphs without Long or Short Holes",
+ "authors": [
+  "Alexander Clow"
+ ],
+ "date": "2026-10-26",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "In 2019, Sivaraman conjectured that every $P_k$-free graph has cop number at most $k-3$ for $k\\geq 5$. Chudnovsky, Norin, Seymour, and Turcotte proved $P_5$-free graphs have cop number at most $2$. For $k\\geq 6$ Sivaraman's conjecture remains widely open. There is little evidence to believe Sivaraman's conjecture is optimal, making the discovery of substantially better bounds interesting, even for subclasses of $P_k$-free graphs. We consider this problem for graphs with no long holes, which generalizes $P_k$-free graphs, that also have some forbidden shorter holes. Specifically, we show that for $t\\geq 13$, $(C_4,\\dots, C_{t}, C_k,C_{k+1},\\dots)$-free graphs have cop number at most $\\lceil \\frac{k-2}{\\lfloor \\frac{t}{4}\\rfloor }\\rceil+1$. Taking $C_{k-1}$, which has cop number $2$ whenever $k\\geq 5$, demonstrates that this bound is tight up to a small constant factor for infinity many pairs $k$ and $t$. The proof relies on showing that in graphs without short holes, the closed neighbourhood of a short induced path can be guarded by $1$ cop, even when these paths are not geodesics. Additionally, for $t\\geq 2$ we show that $(C_{t+2},C_{t+3},C_k, C_{k+1},\\dots, )$-free graphs have cop number at most $(t-1)\\lceil \\frac{(k-2)}{t}\\rceil$. This show that $(C_4,C_5,C_k,C_{k+1},\\dots)$-free graphs have cop number at most $\\lceil \\frac{k-2}{2}\\rceil$, extending work by Clow and Meger on $(P_k,\\text{claw}, \\text{butterfly}, C_4,C_5)$-free graphs to a substantially more general class.",
+ "problems": [
+  {
+   "id": "2610.36290-01",
+   "label": "Conj: main",
+   "attribution": "Sivaraman",
+   "statement": "All graphs are finite, simple, undirected and **connected**. The source does not state connectedness explicitly, but the cop number is normally defined only for connected graphs, and the background it cites (Joret–Kamiński–Theis, Sivaraman) is phrased for connected graphs. Under the alternative convention, where a disconnected graph's cop number is the sum or the maximum over its components, the statement is equivalent or follows directly from the connected case.\n\n**Game.** In the game of Cops and Robbers on $G$, $m$ cops first choose starting vertices (repetitions allowed), and then the robber chooses one. The two sides then alternate turns, cops first. On the cops' turn, each cop either moves to an adjacent vertex or stays put. On the robber's turn, the robber does the same. The cops win if at some point a cop occupies the robber's vertex. Both players have perfect information.\n\n**Cop number.** The cop number $c(G)$ is the smallest $m$ such that $m$ cops have a winning strategy.\n\n**$P_k$-free.** $P_k$ is the path on $k$ vertices. $G$ is $P_k$-free if no induced subgraph of $G$ is isomorphic to $P_k$.\n\n**Conjecture (Sivaraman, 2019).** For every integer $k\\ge 5$ and every connected $P_k$-free graph $G$, $c(G)\\le k-3$.\n\n**Known results.** Every connected $P_k$-free graph satisfies $c(G)\\le k-2$ (Joret–Kamiński–Theis; Sivaraman). The case $k=5$ was proved by Chudnovsky, Norin, Seymour and Turcotte. The conjecture is open for every $k\\ge 6$; the first open case is that every connected $P_6$-free graph has $c(G)\\le 3$.",
+   "source_tex": "\\label{Conj: main}\n    For all $k\\geq 5$, if $G$ is $P_k$-free, then $c(G) \\leq k - 3$.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2610.36290-02",
+   "label": "Conj: no short no long",
+   "attribution": null,
+   "statement": "All graphs are finite and simple. A hole is an induced cycle of length at least 4; $C_\\ell$ denotes the cycle on $\\ell$ vertices. For a family $\\mathcal F$ of graphs, $G$ is $\\mathcal F$-free if it has no induced subgraph isomorphic to a member of $\\mathcal F$. The cop number $c(G)$ is the minimum number of cops that guarantee capture of the robber in the standard Cops and Robbers game on $G$ (cops choose positions first, then the robber; players alternate; on each move every piece either stays or moves to an adjacent vertex; the cops win if some cop occupies the robber's vertex). For disconnected graphs, take $c(G)$ to be the maximum over components (the usual convention; the paper does not specify it).\n\nConjecture. There exists an absolute integer $N$ such that for all integers $k \\ge t \\ge 4$, every graph $G$ with no induced $C_\\ell$ for $\\ell \\in \\{4,5,\\dots,t\\} \\cup \\{k, k+1, k+2, \\dots\\}$ (i.e. every hole of $G$ has length in $\\{t+1,\\dots,k-1\\}$) satisfies\n$$c(G) \\le \\frac{2k}{t} + N.$$\n\nRemarks: when $k \\le t+1$ the class consists of chordal graphs (cop number 1), so the content is in the regime $k \\ge t+2$. The paper proves $c(G) \\le \\lceil (k-2)/\\lfloor t/4 \\rfloor \\rceil + 1$ for $t \\ge 13$; the conjecture improves the constant $4$ in the multiplicative factor to $2$ (up to an additive constant). The original LaTeX contains the typo \"$C_{k+1,\\dots}$\", read as \"$C_{k+1}, C_{k+2}, \\dots$\".",
+   "source_tex": "\\label{Conj: no short no long}\n    There exists an integer $N$ such that\n    for all $k\\geq t\\geq 4$,\n    every\n    $(C_4,\\dots, C_{t}, C_k, C_{k+1,\\dots,})$-free\n    graph $G$ has cop number\n    \\[\n    c(G)  \\leq   \\frac{2k}{t} + N.\n    \\]",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2610.36290-03",
+   "label": "Conj: Meta-conj",
+   "attribution": null,
+   "statement": "All graphs are finite and simple. A class $\\mathcal{H}$ of graphs is hereditary if it is closed under isomorphism and under taking induced subgraphs. For a graph $G$, $c(G)$ denotes the cop number of $G$ in the Cops and Robbers game (cops and robber move alternately along edges or stay put, with perfect information; $c(G)$ is the minimum number of cops that guarantees capture). For a disconnected graph, take the maximum over its components, which is the usual convention. $\\mathrm{tw}$ denotes treewidth.\n\nConjecture (Clow, posed as a 'meta conjecture'): Let $\\mathcal{H}$ be a hereditary class of graphs. Suppose that for every integer $t\\ge 1$ there is a constant $w(t)$ such that every graph $G\\in\\mathcal{H}$ with no subgraph isomorphic to $K_t$ and no subgraph isomorphic to $K_{t,t}$ has $\\mathrm{tw}(G)\\le w(t)$. Then there is a constant $C$ with $c(G)\\le C$ for all $G\\in\\mathcal{H}$.\n\nAmbiguity: the source does not say whether '$(K_t,K_{t,t})$-free' means forbidding induced copies or arbitrary (not necessarily induced) subgraphs. For $K_t$ the two readings coincide. For $K_{t,t}$ they do not, but the conditions are equivalent up to a change of $t$, by Ramsey's theorem in the presence of $K_t$-freeness. So the hypothesis is the same under either reading. The author also says that 'hereditary' may be too strong a notion and that the conjecture might hold only for some more restricted kind of graph class.",
+   "source_tex": "\\label{Conj: Meta-conj}\n    Let $\\mathcal{H}$ be a hereditary class of graphs.\n    If\n    for all $t$ the subset of $\\mathcal{H}$ that is $(K_t,K_{t,t})$-free\n    has bounded treewidth,\n    then $\\mathcal{H}$ has bounded cop number.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2610.36290-04",
+   "label": "Conj: construction is correct",
+   "attribution": null,
+   "statement": "All graphs are finite and simple. A hole is an induced cycle of length at least 4, and $C_\\ell$ denotes the cycle on $\\ell$ vertices. A graph $G$ is $(C_k, C_{k+1}, \\dots)$-free if it has no induced cycle of length $\\ell$ for any $\\ell \\ge k$, i.e. it has no hole of length at least $k$.\n\nThe cop number $c(G)$ is the minimum number of cops that guarantees capture of the robber in the standard game of Cops and Robbers. The cops choose their starting vertices, then the robber chooses theirs. Players then alternate moves, and each move consists of staying put or moving to an adjacent vertex. The cops win if some cop eventually occupies the robber's vertex.\n\nThe paper does not specify a convention for disconnected graphs. The standard convention is that $G$ is connected; equivalently, $c(G)$ is the maximum of $c$ over the components of $G$.\n\n**Conjecture.** There exists an absolute integer $N$ such that for every integer $k$ (implicitly $k \\ge 4$) and every $(C_k, C_{k+1}, \\dots)$-free graph $G$,\n$$c(G) \\le \\frac{k}{2} + N.$$\n\n**Remarks.**\n- This statement implies Sivaraman's conjecture, that $P_k$-free graphs have $c \\le k-3$, for all sufficiently large $k$, because $P_k$-free graphs have no hole of length at least $k+1$.\n- According to the author, a construction in prior work (Clow, 2026) shows that this bound would be tight up to the choice of $N$.",
+   "source_tex": "\\label{Conj: construction is correct}\n    There exists an integer $N$ such that for all $k$,\n    if $G$ is a $(C_k,C_{k+1},\\dots)$-free graph, then\n    $c(G) \\leq \\frac{k}{2}+N$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Graph Theory"
+}

@@ -1,0 +1,52 @@
+{
+ "arxiv": "2607.27702",
+ "version": "v1",
+ "title": "Schur Eisenstein series and Schur MacMahon series",
+ "authors": [
+  "Henrik Bachmann",
+  "Jinbo Yu"
+ ],
+ "date": "2026-07-30",
+ "category": "math.NT",
+ "area": "Number Theory",
+ "abstract": "We introduce and study two partition-indexed families of quasimodular forms obtained from Schur functions: Schur Eisenstein series and Schur MacMahon series. An explicit transition between them can be interpreted as a convolution in a Faà di Bruno Hopf algebra of symmetric functions. We discuss the classical sl2-action and prove that Schur Eisenstein series for partitions with parts of size at most 3 give a basis for quasimodular forms. Further, we conjecture that the Schur MacMahon series span all quasimodular forms with integral coefficients.",
+ "problems": [
+  {
+   "id": "2607.27702-01",
+   "label": "mainconj:integralspan",
+   "attribution": null,
+   "statement": "Let $E_k = 1 - \\frac{2k}{B_k}\\sum_{n\\ge1}\\sigma_{k-1}(n)q^n$ for even $k\\ge2$ (so $E_2=1-24\\sum\\sigma_1(n)q^n$, $E_4=1+240\\sum\\sigma_3(n)q^n$, $E_6=1-504\\sum\\sigma_5(n)q^n$). Let $\\mathcal M=\\mathbb Q[E_2,E_4,E_6]\\subset\\mathbb Q[[q]]$ be the ring of quasimodular forms (all weights, not necessarily homogeneous), and let $\\mathcal M_{\\mathbb Z}:=\\mathcal M\\cap\\mathbb Z[[q]]$ (this lattice is not graded by weight; e.g. $(1-E_2)/24=\\sum\\sigma_1(n)q^n\\in\\mathcal M_{\\mathbb Z}$ but its homogeneous components are not integral).\n\nMacMahon series: for $k\\ge1$,\n$$A_k=\\sum_{0<m_1<\\dots<m_k}\\prod_{i=1}^k\\frac{q^{m_i}}{(1-q^{m_i})^2},$$\ni.e. $A_k=e_k(x_1,x_2,\\dots)$ with $x_m=q^m/(1-q^m)^2$; equivalently $\\prod_{m\\ge1}\\bigl(1+T\\,q^m/(1-q^m)^2\\bigr)=\\sum_{k\\ge0}A_kT^k$. It is classical (MacMahon, Andrews–Rose) that each $A_k\\in\\mathcal M_{\\mathbb Z}$ (of mixed weight $\\le 2k$). The Schur MacMahon series $g(\\lambda)$ is the image of the Schur function $s_\\lambda$ under the specialization $e_k\\mapsto A_k$ (equivalently $s_\\lambda(x_1,x_2,\\dots)$ with $x_m$ as above). [Note: this description of $g$ is reconstructed from context; the paper states that $\\sum_\\lambda\\mathbb Z\\,g(\\lambda)=\\mathbb Z[A_1,A_2,\\dots]$, which follows since the $s_\\lambda$ form a $\\mathbb Z$-basis of $\\mathbb Z[e_1,e_2,\\dots]$.]\n\nConjecture (Bachmann–Yu): $\\mathcal G_{\\mathbb Z}:=\\sum_\\lambda\\mathbb Z\\,g(\\lambda)=\\mathbb Z[A_1,A_2,A_3,\\dots]$ equals $\\mathcal M_{\\mathbb Z}$; i.e. every quasimodular form (possibly of mixed weight) with rational coefficients whose $q$-expansion lies in $\\mathbb Z[[q]]$ is an integer polynomial in the MacMahon series $A_k$.",
+   "source_tex": "\\label{mainconj:integralspan}\nThe Schur MacMahon series span the integral lattice over $\\Z$, i.e.\n\\[\n  \\Rg =\\Mz .\n\\]",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2607.27702-02",
+   "label": "conj:subdiagram",
+   "attribution": null,
+   "statement": "Setting (partially reconstructed; the excerpt does not contain all definitions). Let $\\Lambda$ be the ring of symmetric functions over $\\mathbb{Q}$, with Schur basis $s_\\lambda$ and Hall inner product $\\langle\\cdot,\\cdot\\rangle$. The paper defines a $\\mathbb{Q}$-linear map $\\theta:\\Lambda\\to\\Lambda$, which encodes the explicit transition between Schur Eisenstein series $G(\\lambda)$ and Schur MacMahon series. It factors as $\\theta=(\\Phi_\\beta\\otimes\\bar\\theta)\\circ\\Delta$, i.e. $\\theta(s_\\lambda)=\\sum_{\\eta\\subseteq\\lambda}\\Phi_\\beta(s_{\\lambda/\\eta})\\,\\bar\\theta(s_\\eta)$. Here $\\Phi_\\beta:\\Lambda\\to\\mathbb{Q}$ is a character (ring homomorphism) built from constants $\\beta_{2m}$, with $\\Phi_\\beta(h_1)=\\beta_2=-1/24$. The constants $\\beta_{2m}$ are presumably Bernoulli-type, e.g. $-B_{2m}/(2m\\,(2m)!)$, but this is not given in the excerpt. $\\bar\\theta=\\bar T_{\\Phi_\\beta}$ is defined through a series $U_\\varphi$ attached to $H_\\varphi(t)^{-2}$, where $H_\\varphi(t)=\\sum_n\\varphi(h_n)t^n$. More generally, for every character $\\varphi$ there is an operator $T_\\varphi$, and there are universal elements $F_{\\lambda\\nu}\\in\\Lambda$ with $\\langle T_\\varphi(s_\\lambda),s_\\nu\\rangle=\\varphi(F_{\\lambda\\nu})$. Define $d_\\lambda(\\nu):=\\langle\\theta(s_\\lambda),s_\\nu\\rangle=\\Phi_\\beta(F_{\\lambda\\nu})$.\n\nConjecture: for all partitions $\\nu\\subseteq\\lambda$, $d_\\lambda(\\nu)\\neq 0$, equivalently $\\Phi_\\beta(F_{\\lambda\\nu})\\neq 0$.\n\nKnown: the case $|\\lambda/\\nu|=1$ holds, with $d_{\\nu+\\square}(\\nu)=(2c-1)/24$, where $c$ is the content of the added box. The authors verified the conjecture for all $|\\lambda|\\le 14$ (25302 pairs).\n\nAMBIGUITY: the exact definitions of $\\theta$, $T_\\varphi$, $\\bar T_\\varphi$, $U_\\varphi$, the Faà di Bruno coproduct $\\Delta_F$, and the constants $\\beta_{2m}$ are not in the excerpt and must be taken from the paper.",
+   "source_tex": "\\label{conj:subdiagram}\nFor every pair of partitions $\\nu\\subseteq\\lambda$, one has\n\\[\n  d_\\lambda(\\nu)\\neq0,\n  \\qquad\\text{equivalently}\\qquad\n  \\Phib(F_{\\lambda\\nu})\\neq0.\n\\]",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2607.27702-03",
+   "label": "conj:filtered",
+   "attribution": null,
+   "statement": "Let $\\mathcal M=\\mathbb Q[E_2,E_4,E_6]$ be the ring of quasimodular forms for $SL_2(\\mathbb Z)$, viewed inside $\\mathbb Q[[q]]$ through Fourier expansions with the normalisation $E_{2j}=1+O(q)$. For $k\\ge0$ let $F_{\\le k}\\mathcal M$ be the $\\mathbb Q$-span of the homogeneous quasimodular forms of weight $\\le k$ (so mixed weights are allowed). Put $F_{\\le k}\\mathcal M_{\\mathbb Z}:=F_{\\le k}\\mathcal M\\cap\\mathbb Z[[q]]$.\n\nSchur MacMahon series (this definition is inferred from the context and is not quoted from the excerpt): let $\\Lambda_{\\mathbb Z}$ be the ring of symmetric functions and let $\\Phi_g:\\Lambda\\to\\mathbb Q[[q]]$ be the specialisation $x_n\\mapsto q^n/(1-q^n)^2$ for $n\\ge1$. Then $\\Phi_g(e_r)=A_r$, MacMahon's series $\\sum_{0<n_1<\\dots<n_r}\\prod_i q^{n_i}/(1-q^{n_i})^2$, and $\\Phi_g(p_r)=P_r=\\sum_{n\\ge1}\\big(\\sum_{d\\mid n}\\binom{d+r-1}{2r-1}\\big)q^n$. For a partition $\\lambda$ set $g(\\lambda):=\\Phi_g(s_\\lambda)$, where $s_\\lambda$ is the Schur function. Then $g(\\lambda)\\in F_{\\le 2|\\lambda|}\\mathcal M_{\\mathbb Z}$.\n\nConjecture: there is an explicit function $B(k)$ such that for every $k\\ge0$\n$$F_{\\le k}\\mathcal M_{\\mathbb Z}\\subseteq\\sum_{|\\lambda|\\le B(k)}\\mathbb Z\\,g(\\lambda).$$\nThe authors suggest $B(k)=\\lfloor k/2\\rfloor+\\lfloor k/6\\rfloor$ and report that this is the minimal value for $k\\le16$.\n\nRemark on ambiguity: once \"explicit\" is dropped, the statement is essentially equivalent to the main conjecture that the $\\mathbb Z$-span of all $g(\\lambda)$ equals $\\mathcal M_{\\mathbb Z}$. The concrete formula for $B(k)$ is only a suggestion.",
+   "source_tex": "\\label{conj:filtered}\nThere is an explicit function $B(k)$ such that for every $k\\geq 0$\n\\[\n  F_{\\leq k}\\Mz \\subseteq \\sum_{|\\lambda|\\leq B(k)}\\Z\\,g(\\lambda).\n\\]",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Modular & Automorphic Forms"
+}

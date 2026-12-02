@@ -1,0 +1,53 @@
+{
+ "arxiv": "2609.25974",
+ "version": "v2",
+ "title": "Exact Second-Order Zarankiewicz Numbers for Complete-Graph Incidence Families",
+ "authors": [
+  "Yannan Chen",
+  "Johan Löfberg",
+  "Liqun Qi"
+ ],
+ "date": "2026-09-22",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "For $n\\ge6$, $m=\\binom n2$, let the complete-graph incidence family on $K_n$ have the vertices of $K_n$ as columns, its edges as rows, and the incidence graph as one-edge graph. The universal cell bound of Löfberg and Qi gives $z_2(m,n)\\le Z(n):=\\lfloor n(n-1)(n+2)/4\\rfloor$. We implement the nested one-factorization construction of that family and determine exactly what it certifies. For $n=2q$ with $q$ an odd prime, $q\\ge5$, the construction has no hole and the cross-factor transfer equations apply verbatim, giving $z_2=z_{SL}=z_{RL}=Z(n)$; $n=6$ is settled by a separate cyclic witness. For odd $n=2p+1$ the near-perfect one-factorization yields Hamilton paths closed into odd cycles, and the transfer argument breaks: that scheme certifies only $R(G_p)\\le Z(n)$. The orders $n=7,8,9,12,13,16,17,18,20,21$ are settled by explicit configurations of a different shape, each attaining the cell bound and satisfying $(\\mathrm{RW}3^+)$, obtained from a larger configuration by deleting vertex stars and repairing the restricted grid. At each of these orders $z_2=z_{SL}=z_{RL}=Z(n)$; all remaining orders are conjectural. The first settled order $n=7$ is the only one whose grid has a hole, grounded by a zero-companion rule. Machine-readable configurations and a certificate checker accompany the paper.",
+ "problems": [
+  {
+   "id": "2609.25974-01",
+   "label": "conj:cross-odd",
+   "attribution": null,
+   "statement": "Setting (only partially recoverable from the excerpt). Let $n\\ge 6$, $m=\\binom n2$. The complete-graph incidence family on $K_n$ is the $m\\times n$ grid whose columns are the vertices of $K_n$ and whose rows are the edges of $K_n$, with the incidence graph as its one-edge graph. Löfberg–Qi define a second-order Zarankiewicz number $z_2(m,n)$ and variants $z_{SL}, z_{RL}$, with the universal cell bound $z_2(m,n)\\le Z(n)=\\lfloor n(n-1)(n+2)/4\\rfloor$. A configuration assigns vectors to grid cells. \"Line rule\": two cells in the same row or column that are not the two halves of a selected two-edge carry orthogonal vectors. $(\\mathrm{RW}3^+)$ is a realizability/witness condition from Löfberg–Qi that is NOT defined in the excerpt.\n\nConstruction for odd $n=2p+1$, $p$ odd: take a near-perfect one-factorization $F_0,\\dots$ of $K_n$ (vertex set indexed by $\\widehat{\\mathbb Z}_p=\\mathbb Z_p\\cup\\{\\infty\\}$ and anchor labels $a$ with columns $a_0,a_1$). For two factors $F_\\lambda,F_\\mu$ whose union is a Hamilton path, close it with a \"virtual edge\" to get an odd closed walk $C_{\\lambda\\mu}$. For each factor $\\lambda$ and anchor $a$, intra-factor closure gives $p+1$ vectors $q^{(\\lambda)}_{a,t}$, $t\\in\\widehat{\\mathbb Z}_p$, pairwise orthogonal (Lemma). Write\n$$X^{(\\lambda\\mu)}_{ij}(t,u)=\\langle (q^{(\\lambda)}_{a,t})^{\\alpha_i},(q^{(\\mu)}_{b,u})^{\\beta_j}\\rangle,$$\nwhere $\\alpha_i,\\beta_j$ are cycle-position labels and the superscripts denote transported copies along $C_{\\lambda\\mu}$ (details in [reproducibility, §A.3]; not given here).\n\nConjecture. Let $n=2p+1$ be prime with $p$ odd. Then $X^{(\\lambda\\mu)}_{ij}(t,u)=0$ for all $i,j,t,u$ (and all relevant $\\lambda\\ne\\mu$, $a,b$). Consequently the graph/configuration $G_p$ from this construction satisfies $(\\mathrm{RW}3^+)$, which would give $z_2=Z(n)$ at these orders.\n\nAmbiguities: the meaning of the superscripts $\\alpha_i,\\beta_j$, the affine maps $T_{\\epsilon\\eta},U_{\\epsilon\\eta}$, the definition of $(\\mathrm{RW}3^+)$ and of $G_p$ all come from an external reference. It is also unclear whether \"$X_{ij}=0$\" is a claim about a specific numerical configuration or about consequences of a system of forced orthogonality relations (the excerpt suggests the latter: the line rule plus transfer equations should force all blocks to vanish). The excerpt also notes that $n=7$ ($p=3$) has a \"hole\" ($H\\ge1$ odd), which seems to conflict with an unconditional conclusion for every prime $n=2p+1$ with odd $p$.",
+   "source_tex": "\\label{conj:cross-odd}\nLet \\(n=2p+1\\) be prime and \\(p\\) odd. For all \\(i,j,t,u\\), \\(X_{ij}(t,u)=0\\), and consequently \\(G_p\\) satisfies \\((\\mathrm{RW}3^+)\\).",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2609.25974-02",
+   "label": "conj:odd",
+   "attribution": null,
+   "statement": "Setting (from Löfberg–Qi; the exact definitions are NOT given in the excerpt). For $n\\ge 6$ and $m=\\binom n2$, the complete-graph incidence family on $K_n$ is the $m\\times n$ configuration whose columns are the vertices of $K_n$, whose rows are the edges of $K_n$, and whose \"one-edge graph\" $E_1$ is the vertex–edge incidence bipartite graph. It is $C_4$-free with $|E_1|=z(m,n)=2m$. A second-order configuration also has a set $E_2$ of \"two-edges\" (cells), subject to simplicity (S) and rigidity/irreducibility conditions such as $(\\mathrm{RW}3^+)$. Its cell count $R(G)$ is linked to the minimal sum-of-squares rank of an associated polynomial $P_G$. The quantities $z_2(m,n)$ (second-order Zarankiewicz number), $z_{SL}(m,n)$ and $z_{RL}(m,n)$ are extremal values defined in Löfberg–Qi and in this paper. The universal cell bound gives $z_2(m,n)\\le Z(n):=\\lfloor n(n-1)(n+2)/4\\rfloor$.\nConjecture. Let $n=2p+1$ be prime with $p\\ge5$ odd, so that $n\\equiv 3\\pmod 4$ and $n\\in\\{11,19,23,31,43,47,\\dots\\}$. Let $m=\\binom n2$. Then\n$$z_2(m,n)=z_{SL}(m,n)=z_{RL}(m,n)=Z(n)=\\frac{n(n-1)(n+2)-2}{4}.$$\n(For $n=11$ this means $Z=247$.)\nAmbiguity: the precise definitions of $z_2$, $z_{SL}$, $z_{RL}$, of the two-edges, of simplicity (S) and of $(\\mathrm{RW}3^+)$ (the \"five-rule form\", transfer equations, zero-companion rule) are not reproduced in the source text. Without the papers by Löfberg–Qi, the statement cannot be fixed precisely.",
+   "source_tex": "\\label{conj:odd}\nLet \\(n=2p+1\\) with \\(n\\) prime and \\(p\\ge5\\) odd, and let \\(m=\\binom n2\\). Then\n\\[\nz_2(m,n)=z_{SL}(m,n)=z_{RL}(m,n)=Z(n)=\\frac{n(n-1)(n+2)-2}4 .\n\\]",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2609.25974-03",
+   "label": "conj:all-n",
+   "attribution": null,
+   "statement": "Setting (as far as the excerpt allows): for $n\\ge 6$ let $m=\\binom n2$. The complete-graph incidence family on $K_n$ is the $m\\times n$ setting whose columns are the vertices of $K_n$, whose rows are the edges of $K_n$, and whose \"one-edge graph\" is the vertex–edge incidence bipartite graph of $K_n$. That graph has $z(m,n)=2m=n(n-1)$ edges, i.e. $z(m,n)$ denotes the number of incidences. $z_2(m,n)$, $z_{SL}(m,n)$ and $z_{RL}(m,n)$ are the second-order Zarankiewicz numbers of Löfberg and Qi and of Chen–Chen–Qi: a \"second-order\" parameter and two variants (signed-lattice, restricted-lattice) with $z_{RL}\\le z_{SL}\\le z_2$ or a similar hierarchy. Their precise definitions are NOT given in the excerpt. The universal cell bound gives $z_2(m,n)\\le Z(n):=\\lfloor (mn+z(m,n))/2\\rfloor=\\lfloor n(n-1)(n+2)/4\\rfloor$.\n\nConjecture: for every integer $n\\ge 6$,\n$$z_2\\Big(\\tbinom n2,n\\Big)=z_{RL}\\Big(\\tbinom n2,n\\Big)=Z(n)=\\Big\\lfloor \\tfrac{n(n-1)(n+2)}{4}\\Big\\rfloor .$$\nThe paper already proves this for $n=2q$ with $q\\ge3$ an odd prime and for $n\\in\\{7,8,9,12,13,16,17,18,20,21\\}$. The open cases are all remaining $n\\ge 6$, e.g. $n=10,11,14,15,19,22,\\dots$\n\nAmbiguity: the statement cannot be fully pinned down without the definitions of $z_2$, $z_{RL}$ and $z_{SL}$ (the cell/grid structure, the conditions (RW3$^+$), (RW3$^\\pm$) and the \"hole\"), which are in the cited earlier work of Löfberg–Qi and Chen–Chen–Qi and not in this excerpt.",
+   "source_tex": "\\label{conj:all-n}\nFor every integer \\(n\\ge6\\) with \\(m=\\binom n2\\),\n\\[\n\\begin{aligned}\nz_2\\left(\\binom n2,n\\right)&=z_{RL}\\left(\\binom n2,n\\right)=Z(n),\\\\\n&\\text{that is}\\quad z_2(m,n)=z_{RL}(m,n)=\\left\\lfloor\\frac{mn+z(m,n)}2\\right\\rfloor .\n\\end{aligned}\n\\]",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Polytopes & Discrete Geometry"
+}

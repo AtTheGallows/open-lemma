@@ -1,0 +1,39 @@
+{
+ "arxiv": "2611.12951",
+ "version": "v1",
+ "title": "On the average eccentricity of Eulerian and bipartite Eulerian digraphs",
+ "authors": [
+  "Fadekemi Janet Osaye"
+ ],
+ "date": "2026-11-07",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "Let $D$ be an Eulerian digraph of order $n$ and minimum degree $δ$. We prove that the average eccentricity of $D$ satisfies $\\avec(D) \\leq \\frac{3n}{δ+1}$, and that $\\avec(D) \\leq \\frac{2n}δ+2$ if $D$ is bipartite. We show that both bounds are best possible apart from an additive constant and the $δ+1$ versus $δ+2$ gap (resp.\\ the $δ$ versus $δ+1$ gap in the bipartite case), where the average eccentricity of the extremal examples shows that $\\avec = \\frac{3n}{δ+2}-2$ in general and $\\avec = \\frac{2n}{δ+1}-\\frac{5}{2}$ in the bipartite case for $δ\\geq 2$. We further conjecture that these values are the true maxima up to an additive constant (for $δ\\geq 3$ in the bipartite case).",
+ "problems": [
+  {
+   "id": "2611.12951-01",
+   "label": null,
+   "attribution": null,
+   "statement": "Let $D$ be a finite simple digraph (no loops, no parallel arcs; opposite arcs $u\\to v$, $v\\to u$ allowed) that is Eulerian, i.e. strongly connected with $\\deg^+(v)=\\deg^-(v)$ for every vertex $v$. Let $n=|V(D)|$ and $\\delta=\\min_v \\deg^+(v)$ (equal to $\\min_v\\deg^-(v)$). For $v\\in V(D)$ let $\\operatorname{ecc}(v)=\\max_{u} d(v,u)$, where $d$ is the directed distance, and let $\\operatorname{avec}(D)=\\frac1n\\sum_v \\operatorname{ecc}(v)$. Conjecture: there exists an absolute constant $c$ (independent of $n$ and $\\delta$) such that every such $D$ satisfies $\\operatorname{avec}(D)\\le \\frac{3n}{\\delta+2}+c$. (The paper proves $\\operatorname{avec}(D)\\le \\frac{3n}{\\delta+1}$ and gives a family $D_{\\delta,k}$ with $n=k(\\delta+2)$ and $\\operatorname{avec}=\\frac{3n}{\\delta+2}-2$, for $\\delta\\ge2$.) Minor ambiguity: the text does not explicitly state whether $c$ may depend on $\\delta$; the natural reading is an absolute constant, as in Dankelmann's analogous conjecture for the average distance.",
+   "source_tex": "There exists a constant $c$ such that every Eulerian digraph $D$ of\norder $n$ and minimum degree $\\delta$ satisfies\n\\[\n\\avec(D) \\leq \\frac{3n}{\\delta+2} + c.\n\\]",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2611.12951-02",
+   "label": null,
+   "attribution": null,
+   "statement": "Let $D$ be a finite digraph without loops or parallel arcs (2-cycles $u\\to v\\to u$ are allowed). $D$ is Eulerian if it is strongly connected and $d^+(v)=d^-(v)$ for every vertex $v$. Its minimum degree $\\delta$ is $\\min_v d^+(v)$ (which equals $\\min_v d^-(v)$). (Convention inferred from the paper's examples, where a vertex whose only neighbours are symmetric arcs to two single vertices has degree $2$; the source does not state it explicitly.) $D$ is bipartite if its underlying graph is bipartite. With directed distance $d(u,v)$, $\\mathrm{ecc}(v)=\\max_u d(v,u)$ (out-eccentricity; the source does not say whether in- or out-eccentricity is meant) and $\\mathrm{avec}(D)=\\frac1n\\sum_v \\mathrm{ecc}(v)$, where $n=|V(D)|$.\n\nConjecture: there is an absolute constant $c$ such that every bipartite Eulerian digraph $D$ of order $n$ and minimum degree $\\delta\\ge 3$ satisfies\n$$\\mathrm{avec}(D)\\le \\frac{2n}{\\delta+1}+c.$$\n\nContext: the paper proves $\\mathrm{avec}(D)\\le \\frac{2n}{\\delta}+2$ for bipartite Eulerian $D$. It also gives extremal families with $\\mathrm{avec}=\\frac{2n}{\\delta+1}-\\frac52$. For $\\delta=2$ the bound fails, since there are examples with $\\mathrm{avec}=\\frac{3n}{4}+O(1)$. The conjecture cannot be refuted by a single finite digraph. A disproof needs an infinite family, for example periodic chains of blocks, for which $\\mathrm{avec}-\\frac{2n}{\\delta+1}\\to\\infty$.",
+   "source_tex": "There exists a constant $c$ such that every bipartite Eulerian\ndigraph $D$ of order $n$ and minimum degree $\\delta \\geq 3$ satisfies\n\\[\n\\avec(D) \\leq \\frac{2n}{\\delta+1} + c.\n\\]",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Directed Graphs"
+}

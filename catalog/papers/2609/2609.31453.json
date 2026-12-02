@@ -1,0 +1,30 @@
+{
+ "arxiv": "2609.31453",
+ "version": "v1",
+ "title": "The Robust Thompson's Conjecture for Alternating Groups",
+ "authors": [
+  "Nathan Keller",
+  "Noam Lifshitz",
+  "Avichai Marmor",
+  "Ohad Sheinfeld"
+ ],
+ "date": "2026-09-25",
+ "category": "math.GR",
+ "area": "Algebra",
+ "abstract": "We show that there exists a constant $ε> 0$ such that if $C$ is a conjugacy class in $A_n$ of size at least $|A_n|^{1-ε}$, then $A_n \\setminus \\{1\\} \\subseteq C^2$. This proves the robust version of Thompson's conjecture for the alternating group, conjectured by Shalev (Annals of Math., 2009). Our proof combines character bounds and combinatorial cancellation techniques with the recent theory of hypercontractivity for functions over symmetric groups.",
+ "problems": [
+  {
+   "id": "2609.31453-01",
+   "label": "conj:main",
+   "attribution": null,
+   "statement": "**Conjecture (Shalev 2009, Conjecture 10.3).** There is an absolute constant $\\epsilon>0$ such that for every finite simple group $G$ and every conjugacy class $C$ of $G$,\n$$|C^2| \\ge \\min\\{\\,|C|^{1+\\epsilon},\\ |G|-\\delta\\,\\},$$\nwhere $C^2=\\{xy : x,y\\in C\\}$, $\\delta=0$ if $C^{-1}=C$ (i.e. $C$ is real), and $\\delta=1$ otherwise.\n\nRemarks.\n- If $C\\neq C^{-1}$, then $1\\notin C^2$, so $|G|-1$ is the largest possible value.\n- The intended meaning is non-abelian finite simple groups. For cyclic groups of prime order $p$ and $C=\\{g\\}$ with $g\\ne 1$, we get $|C^2|=1<|C|^{1+\\epsilon}=1$? No: $1^{1+\\epsilon}=1$, so the inequality holds trivially there.\n- The conjecture has two parts. The growth part, $|C^2|\\ge|C|^{1+\\epsilon}$ for classes that are not very large, was proved by Gill, Pyber, Short and Szabó. The covering part (\"robust Thompson\"): there is $\\epsilon>0$ such that $|C|\\ge|G|^{1-\\epsilon}$ implies $C^2\\supseteq G\\setminus\\{1\\}$, and in fact $C^2=G$ when $C$ is real.\n- The paper proves the covering part for $G=A_n$, in the form $A_n\\setminus\\{1\\}\\subseteq C^2$. The full conjecture remains open for groups of Lie type, uniformly in the rank and in $q$.",
+   "source_tex": "\\cite[Conjecture~10.3]{shalev2009word}\n\\label{conj:main}\nThere exists an absolute constant $\\epsilon>0$ such that for every finite simple group $G$ and every conjugacy class $C$ of $G$, we have\n\\[\n|C^{2}| \\ge \\min\\{|C|^{1+\\epsilon}, |G|-\\delta\\},\n\\]\nwhere $\\delta=0$ if $C^{-1}=C$ and $\\delta=1$ otherwise.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Group Theory"
+}

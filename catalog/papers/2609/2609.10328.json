@@ -1,0 +1,27 @@
+{
+ "arxiv": "2609.10328",
+ "version": "v1",
+ "title": "Positivity and Asymptotics for Chenevier's Orthogonal Polynomials",
+ "authors": [
+  "Shisong Xu"
+ ],
+ "date": "2026-09-09",
+ "category": "math.CA",
+ "area": "Analysis & Dynamics",
+ "abstract": "We prove the strict positivity conjectured by Chenevier for the critical vectors in the unconditional part of his automorphic Hermite--Minkowski theorem. The proof establishes strict negativity of all Verblunsky coefficients of a circle measure associated with the weight $(\\arcsin x)/x$ on $(-1,1)$. A positive-kernel formula and the classical Schur algorithm give these signs, and a para-orthogonal transformation yields positivity in every degree. We also compute the positive density representing the negative of the Schur function as a Hausdorff moment generating function. After rescaling their indices to $[0,1]$, the normalized critical vectors converge weakly to the arcsine law, while Chenevier's critical scale is asymptotic to $8π/n$. At the critical boundary, a single nonzero effective integral vector is negative for every admissible test function exactly in odd degree and in degree zero. Finally, we prove an exact first-variation formula for exponential perturbations of the Legendre measure and derive its asymptotics for endpoint cusps. For the perturbation leading to Chenevier's weight, the derivative at the Legendre measure has a $(\\log n)/(π^2n^2)$ term and an explicit constant at order $n^{-2}$. The corresponding nonlinear asymptotic remains conjectural.",
+ "problems": [
+  {
+   "id": "2609.10328-01",
+   "label": "conj:alpha-asymptotic",
+   "attribution": null,
+   "statement": "Let $w(x)=\\dfrac{\\arcsin x}{x}$ on $(-1,1)$ (with $w(0)=1$). This is an even, positive, integrable weight. Let $(p_n)_{n\\ge0}$ be the monic orthogonal polynomials for $w(x)\\,dx$. Since $w$ is even, they satisfy the three-term recurrence $x\\,p_n(x)=p_{n+1}(x)+\\beta_n\\,p_{n-1}(x)$ with $\\beta_n>0$. Define real numbers $\\alpha_{-1}=-1,\\alpha_0,\\alpha_1,\\dots$ recursively by\n$$\\beta_n=\\tfrac14\\,(1-\\alpha_{n-2})(1+\\alpha_{n-1}),\\qquad n\\ge1.$$\nFor $n=1$ this reads $\\beta_1=\\tfrac12(1+\\alpha_0)$. In the paper these $\\alpha_k$ are the (real) Verblunsky coefficients of a circle measure associated with $w$, obtained via the substitution $x=\\cos\\theta$ and the angle $2\\theta$. Sanity check: for the Legendre weight $w\\equiv1$ this gives $\\beta_n=n^2/(4n^2-1)$ and $\\alpha_{n-1}=-1/(2n+1)$. The paper proves that all $\\alpha_k<0$ for Chenevier's weight.\n\n**Conjecture.** There is a constant $C_\\alpha\\in\\mathbb R$ such that, as $n\\to\\infty$,\n$$\\alpha_{n-1}=-\\frac{1}{2n+1}+\\frac{\\log n}{\\pi^2 n^2}+\\frac{C_\\alpha}{n^2}+O\\!\\left(\\frac{\\log^2 n}{n^3}\\right).$$\n\nContext: the paper proves that the linearized response along the deformation from the Legendre measure ($t=0$) to $w$ ($t=1$) is $\\dot\\alpha_{n-1}(0)=\\frac{\\log n}{\\pi^2n^2}+\\frac{C_{\\rm lin}}{n^2}+o(n^{-2})$, with $C_{\\rm lin}\\approx0.08225$. The conjecture asserts the corresponding nonlinear asymptotic. $C_\\alpha=C_{\\rm lin}$ is not claimed.\n\nCaveat: the paper's text does not define the deformation or the exact normalization of the circle measure, so the indexing convention for $\\alpha$ is reconstructed from the stated relation $\\beta_n=\\frac14(1-\\alpha_{n-2})(1+\\alpha_{n-1})$ and the Legendre case.",
+   "source_tex": "\\label{conj:alpha-asymptotic}\nThere exists $C_\\alpha\\in\\R$ such that\n\\begin{equation}\\label{eq:alpha-conjecture}\n \\alpha_{n-1}\n =-\\frac1{2n+1}+\\frac{\\log n}{\\pi^2n^2}+\\frac{C_\\alpha}{n^2}\n  +O\\left(\\frac{\\log^2n}{n^3}\\right).\n\\end{equation}",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Classical Analysis"
+}

@@ -1,0 +1,41 @@
+{
+ "arxiv": "2606.20348",
+ "version": "v1",
+ "title": "Counting q-Matroids",
+ "authors": [
+  "Benjamin Jany",
+  "Relinde Jurrius",
+  "Rudi Pendavingh"
+ ],
+ "date": "2026-06-18",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "$q$-Matroids, a $q$-analogue of classical matroids have attracted a lot of attention over the last decade, yet their enumeration remains largely unexplored. In this paper, we study the number of $q$-matroids, paving and sparse-paving $q$-matroids defined on a fixed ground space and with prescribed rank. We derive new lower bounds using constructions from constant-dimension codes and improve existing estimates. On the upper bound side, we develop two approaches: a combinatorial method based on controlling the number of dependent hyperplanes for paving $q$-matroids, and an entropy-based counting argument applicable to classes of $q$-matroids closed under contraction. These techniques yield explicit upper bounds on the logarithmic number of $q$-matroids with fixed rank and ground space. Finally, we analyze the asymptotic behavior of these bounds, and identify gaps between lower and upper estimates, leading to conjectures on the true asymptotic growth.",
+ "problems": [
+  {
+   "id": "2606.20348-01",
+   "label": null,
+   "attribution": null,
+   "statement": "Let $q$ be a prime power and $E=\\mathbb F_q^n$. Let $\\mathcal L(E)$ be the lattice of $\\mathbb F_q$-subspaces of $E$. A $q$-matroid of rank $r$ on $E$ is a function $\\rho:\\mathcal L(E)\\to\\mathbb Z_{\\ge0}$ with $0\\le\\rho(A)\\le\\dim A$, $A\\le B\\Rightarrow \\rho(A)\\le\\rho(B)$, $\\rho(A+B)+\\rho(A\\cap B)\\le\\rho(A)+\\rho(B)$, and $\\rho(E)=r$. Circuits are the inclusion-minimal dependent subspaces ($\\rho(C)<\\dim C$). The $q$-matroid is paving if every circuit has dimension $\\ge r$, and sparse paving if both it and its dual are paving. We count labelled $q$-matroids, i.e. distinct rank functions on the fixed space $E$, not isomorphism classes. Let $m_q(r,n)$, $p_q(r,n)$, $s_q(r,n)$ be the numbers of $q$-matroids, paving $q$-matroids and sparse paving $q$-matroids of rank $r$ on $\\mathbb F_q^n$. For $f,g\\ge0$, write $f\\approx g$ as $t\\to\\infty$ if $\\lim_{t\\to\\infty} f(t)/g(t)$ exists and lies in $\\mathbb R_{>0}$.\n\nConjecture: for every fixed $r\\ge2$ and every fixed prime power $q$, as $n\\to\\infty$,\n$$\\log s_q(r,n)\\approx\\log p_q(r,n)\\approx\\log m_q(r,n)\\approx q^{(n-r)(r-1)}(n-r).$$\n\nKnown: $\\log s_q\\le\\log p_q\\le\\log m_q\\le u_q(r,n)$, where $u_q(r,n)=\\frac{1}{[n-r+1]_q}\\binom{n}{r}_q\\log(e[n-r+1]_q)(1+\\epsilon)\\approx q^{(n-r)(r-1)}(n-r)$, and $\\log s_q(r,n)\\ge 3(n-r)+q^{(n-r)(r-1)}$.\n\nAmbiguity: the paper defines $\\approx$ by requiring the limit of the ratio to exist. Under that literal reading the conjecture also asserts that each ratio converges, which is a much stronger claim. The paper's context (\"asymptotic gap\", comparing orders of growth) suggests the intended meaning is order of growth $\\Theta(\\cdot)$, i.e. $0<\\liminf\\le\\limsup<\\infty$. In that weaker reading, the upper bound is already known, and what remains is the lower bound $\\log s_q(r,n)=\\Omega\\big(q^{(n-r)(r-1)}(n-r)\\big)$.",
+   "source_tex": "For all $r\\geq 2$ and prime powers $q$, we have\n$$\\log(s_q(r,n))\\approx \\log(p_q(r,n))\\approx \\log(m_q(r,n))\\approx q^{(n-r)(r-1)}(n-r)$$\nas $n\\rightarrow \\infty$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2606.20348-02",
+   "label": null,
+   "attribution": null,
+   "statement": "Fix a prime power $q$. For a finite-dimensional space $E=\\mathbb F_q^n$, let $\\mathcal L(E)$ be its lattice of subspaces. A $q$-matroid on $E$ is a pair $(E,\\rho)$ with $\\rho:\\mathcal L(E)\\to\\mathbb Z_{\\ge 0}$ satisfying (R1) $0\\le \\rho(A)\\le \\dim A$; (R2) $A\\le B\\Rightarrow \\rho(A)\\le\\rho(B)$; (R3) $\\rho(A+B)+\\rho(A\\cap B)\\le \\rho(A)+\\rho(B)$. Its rank is $\\rho(E)$. A subspace $A$ is independent if $\\rho(A)=\\dim A$; a circuit is a minimal dependent subspace. The $q$-matroid is paving if every circuit has dimension $\\ge r=\\rho(E)$ (equivalently all subspaces of dimension $\\le r-1$ are independent), and sparse paving if both it and its dual $q$-matroid ($\\rho^*(A)=\\dim A-\\rho(E)+\\rho(A^\\perp)$) are paving. Let $m_q(r,n)$, $p_q(r,n)$, $s_q(r,n)$ be the number of $q$-matroids, paving $q$-matroids, and sparse paving $q$-matroids of rank $r$ on the fixed ground space $\\mathbb F_q^n$ (counted as distinct rank functions, not up to isomorphism). For positive functions write $f\\approx g$ as $t\\to\\infty$ if $\\lim_{t\\to\\infty} f(t)/g(t)$ exists and lies in $\\mathbb R_{>0}$.\n\nConjecture (Jany–Jurrius–Pendavingh): for every prime power $q$,\n$$q^{r(r-1)}\\approx \\log s_q(r,2r)\\approx \\log p_q(r,2r)\\approx \\log m_q(r,2r)\\quad (r\\to\\infty).$$\n\nKnown in the paper: $\\log s_q(r,2r)\\ge l_q(r,2r)=3r+q^{r(r-1)}$ and $\\log m_q(r,2r)\\le u_q(r,2r)\\approx r\\,q^{r(r-1)}$, with $s_q\\le p_q\\le m_q$. Thus the open content is essentially the upper bound $\\log m_q(r,2r)=O(q^{r(r-1)})$ (a $q$-analogue of Pendavingh–van der Pol 2016). Ambiguity: the paper's definition of $\\approx$ requires the ratio limit to exist, which is strictly stronger than $\\Theta(\\cdot)$; the intended meaning is probably $\\Theta$ (equality up to constant factors). The logarithm base is irrelevant.",
+   "source_tex": "For each prime power $q$, we have\n$$q^{r(r-1)}\\approx\\log(s_q(r,2r))\\approx\\log(p_q(r,2r))\\approx \\log(m_q(r,2r))$$\nas $r\\rightarrow \\infty$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Matroids"
+}

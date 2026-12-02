@@ -1,0 +1,30 @@
+{
+ "arxiv": "2610.16446",
+ "version": "v1",
+ "title": "The rich-neighbor chromatic index is linear in the maximum degree",
+ "authors": [
+  "Masaki Kashima",
+  "Mirko Petruševski",
+  "Jelena Sedlar",
+  "Riste Škrekovski"
+ ],
+ "date": "2026-10-12",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "An edge of a multigraph is rich with respect to a proper edge-coloring if all the edges adjacent to it receive mutually distinct colors, and a proper edge-coloring is a rich-neighbor coloring if every non-isolated edge has a rich edge adjacent to it. The least number of colors in such a coloring is the rich-neighbor chromatic index chi'_rn(G). So far it was studied for subcubic graphs only, and multigraphs of larger maximum degree are considered here for the first time. The only upper bound valid in general was the quadratic one inherited from the strong chromatic index, while a single rich edge already requires 2D-1 colors in a D-regular graph, where D denotes the maximum degree. We give an upper linear bound chi'_rn(G) <= 6D-8 which holds for every loopless multigraph G with D >= 3, and we show that a coloring realizing this bound can be found in polynomial time. Consequently chi'_rn(G) = Theta(D). For D-regular graphs with D >= 3 the lower bound is 2D-1, and the upper bound is 5D-8. The bound 5D-8 holds more generally for every multigraph with D >= 3 which has a dominating P_{>=3}-system, and we characterize these multigraphs: such a system exists if and only if k_2(G-T) <= 2|T| holds for every set T of vertices, where k_2 counts the components on two vertices. In particular the bound holds for every graph with 3 <= D <= 4d-4, where d denotes the minimum degree. The paper is concluded with a conjecture on the tight upper bound on chi'_rn(G).",
+ "problems": [
+  {
+   "id": "2610.16446-01",
+   "label": "Con_exceptional",
+   "attribution": null,
+   "statement": "Let $G$ be a finite simple graph. A proper edge-coloring $\\varphi:E(G)\\to\\{1,\\dots,k\\}$ assigns distinct colors to any two edges sharing an endpoint. Two distinct edges are adjacent if they share an endpoint. With respect to $\\varphi$, an edge $e$ is \\emph{rich} if all edges adjacent to $e$ receive mutually distinct colors; equivalently, the $\\deg(u)+\\deg(v)-1$ edges incident to $u$ or $v$, where $e=uv$, all get distinct colors. An edge is \\emph{isolated* if no other edge is adjacent to it. $\\varphi$ is a \\emph{rich-neighbor coloring} if every non-isolated edge $e$ has a rich edge adjacent to it. The \\emph{rich-neighbor chromatic index} $\\chi'_{\\mathrm{rn}}(G)$ is the least $k$ for which such a coloring exists. Call a connected graph \\emph{exceptional} if it is one of $C_4, C_7, K_4, K_{2,2,2}, K_6$. These satisfy $\\chi'_{\\mathrm{rn}}=2\\Delta$.\n\nConjecture: every connected simple graph $G$ with $\\Delta(G)\\ge 2$ that is not exceptional satisfies $\\chi'_{\\mathrm{rn}}(G)\\le 2\\Delta(G)-1$.\n\nPossible ambiguity: the given text does not say whether \"a rich edge adjacent to it\" allows $e$ itself to count. The standard reading is that adjacent means a distinct edge sharing an endpoint, so $e$ needs a rich neighbor other than itself. This should be checked against the original definition (Petruševski–Škrekovski). For $\\Delta=3$ the statement is Conjecture 1.2 of Petruševski–Škrekovski restricted to simple graphs. For $\\Delta=2$ it is proved in the paper.",
+   "source_tex": "\\label{Con_exceptional}Every connected graph $G$ with $\\Delta=\\Delta(G)\\geq2$\nwhich is not exceptional satisfies\n\\[\n\\chi_{\\mathrm{rn}}^{\\prime}(G)\\leq2\\Delta-1.\n\\]",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Graph Colouring"
+}

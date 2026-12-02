@@ -1,0 +1,39 @@
+{
+ "arxiv": "2611.33116",
+ "version": null,
+ "title": "Brauer classes of representations of division algebras and their Langlands parameters",
+ "authors": [
+  "Ryan Xu"
+ ],
+ "date": "2026-11-24",
+ "category": "math.RT",
+ "area": "Algebra",
+ "abstract": "For every depth-zero supercuspidal representation $π$ of $\\mathrm{GL}_n(K)$ with algebraic-valued central character, we prove that the Brauer obstructions to realizing its Jacquet-Langlands transfer and its normalized Langlands parameter $\\varphi_π\\otimes|\\cdot|^{-(n-1)/2}$ over their common field of rationality $E=\\mathbb{Q}(π)$ sum to $(n-1)[B_{p,\\infty}\\otimes_{\\mathbb{Q}} E]$. Here $K/\\mathbb{Q}_p$ is finite, the transfer is to the units of the central division algebra over $K$ of invariant $1/n$, and $B_{p,\\infty}$ is the quaternion algebra over $\\mathbb{Q}$ ramified exactly at $p$ and $\\infty$. We conjecture this identity without the depth restriction. For arbitrarily large $n=p-1$, we construct simple supercuspidal representations satisfying the same sum formula. Their transfers have finite-order central character and Schur index $n$, whereas their normalized parameters have index $n/2$. Since these transfers are not self-dual, the unequal indices contradict the isomorphism of Schur algebras conjectured by Prasad and Ramakrishnan.",
+ "problems": [
+  {
+   "id": "2611.33116-01",
+   "label": "conj:intro-sum",
+   "attribution": null,
+   "statement": "Setting. Let $K/\\mathbb{Q}_p$ be a finite extension and $n\\ge 1$. Let $\\pi$ be an irreducible supercuspidal representation of $\\mathrm{GL}_n(K)$ (complex coefficients) whose central character $\\omega_\\pi$ takes values in $\\overline{\\mathbb{Q}}$. Let $\\rho=\\mathrm{JL}(\\pi)$ be its Jacquet–Langlands transfer, an irreducible representation of $D^\\times$, where $D$ is the central division algebra over $K$ of invariant $1/n$. Let $\\tau=\\varphi_\\pi\\otimes|\\cdot|^{-(n-1)/2}$ be the normalized Langlands parameter (Definition 'normalized-parameter' in the paper; the precise normalization of $\\varphi_\\pi$ and of $|\\cdot|$ is in the source and is not reproduced in the text given here). Let $E=\\mathbb{Q}(\\pi)$ be the common field of rationality of $\\rho$ and $\\tau$ (as in the paper's subsection 'intro-classes'; the exact definition is not reproduced here). Let $o_E(\\rho),o_E(\\tau)\\in \\mathrm{Br}(E)$ be the Brauer obstruction classes, i.e. the classes of the Schur algebras (the obstruction to realizing the representation over $E$).\n\nConjecture. $o_E(\\rho)+o_E(\\tau)=(n-1)\\,[B_{p,\\infty}\\otimes_{\\mathbb{Q}}E]$ in $\\mathrm{Br}(E)$, where $B_{p,\\infty}$ is the quaternion algebra over $\\mathbb{Q}$ ramified exactly at $p$ and $\\infty$.\n\nEquivalently, in local invariants: $\\mathrm{inv}_v o_E(\\rho)+\\mathrm{inv}_v o_E(\\tau)$ equals $\\frac{n-1}{2}[E_v:\\mathbb{Q}_p]$ at each place $v\\mid p$, $\\frac{n-1}{2}$ at each real place, and $0$ at all other places (invariants taken in $\\mathbb{Q}/\\mathbb{Z}$). The paper proves this for depth-zero supercuspidals, and for certain simple supercuspidals with $n=p-1$. The conjecture is for all supercuspidals.",
+   "source_tex": "\\label{conj:intro-sum}\nLet $\\pi$ be an irreducible supercuspidal representation of $\\GL_n(K)$ whose central character takes algebraic values. Let $\\rho=\\JL(\\pi)$, let $\\tau$ be as in Definition~\\ref{def:normalized-parameter}, and let $E$ be their common field of rationality as in \\S\\ref{subsec:intro-classes}. Then \\eqref{eq:intro-sum} holds.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2611.33116-02",
+   "label": "conj:questions-inner-forms",
+   "attribution": null,
+   "statement": "Setting (notation from the source paper; the text given does not define everything, so the following is a reconstruction and some points are ambiguous). Let $K/\\mathbb{Q}_p$ be a finite extension and $n\\ge 1$. Let $\\pi$ be a supercuspidal representation of $\\mathrm{GL}_n(K)$ whose central character has finite order, and let $E=\\mathbb{Q}(\\pi)$ be its field of rationality (a number field). Let $D=D^{(1)}$ be the central division algebra over $K$ of invariant $1/n$, and for an integer $t$ prime to $n$ let $D^{(t)}$ be the central division algebra over $K$ of invariant $t/n$. Let $\\rho^{(t)}=\\mathrm{JL}_{D^{(t)}}(\\pi)$ be the Jacquet–Langlands transfer of $\\pi$ to $(D^{(t)})^\\times$, with $\\rho=\\rho^{(1)}$. It also has field of rationality $E$. Let $\\tau$ be the normalized Langlands parameter $\\varphi_\\pi\\otimes|\\cdot|^{-(n-1)/2}$ of $\\pi$, also with field of rationality $E$. For a representation $\\sigma$ with field of rationality $E$, $o_E(\\sigma)\\in \\mathrm{Br}(E)$ is the Brauer obstruction to realizing $\\sigma$ over $E$, that is, the class of its Schur algebra over $E$. In the paper, $\\tau$ appears to denote this normalized parameter, and $\\rho$ is the transfer to $D^\\times$. This should be checked against the source, since the excerpt does not define $\\tau$ explicitly. Let $B_{p,\\infty}$ be the quaternion algebra over $\\mathbb{Q}$ ramified exactly at $p$ and $\\infty$, and let $\\mathrm{res}_{E/\\mathbb{Q}}[B_{p,\\infty}]=[B_{p,\\infty}\\otimes_{\\mathbb{Q}}E]\\in\\mathrm{Br}(E)$.\n\nConjecture: for $\\pi$ and $t$ as above,\n$$o_E(\\rho^{(t)})+t\\,o_E(\\tau)=t(n-1)\\,\\mathrm{res}_{E/\\mathbb{Q}}[B_{p,\\infty}]\\quad\\text{in }\\mathrm{Br}(E).$$\nFor $t=1$ this is the paper's sum-formula conjecture for finite-order central character. Given that conjecture, the statement is equivalent to $o_E(\\rho^{(t)})=t\\,o_E(\\rho)$.",
+   "source_tex": "\\label{conj:questions-inner-forms}\nLet $\\pi$ be a supercuspidal representation of $\\GL_n(K)$ whose central character has finite order, and let $t$ be an integer prime to $n$. Then\n\\[\n o_E(\\rho^{(t)})+t\\,o_E(\\tau)=t(n-1)\\res_{E/\\Q}[\\Bpinf]\\qquad\\text{in }\\Br(E).\n\\]",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Representation Theory"
+}

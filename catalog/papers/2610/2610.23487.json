@@ -1,0 +1,42 @@
+{
+ "arxiv": "2610.23487",
+ "version": "v1",
+ "title": "Small and large quasi-kernels: a weighted transfer theorem",
+ "authors": [
+  "Jiangdong Ai",
+  "Gregory Gutin",
+  "Xiangzhou Liu",
+  "Xianhao Meng"
+ ],
+ "date": "2026-10-16",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "A quasi-kernel of a digraph $D$ is an independent set from which every vertex is reachable by a directed path of length at most two. The Small Quasi-kernel Conjecture asserts that every source-free digraph on $n$ vertices has a quasi-kernel of size at most $n/2$, whereas the Large Quasi-kernel Conjecture asks for a quasi-kernel whose closed out-neighbourhood has size at least $n/2$. Spiro proved that the former implies the latter. In this paper, we establish a weighted transfer theorem: if every nonnegative integer weighting of a source-free digraph $D$ admits a quasi-kernel whose closed out-neighbourhood contains at least a $θ$-fraction of the total weight, then $D$ has a quasi-kernel of size at most $\\lfloor(1-θ)α(D)+θμ\\rfloor$ for $0<θ\\le1/2$, where $μ$ is the maximum matching size between a maximum independent set and its complement. Using the independent blow-up construction of Spiro, we deduce that the universal small and large quasi-kernel assertions are equivalent for every such $θ$, with no loss in the parameter. In particular, the two conjectures are equivalent. As an application, we prove the half-order bound for source-free break digraphs.",
+ "problems": [
+  {
+   "id": "2610.23487-01",
+   "label": "conj:small",
+   "attribution": "Small Quasi-kernel Conjecture",
+   "statement": "Let $D$ be a finite digraph without loops or parallel arcs; pairs of opposite arcs ($u\\to v$ and $v\\to u$) are allowed. A set $X\\subseteq V(D)$ is independent if no arc joins two vertices of $X$, in either direction. Let $N^{\\le 2}_D[X]$ be the set of vertices reachable from $X$ by a directed path of length 0, 1 or 2. An independent set $Q$ is a quasi-kernel if $N^{\\le 2}_D[Q]=V(D)$, i.e. every vertex is in $Q$, is an out-neighbour of a vertex of $Q$, or is an out-neighbour of an out-neighbour of a vertex of $Q$. (The paper follows the convention that paths start in $Q$; reversing all arcs gives the equivalent convention where paths end in $Q$.) A vertex is a source if its in-degree is $0$, and $D$ is source-free if it has no source.\n\nConjecture (Small Quasi-kernel Conjecture, Erdős–Székely): every source-free digraph $D$ has a quasi-kernel $Q$ with $|Q|\\le |V(D)|/2$.",
+   "source_tex": "\\label{conj:small}\nEvery source-free digraph $D$ has a quasi-kernel $Q$ such that\n$|Q|\\le |V(D)|/2$.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2610.23487-02",
+   "label": "conj:large",
+   "attribution": "Large Quasi-kernel Conjecture",
+   "statement": "Let $D$ be a finite digraph without loops or parallel arcs (pairs of opposite arcs $u\\to v$, $v\\to u$ are allowed). For $X\\subseteq V(D)$ let $N_D^+(X)=\\{y\\in V(D)\\setminus X:\\ x\\to y \\text{ for some } x\\in X\\}$ and $N_D^+[X]=X\\cup N_D^+(X)$. A set $Q\\subseteq V(D)$ is independent if there is no arc between any two vertices of $Q$. An independent set $Q$ is a quasi-kernel if every vertex of $D$ can be reached from some vertex of $Q$ by a directed path of length at most $2$ (length $0$ is allowed, so the vertices of $Q$ themselves count). Here paths start in $Q$; under the opposite convention used in some papers, reverse all arcs. By Chvátal–Lovász, every digraph has a quasi-kernel.\n\n**Conjecture (Large Quasi-kernel Conjecture, Spiro).** Every digraph $D$ (no source-free assumption) has a quasi-kernel $Q$ with $|N_D^+[Q]|\\ge |V(D)|/2$.\n\nContext: Spiro proved that the Small Quasi-kernel Conjecture (Erdős–Székely: every source-free digraph has a quasi-kernel of size at most $|V(D)|/2$) implies this conjecture. The paper proves that the two universal statements are equivalent, so the conjecture is still open and equivalent to the Erdős–Székely conjecture.",
+   "source_tex": "\\label{conj:large}\nEvery digraph $D$ has a quasi-kernel $Q$ such that\n$|N_D^+[Q]|\\ge |V(D)|/2$.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Directed Graphs"
+}

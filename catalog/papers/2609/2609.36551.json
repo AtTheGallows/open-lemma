@@ -1,0 +1,40 @@
+{
+ "arxiv": "2609.36551",
+ "version": "v1",
+ "title": "Degree conditions for $k$-strong orientations of digraphs",
+ "authors": [
+  "Jørgen Bang-Jensen",
+  "Shuo Wei"
+ ],
+ "date": "2026-09-29",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "Jackson and Thomassen conjectured that every $2k$-strong digraph contains a spanning $k$-strong oriented subdigraph. We prove sharp degree conditions for the existence of such a subdigraph. For every fixed positive integer $k$ and all sufficiently large $n$, every $n$-vertex digraph $D$ with $δ^0(D)\\ge\\lfloor(n+k-1)/2\\rfloor$ admits a $k$-strong orientation. This threshold is best possible even for the weaker conclusion that $D$ itself is $k$-strong. We also prove a sharp Woodall-type analogue for every fixed positive integer $k$ and all sufficiently large $n$: if $d_D^+(x)+d_D^-(y)\\ge n+2k-2$ for every missing arc $xy$, then $D$ admits a $k$-strong orientation, and this bound is again best possible. As a further consequence, we determine the sharp minimum total degree threshold. Finally, the semi-degree result also remains valid when $k\\leαn$ for every fixed $0<α<0.094882\\ldots$.",
+ "problems": [
+  {
+   "id": "2609.36551-01",
+   "label": "conj1",
+   "attribution": "Jackson and Thomassen",
+   "statement": "A digraph is finite, with no loops and no parallel arcs of the same direction; a pair of opposite arcs $xy, yx$ is a digon. An oriented graph is a digraph with no digons. A digraph $D$ is $k$-strong if $|V(D)|\\ge k+1$ and $D-S$ is strongly connected for every $S\\subseteq V(D)$ with $|S|\\le k-1$. An orientation of $D$ is the spanning subdigraph obtained by deleting exactly one arc from each digon and keeping every other arc.\n\nConjecture (Jackson–Thomassen, 1989): for every positive integer $k$, every $2k$-strong digraph $D$ contains a spanning $k$-strong oriented subdigraph. Equivalently, $D$ has an orientation that is $k$-strong.\n\nThe case $k=1$ is known: it follows from Jackson's theorem that every $2$-arc-strong digraph has a strong orientation. Already for $k=2$ it is open whether any constant $r$ works, that is, whether every $r$-strong digraph has a spanning $2$-strong oriented subdigraph. The undirected special case, where $D$ is symmetric, is Thomassen's conjecture $f(k)=2k$. That case is known for $k=2$; for general $k$ only $f(k)\\le 320k^2$ is known.",
+   "source_tex": "\\label{conj1}\nFor every positive integer $k$, every $2k$-strong digraph contains a spanning $k$-strong oriented subdigraph.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2609.36551-02",
+   "label": "meynielconj",
+   "attribution": null,
+   "statement": "Digraphs are finite with no loops and no parallel arcs; for two distinct vertices $x,y$ both arcs $xy$ and $yx$ may be present (a 2-cycle). A digraph $D$ is $k$-strong if $|V(D)|\\ge k+1$ and $D-S$ is strongly connected for every $S\\subseteq V(D)$ with $|S|\\le k-1$. Let $d_D(x)=d^+_D(x)+d^-_D(x)$ be the total degree, so in a symmetric digraph each neighbour counts twice. Two vertices are nonadjacent if neither $xy$ nor $yx$ is an arc. An orientation of $D$ is a spanning subdigraph obtained by keeping exactly one arc of each 2-cycle and every arc that is not on a 2-cycle. Equivalently, it is a spanning oriented subdigraph with the same underlying simple graph. (Since deleting arcs cannot increase strong connectivity, this is the same as asking for some $k$-strong spanning oriented subdigraph.)\n\n**Conjecture (Bang-Jensen–Wei).** Let $k\\ge1$ and $n\\ge 2k+1$. Every $(2k-1)$-strong digraph $D$ on $n$ vertices such that $d_D(x)+d_D(y)\\ge 2n+4k-5$ for every pair of distinct nonadjacent vertices $x,y$ has a $k$-strong orientation.\n\nRemarks: for semicomplete $D$ the degree condition is vacuous, so the conjecture contains the Bang-Jensen–Jordán conjecture: every $(2k-1)$-strong semicomplete digraph on at least $2k+1$ vertices contains a spanning $k$-strong tournament. The bound $2n+4k-5$ is tight (symmetric construction with a vertex of degree $2(2k-1)$). For $k=1$ the condition is Meyniel's, which gives a Hamiltonian cycle when $n\\ge3$, so the case $k=1$ holds.",
+   "source_tex": "\\label{meynielconj}\nLet $k\\ge1$ and $n\\ge2k+1$. Every $(2k-1)$-strong digraph $D$ on $n$ vertices satisfying $d_D(x)+d_D(y)\\ge 2n+4k-5$ for every pair of nonadjacent vertices $x,y$ admits a $k$-strong orientation.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Directed Graphs"
+}

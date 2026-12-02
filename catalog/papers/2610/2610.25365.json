@@ -1,0 +1,65 @@
+{
+ "arxiv": "2610.25365",
+ "version": "v2",
+ "title": "Mixed Tate Chabauty--Kim beyond the polylog quotient",
+ "authors": [
+  "David Corwin",
+  "Ishai Dan-Cohen",
+  "Martin Lüdtke"
+ ],
+ "date": "2026-10-18",
+ "category": "math.NT",
+ "area": "Number Theory",
+ "abstract": "We develop an algorithmic approach to mixed Tate Chabauty--Kim theory for the full unipotent fundamental group of $\\mathbb{P}^1 \\smallsetminus \\{0,1,\\infty\\}$, beyond the polylogarithmic quotient used in previous work. The key step is computing the cocycle evaluation map in the presence of a nontrivial motivic Galois action, using relations among motivic multiple zeta values. This yields explicit Kim functions involving multiple polylogarithms, as well as an algorithm for solving the $S$-unit equation whose halting is implied by certain natural conjectures. As an application, we prove new instances of Kim's Conjecture, including the first examples with $\\#S = 2$.",
+ "problems": [
+  {
+   "id": "2610.25365-01",
+   "label": "conj:period-conjecture",
+   "attribution": null,
+   "statement": "Let $Z$ be an open subscheme of $\\operatorname{Spec}\\mathbb{Z}$ (equivalently $Z=\\operatorname{Spec}\\mathbb{Z}[1/S]$ for a finite set of primes $S$), and let $\\mathbf{MT}(Z,\\mathbb{Q})$ be the Tannakian category of mixed Tate motives over $Z$ with $\\mathbb{Q}$-coefficients, with de Rham fibre functor (canonically split by the weight filtration). Let $G_Z=\\mathbb{G}_m\\ltimes U_Z$ be its motivic Galois group, $U_Z$ the pro-unipotent radical, and $A(Z)=\\mathcal{O}(U_Z)$ its coordinate ring (a graded Hopf algebra, the ring of unipotent mixed Tate motivic periods over $Z$; it contains e.g. motivic logarithms $\\log^{\\mathfrak u}(z)$, polylogarithms $\\mathrm{Li}^{\\mathfrak u}_{n_1,\\dots,n_r}(z)$ at $Z$-integral points and motivic MZVs). Let $p\\in Z$ be a prime (i.e. $p\\notin S$). For $M\\in\\mathbf{MT}(Z,\\mathbb{Q})$, $M^{\\mathrm{dR}}_{\\mathbb{Q}_p}\\cong M^{\\mathrm{cris}}$ has two splittings of the weight filtration: the Hodge splitting $s_{\\mathrm{dR}}$, $M^{\\mathrm{dR}}=\\bigoplus_i W_{2i}M^{\\mathrm{dR}}\\cap F^iM^{\\mathrm{dR}}$, and the Frobenius splitting $s_{\\mathrm{cris}}$, $M^{\\mathrm{dR}}_{\\mathbb{Q}_p}=\\bigoplus_i (M^{\\mathrm{dR}}_{\\mathbb{Q}_p})^{\\varphi=p^i}$. The automorphism $s_{\\mathrm{dR}}\\circ s_{\\mathrm{cris}}^{-1}$ is $\\otimes$-natural and defines $\\eta_p^{\\mathrm{ur}}\\in U_Z(\\mathbb{Q}_p)$; its inverse $\\eta_p\\in U_Z(\\mathbb{Q}_p)$ is the $p$-adic period point, and $\\mathrm{per}_p=\\eta_p^\\sharp: A(Z)\\to\\mathbb{Q}_p$ is the $p$-adic period map (sending motivic periods to $p$-adic (Coleman/Furusho) periods, e.g. $\\zeta^{\\mathfrak u}(n)\\mapsto\\zeta_p(n)$).\n\nConjecture ($p$-adic period conjecture; [Corwin–Dan-Cohen, Conj. 2.25], [Yamashita, Conj. 4]): for every such $Z$ and every prime $p\\in Z$, the ring homomorphism $\\mathrm{per}_p: A(Z)\\to\\mathbb{Q}_p$ is injective; i.e. every algebraic relation among the $p$-adic periods of unipotent mixed Tate motives over $Z$ already holds in $A(Z)$.",
+   "source_tex": "\\label{conj:period-conjecture}\n\tThe period map~\\eqref{eq:period-map} is injective.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2610.25365-02",
+   "label": "conj:kim",
+   "attribution": "Kim's Conjecture",
+   "statement": "Let $X = \\mathbb{P}^1 \\setminus \\{0,1,\\infty\\}$. Let $S$ be a finite set of primes, $Z = \\operatorname{Spec} \\mathbb{Z}[1/S]$, and $p \\notin S$ a prime. Let $\\mathcal{X}$ be the standard model of $X$ over $Z$, so that $X(Z) = \\mathcal{X}(Z)$ is the set of solutions of the $S$-unit equation $x + y = 1$ with $x, y \\in \\mathbb{Z}[1/S]^\\times$. Then $X(Z) \\subseteq X(\\mathbb{Z}_p)$.\n\nLet $\\pi_1^{\\mathrm{mot}}(X)$ be the unipotent motivic fundamental group of $X$ (with base point a tangential base point at $0$). It lives in the category $\\mathbf{MT}(Z,\\mathbb{Q})$ of mixed Tate motives over $Z$. For any quotient $\\pi_1^{\\mathrm{mot}}(X) \\twoheadrightarrow \\Pi$ in $\\mathbf{MT}(Z,\\mathbb{Q})$, write $\\Pi^{\\text{ét}}$ for the $\\mathbb{Q}_p$-étale realization and $\\Pi^{\\mathrm{dR}}$ for the de Rham realization. There is a global Selmer scheme $H^1_Z(G_{\\mathbb{Q}}, \\Pi^{\\text{ét}})$, made of classes unramified outside $S\\cup\\{p\\}$ and crystalline at $p$. There is also the composite map $\\log_{\\mathrm{BK}} \\circ \\mathrm{loc}_p : H^1_Z(G_{\\mathbb{Q}}, \\Pi^{\\text{ét}}) \\to \\Pi^{\\mathrm{dR}}_{\\mathbb{Q}_p}$ (Bloch–Kato logarithm), and the local de Rham Kummer map $\\kappa_p^{\\mathrm{dR}} : X(\\mathbb{Z}_p) \\to \\Pi^{\\mathrm{dR}}_{\\mathbb{Q}_p}$. The latter is given by Coleman iterated integrals, namely $p$-adic multiple polylogarithms.\n\nLet $\\mathcal{I}^{\\mathrm{dR}}_{Z,\\Pi} \\subseteq \\mathcal{O}(\\Pi^{\\mathrm{dR}}_{\\mathbb{Q}_p})$ be the ideal of functions vanishing on the image of the Selmer scheme. The Chabauty–Kim ideal $\\mathcal{I}_{Z,\\Pi}$ is the ideal of Coleman functions on $X(\\mathbb{Z}_p)$ generated by $(\\kappa_p^{\\mathrm{dR}})^\\sharp \\mathcal{I}^{\\mathrm{dR}}_{Z,\\Pi}$; its elements are called Kim functions. The Chabauty–Kim locus $X(\\mathbb{Z}_p)_{Z,\\Pi}$ is the (possibly non-reduced) locally analytic vanishing locus of $\\mathcal{I}_{Z,\\Pi}$. One always has $X(Z) \\subseteq X(\\mathbb{Z}_p)_{Z,\\Pi}$.\n\n**Conjecture (Kim).** For all sufficiently large quotients $\\Pi$ of $\\pi_1^{\\mathrm{mot}}(X)$ (for example, the maximal $n$-step unipotent quotient with $n \\gg 0$), we have $X(\\mathbb{Z}_p)_{Z,\\Pi} = X(Z)$.\n\nIn the paper's stronger reading this is an equality of locally analytic subspaces, with $X(Z)$ given the reduced structure. So the Kim functions vanish exactly on the $S$-integral points, and only to first order (simple zeros).\n\nAmbiguity: the statement as quoted fixes neither $S$ nor $p$. The standard reading is \"for every finite $S$ and every prime $p \\notin S$\". Some formulations add $p$-adic hypotheses (e.g. $p$ odd, or requiring $p$ not in $S$), and the set-theoretic version is weaker than the scheme-theoretic one adopted here.",
+   "source_tex": "\\label{conj:kim}\n\t$X(\\bZ_p)_{Z,\\Pi} = X(Z)$ for sufficiently large fundamental group quotients $\\pi_1^{\\mot}(X) \\twoheadrightarrow \\Pi$.",
+   "self_contained": false,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2610.25365-03",
+   "label": "conj:refined-kim",
+   "attribution": "“Refined Kim's Conjecture”",
+   "statement": "Let $X = \\mathbb{P}^1 \\setminus \\{0,1,\\infty\\}$ over $\\mathbb{Q}$. Let $S$ be a finite set of primes, $Z = \\operatorname{Spec}(\\mathbb{Z}[1/S])$, and $p \\notin S$ a prime. Let $\\Pi$ be a quotient of the unipotent motivic fundamental group $\\pi_1^{\\mathrm{mot}}(X)$ (mixed Tate over $Z$) that surjects onto $\\mathrm{H}_1^{\\mathrm{mot}}(X)$; $\\Pi^{\\text{ét}}$ denotes its $\\mathbb{Q}_p$-pro-unipotent étale realization and $\\Pi^{\\mathrm{dR}}$ its de Rham realization. For each prime $\\ell$, let $\\kappa_\\ell : X(\\mathbb{Q}_\\ell) \\to \\mathrm{H}^1(G_\\ell, \\Pi^{\\text{ét}})$ be the local unipotent Kummer map, and let $\\mathfrak{S}_\\ell$ be the Zariski closure of $\\kappa_\\ell(X(\\mathbb{Q}_\\ell))$ if $\\ell \\in S$, and of $\\kappa_\\ell(X(\\mathbb{Z}_\\ell))$ if $\\ell \\notin S$. The refined Selmer scheme (Betts–Dogra) is $\\mathrm{Sel}^{\\text{ét},\\min}_{Z,\\Pi}(X) = \\bigcap_\\ell \\mathrm{loc}_\\ell^{-1}(\\mathfrak{S}_\\ell) \\subseteq \\mathrm{H}^1_Z(G_{\\mathbb{Q}}, \\Pi^{\\text{ét}})$. The refined Chabauty–Kim ideal $\\mathcal{I}^{\\min}_{Z,\\Pi}$ is the ideal of the ring $A_{\\mathrm{Col}}(X)$ of Coleman functions on $X(\\mathbb{Z}_p)$ generated by the pullbacks $(\\kappa_p^{\\mathrm{dR}})^\\sharp f$ for every $f \\in \\mathcal{O}(\\Pi^{\\mathrm{dR}}_{\\mathbb{Q}_p})$ that vanishes on $\\log_{\\mathrm{BK}}\\circ\\mathrm{loc}_p(\\mathrm{Sel}^{\\text{ét},\\min}_{Z,\\Pi}(X))$. The refined Chabauty–Kim locus $X(\\mathbb{Z}_p)^{\\min}_{Z,\\Pi}$ is the common zero set in $X(\\mathbb{Z}_p)$ of $\\mathcal{I}^{\\min}_{Z,\\Pi}$. One always has $X(Z) \\subseteq X(\\mathbb{Z}_p)^{\\min}_{Z,\\Pi} \\subseteq X(\\mathbb{Z}_p)$.\n\nConjecture (Refined Kim's Conjecture): for every such $S$ and $p$, $X(\\mathbb{Z}_p)^{\\min}_{Z,\\Pi} = X(Z)$ for all sufficiently large quotients $\\pi_1^{\\mathrm{mot}}(X) \\twoheadrightarrow \\Pi$ (e.g. for the depth-$n$ quotient $\\Pi = \\pi_1^{\\mathrm{mot}}(X)_{\\le n}$ with $n$ large enough). Note: the quantifiers over $S$ and $p$ are implicit in the source, and \"sufficiently large\" is not made precise there.",
+   "source_tex": "\\label{conj:refined-kim}\n\t$X(\\bZ_p)_{Z,\\Pi}^{\\min} = X(Z)$ for sufficiently large fundamental group quotients $\\pi_1^{\\mot}(X) \\twoheadrightarrow \\Pi$.",
+   "self_contained": false,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2610.25365-04",
+   "label": "conj:Sigma-refined-Kims-conjecture",
+   "attribution": null,
+   "statement": "Setup. Let $S$ be a finite set of primes, $Z=\\operatorname{Spec}\\mathbb{Z}[1/S]$, and $X=\\mathbb{P}^1\\setminus\\{0,1,\\infty\\}$ over $Z$, so that $X(Z)$ is the set of solutions of the $S$-unit equation. Fix a prime $p\\notin S$. Let $\\Pi$ be a $G_{\\mathbb{Q}}$-equivariant (motivic) quotient of the $\\mathbb{Q}_p$-pro-unipotent étale fundamental group $U=\\pi_1^{\\mathrm{un}}(X_{\\bar{\\mathbb{Q}}},b)$, for example the full level-$n$ quotient $\\Pi_n=U/U^{(n+1)}$ (lower central series). Let $\\mathrm{H}^1_Z(G_{\\mathbb{Q}},\\Pi^{\\mathrm{et}})$ be the Selmer scheme of cohomology classes that are unramified outside $S\\cup\\{p\\}$ and crystalline at $p$. Let $\\kappa_p^{\\mathrm{dR}}\\colon X(\\mathbb{Z}_p)\\to \\Pi^{\\mathrm{dR}}/F^0$ be the de Rham unipotent Albanese (period) map, and let $\\log_{\\mathrm{BK}}\\circ\\mathrm{loc}_p$ be the Bloch–Kato logarithm of localisation at $p$.\n\nRefined Selmer scheme. For $\\ell\\in S$, the abelianisation gives coordinates $x_\\ell,y_\\ell$, coming from the Kummer classes of $z$ and $1-z$ at $\\ell$. The refined Selmer scheme $\\mathrm{Sel}^{\\mathrm{et},\\min}_{Z,\\Pi}(X)$ is cut out as in Betts–Kumpitsch–Lüdtke. Under the motivic–étale comparison it is the union over $\\Sigma\\in\\{0,1,\\infty\\}^S$ of the closed subschemes $\\mathrm{Sel}^{\\mathrm{et},\\Sigma}_{Z,\\Pi}(X)$ defined by:\n- $y_\\ell=0$ if $\\Sigma_\\ell=0$;\n- $x_\\ell=0$ if $\\Sigma_\\ell=1$;\n- $x_\\ell+y_\\ell=0$ if $\\Sigma_\\ell=\\infty$.\n\nDefine the $\\Sigma$-refined Chabauty–Kim locus $X(\\mathbb{Z}_p)^{\\Sigma}_{Z,\\Pi}$ as the closed subscheme of $X(\\mathbb{Z}_p)$ cut out by the pullback under $\\kappa_p^{\\mathrm{dR}}$ of the ideal $\\mathcal{I}^{\\Sigma}_{Z,\\Pi}$ of the scheme-theoretic image of $\\mathrm{Sel}^{\\mathrm{et},\\Sigma}_{Z,\\Pi}(X)$ under $\\log_{\\mathrm{BK}}\\circ\\mathrm{loc}_p$. Also define\n$$X(Z)_\\Sigma=\\{x\\in X(Z):\\ \\mathrm{red}_\\ell(x)\\in (X\\cup\\{\\Sigma_\\ell\\})(\\mathbb{F}_\\ell)\\ \\forall \\ell\\in S\\},$$\nwhere $\\mathrm{red}_\\ell\\colon X(\\mathbb{Q}_\\ell)\\subset\\mathbb{P}^1(\\mathbb{Z}_\\ell)\\to\\mathbb{P}^1(\\mathbb{F}_\\ell)$.\n\nConjecture ($\\Sigma$-refined Kim's Conjecture). For every $\\Sigma\\in\\{0,1,\\infty\\}^S$, and for all sufficiently large quotients $\\Pi$, we have $X(\\mathbb{Z}_p)^{\\Sigma}_{Z,\\Pi}=X(Z)_\\Sigma$. This includes the assertion that the locus is reduced, i.e. the equality holds scheme-theoretically and not only as sets.\n\nAmbiguities:\n1. \"Sufficiently large\" presumably means that there is a quotient $\\Pi_0$ (e.g. some $\\Pi_n$) such that equality holds for every quotient $\\Pi$ that dominates $\\Pi_0$.\n2. It is implicit that $p$ is an arbitrary prime not in $S$; the source does not say whether the claim is for all such $p$ or for a fixed one.\n3. The precise definitions of the Selmer scheme and of the refinement are only given by reference to [BKL] and [BBKLMQSX].",
+   "source_tex": "\\label{conj:Sigma-refined-Kims-conjecture}\n\tLet $\\Sigma \\in \\{0,1,\\infty\\}^S$ be a refinement condition. Then $X(\\bZ_p)_{Z,\\Pi}^{\\Sigma} = X(Z)_{\\Sigma}$ for sufficiently large fundamental group quotients~$\\Pi$.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Arithmetic Geometry"
+}

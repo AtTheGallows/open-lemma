@@ -1,0 +1,41 @@
+{
+ "arxiv": "2607.15510",
+ "version": "v1",
+ "title": "Conjectural Decidability of the Skolem Problem",
+ "authors": [
+  "Florian Luca",
+  "Joël Ouaknine",
+  "James Worrell"
+ ],
+ "date": "2026-07-16",
+ "category": "cs.DM",
+ "area": "Combinatorics",
+ "abstract": "The Skolem Problem asks to determine whether a given integer linear recurrence sequence (LRS) has a zero term. This problem, whose decidability has been open for many decades, arises across a wide range of topics in computer science, including loop termination, formal languages, automata theory, and probabilistic model checking, amongst many others. In the present paper, we introduce a notion of \"large\" zeros of (non-degenerate) linear recurrence sequences, i.e., zeros occurring at an index larger than a double exponential of the magnitude of the data defining the given LRS. We establish two main results. First, we define an infinite set of prime numbers, termed \"good\", having density one amongst all prime numbers, with the following property: for any large zero of a given LRS, there is an interval around the large zero together with an upper bound on the number of good primes possibly present in that interval. The bound in question is much lower than one would expect if good primes were distributed similarly as ordinary prime numbers, as per the Cramér model in number theory. We therefore conclude, conditionally on a strengthening of the classical Cramér conjecture, that large zeros do not exist, which would entail decidability of the Skolem Problem. Second, we show unconditionally that large zeros are very sparse: the set of positive integers that can possibly arise as large zeros of some LRS has null density. This in turn immediately yields a Universal Skolem Set of density one, answering a question left open in the literature.",
+ "problems": [
+  {
+   "id": "2607.15510-01",
+   "label": "conj:cramer",
+   "attribution": "Cramér-Granville",
+   "statement": "Let $\\mathcal{P}=\\{p_1<p_2<\\cdots\\}$ be the set of prime numbers listed in increasing order. Conjecture (Cramér–Granville): there exists a real constant $\\kappa>1$ such that\n\\[ \\limsup_{j\\to\\infty} \\frac{p_{j+1}-p_j}{(\\log p_j)^2} = \\kappa. \\]\nEquivalently: the limsup is finite and strictly greater than $1$. (Here $\\log$ is the natural logarithm.) Remarks: as written, the statement requires both an upper bound $p_{j+1}-p_j = O((\\log p_j)^2)$ (Cramér's conjecture) and that the normalized maximal gaps exceed $(1+\\varepsilon)(\\log p_j)^2$ infinitely often (Granville's heuristic suggests $\\kappa\\ge 2e^{-\\gamma}\\approx 1.1229$). The paper does not fix the value of $\\kappa$. The paper's actual working hypothesis is a strengthening (Conjecture 'good') for a density-one subset of 'good' primes, but the statement studied here is the classical one for all primes.",
+   "source_tex": "\\label{conj:cramer}\n  For some $\\kappa > 1$,\n  \\[\n    \\limsup_{j \\rightarrow \\infty} \\frac{p_{j+1} - p_j}{(\\log p_j)^2} =\n    \\kappa \\, .\n\\]",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2607.15510-02",
+   "label": "conj:good",
+   "attribution": null,
+   "statement": "Let $\\mathcal{P}_{\\mathrm{good}} = \\{g_1 < g_2 < \\cdots\\}$ be the set of \"good\" primes defined earlier in the paper (Luca–Ouaknine–Worrell, \"Conjectural Decidability of the Skolem Problem\"), listed in increasing order. The excerpt does not give the definition. It only says that $\\mathcal{P}_{\\mathrm{good}}$ is an infinite set of primes of relative density one among all primes, i.e. $\\#(\\mathcal{P}_{\\mathrm{good}}\\cap[0,X])/\\#(\\mathcal{P}\\cap[0,X])\\to 1$, and that it is chosen for its relation to zeros of non-degenerate integer linear recurrence sequences. Conjecture: there exists $\\eta>1$ such that\n$$\\limsup_{j\\to\\infty}\\frac{g_{j+1}-g_j}{(\\log g_j)^2}=\\eta.$$\nFor the paper's application (Theorem: no large zeros of LRS of sufficiently large height, hence the Skolem Problem is decidable) only the weaker upper bound is used: there exist $\\eta$ and $n_0$ such that every interval $[n-\\eta(\\log n)^2,n]$ with $n\\ge n_0$ contains a good prime. This is a strengthening of the Cramér–Granville conjecture $\\limsup (p_{j+1}-p_j)/(\\log p_j)^2=\\kappa>1$ for ordinary primes. Ambiguity: the statement cannot be pinned down without the paper's definition of \"good\" prime, which does not appear in the excerpt.",
+   "source_tex": "\\label{conj:good}\n  For some $\\eta > 1$,\n  \\[\n    \\limsup_{j \\rightarrow \\infty} \\frac{g_{j+1} - g_j}{(\\log g_j)^2} =\n    \\eta \\, .\n\\]",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Enumerative Combinatorics"
+}

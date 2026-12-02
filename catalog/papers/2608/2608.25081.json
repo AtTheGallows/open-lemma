@@ -1,0 +1,41 @@
+{
+ "arxiv": "2608.25081",
+ "version": "v1",
+ "title": "Bounded diameter covering of 2-colored complete bipartite graphs",
+ "authors": [
+  "Louis DeBiasio",
+  "András Gyárfás",
+  "Gábor N. Sárközy"
+ ],
+ "date": "2026-08-25",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "Related to a bounded-diameter bipartite analogue of the Henderson--Ryser conjecture, DeBiasio, Kamel, McCourt, and Sheats proved that the vertices of every $2$-colored complete bipartite graph can be covered by two monochromatic subgraphs, each of diameter at most four. We improve this bound on the diameter to the best possible value of {\\em three}.",
+ "problems": [
+  {
+   "id": "2608.25081-01",
+   "label": "conjbip",
+   "attribution": null,
+   "statement": "Let $r\\ge 2$ be an integer and let $G=K[A,B]$ be a finite complete bipartite graph (simple, with partite sets $A,B$, at least one of them nonempty). Let $c:E(G)\\to\\{1,\\dots,r\\}$ be an arbitrary $r$-edge-coloring; not every color has to be used. For a color $i$, a monochromatic connected component of color $i$ is a connected component of the spanning subgraph $G_i=(V(G),c^{-1}(i))$. Convention (implicit in the source): a vertex with no edges of color $i$ forms a trivial one-vertex component of color $i$. Conjecture (Gyárfás–Lehel): for every such $G$ and $c$, there are monochromatic connected components $C_1,\\dots,C_{2r-2}$, possibly of different colors, with $V(G)=\\bigcup_{j} V(C_j)$. Known facts: the statement holds with $2r-1$ in place of $2r-2$ (an easy argument). The bound $2r-2$ cannot be lowered (Chen–Fujita–Gyárfás–Lehel–Tóth, Prop. 1). The conjecture is proved for $2\\le r\\le 5$ and is open for $r\\ge 6$.",
+   "source_tex": "\\label{conjbip}\nLet $r$ be an integer with $r\\geq 2$.  In every $r$-edge-coloring of a complete bipartite graph $G$, the set $V(G)$ can be covered by the vertex sets of $2r-2$ monochromatic connected components.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2608.25081-02",
+   "label": "conjbipdiam",
+   "attribution": null,
+   "statement": "Let $r\\ge 2$ be an integer. Consider any complete bipartite graph $G=K[A,B]$ (simple, finite, both parts nonempty, of arbitrary sizes) and any coloring of its edges with $r$ colors $1,\\dots,r$; write $G_i$ for the spanning subgraph formed by the edges of color $i$. A monochromatic subgraph $H\\subseteq G_i$ has diameter at most $k$ if any two vertices of $V(H)$ are joined by a path of length at most $k$ inside $H$ (equivalently, one can take $H=G_i[X]$ for some $X\\subseteq V(G)$ and require distances in $G_i[X]$ to be at most $k$). In particular $H$ is connected.\n\nConjecture (DeBiasio–Kamel–McCourt–Sheats, Conj. 21): For every $r\\ge 2$ there is a finite integer $f(r)$, independent of $|A|,|B|$ and of the coloring, such that in every $r$-edge-coloring of every complete bipartite graph $G$, the vertex set $V(G)$ can be covered by the vertex sets of $2r-2$ monochromatic connected subgraphs, each of diameter at most $f(r)$. Let $f(r)$ denote the smallest such integer.\n\nKnown: $f(2)=3$ (proved in this paper), and $3\\le f(3)\\le 6$. The conjecture is open for every $r\\ge 4$. Note that it strengthens the Gyárfás–Lehel conjecture (cover by $2r-2$ monochromatic components, with no diameter bound), which is itself open for $r\\ge 6$. The conjecture is only meaningful if that conjecture holds, since otherwise $f(r)$ is not well defined. The value $2r-2$ cannot be lowered.",
+   "source_tex": "\\label{conjbipdiam}\nFor every $r\\geq 2$, there is a smallest integer $f(r)$ such that in every $r$-edge-coloring of a complete bipartite graph $G$, the set $V(G)$ can be covered by the vertex sets of $2r-2$ monochromatic connected components, each of diameter at most $f(r)$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Graph Colouring"
+}

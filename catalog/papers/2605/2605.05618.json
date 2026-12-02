@@ -1,0 +1,43 @@
+{
+ "arxiv": "2605.05618",
+ "version": "v1",
+ "title": "Algorithmic Phase Transition for Large Independent Sets in Dense Hypergraphs",
+ "authors": [
+  "Abhishek Dhawan",
+  "Nhi U. Dinh",
+  "Eren C. Kızıldağ",
+  "Neeladri Maitra",
+  "Bayram A. Şahin"
+ ],
+ "date": "2026-05-07",
+ "category": "cs.DS",
+ "area": "Computer Science",
+ "abstract": "We study the algorithmic tractability of finding large independent sets in dense random hypergraphs. In the sparse regime, much of the natural algorithms can be formulated within either the local or the low-degree polynomial (LDP) framework, and a rich literature has subsequently identified nearly sharp algorithmic thresholds within these classes by exploiting their stability. In the dense setting, however, the algorithmic paradigms are fundamentally different: they are online and thus need not be stable. Perhaps more crucially, even for the classical Erdős-Rényi random graph $G(n,p)$, LDPs are conjectured to fail in the 'easy' regime accessible to online algorithms, thereby challenging their viability for dense models. Our focus is on two models: (i) finding large independent sets in dense $r$-uniform Erdős-Rényi hypergraphs, and (ii) the more challenging problem of finding large $γ$-balanced independent sets in dense $r$-uniform $r$-partite hypergraphs, where the $i$-th coordinate of $γ\\in\\mathbb{Q}^r$ specifies the proportion of vertices from $V_i$ in the independent set. For both models, we pinpoint the size of the largest independent set and design online algorithms that achieve a multiplicative approximation factor of $r^{1/(r-1)}$ in the uniform and $(\\max_i γ_i)^{-1/(r-1)}$ in the $r$-partite model. Furthermore, we establish matching algorithmic lower bounds, showing that these computational gaps are sharp: no online algorithms can breach these gaps.",
+ "problems": [
+  {
+   "id": "2605.05618-01",
+   "label": "conj:LDP-fails",
+   "attribution": null,
+   "statement": "Let $G\\sim G(n,1/2)$ be the Erdős–Rényi random graph on vertex set $[n]$, encoded by its edge indicator vector $Y\\in\\{0,1\\}^{\\binom n2}$. A degree-$D$ polynomial algorithm is a (possibly random) function $f:\\{0,1\\}^{\\binom n2}\\to\\mathbb{R}^n$ whose coordinates are polynomials of degree at most $D$ in the entries of $Y$. Following the standard framework (Gamarnik–Jagannath–Wein, Wein 2020), $f$ is said to find an independent set of size $k$ if, with probability bounded away from zero (or $1-o(1)$; the precise success notion is not specified in the source), a fixed rounding of $f(Y)$ (e.g. $S=\\{i: f_i(Y)\\ge 1\\}$, possibly after removing a small number of vertices that violate independence) yields an independent set of $G$ of size at least $k$. Conjecture (AIM workshop 2024, as stated in the paper): no polynomial of degree $D=o(\\log^2 n)$ can find an independent set of size $0.9\\log_2 n$ in $G(n,1/2)$. Note: $\\alpha(G(n,1/2))\\approx 2\\log_2 n$ and online greedy finds $\\approx \\log_2 n$, so the conjecture asserts that LDPs fail even below the greedy threshold. Ambiguity: the exact success probability, the rounding/error-tolerance scheme and normalization conditions (e.g. $\\mathbb{E}\\|f(Y)\\|^2$ bounds) are not specified in the text and must be taken from the low-degree literature.",
+   "source_tex": "\\label{conj:LDP-fails}\nIn $G(n,\\frac12)$, no degree-$o(\\log^2 n)$ polynomial can find an independent set of size $0.9\\log_2 n$.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2605.05618-02",
+   "label": "conj:Future",
+   "attribution": null,
+   "statement": "Setting. Fix an integer $r\\ge 2$ (the source writes $r\\in\\mathbb N$). Let $H_r(n,p)$ be the $r$-uniform Erdős–Rényi hypergraph on $[n]$: each of the $\\binom{n}{r}$ $r$-subsets is an edge independently with probability $p$, in the dense regime ($p$ constant or not too small, as in the paper). Let $H(r,n,p)$ be the $r$-uniform $r$-partite random hypergraph with parts $V_1,\\dots,V_r$, $|V_i|=n$, where each transversal $r$-tuple is an edge independently with probability $p$. Set $b=1/(1-p)$. For $\\gamma\\in\\mathbb Q^r$ with $\\gamma_i\\ge0$ and $\\sum_i\\gamma_i=1$, a set $I$ is $\\gamma$-balanced if $|I\\cap V_i|=\\gamma_i|I|$ for every $i$. An independent set contains no edge.\n\nThresholds. $\\mathrm{compunif}$ and $\\mathrm{comppartite}$ are the paper's macros for the sizes reached by online algorithms, which the paper proves are optimal for online algorithms. The macro definitions are not in the excerpt. From the stated gap factors, presumably $\\mathrm{compunif}\\approx((r-1)!\\,\\log_b(np))^{1/(r-1)}$ (the statistical optimum being about $(r!\\log_b(np))^{1/(r-1)}$), and $\\mathrm{comppartite}$ is the statistical optimum for $\\gamma$-balanced sets multiplied by $(\\max_i\\gamma_i)^{1/(r-1)}$. These exact forms are an inference and must be checked against the source.\n\nModel. An online algorithm sees the vertices one at a time and decides irrevocably whether to put each one into $\\mathcal A(G)$, using the edges among the vertices seen so far. It may also query some \"future edges\", meaning edges that contain at least one vertex not yet seen. This follows Gamarnik et al. 2025. Let $E$ be the set of all future edges ever revealed to the algorithm, and let $\\binom{\\mathcal A(G)}{r}$ be the set of $r$-sets contained in the output.\n\nConjecture. (1) For every $\\epsilon>0$ and $r$ there exist $c_{\\epsilon,r}>0$ and an online algorithm $\\mathcal A$ with future queries that, with high probability in $H_r(n,p)$, outputs an independent set of size at least $(1+\\epsilon)\\,\\mathrm{compunif}$, provided $|E\\cap\\binom{\\mathcal A(G)}{r}|\\le c_{\\epsilon,r}(\\log_b(np))^{r/(r-1)}$. (2) The same holds for $\\gamma$-balanced independent sets in $H(r,n,p)$, with threshold $(1+\\epsilon)\\,\\mathrm{comppartite}$.\n\nAmbiguities. The order of quantifiers in \"provided\" is unclear: the budget looks like a constraint on the algorithm, not a hypothesis. The query model, the range of $p$, and whether $\\epsilon$ must be below the statistical gap are not fully specified. Presumably $\\epsilon$ must be small enough that $(1+\\epsilon)\\,\\mathrm{compunif}$ stays below the statistical optimum.",
+   "source_tex": "\\label{conj:Future}\nLet $E$ be the set of all future edges ever revealed to the algorithm and denote by $\\binom{\\A(G)}{r}$ the set of all $r$-edges whose vertices are contained in the output $\\A(G)$.\n\\begin{enumerate}\n    \\item For any $\\epsilon > 0$ and $r\\in\\mathbb{N}$, there exists a constant $c_{\\epsilon,r}>0$ and an online algorithm $\\mathcal{A}$ that finds an independent set of size at least $(1+\\epsilon)\\compunif$ whp in $H_r(n, p)$, provided\n    \\[\n    \\left|E\\cap \\binom{\\mathcal{A}(G)}{r}\\right|\\le c_{\\epsilon,r} \\Bigl(\\log_b (np)\\Bigr)^{\\frac{r}{r-1}}.\n    \\]\n\n    \\item\\label{item: partite future} For any $\\epsilon > 0$ and $r\\in\\mathbb{N}$, there exists a constant $c_{\\epsilon,r}>0$ and an online algorithm $\\mathcal{A}$ that finds a $\\gamma$-balanced independent set of size at least $(1+\\epsilon)\\comppartite$ whp in $H(r, n, p)$, provided\n    \\[\n    \\left|E\\cap \\binom{\\mathcal{A}(G)}{r}\\right|\\le c_{\\epsilon,r} \\Bigl(\\log_b (np)\\Bigr)^{\\frac{r}{r-1}}.\n    \\]\n\\end{enumerate}",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Algorithms"
+}

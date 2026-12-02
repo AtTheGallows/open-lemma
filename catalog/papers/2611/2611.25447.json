@@ -1,0 +1,28 @@
+{
+ "arxiv": "2611.25447",
+ "version": "v1",
+ "title": "Note on the random triadic process II",
+ "authors": [
+  "Fang Tian",
+  "Yiting Yang"
+ ],
+ "date": "2026-11-19",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "For a fixed integer $r\\geqslant 3$, the random $r$-generalized triadic process starts from a minimum weakly $K_r$-saturated graph, namely the complete $(r-1)$-partite graph $K_{1^{r-2},n-r+2}$ with $r-2$ singleton parts and one part of size $n-r+2$. At each step of the process a new edge $\\boldsymbol{e}$ is added with probability $p$, provided there exists a copy of $B_{r-2}$ in $K_n$ for which $\\boldsymbol{e}$ is its spine and the only edge that has not yet been added to the current graph, where $B_{r-2}$ denotes a triangular book graph consisting of $r-2$ triangles sharing a single common edge known as the spine of the book. When $r=3$, this is the random triadic process. Korándi et al. proved a sharp threshold probability ${p}= \\frac 12n^{ - \\frac 12}$ for the propagation of the random triadic process.Tian and Yang complemented those results by considering the final size of the random $r$-generalized triadic process when ${p}=o( n^{- \\frac 12}\\log^{ α(3-r)} n)$ for any fixed constant $α> \\frac 12$.In this note, we further consider the sharp threshold probability $\\tilde{p}_r$ for the propagation of the random $r$-generalized triadic process when $r\\geqslant 4$. We prove that $\\frac 12 n^{- \\frac 12}<\\tilde{p}_r\\leqslant c\\, n^{- \\frac 12}\\log^{ \\frac 12} n$ for some positive constant $c$, and conjecture that $\\tilde{p}_r= c_r\\, n^{ - \\frac 12}$, where $c_r= \\frac 12(r-2)!^{ \\frac{1}{2r-4}}\\bigl( \\frac{2r-5}{r-2}\\bigr)^{ \\frac{2r-5}{2r-4}}$.",
+ "problems": [
+  {
+   "id": "2611.25447-01",
+   "label": null,
+   "attribution": null,
+   "statement": "Fix an integer r >= 4. Let B_{r-2} be the triangular book graph: r-2 triangles sharing a common edge (the spine); it has r vertices and 2(r-2)+1 edges. The random r-generalized triadic process on vertex set [n] starts from G_0 = K_{1^{r-2}, n-r+2}, the complete (r-1)-partite graph with r-2 singleton parts (vertices v_1,...,v_{r-2}) and one part of size n-r+2 (it is a minimum weakly K_r-saturated graph). At each step, a non-edge e of the current graph is added, with probability p (independent trials/rounds), provided there is a copy of B_{r-2} in K_n with spine e whose other 2(r-2) edges are all already present in the current graph (so e is the only missing edge of the book). (The exact time/randomness convention—each admissible edge is 'open' and accepted independently with probability p, as in Korandi et al. for r=3—should be taken from the paper; it is not fully specified in the excerpt.) The process 'propagates' if the final graph is K_n. Let p~_r = p~_r(n) be the sharp threshold for propagation: for p > (1+eps) p~_r propagation occurs w.h.p. and for p < (1-eps) p~_r it fails w.h.p. (as n -> infinity). Known (paper): (1/2) n^{-1/2} < p~_r <= c n^{-1/2} log^{1/2} n. Conjecture: the sharp threshold exists and p~_r = c_r n^{-1/2}(1+o(1)), where c_r = (1/2) ((r-2)!)^{1/(2r-4)} ((2r-5)/(r-2))^{(2r-5)/(2r-4)}.",
+   "source_tex": "For each fixed integer $r\\geqslant 4$, the sharp propagation threshold\n$\\tilde{p}_r$ corresponding to the random\n$r$-generalized triadic process takes the form\n$\\tilde{p}_r=  c_r n^{ - \\frac 12}$ for a constant $c_r$, where\n\\begin{align*}\nc_r= \\frac 12(r-2)!^{ \\frac{1}{2r-4}}\\Bigl( \\frac{2r-5}{r-2}\\Bigr)^{ \\frac{2r-5}{2r-4}}.\n\\end{align*}",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Random & Probabilistic"
+}

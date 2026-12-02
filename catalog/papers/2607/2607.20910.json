@@ -1,0 +1,29 @@
+{
+ "arxiv": "2607.20910",
+ "version": "v1",
+ "title": "Degree Majorization and Laplacian Eigenvalue Sums for Simplicial Complexes",
+ "authors": [
+  "Huan-Zhi Zhang",
+  "Yi-Min Song",
+  "Yi-Zheng Fan"
+ ],
+ "date": "2026-07-23",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "Let $K$ be an $r$-dimensional simplicial complex. We prove that the spectrum of its $(r - 1)$-dimensional up-Laplacian is majorized by the conjugate degree sequence of its $(r - 1)$-dimensional faces: \\[ {\\mathbfλ}_{r-1}(K) \\preccurlyeq {\\mathbf d}_{r-1}^\\top(K). \\] We also establish a Brouwer-type inequality: for every integer $\\ell \\geq 1$, \\[ \\sum_{i = 1}^{\\ell}λ_{r-1,i}(K) \\leq \\frac{r + 1}{2}f_r(K) + \\frac{f_{r - 2}(K)}{r} \\binom{\\ell + 1}{2}, \\] where $λ_{r-1,i}(K)$ denotes the $i$-th largest eigenvalue in the spectrum ${\\mathbfλ}_{r-1}(K)$, and $f_t(K)$ denotes the number of $t$-dimensional faces of $K$. These results provide higher-dimensional analogs of the Grone-Merris-Bai theorem and the Brouwer-Kothari-Tudose theorem and recover the corresponding graph results when $r=1$. We show that the Duval-Reiner conjecture on the majorization by the conjugate degree sequence of vertices fails in every dimension $r \\geq 2$. More precisely, for every $n \\geq r + 5$, we construct a pure $r$-dimensional complex on $n$ vertices that violates the conjectured inequality at the fifth partial sum.",
+ "problems": [
+  {
+   "id": "2607.20910-02",
+   "label": "lew",
+   "attribution": "Lew",
+   "statement": "Let $K$ be a finite (abstract) simplicial complex of dimension $r\\ge 1$ (not necessarily pure). For $t\\ge -1$ let $S_t(K)$ be the set of $t$-dimensional faces and $f_t(K)=|S_t(K)|$. Fix an orientation of each face and let $\\partial_r:\\mathbb R^{S_r(K)}\\to\\mathbb R^{S_{r-1}(K)}$ be the simplicial boundary map with real coefficients. The $(r-1)$-dimensional up-Laplacian is $L^{\\mathrm{up}}_{r-1}(K)=\\partial_r\\partial_r^{T}$, a positive semidefinite $f_{r-1}\\times f_{r-1}$ matrix (its spectrum does not depend on the chosen orientations). Let $\\lambda_{r-1,1}(K)\\ge\\lambda_{r-1,2}(K)\\ge\\cdots$ be its eigenvalues with multiplicity, padded with zeros. Note $\\sum_i\\lambda_{r-1,i}(K)=\\operatorname{tr}L^{\\mathrm{up}}_{r-1}=(r+1)f_r(K)$.\n\nConjecture (Lew, 2025): for every $r$-dimensional simplicial complex $K$ and every integer $\\ell\\ge1$,\n\\[\\sum_{i=1}^{\\ell}\\lambda_{r-1,i}(K)\\le f_r(K)+\\binom{\\ell}{2}+r\\ell.\\]\nFor $r=1$ this is Brouwer's Laplacian conjecture for graphs ($\\sum_{i\\le\\ell}\\lambda_i(G)\\le |E(G)|+\\binom{\\ell+1}{2}$), proved by Kothari–Tudose. The source paper proves only the weaker bound $\\frac{r+1}{2}f_r+\\frac{f_{r-2}}{r}\\binom{\\ell+1}{2}$. (Small ambiguity: the text does not say explicitly whether $K$ must be pure, but $L^{\\mathrm{up}}_{r-1}$ and $f_r$ depend only on the $r$-faces and their boundaries, so this does not affect the statement.)",
+   "source_tex": "\\label{lew}\nLet $K$ be an $r$-dimensional simplicial complex.\nThen, for every integer $\\ell \\geq 1$,\n\\[\n \\sum_{i = 1}^{\\ell}\\lambda_{r-1,i}(K)\n\\leq f_r(K) + \\binom{\\ell}{2} + r\\ell.\n\\]",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Spectral Graph Theory"
+}

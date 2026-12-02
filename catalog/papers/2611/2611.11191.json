@@ -1,0 +1,41 @@
+{
+ "arxiv": "2611.11191",
+ "version": "v1",
+ "title": "Token graphs of stars",
+ "authors": [
+  "Emmanuel Acosta Troncoso",
+  "César Hernández-Cruz",
+  "Ana Trujillo-Negrete"
+ ],
+ "date": "2026-11-08",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "The $k$-token graph $F_k(G)$ of a graph $G$ has as vertices the $k$-subsets of $V(G)$, two of them being adjacent when their symmetric difference is an edge of $G$. Let $S_n$ be the star with $n$ leaves. Since every edge of $S_n$ is incident with the center, $F_k(S_n)$ is the inclusion graph of the $(k-1)$- and the $k$-subsets of the leaves. We use this identification to determine its diameter, radius, girth, Wiener index and number of spanning trees, and to decompose $F_k(S_{n+1})$ into $F_k(S_n)$ and $F_{k-1}(S_n)$ joined by a matching; the parameters of $F_k(S_n)$ that are already known, such as its connectivity, independence number, automorphism group and spectrum, are collected in an appendix. The two parameters that the identification does not settle are the domination and the packing numbers. For the domination number we prove, for fixed $k \\ge 3$, that $(1-\\frac{k-2}{k-1}π_k-o(1))\\binom{n}{k-1} \\le γ(F_k(S_n)) \\le (1-\\frac{1}{2}(\\frac{k-2}{k-1})^{k-2}+o(1))\\binom{n}{k-1}$, where $π_k$ is the Turan density of the complete $(k-1)$-uniform hypergraph on $k$ vertices; for $k=3$ both constants are equal to $\\frac{3}{4}$, so that $γ(F_3(S_n))=(\\frac{3}{4}+o(1))\\binom{n}{2}$, and the upper bound takes the exact form $γ(F_3(S_n)) \\le \\binom{n}{2}-\\lfloor (n+1)^2/8 \\rfloor$, which is attained for all $3 \\le n \\le 10$. For $k=4$ we improve the upper bound to $(\\frac{17}{27}+o(1))\\binom{n}{3}$, which matches the lower bound if Turan's conjecture $π_4=\\frac{5}{9}$ holds. We show that the packing number of $F_k(S_n)$ equals the maximum size $A(n+1,4,k)$ of a binary constant-weight code, and we characterize when the packing and the domination numbers coincide, namely, for $2 \\le k \\le n-1$, exactly when $n=2k-1$ and a Steiner system $S(k-2,k-1,2k-1)$ exists; in that case both parameters equal the Catalan number $C_k$.",
+ "problems": [
+  {
+   "id": "2611.11191-01",
+   "label": "r:7.2",
+   "attribution": null,
+   "statement": "Let $S_n$ be the star $K_{1,n}$ with center $c$ and leaves $1,\\dots,n$ (so $n+1$ vertices). For a simple graph $G$ and $k\\ge1$, the $k$-token graph $F_k(G)$ has as vertex set all $k$-element subsets of $V(G)$, with $A\\sim B$ iff $|A\\triangle B|=2$ and $A\\triangle B\\in E(G)$. Equivalently, $F_3(S_n)$ is isomorphic to the bipartite inclusion graph $B(n;2,3)$ whose vertices are the 2-subsets and 3-subsets of $[n]$, a 2-subset being adjacent to a 3-subset iff it is contained in it (a 3-set $\\{c,a,b\\}$ corresponds to the pair $\\{a,b\\}$). The domination number $\\gamma(G)$ is the minimum size of a set $D\\subseteq V(G)$ such that every vertex is in $D$ or has a neighbour in $D$.\nConjecture: for every $n\\ge3$,\n$$\\gamma(F_3(S_n))=\\binom n2-\\left\\lfloor\\frac{(n+1)^2}{8}\\right\\rfloor .$$\nKnown (from the paper): the upper bound $\\le$ holds for all $n\\ge3$ (book construction), equality is verified by integer programming for $3\\le n\\le10$, and $\\gamma(F_3(S_n))=(3/4+o(1))\\binom n2$. The open part is the matching lower bound for all $n\\ge 11$.",
+   "source_tex": "\\label{r:7.2}\nFor every $n\\ge3$, $\\gamma(F_3(S_n))=\\binom n2-\\bigl\\lfloor(n+1)^2/8\\bigr\\rfloor$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2611.11191-02",
+   "label": "r:7.3",
+   "attribution": null,
+   "statement": "Let $S_n$ be the star with center $c$ and $n$ leaves $[n]=\\{1,\\dots,n\\}$. For $k\\ge1$, the $k$-token graph $F_k(G)$ of a simple graph $G$ has as vertices the $k$-element subsets of $V(G)$, two of them $A,B$ being adjacent iff $A\\triangle B$ is an edge of $G$. Equivalently, $F_k(S_n)$ is isomorphic to the bipartite inclusion graph $B(n;k-1,k)$ between $\\binom{[n]}{k-1}$ and $\\binom{[n]}{k}$ (a $(k-1)$-set $X$ corresponds to $X\\cup\\{c\\}$; $X\\sim Y$ iff $X\\subset Y$). Let $\\gamma(G)$ denote the domination number (minimum size of a set $D$ such that every vertex is in $D$ or adjacent to a vertex of $D$). Let $\\pi_k$ be the Turán density of the complete $(k-1)$-uniform hypergraph $K_k^{(k-1)}$ on $k$ vertices, i.e. $\\pi_k=\\lim_{n\\to\\infty}\\mathrm{ex}(n,K_k^{(k-1)})/\\binom{n}{k-1}$.\n\nConjecture: for every fixed $k\\ge3$,\n$$\\lim_{n\\to\\infty}\\frac{\\gamma(F_k(S_n))}{\\binom{n}{k-1}} = 1-\\frac{k-2}{k-1}\\,\\pi_k .$$\n\n(Known from the paper: for fixed $k\\ge3$, $(1-\\frac{k-2}{k-1}\\pi_k-o(1))\\binom{n}{k-1}\\le\\gamma(F_k(S_n))\\le(1-\\frac12(\\frac{k-2}{k-1})^{k-2}+o(1))\\binom{n}{k-1}$; the case $k=3$ is proved ($\\pi_3=1/2$, constant $3/4$); for $k=4$ the upper bound $(17/27+o(1))\\binom n3$ is proved, so the case $k=4$ follows from Turán's conjecture $\\pi_4=5/9$. The real content is therefore $k\\ge4$, i.e. the existence of near-extremal $K_k^{(k-1)}$-free hypergraphs whose edges can be almost perfectly covered by edge-disjoint $k$-sets each containing exactly $k-1$ edges, or a stronger lower bound.)",
+   "source_tex": "\\label{r:7.3}\nFor every $k\\ge3$, $\\displaystyle\\lim_{n\\to\\infty}\\gamma\\bigl(F_k(S_n)\\bigr)\\Big/\\binom{n}{k-1}=1-\\frac{k-2}{k-1}\\,\\pi_k$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Extremal Graph Theory"
+}

@@ -1,0 +1,63 @@
+{
+ "arxiv": "2607.16382",
+ "version": "v1",
+ "title": "The Zombie Damage Number of a Graph",
+ "authors": [
+  "Randy Davila"
+ ],
+ "date": "2026-07-17",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "In the damage variant of Cops and Robber, the \\emph{damage number} \\(\\dmg(G)\\) is the number of distinct vertices damaged by the robber under optimal play, with one cop minimizing and the robber maximizing this number. We introduce the \\emph{zombie damage number} \\(\\zdmg(G)\\), obtained by requiring the pursuer to move at every turn along a shortest path toward the survivor. The parameter therefore measures the cost of geodesic pursuit when the objective is containment rather than capture alone. We prove that \\(\\dmg(G)\\leq\\zdmg(G)\\) and characterize the graphs with \\(\\zdmg(G)=0\\). Geodesic pursuit incurs no additional damage on trees, and we determine the parameter exactly for paths, cycles, split graphs, and complete multipartite graphs. In particular, \\(\\zdmg(C_n)=n\\) for \\(n\\geq5\\), while \\(\\zdmg(K_{n_1,\\ldots,n_k})=n_1+n_2-2\\) when \\(n_i\\geq2\\) for every \\(i\\). We also develop a nonbacktracking trace argument for sparse graphs. If \\(G\\) is connected, \\(δ(G)\\geq2\\), and \\(g(G)\\geq5\\), then every vertex is damaged, and hence \\(\\zdmg(G)=n(G)\\). The same argument gives the sharp bound \\(\\zdmg(G)\\geq g(G)\\) for every connected graph of finite girth at least five. It follows that fully subdividing each edge of a connected graph of minimum degree at least two produces a graph with maximum zombie damage. These results yield an unbounded separation from the ordinary damage number. Most of the questions leading to these results, as well as the open conjectures, arose through \\textsc{Theo-Conjecture}, an advisor-supervised discovery loop combining automated conjecturing, exact computation, language-model-assisted exploration, and human mathematical judgment.",
+ "problems": [
+  {
+   "id": "2607.16382-01",
+   "label": "conj:cograph",
+   "attribution": "Theo-Conjecture",
+   "statement": "Graphs are finite, simple, undirected and connected. **Zombie damage game** on G (following Davila, by analogy with the damage variant of Cops and Robber): one pursuer (the zombie) first chooses a start vertex, then the survivor chooses one. The players then alternate turns. On each of its turns the zombie MUST move to a neighbour that lies on a shortest path to the survivor's current vertex; it may not pass, but it may choose among geodesics. The survivor may move to a neighbour or pass. A vertex v is *damaged* if the survivor occupies v at the end of one of its turns and the zombie does not capture it on the next zombie move. (Damage is counted as in the standard damage number dmg(G) of Cox–Sanaei; the exact conventions are in the source.) The zombie minimises and the survivor maximises the number of distinct damaged vertices. zdmg(G) is the value of this game under optimal play.\n\n**Cograph:** a $P_4$-free graph. Equivalently, every connected cograph with at least 2 vertices is the join $H_1 \\vee \\cdots \\vee H_k$ ($k \\ge 2$) of its co-components $H_i$, which are the subgraphs induced by the connected components of $\\overline{G}$.\n\n**Conjecture:** If G is a connected cograph with no universal vertex, then $\\operatorname{zdmg}(G) = q(H_{(1)}) + q(H_{(2)})$, where $H_{(1)}, H_{(2)}$ and the function $q$ are as defined in the paper's Proposition \"cocomponent-upper\".\n\n**AMBIGUITY:** that definition is not reproduced in the supplied text. From the theorem for complete multipartite graphs, $\\operatorname{zdmg}(K_{n_1,\\ldots,n_k}) = n_1+n_2-2$ when all $n_i \\ge 2$. This suggests that for an independent co-component, $q(H) = |V(H)| - 1$, and that $H_{(1)}, H_{(2)}$ are the two co-components minimising $q$ (presumably the two smallest parts). The value of $q(H)$ for a co-component with internal edges cannot be determined from the text.",
+   "source_tex": "\\label{conj:cograph}\nIf \\(G\\) is a connected cograph with no universal vertex, then\n\\[\n\\zdmg(G)=q(H_{(1)})+q(H_{(2)}),\n\\]\nwhere \\(H_{(1)}\\) and \\(H_{(2)}\\) are defined as in\nProposition~\\ref{prop:cocomponent-upper}.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2607.16382-02",
+   "label": "conj:chordal",
+   "attribution": "Theo-Conjecture",
+   "statement": "All graphs are finite and simple. A graph is chordal if it has no induced cycle of length $\\ge 4$. $\\gamma_c(G)$ is the connected domination number: the minimum size of a set $S\\subseteq V(G)$ such that $G[S]$ is connected and every vertex lies in $S$ or has a neighbour in $S$. This only makes sense for connected $G$, so $G$ is presumably assumed connected; the source does not say so explicitly, and the convention for $K_1$ is not given.\n\n**Damage game (one cop, one robber).** The cop picks a start vertex, then the robber picks a start vertex. After that the players alternate, cop first. On a turn a player either moves to an adjacent vertex or stays put. A vertex $v$ is *damaged* if the robber is on $v$ at the end of one of the robber's turns (including the initial placement) and the cop does not capture the robber, i.e. move onto $v$, on the cop's next turn. Capture ends the game. The robber tries to maximise the number of distinct damaged vertices and the cop tries to minimise it. $\\mathrm{dmg}(G)$ is the value of this game under optimal play.\n\n**Zombie damage game.** The rules are the same, except that the pursuer (zombie) must move on every turn to a neighbour that lies on a shortest path to the survivor's current position, so that its distance to the survivor drops by 1. When there are several such neighbours, the zombie may choose among them. The zombie still chooses its start vertex. $\\mathrm{zdmg}(G)$ is the resulting optimal damage value. The paper proves $\\mathrm{dmg}(G)\\le\\mathrm{zdmg}(G)$ in general.\n\n**Conjecture (Davila, Theo-Conjecture).** For every (connected) chordal graph $G$:\n$$\\mathrm{dmg}(G)=\\mathrm{zdmg}(G)\\le\\left\\lfloor \\tfrac{\\gamma_c(G)}{2}\\right\\rfloor,$$\nand the bound is sharp; for example, paths $P_n$ with $n\\ge 3$ attain it. The conjecture combines two claims: (a) $\\mathrm{dmg}=\\mathrm{zdmg}$ on chordal graphs, and (b) $\\mathrm{zdmg}(G)\\le\\lfloor\\gamma_c(G)/2\\rfloor$.\n\nPossible ambiguities:\n- The exact damage convention, taken from the Cox–Sanaei damage game, should be checked against the source.\n- It is unclear whether the zombie may stay put when it is already adjacent to the survivor; it captures in that case, so this is likely irrelevant.",
+   "source_tex": "\\label{conj:chordal}\nIf \\(G\\) is chordal, then\n\\[\n\\dmg(G)=\\zdmg(G)\n\\le \\left\\lfloor\\frac{\\gamma_c(G)}2\\right\\rfloor.\n\\]\nMoreover, this bound is sharp.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2607.16382-03",
+   "label": "conj:clawfree-factor",
+   "attribution": "Theo-Conjecture",
+   "statement": "All graphs are finite and simple; $G$ is presumably assumed connected (the paper's constant $c_r$ is defined over connected graphs; the conjecture itself does not say \"connected\", so this is an ambiguity).\n\nDamage game (Cox–Sanaei): one cop and one robber move on $V(G)$. The cop picks a start vertex, then the robber picks one; afterwards they alternate, cop first, and each move goes to a vertex in the closed neighborhood. A vertex $v$ is damaged if the robber occupies $v$ at the end of one of the robber's turns (initial placement included) and the cop does not capture the robber (move onto the robber's vertex) on the cop's next turn. The cop minimizes and the robber maximizes the number of distinct damaged vertices. $\\mathrm{dmg}(G)$ is the value of this game under optimal play.\n\nZombie damage game: the same game, except that on every turn the pursuer (the \"zombie\") must move to a neighbor that lies on a shortest path from its current vertex to the survivor's current vertex, so its distance to the survivor strictly decreases. The zombie may not stay still while the survivor is at positive distance. When several geodesic moves exist, the zombie chooses among them. The zombie still freely chooses its initial vertex. $\\mathrm{zdmg}(G)$ is the value of this game. The paper proves $\\mathrm{dmg}(G)\\le \\mathrm{zdmg}(G)$. The exact turn and damage conventions should be checked against the original article.\n\nA graph is claw-free if it has no induced $K_{1,3}$.\n\nConjecture: every (connected) claw-free graph $G$ satisfies $\\mathrm{zdmg}(G)\\le 4\\,\\mathrm{dmg}(G)$. In particular, $\\mathrm{dmg}(G)=0$ should force $\\mathrm{zdmg}(G)=0$. Equivalently, $c_3\\le 4$, where $c_3=\\sup\\{\\mathrm{zdmg}(G)/\\mathrm{dmg}(G)\\}$ over connected claw-free graphs $G$ with $\\mathrm{dmg}(G)>0$.",
+   "source_tex": "\\label{conj:clawfree-factor}\nIf \\(G\\) is claw-free, then\n\\[\n\\zdmg(G)\\le 4\\,\\dmg(G).\n\\]",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2607.16382-04",
+   "label": "conj:cubic",
+   "attribution": "Theo-Conjecture",
+   "statement": "All graphs are finite, simple, connected. **Damage game (one cop).** The cop chooses a start vertex, then the robber does. After that the two players alternate, cop first. On each move a player either moves to an adjacent vertex or stays put. A vertex $v$ becomes *damaged* if the robber is on $v$ at the end of a robber turn and the cop does not capture the robber (move onto $v$) on the cop's next turn. $\\operatorname{dmg}(G)$ is the number of distinct damaged vertices under optimal play: the cop minimizes the count and the robber maximizes it.\n\n**Zombie damage game.** This is the same game except that the pursuer (the zombie) is restricted. On every turn it must move to a neighbour that lies on a shortest path from its current position to the survivor's current position. Among such neighbours it may choose freely, and it may not stay put. The zombie still chooses its start vertex and still plays to minimize damage. $\\operatorname{zdmg}(G)$ is the resulting number of damaged vertices under optimal play. (The excerpt does not give the exact conventions: whether the zombie may pass when it is already adjacent or co-located, and the precise capture and damage timing. These should be checked against the paper's definition section. We assume they match the standard damage game except for the geodesic-move restriction.)\n\n**Conjecture.** If $G$ is a bridgeless cubic (3-regular) graph with $n(G)\\ge 10$ vertices, then $\\operatorname{zdmg}(G)=n(G)$, i.e. the survivor can damage every vertex against any zombie strategy.\n\n(The paper proves this when the girth is at least $5$. It notes that $K_4$, $K_{3,3}$, the triangular prism and $Q_3$ (all with $n\\le 8$) do not have full zombie damage, so the open case is graphs containing triangles or 4-cycles.)",
+   "source_tex": "\\label{conj:cubic}\nIf \\(G\\) is a bridgeless cubic graph with \\(n(G)\\geq10\\), then\n\\[\n\\zdmg(G)=n(G).\n\\]",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Games on Graphs"
+}

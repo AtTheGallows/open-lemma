@@ -1,0 +1,28 @@
+{
+ "arxiv": "2610.29893",
+ "version": "v1",
+ "title": "A weighted inequality for matroid flats and log-concavity of Whitney numbers",
+ "authors": [
+  "Yuxian Dong",
+  "Yanxin Liu"
+ ],
+ "date": "2026-10-21",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "Using the Hodge-Riemann relations for matroid Chow rings, we establish a weighted inequality for flats of a loopless matroid. As applications, we prove the points-lines-planes conjecture and Brylawski's conjecture on the ultra-log-concavity of Whitney numbers of the first kind. We also characterize the cases of equality in both inequalities.",
+ "problems": [
+  {
+   "id": "2610.29893-02",
+   "label": "conj:splp",
+   "attribution": null,
+   "statement": "Let $M$ be a matroid on a finite ground set $E$, given by its rank function $\\mathrm{rk}$, with rank $r=\\mathrm{rk}(E)\\ge 3$. A flat is a set $F\\subseteq E$ with $\\mathrm{rk}(F\\cup\\{e\\})>\\mathrm{rk}(F)$ for all $e\\notin F$. For $0\\le i\\le r$ let $W_i(M)$ be the number of flats of rank $i$ (Whitney numbers of the second kind). Flats of rank 1, 2, 3 are called points, lines and planes. (Since only flats are counted, loops and parallel elements do not matter; one may assume $M$ is simple. Since $r\\ge 3$, $W_1(M)\\ge 3$, so the denominator below is positive.)\n\nConjecture (Mason 1972, Conjecture 1D at $i=2$):\n$$W_2(M)^2 \\;\\ge\\; \\frac{3\\,(W_1(M)-1)}{2\\,(W_1(M)-2)}\\,W_1(M)\\,W_3(M),$$\nwith equality if and only if every plane of $M$ contains exactly three points.\n\nEquivalently, with $n=W_1(M)$, the conjecture says $\\big(W_2/\\binom n2\\big)^2\\ge \\big(W_1/\\binom n1\\big)\\big(W_3/\\binom n3\\big)$. This is ultra-log-concavity at index 2. It strengthens the points-lines-planes conjecture $W_2^2\\ge \\tfrac32 W_1W_3$, which the source paper proves.",
+   "source_tex": "\\label{conj:splp}\nLet $M$ be a matroid of rank at least $3$.\nThen\n\\begin{equation*}\nW_2(M)^2\n\\ge\n\\frac{3(W_1(M)-1)}{2(W_1(M)-2)}\nW_1(M)W_3(M),\n\\end{equation*}\nwith equality if and only if every plane contains exactly three points.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Matroids"
+}

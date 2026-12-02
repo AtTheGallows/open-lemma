@@ -1,0 +1,46 @@
+{
+ "arxiv": "2605.03965",
+ "version": "v2",
+ "title": "Tree-independence number of $P_5$-free graphs with no large bicliques",
+ "authors": [
+  "Václav Blažej",
+  "J. Pascal Gollin",
+  "Tomáš Hons",
+  "Tomáš Masařík",
+  "Martin Milanič",
+  "Paweł Rzążewski",
+  "Ondřej Suchý",
+  "Alexandra Wesolek"
+ ],
+ "date": "2026-05-05",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "The tree-independence number of a graph is the minimum, over all tree-decompositions of the graph, of the maximum size of an independent set contained in a bag. Graph classes of bounded tree-independence number have strong structural and algorithmic properties; however, the parameter can be unbounded even in quite restricted classes. In particular, the presence of an induced biclique $K_{\\ell,\\ell}$ forces tree-independence number at least $\\ell$. This leads to the question whether large induced bicliques are the only obstruction to bounded tree-independence number in natural hereditary classes. A conjecture of Dallard, Krnc, Kwon, Milanič, Munaro, Štorgel, and Wiederrecht states that for all positive integers $t$ and $\\ell$, ${\\{P_t,K_{\\ell,\\ell}\\}}$-free graphs have bounded tree-independence number. We prove this conjecture for ${t=5}$ by showing that every ${\\{P_5,K_{\\ell,\\ell}\\}}$-free graph has tree-independence number at most ${4\\ell-4}$. We also obtain related bounds for the weaker parameter of $α$-degeneracy and answer a question of Hilaire, Milanič, and Vasić whether tree-independence number of ${\\{P_5,K_{\\ell,\\ell}\\}}$-free graphs exceeds $\\ell$ by at most an additive constant.",
+ "problems": [
+  {
+   "id": "2605.03965-01",
+   "label": "conj:DKKMMSW2024",
+   "attribution": "Dallard, Krnc, Kwon, Milanič, Munaro, Štorgel, and Wiederrecht",
+   "statement": "All graphs are finite, simple and undirected; they need not be connected. A tree-decomposition of a graph $G$ is a pair $(T,\\{X_x\\}_{x\\in V(T)})$, where $T$ is a tree and each bag $X_x\\subseteq V(G)$, satisfying three conditions: every vertex of $G$ lies in some bag; for every edge $uv$ of $G$ some bag contains both $u$ and $v$; and for every $v\\in V(G)$ the set $\\{x : v\\in X_x\\}$ induces a connected subtree of $T$. The independence number of a decomposition is $\\max_x \\alpha(G[X_x])$. The tree-independence number $\\mathsf{tree}\\text{-}\\alpha(G)$ is the minimum of this quantity over all tree-decompositions of $G$. A graph is $\\mathcal{F}$-free if it has no induced subgraph isomorphic to a member of $\\mathcal{F}$. $P_t$ denotes the path on $t$ vertices and $K_{\\ell,\\ell}$ the complete bipartite graph with both sides of size $\\ell$.\n\nConjecture (Dallard, Krnc, Kwon, Milanič, Munaro, Štorgel, Wiederrecht 2024). For all positive integers $t$ and $\\ell$ there is a constant $c(t,\\ell)$ such that every $\\{P_t,K_{\\ell,\\ell}\\}$-free graph $G$ satisfies $\\mathsf{tree}\\text{-}\\alpha(G)\\le c(t,\\ell)$.\n\nKnown status: the cases $t\\le 4$ are known, the case $\\ell=1$ is trivial, and the paper proves $t=5$ with $c=4\\ell-4$. The conjecture is open for $t\\ge 6$ in general, and already for $\\ell=2$ and every $t\\ge 7$.",
+   "source_tex": "\\label{conj:DKKMMSW2024}\n    For every two positive integers~$t$ and~$\\ell$, the class of ${\\{P_t,K_{\\ell,\\ell}\\}}$-free graphs has bounded tree-independence number.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2605.03965-02",
+   "label": "conj:alpha-degeneracy",
+   "attribution": null,
+   "statement": "All graphs are finite and simple. For a graph $H$, $\\alpha(H)$ denotes its independence number. A graph $G$ is $\\{P_t, K_{\\ell,\\ell}\\}$-free if it contains neither the path $P_t$ on $t$ vertices nor the complete bipartite graph $K_{\\ell,\\ell}$ as an induced subgraph. The $\\alpha$-degeneracy of $G$ is the smallest integer $k$ such that every non-null induced subgraph $H$ of $G$ has a vertex $v$ with $\\alpha(H[N_H[v]]) \\le k$, where $N_H[v]$ is the closed neighbourhood of $v$ in $H$. On graphs with at least one edge this agrees with the open-neighbourhood version.\n\nConjecture: For all positive integers $t$ and $\\ell$ there is a constant $c(t,\\ell)$ such that every $\\{P_t, K_{\\ell,\\ell}\\}$-free graph has $\\alpha$-degeneracy at most $c(t,\\ell)$.\n\nKnown cases: the claim is proved for $t \\le 5$ by the source paper, which shows tree-$\\alpha \\le 4\\ell-4$ for $t=5$. Since $\\alpha$-degeneracy is at most the tree-independence number, the conjecture is a weaker form of the conjecture of Dallard–Krnc–Kwon–Milanič–Munaro–Štorgel–Wiederrecht. When $K_{\\ell,\\ell}$ is replaced by $K_{1,\\ell}$ the analogue is known for every $t$. When it is replaced by $K_{2,\\ell}$ it is known for $t \\le 6$ and open for $t \\ge 7$.",
+   "source_tex": "\\label{conj:alpha-degeneracy}\n    For every two positive integers~$t$ and~$\\ell$, the class of ${\\{P_t,K_{\\ell,\\ell}\\}}$-free graphs has bounded $\\alpha$-degeneracy.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Structural Graph Theory"
+}

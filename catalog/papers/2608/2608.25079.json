@@ -1,0 +1,42 @@
+{
+ "arxiv": "2608.25079",
+ "version": "v2",
+ "title": "Rainbow Turán numbers for paths of length four",
+ "authors": [
+  "Sylwia Antoniuk",
+  "Andrzej Grzesik",
+  "Magdalena Prorok",
+  "Andrzej Ruciński"
+ ],
+ "date": "2026-08-25",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "Given a set $V$ of $n$ vertices and an integer $k\\ge1$, our goal is to maximize the number of edges in graphs $G_1, G_2, \\ldots, G_k$, defined on $V$, under the constraint that the union of all graphs, thought of as a multi-graph, does not contain a rainbow copy of the path $P_5$ on $5$ vertices, that is, a copy of $P_5$ with each of its four edges belonging to a different $G_i$. We consider two versions of the problem, in which, respectively, $\\sum_i e(G_i)$ and $\\min_i e(G_i)$ is maximized. In the former case, we determine the maximum precisely for all $k\\le n-1$ (and also for $P_4$). In the latter, we obtain an asymptotic value for $k\\in\\{5,6,9\\}$ and formulate a very plausible conjecture for all other values of $k$. We also solve the problem for $k=4$, but under an additional assumption of completeness.",
+ "problems": [
+  {
+   "id": "2608.25079-01",
+   "label": null,
+   "attribution": null,
+   "statement": "Let $V$ be a set of $n$ vertices and $k\\ge 1$. A $k$-tuple $(G_1,\\dots,G_k)$ of simple graphs on the common vertex set $V$ (edges may be shared between different $G_i$; the union is viewed as a multigraph with edge colours $1,\\dots,k$) contains a \\emph{rainbow} copy of a graph $F$ if there is a copy of $F$ in $V$ together with an injective assignment of indices to its edges such that each edge $e$ belongs to $G_{i(e)}$, with all indices $i(e)$ distinct. Let $P_5$ be the path with 5 vertices and 4 edges. Define\n$$ex_k^{\\min}(n,P_5)=\\max\\Big\\{\\min_{1\\le i\\le k} e(G_i)\\ :\\ (G_1,\\dots,G_k) \\text{ on } [n] \\text{ with no rainbow } P_5\\Big\\},\\qquad \\pi_k^{\\min}(P_5)=\\lim_{n\\to\\infty}\\frac{ex_k^{\\min}(n,P_5)}{\\binom n2}$$\n(the paper treats this as a limit; if its existence is not established, the statement should be read with $\\limsup$/$\\liminf$ — a mild ambiguity).\n\nConjecture: $\\pi_4^{\\min}(P_5)=153-108\\sqrt2\\approx 0.2649$.\n\nThe lower bound comes from the following construction: take disjoint $A_1,A_2,A_3$ of size $\\approx(3-2\\sqrt2)n$ each and $B$ the rest ($\\approx(6\\sqrt2-8)n$); for $i=1,2,3$ let $G_i=K[A_i]\\cup K[B]$, and let $G_4=K[A_1\\cup A_2\\cup A_3]$. Each $G_i$ has $(153-108\\sqrt2+o(1))\\binom n2$ edges and there is no rainbow $P_5$. The open part is the matching upper bound. (The paper proves the $k=4$ case only under an additional \"completeness\" assumption, and determines $\\pi_k^{\\min}(P_5)$ for $k\\in\\{5,6,9\\}$.)",
+   "source_tex": "We have $\\pi_4^{\\min}(P_5)=153-108 \\sqrt{2}$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2608.25079-02",
+   "label": "conjecture",
+   "attribution": null,
+   "statement": "Let $V$ be a set of $n$ vertices and $k\\ge 1$. A $k$-tuple $(G_1,\\dots,G_k)$ of simple graphs on the common vertex set $V$ (thought of as an edge-coloured multigraph, edge $e\\in G_i$ having colour $i$) is called rainbow-$P_5$-free if there are no distinct indices $i_1,i_2,i_3,i_4$ and no path $v_1v_2v_3v_4v_5$ (5 distinct vertices) with $v_jv_{j+1}\\in G_{i_j}$ for $j=1,\\dots,4$. Define (presumably; the exact normalization is not given in the excerpt)\n$$\\pi_k^{\\min}(P_5)=\\lim_{n\\to\\infty}\\ \\max\\Big\\{\\min_{1\\le i\\le k} e(G_i)\\big/\\tbinom n2 : (G_1,\\dots,G_k)\\text{ rainbow-}P_5\\text{-free on } n \\text{ vertices}\\Big\\}.$$\nConjecture: for every $k\\ge 4$, $\\pi_k^{\\min}(P_5)$ equals the density given by Construction I for $k\\in\\{4,7\\}$, by Construction II for $k\\in\\{5,6,8,9,11,12\\}$, and by Construction III for $k=10$ and all $k\\ge 13$. The paper proves this asymptotically for $k\\in\\{5,6,9\\}$ (and for $k=4$ only under an additional completeness assumption).\nAMBIGUITY / MISSING DATA: Constructions I, II and III (vertex partitions such as $A_0,A_1,\\dots,B_0,B_1,\\dots$, which colours fill which cliques/bipartite parts, the parameter $a$, and the optimized part sizes) and hence the conjectured numerical values are defined earlier in the paper and are not contained in the excerpt; only a figure of Construction III for $k=10,13$ with $a=2$ is shown. The exact normalization of $\\pi_k^{\\min}$ is also not stated in the excerpt.",
+   "source_tex": "\\label{conjecture} For every $k\\geq4$, the value of $\\pi_k^{\\min}(P_5)$ is obtained by Construction~I for $k\\in\\{4,7\\}$, by Construction II for $k\\in\\{5,6,8,9,11,12\\}$, and by Construction III for $k=10$ and  $k \\geq 13$.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Extremal Graph Theory"
+}

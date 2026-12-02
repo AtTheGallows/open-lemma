@@ -1,0 +1,39 @@
+{
+ "arxiv": "2609.37886",
+ "version": "v1",
+ "title": "Smyth's Conjecture on the Mahler Measure of non-reciprocal trinomials of height $1$",
+ "authors": [
+  "Paul M Voutier"
+ ],
+ "date": "2026-09-29",
+ "category": "math.NT",
+ "area": "Number Theory",
+ "abstract": "We prove a conjecture of Smyth on the Mahler measure of non-reciprocal trinomials of height $1$, determining exactly when their Mahler measures are greater than or less than $M(x+y+1)=ρ=1.381356\\ldots$, conjectured to be the smallest limit point of $M(P)$ for non-reciprocal polynomials. Conjecturally, our result gives the full spectrum of $M(P)<ρ$ for all non-reciprocal polynomials, not just for trinomials.",
+ "problems": [
+  {
+   "id": "2609.37886-01",
+   "label": "conj:1.1",
+   "attribution": null,
+   "statement": "For $P(z)=a_n\\prod_{i=1}^n (z-\\alpha_i)\\in\\mathbb{Z}[z]$ with $a_n\\neq 0$, the Mahler measure is $M(P)=|a_n|\\prod_{i=1}^n\\max\\{1,|\\alpha_i|\\}$. For a polynomial in two variables, $M(x+y+1)=\\exp\\left(\\int_0^1\\int_0^1\\log|e^{2\\pi i s}+e^{2\\pi i t}+1|\\,ds\\,dt\\right)=\\rho=1.381356444518\\ldots$. $P$ is called reciprocal if $P(z)=\\pm z^{\\deg P}P(1/z)$, and non-reciprocal otherwise.\n\nConjecture (Boyd): Let $S=\\{M(P): P\\in\\mathbb{Z}[z] \\text{ non-reciprocal}\\}\\subset\\mathbb{R}$. Then the smallest limit point (accumulation point) of $S$ is $\\rho=M(x+y+1)$. Equivalently, since it is known that $\\rho$ is a limit point (for example $M(z^n+z+1)\\to\\rho$), the conjecture says that for every $\\varepsilon>0$ only finitely many distinct values of $S$ lie in $(0,\\rho-\\varepsilon]$.\n\nAmbiguity: the source states the conjecture for \"non-reciprocal polynomials\" and does not say whether $P$ must be irreducible or must satisfy $P(0)P(1)\\neq 0$. Boyd's original formulation is usually given for measures of non-reciprocal algebraic integers, that is, for irreducible non-reciprocal $P$. Multiplying by cyclotomic factors does not change $M$, so the set of values is essentially the same either way. Polynomials with $P(0)=0$ or a factor $z-1$ only add reciprocal or trivial factors.",
+   "source_tex": "\\label{conj:1.1}\nThe smallest limit point of $M(P)$ for non-reciprocal polynomials $P(z)$ is\n$M(x+y+1)=\\rho=1.381356444518\\ldots$.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2609.37886-02",
+   "label": "conj:1.2",
+   "attribution": "V. Flammang",
+   "statement": "For $P(z)=a_d\\prod_{i=1}^d (z-\\alpha_i)\\in\\mathbb{C}[z]$ with $a_d\\neq 0$, the Mahler measure is $M(P)=|a_d|\\prod_{i=1}^d\\max\\{1,|\\alpha_i|\\}$. A polynomial $P$ is reciprocal if $P(z)=\\pm z^{\\deg P}P(1/z)$; otherwise it is non-reciprocal. Let $\\rho=M(x+y+1)=1.381356444518\\ldots$, where for two variables $\\log M(F)=\\int_0^1\\int_0^1\\log|F(e^{2\\pi i s},e^{2\\pi i t})|\\,ds\\,dt$; equivalently $\\rho=\\exp\\!\\big(\\tfrac{3\\sqrt3}{4\\pi}L(2,\\chi_{-3})\\big)$. By a cyclotomic polynomial we mean a (possibly empty) product of cyclotomic polynomials $\\Phi_m$; this is the usual convention, but the source does not spell it out.\n\nConjecture (V. Flammang). Let $P(z)\\in\\mathbb{Z}[z]$ satisfy all of the following:\n- $P$ is irreducible in $\\mathbb{Z}[z]$ and non-reciprocal;\n- $P(0)\\neq 0$ and $P(1)\\neq 0$;\n- there is no integer $m>1$ and no $P_1\\in\\mathbb{Z}[z]$ with $P(z)=P_1(z^m)$;\n- $M(P)<\\rho$.\n\nThen there exist a cyclotomic polynomial $C_P(z)$ (in the above sense) and a sign $\\varepsilon\\in\\{1,-1\\}$ such that $\\varepsilon\\,P(z)\\,C_P(z)$ is a trinomial of the form $z^n\\pm z^k\\pm 1$ with integers $0<k<n$. Equivalently, up to sign, $P(z)C_P(z)$ is a trinomial whose three coefficients are all $\\pm1$ and whose constant term is nonzero. (The sign $\\varepsilon$ is needed because $-P$ satisfies the hypotheses whenever $P$ does; the source writes the conclusion without it, implicitly up to sign.)",
+   "source_tex": "\\label{conj:1.2}\nIf $P(z) \\in \\bbZ[z]$ is an irreducible non-reciprocal polynomial with $M(P)<\\rho$,\n$P(0), P(1) \\neq 0$, and $P \\neq P_{1} \\left( z^{m} \\right)$ for any $m>1$ and\n$P_{1}(z) \\in \\bbZ[z]$, then there exists a cyclotomic polynomial, $C_{P}(z)$,\nsuch that $P(z) C_{P}(z)$ is a trinomial of the form $z^{n} \\pm z^{k} \\pm 1$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Arithmetic Geometry"
+}

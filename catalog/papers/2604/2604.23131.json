@@ -1,0 +1,27 @@
+{
+ "arxiv": "2604.23131",
+ "version": "v1",
+ "title": "Towards a conjecture on degree conditions for Ramsey goodness of paths",
+ "authors": [
+  "Chunlin You"
+ ],
+ "date": "2026-04-25",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "Recently, Aragão, Marciano, and Mendonça [\\emph{European J. Combin.}, 2025] conjectured that for any graph $G$ on $n$ vertices satisfying $(r-1)(t-1)k < n \\le (r-1)(t-1)(k+1)$, the minimum degree condition $δ(G) \\ge n - \\left\\lceil \\frac{k}{k+1} \\left\\lceil \\frac{n}{r-1} \\right\\rceil \\right\\rceil$ guarantees that $G \\rightarrow (K_r, P_t)$. In this paper, we prove their conjecture for the regime $k \\ge t-3$. Because the parameter $k$ scales linearly with the host graph order $n$, our result establishes the asymptotic truth of the conjecture.",
+ "problems": [
+  {
+   "id": "2604.23131-01",
+   "label": "coj-1",
+   "attribution": "Aragão, Marciano and Mendonça",
+   "statement": "All graphs are finite and simple. For graphs $G, H_1, H_2$, write $G \\rightarrow (H_1, H_2)$ if every red/blue colouring of the edges of $G$ contains a red copy of $H_1$ or a blue copy of $H_2$ (not necessarily induced). $K_r$ is the complete graph on $r$ vertices. $P_t$ is the path on $t$ vertices; this is the standard convention, consistent with Chvátal's $r(K_r,P_t)=(r-1)(t-1)+1$, but the excerpt does not state it explicitly. $\\delta(G)$ is the minimum degree.\n\n**Conjecture (Aragão–Marciano–Mendonça, 2025).** Let $r,t\\in\\mathbb N$ with $r\\ge 2$, and let $k\\in\\mathbb N$. Let $G$ be a graph on $n$ vertices with $(r-1)(t-1)k < n \\le (r-1)(t-1)(k+1)$. If\n$$\\delta(G)\\ \\ge\\ n-\\left\\lceil \\frac{k}{k+1}\\left\\lceil \\frac{n}{r-1}\\right\\rceil\\right\\rceil,$$\nthen $G\\rightarrow (K_r,P_t)$.\n\nFor $k=0$ the condition is $\\delta(G)\\ge n$, which is impossible, so the statement is vacuous. Implicitly $k\\ge1$ and $t\\ge 2$.\n\n**Status.** You (2026) proves the conjecture for all $k\\ge t-3$. Luo–Peng had earlier proved a narrower case. The open part is therefore $1\\le k\\le t-4$, which forces $t\\ge 5$.",
+   "source_tex": "\\label{coj-1}\nLet $r, t\\in $ $\\mathbb{N}$ with $r\\geq 2$, let $G$ be a graph with $n$ vertices, and let $k\\in$ $\\mathbb{N}$\nbe such that $(r-1)(t-1)k<n\\leq (r-1)(t-1)(k+1)$. If\n\\[\n\\delta(G)\\geq n-\\left\\lceil \\frac{k}{k+1}\\left\\lceil \\frac{n}{r-1}\\right\\rceil  \\right\\rceil\n\\]\nthen\n$G\\rightarrow(K_r,P_t)$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Ramsey Theory"
+}

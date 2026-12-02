@@ -1,0 +1,30 @@
+{
+ "arxiv": "2609.37877",
+ "version": "v1",
+ "title": "Improved bounds on completion of partial Latin squares",
+ "authors": [
+  "Jack Allsop",
+  "Candida Bowtell",
+  "Thomas Lesgourgues",
+  "Kalina Petrova"
+ ],
+ "date": "2026-09-29",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "A Latin square of order $n$ is an $n \\times n$ array filled with $n$ symbols so that each symbol appears exactly once in every row and column. A partial Latin square of order $n$ is an $n \\times n$ array whose cells are either empty or filled in such a way that each symbol appears at most once in every row and column, and at most $n$ distinct symbols are used. In 1983, Daykin and Häggkvist conjectured that every partial Latin square in which each row and column contains at most $n/4$ symbols, and each symbol is used at most $n/4$ times, can be completed to a Latin square. We prove that every partial Latin square in which each row and column contains at most $0.231n$ symbols, and each symbol is used at most $0.231n$ times, can be completed to a Latin square, significantly improving the previous best-known bound of $0.08n$, obtained by Fu and Weng. This problem can be seen as a partite analogue of the Nash-Williams conjecture concerning triangle decompositions of dense graphs, recently proved in the breakthrough work of Delcourt and Postle. Our proof uses a `discharging' strategy, adapting the approach of Delcourt and Postle, combined with a novel method to achieve a `balancedness' property, required for the partite setting.",
+ "problems": [
+  {
+   "id": "2609.37877-01",
+   "label": "conj:decompo",
+   "attribution": null,
+   "statement": "Let $G$ be a simple tripartite graph with vertex partition $(V_1,V_2,V_3)$, $|V_1|=|V_2|=|V_3|=n$, and all edges going between different parts. For $v\\in V_i$ and $j\\neq i$ let $d(v,V_j)=|\\{u\\in V_j: uv\\in E(G)\\}|$. The minimum partite degree is $\\hat\\delta(G)=\\min\\{d(v,V_j): j\\in[3],\\ v\\in V(G)\\setminus V_j\\}$. $G$ is called $K_3$-divisible if for every $v\\in V_i$ and $\\{i,j,h\\}=\\{1,2,3\\}$ we have $d(v,V_j)=d(v,V_h)$. A $K_3$-decomposition of $G$ is a partition of $E(G)$ into edge sets of triangles.\n\nConjecture (Barber–Kühn–Lo–Osthus–Taylor 2017, implicit in Gustavsson 1991): there is $n_0$ such that for every $n\\ge n_0$, every $K_3$-divisible tripartite graph $G$ as above with $\\hat\\delta(G)\\ge 3n/4$ has a $K_3$-decomposition. Equivalently, $\\hat\\delta^*\\le 3/4$, where $\\hat\\delta^*$ is the infimum of the $c$ such that this holds with $\\hat\\delta(G)\\ge cn$ for all sufficiently large $n$. The constant $3/4$ would be best possible because of a construction of Wanless. The conjecture implies the Daykin–Häggkvist conjecture (1983): every partial Latin square of order $n$ in which each row, each column and each symbol is used in at most $n/4$ filled cells can be completed to a Latin square.",
+   "source_tex": "\\label{conj:decompo}\n    Suppose $G$ is a $K_3$-divisible tripartite graph on vertex set $(V_1,V_2,V_3)$ with $|V_1|=|V_2|=|V_3|=n$, where $n$ is sufficiently large.\n    If $\\hat{\\delta}(G)\\geq\\frac{3n}{4}$, then $G$ contains a $K_3$-decomposition.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Designs & Codes"
+}

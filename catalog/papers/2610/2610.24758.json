@@ -1,0 +1,51 @@
+{
+ "arxiv": "2610.24758",
+ "version": "v1",
+ "title": "Optimal single-track Gray codes from Gray-ordered necklaces",
+ "authors": [
+  "Chris Dzoba"
+ ],
+ "date": "2026-10-17",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "A single-track Gray code of length $n$ is a cyclic Gray code of $n$-bit words in which every column is a cyclic shift of the first. For prime $n$ the longest possible period is $2^n-2$. Whether it is attained for every prime has been open since Hiltgen, Paterson and Brandestini introduced these codes in 1996, and optimal codes were known for primes $n\\le 19$. We show that a conjecture of Degni and Drisko (2007) on the reflected Gray code order of necklaces implies optimal single-track Gray codes for every prime. Their list of necklaces, conjecturally a Gray path for prime $n$, closes into a Hamilton cycle of the necklace graph after $(n-3)/2$ explicit Pósa rotations, and such a cycle lifts to an optimal code. This implication is formalized in Lean 4. Together with computation it gives optimal single-track Gray codes for every odd prime $n\\le 47$: for $n\\le 37$ explicit codes checked word by word by a program independent of the generator, and for $n=41$, $43$ and $47$ codes obtained from the implication after the Degni-Drisko property was verified at these lengths by two independently written programs.",
+ "problems": [
+  {
+   "id": "2610.24758-01",
+   "label": "conj:DD",
+   "attribution": "Degni–Drisko , prime case",
+   "statement": "Let $n$ be a prime. Binary words of length $n$ are written $x=x_1x_2\\cdots x_n$ with the most significant bit first. A (binary) necklace of length $n$ is an equivalence class $\\langle x\\rangle$ of words under cyclic rotation; it is nonconstant if it is neither $\\langle 0^n\\rangle$ nor $\\langle 1^n\\rangle$. The binary reflected Gray code (BRGC) lists $g(t)=t\\oplus\\lfloor t/2\\rfloor$ for $t=0,\\dots,2^n-1$, viewed as $n$-bit words. The rank of a word $x$ is $\\mathrm{rk}(x)=g^{-1}(x)$, whose binary digits (most significant first) are the prefix parities $\\pi(x)_i=x_1\\oplus\\cdots\\oplus x_i$; thus $\\mathrm{rk}(x)<\\mathrm{rk}(y)$ iff $\\pi(x)$ is lexicographically smaller than $\\pi(y)$. The first occurrence of a necklace is its rotation of smallest rank (distinct necklaces have distinct first occurrences, hence distinct ranks). Let $D_n=(N_0,N_1,\\dots,N_{m-1})$, $m=(2^n-2)/n$ for odd prime $n$, be the list of all nonconstant necklaces of length $n$ sorted by increasing rank of their first occurrences. Two necklaces $N,N'$ are called adjacent in the hypercube $Q_n$ if there exist words $x\\in N$, $y\\in N'$ that differ in exactly one bit position.\n\nConjecture (Degni--Drisko 2007, prime case). For every prime $n$ and every index $0\\le i<|D_n|-1$, the necklaces $N_i$ and $N_{i+1}$ are adjacent in $Q_n$. (Only consecutive pairs in the linear list are required; the pair (last, first) is not part of the statement.)\n\nContext (not part of the statement): Degni and Drisko verified the conjecture for $n\\le 37$; the analogous adjacency fails for some composite odd $n$, e.g. $n=9,15,21$.",
+   "source_tex": "\\label{conj:DD}\nFor prime $n$, consecutive necklaces of $D_n$ are adjacent in $Q_n$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2610.24758-02",
+   "label": "conj:D",
+   "attribution": null,
+   "statement": "Let $Q_n$ be the $n$-dimensional hypercube: vertices are $\\{0,1\\}^n$ and two words are adjacent iff they differ in exactly one bit. The Boolean lattice $B_n$ is ordered by inclusion of supports, and the weight of a word is its number of ones. A *symmetric chain* is a sequence $x_k, x_{k+1}, \\dots, x_{n-k}$ with $x_i$ of weight $i$ and $x_i < x_{i+1}$, so consecutive elements are adjacent in $Q_n$. For prime $n$, Griggs, Killian and Savage (2004) built an explicit symmetric chain decomposition of $B_n \\setminus \\{0^n, 1^n\\}$. It is invariant under the cyclic shift of coordinates: the cyclic shift sends chains to chains. The two fixed points $0^n$ and $1^n$ must be excluded, because a rotation-invariant symmetric chain decomposition of all of $B_n$ is impossible for $n>1$. Each GKS chain is therefore a path in $Q_n$ whose vertices are symmetric about the middle levels, and these paths partition $\\{0,1\\}^n \\setminus \\{0^n, 1^n\\}$.\n\n**Conjecture (Dzoba 2026, Conj. D).** For every prime $n$ there is a Hamilton cycle of $Q_n$ that contains every edge of every GKS chain, with $0^n$ and $1^n$ treated as trivial chains.\n\nNotes and ambiguities:\n(i) The exact GKS construction, which uses necklace representatives and parenthesis matching, is not reproduced in the source text and has to be taken from [GKS04].\n(ii) \"Extend to a Hamilton cycle of $Q_n$\" is read as above: a Hamilton cycle of the whole $Q_n$, so it must also pass through $0^n$ and $1^n$, and it contains all chain edges. An alternative reading, a Hamilton cycle of $Q_n - \\{0^n, 1^n\\}$, is not excluded by the text.\n(iii) The conjecture is a special case, for this particular decomposition, of the Gregor–Mička–Mütze conjecture that every symmetric chain decomposition extends to a Hamilton cycle.\n(iv) The author reports such cycles for every prime $7 \\le n \\le 23$. The cases $n = 2, 3, 5$ are not addressed.",
+   "source_tex": "\\label{conj:D}\nFor every prime $n$ the Griggs--Killian--Savage chains (with $0^n$ and $1^n$ removed) extend to a Hamilton cycle of\n$Q_n$.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2610.24758-03",
+   "label": "conj:H",
+   "attribution": null,
+   "statement": "Let $n$ be odd and write $n=2m+1\\ge 5$. A binary necklace of length $n$ is an equivalence class of words in $\\{0,1\\}^n$ under cyclic rotation. Periodic necklaces are included, which only matters when $n$ is composite. The weight of a necklace is the number of 1s in any of its representatives. The necklace graph $N_n$ is the simple graph whose vertices are the binary necklaces of length $n$. Two distinct necklaces are adjacent iff some representative of one and some representative of the other differ in exactly one bit, i.e. they are at Hamming distance 1. Equivalently, $N_n$ is the quotient of the hypercube $Q_n$ by the cyclic rotation action, with loops and multiple edges removed.\n\nConjecture: for every odd $n=2m+1\\ge5$ and every $1\\le \\ell\\le m$, the subgraph of $N_n$ induced by the necklaces of weight in $[m+1-\\ell,\\,m+\\ell]$ has a Hamilton cycle.\n\nRemarks:\n- For $\\ell=m$ the weight range is $[1,n-1]$, so only $0^n$ and $1^n$ are excluded.\n- The case $\\ell=1$ (the middle two levels) is a theorem of Merino–Mička–Mütze.\n- For $n$ prime and $\\ell=m$, the statement is equivalent (Lemma V of the paper) to the existence of an optimal single-track Gray code of period $2^n-2$. That has been open since 1996 (Hiltgen–Paterson–Brandestini).\n- The source does not state explicitly whether $N_n$ is taken as a simple graph. Hamiltonicity is insensitive to multi-edges, but we assume the simple graph with loops removed.",
+   "source_tex": "\\label{conj:H}\nFor every odd $n=2m+1\\ge5$ and every $1\\le\\ell\\le m$, the subgraph of the necklace graph induced by the necklaces of\nweight in $[m+1-\\ell,m+\\ell]$ is Hamiltonian.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Designs & Codes"
+}

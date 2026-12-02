@@ -1,0 +1,29 @@
+{
+ "arxiv": "2608.01122",
+ "version": "v1",
+ "title": "Vertex-distinguishing chromatic index of digraphs",
+ "authors": [
+  "Yuping Gao",
+  "Zijun Qin",
+  "Songling Shan"
+ ],
+ "date": "2026-08-02",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "Let $D$ be a digraph. In this note, an \\emph{arc coloring} of $D$ is an assignment of colors to the arcs of $D$ such that no two arcs with a common tail receive the same color and no two arcs with a common head receive the same color. Under such a coloring, each vertex $v$ is associated with an \\emph{out-color set} and an \\emph{in-color set}, consisting of the colors assigned to the arcs with tail $v$ and to the arcs with head $v$, respectively. An arc coloring of $D$ is \\emph{vertex-distinguishing} if any two distinct vertices have different out-color sets and different in-color sets. The minimum number of colors required for a vertex-distinguishing arc coloring of $D$ is called the \\emph{vertex-distinguishing chromatic index} of $D$, denoted $χ_{vd}^{\\prime}(D)$. In 2016, Li, Bai, He, and Sun conjectured that $χ_{vd}^{\\prime}(D)=k(D)$ for any digraph $D$ with at most one source and at most one sink, where $k(D)$ is a natural lower bound determined by the outdegree and indegree sequences of $D$. We confirm this conjecture.",
+ "problems": [
+  {
+   "id": "2608.01122-01",
+   "label": "conj:VDEC",
+   "attribution": "Burris and Schelp",
+   "statement": "All graphs are finite and simple, not necessarily connected. An edge-$k$-coloring of a graph $G$ is a map $\\varphi: E(G)\\to[k]=\\{1,\\dots,k\\}$ such that adjacent edges get distinct colors. For $v\\in V(G)$ let $\\varphi(v)=\\{\\varphi(e): e \\ni v\\}$ (so an isolated vertex has $\\varphi(v)=\\emptyset$). The coloring is vertex-distinguishing if $\\varphi(u)\\neq\\varphi(v)$ for all distinct $u,v\\in V(G)$. Such a coloring exists for some $k$ iff $G$ is \"vdec\", i.e. $G$ has at most one isolated vertex and no connected component isomorphic to $K_2$. For a vdec graph $G$, $\\chi'_{vd}(G)$ is the least $k$ for which a vertex-distinguishing edge-$k$-coloring exists. For $d\\in[\\delta(G),\\Delta(G)]$ let $n_d$ be the number of vertices of degree $d$, and let $k(G)=\\min\\{k\\in\\mathbb{N}: \\binom{k}{d}\\ge n_d \\text{ for all } d\\in[\\delta(G),\\Delta(G)]\\}$. Clearly $\\chi'_{vd}(G)\\ge k(G)$.\n\nConjecture (Burris–Schelp, 1997): For every vdec graph $G$, $k(G)\\le\\chi'_{vd}(G)\\le k(G)+1$.\n\n(Note: the paper under consideration states this only as background and declares it open; the paper itself proves a different, digraph analogue conjectured by Li–Bai–He–Sun.)",
+   "source_tex": "\\label{conj:VDEC}\nLet $G$ be a vdec graph. Then $\\chi'_{vd}(G)\\in[k(G), k(G)+1]$.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Graph Colouring"
+}

@@ -1,0 +1,41 @@
+{
+ "arxiv": "2610.21868",
+ "version": "v1",
+ "title": "Rich-neighbor 5-edge-colorings of subcubic graphs whose 3-vertices induce a matching",
+ "authors": [
+  "Jiangxu Kong",
+  "Zhuming Lin",
+  "Yan Wang"
+ ],
+ "date": "2026-10-15",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "Let $\\varphi$ be a proper edge-coloring of a graph $G$. An edge is called rich if all edges adjacent to it receive pairwise distinct colors. The coloring $\\varphi$ is a rich-neighbor edge-coloring if every non-isolated edge is adjacent to a rich edge. Petruševski and Škrekovski introduced this notion as a relaxation of strong edge-coloring and conjectured that every connected subcubic graph other than $K_4$ admits a rich-neighbor $5$-edge-coloring. We establish the conjectured bound for every subcubic graph $G$ satisfying $Δ(G[V_3])\\leq 1,$ where $V_3$ is the set of vertices of degree $3$ in $G$. Equivalently, the $3$-vertices of $G$ induce a matching together with isolated vertices. This extends the result of Chen, Tan and Zhou for subcubic graphs with no adjacent $3$-vertices.",
+ "problems": [
+  {
+   "id": "2610.21868-01",
+   "label": null,
+   "attribution": null,
+   "statement": "All graphs are finite and simple (no loops, no multiple edges; the source does not say this explicitly, but it is the standard convention for subcubic graphs and strong edge-coloring). A graph $G$ is subcubic if $\\Delta(G)\\le 3$. For an edge $e$, let $N_G(e)$ be the set of edges different from $e$ that share an endpoint with $e$. A proper edge-coloring $\\varphi:E(G)\\to\\{1,\\dots,k\\}$ is one in which adjacent edges get different colors. An edge $e$ is called rich under $\\varphi$ if $\\varphi$ is injective on $N_G(e)$. A proper edge-coloring is rich-neighbor if every edge $e$ with $N_G(e)\\neq\\emptyset$ has at least one rich edge in $N_G(e)$. Let $\\chi'_{rn}(G)$ be the least $k$ for which a rich-neighbor $k$-edge-coloring exists.\n\nConjecture (Petruševski–Škrekovski): every connected subcubic graph $G\\neq K_4$ satisfies $\\chi'_{rn}(G)\\le 5$.\n\nKnown results: $\\chi'_{rn}(G)\\le 7$ for every subcubic graph (Petruševski–Škrekovski). The conjecture holds when no two 3-vertices are adjacent (Chen–Tan–Zhou), and when $\\Delta(G[V_3])\\le 1$, where $V_3$ is the set of degree-3 vertices (this paper).",
+   "source_tex": "Every connected subcubic graph other than $K_4$ admits a rich-neighbor $5$-edge-coloring.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2610.21868-02",
+   "label": "conj:PS",
+   "attribution": null,
+   "statement": "All graphs are finite and simple (no loops, no multiple edges). A graph $G$ is subcubic if $\\Delta(G)\\le 3$. For an edge $e$, let $N_G(e)=\\{f\\in E(G)\\setminus\\{e\\}: f \\text{ shares an endpoint with } e\\}$. An edge $e$ is non-isolated if $N_G(e)\\neq\\emptyset$. Let $\\varphi: E(G)\\to\\{1,\\dots,k\\}$ be a proper edge-coloring (adjacent edges get distinct colors). An edge $e$ is rich under $\\varphi$ if $\\varphi$ restricted to $N_G(e)$ is injective (all edges adjacent to $e$ get pairwise distinct colors; for an edge between two 3-vertices this means its 4 neighbouring edges use 4 distinct colors). $\\varphi$ is a rich-neighbor edge-coloring if every non-isolated edge $e$ has some rich edge $f\\in N_G(e)$. Let $\\chi'_{rn}(G)$ be the minimum $k$ for which such a coloring exists.\n\nConjecture (Petruševski–Škrekovski). Every connected subcubic graph $G$ with $G\\not\\cong K_4$ satisfies $\\chi'_{rn}(G)\\le 5$.\n\n(Known: $\\chi'_{rn}(G)\\le 7$ for every subcubic $G$; the conjecture holds when the degree-3 vertices form an independent set (Chen–Tan–Zhou), and when $\\Delta(G[V_3])\\le 1$ (this paper). Simplicity of $G$ is assumed by convention; the source does not discuss multigraphs.)",
+   "source_tex": "\\label{conj:PS}\nEvery connected subcubic graph other than $K_4$ admits a rich-neighbor\n$5$-edge-coloring.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Graph Colouring"
+}

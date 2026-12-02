@@ -1,0 +1,75 @@
+{
+ "arxiv": "2608.28484",
+ "version": "v1",
+ "title": "An Alexander Polynomial Refinement for Alternating Links, with Trapezoidal Properties",
+ "authors": [
+  "Joe Boninger"
+ ],
+ "date": "2026-08-28",
+ "category": "math.GT",
+ "area": "Geometry & Topology",
+ "abstract": "We define an invariant of alternating links---a homogeneous, four-variable Laurent polynomial---that encodes the symmetrized Alexander polynomial, the signature, and other topological data. Along the way, we extend a spanning tree formulation of the Alexander polynomial due to Murasugi and Stoimenow from special alternating links to all alternating links. This project is motivated by Fox's trapezoidal conjecture; accordingly, we prove certain sequences associated to our invariant are trapezoidal for all alternating links. We also conjecture our polynomial has $M$-convex support, and that it satisfies symmetry and log-concavity properties. We prove a partial symmetry result.",
+ "problems": [
+  {
+   "id": "2608.28484-01",
+   "label": "conj:symmetry",
+   "attribution": null,
+   "statement": "Boninger (2026) associates to every oriented alternating link $K\\subset S^3$ a homogeneous Laurent polynomial $P_K\\in\\mathbb{Z}[x^{-1},y^{-1},z,w]$. It is built from a reduced alternating diagram through a spanning-tree / dimer-determinant formula that extends the Murasugi–Stoimenow formulation of the Alexander polynomial. **The excerpt does not give the definition of $P_K$, so the statement cannot be fixed without the paper.** Known properties: $P$ is multiplicative under connected sum; it is homogeneous of degree $\\sigma(K)$; $\\Delta_K(t)=P_K(t^{-1/2},-t^{1/2},t^{-1/2},-t^{1/2})$; $P_{m(K)}(x,y,z,w)=P_K(z^{-1},w^{-1},x^{-1},y^{-1})$; and $P_{-K}(x,y,z,w)=P_K(y,x,w,z)$, where $-K$ is $K$ with all component orientations reversed. Examples: $P_{4_1}=1+x^{-1}z+y^{-1}z+x^{-1}w+y^{-1}w$.\n\n**Conjecture.** For every alternating link $K$, $P_K(x,y,z,w)=P_K(y,x,w,z)$, which is equivalent to $P_K=P_{-K}$.\n\nThis holds trivially for invertible links. The paper proves the specializations $P_K(x,y,1,1)=P_K(y,x,1,1)$ and $P_K(1,1,z,w)=P_K(1,1,w,z)$. The open content concerns non-invertible alternating links, for example $8_{17}$ and many alternating knots with 9 or more crossings, as well as links where only some components can be reversed.",
+   "source_tex": "\\label{conj:symmetry}\n\t\tFor any alternating link $K$,\n\t\t$$\n\t\tP_K(x,y,z,w) = P_K(y,x,w,z).\n\t\t$$",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2608.28484-02",
+   "label": "conj:fox",
+   "attribution": null,
+   "statement": "Let $K\\subset S^3$ be an oriented alternating link, i.e. one admitting a diagram whose crossings alternate over/under along every component. Implicitly $K$ is non-split; a split link has $\\Delta_K=0$ and the statement is vacuous or meaningless for it. Let $\\Delta_K(t)$ be its one-variable Alexander polynomial, defined up to multiplication by $\\pm t^{k}$ (for links with an even number of components one may use powers of $t^{1/2}$). Normalize it as $\\Delta_K(t)=\\sum_{i=0}^n a_i t^i$ with $a_0\\neq 0$ and $a_n\\neq 0$. By Crowell–Murasugi, for alternating links the $a_i$ alternate in sign and $n=2g$ (for knots), with $g$ the genus. Define the unsigned Alexander polynomial $|\\Delta|_K(t)=\\sum_{i=0}^n |a_i| t^i$.\n\n**Conjecture (Fox, 1962).** For every alternating link $K$ the coefficient sequence $(|a_0|,\\dots,|a_n|)$ is trapezoidal. That is, there are indices $0\\le i_1\\le i_2\\le n$ such that\n$$|a_0|<|a_1|<\\dots<|a_{i_1}|=|a_{i_1+1}|=\\dots=|a_{i_2}|>\\dots>|a_{n-1}|>|a_n|.$$\nSince $\\Delta_K$ is symmetric, $|a_i|=|a_{n-i}|$, so the plateau is centred.\n\n(Stoimenow's stronger form: the sequence is log-concave, $|a_i|^2\\ge |a_{i-1}||a_{i+1}|$, and no $a_i$ is zero.)",
+   "source_tex": "\\label{conj:fox}\n\t\tFor any alternating link $K$, the sequence of coefficients of $|\\Delta|_K$ is {\\em trapezoidal}. In other words, there exist indices $0 \\leq i_1 \\leq i_2 \\leq n$ such that\n\t\t$$\n\t\t|a_0| < |a_1| < \\dots < |a_{i_1}| = |a_{i_1 + 1}| = \\cdots = |a_{i_2}| > \\cdots > |a_{n - 1}| > |a_n|.\n\t\t$$",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2608.28484-03",
+   "label": "conj:lc",
+   "attribution": null,
+   "statement": "Let $K\\subset S^3$ be an alternating link, i.e. a link admitting a diagram whose crossings alternate over/under along every component. Let $\\Delta_K(t)\\in\\mathbb{Z}[t^{\\pm1}]$ be its (single-variable) Alexander polynomial. It is defined only up to multiplication by $\\pm t^k$, so normalize it as $\\Delta_K(t)=\\sum_{i=0}^n a_i t^i$ with $a_0\\neq 0$ and $a_n\\neq 0$. (For multi-component links one may also use the Conway normalization in $t^{1/2}$; the coefficient sequence is the same up to shift and sign.) Define the unsigned Alexander polynomial $|\\Delta|_K(t)=\\sum_{i=0}^n |a_i| t^i$.\n\nConjecture (Stoimenow, 2005): for every alternating link $K$,\n1. $|a_i|^2\\ge |a_{i-1}|\\,|a_{i+1}|$ for all $i=1,\\dots,n-1$ (log-concavity), and\n2. $a_i\\neq 0$ for all $0\\le i\\le n$ (no internal zeros).\n\nTogether these imply Fox's trapezoidal conjecture (1961): there are indices $0\\le i_1\\le i_2\\le n$ with $|a_0|<\\dots<|a_{i_1}|=\\dots=|a_{i_2}|>\\dots>|a_n|$.\n\nImplicit convention / ambiguity: split links have $\\Delta_K=0$, so they must be excluded, or the statement read as vacuous for them. The intended class is non-split alternating links, which includes all alternating knots. By Crowell–Murasugi, for these links $\\Delta_K\\neq 0$ and its coefficients alternate in sign.",
+   "source_tex": "\\label{conj:lc}\n\t\tFor any alternating link $K$, the sequence of coefficients of $|\\Delta|_K$ satisfies\n\t\t$$\n\t\t|a_i|^2 \\geq |a_{i - 1}||a_{i + 1}|\n\t\t$$\n\t\tfor all $i = 1, \\dots, n - 1$. Furthermore, none of the $a_i$ are zero.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2608.28484-04",
+   "label": "conj:m_convex",
+   "attribution": null,
+   "statement": "Let $K$ be an alternating link and let $P_K(x,y,z,w)\\in\\mathbb{Z}[x^{\\pm1},y^{\\pm1},z^{\\pm1},w^{\\pm1}]$ be the homogeneous four-variable Laurent polynomial invariant defined by Boninger (\"An Alexander Polynomial Refinement for Alternating Links, with Trapezoidal Properties\", 2026). It is built from a reduced alternating diagram through a spanning-tree state sum that extends the Murasugi–Stoimenow formula for special alternating links. It satisfies $P_K(t^{-1},t,t^{-1},t)=|\\Delta|_K(t^2)$, where $|\\Delta|_K$ is the symmetrized Alexander polynomial with coefficients in absolute value, and it also encodes the signature. Example: $P_{4_1}(t^{-1},t,1,1)=2t^{-1}+1+2t$. **Caveat:** the exact definition of $P_K$ (variables, exponent conventions, normalization) is NOT given in the excerpt and must be taken from the paper.\n\nThe support of $P$ is $\\mathrm{supp}(P)=\\{(a,b,c,d)\\in\\mathbb{Z}^4 : \\text{the coefficient of } x^a y^b z^c w^d \\text{ in } P \\text{ is nonzero}\\}$. A set $J\\subset\\mathbb{Z}^n$ is M-convex if for every index $i$ and all $\\alpha,\\beta\\in J$ with $\\alpha_i>\\beta_i$ there exists an index $j$ such that $\\alpha_j<\\beta_j$, $\\alpha-e_i+e_j\\in J$ and $\\beta-e_j+e_i\\in J$.\n\n**Conjecture.** For every alternating link $K$, $\\mathrm{supp}(P_K)$ is M-convex in $\\mathbb{Z}^4$.",
+   "source_tex": "\\label{conj:m_convex}\n\t\tFor any alternating link $K$, the polynomial $P_K$ has $M$-convex support in $\\Z^4$.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2608.28484-05",
+   "label": "conj:lc_me",
+   "attribution": null,
+   "statement": "Let $K$ be an alternating link and let $P_K(x,y,z,w)$ be the homogeneous four-variable Laurent polynomial invariant that Boninger defines in \"An Alexander Polynomial Refinement for Alternating Links, with Trapezoidal Properties\" (2026). It is built from a spanning-tree state sum over a Tait graph of a reduced alternating diagram, extending the Murasugi–Stoimenow formula. It satisfies $P_K(t^{-1},t,t^{-1},t)=|\\Delta|_K(t^2)$, where $|\\Delta|_K$ is the symmetrized Alexander polynomial up to sign, and it also encodes the signature. NOTE: the excerpt does not give the precise definition of $P_K$, so the statement is not self-contained without the paper. For $\\alpha\\in\\mathbb Z^4$ let $c_\\alpha$ be the coefficient of $x^{\\alpha_1}y^{\\alpha_2}z^{\\alpha_3}w^{\\alpha_4}$ in $P_K$, with $c_\\alpha=0$ when the monomial does not appear.\n\nConjecture: for every alternating link $K$, every $\\alpha\\in\\mathbb Z^4$ and every $i,j\\in\\{1,2,3,4\\}$,\n$$c_\\alpha^2\\ \\ge\\ c_{\\alpha+e_i-e_j}\\,c_{\\alpha-e_i+e_j}.$$\nHere $e_i$ is the $i$-th standard basis vector. This is the inequality that denormalized Lorentzian polynomials satisfy (Brändén–Huh, Prop. 4.4). The coefficients are presumably nonnegative integers. The author reports checking it for all alternating knots with at most 11 crossings.",
+   "source_tex": "\\label{conj:lc_me}\n\t\tLet $K$ be an alternating link, and given $\\alpha \\in \\Z^4$ let $c_\\alpha$ denote the coefficient of $x^{\\alpha_1}y^{\\alpha_2}z^{\\alpha_3}w^{\\alpha_4}$ in $P_K$. Then for any such $\\alpha$ and any $i, j \\in \\{1,2,3,4\\}$, we have\n\t\t$$\n\t\tc^2_\\alpha \\geq c_{\\alpha + e_i - e_j} c_{\\alpha - e_i + e_j}.\n\t\t$$",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Geometric Topology"
+}

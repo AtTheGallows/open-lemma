@@ -1,0 +1,28 @@
+{
+ "arxiv": "2607.01572",
+ "version": "v1",
+ "title": "The Narayana transformation",
+ "authors": [
+  "Jianxi Mao",
+  "Lijie Wang"
+ ],
+ "date": "2026-07-02",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "For $m\\in\\mathbb{Z}_{\\geq 0}$, let \\[ N_{n,m}(x)={}_2F_1(-n,-n-m;m+1;x), \\] which specializes to the Narayana polynomials of types $B$ and $A$ for $m=0$ and $m=1$, respectively. We prove that the associated basis transformation \\[ T_{N_m}\\left(\\sum_{k=0}^n a_kx^k\\right)=\\sum_{k=0}^n a_kN_{k,m}(x) \\] maps every real-rooted polynomial with nonnegative coefficients to a real-rooted polynomial. The proof is based on the rectangular additive convolution of polynomials. We then apply this result to products of lower triangular matrices and obtain a general criterion ensuring that their row generating functions remain real-rooted. As consequences, we recover this property for powers and products of several classical triangular matrices, including Pascal's triangle, the Stirling triangles, and the Narayana triangles of types $A$ and $B$. We conclude with conjectures concerning the squares of the Eulerian and Delannoy triangles.",
+ "problems": [
+  {
+   "id": "2607.01572-01",
+   "label": null,
+   "attribution": null,
+   "statement": "For an infinite lower-triangular matrix $M=[M(n,k)]_{n,k\\ge0}$, its $n$-th row generating function (RGF) is $M_n(x)=\\sum_{k=0}^n M(n,k)x^k$.\n\n(a) Delannoy part. Let $D(n,k)$ be the number of lattice paths from $(0,0)$ to $(n-k,k)$ using steps $(1,0),(0,1),(1,1)$, and let $D=[D(n,k)]_{n,k\\ge0}$ (rows $1;\\ 1,1;\\ 1,3,1;\\ 1,5,5,1;\\dots$). Equivalently, $D$ is the Riordan array $\\left(\\frac1{1-t},\\frac{t(1+t)}{1-t}\\right)$. Let $G=D^2$. Then $\\sum_{n\\ge0}G_n(x)t^n=\\frac{1-t}{1-(x+3)t+(1-x)t^2+(1-x)t^3-xt^4}$, i.e. $G_n=(x+3)G_{n-1}+(x-1)G_{n-2}+(x-1)G_{n-3}+xG_{n-4}$ for $n\\ge4$, with $G_0=1$, $G_1=x+2$, $G_2=x^2+6x+5$, $G_3=x^3+10x^2+25x+12$. Conjecture: for every $n\\ge0$, all roots of $G_n(x)$ are real and $\\le 0$.\n\n(b) Eulerian part. Let $A=[A(n,k)]_{n,k\\ge0}$ be the Eulerian triangle, where $A(n,k)$ is the Eulerian number (the number of permutations of $[n]$ with $k$ descents). This is the indexing the paper presumably uses; the excerpt does not define $A$, so the exact indexing (for example rows starting at $n=0$ or $n=1$, or a shift $k\\mapsto k+1$) is ambiguous. Conjecture: for every $n$, the RGF $\\sum_k (A^2)(n,k)x^k$ of the matrix product $A^2=A\\cdot A$ has only real, nonpositive roots. The authors checked the first 30 rows.",
+   "source_tex": "The RGFs of $A^2$ and $D^2$ have only real nonpositive roots.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Coxeter & Lie Combinatorics"
+}

@@ -1,0 +1,39 @@
+{
+ "arxiv": "2611.37903",
+ "version": null,
+ "title": "A counterexample to the conjecture on single-chain Newton polytopes of Postnikov-Stanley polynomials",
+ "authors": [
+  "Kian C. Shah"
+ ],
+ "date": "2026-11-27",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "The Postnikov-Stanley polynomial $D_u^w$ of two permutations $u \\le w$ in the Bruhat order on $S_n$ is a weighted sum over the saturated chains from $u$ to $w$; it has a single-chain Newton polytope (SCNP) if one chain already yields all of its monomials. An, Tung, and Zhang conjectured that for a given $w \\in S_n$, there is a polynomial $D_u^w$ without SCNP if and only if $w$ contains the pattern 4231, and likewise for $u$ and the pattern 1324. We show that the conjecture fails at $n=6$: for $u=214365$ and $w=541632$ the polynomial $D_u^w$ does not have SCNP, yet $w$ avoids 4231. By computer, for all $n \\le 10$ the permutations $w$ which admit a failure are exactly those containing one of eight patterns, of sizes 4, 6, 7, 7, 10, 10, 10, 10; the search at $n=11$ finds no further minimal pattern. Towards a mechanism, we show that two chains whose labels differ by a shift of one position are never comparable, and that such pairs can arise by moving one step of a chain from its beginning to its end; this explains the example $1324 \\le 4231$ completely and the other examples in part. The computations were performed with the AI system Claude; the counterexample was re-verified by using the built-in Bruhat order of SageMath.",
+ "problems": [
+  {
+   "id": "2611.37903-02",
+   "label": "conj:eight",
+   "attribution": null,
+   "statement": "Let $S_n$ be the symmetric group with the (strong) Bruhat order $\\le$ and length function $\\ell$. A cover $v \\lessdot v t_{ab}$ ($a<b$, $t_{ab}$ the transposition of positions $a,b$, $\\ell(vt_{ab})=\\ell(v)+1$) gets the label $m(v\\lessdot vt_{ab}) = x_a + x_{a+1} + \\dots + x_{b-1}$. For $u\\le w$, let $C=(u=v_0\\lessdot v_1\\lessdot\\dots\\lessdot v_\\ell=w)$ be a saturated chain, with weight $m_C=\\prod_{i=1}^{\\ell} m(v_{i-1}\\lessdot v_i)$. The Postnikov–Stanley polynomial is\n$$\\mathfrak D_u^w = \\frac{1}{\\ell!}\\sum_{C} m_C ,\\qquad \\ell=\\ell(w)-\\ell(u),$$\nsummed over all saturated chains from $u$ to $w$. (Convention for the labels taken from the paper's description, where labels are blocks of consecutive variables; the normalising constant does not matter here.) Since all coefficients are nonnegative, $\\operatorname{supp}(\\mathfrak D_u^w)=\\bigcup_C \\operatorname{supp}(m_C)$. $\\mathfrak D_u^w$ has a single-chain Newton polytope (SCNP) if some chain $C$ satisfies $\\operatorname{Newton}(m_C)=\\operatorname{Newton}(\\mathfrak D_u^w)$. The paper describes this as “one chain yields all its monomials”, i.e. $\\operatorname{supp}(m_C)=\\operatorname{supp}(\\mathfrak D_u^w)$. These two readings agree if both supports are saturated. Each $m_C$ is saturated, being a product of $0/1$ linear forms, i.e. a Minkowski sum of simplices. The text does not make explicit whether $\\mathfrak D_u^w$ is always saturated, so it is a possible ambiguity. A permutation $w\\in S_n$ is *bad* if there is some $u\\le w$ such that $\\mathfrak D_u^w$ does not have SCNP. Pattern containment is the usual one.\n\n**Conjecture.** A permutation $w$ (of any size $n$) is bad if and only if $w$ contains at least one of the eight patterns\n$4231,\\ 541632,\\ 5276143,\\ 5472163,\\ 54821\\,10\\,9376,\\ 5482\\,10\\,19376,\\ 64821\\,10\\,9375,\\ 6482\\,10\\,19375$\n(here $10$ denotes the single letter $10$).\n\nThe paper verifies it by computer for $n\\le 10$, and for $n=11$ for every $w$ avoiding $4231$. Equivalently: there is no minimal bad permutation of size $\\ge 12$, and badness is inherited by pattern containment.",
+   "source_tex": "\\label{conj:eight}\nA permutation $w$ is bad if and only if it contains one of the eight permutations from Table~\\ref{tab:eight}.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2611.37903-03",
+   "label": "conj:both",
+   "attribution": null,
+   "statement": "Let $S_n$ be the symmetric group with the (strong) Bruhat order. For $1\\le a<b\\le n$ let $t_{ab}$ be the transposition swapping $a$ and $b$. A cover $v\\lessdot v'$ in Bruhat order has the form $v'=v\\,t_{ab}$ with $\\ell(v')=\\ell(v)+1$ (right multiplication, i.e. swapping the entries in positions $a,b$; this is the Postnikov–Stanley convention for the labels, which the source paper takes from An–Tung–Zhang; the source excerpt does not restate it). The cover gets the label $x_a+x_{a+1}+\\dots+x_{b-1}\\in\\mathbb{Z}[x_1,\\dots,x_{n-1}]$ (the paper's example confirms this: $t_{26}$ and $t_{15}$ have labels that are the same block of four consecutive variables, shifted by one). For $u\\le w$ with $\\ell=\\ell(w)-\\ell(u)$, a saturated chain $C: u=v_0\\lessdot v_1\\lessdot\\dots\\lessdot v_\\ell=w$ has weight $m_C=\\prod_{i}(\\text{label of }v_{i-1}\\lessdot v_i)$, and the Postnikov–Stanley polynomial is $\\mathfrak{D}_u^w=\\frac{1}{\\ell!}\\sum_C m_C$ (the positive normalisation does not change the support). All coefficients are nonnegative, so $\\operatorname{supp}(\\mathfrak D_u^w)=\\bigcup_C \\operatorname{supp}(m_C)$. We say $\\mathfrak D_u^w$ has a single-chain Newton polytope (SCNP) if some saturated chain $C$ from $u$ to $w$ satisfies $\\operatorname{supp}(m_C)=\\operatorname{supp}(\\mathfrak D_u^w)$ (then the two Newton polytopes are equal).\n\nConjecture: for all $n$ and all $u\\le w$ in $S_n$, if $u$ avoids the pattern $1324$ and $w$ avoids the pattern $4231$, then $\\mathfrak D_u^w$ has SCNP.\n\n(Caveat: the paper's text defines SCNP as \"one chain already yields all of its monomials\". This reading is fixed above by equality of supports. If the paper instead uses equality of Newton polytopes, the conditions may not be equivalent, because Newton polytopes are convex hulls of supports.)",
+   "source_tex": "\\label{conj:both}\nIf $u$ avoids $1324$ and $w$ avoids $4231$, then $\\PS_u^w$ has SCNP.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Coxeter & Lie Combinatorics"
+}

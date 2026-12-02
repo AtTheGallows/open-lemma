@@ -1,0 +1,27 @@
+{
+ "arxiv": "2611.27406",
+ "version": "v1",
+ "title": "How many states does an exact relaxation model need? Sharp state complexity and geometric obstructions for reversible chains",
+ "authors": [
+  "Murad Aznagulov"
+ ],
+ "date": "2026-11-20",
+ "category": "cond-mat.stat-mech",
+ "area": "Mathematical Physics",
+ "abstract": "How many states does a reversible Markov model need to reproduce two prescribed relaxation modes exactly? We maximize the smaller of the two stationary coordinate variances over all finite reversible chains whose states lie in a given convex region and whose coordinates relax at rates $1$ and $ρ$. Detailed balance turns this into the equilibrium of a tension-only cable network whose loads depend on the stationary masses. For the moment curve of the Wright-Fisher diffusion no finite chain is optimal: maximizing sequences converge to a unique beta law, and the best deficit with $N$ states is of order $N^{-2}$. We find the exact leading constant for states on the curve and for states in its convex hull, together with the optimal cube-root density of states. The hull constant is the curve constant times $c/(1+c)$, $c=(ρ-2)/ρ$; at $ρ=5/2$ the hull needs $\\sqrt{6}$ times fewer states, although the limiting law is the same. For $ρ>8/3$ any upward enlargement of the hull lowers the constant again. All lower bounds hold for arbitrary transition graphs. At every fixed number of states an optimizer exists. On a seven-gon the smallest optimal chain jumps from three to four states while the optimal value stays constant, and a family of polygons forces the state count to grow linearly with the number of sides. Monotone vector fields give exact upper certificates, which solve an asymmetric quadrilateral at all rates and 381 polygon-rate instances in exact arithmetic. We formulate a finite-realizability problem and a finite-dictionary conjecture for polygons, and derive state budgets and exclusion tests for finite kinetic models.",
+ "problems": [
+  {
+   "id": "2611.27406-01",
+   "label": "conj:sigma",
+   "attribution": "Finite-Dictionary Conjecture",
+   "statement": "Setting (reconstructed from the abstract and the visible proofs; several definitions live in parts of the paper that are not shown, see the ambiguity notes below).\n\nLet $\\rho>1$ and $\\Lambda=\\operatorname{diag}(1,\\rho)$. Let $P\\subset\\mathbb R^2$ be a convex $n$-gon with $0\\in\\operatorname{int}P$. A *design* (a finite reversible chain with states in $P$) consists of finitely many distinct sites $x_1,\\dots,x_N\\in P$, stationary masses $p_i\\ge 0$ with $\\sum_i p_i=1$, and symmetric conductances $c_{ij}=c_{ji}\\ge 0$ (by detailed balance, $c_{ij}=p_iL_{ij}$ for the generator $L$). These must satisfy the exact-relaxation (equilibrium) equations\n$$\\sum_j c_{ij}(x_j-x_i)=-\\,p_i\\,\\Lambda x_i\\qquad(i=1,\\dots,N),$$\ni.e. the coordinate functions are eigenfunctions of $L$ with eigenvalues $-1$ and $-\\rho$. Put $A=\\sum_i p_i (x_i^{(1)})^2$ and $B=\\sum_i p_i (x_i^{(2)})^2$ (the stationary coordinate variances; the mean is automatically $0$). Define $s_N(P,\\rho)=\\sup\\{\\min(A,B)\\}$ over designs with at most $N$ sites (the paper shows this is attained), and $s_W(P,\\rho)$ as the capacity, i.e. $\\sup_N s_N(P,\\rho)$. (Assumption: $s_W$ may be defined in the paper as a supremum over weak limits or general measures; it is taken here to coincide with $\\sup_N s_N$.)\n\nDictionary $S(P,\\rho)$: (i) the vertices of $P$; (ii) the intersections of the sides with the coordinate axes; (iii) for each side $E$ with outer normal $n_E$, the points $x\\in E$ with $n_E\\cdot\\Lambda x=0$; (iv) for each vertex $h$ and each side $E$, the roots on $E$ of the \"leaf equation\" $K_h(x)=0$ (eq. (leaf) in the paper, which is NOT given in the excerpt; it describes where a leaf attached to a hub $h$ can sit). If $K_h\\equiv 0$ on $E$, only the endpoints of $E$ are included. With the sites fixed to $S$, the constraints are linear in $(p,c)$. Let $L_S(P,\\rho)$ be the optimal value of the linear program that maximizes $\\min(A,B)$ over designs supported on $S(P,\\rho)$.\n\n**Conjecture (Σ).** For every convex polygon $P$ with $0\\in\\operatorname{int}P$ and every $\\rho>1$, $s_W(P,\\rho)=L_S(P,\\rho)$. In particular the capacity is attained by a finite chain with $O(n^2)$ states (finite realizability, FRR).\n\nAmbiguities: the explicit form of the leaf equation (eq. (leaf)) and the precise definition of $s_W$ are not given in the excerpt, so the statement cannot be fully pinned down from the text shown.",
+   "source_tex": "\\label{conj:sigma}\nFor every convex polygon $P$ with $0\\in\\operatorname{int}P$ and every $\\rho>1$, $s_W(P,\\rho)=\\LS(P,\\rho)$.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Statistical Mechanics"
+}

@@ -1,0 +1,89 @@
+{
+ "arxiv": "2610.22248",
+ "version": "v1",
+ "title": "Evolution algebras: a survey of results and a list of open problems",
+ "authors": [
+  "Ivan Kaygorodov",
+  "Cándido Martín González",
+  "Antonio Viruel"
+ ],
+ "date": "2026-10-15",
+ "category": "math.RA",
+ "area": "Algebra",
+ "abstract": "Evolution algebras, introduced by J. P. Tian as an algebraic model of non- Mendelian inheritance, are commutative algebras with a basis whose distinct elements multiply to zero. The first part of the paper surveys the theory: low-dimensional classifica- tions, structure theory, nilpotency, automorphisms and derivations, directed graphs and random walks, infinite-dimensional and dynamical aspects, and embedding theorems. The second part is a unified list of fifty open questions and eleven new conjectures, each accompanied by the available evidence; two of the conjectures and one of the questions are settled here. We also prove several new observations, most of them formally verified in the proof assistant Lean (see Section 2.1.11): every finite group is the automorphism group of a simple evolution algebra over every field, and | Aut(A)|/ dim A takes every positive ratio- nal value on simple evolution algebras over every field; infinitude of the automorphism group of nilpotent algebras, the possible numbers of idempotents of real perfect evolution algebras, a Galois-theoretic criterion for the existence of idempotents in dimension two, the average number of idempotents over finite fields, and a perfect evolution algebra whose automorphism group is a non-split extension.",
+ "problems": [
+  {
+   "id": "2610.22248-01",
+   "label": "c:oddext",
+   "attribution": "Fields with odd-degree extensions",
+   "statement": "Let $k$ be a field. An $n$-dimensional evolution $k$-algebra is a commutative $k$-algebra $A$ with a basis $e_1,\\dots,e_n$ (a natural basis) such that $e_ie_j=0$ for $i\\neq j$; write $e_j^2=\\sum_{i=1}^n a_{ij}e_i$, so $M=(a_{ij})\\in k^{n\\times n}$ is the structure matrix. $A$ is perfect if $A^2=A$, which is equivalent to $\\det M\\neq 0$. An idempotent is an element $x\\in A$ with $x^2=x$. Writing $x=\\sum_i x_ie_i$, this means $\\sum_{j} a_{ij}x_j^2=x_i$ for $i=1,\\dots,n$. When $A$ is perfect, this system has exactly $2^n$ solutions over $\\bar k$ counted with multiplicity, and one of them is $x=0$.\n\nConjecture: Suppose $k$ has a finite separable field extension $L/k$ of odd degree $[L:k]>1$. Then there is some $n\\ge 1$ and some invertible $M\\in GL_n(k)$ such that the system $\\sum_j a_{ij}x_j^2=x_i$ ($1\\le i\\le n$) has no solution $x\\in k^n\\setminus\\{0\\}$. Equivalently, some perfect evolution $k$-algebra has no non-zero idempotent.\n\nContext: the paper's Theorem (fields)(1) presumably gives the converse, namely that if $k$ has no such odd-degree separable extension then every perfect evolution algebra has a non-zero idempotent. The idea is that the $2^n-1$ non-zero geometric idempotents form a $0$-dimensional scheme of odd degree. Part (2) of that theorem proves the conjecture when $k$ has a separable cubic extension. The open case is therefore that of fields with no cubic extension but with an odd-degree extension, for example of degree $5$ with no cubic subextension.",
+   "source_tex": "\\label{c:oddext}\nIf $\\kk$ has a finite separable extension of odd degree greater than $1$, then for some $n$\nthere is a perfect $n$-dimensional evolution $\\kk$-algebra without non-zero idempotents.\nTogether with Theorem~\\ref{thm:fields}(1) this would characterise the fields over which every\nperfect evolution algebra has a non-zero idempotent.\n\\src{Proved when $\\kk$ has a cubic extension (Theorem~\\ref{thm:fields}(2)). The natural idea of\nrealising a given odd-degree extension $L/\\kk$ as the residue field of the scheme $Z'$ of\nnon-zero idempotents requires controlling all $2^n-1$ points simultaneously, and we could not\ndo this already for extensions of degree $5$ without cubic subextensions.}",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2610.22248-02",
+   "label": "c:galois",
+   "attribution": "Generic Galois group of idempotents",
+   "statement": "Let $n\\ge 1$. An $n$-dimensional evolution algebra over a field $\\Bbbk$ is a commutative $\\Bbbk$-algebra $A$ with a basis $e_1,\\dots,e_n$ (a natural basis) such that $e_ie_j=0$ for $i\\ne j$ and $e_i^2=\\sum_{k=1}^n a_{ki}e_k$. The matrix $(a_{ki})$ is the structure matrix; $A$ is perfect ($A^2=A$) iff $\\det(a_{ki})\\neq0$. An element $x=\\sum_i x_ie_i$ is idempotent iff $x^2=x$, i.e. iff\n$$x_k=\\sum_{i=1}^n a_{ki}x_i^2\\qquad (k=1,\\dots,n).$$\nThis is a system of $n$ quadrics in $n$ unknowns. For generic $a$ it has exactly $2^n$ distinct solutions over $\\overline{\\Bbbk}$ (Bézout, no solutions at infinity), one of which is $x=0$, so there are $2^n-1$ non-zero idempotents.\n\n**Conjecture.** Let $K=\\mathbb Q(a_{ki}:1\\le i,k\\le n)$, where the $a_{ki}$ are $n^2$ independent indeterminates. The Galois group of the splitting field over $K$ of the $2^n-1$ non-zero solutions, acting on those solutions (equivalently, the monodromy group of the finite cover $\\{(a,x):x\\neq0,\\ x=a(x\\circ x)\\}\\to\\mathbb A^{n^2}$), is the full symmetric group $S_{2^n-1}$.\n\n**Claimed consequence.** Fix $n$. Let $A$ be a perfect evolution $\\mathbb F_q$-algebra chosen uniformly at random, i.e. a uniformly random matrix in $\\mathrm{GL}_n(\\mathbb F_q)$ used as structure matrix. As $q\\to\\infty$, the number of non-zero idempotents of $A$ lying in $\\mathbb F_q^n$ converges in distribution to the number of fixed points of a uniformly random permutation in $S_{2^n-1}$. In particular $\\Pr[\\text{no non-zero idempotent}]\\to\\sum_{k=0}^{2^n-1}(-1)^k/k!$.\n\nPoints left implicit in the source: (i) the consequence needs the geometric monodromy group over $\\overline{\\mathbb F}_p$ to be $S_{2^n-1}$ as well. This is automatic for large $p$, but $q\\to\\infty$ along powers of a fixed small odd prime (or of $2$) requires a separate argument. (ii) The paper states the case $n=2$ as proved.",
+   "source_tex": "\\label{c:galois}\nFor the generic $n$-dimensional evolution algebra over $\\mathbb Q$ (structure constants\nindependent indeterminates), the Galois group of the $2^n-1$ non-zero idempotents is the full\nsymmetric group $S_{2^n-1}$. Consequently, by Chebotarev's theorem, for fixed $n$ and\n$q\\to\\infty$ the number of non-zero idempotents of a random perfect evolution\n$\\mathbb F_q$-algebra is distributed like the number of fixed points of a random permutation of\n$2^n-1$ letters; in particular the probability of having no non-zero idempotent tends to\n$\\sum_{k=0}^{2^n-1}(-1)^k/k!$.\n\\src{Proved for $n=2$ (the example after Theorem~\\ref{thm:fields} specialises the generic cubic\nto one with Galois group $S_3$). The mean value $1$ agrees with Remark~\\ref{rem:average} for\nevery $q$. Computer experiments with random matrices over $\\mathbb F_p$ for $n=2$\n($p=101,211$) and $n=3$ ($p=31,53$) give distributions of the number of non-zero idempotents\nclose to the fixed-point distribution of $S_3$ and $S_7$. Showing that the monodromy group is\n$2$-transitive and contains a transposition seems to require a degeneration argument that we\ncould not complete for $n=3$.}",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2610.22248-03",
+   "label": "c:maxperfect",
+   "attribution": "Largest automorphism groups of perfect algebras",
+   "statement": "An evolution algebra over $\\mathbb C$ is a commutative $\\mathbb C$-algebra $A$ with a basis $e_1,\\dots,e_n$ (a natural basis) such that $e_ie_j=0$ for $i\\ne j$ and $e_i^2=\\sum_{j}a_{ji}e_j$. $A$ is perfect if $A^2=A$, equivalently if the structure matrix $(a_{ji})$ is invertible. For a perfect evolution algebra the natural basis is unique up to permutation and nonzero scalars. Hence every automorphism is monomial with respect to it, and $\\mathrm{Aut}(A)$ is finite.\nConjecture: for every $n\\ge1$, the maximum of $|\\mathrm{Aut}(A)|$ over all perfect $n$-dimensional evolution algebras $A$ over $\\mathbb C$ is\n$$M(n)=\\max\\Bigl\\{\\prod_{l\\ge1}\\bigl(l(2^l-1)\\bigr)^{m_l}\\,m_l!\\;:\\;m_l\\in\\mathbb Z_{\\ge0},\\ \\sum_l l\\,m_l=n\\Bigr\\},$$\nthat is, $M(n)=1,6,21,72,155,1296$ for $n=1,\\dots,6$ and $M(n)=n!$ for $n\\ge7$.\nLower bound (known): $M(n)$ is attained by the direct sum of $m_l$ copies of the cyclic algebra $C_l$ ($e_i^2=e_{i+1}$, indices mod $l$), whose automorphism group has order $l(2^l-1)$, with $\\mathrm{Aut}(C_l^{\\oplus m})=\\mathrm{Aut}(C_l)\\wr S_m$. The open part is the upper bound $|\\mathrm{Aut}(A)|\\le M(n)$. The paper verified it by computer only for $n\\le4$.",
+   "source_tex": "\\label{c:maxperfect}\nOver $\\mathbb C$, the maximal order of the automorphism group of a perfect $n$-dimensional\nevolution algebra is\n\\[\n\\max\\Bigl\\{\\prod_{l}\\bigl(l(2^l-1)\\bigr)^{m_l}m_l! \\;:\\; \\sum_l lm_l=n\\Bigr\\},\n\\]\nthat is $1,6,21,72,155,1296$ for $n=1,\\dots,6$ and $n!$ for $n\\ge7$.\n\\src{The values are attained by direct sums of cyclic algebras $e_i^2=e_{i+1}$ (the automorphism\ngroup of a direct sum of $m$ copies of a perfect indecomposable algebra $C$ is\n$\\Aut(C)\\wr S_m$). The upper bound was checked for $n\\le4$ by a computer enumeration using the\nbound $|\\Aut(A)|\\le|\\mathbf D(\\mathbb C)|\\cdot|\\Aut(\\Gamma)|$ over all digraphs $\\Gamma$ that\nare graphs of perfect algebras. Remark~\\ref{prop:diag} bounds $|\\mathbf D|$ but the\ninterplay between $\\mathbf D$ and the permutation part is what we could not control in\ngeneral.}",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2610.22248-06",
+   "label": "c:uniqueidemp",
+   "attribution": "Numbers of complex idempotents",
+   "statement": "An $n$-dimensional evolution algebra over $\\mathbb C$ is a commutative algebra $A$ with a basis $e_1,\\dots,e_n$ (a natural basis) such that $e_ie_j=0$ for $i\\neq j$ and $e_i^2=\\sum_{k=1}^n a_{ki}e_k$. The structure matrix is $M=(a_{ki})$. $A$ is perfect if $A^2=A$, which is equivalent to $\\det M\\neq 0$. An idempotent is an element $x$ with $x^2=x$. Writing $x=\\sum_i x_ie_i$, we have $x^2=\\sum_i x_i^2e_i^2$, so the idempotents are exactly the solutions $x\\in\\mathbb C^n$ of the system $x=M\\,(x\\circ x)$, where $\\circ$ is the entrywise product. Since $M$ is invertible, this is equivalent to $x\\circ x=Lx$ with $L=M^{-1}$. That is a system of $n$ quadrics with no solutions at infinity, so it has exactly $2^n$ solutions counted with multiplicity. The solution $0$ is always simple, because the Jacobian at $0$ is invertible. So the number $m$ of distinct idempotents satisfies $2\\le m\\le 2^n$.\n\n**Conjecture.** For every $n\\ge1$ and every integer $m$ with $2\\le m\\le 2^n$, there is a perfect $n$-dimensional complex evolution algebra with exactly $m$ distinct idempotents (counting $0$). In particular ($m=2$), for every $n$ there is a perfect complex evolution algebra with exactly one nonzero idempotent. That nonzero idempotent then has multiplicity $2^n-1$ as a solution of the system.\n\nKnown cases: the statement is true for $n\\le2$. Direct sums multiply the numbers of idempotents. Triangular constructions give every value $\\ge n+1$.",
+   "source_tex": "\\label{c:uniqueidemp}\nFor every $n$ and every $m\\in\\{2,\\dots,2^n\\}$ there is a perfect $n$-dimensional complex\nevolution algebra with exactly $m$ distinct idempotents (including $0$). In particular,\nfor every $n$ there is a perfect complex evolution algebra with a unique non-zero idempotent.\n\\src{True for $n\\le2$: $e_1^2=\\frac34e_1+\\frac14e_2$, $e_2^2=\\frac14e_1+\\frac34e_2$ has the unique\nnon-zero idempotent $e_1+e_2$ (of multiplicity $3$), and triangular algebras as in the proof of\nTheorem~\\ref{thm:realidemp} give $3$ and $4$. Over $\\mathbb R$ the analogous statement is\nTheorem~\\ref{thm:realidemp}, but there non-real solutions may be ignored. Triangular\nconstructions only give values $\\ge n+1$, and the symmetric families we tried for $n=3$ (with\n$S_3$-symmetry) did not produce a unique non-zero idempotent.}",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2610.22248-07",
+   "label": "c:hasse",
+   "attribution": "Failure of the Hasse principle",
+   "statement": "An evolution algebra over a field $K$ is a commutative (not necessarily associative) $K$-algebra $A$ of finite dimension $n$ with a basis $e_1,\\dots,e_n$ (a natural basis) such that $e_ie_j=0$ for $i\\neq j$. Write $e_i^2=\\sum_{j} a_{ji}e_j$ with $a_{ji}\\in K$. The matrix $M_A=(a_{ji})$ is the structure matrix. $A$ is perfect if $A^2=A$, which is equivalent to $\\det M_A\\neq0$. For a field extension $L/K$, set $A_L=A\\otimes_K L$. This is again an evolution algebra, with the same structure constants. Two $K$-algebras $A,B$ are isomorphic over $L$ if $A_L\\cong B_L$ as $L$-algebras.\n\nRecall a known fact: for perfect evolution algebras the natural basis is unique up to permutation and nonzero scalars. Hence $A_L\\cong B_L$ iff there are a permutation $\\sigma\\in S_n$ and scalars $\\lambda_1,\\dots,\\lambda_n\\in L^\\times$ such that $\\lambda_i^2\\, b_{\\sigma(j)\\sigma(i)}=\\lambda_j\\, a_{ji}$ for all $i,j$, where $(b_{kl})$ is the structure matrix of $B$.\n\n**Conjecture.** There exist perfect evolution $\\mathbb Q$-algebras $A,B$ (of the same dimension $n$) with the following properties:\n- $A_{\\mathbb R}\\cong B_{\\mathbb R}$;\n- $A_{\\mathbb Q_p}\\cong B_{\\mathbb Q_p}$ for every prime $p$;\n- $A\\not\\cong B$ over $\\mathbb Q$.\n\nContext from the source: the $\\overline{\\mathbb Q}$-forms of $A$ are governed by $H^1(\\mathbb Q,\\mathbf{Aut}(A))$. Here $\\mathbf{Aut}(A)$ is a finite group scheme, an extension of a group of permutations by a diagonal group of multiplicative type. For $2$-dimensional cyclic algebras the relevant set is $\\mathbb Q^\\times/(\\mathbb Q^\\times)^3$ modulo permutations, and the Hasse principle holds there. The dimension $n$ is not fixed, and nothing is said about the two algebras having the same graph; any $n$ is allowed.",
+   "source_tex": "\\label{c:hasse}\nThere exist perfect evolution $\\mathbb Q$-algebras $A,B$ which are isomorphic over $\\mathbb R$\nand over $\\mathbb Q_p$ for every prime $p$, but not over $\\mathbb Q$.\n\\src{Forms of a perfect algebra with the same graph are governed by\n$H^1(\\mathbb Q,\\AutS(A))$. For two-dimensional cyclic algebras the relevant set is\n$\\mathbb Q^\\times/(\\mathbb Q^\\times)^3$ (up to the action of the permutation part), and the\nHasse principle holds there; failures should come from non-abelian or non-cyclic diagonal\nparts, where Tate--Shafarevich sets of finite group schemes are known to be non-trivial in\ngeneral. We could not yet produce an explicit pair.}",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2610.22248-08",
+   "label": "c:porc",
+   "attribution": "PORC counting",
+   "statement": "Let $q$ be a prime power and $\\mathbb F_q$ the finite field with $q$ elements. An evolution algebra over $\\mathbb F_q$ is a commutative (not necessarily associative) algebra $A$ with a basis $e_1,\\dots,e_n$ (a natural basis) such that $e_ie_j=0$ for $i\\neq j$. Write $e_i^2=\\sum_j a_{ji}e_j$; $M=(a_{ji})$ is the structure matrix. $A$ is perfect if $A^2=A$, equivalently $M\\in GL_n(\\mathbb F_q)$. For perfect evolution algebras the natural basis is unique up to permutation and nonzero scaling, so the isomorphism classes of perfect $n$-dimensional evolution algebras correspond to the orbits of $S_n\\ltimes(\\mathbb F_q^\\times)^n$ on $GL_n(\\mathbb F_q)$. Here the basis change $f_i=\\lambda_i e_{\\sigma(i)}$ acts by $M\\mapsto (P_\\sigma D_\\lambda)^{-1}M\\,P_\\sigma D_\\lambda^2$. Let $N_n(q)$ be the number of such isomorphism classes.\n\nConjecture: for each fixed $n\\ge1$, $N_n(q)$ is PORC (polynomial on residue classes). That is, there are an integer $m=m(n)\\ge1$ and polynomials $f_{n,0},\\dots,f_{n,m-1}\\in\\mathbb Q[x]$ such that $N_n(q)=f_{n,r}(q)$ for every prime power $q\\equiv r\\pmod m$.\n\nData from the paper: $N_2(q)=\\tfrac{q^2+2q-1}{2}+[q\\equiv1\\bmod 3]$ was checked for odd primes $3\\le q\\le23$. Also $N_3(3)=249$, $N_3(5)=3943$ and $N_3(7)=26249$. Explicit formulas for $n\\le4$ are attributed to [WZ23].\n\nAmbiguity: the paper's computations use only odd primes, but the statement says \"a PORC function of $q$\". The natural reading is all prime powers $q$, including characteristic 2 and small characteristics $p\\le n$.",
+   "source_tex": "\\label{c:porc}\nFor every $n$, the number $N_n(q)$ of isomorphism classes of perfect $n$-dimensional evolution\n$\\mathbb F_q$-algebras is a PORC function of $q$ (a polynomial on each residue class of $q$\nmodulo some integer).\n\\src{The count is given by Burnside's lemma for $S_n\\ltimes(\\mathbb F_q^\\times)^n$ acting on\n$\\GL_n(\\mathbb F_q)$, and each fixed-point set is defined by monomial conditions; the\ndifficulty is to show that the number of invertible matrices in each such set is PORC.\nComputer counts: $N_2(q)=\\frac{q^2+2q-1}{2}+[\\,q\\equiv1\\bmod3\\,]$ for all odd primes $3\\le\nq\\le23$, and $N_3(3)=249$, $N_3(5)=3943$, $N_3(7)=26249$. Explicit formulas for $n\\le4$ are\ngiven in \\cite{WZ23}.}",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Rings & Algebras"
+}

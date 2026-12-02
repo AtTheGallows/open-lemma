@@ -1,0 +1,41 @@
+{
+ "arxiv": "2609.09142",
+ "version": "v2",
+ "title": "Are trees really just butterflies in disguise?",
+ "authors": [
+  "Giovanne Santos",
+  "Maya Stein",
+  "Ella Williams"
+ ],
+ "date": "2026-09-08",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "As a generalisation of the Erdős-Sós conjecture about graphs, Addario-Berry, Havet, Linhares Sales, Reed and Thomassé conjectured that every digraph on $n$ vertices with more than $(k-1)n$ arcs contains every antidirected tree with $k$ arcs. We prove a dense, approximate version of this for trees with bounded maximum degree, as well as for trees whose layers are evenly distributed. We use a regularity based approach, centred around finding a copy of a given tree in the blow up of a caterpillar.",
+ "problems": [
+  {
+   "id": "2609.09142-01",
+   "label": "conj:main",
+   "attribution": "Addario-Berry, Havet, Linhares Sales, Reed and Thomassé",
+   "statement": "A digraph $D$ is a finite set of vertices together with a set of arcs (ordered pairs $(u,v)$ with $u\\neq v$). There are no loops and no parallel arcs, but both $(u,v)$ and $(v,u)$ may be present, so $D$ need not be oriented. $e(D)$ denotes the number of arcs. An oriented tree is a tree in which every edge has been given a direction. It is antidirected if every vertex has in-degree $0$ or out-degree $0$, so that it contains no directed path of length $2$. A copy of an oriented tree $T$ in $D$ is an injective map $\\varphi: V(T)\\to V(D)$ such that $(\\varphi(u),\\varphi(v))\\in A(D)$ for every arc $(u,v)$ of $T$. The copy does not have to be induced.\n\nConjecture (Addario-Berry, Havet, Linhares Sales, Reed, Thomassé, 2013). For all positive integers $n$ and $k$, every digraph $D$ on $n$ vertices with $e(D) > (k-1)n$ contains a copy of every antidirected tree with $k$ arcs.\n\nRemarks. (i) The conjecture implies the Erdős–Sós conjecture: replace each edge of a graph by both arcs. (ii) The source does not spell out the convention on digons, but the remark about doubling edges shows that 2-cycles are allowed in $D$. Loops and multiple arcs are excluded by the standard convention.",
+   "source_tex": "\\label{conj:main}\n Every digraph on $n$ vertices with more than $(k-1)n$ arcs contains a copy of every antidirected tree with $k$ arcs.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2609.09142-02",
+   "label": "conj:Burr",
+   "attribution": "Burr",
+   "statement": "Let $k\\ge 1$ be an integer. A digraph $D$ is a finite loopless digraph without parallel arcs (2-cycles $uv,vu$ are allowed; their presence does not matter for the statement since the chromatic number depends only on the underlying graph). The chromatic number $\\chi(D)$ is the chromatic number of the underlying undirected simple graph of $D$, i.e. the least $m$ such that $V(D)$ can be coloured with $m$ colours so that adjacent vertices get different colours. An oriented tree with $k$ arcs is an orientation of a tree on $k+1$ vertices (each edge gets exactly one direction). $D$ contains a copy of $T$ if there is an injective map $\\phi:V(T)\\to V(D)$ with $\\phi(u)\\phi(v)\\in A(D)$ for every arc $uv\\in A(T)$.\n\nConjecture (Burr, 1980): if $\\chi(D)\\ge 2k$, then $D$ contains a copy of every oriented tree $T$ with $k$ arcs.\n\n(The bound would be tight: a regular tournament on $2k-1$ vertices has chromatic number $2k-1$ but contains neither the out-star nor the in-star with $k$ arcs.)",
+   "source_tex": "\\label{conj:Burr}\n    Every digraph with chromatic number at least $2k$ contains a copy of every oriented tree $T$ with $k$ arcs.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Directed Graphs"
+}

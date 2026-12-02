@@ -1,0 +1,54 @@
+{
+ "arxiv": "2607.24217",
+ "version": "v1",
+ "title": "$\\mathfrak{sl}(2)$-weight system does not extend to a graph 4-invariant",
+ "authors": [
+  "Daniil Fomichev",
+  "Maksim Karev",
+  "Fedor Pavutnitskiy",
+  "Sergey Usanov"
+ ],
+ "date": "2026-07-27",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "A long-standing question by S. Lando asks whether the $\\mathfrak{sl}(2)$-weight system extends to a unique 4-invariant of graphs. We show that, in full generality, the answer to this question is negative. However, for certain specializations of the weight system, extensions do exist. Explicit formulae for computing two such specializations of the weight system are already known. We construct recurrence relations for one additional such extension and discuss the last remaining specialization, which conjecturally admits an extension. We also study the polynomial coefficients of the $\\mathfrak{sl}(2)$-weight system and resolve the questions concerning their extension.",
+ "problems": [
+  {
+   "id": "2607.24217-01",
+   "label": "conj:del-vert-2d",
+   "attribution": null,
+   "statement": "Setting (partially reconstructed; the excerpt does not fix all definitions). Chord diagrams D have intersection graphs. The $\\mathfrak{sl}(2)$ weight system $w_{\\mathfrak{sl}(2)}(D)$ is a polynomial in the Casimir parameter $c$. Specializing it to the 2-dimensional (standard) representation corresponds to $c = 3/8$ in the paper's normalization (Casimir eigenvalue $(n^2-1)/8$ for $n=2$). The paper considers $\\phi$, an extension of this specialized weight system to (framed) graphs: a function on graphs, invariant under isomorphism and probably satisfying the graph 4-term relation, such that $\\phi(\\Gamma(D)) = w_{\\mathfrak{sl}(2)}(D)|_{c=3/8}$ for every chord diagram $D$. Graphs appear to be simple graphs whose vertices carry a framing in $\\mathbb{F}_2$. In the preceding proof they are encoded by a symmetric $\\mathbb{F}_2$ adjacency matrix with the framings on the diagonal.\n\nConjecture. Let $G$ be such a graph and let $x$ be a vertex with exactly $k\\ge 1$ neighbours $a_1,\\dots,a_k$. Then\n$$\\phi(G) = \\Big(\\tfrac38-1\\Big)\\phi(G_x) + \\tfrac{(-1)^{k+1}}{2}\\phi(\\bar G_x) + \\tfrac{(-1)^k}{4}\\cdot\\tfrac38\\,\\phi(\\bar G_x^{a_1}) + \\tfrac14\\cdot\\tfrac38\\,\\phi(G_x^{a_1}).$$\nNotation:\n- $G_x = G\\setminus\\{x\\}$.\n- $\\bar G_x$: by analogy with the previous proposition, presumably $G_x$ with the framings of the neighbours $a_1,\\dots,a_k$ reversed. This is not defined in the excerpt.\n- $G_x^{a_1}$: the graph on $V\\setminus\\{x,a_1\\}$ whose $\\mathbb{F}_2$ matrix has entry $a_1+e_{1,i}+e_{1,j}+e_{i,j}$ in place of $e_{i,j}$ for neighbours $a_i,a_j$ ($i,j>1$, including the diagonal), taken in the case $a_1 = 0$ (framing of $a_1$ equal to 0). All other entries are unchanged. This is a pivot/local-complement-type operation.\n- $\\bar G_x^{a_1}$: the analogous graph for $a_1 = 1$, with entries complemented and the framings of $a_2,\\dots,a_k$ reversed.\n\nAmbiguities, stated explicitly:\n1. The precise definition of $\\phi$ is not in the excerpt. It is not clear whether it is a proven, unique extension or only a conjectural one; the abstract mentions a \"last remaining specialization which conjecturally admits an extension\".\n2. The exact meaning of $\\bar G_x$ and $\\bar G_x^{a_1}$ is not given.\n3. The role of framings, and whether the formula is meant for every framing of $x$, is not specified.\n\nThe paper reports a numerical check for all graphs with $\\le 9$ vertices and a proof for $k=2$.",
+   "source_tex": "\\label{conj:del-vert-2d}\n    \\begin{align*}\n        \\phi(G) = \\left(\\frac{3}{8}-1\\right)\\phi(G_x) + \\frac{(-1)^{k+1}}{2}\\phi(\\bar{G}_x) + \\frac{(-1)^k}{4}\\cdot\\frac{3}{8}\\phi(\\bar{G}_x^{a_1}) + \\frac{1}{4}\\cdot\\frac{3}{8}\\phi(G_x^{a_1}).\n    \\end{align*}",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2607.24217-02",
+   "label": null,
+   "attribution": null,
+   "statement": "**Setting.** A chord diagram of order $n$ is a set of $n$ chords with pairwise distinct endpoints on an oriented circle, considered up to orientation-preserving homeomorphism. Its intersection graph $\\gamma(D)$ is the simple graph with one vertex per chord, where two vertices are adjacent iff the chords cross.\n\nThe $\\mathfrak{sl}(2)$-weight system $w_{\\mathfrak{sl}(2)}$ assigns to each chord diagram $D$ a polynomial in the Casimir element $c$, in the standard normalization used in the paper (Chmutov–Varchenko / Chmutov–Lando conventions). It satisfies the 4-term relation on chord diagrams. Its specialization $w_{-3/32}(D)\\in\\mathbb Q$ is this polynomial evaluated at $c=-3/32$. The value $-3/32$ is the eigenvalue of $C=\\tfrac14(EF+FE+\\tfrac12 H^2)$ on the oscillator (Segal–Shale–Weil) representation with $n=1$.\n\n**4-invariants.** A graph invariant $f$ is a function from isomorphism classes of finite simple graphs to $\\mathbb Q$. It is a 4-invariant if, for every graph $G$ and every ordered pair of adjacent vertices $a,b$,\n$$f(G)-f(G'_{ab}) = f(\\tilde G_{ab}) - f(\\tilde G'_{ab}).$$\nHere $G'_{ab}$ is $G$ with the edge $ab$ deleted. $\\tilde G_{ab}$ is obtained from $G$ by toggling the adjacency between $b$ and every vertex $v\\neq b$ adjacent to $a$. $\\tilde G'_{ab}$ is $\\tilde G_{ab}$ with the edge $ab$ deleted.\n\n**Conjecture (Fomichev–Karev–Pavutnitskiy–Usanov).** There exists a 4-invariant of graphs $\\xi$ such that $\\xi(\\gamma(D)) = w_{-3/32}(D)$ for every chord diagram $D$.\n\n**Remarks.**\n- Equivalently: for every $n$, the linear system is consistent. Its unknowns are $\\xi(G)$ for all graphs $G$ on $n$ vertices, with values on intersection graphs prescribed by $w_{-3/32}$, and its equations are the 4-term relations.\n- The paper shows that the general $\\mathfrak{sl}(2)$-weight system, with $c$ kept formal, does not extend.\n- The authors report that the extension exists, and is unique, for all graphs with $\\le 10$ vertices.\n- Possible ambiguity: the exact normalization of $w_{\\mathfrak{sl}(2)}$ (for example the choice of invariant form, which rescales $c$) has to match the paper's conventions for $c=-3/32$ to be the right specialization.",
+   "source_tex": "The specialization of the $\\sl(2)$-weight system at $c=-\\frac{3}{32}$ extends to a 4-invariant of graphs $\\xi(G)$.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2607.24217-03",
+   "label": null,
+   "attribution": null,
+   "statement": "**Setting.** Graphs are finite, simple, undirected and not necessarily connected. A *chord diagram* with $n$ chords has an *intersection graph* $\\Gamma(D)$: one vertex per chord, with two vertices adjacent iff the chords cross.\n\n**4-invariant (Lando).** For a graph $G$ and vertices $a\\neq b$, let $G'_{ab}$ be $G$ with the adjacency of $a,b$ toggled. Let $\\tilde G_{ab}$ be $G$ with the adjacency between $a$ and $c$ toggled for every vertex $c\\neq a$ adjacent to $b$ (the \"2T transform\"/second Vassiliev move). A function $f$ from graphs to a ring is a *4-invariant* if\n$$f(G)-f(G'_{ab})=f(\\tilde G_{ab})-f(\\tilde G'_{ab})$$\nfor all $G$ and all $a,b$.\n\n**sl(2)-weight system.** $w_{\\mathfrak{sl}(2)}$ is the weight system on chord diagrams coming from $\\mathfrak{sl}(2)$ with the Casimir normalized as $C=\\tfrac14(EF+FE+\\tfrac12 H^2)$. It takes values in $\\mathbb{Q}[c]$, is a polynomial of degree $n$ on $n$-chord diagrams with leading coefficient $1$, takes the value $c$ on a single chord, and satisfies $[c^{n-1}]=-|E|/2$. It is known (Chmutov–Varchenko) to depend only on the intersection graph. A *specialization at $c_0$ extends to a 4-invariant* if there is a 4-invariant $\\xi$ of graphs such that $\\xi(\\Gamma(D))=w_{\\mathfrak{sl}(2)}(D)|_{c=c_0}$ for every chord diagram $D$.\n\n**Conjecture (recurrence).** Suppose $\\xi$ is a 4-invariant of graphs extending $w_{\\mathfrak{sl}(2)}|_{c=-3/32}$. (The existence of such a $\\xi$ is itself a separate open conjecture in the paper; it has been constructed, and shown unique, only for graphs with $\\le 10$ vertices.) Let $G$ be any graph, $x$ a vertex of degree $2$, and $a_1,a_2$ its neighbours. Then\n$$\\xi(G)=\\Big(-\\tfrac{3}{32}-1\\Big)\\xi(G_x)-\\tfrac12\\,\\xi(\\bar G_x)+\\tfrac12\\cdot\\Big(-\\tfrac{3}{32}\\Big)\\xi(G_x^{a_1}),$$\nwhere:\n- $G_x=G-x$;\n- $\\bar G_x$ is $G-x$ with the adjacency of $a_1a_2$ toggled;\n- $G_x^{a_1}$ is obtained from $G_x$ by applying the 2T transform to the pair $(a_1,a_2)$ and then deleting $a_1$.\n\n**Ambiguity.** The paper does not say which orientation of the 2T transform is meant: whether $a_1$'s adjacencies are toggled with the neighbours of $a_2$, or the other way round. Since $a_1$ is deleted afterwards, the orientation matters. The roles of $a_1$ and $a_2$ are also not symmetrized in the formula. The authors report checking the identity for all graphs with $\\le 10$ vertices.",
+   "source_tex": "Suppose that $\\xi(G)$ is a 4-invariant of graphs extending the specialization of the $\\sl(2)$-weight system at $c=-\\frac{3}{32}$.\n    Let $G$ be a graph, $x$ its vertex, $\\deg x = 2$, $A = \\setp{a_1, a_2}$ its neighbors.\n    Then the following recurrent relation takes place:\n    \\begin{align*}\n        \\xi(G) = \\left(\\frac{-3}{32}-1\\right)\\xi(G_x) + \\frac{-1}{2}\\xi(\\bar{G}_x) + \\frac{1}{2}\\cdot\\frac{-3}{32}\\xi(G_x^{a_1}),\n    \\end{align*}\n    where $G_x$ is obtained from $G$ by deleting $x$,\n    $\\bar{G}_x$ is obtained from $G$ by deleting $x$ and inverting the edge $(a_1, a_2)$,\n    $G_x^{a_1}$ is obtained from $G_x$ by applying the 2T transform to the pair $(a_1, a_2)$ and deleting $a_1$.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Graph Theory"
+}

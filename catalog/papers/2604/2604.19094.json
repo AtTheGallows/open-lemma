@@ -1,0 +1,77 @@
+{
+ "arxiv": "2604.19094",
+ "version": "v1",
+ "title": "Independent Sets and Continued Fractions",
+ "authors": [
+  "Swee Hong Chan",
+  "Steven Heilman",
+  "Greta Panova"
+ ],
+ "date": "2026-04-21",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "Linek's 1989 problem asks whether the numbers of independent sets of trees avoid infinitely many positive integers. We show that the set of natural numbers realized as the number of independent sets of a tree has a lower growth exponent of $0.1966$. We further prove that the set of positive integers representable by connected planar graphs has asymptotic density one. Lastly, we establish a phase transition: the number of independent sets of graphs with fewer than $d|V|$ edges for any $d<1$ is contained in a set of density zero, whereas, following Shkredov's recent breakthrough on Zaremba's conjecture in continued fraction theory, there exists a constant $D$ such that the number of independent sets of graphs with at most $D|V|$ edges covers all positive integers.",
+ "problems": [
+  {
+   "id": "2604.19094-01",
+   "label": "conj:effective_linek",
+   "attribution": "Effective Linek's Problem",
+   "statement": "For a finite simple graph $G$, let $i(G)$ denote the number of independent sets of $G$ (vertex subsets containing no edge), the empty set included; this is the Merrifield–Simmons / Fibonacci number of $G$. A tree is a finite connected acyclic simple graph; the one-vertex tree is allowed (it has $i=2$). Conjecture (Effective Linek's Problem; Chan–Heilman–Panova 2026): for every integer $m > 88013$ there is a tree $T$ with $i(T)=m$. Known context: Law (2012) found that among integers $\\le 832040$ exactly 823 are not of the form $i(T)$, the largest being $88013$. The authors checked by computer that every integer in $[88014, 3\\cdot 10^7]$ is realized. The conjecture implies a negative answer to Linek's 1989 question of whether infinitely many positive integers are not of the form $i(T)$. Han et al. (2025) conjectured the opposite: that infinitely many integers are not realized.",
+   "source_tex": "\\label{conj:effective_linek}\nEvery integer greater than $88013$ appears as the number of independent sets of some tree.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2604.19094-02",
+   "label": "conj:tre",
+   "attribution": "Density Linek's Problem",
+   "statement": "For a finite simple graph $G$, let $i(G)$ denote the number of independent sets of $G$ (subsets of $V(G)$ with no two vertices adjacent), counting the empty set. A tree is a finite connected acyclic simple graph; trees of every order $n\\ge 1$ count (the single vertex has $i=2$). Let\n$$\\mathcal I_{\\mathrm{tree}}=\\{\\, i(T) : T \\text{ a tree}\\,\\}\\subseteq \\mathbb N=\\{1,2,3,\\dots\\}.$$\nConjecture (Density Linek's Problem): $\\mathcal I_{\\mathrm{tree}}$ has positive lower asymptotic density, i.e.\n$$\\liminf_{N\\to\\infty}\\frac{|\\mathcal I_{\\mathrm{tree}}\\cap\\{1,\\dots,N\\}|}{N}>0.$$\n(Context: the paper only proves a lower growth exponent of at least $\\log_{1+\\sqrt2}2/4\\approx0.1966$, and notes that the conjecture would follow from Hensley's conjecture on continued fractions with bounded partial quotients. Linek's 1989 problem asks whether $\\mathbb N\\setminus\\mathcal I_{\\mathrm{tree}}$ is infinite.)",
+   "source_tex": "\\label{conj:tre}\nThe set $\\Itre$, consisting of integers expressible as the number of independent sets of some tree, has positive lower density, i.e.\n\\[\n\\liminf_{N \\to \\infty} \\frac{|\\Itre\\cap \\{1,\\ldots,N\\}|}{N} \\ > \\ 0.\n\\]",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2604.19094-03",
+   "label": "conj:pla",
+   "attribution": "Planar Linek's Problem",
+   "statement": "For a finite simple graph $G=(V,E)$, let $i(G)$ denote the number of independent sets of $G$ (subsets $S\\subseteq V$ with no edge of $G$ inside $S$), counting the empty set; so $i(\\emptyset\\text{-graph})=1$, $i(K_1)=2$. Let $\\mathcal I_{\\mathrm{pla}}=\\{\\,i(P) : P \\text{ a connected planar simple graph}\\,\\}$, where by convention the empty graph (no vertices) is regarded as a connected planar graph. Conjecture (Planar Linek's Problem): $\\mathcal I_{\\mathrm{pla}}=\\mathbb N=\\{1,2,3,\\dots\\}$, i.e. for every positive integer $n$ there is a connected planar graph $P$ with $i(P)=n$. (The paper proves $\\mathcal I_{\\mathrm{pla}}$ has natural density 1, and reports computationally that all 823 values below Law's bound not realized by trees are realized by connected planar graphs.)",
+   "source_tex": "\\label{conj:pla}\n    All positive integers can be expressed as the number of independent sets of some connected planar graph.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2604.19094-04",
+   "label": "conj:phase",
+   "attribution": null,
+   "statement": "All graphs are finite and simple, and they need not be connected. For a graph $G$, $i(G)$ denotes the number of independent sets of $G$, including the empty set. So $i(\\text{empty graph})=1$ and $i(G_1\\sqcup G_2)=i(G_1)\\,i(G_2)$. For a nonempty graph $G=(V,E)$, the average degree is $d(G)=2|E|/|V|$, and by convention $d(\\text{empty graph})=0$. For $d>0$, let $\\mathcal I_d=\\{\\, i(G) : G \\text{ a graph with } d(G)\\le d\\,\\}\\subseteq\\mathbb N=\\{1,2,3,\\dots\\}$.\n\n**Conjecture (Chan–Heilman–Panova).** If $d\\ge 2$, then $\\mathbb N\\setminus \\mathcal I_d$ is finite.\n\nRemarks:\n- Since $\\mathcal I_2\\subseteq\\mathcal I_d$ for $d\\ge2$, the conjecture is equivalent to the case $d=2$, which says that graphs with $|E|\\le|V|$ realize all but finitely many positive integers.\n- The authors' computations suggest that $\\mathbb N\\setminus\\mathcal I_2=\\{71,191\\}$.\n- The paper proves that the statement holds for some large constant $D$ in place of $2$ (using Shkredov's result on Zaremba's conjecture). It also proves that $\\mathcal I_d$ has density zero for $d<2$.",
+   "source_tex": "\\label{conj:phase}\nIf $d\\geq 2$,  then all but finitely many positive integers appear in $\\cI_d$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2604.19094-05",
+   "label": "conj:Zar",
+   "attribution": "Zaremba's Conjecture",
+   "statement": "For positive integers $a_1,\\dots,a_\\ell\\ge 1$ define the finite continued fraction\n$$[a_1,\\dots,a_\\ell] := \\cfrac{1}{a_1+\\cfrac{1}{a_2+\\cdots+\\cfrac{1}{a_\\ell}}}.$$\nFor a positive integer $A$ let\n$$Q_A := \\{\\,q\\in\\mathbb{N} : \\exists\\, p\\in\\mathbb{N},\\ 1\\le p<q,\\ \\gcd(p,q)=1,\\ p/q=[a_1,\\dots,a_\\ell] \\text{ for some } \\ell\\ge1 \\text{ and some } 1\\le a_i\\le A\\ (\\forall i)\\,\\}\\cup\\{1\\}.$$\n(Convention: it suffices that **some** continued fraction expansion of $p/q$ has all partial quotients $\\le A$; since $[\\dots,a,1]=[\\dots,a+1]$, a rational has two expansions and either may be used.)\n\n**Conjecture (Zaremba, 1971, as stated in the paper with $A=5$).** $Q_5=\\mathbb{N}_{\\ge1}$, i.e. for every integer $q\\ge1$ there is $p$ coprime to $q$ with $1\\le p<q$ such that all partial quotients of $p/q$ are at most $5$.\n\nStatus recalled in the source: Bourgain–Kontorovich proved $Q_{50}$ has density 1; Huang improved this to $Q_5$ having density 1; Shkredov proved some absolute $A$ has $Q_A\\supseteq$ all primes. The full conjecture remains open; the paper only uses it as background and does not prove it.",
+   "source_tex": "\\label{conj:Zar}\nFor $A=5$, the set $Q_A$ consists of all positive integers.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Hypergraphs & Set Systems"
+}

@@ -1,0 +1,52 @@
+{
+ "arxiv": "2611.33310",
+ "version": null,
+ "title": "Nonzero central quotients of the Virasoro enveloping algebra are simple",
+ "authors": [
+  "Tuan Anh Pham",
+  "Haijun Tan"
+ ],
+ "date": "2026-11-24",
+ "category": "math.RA",
+ "area": "Algebra",
+ "abstract": "We prove a conjecture of Petukhov and Sierra that the central quotient $\\mathrm{U}(\\mathrm{Vir})/(z-c)$ of the universal enveloping algebra of the Virasoro algebra is simple for all $c \\neq 0$. We extend the result to the $N=1$ super-Virasoro algebras. Our proof reveals a new connection between enveloping algebras and polynomial identity algebras. Although the enveloping algebra itself does not satisfy a polynomial identity, the adjoint action on each filtered piece does satisfy a standard identity. In particular, the Witt algebra $W$, as an adjoint module over itself, satisfies the standard identity $\\mathrm{St}_4$, whereas $\\mathrm{Vir}$ fails by a nonzero multiple of the central charge. Propagating this gap through the PBW filtration of $\\mathrm{U}(\\mathrm{Vir})/(z-c)$, for every nonscalar element, we construct an alternating adjoint operator that lowers its order by exactly one. As applications, we compute the annihilators of all representations with nonzero central character, prove a strengthened form of Etingof's conjecture on nonsplit extensions of $W$-modules, and reduce the classification of prime ideals of $\\mathrm{U}(\\mathrm{Vir})$ to those of $\\mathrm{U}(W)$.",
+ "problems": [
+  {
+   "id": "2611.33310-02",
+   "label": "conj: HV-N2",
+   "attribution": null,
+   "statement": "Let $\\Bbbk$ be a field (in the source, an algebraically closed field of characteristic 0, e.g. $\\mathbb C$; not fully specified in the excerpt). Let $\\mathrm{Vir}=\\mathrm{Span}\\{e_m,z\\}_{m\\in\\mathbb Z}$ be the Virasoro algebra, with $[e_m,e_n]=(n-m)e_{m+n}+\\delta_{m+n,0}\\frac{m^3-m}{12}z$ and $z$ central (sign/normalisation as in the source). The twisted Heisenberg-Virasoro algebra $\\mathcal H$ is spanned by $e_m$, $I_m$ ($m\\in\\mathbb Z$) and $z_L,z_I,z_{LI}$ ($z_L$ playing the role of $z$ in $\\mathrm{Vir}$), where $z_L,z_I,z_{LI},I_0$ are central, $\\mathrm{Vir}$ is a subalgebra, and\n$[e_m,I_n]=nI_{m+n}+(m^2+m)\\delta_{m+n,0}z_{LI}$, $[I_m,I_n]=m\\delta_{m+n,0}z_I$.\nConjecture.\n(1) If $c_I\\neq0$, then $U(\\mathcal H)/(z_L-c_L,\\,z_I-c_I,\\,z_{LI}-c_{LI},\\,I_0-a)$ is a simple algebra for all $c_L,c_{LI},a\\in\\Bbbk$.\n(2) Let $\\epsilon\\in\\{0,\\tfrac12\\}$ and let $\\mathfrak g^{N=2}_\\epsilon$ be the $N=2$ superconformal algebra (Ramond for $\\epsilon=0$, Neveu-Schwarz for $\\epsilon=1/2$, with central element $z_L$ acting as the central charge $c_L$; exact definition is not given in the excerpt, see Kac, Vertex algebras for beginners, Ex. 5.9c). Then $U(\\mathfrak g^{N=2}_\\epsilon)/(z_L-c_L)$ is simple if and only if $c_L\\neq0$.\nAmbiguities: the excerpt does not fix the field, the precise bracket of the $N=2$ algebra, or whether the other central elements ($z_I$, $I_0$) in (2) are quotiented. In (2) as stated, only $z_L$ is set to a scalar, which looks questionable because $I_0$ is central in the even part, so the quotient may fail to be simple. This must be checked against the source.",
+   "source_tex": "\\label{conj: HV-N2}\n\\leavevmode\n\\begin{enumerate}\n\\item If $c_I \\neq 0$, then\n$\\UU(\\mc H)/(z_L-c_L,\\,z_I-c_I,\\,z_{LI}-c_{LI},\\,I_0-a)$ is simple for all\n$c_L,c_{LI},a\\in\\kk$.\n\\item Let $\\epsilon \\in \\{0, \\frac{1}{2}\\}$ and $\\g^{N=2}_\\epsilon$ be the $N=2$ superconformal algebra. Then $\\UU(\\g^{N=2}_\\epsilon)/(z_L-c_L)$ is simple if and only if $c_L \\neq 0$.\n\\end{enumerate}",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2611.33310-03",
+   "label": "conj: BMS-BCCA",
+   "attribution": null,
+   "statement": "Let $\\Bbbk$ be a field of characteristic 0 (algebraically closed, e.g. $\\mathbb{C}$; the paper's convention for $\\Bbbk$ is not stated in the excerpt). Let $\\mathfrak{bms}_3$ be the Lie algebra over $\\Bbbk$ with basis $\\{e_m, M_m\\}_{m\\in\\mathbb Z}\\cup\\{z_L,z_M\\}$, where $z_L,z_M$ are central, $\\mathrm{Span}\\{e_m,z_L\\}=\\mathrm{Vir}$ is the Virasoro algebra with its standard brackets $[e_m,e_n]=(m-n)e_{m+n}+\\delta_{m+n,0}\\frac{m^3-m}{12}z_L$ (the paper's normalization, with $z$ replaced by $z_L$, is assumed), and\n$[e_m,M_n]=(n-m)M_{m+n}+\\delta_{m+n,0}\\frac{m^3-m}{12}z_M$, $[M_m,M_n]=0$.\nLet $\\hat{\\mathfrak b}=\\mathrm{Span}\\{e_n-e_{-n},\\,M_m+M_{-m},\\,z_M\\mid n\\ge1,\\,m\\ge0\\}\\subset\\mathfrak{bms}_3$ be the boundary Carrollian conformal algebra (a Lie subalgebra).\nConjecture:\n(1) For all $c_L,c_M\\in\\Bbbk$, the quotient $\\mathrm{U}(\\mathfrak{bms}_3)/(z_L-c_L,\\,z_M-c_M)$ is a simple algebra if and only if $c_M\\neq0$.\n(2) For $c_M\\in\\Bbbk$, $\\mathrm{U}(\\hat{\\mathfrak b})/(z_M-c_M)$ is simple if and only if $c_M\\neq0$.\nNote: the 'only if' directions are probably easy (for $c_M=0$ the ideal generated by the abelian ideal of the $M_m$ is proper, a nonzero augmentation-type ideal). The content is the 'if' direction. In (2) the central term $\\frac{m^3-m}{12}$ restricted to the subalgebra should be checked from the source.",
+   "source_tex": "\\label{conj: BMS-BCCA}\n\\leavevmode\n\\begin{enumerate}\n\\item The algebra $\\UU(\\mf{bms}_3)/(z_L-c_L,\\,z_M-c_M)$ is simple if and only if $c_M \\neq 0$.\n\\item The algebra $\\UU(\\hat{\\mf{b}})/(z_M-c_M)$ is simple if and only if $c_M \\neq 0$.\n\\end{enumerate}",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2611.33310-04",
+   "label": "conj: curves",
+   "attribution": "Vector fields on curves",
+   "statement": "Let $\\Bbbk$ be an algebraically closed field of characteristic 0 (the paper's ground field $\\kk$; the source text does not fix it explicitly, so this is an assumption, presumably $\\mathbb{C}$). Let $C$ be a smooth irreducible affine curve over $\\Bbbk$ with coordinate ring $\\mathcal{O}(C)$, and let $L(C)=\\mathrm{Der}\\,\\mathcal{O}(C)$ be the Lie algebra of regular vector fields on $C$. Each $\\varphi\\in H^1_{\\mathrm{dR}}(C)^*$ defines a Virasoro-type 2-cocycle, given locally (in a local coordinate $t$) by $c_\\varphi(f\\partial_t,g\\partial_t)=\\varphi(f'''g\\,dt)$, and hence a one-dimensional central extension $L_\\varphi(C)=L(C)\\oplus\\Bbbk z_L$, with $z_L$ central (see Schlichenmaier, Chapter 6). The precise global definition of the cocycle (via a projective connection) is not given in the text and is left to the reference.\n\nConjecture. The following are equivalent:\n(1) $\\varphi\\in H^1_{\\mathrm{dR}}(C)^*$ is nonzero;\n(2) the central quotient $S(L_\\varphi(C))/(z_L-1)$ of the symmetric algebra (with the Poisson structure induced by the Lie bracket) is Poisson simple, i.e. has no nontrivial proper Poisson ideals;\n(3) the central quotient $U(L_\\varphi(C))/(z_L-1)$ of the universal enveloping algebra is simple.\n\nKnown (according to the paper): for $C=\\mathbb{G}_m$ and $\\varphi\\neq0$ (the Virasoro algebra), (1)⇔(2) is Petukhov–Sierra, Cor. 3.3.5, and (1)⇔(3) is the main theorem of the paper.",
+   "source_tex": "\\label{conj: curves}\nLet $C$ be a smooth irreducible affine curve and $\\varphi\\in H^1_{\\mathrm{dR}}(C)^*$. Let $L_\\varphi(C) = L(C) \\oplus \\kk z_L$ be the central extension defined by the cocycle $c_\\varphi$. The following are equivalent:\n\\begin{enumerate}\n    \\item the class $\\varphi \\in H^1_{\\mathrm{dR}}(C)^*$ is nonzero;\n    \\item the central quotient $\\Sa(L_\\varphi(C))/(z_L-1)$ is Poisson simple;\n    \\item the central quotient $\\UU(L_\\varphi(C))/(z_L-1)$ is simple.\n\\end{enumerate}",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Rings & Algebras"
+}

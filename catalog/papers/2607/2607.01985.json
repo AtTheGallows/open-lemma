@@ -1,0 +1,28 @@
+{
+ "arxiv": "2607.01985",
+ "version": "v3",
+ "title": "A nine-line counterexample to a conjecture on the minimal degree of Jacobian relations",
+ "authors": [
+  "Alexandru Dimca",
+  "Piotr Pokora"
+ ],
+ "date": "2026-07-02",
+ "category": "math.AG",
+ "area": "Algebraic Geometry",
+ "abstract": "We construct two arrangements of nine lines in the complex projective plane with isomorphic intersection lattices, of weak combinatorics $(n_2,n_3,n_4)=(9,7,1)$, whose defining equations $f$ and $g$ satisfy $${\\rm mdr}(f)=4,\\qquad {\\rm mdr}(g)=5.$$ Since $4<9/2$, this disproves a conjecture of the first author which would have implied Terao's Conjecture on the combinatorial nature of the freeness of line arrangements. Equivalently, the rank two vector bundle of logarithmic vector fields is strictly semistable for the first arrangement and stable for the second one. Hence the stability of this bundle is not determined by the intersection lattice, which gives a counterexample to a conjecture of Abe. The two arrangements also have different minimal free resolutions of their Milnor algebras. All computations are exact, and a short SINGULAR script performing them is included.",
+ "problems": [
+  {
+   "id": "2607.01985-02",
+   "label": "C2",
+   "attribution": null,
+   "statement": "Let $S=\\mathbb C[x,y,z]$ with the standard grading. A line arrangement $\\mathcal A\\subset\\mathbb P^2_{\\mathbb C}$ is a finite set of $d$ distinct lines, with defining equation $f=\\prod_{i=1}^d \\ell_i$, where the $\\ell_i$ are linear forms (so $f$ is reduced of degree $d$). Its Jacobian syzygy module is the graded module\n$$\\mathrm{AR}(f)=\\{(a,b,c)\\in S^3 : a f_x+b f_y+c f_z=0\\},$$\nand the minimal degree of a Jacobian relation is $\\mathrm{mdr}(f)=\\min\\{q\\ge 0:\\mathrm{AR}(f)_q\\neq 0\\}$, where $\\mathrm{AR}(f)_q$ consists of triples of homogeneous polynomials of degree $q$. The intersection lattice $L(\\mathcal A)$ is the poset of all intersections of subsets of the lines, ordered by reverse inclusion (equivalently: the incidence structure of the lines and their intersection points).\n\nConjecture (Dimca, Conjecture 3.7 in \"Open problems...\"): Let $\\mathcal A: f=0$ and $\\mathcal B: g=0$ be two arrangements of $d$ lines in $\\mathbb P^2_{\\mathbb C}$ with isomorphic intersection lattices. If $\\mathrm{mdr}(f)<(d-2)/2$, then $\\mathrm{mdr}(g)=\\mathrm{mdr}(f)$. (I.e., whenever $\\mathrm{mdr}<(d-2)/2$, its value depends only on $L(\\mathcal A)$.)\n\nRemarks: the stronger version with the bound $d/2$ is false (Dimca–Pokora, two 9-line arrangements with weak combinatorics $(n_2,n_3,n_4)=(9,7,1)$ and mdr 4 and 5); that example does not contradict this weaker version, since $4\\ge 7/2$. The conjecture is equivalent to the statement that the generic splitting type of the rank 2 bundle $\\widetilde{\\mathrm{AR}(f)}$ (equivalently, the freeness defect $\\nu(\\mathcal A)$) is combinatorially determined. Via the criterion \"free iff $r=\\mathrm{mdr}(f)\\le (d-1)/2$ and $\\tau=(d-1)^2-r(d-r-1)$\", it implies Terao's freeness conjecture for line arrangements. A counterexample would be a pair of arrangements with the same lattice and different mdr, with the smaller one $<(d-2)/2$, so necessarily $d\\ge 2\\,\\mathrm{mdr}+3$.",
+   "source_tex": "\\label{C2}\n\\emph{Let \\(\\cA:f=0\\) be a line arrangement in \\(\\PP^2\\), with \\(d=\\deg f\\).  If \\(\\mdr(f)< (d-2)/2\\), then \\(\\mdr(f)\\) is combinatorially determined.}",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "General Algebraic Geometry"
+}

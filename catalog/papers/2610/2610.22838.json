@@ -1,0 +1,53 @@
+{
+ "arxiv": "2610.22838",
+ "version": "v1",
+ "title": "The Spectral Theory of Threshold Graphs: A Survey",
+ "authors": [
+  "Pallabi Manna",
+  "Santanu Mandal",
+  "Fernando C. Tura"
+ ],
+ "date": "2026-10-16",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "Threshold graphs-the $\\{P_4, C_4, 2K_2\\}$-free graphs, equivalently those built from a single vertex by repeatedly adding isolated or dominating vertices-are among the most thoroughly studied graph classes in spectral graph theory. This survey collects results on the spectrum of threshold graphs across the full range of matrices studied in the literature: the adjacency, Laplacian, and signless Laplacian matrices; the distance, distance Laplacian, and distance signless Laplacian matrices; the eccentricity and Seidel matrices; and the normalized adjacency, Laplacian matrix-together with the associated graph energies, cospectrality questions, extremal spectral radius problems, and several generalizations (weighted, quasi-threshold, hypergraph, and random threshold graphs). We emphasize results from the recent years, including the foundational work of Chvátal--Hammer, Merris, Bapat, and Jacobs--Lazzarin--Trevisan--Tura. We also present a study of integral threshold graphs (those with all-integer spectrum) across all seven matrices. We close with a list of open problems and conjectures drawn directly from the surveyed literature and from this new analysis.",
+ "problems": [
+  {
+   "id": "2610.22838-01",
+   "label": "conj:ecc-m2",
+   "attribution": null,
+   "statement": "Let $G$ be a connected threshold graph on vertex set $S_1\\cup T_1\\cup S_2\\cup T_2$ (pairwise disjoint, sizes $s_1,t_1,s_2,t_2\\ge1$), built in the order $S_1,T_1,S_2,T_2$, where the vertices of each $S_i$ are added as isolated vertices and those of each $T_i$ as dominating vertices (each new dominating vertex is adjacent to all previously added vertices). Thus: $S_1,S_2$ are independent sets, $T_1,T_2$ are cliques, $T_1$ is complete to $S_1$, $T_2$ is complete to everything, and $S_2$ has no edges to $S_1\\cup T_1$. The eccentricity matrix $\\varepsilon(G)$ is defined by $\\varepsilon(u,v)=d(u,v)$ if $d(u,v)=\\max(\\mathrm{ecc}(u),\\mathrm{ecc}(v))$ and $0$ otherwise. $G$ is $\\varepsilon$-integral if all eigenvalues of $\\varepsilon(G)$ are integers.\nBy the paper's reduction, $\\varepsilon(G)=\\varepsilon_{T_2}\\oplus 2\\,\\overline{A}$, where $\\varepsilon_{T_2}=J-I$ on $T_2$ (eigenvalues $t_2-1$ and $-1$) and $\\overline{A}$ is the adjacency matrix of the complement of $G[S_1\\cup T_1\\cup S_2]$. Under this reading, besides the integer eigenvalues $-2$ and $0$ coming from vectors that sum to zero inside a block, the remaining eigenvalues are $2\\lambda$, where $\\lambda$ runs over the roots of the characteristic polynomial of the quotient matrix $Q=\\begin{pmatrix}s_1-1&0&s_2\\\\0&0&s_2\\\\s_1&t_1&s_2-1\\end{pmatrix}$, namely $p(x)=(x-s_1+1)(x^2-(s_2-1)x-s_2t_1)-s_1s_2x$.\nConjecture (as stated in the source): $\\varepsilon$-integrality for $m=2$ is governed by a single cubic Diophantine condition on $(s_1,t_1,s_2)$, independent of $t_2$, and this condition has infinitely many solutions; it is claimed that $(s_1,t_1,s_2)=(7,5,6)$ is a solution.\nAmbiguities: (i) the \"single cubic condition\" part is vague; read literally it is trivial (the condition that $p$ has three integer roots), so the substantive content is the existence of infinitely many triples with $p$ splitting over $\\mathbb Z$ (it is unclear whether degenerate cases such as $s_1=1$ count); (ii) the block convention is not fixed in the excerpt. Under the convention above, $(7,5,6)$ gives $p(x)=x^3-11x^2-42x+180$, which has no integer root, so the stated example contradicts this reading. This mismatch should be checked against the original paper.",
+   "source_tex": "\\label{conj:ecc-m2}\n\t\tFor $m=2$ connected threshold graphs, $\\varepsilon$-integrality (equivalently, integrality of the $3\\times3$ quotient matrix on blocks $S_1,T_1,S_2$ remaining after Theorem~\\ref{thm:lastblock}'s reduction) is governed by a single cubic Diophantine condition on $(s_1,t_1,s_2)$, satisfied by infinitely many triples — e.g.\\ computationally, $(s_1,t_1,s_2)=(7,5,6)$ is a verified solution, with $t_2\\ge1$ arbitrary.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2610.22838-02",
+   "label": "conj:masteridentity",
+   "attribution": "Master-identity criterion",
+   "statement": "Setting. A threshold graph is a finite simple graph built from $K_1$ by repeatedly adding an isolated vertex or a dominating vertex (equivalently, a $\\{P_4,C_4,2K_2\\}$-free graph). For a graph $G$ on $n$ vertices let $A(G)$ be its adjacency matrix, $\\mathrm{Deg}(G)$ the diagonal degree matrix, $L(G)=\\mathrm{Deg}(G)-A(G)$ the Laplacian, $J$ the all-ones $n\\times n$ matrix and $I$ the identity. A \"graph matrix\" is a rule $G\\mapsto M(G)$ assigning to every graph (here: every connected threshold graph) an $n\\times n$ real symmetric matrix. **The source never defines this notion.** Possible readings: an isomorphism-equivariant map; a polynomial or linear expression in $A$, $\\mathrm{Deg}$, $D$ (distance matrix), $J$, $I$; and so on. We say $M$ is *always-integral* (on threshold graphs) if for every connected threshold graph $G$ all eigenvalues of $M(G)$ are integers. We say $M$ is *spectrally determining* (on threshold graphs) if any two connected threshold graphs $G,H$ whose $M$-spectra coincide are isomorphic.\n\nConjecture (Manna–Mandal–Tura, survey 2026). A graph matrix $M$ is both always-integral and spectrally determining for threshold graphs if and only if there are scalars $\\alpha,\\beta,\\gamma$ with $M(G)=\\alpha L(G)+\\beta J+\\gamma I$ for all $G$.\n\nContext: for connected threshold graphs, $D^L(G)=2nI-2J-L(G)$, so $D^L$ has this form. Remarks on ambiguity: (i) it is not stated whether $\\alpha,\\beta,\\gamma$ may depend on $n$, or whether they must be integers. (ii) The \"if\" direction needs extra hypotheses: $\\alpha=0$ gives a non-determining matrix, and non-integer $\\alpha$ or $\\beta$ (e.g. $\\alpha=1/2$) breaks integrality. (iii) The \"only if\" direction depends entirely on what counts as a graph matrix. For example, $M(G)=L(G)^2$ is always-integral, and since $L$ is positive semidefinite its spectrum determines that of $L$, so it is also determining; yet it is not affine in $L$ and $J$.",
+   "source_tex": "\\label{conj:masteridentity}\n\t\tA graph matrix $M(G)$ is both always-integral and spectrally determining for threshold graphs if and only if $M(G)$ is an affine function of $L(G)$ and $J$ alone (i.e.\\ $M(G) = \\alpha L(G) + \\beta J + \\gamma I$ for scalars $\\alpha,\\beta,\\gamma$, as is the case for $L$ itself and, via Proposition~\\ref{prop:master}, for $D^L$).",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2610.22838-03",
+   "label": "conj:universaldominance",
+   "attribution": "Helmberg–Trevisan",
+   "statement": "Let $G$ be a finite simple graph with $n$ vertices and $m$ edges, and let $\\mu_1(G)\\ge \\mu_2(G)\\ge\\dots\\ge\\mu_n(G)$ be the eigenvalues of its Laplacian matrix $L(G)=D(G)-A(G)$. Set $S_k(G)=\\sum_{i=1}^k \\mu_i(G)$. A threshold graph is a graph obtained from a single vertex by repeatedly adding either an isolated vertex or a dominating vertex (equivalently, a $\\{P_4,C_4,2K_2\\}$-free graph). For a threshold graph $T$, the Laplacian spectrum equals the conjugate $d^*$ of its degree sequence, so $S_k(T)=\\sum_{i=1}^k d_i^*(T)$, where $d_i^*=|\\{v:\\deg v\\ge i\\}|$.\n\nFollowing Helmberg–Trevisan (2017), $G$ is called spectrally threshold dominated if for every $k\\in\\{1,\\dots,n\\}$ there exists a threshold graph $T$ (which may depend on $k$) with $n$ vertices and $m$ edges such that $S_k(T)\\ge S_k(G)$.\n\nConjecture: every graph is spectrally threshold dominated, i.e. for all $n$, all simple graphs $G$ on $n$ vertices with $m$ edges and all $1\\le k\\le n$,\n$$S_k(G)\\le \\max\\{S_k(T): T \\text{ threshold},\\ |V(T)|=n,\\ |E(T)|=m\\}.$$\n\nNote on ambiguity: the survey's wording (\"for every $k$, some threshold graph\") lets $T$ depend on $k$; a stronger reading (a single $T$ whose Laplacian spectrum majorizes that of $G$ for all $k$ simultaneously) is not intended here, but it should be checked against the original definition in Helmberg–Trevisan. Since threshold graphs satisfy $S_k(T)\\le m+\\binom{k+1}{2}$, this conjecture implies Brouwer's conjecture.",
+   "source_tex": "\\label{conj:universaldominance}\n\t\tEvery graph is spectrally threshold dominated (Theorem~\\ref{thm:spectralthresholddominance}): for every graph $G$ and every $k$, some threshold graph of the same order and size as $G$ majorizes $G$'s top-$k$ Laplacian eigenvalue sum.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Spectral Graph Theory"
+}

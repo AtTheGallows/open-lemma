@@ -1,0 +1,39 @@
+{
+ "arxiv": "2608.18015",
+ "version": "v1",
+ "title": "Non-orientable representation spheres",
+ "authors": [
+  "Sam K. Miller"
+ ],
+ "date": "2026-08-18",
+ "category": "math.GR",
+ "area": "Algebra",
+ "abstract": "For any finite group, we pose the following question: given an irreducible real representation, is the associated representation sphere non-orientable if and only if the representation is nontrivial of real type? We prove that the answer to this question is yes if the group has a normal Sylow 2-subgroup, but exhibit a 2-nilpotent group of order 112 for which the answer is no via elementary arguments. We also link the question to the unit group of the Burnside ring, where we recover a basis discovered by Bouc for 2-groups, and pose a conjecture about detection of non-orientability from solvable subgroups. The question is motivated by issues arising from the construction of permutation twisted cohomology for finite groups.",
+ "problems": [
+  {
+   "id": "2608.18015-01",
+   "label": null,
+   "attribution": null,
+   "statement": "Let $G$ be a finite group and $V$ a finite-dimensional real representation of $G$ (in the source, Theorem B and the conjecture are stated for an arbitrary real representation, not necessarily irreducible). For a subgroup $H\\le G$ write $\\dim_V(H):=\\dim_{\\mathbb R} V^H$ and define the parity function $\\pi_V(H):=\\dim V^H \\bmod 2\\in\\mathbb F_2$ (it is constant on conjugacy classes of subgroups). Let $S^V$ be the one-point compactification of $V$. The paper proves that the following are equivalent, and calls $S^V$ (or $V$) non-orientable when they hold:\n(1) there exist $H\\le G$ and $g\\in N_G(H)$ with $\\det(\\rho_{V^H}(g))=-1$ ($g$ acts on $V^H$);\n(2) there exist subgroups $K_1\\trianglelefteq K_2\\le G$ with $[K_2:K_1]=2$ and $\\dim V^{K_1}\\not\\equiv \\dim V^{K_2}\\pmod 2$.\nThe paper also proves: if $\\pi_V$ is nonconstant on the set of solvable subgroups of $G$, then $S^V$ is non-orientable.\n\nConjecture (converse): If $S^V$ is non-orientable, then $\\pi_V$ is nonconstant on the set of solvable subgroups of $G$, i.e. there exist solvable subgroups $H,H'\\le G$ with $\\dim V^H\\not\\equiv\\dim V^{H'}\\pmod 2$. Since the trivial subgroup is solvable, this is equivalent to: there is a solvable $H\\le G$ with $\\dim V^H\\not\\equiv \\dim V\\pmod 2$.\n\nEquivalent counterexample form: a finite group $G$, a real representation $V$ and an index-2 pair $K_1\\trianglelefteq K_2\\le G$ (with $K_2$ necessarily non-solvable) such that $\\dim V^{K_1}\\not\\equiv\\dim V^{K_2}\\pmod 2$, while $\\dim V^H\\equiv\\dim V\\pmod 2$ for every solvable $H\\le G$. Restricting to $K_2$, we may assume $G=K_2$ with $K_1$ a non-solvable subgroup of index 2. Note that $\\dim V^{K_1}-\\dim V^{G}$ is the multiplicity of the sign character of $G/K_1$ in $V$.",
+   "source_tex": "(\\Cref{q:solv_cond})\n        If $S^V$ is non-orientable, then $\\pi_V$ is nonconstant on the set of solvable subgroups of $G$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2608.18015-02",
+   "label": "q:solv_cond",
+   "attribution": null,
+   "statement": "Let $G$ be a finite group and $V$ a finite-dimensional real representation of $G$ (given by $\\rho_V: G\\to \\GL(V)$). For a subgroup $H\\le G$ write $V^H$ for the $H$-fixed subspace and define the parity function $\\pi_V(H) := \\dim_{\\mathbb R} V^H \\bmod 2 \\in \\mathbb Z/2$. For $H\\le G$, the normalizer $N_G(H)$ acts on $V^H$.\n\nThe paper's equivalent conditions (Prop. \"equiv_conditions\") for $V$ (the \"non-orientability\" of the representation sphere $S^V$ in the equivariant, tom Dieck sense, i.e. the unit $\\Theta_G(V)\\in A(G)^\\times$ of the Burnside ring is not $[G/G]$) are:\n (a) there exist $H\\le G$ and $g\\in N_G(H)$ with $\\det(\\rho_{V^H}(g)) = -1$;\n (b) there exist subgroups $K_1 \\trianglelefteq K_2\\le G$ with $[K_2:K_1]=2$ and $\\dim V^{K_1}-\\dim V^{K_2}$ odd.\n\nProposition (proved in the paper): if $\\pi_V$ is nonconstant on the set of solvable subgroups of $G$, then (a)/(b) hold, and $(K_1,K_2)$ may be chosen solvable.\n\nConjecture (converse): if (a)/(b) hold for $V$, then $\\pi_V$ is nonconstant on the solvable subgroups of $G$, i.e. there is a solvable $H\\le G$ with $\\dim V^H \\not\\equiv \\dim V \\pmod 2$.\n\nEquivalent form (since (b) implies $\\pi_V$ is nonconstant on all subgroups, and the proposition gives the converse when $\\pi_V$ is nonconstant on solvable subgroups): for every finite group $G$ and every real representation $V$, if $\\dim V^H\\equiv \\dim V \\pmod 2$ for all solvable $H\\le G$, then there is no pair $K_1\\trianglelefteq K_2$ of index 2 with $\\dim V^{K_1}-\\dim V^{K_2}$ odd (equivalently, $\\Theta_G(V)=[G/G]$, i.e. $\\dim V^H\\equiv\\dim V \\pmod 2$ for all $H\\le G$). (Minor caveat: the reading of \"non-orientable\" is taken as conditions (a)/(b) of the paper; the statement in terms of parity functions is unambiguous.)",
+   "source_tex": "\\label{q:solv_cond}\n        The converse of \\Cref{prop:solv_cond} holds.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Group Theory"
+}

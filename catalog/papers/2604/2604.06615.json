@@ -1,0 +1,51 @@
+{
+ "arxiv": "2604.06615",
+ "version": "v2",
+ "title": "Newton polytopes of immanants of some combinatorial matrices",
+ "authors": [
+  "Candice X. T. Zhang"
+ ],
+ "date": "2026-04-08",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "The immanants of combinatorial matrices have many significant properties, including m-positivity and Schur positivity. While the immanants of Jacobi-Trudi matrices are known to be both m-positive and Schur positive, those of Giambelli matrices have only been proven to be m-positive, with Schur positivity remaining a conjecture. These positivity properties rely heavily on lattice path interpretations. In this paper, we study the Newton polytopes of immanants for these two classes of matrices. Using the lattice path method, we verify the saturation property for the Newton polytopes of Jacobi-Trudi matrices in special cases. For Giambelli matrices, we prove that this property holds for all immanants. To achieve this, we obtain the explicit coefficients of the largest monomial (in the dominance order) in the monomial expansion of the immanants of Giambelli matrices.",
+ "problems": [
+  {
+   "id": "2604.06615-01",
+   "label": "conj-1",
+   "attribution": null,
+   "statement": "Fix integers $m\\ge 1$ (number of variables) and $n\\ge1$. Let $h_k=h_k(x_1,\\dots,x_m)$ be the complete homogeneous symmetric polynomial of degree $k$, with $h_0=1$ and $h_k=0$ for $k<0$. Let $\\lambda=(\\lambda_1\\ge\\dots\\ge\\lambda_n)$ and $\\mu=(\\mu_1\\ge\\dots\\ge\\mu_n\\ge0)$ be partitions with $\\mu\\subseteq\\lambda$ (so $\\lambda/\\mu$ is a skew partition; \"length $n$\" means $\\lambda$ has $n$ rows, with $\\mu$ padded by zeros). The Jacobi–Trudi matrix is $H(\\lambda,\\mu)=\\big(h_{\\lambda_i-\\mu_j-i+j}\\big)_{i,j=1}^n$. For $\\nu\\vdash n$ with irreducible character $\\chi^\\nu$ of $\\mathfrak S_n$, the immanant is $\\operatorname{Imm}_\\nu A=\\sum_{\\sigma\\in\\mathfrak S_n}\\chi^\\nu(\\sigma)\\prod_{i=1}^n a_{i,\\sigma(i)}$. A polynomial $f=\\sum_\\alpha c_\\alpha x^\\alpha$ has saturated Newton polytope (SNP) if every lattice point of $\\mathrm{Newton}(f)=\\mathrm{conv}\\{\\alpha: c_\\alpha\\ne0\\}$ is in the support $\\{\\alpha:c_\\alpha\\neq0\\}$.\n\nConjecture: for every $m$, every skew shape $\\lambda/\\mu$ with $n$ rows and every $\\nu\\vdash n$, the polynomial $\\operatorname{Imm}_\\nu H(\\lambda,\\mu)\\in\\mathbb Z[x_1,\\dots,x_m]$ is SNP (the zero polynomial being trivially SNP).\n\nRemarks: $\\nu=(1^n)$ gives the skew Schur polynomial $s_{\\lambda/\\mu}$ (known SNP); the paper proves $\\nu=(n)$ and $\\nu=(n-1,1)$ under a border-strip condition. The phrase \"in finitely many variables\" is read as \"for every finite number $m$ of variables\".",
+   "source_tex": "\\label{conj-1}\n\tFor a skew partition $\\lambda/\\mu$ of length $n$ and any partition $\\nu \\vdash n$, each immanant $\\operatorname{Imm}_\\nu H(\\lambda,\\mu)$ (in finitely many variables) is SNP.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2604.06615-02",
+   "label": "conj-2",
+   "attribution": null,
+   "statement": "Setting. For a skew shape $\\lambda/\\mu$ with $\\ell=\\ell(\\lambda)$ rows, the Jacobi–Trudi matrix is $H(\\lambda,\\mu)=\\big(h_{\\lambda_i-\\mu_j-i+j}\\big)_{i,j=1}^{\\ell}$, where $h_k$ is the complete homogeneous symmetric function ($h_0=1$, $h_k=0$ for $k<0$). For a partition $\\nu\\vdash\\ell$, $\\mathrm{Imm}_\\nu H=\\sum_{w\\in S_\\ell}\\chi^\\nu(w)\\prod_i H_{i,w(i)}$. A border strip (ribbon) is a connected skew shape with no $2\\times2$ square.\n\nNormalization and Lorentzian polynomials. For $f=\\sum_\\alpha c_\\alpha x^\\alpha\\in\\mathbb R[x_1,\\dots,x_n]$, let $N(f)=\\sum_\\alpha c_\\alpha\\prod_i x_i^{\\alpha_i}/\\alpha_i!$. A homogeneous polynomial $f$ of degree $d$ with nonnegative coefficients is Lorentzian (Brändén–Huh) if (i) its support is M-convex, i.e. for all $\\alpha,\\beta\\in\\mathrm{supp}(f)$ and every $i$ with $\\alpha_i>\\beta_i$ there is $j$ with $\\alpha_j<\\beta_j$ such that $\\alpha-e_i+e_j\\in\\mathrm{supp}(f)$; and (ii) for all $i_1,\\dots,i_{d-2}\\in[n]$ the quadratic form $\\partial_{i_1}\\cdots\\partial_{i_{d-2}}f$ has at most one positive eigenvalue.\n\nConjecture (Zhang, Conj. conj-2). Let $\\lambda/\\mu$ be a border strip and $\\theta$ a partition with $|\\theta|=|\\lambda/\\mu|$. Then $N(E^{\\theta}_{\\lambda/\\mu})$ is Lorentzian.\n\nAMBIGUITY: the excerpt never defines the symmetric function $E^{\\theta}_{\\lambda/\\mu}$. It only says it is a polynomial \"associated to the Jacobi–Trudi matrix $H(\\lambda,\\mu)$\", presumably coming from an expansion of the immanants $\\mathrm{Imm}_\\nu H(\\lambda,\\mu)$, possibly through a lattice-path or character decomposition. Because $\\theta\\vdash|\\lambda/\\mu|$ and not $\\theta\\vdash\\ell(\\lambda)$, it cannot simply be the sum over permutations of cycle type $\\theta$. Two further points are also unspecified: the number of variables $n$ (presumably every $n$, or $n\\ge|\\lambda/\\mu|$), and whether $E^{\\theta}$ has nonnegative monomial coefficients. The exact definition has to be taken from the paper before anyone works on this.",
+   "source_tex": "\\label{conj-2}\n \tGiven a border strip $\\lambda/\\mu$ and a partition $\\theta$ of the same size. The polynomial $N(E_{\\lambda/\\mu}^{\\theta})$ is Lorentzian.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2604.06615-03",
+   "label": "conj-3",
+   "attribution": null,
+   "statement": "**Partitions and Frobenius notation.** Let $\\lambda$ be an integer partition of rank $k$, i.e. its Durfee square has side $k$. Write it in Frobenius notation as $\\lambda=(\\alpha_1,\\dots,\\alpha_k\\mid\\beta_1,\\dots,\\beta_k)$, where $\\alpha_i=\\lambda_i-i$ and $\\beta_i=\\lambda'_i-i$. For integers $a,b\\ge 0$, $(a\\mid b)$ denotes the hook partition $(a+1,1^b)$.\n\n**Giambelli matrix.** It is the $k\\times k$ matrix $G_\\lambda=\\big(s_{(\\alpha_i\\mid\\beta_j)}\\big)_{i,j=1}^k$ of hook Schur functions. Giambelli's identity says $\\det G_\\lambda=s_\\lambda$.\n\n**Immanants.** For a partition $\\nu\\vdash k$ with irreducible $S_k$-character $\\chi^\\nu$, set $\\mathrm{Imm}_\\nu(A)=\\sum_{\\sigma\\in S_k}\\chi^\\nu(\\sigma)\\prod_{i=1}^k a_{i,\\sigma(i)}$. Then $\\mathrm{Imm}_\\nu G_\\lambda$ is a homogeneous symmetric function of degree $|\\lambda|$. It is known to be $m$-positive. We regard it as a polynomial $f(x_1,\\dots,x_n)$ by setting $x_{n+1}=x_{n+2}=\\dots=0$.\n\n**Normalization.** For $f=\\sum_\\alpha c_\\alpha x^\\alpha$, define $N(f)=\\sum_{\\alpha\\in\\mathrm{supp}(f)} c_\\alpha \\prod_i x_i^{\\alpha_i}/\\alpha_i!$.\n\n**Lorentzian polynomials (Brändén–Huh).** A homogeneous polynomial $f$ of degree $d$ with nonnegative coefficients is Lorentzian iff both of the following hold:\n1. $\\mathrm{supp}(f)\\subset\\mathbb Z_{\\ge0}^n$ is M-convex.\n2. For every choice of indices $i_1,\\dots,i_{d-2}\\in[n]$ (repetitions allowed), the quadratic form $\\partial_{i_1}\\cdots\\partial_{i_{d-2}}f$ has at most one positive eigenvalue.\n\n**Conjecture.** Let $k\\ge1$, let $\\lambda$ be any partition of rank $k$, and let $\\nu\\vdash k$. Then $N(\\mathrm{Imm}_\\nu G_\\lambda)(x_1,\\dots,x_n)$ is Lorentzian.\n\n**Ambiguity.** The paper does not state the number of variables $n$. The natural reading is \"for every $n\\ge1$\". Lorentzianity is preserved under setting variables to $0$, so it suffices to take $n=|\\lambda|$, or $n=$ the length of the largest monomial in the support. The authors report checking all $\\lambda$ with $|\\lambda|\\le 9$ in SageMath.",
+   "source_tex": "\\label{conj-3}\n\t Given a positive integer $k$, let $\\lambda$ be a partition of rank $k$. Then for any partition $\\nu$ of $k$, the polynomial $N({\\rm Imm}_{\\nu}G_{\\lambda})$ is Lorentzian.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Symmetric Functions"
+}

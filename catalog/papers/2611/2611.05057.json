@@ -1,0 +1,29 @@
+{
+ "arxiv": "2611.05057",
+ "version": "v2",
+ "title": "The Maximum Second Zagreb Spectral Radius of Trees, Unicyclic Graphs and Bicyclic Graphs",
+ "authors": [
+  "Juan Wang",
+  "Tony Newton",
+  "Genjie Wang"
+ ],
+ "date": "2026-11-03",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "The second Zagreb matrix of a graph $G$ is $Z(G)=D(G)A(G)D(G)$, where $D(G)$ and $A(G)$ are the degree matrix and the adjacency matrix of $G$. For many degree-based weighted adjacency matrices, the trees, unicyclic graphs and bicyclic graphs with the largest spectral radius have a vertex adjacent to all others, and Mei et al. conjectured this for every such matrix on unicyclic graphs. Jiang et al. showed that $Z(G)$ is a counterexample. We prove that, for $q\\in\\{0,1,2\\}$ and every $n\\ge4$, the connected graph of order $n$ and cyclomatic number $q$ maximizing the spectral radius of $Z(G)$ is unique, and is obtained from two adjacent vertices with $q$ common neighbours by attaching $n-q-2$ pendent vertices to them as evenly as possible. The only exceptions are the star for $q=0$ and $n\\le7$, and the triangle with one pendent vertex at each vertex for $q=1$ and $n=6$. This confirms a conjecture of Jiang et al.\\ and all three parts of a conjecture of Shen and Shan for this matrix, with best possible thresholds on $n$. For $n\\ge8$, the maximum value is $\\lfloor (n+q)^2/4\\rfloor+(n+q)/2+7q-2+O(1/n)$, whereas the star gives only $(n-1)^{3/2}$. A key tool is a determinant criterion that reduces spectral comparisons to sign conditions on explicit polynomials.",
+ "problems": [
+  {
+   "id": "2611.05057-01",
+   "label": "conj:c",
+   "attribution": null,
+   "statement": "All graphs are finite, simple, undirected and connected. For a graph $G$ on $n$ vertices with $m$ edges, the cyclomatic number is $q = m-n+1$. Let $A(G)$ be the adjacency matrix and $D(G)=\\mathrm{diag}(d_1,\\dots,d_n)$ the diagonal degree matrix. The second Zagreb matrix is $Z(G)=D(G)A(G)D(G)$, so $Z_{ij}=d_id_j$ if $ij\\in E(G)$ and $0$ otherwise. Let $\\rho(G)$ be its spectral radius, i.e. its largest eigenvalue, since $Z$ is symmetric and nonnegative.\n\nFor $q\\ge 0$ and $n\\ge q+2$, let $H_{n,q}$ be built as follows. Start from $K_2\\vee\\overline{K_q}$: two adjacent vertices $u,v$ and $q$ further vertices, each adjacent to both $u$ and $v$ and to nothing else. Then attach $n-q-2$ pendent vertices to $u$ and $v$ as evenly as possible: $\\lceil (n-q-2)/2\\rceil$ to one and $\\lfloor (n-q-2)/2\\rfloor$ to the other. $H_{n,q}$ is connected, has order $n$ and has cyclomatic number $q$.\n\n**Conjecture.** For every integer $q\\ge 3$ there is an integer $n_q$ such that, for every $n\\ge n_q$, $H_{n,q}$ is the unique graph (up to isomorphism) that maximizes $\\rho(G)$ among connected graphs of order $n$ with cyclomatic number $q$.\n\nContext from the paper:\n- The analogous statement is proved for $q\\in\\{0,1,2\\}$.\n- For $q=3$, an exhaustive computation shows that the unique maximizer for $5\\le n\\le 12$ is $K_4^{(n)}$, which is $K_4$ with $n-4$ pendent vertices attached as evenly as possible to two of its vertices.\n- $\\rho(H_{n,3})<\\rho(K_4^{(n)})$ for $n\\le 14$, and $\\rho(H_{n,3})>\\rho(K_4^{(n)})$ for $15\\le n\\le 200$.\n\nHence any $n_3$ must be at least $15$.",
+   "source_tex": "\\label{conj:c}\n\tFor every integer $q\\ge3$, there is an integer $n_q$ such that $H_{n,q}$ is the unique graph with the largest second Zagreb spectral radius among connected graphs of order $n\\ge n_q$ with cyclomatic number $q$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Spectral Graph Theory"
+}

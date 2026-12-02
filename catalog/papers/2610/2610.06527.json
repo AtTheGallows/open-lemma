@@ -1,0 +1,40 @@
+{
+ "arxiv": "2610.06527",
+ "version": "v1",
+ "title": "The Bounded-Linear Dichotomy Holds for all 4 Point Posets",
+ "authors": [
+  "Maria-Romina Ivan",
+  "Sean Jaffe"
+ ],
+ "date": "2026-10-05",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "Given a finite poset $\\mathcal P$, its induced saturation number, $\\text{sat}^*(n,\\mathcal P)$ is the smallest size a family of subsets of $[n]$ can have such that it does not contain an induced copy of $\\mathcal P$, but adding any other set to it creates one. The saturation numbers already show a sharp dichotomy -- Freschi, Piga, Sharifzadeh and Treglown showed that for any given poset its saturation number is either bounded or at least $2\\sqrt n$. The dominant conjecture is that in fact, the saturation numbers are either bounded, or exactly linear. In this paper we show that this dichotomy is true for all posets on at most 4 points. Most of these posets, most notably the butterfly and the diamond, had individually long resisted analysis, and the missing piece which this paper tackles is the poset comprised of a $\\mathcal V$ and an isolated point, denoted by $\\widehat{\\mathcal V}$, for which we show linear saturation. The architecture of the proof uncovers the structure of an arbitrary $\\widehat{\\mathcal V}$- saturated family, namely an antichain with at most two chains above it, and an upside-down forest below it. Moreover, we anticipate that, at least partially, this structure is relevant to the wider class of posets that contain an isolated point.",
+ "problems": [
+  {
+   "id": "2610.06527-01",
+   "label": "conjecture:main",
+   "attribution": null,
+   "statement": "Let $(\\mathcal P,\\preceq')$ be a finite poset. A family $\\mathcal F\\subseteq 2^{[n]}$, ordered by inclusion, contains an induced copy of $\\mathcal P$ if there is an injective map $f:\\mathcal P\\to\\mathcal F$ such that for all $p,q\\in\\mathcal P$: $p\\preceq' q \\iff f(p)\\subseteq f(q)$. $\\mathcal F$ is $\\mathcal P$-saturated if $\\mathcal F$ contains no induced copy of $\\mathcal P$, but for every $S\\in 2^{[n]}\\setminus\\mathcal F$ the family $\\mathcal F\\cup\\{S\\}$ contains an induced copy of $\\mathcal P$. The induced saturation number $\\mathrm{sat}^*(n,\\mathcal P)$ is the minimum of $|\\mathcal F|$ over all $\\mathcal P$-saturated families $\\mathcal F\\subseteq 2^{[n]}$.\n\nConjecture (Keszegh, Lemons, Martin, Pálvölgyi, Patkós 2021): For every finite poset $\\mathcal P$, either $\\mathrm{sat}^*(n,\\mathcal P)$ is bounded (as a function of $n$), or $\\mathrm{sat}^*(n,\\mathcal P)\\ge n+1$ (for all $n$; the source does not specify whether 'for all $n$' or 'for all sufficiently large $n$' is intended — this is an ambiguity; the weaker form 'sat* = \\Omega(n)' / 'linear' is the common informal version).\n\nKnown: the unbounded case always gives $\\mathrm{sat}^*(n,\\mathcal P)\\ge \\log_2 n$ (KLMPP) and $\\ge 2\\sqrt n$ (Freschi–Piga–Sharifzadeh–Treglown). The paper under consideration proves the (linear) dichotomy for all posets with at most 4 elements.",
+   "source_tex": "\\label{conjecture:main} Let $\\mathcal P$ be a finite poset. Then either $\\text{sat}^*(n,\\mathcal P)$ is bounded, or $\\text{sat}^*(n,\\mathcal P)\\geq n+1$.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2610.06527-02",
+   "label": "conjconj",
+   "attribution": null,
+   "statement": "Let $\\mathcal P$ be a finite poset. A family $\\mathcal F\\subseteq 2^{[n]}$ contains an induced copy of $\\mathcal P$ if there is an injection $f:\\mathcal P\\to\\mathcal F$ with $x\\le y$ in $\\mathcal P$ iff $f(x)\\subseteq f(y)$. $\\mathcal F$ is $\\mathcal P$-saturated if it has no induced copy of $\\mathcal P$ but for every $S\\in 2^{[n]}\\setminus\\mathcal F$, $\\mathcal F\\cup\\{S\\}$ contains an induced copy of $\\mathcal P$. Let $\\mathrm{sat}^*(n,\\mathcal P)$ be the minimum size of a $\\mathcal P$-saturated family in $2^{[n]}$.\n\nConjecture. Let $\\mathcal P$ be any finite poset with $\\mathrm{sat}^*(n,\\mathcal P)\\to\\infty$ as $n\\to\\infty$. Then there is $n_0=n_0(\\mathcal P)$ such that for all $n\\ge n_0$, every $\\mathcal P$-saturated family $\\mathcal F\\subseteq 2^{[n]}$ with $|\\mathcal F|=\\mathrm{sat}^*(n,\\mathcal P)$ has the property: for every $i\\in[n]$ there exists $S\\in\\mathcal F$ with $i\\notin S$ and $S\\cup\\{i\\}\\in\\mathcal F$.\n\n(Remark: this implies $\\mathrm{sat}^*(n,\\mathcal P)\\ge n+1$ for unbounded $\\mathcal P$, via acyclicity of the graph with one edge $S$–$S\\cup\\{i\\}$ per $i$; i.e. it strengthens the bounded-vs-linear dichotomy conjecture. The paper shows that non-minimal $\\widehat{\\mathcal V}$-saturated families can fail the property, e.g. a 17-set example at $n=6$.)",
+   "source_tex": "\\label{conjconj}\nLet $\\mathcal P$ be such that $\\text{sat}^*(n,\\mathcal P)\\to\\infty$ as $n\\to\\infty$. Then, for $n$ large enough, if $\\mathcal F\\subseteq\\mathcal P([n])$ is a $\\mathcal P$-saturated family of size  $\\text{sat}^*(n,\\mathcal P)$, for every $i\\in[n]$, there exists $S,S\\cup\\{i\\}\\in\\mathcal F$, where $i\\notin S$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Hypergraphs & Set Systems"
+}

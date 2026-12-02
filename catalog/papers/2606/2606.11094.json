@@ -1,0 +1,48 @@
+{
+ "arxiv": "2606.11094",
+ "version": "v1",
+ "title": "Edge-regular graphs with non-negative curvature have polynomial growth",
+ "authors": [
+  "Guy Blachar",
+  "Hervé Pajot",
+  "Justin Salez"
+ ],
+ "date": "2026-06-09",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "A long-standing conjecture in the emerging discrete Bakry-Émery theory asserts that bounded-degree graphs satisfying $\\mathrm{CD}(0,\\infty)$ have polynomial growth. In the present paper, we prove this conjecture for all edge-regular graphs, and even obtain a volume doubling estimate with a constant that depends only on the degree. This is made possible thanks to the discovery of a surprising self-improvement phenomenon, which seems of independent interest: any edge-regular graph satisfying $\\mathrm{CD}(κ,\\infty)$ for some $κ\\in\\mathbb R$ must in fact satisfy $\\mathrm{CD}(κ,n)$ for some explicit, universal and optimal dimension parameter $n$.",
+ "problems": [
+  {
+   "id": "2606.11094-01",
+   "label": "conj:main",
+   "attribution": "Non-negative curvature implies polynomial growth",
+   "statement": "Let $G=(V,E)$ be a simple, undirected, connected, locally finite graph (finite or countably infinite) with maximum degree $\\Delta_{\\max}<\\infty$. (The source does not state \"simple\" or \"connected\" explicitly; this is the standard setting in this literature.) The unnormalized Laplacian is $\\Delta f(x)=\\sum_{y\\in N_x}(f(y)-f(x))$, where $N_x$ is the set of neighbours of $x$. Set $\\Gamma_0(f,g)=fg$ and, for $k\\ge1$,\n$$\\Gamma_k(f,g)=\\tfrac12\\big(\\Delta\\Gamma_{k-1}(f,g)-\\Gamma_{k-1}(f,\\Delta g)-\\Gamma_{k-1}(g,\\Delta f)\\big).$$\n$G$ satisfies $\\mathrm{CD}(\\kappa,n)$ (with $\\kappa\\in\\mathbb R$, $n\\in(0,\\infty]$) if $\\Gamma_2(f,f)\\ge \\kappa\\,\\Gamma_1(f,f)+\\frac{(\\Delta f)^2}{n}$ pointwise at every vertex, for all $f\\in\\mathbb R^V$. Let $B(x,r)=\\{y\\in V:\\mathrm{dist}(x,y)<r\\}$ be the open ball in the graph distance.\n\nConjecture: if $G$ has bounded degree and satisfies $\\mathrm{CD}(0,\\infty)$, then $G$ has polynomial growth. More precisely, there is a constant $D=D(\\Delta_{\\max})<\\infty$, depending only on the maximum degree, such that for every $x\\in V$ and every $r\\in\\mathbb N$ we have $\\#B(x,r)\\le r^D$.\n\nThe paper proves this for edge-regular graphs, where every edge lies in the same number of triangles; in that case it even proves volume doubling. The general case remains open. It is already known that $\\mathrm{CD}(0,n)$ with $n<\\infty$ implies volume doubling (Münch; Pajot–Russ).",
+   "source_tex": "\\label{conj:main} If $G$ has bounded degrees and satisfies $\\CD(0,\\infty)$, then $G$ has polynomial growth. More precisely,\n\\begin{eqnarray}\n\\label{def:poly}\n\\forall x\\in V,\\quad \\forall r\\in \\dN,\\quad \\# B(x,r) & \\le & r^D,\n\\end{eqnarray}\nwhere the constant $D<\\infty$  depends only on the maximum degree.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2606.11094-02",
+   "label": null,
+   "attribution": null,
+   "statement": "Let $G=(V,E)$ be a simple, undirected, locally finite graph (possibly infinite; connectedness is irrelevant because the condition is local), and write $x\\sim y$ for adjacency. Use the unnormalized Laplacian $\\Delta f(x)=\\sum_{y\\sim x}(f(y)-f(x))$ (this is the convention consistent with the paper's Theorem, where triangle-free $d$-regular graphs with $\\mathrm{CD}(0,\\infty)$ get $\\mathrm{CD}(0,d)$; the definition (def:Delta) itself is not shown in the excerpt). Define $\\Gamma_1(f,g)=\\tfrac12\\big(\\Delta(fg)-f\\Delta g-g\\Delta f\\big)$ and $\\Gamma_2(f,g)=\\tfrac12\\big(\\Delta\\Gamma_1(f,g)-\\Gamma_1(f,\\Delta g)-\\Gamma_1(g,\\Delta f)\\big)$. For $\\kappa\\in\\mathbb R$ and $n\\in(0,\\infty]$, $G$ satisfies $\\mathrm{CD}(\\kappa,n)$ if for every vertex $o$ and every $f\\in\\mathbb R^V$,\n$$\\Gamma_2(f,f)(o)\\ \\ge\\ \\kappa\\,\\Gamma_1(f,f)(o)+\\frac{(\\Delta f(o))^2}{n}.$$\nConjecture (Blachar–Pajot–Salez): if $G$ is $d$-regular (every vertex has exactly $d$ neighbours) and satisfies $\\mathrm{CD}(0,\\infty)$, then $G$ satisfies $\\mathrm{CD}(0,d)$.\nEquivalent local formulation: at each vertex $o$, $\\Gamma_2(\\cdot,\\cdot)(o)$ is a quadratic form in the values of $f$ on the ball $B_2(o)$. It depends only on the degrees of the vertices in $B_1(o)$ (all equal to $d$) and on the edges inside $B_1(o)$ and between $S_1(o)$ and $S_2(o)$. Let $M_o$ be its matrix and $v_o$ the vector of $f\\mapsto\\Delta f(o)$. Then $\\mathrm{CD}(0,\\infty)$ at $o$ means $M_o\\succeq0$, and $\\mathrm{CD}(0,n)$ at $o$ means $M_o-\\tfrac1n v_ov_o^T\\succeq0$. The conjecture states that $M_o\\succeq0$ implies $v_o\\in\\mathrm{range}(M_o)$ and $v_o^T M_o^{+} v_o\\le d$. The paper proves this for edge-regular graphs (the optimal $n$ is $4d/(4+\\tau)\\le d$). It also gives a 7-vertex non-regular graph that satisfies $\\mathrm{CD}(0,\\infty)$ but fails $\\mathrm{CD}(0,n)$ for every finite $n$.",
+   "source_tex": "Any $d-$regular graph satisfying $\\CD(0,\\infty)$ satisfies $\\CD(0,d)$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "verified",
+   "formal": "double",
+   "novelty": "clear",
+   "kind": "disproved",
+   "outcome": "Disproved (regular Cayley graphs)",
+   "result_url": "https://github.com/Javiops/conjeturas-resultados/tree/main/results/blachar-pajot-salez-curvature-dimension",
+   "lean_url": "https://github.com/Javiops/conjeturas-resultados/tree/main/lean/Conjeturas/Arxiv26061109402",
+   "solver": "Javiops",
+   "agent": "Claude",
+   "authors": "notified"
+  }
+ ],
+ "subarea": "Polytopes & Discrete Geometry"
+}

@@ -1,0 +1,41 @@
+{
+ "arxiv": "2607.00212",
+ "version": "v1",
+ "title": "Strong Majority Edge-Coloring",
+ "authors": [
+  "Sylwia Antoniuk",
+  "Magdalena Prorok",
+  "Nika Salia"
+ ],
+ "date": "2026-06-30",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "A strong majority edge-coloring of a graph is an edge-coloring in which, for every edge $e$ and every color $i$, at most half of the edges adjacent to $e$ have color $i$. Such a coloring exists only for graphs with no pendant path of length two, which, following Kalinowski, Kamyczura, Pilśniak, and Woźniak, we call admissible. They proved that every admissible graph admits such a coloring with at most eight colors and conjectured that four colors always suffice. We improve the upper bound from eight to five.",
+ "problems": [
+  {
+   "id": "2607.00212-01",
+   "label": null,
+   "attribution": null,
+   "statement": "Let $G$ be a finite simple graph. It need not be connected; isolated vertices are irrelevant. For an edge $e=uv$, let $N_E(e)=\\{f\\in E(G): |f\\cap\\{u,v\\}|=1\\}$ be the set of edges adjacent to $e$, so $|N_E(e)|=d(u)+d(v)-2$. An edge-coloring $c:E(G)\\to C$ is a *strong majority edge-coloring* if for every edge $e=uv$ and every color $i\\in C$,\n$$|\\{f\\in N_E(e): c(f)=i\\}|\\le \\tfrac{d(u)+d(v)}{2}-1,$$\ni.e., at most half of the edges adjacent to $e$ receive color $i$. Let $\\mathrm{Maj}'(G)$ be the least $|C|$ for which such a coloring exists. $G$ is *admissible* if it has no path $xyz$ with $d(x)=1$ and $d(y)=2$; equivalently, it has no pendant path of length two. This is exactly the condition for $\\mathrm{Maj}'(G)$ to be finite.\n\nThe statement does not say how to treat a component that is a single edge $K_2$. For such an edge $N_E(e)=\\emptyset$ and the bound is $0$, so the condition holds vacuously. This does not affect the conjecture.\n\n**Conjecture (Kalinowski–Kamyczura–Pilśniak–Woźniak).** Every admissible graph $G$ satisfies $\\mathrm{Maj}'(G)\\le 4$.\n\nKnown results: $\\mathrm{Maj}'(G)\\le 8$ (KKPW). This paper proves $\\mathrm{Maj}'(G)\\le 5$ for every admissible graph, and $\\mathrm{Maj}'(G)\\le 4$ when $G$ has no vertices of degree 2 or 4, in particular when $\\delta(G)\\ge5$. The bound 4 is tight, e.g. for $K_{1,4}$.",
+   "source_tex": "Every admissible graph \\(G\\) satisfies\n\\[\n        \\Majp(G)\\le 4.\n\\]",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2607.00212-02",
+   "label": "conj:eulerian",
+   "attribution": null,
+   "statement": "Let $G$ be a finite simple graph. Two distinct edges are \\emph{adjacent} if they share an endpoint; for an edge $e=uv$ let $N_E(e)$ be the set of edges adjacent to $e$, so $|N_E(e)| = d(u)+d(v)-2$. An edge-coloring $c:E(G)\\to[k]$ (not necessarily proper) is a \\emph{strong majority edge-coloring} if for every edge $e$ and every color $i\\in[k]$,\n$$|\\{f\\in N_E(e): c(f)=i\\}| \\le \\tfrac12 |N_E(e)|.$$\nLet $\\mathrm{Maj}'(G)$ be the least $k$ for which such a coloring exists (it exists iff $G$ has no pendant path of length two). A graph is \\emph{Eulerian} if it is connected and every vertex has even degree (the conjecture is invariant under taking disjoint unions of components, so connectivity is immaterial; the paper works with simple graphs, and the multigraph case is not addressed).\n\n\\textbf{Conjecture.} Every Eulerian graph $G$ satisfies $\\mathrm{Maj}'(G)\\le 3$.\n\nKnown: tight for odd cycles ($\\mathrm{Maj}'(C_{2k+1})=3$); true whenever $3\\mid |E(G)|$ (color an Euler tour periodically $1,2,3,1,2,3,\\dots$). For general admissible graphs the authors prove $\\mathrm{Maj}'\\le 5$ and there are graphs (e.g. subdivided snarks, not Eulerian) needing 4 colors.",
+   "source_tex": "\\label{conj:eulerian}\nEvery Eulerian graph \\(G\\) satisfies \\(\\Majp(G)\\le 3\\).",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Graph Colouring"
+}

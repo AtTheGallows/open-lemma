@@ -1,0 +1,53 @@
+{
+ "arxiv": "2609.13764",
+ "version": "v1",
+ "title": "Coincidences and Growth of Boxed Mesh Patterns",
+ "authors": [
+  "Sergey Kitaev",
+  "Dun Qiu",
+  "Chao Xu"
+ ],
+ "date": "2026-09-12",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "A boxed mesh pattern is a mesh pattern whose selected entries lie in an empty axis-parallel rectangle. We classify coincidences of boxed patterns with classical and vincular patterns, exhibit a genuinely bivincular coincidence, and prove that no boxed--bivincular coincidence occurs for patterns of length at least five. Together with known results, this shows that every boxed pattern of length at least five has factorial growth and hence fails the Stanley--Wilf property. At length four, one exceptional orbit is enumerated by the semi-Baxter numbers, while the remaining exceptional orbit, $\\{2143,3412\\}$, is unresolved; we conjecture that it has factorial growth. For Box(123), we derive an exact maximum-insertion identity and prove the subfactorial upper bound $2^{5n}n^{βn}$, where $β=\\log_2(2\\cos(π/7))<0.85$. A closed enumeration remains open. We also prove a general first-moment formula for boxed mesh patterns that depends only on the length of the underlying pattern; in particular, the expected number of Box(123) occurrences in a uniformly random permutation of length $n$ is asymptotic to $n\\log n$. For Box(12), we identify the occurrence statistic with the up-degree in the strong Bruhat order, obtaining its maximum, its mean, and an exact insertion identity for the distribution polynomials. We conjecture that the coefficients of these polynomials are unimodal.",
+ "problems": [
+  {
+   "id": "2609.13764-01",
+   "label": "conj:interleave",
+   "attribution": null,
+   "statement": "Notation. A permutation $\\sigma\\in\\mathfrak S_N$ is written as the word $\\sigma_1\\cdots\\sigma_N$; its plot is the set of points $(i,\\sigma_i)$. The boxed mesh pattern $\\mathrm{Box}(2143)$ is the mesh pattern $(2143,\\{1,2,3\\}^2)$, meaning all interior cells are shaded. Concretely, $\\sigma$ contains $\\mathrm{Box}(2143)$ if there are positions $i_1<i_2<i_3<i_4$ such that $\\sigma_{i_2}<\\sigma_{i_1}<\\sigma_{i_4}<\\sigma_{i_3}$ (an occurrence of the classical pattern 2143), and in addition no other point $(j,\\sigma_j)$ with $j\\notin\\{i_1,\\dots,i_4\\}$ satisfies $i_1<j<i_4$ and $\\sigma_{i_2}<\\sigma_j<\\sigma_{i_3}$. In other words, the open axis-parallel bounding rectangle of the four occurrence points contains no other point of the permutation. Otherwise $\\sigma$ avoids $\\mathrm{Box}(2143)$.\n\nStrict interleaving. For $\\pi=\\pi_1\\cdots\\pi_m\\in\\mathfrak S_m$ and $\\rho=\\rho_1\\cdots\\rho_{m-1}\\in\\mathfrak S_{m-1}$, define\n$$J_\\rho(\\pi)=(2\\pi_1-1,\\,2\\rho_1,\\,2\\pi_2-1,\\,2\\rho_2,\\,\\ldots,\\,2\\rho_{m-1},\\,2\\pi_m-1)\\in\\mathfrak S_{2m-1}.$$\nFor $m=1$ the even word is empty. So the odd values sit at the odd positions in the order given by $\\pi$, and the even values $2,4,\\dots,2m-2$ fill the even positions in the order given by $\\rho$.\n\nConjecture. For every $m\\ge1$ and every $\\pi\\in\\mathfrak S_m$, there exists $\\rho\\in\\mathfrak S_{m-1}$ such that $J_\\rho(\\pi)$ avoids $\\mathrm{Box}(2143)$.\n\nThe authors report exhaustive verification for $m\\le 8$. If true, this gives an injection $\\mathfrak S_m\\hookrightarrow \\mathrm{Av}_{2m-1}(\\mathrm{Box}(2143))$, and hence factorial growth of $|\\mathrm{Av}_n(\\mathrm{Box}(2143))|$.",
+   "source_tex": "\\label{conj:interleave}\nLet $m\\geq 1$. For every $\\pi\\in\\mathfrak S_m$, there exists\n$\\rho\\in\\mathfrak S_{m-1}$ such that $J_\\rho(\\pi)$ avoids $\\B(2143)$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2609.13764-02",
+   "label": "conj:2143-factorial",
+   "attribution": null,
+   "statement": "Let $p=p_1\\cdots p_k\\in\\mathfrak S_k$. The boxed mesh pattern $\\mathrm{Box}(p)$ is the mesh pattern $(p,R)$ with $R=\\{1,\\dots,k-1\\}\\times\\{1,\\dots,k-1\\}$, i.e. all interior cells are shaded. A permutation $\\sigma\\in\\mathfrak S_n$ contains $\\mathrm{Box}(p)$ if there are positions $i_1<\\dots<i_k$ such that $\\sigma_{i_1}\\cdots\\sigma_{i_k}$ is order-isomorphic to $p$ and no other entry $\\sigma_j$ lies in the open rectangle $(i_1,i_k)\\times(\\min_t\\sigma_{i_t},\\max_t\\sigma_{i_t})$. In other words, no non-selected point lies strictly inside the axis-parallel bounding box of the occurrence. Otherwise $\\sigma$ avoids $\\mathrm{Box}(p)$. Let $a_n=|\\mathrm{Av}_n(\\mathrm{Box}(2143))|$ be the number of permutations of length $n$ that avoid $\\mathrm{Box}(2143)$.\n\nConjecture (Kitaev–Qiu–Xu): the sequence $(a_n)$ has factorial growth. In particular $\\mathrm{Box}(2143)$ does not have the Stanley–Wilf property, meaning there is no constant $C$ with $a_n\\le C^n$ for all $n$.\n\nAmbiguity: the excerpt does not define \"factorial growth\" precisely. It may mean $a_n\\ge c^n n!$, or $a_n\\ge (n/c)!$, or $\\log a_n=\\Theta(n\\log n)$, which is the notion in Avgustinovich–Kitaev–Valyuzhenich 2013. The minimal consequence, failure of Stanley–Wilf (i.e. $a_n^{1/n}\\to\\infty$), is the clearly intended core. By symmetry the same holds for $\\mathrm{Box}(3412)$.\n\nThe paper proposes a stronger route. For $\\pi\\in\\mathfrak S_m$ and $\\rho\\in\\mathfrak S_{m-1}$, let $J_\\rho(\\pi)=(2\\pi_1-1,2\\rho_1,2\\pi_2-1,\\dots,2\\rho_{m-1},2\\pi_m-1)$. The stronger conjecture states that for every $\\pi$ there is a $\\rho$ such that $J_\\rho(\\pi)$ avoids $\\mathrm{Box}(2143)$. It has been verified for $m\\le 8$. Together with a \"dilation\" proposition in the paper, this would give the desired lower bound.",
+   "source_tex": "\\label{conj:2143-factorial}\nThe avoidance sequence of $\\B(2143)$ has factorial growth, and hence\n$\\B(2143)$ does not have the Stanley--Wilf property.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2609.13764-03",
+   "label": "conj:box12-unimodal",
+   "attribution": null,
+   "statement": "For a permutation $\\pi=\\pi_1\\cdots\\pi_n\\in\\mathfrak S_n$, let $b(\\pi)$ be the number of pairs of positions $i<j$ such that $\\pi_i<\\pi_j$ and there is no $k$ with $i<k<j$ and $\\pi_i<\\pi_k<\\pi_j$. These are the occurrences of the boxed mesh pattern $\\mathrm{Box}(12)$. Equivalently, $b(\\pi)$ is the number of upward covers of $\\pi$ in the strong Bruhat order on $\\mathfrak S_n$, i.e. its up-degree. Define\n$$D_n(q)=\\sum_{\\pi\\in\\mathfrak S_n} q^{b(\\pi)}$$\n(with $\\mathfrak S_0=\\{\\varepsilon\\}$, so $D_0=1$; also $D_1=1$). Known facts: $D_3(q)=1+2q+3q^2$. For $n\\ge 1$, $\\deg D_n=\\lfloor n^2/4\\rfloor$, and the leading coefficient of $D_n$ is $n$ for odd $n$ and $n/2$ for even $n$.\n\nConjecture: for every $n\\ge 0$, the coefficient sequence $(a_0,\\dots,a_{d})$ of $D_n(q)$, where $d=\\deg D_n$, is unimodal. That is, there is an index $m$ with $a_0\\le a_1\\le\\cdots\\le a_m\\ge a_{m+1}\\ge\\cdots\\ge a_{d}$.\n\nThe paper reports that log-concavity fails (for example at $n=7$: $[q^{10}]D_7=129$, $[q^{11}]D_7=26$, $[q^{12}]D_7=7$, and $26^2<129\\cdot 7$) and that unimodality has been checked exhaustively for $n\\le 11$.",
+   "source_tex": "\\label{conj:box12-unimodal}\nFor every $n\\ge0$, the coefficient sequence of $D_n(q)$ is unimodal.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Permutations & Patterns"
+}

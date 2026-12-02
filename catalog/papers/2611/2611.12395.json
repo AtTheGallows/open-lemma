@@ -1,0 +1,42 @@
+{
+ "arxiv": "2611.12395",
+ "version": "v1",
+ "title": "Orbits along primes in totally minimal systems",
+ "authors": [
+  "Wen Huang",
+  "Song Shao",
+  "Hui Xu",
+  "Xiangdong Ye"
+ ],
+ "date": "2026-11-09",
+ "category": "math.DS",
+ "area": "Analysis & Dynamics",
+ "abstract": "In this paper, we show that every totally minimal system admits a point whose orbit along the primes is dense. Moreover, assuming the Dickson-Hardy-Littlewood conjecture, we show that in any totally minimal distal system, the orbit along the primes of every point is dense.",
+ "problems": [
+  {
+   "id": "2611.12395-01",
+   "label": null,
+   "attribution": null,
+   "statement": "Setting: a topological dynamical system $(X,T)$ is a compact metric space $X$ together with a homeomorphism $T:X\\to X$. (The paper notes that the results also extend to surjective continuous maps via the natural extension.) $(X,T)$ is minimal if every orbit $\\{T^n x: n\\in\\mathbb{Z}\\}$ is dense. It is totally minimal if $(X,T^k)$ is minimal for every integer $k\\ge 1$. Two points $x,y$ are proximal if $\\inf_{n}d(T^n x,T^n y)=0$. $(X,T)$ is distal if no pair of distinct points is proximal. It is point-distal if some point $x_0$ is distal, meaning $x_0$ is proximal to no point other than itself. (The paper's sentence \"a system is point-distal if every point is not proximal to other point except itself\" literally describes distality. The standard definition, used here, only asks for one distal point, and in a minimal system that point can be taken with a dense orbit. The paper says the conclusion holds \"in particular\" for distal systems, which matches the standard, weaker notion.) Let $\\mathbb{P}$ be the set of positive primes. $(X,T)$ is $\\mathbb{P}$-minimal if for every $x\\in X$, $\\overline{\\{T^p x : p\\in\\mathbb{P}\\}}=X$.\n\nConjecture (posed as an open problem, unconditionally): every totally minimal point-distal system $(X,T)$ is $\\mathbb{P}$-minimal. In particular, every totally minimal distal system is $\\mathbb{P}$-minimal.\n\nContext: the paper proves this assuming the Dickson–Hardy–Littlewood (prime $k$-tuples) conjecture. Unconditionally, it proves only $\\mathbb{P}$-transitivity of totally minimal systems, i.e. some point has a dense prime orbit. Green–Tao proved $\\mathbb{P}$-minimality for totally minimal nilsystems. By Pavlov's result, the statement fails for general (non-distal) totally minimal systems.",
+   "source_tex": "Let $(X,T)$ be a totally minimal point-distal system. Then it is $\\mathbb{P}$-minimal, i.e., for each $x\\in X$, $\\overline{\\{T^px:p\\in \\mathbb{P}\\}}=X$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2611.12395-02",
+   "label": null,
+   "attribution": "Dickson-Hardy-Littlewood conjecture",
+   "statement": "Let $\\mathbb{P}$ denote the set of (positive) primes. A finite tuple $(h_1,\\ldots,h_k)$ of integers ($k\\ge 1$) is called \\emph{admissible} if for every prime $p$ there is an integer $a$ with $a\\not\\equiv h_i \\pmod p$ for all $i\\in\\{1,\\ldots,k\\}$, i.e. the $h_i$ do not cover all residue classes modulo any prime. It is called \\emph{prime-producing} if there are infinitely many integers $n$ such that $n+h_1,\\ldots,n+h_k$ are all simultaneously prime.\n\nConjecture (prime $k$-tuples conjecture; the special case of Dickson's conjecture with linear forms $n+h_i$; Hardy–Littlewood gave a quantitative asymptotic version): every admissible tuple $(h_1,\\ldots,h_k)$ is prime-producing.\n\nRemarks: the $h_i$ are implicitly assumed distinct (if not, repeated entries are harmless). For $k=1$ the statement is Euclid's theorem; for $(0,2)$ it is the twin prime conjecture. The paper does not try to prove this; it uses it as a hypothesis to show that in every totally minimal distal system the orbit of every point along the primes is dense.",
+   "source_tex": "Every admissible tuple $(h_1,\\ldots,h_k)$ is prime-producing.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Dynamical Systems"
+}

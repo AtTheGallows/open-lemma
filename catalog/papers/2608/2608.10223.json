@@ -1,0 +1,28 @@
+{
+ "arxiv": "2608.10223",
+ "version": "v1",
+ "title": "A proof of the $m$-Symmetric Macdonald positivity at $t=1$",
+ "authors": [
+  "Luc Lapointe",
+  "Luis Pena"
+ ],
+ "date": "2026-08-10",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "We prove, in the case $t=1$, the extension to the $m$-symmetric world of the original Macdonald positivity conjecture. This is achieved by giving a combinatorial interpretation of the Kostka coefficients $K_{ΩΛ}(q,1)$ in terms of standard fillings of the diagram associated to the $m$-partition $Ω$. This interpretation generalizes the one in the usual Macdonald case, which is given by a major index statistic on standard tableaux.",
+ "problems": [
+  {
+   "id": "2608.10223-01",
+   "label": "mainconjec",
+   "attribution": null,
+   "statement": "Fix $m\\ge 0$. Let $R_m=\\mathbb{Q}(q,t)[x_1,\\dots,x_m]\\otimes \\mathrm{Sym}(x_{m+1},x_{m+2},\\dots)$ be the ring of $m$-symmetric functions (polynomials in $x_1,\\dots,x_m$ times symmetric functions in the remaining variables). An $m$-partition is $\\Lambda=(\\pmb a;\\lambda)=(a_1,\\dots,a_m;\\lambda)$ with $a_i\\in\\mathbb{Z}_{\\ge0}$ and $\\lambda$ a partition. The $m$-symmetric Macdonald polynomials $P_\\Lambda(x;q,t)$ (Lapointe; obtained from nonsymmetric Macdonald polynomials $E_\\eta$ by $t$-symmetrization in the variables $x_{m+1},x_{m+2},\\dots$, stably in $N\\to\\infty$) form a basis of $R_m$. The $m$-symmetric power sums $p_\\Lambda(x;t)$ and the $m$-symmetric Schur functions $s_\\Omega(x;t)$ are bases of $R_m$ defined in the source paper: $s_\\Omega(x;t)$ is the basis dual, under the $m$-symmetric scalar product $\\langle\\cdot,\\cdot\\rangle_m$, to the dual $m$-symmetric Schur functions $s^*_\\Omega(x;t)$, normalized by $\\langle s_\\Lambda, s^*_\\Omega\\rangle_m=\\delta_{\\Lambda\\Omega}t^{\\mathrm{Inv}(\\pmb a)}$ (the precise definitions of $s^*$, $\\langle\\cdot,\\cdot\\rangle_m$ and $p_\\Lambda$ are in earlier sections of the paper and are not reproduced in the excerpt). Define the plethysm $R_m\\to R_m$ as the linear map $p_\\Lambda[X;t]\\mapsto p_\\Lambda[X/(1-t);t]=p_\\Lambda(x;t)/\\prod_i(1-t^{\\lambda_i})$ (depending only on the symmetric part $\\lambda$ of $\\Lambda$). The integral form is $J_\\Lambda=c_\\Lambda(q,t)P_\\Lambda$ with $c_\\Lambda(q,t)=\\prod_{s\\in\\Lambda}(1-q^{a(s)}t^{\\ell(s)+1})$, where the product is over cells of the diagram of the $m$-partition $\\Lambda$ and $a(s),\\ell(s)$ are the arm and leg lengths defined for that diagram in Section 2 of the paper.\n\nConjecture: for every $m$-partition $\\Lambda$, writing $J_\\Lambda[X/(1-t);q,t]=\\sum_\\Omega K_{\\Omega\\Lambda}(q,t)\\,s_\\Omega(x;t)$, every coefficient satisfies $K_{\\Omega\\Lambda}(q,t)\\in\\mathbb{N}[q,t]$.\n\n(The paper proves the case $t=1$. The general case stays open. Caveat: the excerpt does not fully define $s_\\Omega$, $p_\\Lambda$, the diagram of $\\Lambda$ or the arm/leg conventions, so the statement depends on earlier sections of the source and on Lapointe's previous paper.)",
+   "source_tex": "\\label{mainconjec}\n  The $m$-symmetric Macdonald polynomials in their integral form are such that\n  \\begin{equation} \\label{Kostka}\n  J_\\Lambda\\left[\\frac{X}{1-t};q,t \\right]=\n  \\sum_{\\Omega} K_{\\Omega \\Lambda}(q,t) \\, s_\\Omega(x;t),\n  \\end{equation}\nwith $K_{\\Omega \\Lambda}(q,t) \\in \\mathbb N[q,t]$.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Symmetric Functions"
+}

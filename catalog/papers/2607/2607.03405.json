@@ -1,0 +1,39 @@
+{
+ "arxiv": "2607.03405",
+ "version": "v2",
+ "title": "Oddomorphisms, Split-Off Minors, and the Strong Roberson Conjecture",
+ "authors": [
+  "Arnar Á. Kristjánsson"
+ ],
+ "date": "2026-07-03",
+ "category": "cs.DM",
+ "area": "Combinatorics",
+ "abstract": "We show that the existence of an oddomorphism from a graph $F$ to a graph $G$ does not imply that $G$ is a minor of $F$. This answers a question posed by Roberson (2026) and shows that the CFI graphs cannot be used to prove the Strong Roberson Conjecture. Additionally, we introduce the concept of a split-off minor and show that the existence of an oddomorphism from $F$ to $G$ implies that $G$ is a split-off minor of $F$. Consequently, every class that is closed under taking split-off minors and disjoint unions is homomorphism distinguishing closed. The split-off minor relation is the first minor-like structural relation shown to have this property, marking a meaningful advancement in our understanding of the interaction between structural graph containment and homomorphism indistinguishability relations.",
+ "problems": [
+  {
+   "id": "2607.03405-01",
+   "label": null,
+   "attribution": "Strong Roberson Conjecture, Conjecture 4 in",
+   "statement": "All graphs are finite and simple (undirected, no loops or multiple edges). For graphs $F,G$, let $\\hom(F,G)$ be the number of homomorphisms $F\\to G$. For a class $\\mathcal F$ of graphs, two graphs $G,H$ are homomorphism indistinguishable over $\\mathcal F$ ($G\\equiv_{\\mathcal F}H$) if $\\hom(F,G)=\\hom(F,H)$ for every $F\\in\\mathcal F$. The homomorphism distinguishing closure of $\\mathcal F$ is $\\mathrm{cl}(\\mathcal F)=\\{F : \\hom(F,G)=\\hom(F,H)\\text{ for all }G,H\\text{ with }G\\equiv_{\\mathcal F}H\\}$. $\\mathcal F$ is homomorphism distinguishing closed (h.d. closed) if $\\mathrm{cl}(\\mathcal F)=\\mathcal F$.\n\nConjecture (Strong Roberson Conjecture, Roberson 2022, Conj. 4): If a class $\\mathcal F$ of graphs is closed under taking minors and closed under disjoint unions, then $\\mathcal F$ is h.d. closed; i.e. for every graph $F\\notin\\mathcal F$ there exist graphs $G,H$ with $G\\equiv_{\\mathcal F}H$ but $\\hom(F,G)\\neq\\hom(F,H)$.\n\n(Classes are understood to be isomorphism-closed. The paper does not prove this; it shows the oddomorphism/CFI approach cannot prove it directly, and proves the analogous statement for classes closed under 'split-off minors' and disjoint unions.)",
+   "source_tex": "Every class of graphs that is minor closed and closed under disjoint unions is homomorphism distinguishing closed.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2607.03405-02",
+   "label": null,
+   "attribution": "Weak Roberson Conjecture, Conjecture 5 in",
+   "statement": "All graphs are finite, simple and undirected; isomorphism is the usual graph isomorphism. For graphs $F,G$ let $\\hom(F,G)$ be the number of homomorphisms $F\\to G$, i.e. maps $V(F)\\to V(G)$ that send edges to edges. For a class $\\mathcal F$ of graphs, two graphs $G,H$ are homomorphism indistinguishable over $\\mathcal F$, written $G\\equiv_{\\mathcal F}H$, if $\\hom(F,G)=\\hom(F,H)$ for every $F\\in\\mathcal F$. Lovász's theorem says that $\\equiv_{\\mathcal F}$ is isomorphism when $\\mathcal F$ is the class of all graphs.\n\n**Weak Roberson Conjecture** (Roberson, Conjecture 5 in \"Oddomorphisms and homomorphism indistinguishability over graphs of bounded degree\"). Let $\\mathcal F$ be a class of graphs such that (i) it is closed under taking minors, (ii) it is closed under disjoint unions, and (iii) it is not the class of all graphs. Then there exist two non-isomorphic graphs $G\\not\\cong H$ with $G\\equiv_{\\mathcal F}H$.\n\nEquivalently: for every $t$, the class of $K_t$-minor-free graphs is closed under disjoint unions and its relation $\\equiv$ is strictly coarser than isomorphism. This reduces to the classes $\\mathcal F_t=\\{K_t\\text{-minor-free graphs}\\}$ because every proper minor-closed class closed under disjoint unions excludes some $K_t$. The two graphs $G,H$ may depend on $t$.",
+   "source_tex": "Every class of graphs that is minor closed, closed under disjoint unions, and is not the class of all graphs has a homomorphism indistinguishability relation that is not equal to isomorphism.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Graph Theory"
+}

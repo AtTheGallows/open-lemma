@@ -1,0 +1,39 @@
+{
+ "arxiv": "2611.26076",
+ "version": "v1",
+ "title": "Mahler measures and a cubic Dedekind zeta value in three dilogarithms",
+ "authors": [
+  "Vedran Menđušić"
+ ],
+ "date": "2026-11-19",
+ "category": "math.NT",
+ "area": "Number Theory",
+ "abstract": "A general formula evaluates a three-variable Mahler measure at Heegner points of fundamental discriminant $-d$, with $d>3$ and $d\\equiv3\\pmod8$, using CM modular forms and ray class $L$-values. Together with the case $d=27$, it proves six identities conjectured by Zheng. The parameter at $d=163$ also occurs in a cubic Ramanujan-Sato series for $1/π$. For $C=\\mathbb Q(a)$, where $a^3+2a-2=0$, an exact hyperbolic volume argument expresses the Dedekind zeta derivative $ζ_C'(-1)$ in three Bloch-Wigner dilogarithms. The analogous identity for $C(\\sqrt5)$ remains conjectural and is reduced to one explicit Bloch-group equality.",
+ "problems": [
+  {
+   "id": "2611.26076-01",
+   "label": null,
+   "attribution": null,
+   "statement": "Let $a$ be a root of $a^3+2a-2=0$ and $C=\\mathbb{Q}(a)$ (cubic field, discriminant $-140$, one real and one complex place). Let $r=\\sqrt5$ and $E=C(r)$ (sextic field, discriminant $98000$, signature $(2,2)$). Let $\\chi$ be the quadratic Hecke character of $E/C$, so $L_{E/C}(s,\\chi)=\\zeta_E(s)/\\zeta_C(s)$. Let $\\rho$ be the 2-dimensional irreducible Artin representation of $\\mathrm{Gal}$ attached to the $S_3$-closure of $C$ (so $\\zeta_C=\\zeta\\cdot L(s,\\rho)$), and let $\\chi_5$ be the Dirichlet character of $\\mathbb{Q}(\\sqrt5)$. Then $L(s,\\chi)=L(s,\\chi_5)L(s,\\rho\\otimes\\chi_5)$.\n\nLet $D(z)=\\mathrm{Im}(\\mathrm{Li}_2(z))+\\arg(1-z)\\log|z|$ be the Bloch–Wigner dilogarithm, extended linearly to formal combinations $\\sum n_i[z_i]$. Let $\\sigma\\in\\mathrm{Gal}(E/C)$ be $r\\mapsto -r$ (fixing $a$) and $\\eta_\\sigma(z)=[z]-[\\sigma z]$. Put $\\beta=r/(a+1)$, $x=(\\beta-1)/a$, $u=(1+r)/2$, and\n\\[\\Xi_E=2\\eta_\\sigma(\\beta^{-1})-\\tfrac23\\eta_\\sigma\\!\\left(-\\tfrac1{2u}\\right)-3\\eta_\\sigma\\!\\left(-\\tfrac1{\\beta x}\\right)+2\\eta_\\sigma(x^{-2})+\\eta_\\sigma\\!\\left(-\\tfrac a{2\\beta u}\\right).\\]\n$D(\\Xi_E)$ is evaluated at the complex embedding of $E$ with $\\mathrm{Im}\\,a>0$ and $r=+\\sqrt5>0$.\n\nConjecture: $L'_{E/C}(-1,\\chi)=\\frac{6}{5\\pi}D(\\Xi_E)$; equivalently $L'(-1,\\rho\\otimes\\chi_5)=-\\frac3\\pi D(\\Xi_E)$, or equivalently $L(2,\\rho\\otimes\\chi_5)=\\frac{24\\pi^2}{140^{3/2}}D(\\Xi_E)$.\n\n(Context: the paper verifies it numerically to ~130 digits and shows, via a theorem of Sato, that it is equivalent to the equality $A_6=-3\\Xi_E$ in a one-dimensional $\\mathbb{Q}$-vector space (an eigenpart of the Bloch group $B(E)\\otimes\\mathbb{Q}$), where $A_6$ is an element defined in the paper but not given in this excerpt.)",
+   "source_tex": "$L'_{E/C}(-1,\\chi)=\\frac{6}{5\\pi}D(\\Xi_E)$; equivalently,\n\\[\nL'(-1,\\rho\\otimes\\chi_5)=-\\frac3\\pi D(\\Xi_E)\n\\qquad\\text{or}\\qquad\nL(2,\\rho\\otimes\\chi_5)=\\frac{24\\pi^2}{140^{3/2}}D(\\Xi_E).\n\\]",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2611.26076-02",
+   "label": "conj:R2",
+   "attribution": null,
+   "statement": "Let $C=\\mathbb{Q}(a)$ with $a^3+2a-2=0$ (a cubic field with one complex place) and $E=C(\\sqrt5)$, a sextic field with two complex places. Let $\\chi$ be the quadratic Hecke character of $C$ attached to $E/C$, and $L_{E/C}(s,\\chi)=\\zeta_E(s)/\\zeta_C(s)$. Let $D$ be the Bloch–Wigner dilogarithm, extended to the Bloch group $B(E)_\\mathbb{Q}$ through a fixed complex embedding (the paper's convention), and let $\\Xi_E\\in B(E)_\\mathbb{Q}$ be the explicit Bloch-group element constructed in the paper. It lies in the $(\\sigma=-1)$-eigenspace for the automorphism of $E/C$, which is one-dimensional. Conjecture: $L'_{E/C}(-1,\\chi)=\\frac{6}{5\\pi}D(\\Xi_E)$. The paper states the following equivalent forms. Here $\\rho$ is the 2-dimensional Artin representation in the paper's Lemma Artin35, $\\chi_5$ is the quadratic character of $\\mathbb{Q}(\\sqrt5)$, $\\Xi_C$ is the element of $B(C)_\\mathbb{Q}$ with $D(\\Xi_C)=6\\pi\\zeta_C'(-1)$, and $\\mathcal{D}_{35}$ is the quantity defined in eq. (D35) of the paper:\n$L'(-1,\\rho\\otimes\\chi_5)=-\\frac{3}{\\pi}D(\\Xi_E)$; $L(2,\\rho\\otimes\\chi_5)=\\frac{24\\pi^2}{140^{3/2}}D(\\Xi_E)$; $\\mathcal{D}_{35}=\\frac{3}{\\pi}D(\\Xi_C)+\\frac{9}{2\\pi}D(\\Xi_E)$.\nThe conjecture is also equivalent to the identity $A_6=-3\\,\\Xi_E$ in $B(E)_\\mathbb{Q}$, where $A_6$ is the paper's explicit element built from a CM/ray-class construction. By Borel–Suslin, the ratio $D(A_6)/D(\\Xi_E)$ is known to be rational, so the content of the conjecture is that this rational number equals $-3$. NOTE: the explicit definitions of $\\Xi_E$, $A_6$, $\\rho$ and $\\mathcal{D}_{35}$ are not given in the excerpt, so the statement cannot be fully pinned down without the paper.",
+   "source_tex": "\\label{conj:R2}\n$L'_{E/C}(-1,\\chi)=\\frac{6}{5\\pi}D(\\Xi_E)$. Equivalently,\n\\[\nL'(-1,\\rho\\otimes\\chi_5)=-\\frac3\\pi D(\\Xi_E),\\qquad\nL(2,\\rho\\otimes\\chi_5)=\\frac{24\\pi^2}{140^{3/2}}D(\\Xi_E),\\qquad\n\\cD_{35}=\\frac3\\pi D(\\Xi_C)+\\frac9{2\\pi}D(\\Xi_E).\n\\]",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Algebraic Number Theory"
+}

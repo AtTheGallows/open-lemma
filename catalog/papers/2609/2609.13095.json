@@ -1,0 +1,27 @@
+{
+ "arxiv": "2609.13095",
+ "version": "v1",
+ "title": "An asymptotic formula for a cubic moment of $GL_2$ $L$-functions",
+ "authors": [
+  "Catinca Mujdei"
+ ],
+ "date": "2026-09-11",
+ "category": "math.NT",
+ "area": "Number Theory",
+ "abstract": "We obtain an asymptotic formula for a cubic moment of self-dual $GL_2$ $L$-functions studied by Petrow and Young, with a small extra averaging over characters. Our asymptotic consists of the main term conjectured by Conrey--Farmer--Keating--Rubinstein--Snaith and a power-saving error term whose strength depends on the amount of extra averaging.",
+ "problems": [
+  {
+   "id": "2609.13095-01",
+   "label": "conj:cfkrs",
+   "attribution": null,
+   "statement": "Setting (following Petrow–Young and the paper): fix a prime $p$, an exponent $a$, and a Dirichlet character $\\chi$ modulo $p^a$ (in the paper's setting, chosen so that the twisted $L$-functions $L(s,u\\otimes\\chi)$ are self-dual, with conductor exponent such that $e^{c(u\\otimes\\chi)}=p^{2a}$, $c(\\cdot)$ being the log-conductor). Let $\\mathcal{F}(p^a,\\chi)$ be an orthonormal basis of Hecke–Maass (and holomorphic) cusp newforms $u$ of level $p^a$ and nebentypus related to $\\chi$, and $\\mathcal{F}^\\pm(p^a,\\chi)$ the sub-families with $\\lambda_u(-1)=\\pm1$ (parity). $\\sum^K$ denotes the Kuznetsov-weighted (harmonic, with a fixed spectral test function in the Laplace eigenvalue $t$) sum over $u$. For shifts $\\pmb\\alpha=(\\alpha_1,\\alpha_2,\\alpha_3)$ small, put $\\mathcal{L}_u(s,\\pmb\\alpha)=\\prod_{j=1}^3 L(s+\\alpha_j,u\\otimes\\chi)$. Let $\\mathcal{X}(s,u\\otimes\\chi)$ be the factor in the functional equation $L(s,u\\otimes\\chi)=\\varepsilon\\,\\mathcal{X}(s,u\\otimes\\chi)L(1-s,u\\otimes\\chi)$ (so $\\mathcal{X}(1/2-\\alpha_j,u\\otimes\\chi)^{-1}=p^{-2a\\alpha_j}\\gamma(\\delta_{u\\otimes\\chi},t,-\\alpha_j,\\alpha_j)$ depends on $u$ only through parity and $t$). Let $R(s,\\pmb\\alpha)=\\zeta^{(p)}(2s+\\alpha_1+\\alpha_2)\\zeta^{(p)}(2s+\\alpha_1+\\alpha_3)\\zeta^{(p)}(2s+\\alpha_2+\\alpha_3)$ ($\\zeta^{(p)}$ = zeta with the Euler factor at $p$ removed), and let $M_u(s,\\pmb\\alpha)$ be the CFKRS recipe sum over the $2^3$ swap terms: $M_u=\\sum_{S\\subseteq\\{1,2,3\\}}(\\pm)^{|S|}\\prod_{j\\in S}\\mathcal{X}(s-\\alpha_j,u\\otimes\\chi)^{-1}R(s,\\pmb\\alpha^{S})$, where $\\pmb\\alpha^S$ negates the coordinates in $S$ and the signs are the root-number signs (as in the paper; the odd-swap terms carry $\\pm$, the 2-swap terms $+$).\n\nConjecture (CFKRS recipe, with square-root error):\n$$\\sideset{}{^K}\\sum_{u\\in\\mathcal{F}^\\pm(p^a,\\chi)}\\mathcal{L}_u(1/2,\\pmb\\alpha)=\\sideset{}{^K}\\sum_{u\\in\\mathcal{F}^\\pm(p^a,\\chi)}M_u(1/2,\\pmb\\alpha)\\bigl(1+O_\\varepsilon(e^{(-1/2+\\varepsilon)c(u\\otimes\\chi)})\\bigr),$$\ni.e. with error relative size $p^{a(-1+\\varepsilon)}$ as $p^a\\to\\infty$. Ambiguities: the exact family, weights $K$, admissible range of $\\chi$ and $a$, uniformity in $\\pmb\\alpha$, and the exact sign conventions are only defined in earlier sections of the paper not quoted here; the authors themselves note that this error term may be overly optimistic (cf. Diaconu–Whitehead secondary terms).",
+   "source_tex": "\\label{conj:cfkrs}\n    One has\n    \\begin{align}\n        \\mathcal{M}_{nh}^\\pm(\\chi,\\pmb{\\alpha}) \\coloneqq \\,\\,\\,\\sideset{}{^K}\\sum_{u\\in\\mathcal{F}^\\pm(p^a,\\chi)}\\mathcal{L}_u(1/2,\\pmb{\\alpha}) = \\,\\,\\,\\sideset{}{^K}\\sum_{u\\in\\mathcal{F}^\\pm(p^a,\\chi)}M_{u}(1/2,\\pmb{\\alpha})(1+O_\\varepsilon(e^{(-1/2+\\varepsilon)c(u\\otimes\\chi)})). \\label{eq:final_boss_conjecture}\n    \\end{align}",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Modular & Automorphic Forms"
+}

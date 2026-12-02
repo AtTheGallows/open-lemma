@@ -1,0 +1,27 @@
+{
+ "arxiv": "2611.31314",
+ "version": "v1",
+ "title": "Solutions to Three Spline-Related Conjectures",
+ "authors": [
+  "Simon Foucart"
+ ],
+ "date": "2026-11-23",
+ "category": "math.CA",
+ "area": "Analysis & Dynamics",
+ "abstract": "This AI-assisted article settles (partially) several conjectures coming from spline theory: Scherer--Shadrin conjecture on mirroring the sign patterns of polynomial derivatives is answered in the negative through a counterexample; the author's conjectures on the Lebesgue function of the orthoprojector onto spaces of polynomials multi-vanishing at an endpoint are answered in the affirmative; and Schumaker conjecture on interpolation with lacunary bivariate Bernstein polynomials is provided with solutions in a number of previously unknown situations.",
+ "problems": [
+  {
+   "id": "2611.31314-03",
+   "label": null,
+   "attribution": null,
+   "statement": "Fix an integer $d\\ge 1$. Let $\\mathcal I_d=\\{\\mathbf i=(i_1,i_2,i_3)\\in\\mathbb Z_{\\ge0}^3: i_1+i_2+i_3=d\\}$. For $\\mathbf i\\in\\mathcal I_d$ define the domain point $\\xi_{\\mathbf i}=(i_1/d,\\, i_2/d)\\in\\mathbb R^2$. This is the point $\\frac{i_1}{d}v_1+\\frac{i_2}{d}v_2+\\frac{i_3}{d}v_3$ of the triangle with vertices $v_1=(1,0)$, $v_2=(0,1)$, $v_3=(0,0)$. Define the degree-$d$ Bernstein polynomial $B_{\\mathbf j}(x,y)=\\frac{d!}{j_1!j_2!j_3!}x^{j_1}y^{j_2}(1-x-y)^{j_3}$ for $(x,y)\\in\\mathbb R^2$. Let $\\mathcal B$ be the $|\\mathcal I_d|\\times|\\mathcal I_d|$ matrix with entries $\\mathcal B_{\\mathbf i,\\mathbf j}=B_{\\mathbf j}(\\xi_{\\mathbf i})$. It is known to be invertible, diagonalizable, and to have only positive eigenvalues.\n\nConjecture (Schumaker; stated formally by Alfeld–Schumaker). For every $d\\ge1$ and every nonempty subset $\\Gamma\\subseteq\\mathcal I_d$, the principal submatrix $\\mathcal B_{\\Gamma,\\Gamma}=[B_{\\mathbf j}(\\xi_{\\mathbf i})]_{\\mathbf i,\\mathbf j\\in\\Gamma}$ is invertible. The weak form states only this invertibility. The strong form states moreover that $\\det(\\mathcal B_{\\Gamma,\\Gamma})>0$, i.e. $\\mathcal B$ is a P-matrix. Equivalently, interpolation of arbitrary data at $\\{\\xi_{\\mathbf i}\\}_{\\mathbf i\\in\\Gamma}$ from $\\mathrm{span}\\{B_{\\mathbf j}:\\mathbf j\\in\\Gamma\\}$ is always uniquely solvable.\n\nNotes. The source has typos: it writes $(i_1,j_2,i_3)$ in the definition of $\\mathcal I_d$ and \"$x,y\\in\\mathbb R^2$\". The intended meanings are clear. The paper reduces the conjecture to $\\Gamma\\subseteq\\mathcal I_d^\\circ=\\{\\mathbf i: i_1,i_2,i_3\\ge1\\}$ by peeling off boundary layers. The weak form is known for $d\\le17$ (Jakovčević Stor–Kanduč). The strong form is known for $d\\le20$ (Foucart, this paper, via a positive diagonal $D$ with $D\\mathcal B^\\circ+(\\mathcal B^\\circ)^\\top D$ positive definite). It is also known for all $d$ when $|\\Gamma|\\le3$, and the paper adds further special cases. The general case remains open.",
+   "source_tex": "{\\it For any subset $\\Gamma$ of $\\cI_d$, the principal submatrix\n$\\cB_{\\Gamma,\\Gamma} = [ B_{\\vj}(\\xi_{\\vi}) ]_{\\vi,\\vj \\in \\Gamma}$ is invertible\nand more strongly\n$$\n\\det(\\cB_{\\Gamma,\\Gamma}) > 0.\n$$\n}",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Classical Analysis"
+}

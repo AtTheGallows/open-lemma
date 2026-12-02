@@ -1,0 +1,28 @@
+{
+ "arxiv": "2608.28465",
+ "version": "v2",
+ "title": "Betti bounds for spaces of curves on varieties and Manin's conjecture for quartic del Pezzo surfaces",
+ "authors": [
+  "Enhao Feng",
+  "Matthew Hase-Liu"
+ ],
+ "date": "2026-08-28",
+ "category": "math.AG",
+ "area": "Algebraic Geometry",
+ "abstract": "We prove uniform exponential bounds for the compactly supported Betti numbers of spaces of morphisms from curves of fixed genus to projective varieties. For targets in a fixed projective space cut out by a prescribed number of equations of fixed degrees, the bound is exponential in the degree of the morphism and is independent of the ground field, the source curve, and the target. The proof constructs bounded-degree affine presentations involving only linearly many variables and equations, and then applies Katz's estimate. As an application, we establish a higher genus function field version of Manin's conjecture for split quartic del Pezzo surfaces, generalizing a recent theorem of Das--Lehmann--Tanimoto--Tosteson. The passage from $\\mathbb{P}^1$ to arbitrary source curves requires uniform bounds for compactly supported Betti numbers over all curves of fixed genus, together with new geometric results on higher genus morphism spaces, including irreducibility and dimension estimates for the relevant incidence strata. These results, combined with the necessary control of the configuration space contributions, allow the homological sieve and virtual height zeta function argument to yield, over sufficiently large finite fields and within a slightly shrunken nef cone, the predicted asymptotic with the expected leading constant.",
+ "problems": [
+  {
+   "id": "2608.28465-01",
+   "label": "conj: manin over function field",
+   "attribution": "Manin's conjecture over function fields; see",
+   "statement": "Let $\\mathbb F_q$ be a finite field, $B$ a smooth projective geometrically integral curve over $\\mathbb F_q$ with function field $K$, and $X$ a smooth Fano variety over $\\mathbb F_q$ (in the paper the main case is $X$ a split quartic del Pezzo surface). Write $X_K = X\\times_{\\mathbb F_q} K$. By the valuative criterion, $X_K(K) = \\mathrm{Mor}(B,X)(\\mathbb F_q)$, where $\\mathrm{Mor}(B,X)$ is the moduli space of $\\mathbb F_q$-morphisms $B\\to X$. Height is measured by the anticanonical degree $-K_X\\cdot f_*B$.\n\nConjecture (Manin's conjecture over function fields, in the formulation of Lehmann–Tanimoto [LT26]). Suppose $X_K(K)$ is not a thin subset. Let $r$ be the minimal positive anticanonical degree $-K_X\\cdot\\alpha$ over classes $\\alpha\\in N_1(X)_{\\mathbb Z}$. Then there is an exceptional set $Z\\subset X_K(K)$ such that\n$$N_Z(B,X,d) := \\#\\{[f]\\in \\mathrm{Mor}(B,X)(\\mathbb F_q)\\setminus Z : -K_X\\cdot f_*B\\le rd\\}$$\nsatisfies\n$$N_Z(B,X,d)\\sim c(B,-K_X,X)\\, q^{rd}(rd)^{\\rho(X)-1}\\quad (d\\to\\infty),$$\nwhere $\\rho(X)$ is the Picard rank and Peyre's constant is $c(B,-K_X,X)=(1-q^{-r})^{-1}\\alpha(-K_X)\\beta(X)\\tau_{-K_X}(X)$. Here $\\alpha(-K_X)$ is the $\\alpha$-constant attached to the nef cone of curves $\\mathrm{Nef}_1(X)$, $\\beta(X)=\\#H^1(K,\\mathrm{Pic}(X_{\\overline K}))$, and $\\tau_{-K_X}(X)$ is the Tamagawa constant.\n\nUnresolved points in the source: the excerpt does not specify what kind of exceptional set is allowed (thin set? a union of subvarieties?), does not give the exact normalisation of $\\alpha$ and $\\tau$ (these are only cited from [LT26]), and does not say whether $\\sim$ should be read literally or after averaging over residue classes of $d$ when there is periodicity. The paper proves only a variant: split quartic del Pezzo surfaces, $q$ sufficiently large, counting restricted to a slightly shrunken nef cone.",
+   "source_tex": "\\label{conj: manin over function field}\n    Suppose that $X_K(K)$ is not a thin subset. Let $r$ be the minimal positive anticanonical degree for a class $\\alpha \\in N_1(X)_{\\BZ}$. Then there exists an exceptional set $Z\\subset X_K(K)$ such that the quantity\n    \\[\n        N_Z(B, X, d) \\coloneqq \\#\\{ [f]\\in \\Mor(B, X)(\\BF_q)\\setminus Z \\ |\\ -K_X\\cdot f_*B \\leqslant rd \\},\n    \\]\n    satisfies\n    \\[\n        N_Z(B, X, d) \\sim_{d\\to \\infty} c(B, -K_X, X) q^{rd} (rd)^{\\rho(X)-1}.\n    \\]\n    Here, $c(B, -K_X, X)$ is Peyre's constant:\n    \\[\n        c(B, -K_X, X) = (1-q^{-r})^{-1}\\alpha(-K_X)\\beta(X)\\tau_{-K_X}(X),\n    \\]\n    where $\\alpha(-K_X)$ is the $\\alpha$-constant for the nef cone of curves $\\Nef_1(X)$, $\\beta(X) = \\# H^{1}(K,\\Pic(X_{\\overline{K}}))$, and $\\tau_{-K_X}(X)$ is the Tamagawa constant.",
+   "self_contained": false,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Arithmetic"
+}

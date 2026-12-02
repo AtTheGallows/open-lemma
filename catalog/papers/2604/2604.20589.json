@@ -1,0 +1,30 @@
+{
+ "arxiv": "2604.20589",
+ "version": "v1",
+ "title": "The Mihail-Vazirani conjecture and strong edge-expansion in random $0/1$ polytopes",
+ "authors": [
+  "Micha Christoph",
+  "Sahar Diskin",
+  "Lyuben Lichev",
+  "Benny Sudakov"
+ ],
+ "date": "2026-04-22",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "We study the edge-expansion of the graph of a random $0/1$ polytope $P^d_p$, defined as the convex hull of a random subset of the points in $\\{0,1\\}^d$ where every point is retained independently and with probability $p$. This problem was introduced more than twenty years ago in a work of Gillmann and Kaibel, and has been extensively studied ever since. We prove that, for every fixed $\\varepsilon>0$ and every $p\\in(0,1-\\varepsilon]$, with high probability the graph of $P^d_p$ has edge-expansion $Θ(d)$. This improves the previously best known bound due to Ferber, Krivelevich, Sales and Samotij, and verifies, in a strong form, the celebrated Mihail-Vazirani conjecture for random $0/1$ polytopes. Although the expansion factor $Θ(d)$ is typically best possible for $p\\ge 1/2+\\varepsilon$, we also show that the behaviour changes drastically at $p=1/2$. Namely, for every fixed $\\varepsilon>0$ and every integer $k\\ge 2$, if $p\\le 1/2-\\varepsilon$, then with high probability the graph of $P^d_p$ has edge-expansion $Ω(d^k)$. Thus, random $0/1$ polytopes exhibit an interesting phase transition at $p=1/2$.",
+ "problems": [
+  {
+   "id": "2604.20589-01",
+   "label": "conj:MV",
+   "attribution": "Mihail–Vazirani",
+   "statement": "Let $d\\ge 1$ and let $X\\subseteq\\{0,1\\}^d$ be nonempty. The $0/1$ polytope $P=\\mathrm{conv}(X)$ has vertex set exactly $X$, since every point of $\\{0,1\\}^d$ is a vertex of the cube and hence an extreme point of any subset's hull. Its graph ($1$-skeleton) $G_P$ is the simple undirected graph on $X$ in which $u\\sim v$ iff the segment $[u,v]$ is a $1$-dimensional face (edge) of $P$. The edge-expansion (Cheeger constant) is\n$$h(G_P)=\\min\\Big\\{\\frac{e(S,X\\setminus S)}{|S|}: S\\subseteq X,\\ 0<|S|\\le |X|/2\\Big\\},$$\nwhere $e(S,X\\setminus S)$ is the number of edges of $G_P$ with exactly one endpoint in $S$. (Convention: if $|X|=1$, the minimum is over the empty set and the statement is vacuous.)\n\nConjecture (Mihail–Vazirani, 1992): for every $d$ and every nonempty $X\\subseteq\\{0,1\\}^d$ with $|X|\\ge 2$, $h(G_{\\mathrm{conv}(X)})\\ge 1$.",
+   "source_tex": "\\label{conj:MV}\n  Every $0/1$ polytope $P$ satisfies $h(G_P) \\ge 1$.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Polytopes & Discrete Geometry"
+}

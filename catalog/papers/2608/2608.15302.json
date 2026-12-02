@@ -1,0 +1,65 @@
+{
+ "arxiv": "2608.15302",
+ "version": "v1",
+ "title": "Odd minors or odd immersions in graphs with independence number two",
+ "authors": [
+  "Antonia Bermúdez",
+  "Bruno L. Netto",
+  "Daniel A. Quiroz"
+ ],
+ "date": "2026-08-15",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "Kühn, Sauermann, Steiner and Wigderson recently disproved the Odd Hadwiger Conjecture, even for graphs with independence number 2. For this class of graphs the conjecture is known to be equivalent to the following: every $n$-vertex graph $G$ with independence number 2 contains $K_{\\lceil \\frac n2 \\rceil}$ as an odd minor. While this does not hold, we prove that every graph $G$ with independence number 2 contains $K_{\\lceil \\frac n2 \\rceil}$ as an odd minor or as a totally odd immersion.",
+ "problems": [
+  {
+   "id": "2608.15302-01",
+   "label": "conj:tosi",
+   "attribution": "Jiménez, Quiroz and Thraves Caro",
+   "statement": "All graphs are finite and simple. A graph $G$ contains $H$ as an \\emph{immersion} if there is an injective map $\\varphi: V(H)\\to V(G)$ and, for every edge $uv\\in E(H)$, a path $P_{uv}$ in $G$ with endpoints $\\varphi(u),\\varphi(v)$, such that (I) the paths $P_{uv}$ are pairwise edge-disjoint, and (II) no vertex of $\\varphi(V(H))$ (a terminal) is an internal vertex of any $P_{uv}$. The immersion is \\emph{totally odd} if every path $P_{uv}$ has odd length (odd number of edges).\n\nConjecture (Jiménez, Quiroz, Thraves Caro). Every graph $G$ contains the complete graph $K_{\\chi(G)}$ as a totally odd immersion, where $\\chi(G)$ is the chromatic number.\n\nKnown: true for $\\chi(G)\\le 4$ (Thomassen; Zang). Open for $\\chi(G)\\ge 5$, and open even when restricted to graphs with $\\alpha(G)=2$. In that class it would imply every $n$-vertex graph contains a totally odd immersion of $K_{\\lceil n/2\\rceil}$. Best known bounds for $\\alpha(G)=2$: a totally odd immersion of $K_{2\\lfloor n/5\\rfloor}$ (Gauthier–Le–Wollan), and $\\chi(G)\\le 3(t-1)/2$ if there is no totally odd immersion of $K_t$ (Echeverría–McDonald).",
+   "source_tex": "\\label{conj:tosi}\nEvery graph $G$ contains $K_{\\chi(G)}$ as a totally odd immersion.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2608.15302-02",
+   "label": null,
+   "attribution": null,
+   "statement": "All graphs are finite, simple and undirected; they need not be connected. $\\alpha(G)$ denotes the independence number.\n\n**Odd minor.** $G$ contains $K_t$ as an odd minor if there exist pairwise vertex-disjoint trees $T_1,\\dots,T_t\\subseteq G$ and a 2-colouring $c$ of $\\bigcup_i V(T_i)$ with the following properties: (i) every edge of every $T_i$ joins vertices of different colours; (ii) for every pair $i\\neq j$ there is an edge of $G$ between $V(T_i)$ and $V(T_j)$ whose two endpoints have the same colour.\n\n**Totally odd immersion.** $G$ contains $K_t$ as a totally odd immersion if there are $t$ distinct vertices $v_1,\\dots,v_t$ (the terminals) and, for every pair $i<j$, a path $P_{ij}$ in $G$ from $v_i$ to $v_j$ of odd length, such that the paths are pairwise edge-disjoint. Convention (following Bustamante–Quiroz–Stein–Zamora): the immersion is *strong*, meaning no internal vertex of any $P_{ij}$ is a terminal. The variant where internal vertices may be terminals is called *weak* in the source (McFarland) and is explicitly treated as a different notion.\n\n**Conjecture (Bermúdez–Netto–Quiroz).** Every graph $G$ on $n\\ge 1$ vertices contains $K_{\\lceil n/\\alpha(G)\\rceil}$ as an odd minor or as a totally odd immersion.\n\nRemarks: for $\\alpha(G)=2$ this is the main theorem of the paper. Because $\\chi(G)\\ge n/\\alpha(G)$, the statement follows from the stronger conjecture \"every $G$ contains $K_{\\chi(G)}$ as an odd minor or as a totally odd immersion\". Odd Hadwiger alone fails even when $\\alpha=2$ (Kühn–Sauermann–Steiner–Wigderson).",
+   "source_tex": "Every $n$-vertex graph $G$ contains $K_{\\lceil \\frac n{\\alpha(G)}\\rceil}$ as an odd minor or as a totally odd immersion.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2608.15302-03",
+   "label": "conj:oddorodd",
+   "attribution": null,
+   "statement": "All graphs are finite and simple. $\\chi(G)$ is the chromatic number.\n\n**Odd minor.** $G$ contains $K_t$ as an odd minor if there are $t$ pairwise vertex-disjoint trees $T_1,\\dots,T_t$ in $G$ and a 2-colouring $c: V(T_1)\\cup\\dots\\cup V(T_t)\\to\\{0,1\\}$ such that every edge of every $T_i$ is bichromatic under $c$, and for every $i\\neq j$ there is an edge of $G$ between $V(T_i)$ and $V(T_j)$ that is monochromatic under $c$. Equivalently, $K_t$ can be obtained from $G$ by deleting vertices and edges and contracting all edges of an edge cut.\n\n**Totally odd immersion.** $G$ contains $K_t$ as a totally odd immersion if there are $t$ distinct vertices $v_1,\\dots,v_t$ (terminals) and, for each pair $i<j$, a path $P_{ij}$ in $G$ from $v_i$ to $v_j$ such that (i) every $P_{ij}$ has odd length, (ii) the paths are pairwise edge-disjoint, and (iii) no internal vertex of any $P_{ij}$ is a terminal. This is the strong immersion; the paper calls the variant without (iii) a \"weak\" immersion.\n\n**Conjecture (Bermúdez–Netto–Quiroz).** Every graph $G$ contains $K_{\\chi(G)}$ as an odd minor or as a totally odd immersion.\n\nContext: the Odd Hadwiger Conjecture (always an odd minor) was disproved by Kühn–Sauermann–Steiner–Wigderson. The conjecture \"always a totally odd immersion\" (conj:tosi in the paper) is open. The paper proves an analogue for $\\alpha(G)=2$, with $\\lceil n/2\\rceil$ in place of $\\chi$. The conjecture is a generalisation of Quiroz's \"minor or immersion\" conjecture, whose first open case is $\\chi=8$. Odd Hadwiger holds for $\\chi\\le 4$ (Catlin), so the conjecture holds there. The case $\\chi=5$ is open for totally odd immersions.",
+   "source_tex": "\\label{conj:oddorodd}\n    Every graph $G$ contains $K_{\\chi(G)}$ as an odd minor or as a totally odd immersion.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2608.15302-04",
+   "label": "conj:quiroz",
+   "attribution": "Quiroz",
+   "statement": "All graphs are finite and simple. Let $\\chi(G)$ denote the chromatic number of $G$.\n\nA graph $H$ is a \\emph{minor} of $G$ if $H$ can be obtained from a subgraph of $G$ by contracting edges. Equivalently, $G$ contains $K_t$ as a minor iff there are $t$ pairwise disjoint nonempty vertex sets $B_1,\\dots,B_t$, each inducing a connected subgraph, with an edge between $B_i$ and $B_j$ for all $i\\neq j$.\n\n$G$ contains $K_t$ as an \\emph{immersion} if there are $t$ distinct vertices $v_1,\\dots,v_t$ (branch vertices) and, for every pair $i<j$, a path $P_{ij}$ in $G$ from $v_i$ to $v_j$, such that the paths $P_{ij}$ are pairwise edge-disjoint. In the paper's convention (they separately mention \"weak immersions\" as a different, weaker notion), an immersion is presumably \\emph{strong}: no branch vertex is an internal vertex of any path $P_{ij}$. Ambiguity: the source does not define \"immersion\" explicitly in the quoted text. Under the weak reading (internal vertices of the paths may be branch vertices) the statement becomes weaker.\n\n\\textbf{Conjecture (Quiroz, CODICIS 2024).} Every graph $G$ contains $K_{\\chi(G)}$ as a minor or as an immersion.\n\nRemarks: the statement follows from Hadwiger's conjecture, and also from the Abu-Khzam–Langston conjecture (that every graph contains $K_{\\chi(G)}$ as an immersion). Hadwiger's conjecture is known for $\\chi\\le 6$ and the immersion version is known for $\\chi\\le 7$, so the first open case is $\\chi(G)=8$. The best general bound is a $K_{\\lceil\\chi(G)/11\\rceil}$ immersion (Dvořák–Yepremyan).",
+   "source_tex": "\\label{conj:quiroz}\n    Every graph $G$ contains $K_{\\chi(G)}$ as a minor or as an immersion.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Graph Colouring"
+}

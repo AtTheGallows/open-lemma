@@ -1,0 +1,40 @@
+{
+ "arxiv": "2609.31489",
+ "version": "v2",
+ "title": "Further Results on Sum-Freedom of Binary and $q$-ary Functions",
+ "authors": [
+  "Xiang-dong Hou",
+  "Shujun Zhao"
+ ],
+ "date": "2026-09-25",
+ "category": "math.NT",
+ "area": "Number Theory",
+ "abstract": "The notion of sum-freedom of binary functions was introduced recently by C. Carlet as a generalization of the APN functions used in cryptography; the $q$-ary version of the notion is a natural extension. For each integer $k$ with $0\\le k\\le n$, there is a $k$th order sum-free function on $\\Bbb F_{2^n}$. It is also known that when $k/n$ is not close to 0 or 1, the multiplicative inverse function on $\\Bbb F_{2^n}$ is not $k$th order sum-free. We generalize these two results to $q$-ary functions. APN functions have a coding theoretic characterization. We generalize the characterization to sum-free functions of arbitrary order over any finite field. It is well known that the Welch functions is 2nd order sum-free. We give an alternative proof for this result which leads to a more general algebraic question. We also investigate that the 3rd order sum-freedom of the Welch function and power functions of algebraic degree 3. We formulate a conjecture about the 3rd order sum-freedom of the Welch function which is supported by strong numerical evidence.",
+ "problems": [
+  {
+   "id": "2609.31489-01",
+   "label": "C4.10",
+   "attribution": null,
+   "statement": "Let $n\\ge 1$ and $q=2^n$. A function $f:\\mathbb F_{2^n}\\to\\mathbb F_{2^n}$ is called \\emph{$k$th order sum-free} (Carlet) if $\\sum_{a\\in A} f(a)\\neq 0$ for every $k$-dimensional affine $\\mathbb F_2$-subspace $A\\subseteq\\mathbb F_{2^n}$. Here $k=2$ is the same as being APN. For odd $n=2m+1$, the \\emph{Welch function} is $W_n(X)=X^{2^m+3}$.\n\n\\textbf{Conjecture.} For every odd $n=2m+1\\ge 7$, $W_n$ is not 3rd order sum-free. That is, there is a 3-dimensional affine $\\mathbb F_2$-subspace $A\\subseteq\\mathbb F_{2^n}$ with $\\sum_{a\\in A}a^{2^m+3}=0$.\n\nEquivalent form (proved in the paper): let\n$$g(X,Y)=Y^{2^m}(X^2+X)+Y^2(X^{2^m}+X)+Y(X^{2^m}+X^2).$$\nThe conjecture holds for $n$ iff there are $x\\in\\mathbb F_{2^n}\\setminus\\mathbb F_2$ and $y\\in\\mathbb F_{2^n}\\setminus\\langle 1,x\\rangle_{\\mathbb F_2}$ with $g(x,y)=0$. For fixed $x$, the map $L_x(y)=g(x,y)$ is $\\mathbb F_2$-linear and its kernel always contains $\\langle1,x\\rangle$. So the condition is that $\\dim_{\\mathbb F_2}\\ker L_x\\ge 3$ for some $x\\notin\\mathbb F_2$. In terms of the Dickson matrix, this is $\\deg\\gcd(\\det D^*(X),X^{2^n}+X)>2$, where $D^*$ is the leading $(n-2)\\times(n-2)$ principal submatrix of the Dickson matrix of $L_X$.\n\nThe authors checked it for $n=7,9,\\dots,15$: the gcd degrees are 44, 134, 464, 2186, 7988. For $n=5$ it fails, since $W_5$ is 3rd order sum-free.",
+   "source_tex": "\\label{C4.10}\nFor $n=2m+1\\ge 7$, the Welch function on $\\f_{2^n}$ is not $3$rd order sum-free.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2609.31489-02",
+   "label": "C5.11",
+   "attribution": null,
+   "statement": "Let $n\\ge 3$ and $F:\\mathbb F_{2^n}\\to\\mathbb F_{2^n}$. Following Carlet, $F$ is called \\emph{$k$th order sum-free} if for every $k$-dimensional affine $\\mathbb F_2$-subspace $A\\subseteq\\mathbb F_{2^n}$ we have $\\sum_{x\\in A}F(x)\\neq 0$. Equivalently, every $k$th order derivative $D_{a_1}\\cdots D_{a_k}F(x)$ with $a_1,\\dots,a_k$ linearly independent over $\\mathbb F_2$ is nonzero; $k=2$ is the APN property.\n\nFor integers $0<i_1<i_2<n$, let $f_{n,i_1,i_2}(X)=X^{2^0+2^{i_1}+2^{i_2}}$, viewed as a map $\\mathbb F_{2^n}\\to\\mathbb F_{2^n}$. Since $f$ has algebraic degree 3, $D_aD_bD_cf$ is the constant symmetric trilinear form\n$$T(a,b,c)=\\sum_{\\sigma}a^{2^{\\sigma(0)}}b^{2^{\\sigma(i_1)}}c^{2^{\\sigma(i_2)}},$$\nwhere the sum runs over the bijections $\\sigma$ from $\\{0,i_1,i_2\\}$ onto itself, i.e. $T$ is the sum over the 6 assignments of the exponents $1,2^{i_1},2^{i_2}$ to $a,b,c$. So $f$ is 3rd order sum-free iff $T(a,b,c)\\ne0$ for all $\\mathbb F_2$-linearly independent $a,b,c$. The paper gives an equivalent criterion: $d_{n,i_1,i_2}=\\deg\\gcd(\\det A_{n,i_1,i_2}(X),X^{2^n}+X)=2$, where $A_{n,i_1,i_2}$ is a principal $(n-2)\\times(n-2)$ submatrix of a Dickson matrix.\n\n\\textbf{Conjecture (Hou–Zhao).} For $0<i_1<i_2<n$, $f_{n,i_1,i_2}$ is 3rd order sum-free on $\\mathbb F_{2^n}$ if and only if $\\{0,i_1,i_2\\}\\overset{n}{\\sim}\\{0,1,2\\}$.\n\n\\textbf{Ambiguity.} The relation $\\overset n\\sim$ is defined in Section 2 of the paper, which is not reproduced here. The most plausible reading is: $S\\overset n\\sim T$ iff there exist $u\\in(\\mathbb Z/n\\mathbb Z)^\\times$ and $t\\in\\mathbb Z/n\\mathbb Z$ with $uS+t=T$ in $\\mathbb Z/n\\mathbb Z$. In this reading, translation corresponds to cyclotomic equivalence (composition with Frobenius) and multiplication by a unit generalizes the Gold condition $\\gcd(i,n)=1$. This must be checked against the original. Note that under this reading the \"if\" direction asserts that $X^7$ (and its equivalents) is 3rd order sum-free for all $n$, so the conjecture is only consistent if that holds. The paper verifies the statement for all $n\\le 13$. Consequence stated in the paper: for $n=2m+1\\ge7$, the Welch function $X^{2^m+3}$ is not 3rd order sum-free.",
+   "source_tex": "\\label{C5.11}\nFor $0<i_1<i_2<n$, the function $f_{n,i_1,i_2}(X)$ is $3$rd order sum-free on $\\f_{2^n}$ if and only if $\\{0,i_1,i_2\\}\\overset n\\sim\\{0,1,2\\}$.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Other Number Theory"
+}

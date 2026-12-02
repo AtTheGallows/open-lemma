@@ -1,0 +1,76 @@
+{
+ "arxiv": "2606.21532",
+ "version": "v1",
+ "title": "Relating tournaments and permutations with xrays",
+ "authors": [
+  "Matthew Davis",
+  "Michael W. Schroeder"
+ ],
+ "date": "2026-06-19",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "In a 2005 paper, Bebeacua et al. investigated the xrays of permutations, and conjectured a correspondence between binary xrays and score sequences of tournaments. In 2014, Brualdi and Fritscher conjectured a possible correspondence between score sequences of $2$-tournaments and (not necessarily binary) xrays of permutations. In this paper, we first introduce the concept of a transitive tournament decomposition of $k$-tournaments, then present a construction by which a permutation is used to build $1$- and $2$-tournaments whose score sequences agree with the xray of the permutation in the manner outlined by Bebeacua et al. and Brualdi and Fritscher. We close with an investigation of xrays with restricted terms, including binary xrays, and show that the recent conjectures by Bebeacua et al. and Brualdi and Fritscher are special cases of a more general statement, which we conjecture and for which we provide supporting evidence.",
+ "problems": [
+  {
+   "id": "2606.21532-01",
+   "label": "conj:bebeacua",
+   "attribution": null,
+   "statement": "Let $n\\ge 1$ and $Z_n=\\{0,1,\\dots,n-1\\}$. For a permutation $\\phi$ of $Z_n$, its characteristic multiset is $C(\\phi)=\\{\\,i+\\phi(i): i\\in Z_n\\,\\}$, a multiset of $n$ values in $\\{0,\\dots,2n-2\\}$. The xray of $\\phi$ is the vector of antidiagonal sums of its permutation matrix, i.e. $(x_0,\\dots,x_{2n-2})$ with $x_k=\\#\\{i: i+\\phi(i)=k\\}$. The xray is binary when all $x_k\\in\\{0,1\\}$, i.e. when the $n$ values $i+\\phi(i)$ are pairwise distinct. Let $\\overline{\\mathfrak{C}}_n$ be the set of $n$-element subsets $A\\subseteq\\{0,\\dots,2n-2\\}$ such that $A=\\{i+\\phi(i)\\}$ for some permutation $\\phi$ of $Z_n$ with pairwise distinct sums $i+\\phi(i)$. Equivalently, it is the set of distinct binary xrays of permutations of $Z_n$. A tournament on $Z_n$ is an orientation of the complete graph $K_n$. Its score sequence is the nondecreasing sequence of out-degrees. Let $\\mathfrak{S}_n$ be the set of score sequences of tournaments on $n$ vertices; by Landau's theorem these are the nondecreasing integer sequences $s_1\\le\\dots\\le s_n$ with $\\sum_{i\\le k}s_i\\ge\\binom{k}{2}$ for all $k$ and equality at $k=n$ (OEIS A000571: $1,1,2,4,9,22,59,167,490,\\dots$). Conjecture (Bebeacua, Mansour, Postnikov, Severini, 2005): for every positive integer $n$, $|\\overline{\\mathfrak{C}}_n|=|\\mathfrak{S}_n|$. The inequality $|\\overline{\\mathfrak{C}}_n|\\le|\\mathfrak{S}_n|$ is known, and equality has been checked numerically at least up to $n=12$.",
+   "source_tex": "\\label{conj:bebeacua}\nFor all positive integers $n$, $|\\overline{\\mathfrak{C}}_n| = |\\mathfrak{S}_n|$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2606.21532-02",
+   "label": "conj:S3Conj",
+   "attribution": null,
+   "statement": "**Definiciones.** Sean $Z_m=\\{0,\\dots,m-1\\}$ y $\\phi\\in S_m$ una permutación de $Z_m$. Definimos $c(\\phi)$ como la sucesión no decreciente de longitud $m$ que se obtiene ordenando los valores $i+\\phi(i)$, $i\\in Z_m$; codifica lo mismo que el xray de $\\phi$ (las sumas sobre las antidiagonales de la matriz de permutación). Sea $\\mathfrak{C}_m=\\{c(\\phi):\\phi\\in S_m\\}$, el conjunto de xrays distintos. La *forma* de una sucesión es la partición que forman las multiplicidades de sus valores distintos. $\\mathfrak{C}(2^n)$ es el conjunto de las $c\\in\\mathfrak{C}_{2n}$ en las que cada valor que aparece lo hace exactamente dos veces, es decir, $c=(c_0,c_0,c_1,c_1,\\dots,c_{n-1},c_{n-1})$ con $c_0<\\dots<c_{n-1}$.\n\nPara enteros $n,k\\ge1$, $\\mathfrak{S}_n^k$ es el conjunto de sucesiones de puntuación de $k$-torneos con $n$ vértices (cada par de vértices juega $k$ partidas). Por el criterio de tipo Landau, son exactamente las sucesiones enteras no decrecientes $0\\le s_0\\le\\dots\\le s_{n-1}$ que cumplen $\\sum_{i<t}s_i\\ge k\\binom t2$ para todo $t\\in\\{1,\\dots,n\\}$, con igualdad en $t=n$.\n\n**Conjetura (Davis–Schroeder; versión corregida de una conjetura de Bebeacua et al.).** Para todo entero $n\\ge1$,\n$$|\\mathfrak{C}(2^n)|=|\\mathfrak{S}_n^3|.$$\n\nFormulación equivalente: $|\\mathfrak{C}(2^n)|=|\\mathfrak{S}^4(1^n)|$, donde $\\mathfrak{S}^4(1^n)$ son las sucesiones de puntuación estrictamente crecientes de 4-torneos. La aplicación $c\\mapsto(c_i-1)_i$ inyecta $\\mathfrak{C}(2^n)$ en $\\mathfrak{S}^4(1^n)$, así que la conjetura dice que esta inyección es sobreyectiva, es decir, que toda sucesión estrictamente creciente $(d_i)$ que cumple las desigualdades de Landau con $k=4$ se realiza: existe $\\phi\\in S_{2n}$ cuyo multiconjunto $\\{i+\\phi(i)\\}$ es $\\{d_i+1\\text{ con multiplicidad }2\\}$.\n\n**Notas.** La lectura de $c(\\phi)$ como «sumas $i+\\phi(i)$ ordenadas, con índices desde 0» se ha reconstruido a partir del cálculo del propio artículo (la suma de las $2t$ primeras entradas es $\\ge 2\\binom{2t}2$). Además, el artículo señala una errata en el enunciado original de Bebeacua et al. ($S_{2n}$ en lugar de $S_n$).",
+   "source_tex": "\\label{conj:S3Conj}\nFor every positive integer $n$, $|\\mathfrak{C}(2^n)| = |\\mathfrak{S}_n^3|$.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2606.21532-03",
+   "label": "conj:D4Conj",
+   "attribution": null,
+   "statement": "**Xrays.** Sea $m\\ge1$ y $\\phi\\in S_m$, una permutación de $Z_m=\\{0,\\dots,m-1\\}$ (indexación desde 0). El xray de $\\phi$ es el vector $x(\\phi)=(x_0,\\dots,x_{2m-2})$, donde $x_d=\\#\\{i\\in Z_m : i+\\phi(i)=d\\}$. Es decir, $x_d$ es la suma de la $d$-ésima antidiagonal de la matriz de permutación. De forma equivalente, se codifica como el multiconjunto $c(\\phi)=\\{\\,i+\\phi(i): i\\in Z_m\\,\\}$, escrito como sucesión no decreciente. La notación $(a:r)$ indica que el valor $a$ se repite $r$ veces. Sea $\\mathfrak C_m$ el conjunto de los xrays **distintos** que se realizan mediante permutaciones de $S_m$: se cuentan xrays, no permutaciones. La *forma* de un xray es la partición de $m$ formada por las multiplicidades de sus valores distintos. Sea $\\mathfrak C(2^n)$ el conjunto de los xrays de permutaciones de $S_{2n}$ en los que cada antidiagonal tiene suma $0$ o $2$, es decir, $c(\\phi)=(c_0:2)(c_1:2)\\cdots(c_{n-1}:2)$ con $c_0<c_1<\\dots<c_{n-1}$.\n\n**Secuencias de puntuaciones de $k$-torneos.** Sea $\\mathfrak S^k_n$ el conjunto de las sucesiones enteras no decrecientes $s=(s_0,\\dots,s_{n-1})$ con $s_0\\ge0$ que cumplen las condiciones de tipo Landau $\\sum_{i=0}^{t-1}s_i\\ge k\\binom t2$ para $t=1,\\dots,n$, con igualdad en $t=n$. Sea $\\mathfrak S^k(1^n)$ el subconjunto de las sucesiones estrictamente crecientes.\n\n**Conjetura** (Bebeacua–Mansour–Postnikov–Severini 2005, en la forma equivalente de Davis–Schroeder). Para todo entero $n\\ge1$,\n$$|\\mathfrak C(2^n)| = |\\mathfrak S^4(1^n)|.$$\nPor un lema del artículo, $|\\mathfrak S^4(1^n)|=|\\mathfrak S^3_n|$, de modo que la conjetura equivale a $|\\mathfrak C(2^n)|=|\\mathfrak S^3_n|$, el número de secuencias de puntuaciones de 3-torneos con $n$ vértices.\n\nEl artículo muestra que $(c_0-1,\\dots,c_{n-1}-1)\\in\\mathfrak S^4(1^n)$, lo que da una inyección $\\mathfrak C(2^n)\\hookrightarrow\\mathfrak S^4(1^n)$. La conjetura equivale, por tanto, a que todo $s\\in\\mathfrak S^4(1^n)$ se realice como $c_i=s_i+1$ con multiplicidad 2 mediante alguna permutación de $S_{2n}$.\n\nNota sobre la lectura: la indexación (desde 0, antidiagonales $i+\\phi(i)$) se ha reconstruido a partir de la desigualdad $\\sum_{i<t}2c_i\\ge 2\\binom{2t}2$ que aparece en el texto. Si se usan diagonales en lugar de antidiagonales, el resultado es el mismo por simetría.",
+   "source_tex": "\\label{conj:D4Conj}\nFor every positive integer $n$, $|\\mathfrak{C}(2^n)| = |\\mathfrak{S}^4(1^n)|$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2606.21532-04",
+   "label": "conj:main",
+   "attribution": null,
+   "statement": "Setting (reconstructed; the excerpt does NOT define the key notions, so parts of this are best-guess readings). For a permutation $\\sigma$ of $[n]$, its (antidiagonal) xray is the vector $x(\\sigma)=(x_2,\\dots,x_{2n})$ with $x_k=\\#\\{i: i+\\sigma(i)=k\\}$ (the paper may use a different diagonal convention). For a partition $\\lambda$ (or a set of allowed values $\\lambda$, e.g. $\\mathcal P_n=\\{\\{1^a,2^b,3^\\epsilon\\}\\}$), $\\mathfrak S^2(\\lambda)$ denotes a set of xrays of permutations (or permutation-derived objects) with terms restricted according to $\\lambda$, and $\\mathfrak C(\\lambda)$ denotes a corresponding set of score sequences of $1$-/$2$-tournaments built by the paper's transitive-tournament-decomposition construction. A partition $\\lambda$ is called complete if $|\\mathfrak S^2(\\lambda)|=|\\mathfrak C(\\lambda)|$ (equivalently, the construction gives a bijection/surjection onto the score sequences). Let $\\Gamma_3=\\{\\{1^a,2^b,3\\}: a\\ge1,b\\ge1\\}$, and let $\\Gamma=\\Gamma_1\\cup\\Gamma_2\\cup\\Gamma_3$, where $\\Gamma_1,\\Gamma_2$ are families defined earlier in the paper (from the table, $\\Gamma_2$ contains $\\{1^a,4\\},\\{1^a,5\\},\\{2^a,4\\}$; $\\Gamma_1$ presumably the partitions with one or two part sizes among $\\{1,2\\}$ etc.). The paper proves (Theorem main): every complete partition lies in $\\Gamma$.\n\nConjecture: A partition $\\lambda$ is complete if and only if $\\lambda\\in\\Gamma$; i.e. (the open direction) every $\\lambda\\in\\Gamma$ is complete. In particular it would imply $|\\mathfrak S^2(\\mathcal P_n)|=|\\mathfrak C(\\mathcal P_n)|$ for all $n$, and hence the conjecture of Bebeacua et al. (2005) relating binary xrays of permutations to score sequences of tournaments, and the Brualdi–Fritscher (2014) conjecture relating xrays of permutations to score sequences of 2-tournaments.\n\nAMBIGUITY: the precise definitions of $\\mathfrak S^2(\\lambda)$, $\\mathfrak C(\\lambda)$, \"complete\", $\\Gamma_1$ and $\\Gamma_2$ are not in the excerpt and must be taken from the paper.",
+   "source_tex": "\\label{conj:main}\nA partition $\\lambda$ is complete if and only if $\\lambda\\in \\Gamma$.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2606.21532-05",
+   "label": "conj:badsequences",
+   "attribution": null,
+   "statement": "Setting (reconstructed; several definitions are NOT given in the excerpt and are inferred). For an $n\\times n$ permutation matrix $P$, its xray is the vector of $2n-1$ antidiagonal (or diagonal) sums of $P$. A $2$-tournament on $n$ vertices is an orientation of the multigraph in which every pair of distinct vertices is joined by exactly two edges. Its score sequence $s=(s_0,\\dots,s_{n-1})$ lists the out-degrees, so $\\sum s_i = n(n-1)$. Following Brualdi–Fritscher, a score sequence is called the *characteristic sequence of a permutation* if it matches the xray of some permutation in the sense fixed in the paper. That exact correspondence is not stated in the excerpt.\n\nFor a partition $\\lambda=(\\lambda_1,\\dots,\\lambda_k)$ of $n$, $\\mathfrak S^2(\\lambda)$ denotes, as inferred from the paper's example, the set of score sequences of $2$-tournaments on $n$ vertices that have exactly $k$ distinct values with multiplicities $\\lambda_1,\\dots,\\lambda_k$. In the notation $(m{:}v)$, $m$ is a value and $v$ its multiplicity. Example: for odd $a$, the sequence with $a$ entries equal to $(5a-1)/2$, $a+1$ entries equal to $(9a+1)/2$ and $2a+1$ entries equal to $(9a+3)/2$ lies in $\\mathfrak S^2(\\{a,a+1,2a+1\\})$, since its sum is $(4a+2)(4a+1)$.\n\nA partition $\\lambda$ is *complete* if, presumably, every sequence in $\\mathfrak S^2(\\lambda)$ is the characteristic sequence of a permutation (xray). A score sequence is *deficient* by a counting criterion defined in the paper, not reproduced here, that certifies it is not a characteristic sequence. For partitions, $\\lambda'\\subseteq\\lambda$ means sub-multiset (sub-partition). $\\Gamma$ is a specific family of partitions defined in the paper (for example, it contains $1^n$).\n\nConjecture: a partition $\\lambda$ is complete if and only if, for every $\\lambda'\\subseteq\\lambda$, $\\mathfrak S^2(\\lambda')$ contains no deficient sequence. According to the paper this is equivalent to its main conjecture, which is presumably \"$\\lambda$ is complete $\\iff \\lambda\\in\\Gamma$\". AMBIGUITY: the definitions of complete, deficient, $\\Gamma$ and the exact xray–score sequence correspondence are not in the provided text.",
+   "source_tex": "\\label{conj:badsequences}\nA partition $\\lambda$ is complete if and only if $\\mathfrak{S}^2(\\lambda')$ has no deficient sequences for all $\\lambda'\\subseteq \\lambda$.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Permutations & Patterns"
+}

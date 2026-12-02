@@ -1,0 +1,29 @@
+{
+ "arxiv": "2610.07442",
+ "version": "v1",
+ "title": "Pattern avoidance in alternating sign rectangles I: Extended avoidance",
+ "authors": [
+  "Hans Höngesberg",
+  "Matjaž Konvalinka",
+  "Svante Linusson"
+ ],
+ "date": "2026-10-05",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "We introduce extendable pattern avoidance for alternating sign rectangles (ASRs), the natural rectangular generalization of alternating sign matrices (ASMs). An ASR extendably avoids a pattern $π$ if it is the upper left corner of an ASM avoiding $π$. For each of the four length-three patterns in the equivalence class $\\{312, 132, 213, 231\\}$ we establish a complete system of recurrence relations enumerating extendably $π$-avoiding ASRs of size $r \\times k$ with a prescribed number $d$ of nonempty rows. For $π= 312$ we further conjecture a closed-form expression and prove it on several diagonal slices via bijections involving Schröder ballot numbers, refined Schröder numbers and Delannoy paths that do not cross the main diagonal vertically. For ASRs of size $(r-1) \\times (r+1)$ extendably avoiding $213$ we give a bijection to little Schröder paths of length $r$. The remaining patterns of length three, $123$ and $321$, are more elusive, mirroring the situation of ASMs.",
+ "problems": [
+  {
+   "id": "2610.07442-01",
+   "label": "conj:312-formula",
+   "attribution": null,
+   "statement": "**Definitions (reconstructed; see the ambiguity notes below).**\n\n- An *alternating sign matrix* (ASM) of size $n$ is an $n\\times n$ matrix with entries in $\\{0,1,-1\\}$. In every row and every column the nonzero entries alternate in sign, the first and last nonzero entries are $1$, and every row and column sums to $1$.\n- An *alternating sign rectangle* (ASR) of size $r\\times k$ is an $r\\times k$ matrix with entries in $\\{0,1,-1\\}$ whose partial row sums (taken from the left) and partial column sums (taken from the top) all lie in $\\{0,1\\}$. Equivalently, it is the upper-left $r\\times k$ corner of some ASM.\n- A row of an ASR is *nonempty* if its row sum is $1$. (The total sum of the matrix is then $d$, and $d$ also equals the number of columns with sum $1$, so $d\\le r$ and $d\\le k$.)\n- An ASM $A$ *contains* a permutation pattern $\\pi\\in S_3$ if there are row indices $i_1<i_2<i_3$ and column indices $j_1,j_2,j_3$ with $A_{i_t, j_t}=1$ for each $t$, where the relative order of $j_1,j_2,j_3$ is $\\pi$. In other words, the $1$-entries (ignoring the $-1$-entries) contain the permutation matrix of $\\pi$. Otherwise $A$ *avoids* $\\pi$.\n- An $r\\times k$ ASR $R$ *extendably avoids* $\\pi$ if there is an ASM of some size $n\\ge \\max(r,k)$ that avoids $\\pi$ and whose upper-left $r\\times k$ corner is $R$.\n- $S^{312}_{r,k,d}$ is the number of $r\\times k$ ASRs that extendably avoid $312$ and have exactly $d$ nonempty rows.\n\n**Conjecture.** For all integers $0\\le d\\le r$ and $d\\le k$,\n$$S^{312}_{r,k,d}=\\sum_{i=1}^{d}2^{i-1}\\binom{k}{i}\\Big(\\binom{r-2}{d-i}-2\\binom{r-2}{d-i-2}\\Big)+\\binom{r}{d}+\\sum_{i\\ge 0}C_{2i}\\binom{r-1+2i}{d-1-2i}+2\\sum_{i=1}^{d}(-1)^i\\binom{r}{d-i},$$\nwhere $C_n=\\frac{1}{n+1}\\binom{2n}{n}$ is the $n$-th Catalan number and $\\binom{a}{b}=0$ when $b<0$.\n\nThe paper checks the following boundary values: $F(0,k,0)=F(r,0,0)=1$, $F(1,k,1)=k$, $F(r,1,1)=r$, and $F(n,n,n)=\\mathrm{Sch}_{n-1}$ (the little Schröder number).\n\n**Ambiguity notes.**\n1. The exact definitions of ASR and of \"nonempty row\" are not quoted in the excerpt. They are reconstructed above from the abstract and from the proofs.\n2. When $r<2$, the convention for $\\binom{r-2}{\\cdot}$ with a negative upper index is not stated. One must choose between $0$ and the polynomial extension, and the choice has to be checked against the stated small values.\n3. Containment is assumed to be the standard notion that uses only the $1$-entries (Johansson–Linusson).",
+   "source_tex": "\\label{conj:312-formula}\nFor integers $d \\leq r,k$, we have\n\\begin{multline}\\label{eq:conj312}\n    \\s{312}{r}{k}{d} = \\sum_{i=1}^{d} 2^{i-1} \\binom{k}{i} \\left( \\binom{r-2}{d-i} - 2\\binom{r-2}{d-i-2} \\right) + \\binom{r}{d}\\\\\n    + \\sum_{i \\geq 0 }^{} C_{2i} \\binom{r-1+2i}{d-1-2i} + 2 \\sum_{i=1}^{d} (-1)^i \\binom{r}{d-i},\n\\end{multline}\nwhere $C_n = \\frac{1}{n+1} \\binom{2n}{n}$ denotes the $n$th Catalan number.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Permutations & Patterns"
+}

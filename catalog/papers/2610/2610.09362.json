@@ -1,0 +1,28 @@
+{
+ "arxiv": "2610.09362",
+ "version": "v1",
+ "title": "The Higher-order Stirling Triangles",
+ "authors": [
+  "William Y. C. Chen",
+  "Elena L. Wang"
+ ],
+ "date": "2026-10-07",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "The $r$th-order Stirling cycle and subset triangles and their associated quasi-Eulerian triangles were introduced by Deb and Sokal in their study of total positivity of combinatorial triangles. They found combinatorial interpretations for the cycle case in terms of Stirling permutations, leaving the subset case open. For $r\\ge 2$, we resolve this problem by introducing the notion of Stirling subset permutations along with a consecutive-descent statistic. We also prove the conjectures of Deb and Sokal on the row log-concavity of the higher-order Stirling cycle and subset triangles. Our log-concavity proofs rely on Sagan's criterion, Dey's extension, and strengthened log-concavity inequalities discovered with the assistance of ChatGPT 5.6.",
+ "problems": [
+  {
+   "id": "2610.09362-01",
+   "label": "conj:single-negative-interval",
+   "attribution": null,
+   "statement": "**Definitions (Deb–Sokal higher-order Stirling triangles; reconstructed, see caveat).** Fix an integer $r\\ge1$. For $n\\ge1$ and $1\\le k\\le n$ let\n- $S^{(r)}_{n,k}=\\left\\{ {n+(r-1)k \\atop k} \\right\\}_{\\ge r}$ be the number of set partitions of an $(n+(r-1)k)$-element set into exactly $k$ blocks, each of size $\\ge r$ (the $r$th-order Stirling subset numbers);\n- $C^{(r)}_{n,k}=\\left[ {n+(r-1)k \\atop k} \\right]_{\\ge r}$ be the number of permutations of an $(n+(r-1)k)$-element set with exactly $k$ cycles, each of length $\\ge r$ (the $r$th-order Stirling cycle numbers).\n\nFor $r=1$ these are the ordinary Stirling numbers. All entries with $1\\le k\\le n$ are positive. (Consistency check: for $r=3$ this definition gives $S_{n,n-1}/S_{n,n}=(n-1)/(2(3n-1))$, $S_{n,1}=1$, matching the paper's formulas.)\n\n**Conjecture.** Let $T=C^{(r)}$ with $r\\ge6$, or $T=S^{(r)}$ with $r\\ge7$. For every $n\\ge3$ there are integers $2\\le \\ell_n\\le u_n\\le n-1$ such that\n$(T_{n,k})_{k=1}^{\\ell_n}$ is strictly log-concave, $(T_{n,k})_{k=\\ell_n-1}^{u_n+1}$ is strictly log-convex, and $(T_{n,k})_{k=u_n}^{n}$ is strictly log-concave.\n\nEquivalently: with $D_{n,k}=T_{n,k}^2-T_{n,k-1}T_{n,k+1}$ for $2\\le k\\le n-1$, we have $D_{n,k}\\neq0$ for all such $k$, and the set $\\{k: D_{n,k}<0\\}$ is a nonempty interval $[\\ell_n,u_n]$ of consecutive integers. (For $n=3$ this just says $T_{3,2}^2<T_{3,1}T_{3,3}$.)\n\nCaveat: the excerpt does not define $C^{(r)},S^{(r)}$; the definition above is reconstructed from Deb–Sokal's work and checked against the paper's explicit $r=3$ coefficients. It should be confirmed against the source.",
+   "source_tex": "\\label{conj:single-negative-interval}\nLet $T=C^{(r)}$ with $r\\ge6$, or $T=S^{(r)}$ with $r\\ge7$.\nFor every $n\\ge3$, there exist integers\n$2\\le\\ell_n\\le u_n\\le n-1$ such that the three sequences\n\\[\n (T_{n,\\,k})_{k=1}^{\\ell_n},\n \\qquad\n (T_{n,\\,k})_{k=\\ell_n-1}^{u_n+1},\n \\qquad\n (T_{n,\\,k})_{k=u_n}^{n}\n\\]\nare strictly log-concave, strictly log-convex,\nand strictly log-concave, respectively.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Enumerative Combinatorics"
+}

@@ -1,0 +1,27 @@
+{
+ "arxiv": "2609.17551",
+ "version": "v2",
+ "title": "A $\\sqrt{2}$-Approximation to the Bilu-Linial Conjecture",
+ "authors": [
+  "Zejun Huang"
+ ],
+ "date": "2026-07-16",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "Bilu and Linial conjectured that if $d\\ge 2$, then every $d$-regular graph $G$ has an edge signing $σ:E(G)\\to\\{-1,1\\}$ such that its signed adjacency matrix $A_σ$ satisfies the Ramanujan bound \\begin{equation*} ρ(A_σ)\\le 2\\sqrt{d-1} \\end{equation*} and they proved that \\begin{equation*} ρ(A_σ)=O\\!\\left(\\sqrt{d\\log^3 d}\\right). \\end{equation*} Using a method of interlacing polynomials, Marcus, Spielman, and Srivastava confirmed one side of this conjecture that there is a signing $σ$ for which \\[ λ_{\\max}(A_σ)\\le 2\\sqrt{d-1}. \\] By constructing an auxiliary bipartite graph from a balanced orientation of $G$ and applying a bipartite signing argument, we prove that every finite simple graph $G$ of maximum degree $d\\ge 3$ admits an edge signing $σ$ such that \\[ ρ(A_σ) \\le 4\\sqrt{\\left\\lceil \\frac d2\\right\\rceil-1} \\le 2\\sqrt{2(d-1)}. \\] This gives a new proof of Ravichandran and Srivastava's bound $2\\sqrt{2(d-1)}$.",
+ "problems": [
+  {
+   "id": "2609.17551-01",
+   "label": "conj:BL",
+   "attribution": "Bilu-Linial",
+   "statement": "Let $d\\ge 2$ be an integer and let $G=(V,E)$ be a finite simple (no loops, no multiple edges) $d$-regular graph, not necessarily connected. A signing is a map $\\sigma:E\\to\\{-1,1\\}$; the signed adjacency matrix $A_\\sigma\\in\\mathbb{R}^{V\\times V}$ is the symmetric matrix with $(A_\\sigma)_{uv}=\\sigma(uv)$ if $uv\\in E$ and $0$ otherwise. Let $\\rho(A_\\sigma)=\\max\\{|\\lambda|:\\lambda \\text{ an eigenvalue of } A_\\sigma\\}$. Conjecture (Bilu–Linial, 2006): for every such $G$ there exists a signing $\\sigma$ with $\\rho(A_\\sigma)\\le 2\\sqrt{d-1}$. Equivalently, every $d$-regular graph has a 2-lift all of whose new eigenvalues lie in $[-2\\sqrt{d-1},2\\sqrt{d-1}]$. (Known: the one-sided bound $\\lambda_{\\max}(A_\\sigma)\\le 2\\sqrt{d-1}$ holds by Marcus–Spielman–Srivastava, which settles the bipartite case; the two-sided bound $2\\sqrt{2(d-1)}$ is known. The source states it for $d$-regular graphs; whether multigraphs are allowed is not specified—the standard formulation is for simple graphs.)",
+   "source_tex": "\\label{conj:BL}\nSuppose $d\\ge2$ is an integer. Then every $d$-regular graph $G$ has a signing\n$\\sigma:E(G)\\to\\{-1,1\\}$ such that\n\\begin{equation}\\label{eq:BL}\n  \\rho(A_\\sigma)\\le 2\\sqrt{d-1}\n\\end{equation}\nwhere $\\rho(A_\\sigma)$ denotes the spectral radius of $A_\\sigma$.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Spectral Graph Theory"
+}

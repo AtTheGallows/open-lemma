@@ -1,0 +1,27 @@
+{
+ "arxiv": "2611.38356",
+ "version": "v1",
+ "title": "On the parity of kth roots of permutations",
+ "authors": [
+  "Luis Manuel Rivera"
+ ],
+ "date": "2026-11-27",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "In every symmetric group $S_n$ with $n\\ge2$, even and odd permutations are equinumerous, but the $k$th roots of a given permutation rarely are. Let $k$ be even and let $σ$ be a permutation with $k$th roots and $c_1$ fixed points. We show that $σ$ has as many even as odd $k$th roots if and only if $T_k(c_1)=0$, where $T_k(c)$ is the signed number of solutions of $x^k=1$ in $S_c$; in particular, the cycles of length at least $2$ play no role. Congruences for $T_k$ modulo odd primes, together with Størmer's theorem on consecutive smooth numbers, show that $T_k$ has only finitely many zeros; we conjecture that $T_k(c)=0$ implies $c(c-1)\\mid k$, and prove this for $c\\le40$. We also characterize the permutations whose $k$th roots all have the same parity, and hence the $k$th powers in the alternating group, and derive exact periodicity properties of the proportion of $m$th powers in $A_n$ when $m$ is a prime power.",
+ "problems": [
+  {
+   "id": "2611.38356-01",
+   "label": "conj:T",
+   "attribution": null,
+   "statement": "For integers $k\\ge1$ and $c\\ge0$ define\n$$T_k(c)=\\sum_{\\substack{x\\in S_c\\\\ x^k=1}}\\operatorname{sgn}(x),$$\nthe signed number of solutions of $x^k=1$ in the symmetric group $S_c$ (with $S_0$ the trivial group, so $T_k(0)=1$). Equivalently, since a permutation satisfies $x^k=1$ iff all its cycle lengths divide $k$, and a $d$-cycle has sign $(-1)^{d-1}$,\n$$\\sum_{c\\ge0}T_k(c)\\frac{z^c}{c!}=\\exp\\Big(\\sum_{d\\mid k}(-1)^{d-1}\\frac{z^d}{d}\\Big).$$\nConjecture: if $k$ is even, $c\\ge2$ and $T_k(c)=0$, then $c(c-1)\\mid k$.\n(Known from the paper: $T_k(c)=0$ implies $\\operatorname{rad}(c(c-1))\\mid k$; for fixed $c$, $T_k(c)$ depends only on $\\gcd(k,\\operatorname{lcm}(1,\\dots,c))$; the conjecture is verified for $2\\le c\\le40$. The converse fails, e.g. $T_{56}(8)=2688$.)",
+   "source_tex": "\\label{conj:T}\nIf $k$ is even, $c\\ge2$ and $T_k(c)=0$, then $c(c-1)\\mid k$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Enumerative Combinatorics"
+}

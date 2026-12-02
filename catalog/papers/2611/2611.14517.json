@@ -1,0 +1,27 @@
+{
+ "arxiv": "2611.14517",
+ "version": "v1",
+ "title": "The closure of the nonreal roots of bounded-height polynomials is connected exactly at pronic heights",
+ "authors": [
+  "Bernat Espigule"
+ ],
+ "date": "2026-11-10",
+ "category": "math.CV",
+ "area": "Analysis & Dynamics",
+ "abstract": "Let C_h be the closure of the nonreal roots of integer polynomials with coefficients of modulus at most h. With the nonzero real roots included, the closure is connected at every height; without them, connectedness becomes arithmetic. We prove that C_h is connected exactly when h=q(q-1) is a pronic number 2, 6, 12, 20, ..., and has at least five components otherwise. At height two this confirms a twenty-year-old numerical observation of Shmerkin and Solomyak on double zeros of power series: apart from 1/2 they form the interval $[1/ρ,1)=C_2\\cap(0,1)$, with $ρ$ the tribonacci constant. Disconnection is almost always infinite. For (p-1)^2<h<=p^2-3, $h\\neq p(p-1)$, infinitely many components with nonempty interior accumulate at $\\pm p$ and $\\pm 1/p$, and when h<p(p-1) these four points are themselves components. Next to each square q^2>=16, at least two of the three heights q^2-2, q^2-1, q^2 have infinitely many components accumulating at a common point of (1/(q+1),1/q). Explicit series give infinitely many components at every nonpronic height below 167 other than 1, 3, 4, 9, 25, 63 and 81, and in general at most sqrt(X)+1 nonpronic heights h<=X can have finitely many components, although C_h is a Peano compactum at every height. The proofs compare values and derivatives of all admissible power series near a real double zero; the comparison sets are open and closed in the whole core, so components separated near the axis cannot reconnect elsewhere. On the real axis, the double zeros at heights 1, 3, 4, 7 form sets with infinitely many components; at height one this proves a conjecture of Shmerkin and Solomyak and one of Solomyak on the connectedness locus for pairs of affine maps.",
+ "problems": [
+  {
+   "id": "2611.14517-01",
+   "label": "conj:universal-infinitude",
+   "attribution": null,
+   "statement": "For an integer $h\\ge1$ let\n$$\\mathcal C_h=\\overline{\\{z\\in\\mathbb C\\setminus\\mathbb R:\\ P(z)=0 \\text{ for some nonzero } P\\in\\mathbb Z[z] \\text{ with all coefficients } |a_j|\\le h\\}}$$\n(closure in $\\mathbb C$ of the nonreal roots of integer polynomials of height at most $h$). The paper proves that $\\mathcal C_h$ is connected iff $h=q(q-1)$ for some integer $q\\ge2$ (pronic heights $2,6,12,20,\\dots$), and that otherwise it has at least five connected components.\n\n**Conjecture.** For every integer $h\\ge1$ that is not pronic, i.e. $h\\ne q(q-1)$ for all integers $q\\ge2$, the set $\\mathcal C_h$ has infinitely many connected components.\n\nAmbiguity note: the source says \"not a product of consecutive positive integers\". Read literally this would also exclude e.g. $24=2\\cdot3\\cdot4$, $120$, and arguably $1$ (a one-factor product). From the context (the main theorem and the list of still-open heights, which includes $h=1$), the intended meaning is \"not of the form $q(q-1)$ with $q\\ge2$\". The paper has already proved the conjecture for all nonpronic $h$ except possibly $h\\in\\{1,3,4,9,25,63,81\\}$ and, for each $q\\ge13$, at most one height in $\\{q^2-2,q^2-1,q^2\\}$ (with $E_{14}\\subseteq\\{196\\}$, $E_{15}=\\varnothing$, $E_{16}\\subseteq\\{256\\}$). Through a Diophantine reduction, a square-adjacent height $h=q^2-2+k$ ($q\\ge4$, $k\\in\\{0,1,2\\}$) with finitely many components forces a polynomial $E(z)=\\sum_{j=2}^N e_jz^j$ with $N\\ge4$ and $|e_j|\\le q-1$ such that $(1-qz)(1-(q+1)z)+(k-1)z^2+(1-z)E(z)$ has a double zero in $(1/(q+1),1/q)$, with extra divisibility constraints.",
+   "source_tex": "\\label{conj:universal-infinitude}\nFor every $h\\ge1$ that is not a product of consecutive positive\nintegers, $\\mathcal C_h$ has infinitely many connected components.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Complex Variables"
+}

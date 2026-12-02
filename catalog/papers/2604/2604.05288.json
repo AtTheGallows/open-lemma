@@ -1,0 +1,52 @@
+{
+ "arxiv": "2604.05288",
+ "version": "v2",
+ "title": "Induced rational exponents near two",
+ "authors": [
+  "Tao Jiang",
+  "Sean Longbrake"
+ ],
+ "date": "2026-04-07",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "Given a bipartite graph $H$ and a natural number $s$, let $\\mathrm{ex}^*(n,H,s)$ denote the maximum number of edges in an $n$-vertex graph that contains neither $K_{s,s}$ nor an induced copy of $H$. Hunter, Milojević, Sudakov, and Tomon conjectured that $\\mathrm{ex}^*(n,H,s)=O_{H,s}(\\mathrm{ex}(n,H))$ whenever $H$ is connected. Motivated by this conjecture and the rational exponents conjecture, Dong, Gao, Li, and Liu conjectured that for every rational $r\\in (1,2)$ there is a bipartite graph $H$ and an $s_0$ such that $\\mathrm{ex}^*(n,H,s)=Θ(n^r)$ for all $s\\geq s_0$. We prove that the latter conjecture holds for all rationals $r=2-a/b$, where $a,b\\in\\mathbb{N}$ satisfy $b\\geq \\max\\{a,(a-1)^2\\}$. Our result extends a well-known result of Conlon and Janzer to the induced setting and adds more evidence to support the former conjecture.",
+ "problems": [
+  {
+   "id": "2604.05288-01",
+   "label": "conj:ES",
+   "attribution": "Rational exponents conjecture",
+   "statement": "All graphs are finite and simple. For a graph $H$, the extremal (Turán) number $\\mathrm{ex}(n,H)$ is the maximum number of edges in an $n$-vertex graph that contains no (not necessarily induced) subgraph isomorphic to $H$.\n\n**Conjecture (Erdős–Simonovits, rational exponents conjecture).** For every rational number $r\\in[1,2]$ there exists a single finite graph $H$ with $\\mathrm{ex}(n,H)=\\Theta(n^r)$ as $n\\to\\infty$. That is, there are constants $c,C>0$, depending only on $H$, such that $c\\,n^r\\le \\mathrm{ex}(n,H)\\le C\\,n^r$ for all sufficiently large $n$.\n\nRemarks. The endpoints are trivial: a tree with at least one edge gives $r=1$, and any non-bipartite graph gives $r=2$ by Erdős–Stone–Simonovits. For $r\\in(1,2)$, $H$ must be bipartite. The open case is therefore rational $r\\in(1,2)$ with a single bipartite $H$. Bukh–Conlon proved the version where $H$ may be a finite family. Conlon–Janzer proved the case $r=2-a/b$ with $b\\ge\\max\\{a,(a-1)^2\\}$, and many other special families of $r$ are also known. In the source paper this conjecture is quoted only as background. The paper's own result is an induced analogue, $\\mathrm{ex}^*(n,H,s)$, proved for the same range of $r$.",
+   "source_tex": "\\label{conj:ES}\nFor every rational number $r\\in [1,2]$, there exists a graph $H$ with $\\ex(n,H)=\\Theta(n^r)$.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2604.05288-02",
+   "label": "conj:HMST",
+   "attribution": null,
+   "statement": "All graphs are finite and simple. For a graph $H$, $\\mathrm{ex}(n,H)$ is the maximum number of edges in an $n$-vertex graph containing no (not necessarily induced) subgraph isomorphic to $H$. For a positive integer $s$, $K_{s,s}$ is the complete bipartite graph with $s$ vertices in each part. The induced Turán number $\\mathrm{ex}^*(n,H,s)$ is the maximum number of edges in an $n$-vertex graph $G$ that contains no subgraph isomorphic to $K_{s,s}$ (not necessarily induced) and no induced subgraph isomorphic to $H$.\n\nConjecture (Hunter, Milojević, Sudakov, Tomon). For every connected bipartite graph $H$ and every positive integer $s$, there is a constant $C_H(s)$ depending only on $H$ and $s$ such that for all $n$,\n$$\\mathrm{ex}^*(n,H,s)\\le C_H(s)\\cdot \\mathrm{ex}(n,H).$$\nEquivalently, $\\mathrm{ex}^*(n,H,s)=O_{H,s}(\\mathrm{ex}(n,H))$. (For $s$ large enough, $\\mathrm{ex}^*(n,H,s)\\ge \\mathrm{ex}(n,H)$ trivially, so the conjecture says that $\\mathrm{ex}^*$ and $\\mathrm{ex}$ have the same order of magnitude.) This is an asymptotic statement in $n$; the source does not specify edge cases such as $H$ with a single vertex, which are trivial anyway.",
+   "source_tex": "\\label{conj:HMST}\nFor any connected bipartite graph $H$, in fact we must have $\\ex^*(n,H,s)\\leq C_H(s)\\cdot \\ex(n,H)$ for\nsome $C_H(s)$ depending only on $H$ and $s$.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2604.05288-03",
+   "label": "conj:DGLL",
+   "attribution": "Induced Rational Exponents Conjecture, Conjecture 1.1",
+   "statement": "All graphs are finite and simple. For a graph $G$ and a graph $H$, an induced copy of $H$ in $G$ is a vertex subset $S\\subseteq V(G)$ with $G[S]\\cong H$. For positive integers $n,s$ and a graph $H$, let $\\mathrm{ex}^*(n,H,s)$ be the maximum number of edges of an $n$-vertex graph $G$ that contains no (not necessarily induced) subgraph isomorphic to $K_{s,s}$ and no induced copy of $H$. Let $\\mathrm{ex}(n,H)$ be the usual Turán number.\n\n**Conjecture (Dong, Gao, Li, Liu; Induced Rational Exponents Conjecture).** For every rational number $r\\in(1,2)$ there exist a bipartite graph $H$ and a constant $s_0=s_0(H)$ such that for every fixed integer $s\\ge s_0$,\n$$\\mathrm{ex}^*(n,H,s)=\\Theta_s(n^r)\\quad (n\\to\\infty),$$\ni.e. there are constants $0<c_s\\le C_s$ (depending on $H$ and $s$) with $c_s n^r\\le \\mathrm{ex}^*(n,H,s)\\le C_s n^r$ for all sufficiently large $n$.\n\nRemarks: the condition $s\\ge s_0$ is not explicit in the original DGLL statement but, according to Jiang–Longbrake, it is implicit. $H$ is not required to be connected in the statement. Jiang–Longbrake prove the conjecture for all $r=2-a/b$ with $a,b\\in\\mathbb N$ and $b\\ge\\max\\{a,(a-1)^2\\}$ (the paper's statement of its main theorem has the typo \"$b\\ge\\{a,(a-1)^2\\}$\", which should be read as a max). DGLL proved the analogous statement for finite families $\\mathcal H$ (with $|\\mathcal H|\\le 2^a$) instead of a single graph $H$. The conjecture remains open for the other rationals.",
+   "source_tex": "\\label{conj:DGLL}\nFor every rational number $r\\in (1,2)$, there exist a bipartite graph $H$ and\na constant $s_0$ such that $\\ex^*(n,H,s)=\\Theta_s(n^r)$ for any $s\\geq s_0$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Extremal Graph Theory"
+}

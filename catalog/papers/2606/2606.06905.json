@@ -1,0 +1,28 @@
+{
+ "arxiv": "2606.06905",
+ "version": "v1",
+ "title": "An Explicit $O(r\\log r)$ Threshold for Attaining the Semple--Steel Bound with $r$-State Characters",
+ "authors": [
+  "Peng Li",
+  "Yangjing Long"
+ ],
+ "date": "2026-06-05",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "Let $d_r(n)$ be the maximum, over all binary phylogenetic trees with $n$ leaves, of the minimum number of $r$-state characters required to define the tree. Semple and Steel proved that $d_r(n)\\geq\\lceil(n-3)/(r-1)\\rceil$, and Bordewich and Semple proved that equality holds for each fixed $r$ and all sufficiently large $n$. We study the corresponding threshold $n_r$, the least $N$ for which equality holds for every $n\\geq N$. The Bordewich--Semple construction yields an explicit polynomial upper bound of order $O(r^5)$ for this threshold. We prove the near-linear estimate \\[ 3r+1\\leq n_r\\leq \\ceil{64(r-1)\\log_2(r+1)}+3\\qquad(r\\geq4). \\] The proof constructs, for every binary phylogenetic tree with $m=n-3$ internal edges, a linked quartet certificate whose conflict graph has maximum degree at most $16\\lceil\\log_2(m+2)\\rceil+4$. Equitable coloring then packs the certificate into exactly $\\lceil m/(r-1)\\rceil$ $r$-state characters once $m\\geq\\lceil64(r-1)\\log_2(r+1)\\rceil$. We also include the lower bound $n_r\\geq3r+1$, obtained from the snowflake obstruction, and state the natural conjecture that this lower bound is the exact threshold for all $r\\geq4$. The conjectural endpoint is consistent with the known small-state thresholds: $n_4=13$ and $n_5=16$, while the cases $r=2,3$ are also explicitly classified.",
+ "problems": [
+  {
+   "id": "2606.06905-01",
+   "label": "conj:linear",
+   "attribution": null,
+   "statement": "Definiciones: un árbol filogenético binario sobre un conjunto de hojas $X$ con $|X|=n$ es un árbol sin raíz cuyos vértices internos tienen todos grado 3 y cuyas hojas están etiquetadas biyectivamente por $X$; tiene $n-3$ aristas internas. Un carácter de $r$ estados es una función $\\chi: X\\to\\{1,\\dots,r\\}$ (usa a lo sumo $r$ estados). Un árbol filogenético $T'$ sobre $X$ es compatible con $\\chi$ (lo despliega convexamente) si $\\chi$ se puede extender a todos los vértices de $T'$ de modo que cada clase de estados induzca un subárbol conexo. Un conjunto de caracteres $\\mathcal C$ define a $T$ si $T$ es compatible con todo $\\chi\\in\\mathcal C$ y $T$ es el único árbol filogenético sobre $X$ (salvo isomorfismo que respete las etiquetas, considerando también árboles no binarios) con esta propiedad. Sea $d_r(n)$ el máximo, sobre todos los árboles filogenéticos binarios $T$ con $n$ hojas, del mínimo tamaño de un conjunto de caracteres de $r$ estados que define a $T$. Semple y Steel probaron $d_r(n)\\ge\\lceil (n-3)/(r-1)\\rceil$; Bordewich y Semple probaron igualdad para $r$ fijo y $n$ suficientemente grande. Sea $n_r$ el menor $N$ tal que $d_r(n)=\\lceil (n-3)/(r-1)\\rceil$ para todo $n\\ge N$.\n\nConjetura: para todo $r\\ge4$, $n_r=3r+1$. Equivalentemente (dado que $n_r\\ge 3r+1$ ya está probado vía la obstrucción snowflake), para todo $r\\ge4$, todo $n\\ge 3r+1$ y todo árbol filogenético binario $T$ con $n$ hojas, existen $\\lceil (n-3)/(r-1)\\rceil$ caracteres de $r$ estados que definen $T$. Además (parte \"efectiva\", algo vaga), se pide una construcción explícita de dichos caracteres.\n\nConocido: $n_4=13$, $n_5=16$; el artículo prueba $3r+1\\le n_r\\le\\lceil 64(r-1)\\log_2(r+1)\\rceil+3$.",
+   "source_tex": "\\label{conj:linear}\nFor every $r\\geq4$,\n\\[\n n_r=3r+1.\n\\]\nMoreover, whenever $n\\geq3r+1$, there is an explicit construction of\n\\[\n \\ceil{\\frac{n-3}{r-1}}\n\\]\n$r$-state characters defining any prescribed binary phylogenetic tree with $n$ leaves.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Structural Graph Theory"
+}

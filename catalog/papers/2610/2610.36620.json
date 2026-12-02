@@ -1,0 +1,63 @@
+{
+ "arxiv": "2610.36620",
+ "version": "v2",
+ "title": "Diameter Bounds and Finiteness of Graphs from Local Intersection Data",
+ "authors": [
+  "Kaizhe Chen"
+ ],
+ "date": "2026-10-27",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "We extend the Bakry--Émery curvature framework on graphs, broadening its applications and strengthening the resulting diameter bounds. We study diameter bounds and finiteness for amply regular graphs, distance-regular graphs, $(s,c,a,k)$-graphs, and locally strongly regular graphs. In particular, for an amply regular graph with parameters $(v,k,λ,μ)$, we prove that \\[{\\rm{diam}}(G)\\le4+8\\log\\frac{k}{\\max\\{λ,μ\\}}\\] when $μ>2$ and $k\\ge3λ^2/μ$, improving the previous linear bound $4k/(λ+4)$ to a logarithmic bound. We also address several related conjectures. In their monograph \\emph{Distance-Regular Graphs}, Brouwer, Cohen, and Neumaier conjectured that every amply regular graph with $μ>1$, except the icosahedron, satisfies ${\\rm{diam}}(G)\\le2k/(λ+2)$. We confirm this bound when $μ>λ+1$ and give counterexamples to the conjecture with $μ=λ$. For amply regular graphs with $μ\\geλ$ and $μ>1$, we obtain ${\\rm{diam}}(G)\\le 2k/μ+1$. This proves the Qiao--Park--Koolen conjecture. In 1983, Terwilliger conjectured that every $(s,c,a,k)$-graph with $c>1$ is finite. We prove this conjecture when ``$s>2$, $c>2$, $(s,c)\\ne(4,3)$'' and when ``$s=2$, $c>7$''. Moreover, we prove Weetman's finiteness conjecture for locally strongly regular graphs when the local parameter $μ>1$, and disprove his stronger conjecture that every strongly regular graph is an $\\mathscr{S}$-graph. We also prove that every graph whose local graphs all have rank 3 is finite, which in particular proves a conjecture of Soicher in 1992.",
+ "problems": [
+  {
+   "id": "2610.36620-03",
+   "label": "conj:terwilliger",
+   "attribution": "Terwilliger",
+   "statement": "Let $s,c,k\\ge 2$ and $a\\ge 0$ be integers. All graphs are simple, undirected and (implicitly, as in Terwilliger's setting) connected, possibly infinite, with maximum degree $k$ (hence locally finite). For vertices $x,y$ with $\\operatorname{dist}(x,y)=i$, write $c_i(x,y)=|\\{z\\sim y:\\operatorname{dist}(x,z)=i-1\\}|$ and $a_i(x,y)=|\\{z\\sim y:\\operatorname{dist}(x,z)=i\\}|$. A graph $G$ is an $(s,c,a,k)$-graph if (i) $G$ has maximum degree $k$; (ii) $G$ has girth $2s-1$ or $2s$; (iii) $c_s(x,y)=c$ for all $x,y$ with $\\operatorname{dist}(x,y)=s$; (iv) $a_{s-1}(x,y)=a$ for all $x,y$ with $\\operatorname{dist}(x,y)=s-1$. (For $s=2$, the non-complete $(2,c,a,k)$-graphs are exactly the amply regular graphs with parameters $(v,k,\\lambda,\\mu)=(v,k,a,c)$.)\n\nConjecture (Terwilliger, 1983): every $(s,c,a,k)$-graph with $c>1$ is finite (equivalently, has finite vertex set / bounded diameter).\n\nKnown status: true when $a\\le c$ (Terwilliger); the source paper proves it for $s>2$, $c>2$, $(s,c)\\ne(4,3)$, and for $s=2$, $c>7$; for $(s,c)=(4,3)$ only when $k\\ge 5000$ and $a^3\\ge 6k^2$; for $c=2$ only when $a=3$ and $k$ large. Open cases: $c=2$ (any $s$, $a>c$), $s=2$ with $3\\le c\\le 7$ and $a>c$, and $(s,c)=(4,3)$ outside the proved range. Note: connectivity is not stated explicitly in the excerpt but is clearly needed (a disjoint union of infinitely many copies would trivially be infinite); this is the standard convention.",
+   "source_tex": "\\label{conj:terwilliger}\nEvery $(s,c,a,k)$-graph with $c>1$ is finite.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2610.36620-05",
+   "label": "conj:weetman-finite",
+   "attribution": "Weetman",
+   "statement": "All graphs are simple and undirected. A graph may be infinite; G is assumed connected (otherwise infinite disjoint unions trivially give counterexamples) and locally finite. A finite graph $H$ is strongly regular with parameters $(v,k,\\lambda,\\mu)$, written $H\\in\\mathrm{SRG}(v,k,\\lambda,\\mu)$, if it has $v$ vertices, is $k$-regular, is neither complete nor edgeless, any two adjacent vertices have exactly $\\lambda$ common neighbours, and any two distinct nonadjacent vertices have exactly $\\mu$ common neighbours. A graph $G$ is locally $\\mathrm{SRG}(v,k,\\lambda,\\mu)$ if for every vertex $x$ the subgraph induced on the neighbourhood $N(x)$ is strongly regular with these fixed parameters (local graphs at different vertices may be non-isomorphic).\n\nConjecture (Weetman): every connected locally strongly regular graph is finite.\n\nConventions and ambiguity: the statement needs $\\mu\\ge1$ (i.e. connected local graphs). If disconnected SRGs ($\\mu=0$, disjoint unions of cliques $mK_{n}$) are allowed, the conjecture is trivially false: for example, the line graph of an infinite regular tree is locally $2K_{n}$ and is infinite. The source paper proves the conjecture for all $\\mu>1$, with $\\mathrm{diam}(G)\\le\\lfloor 4v/(k+4)\\rfloor$. Weetman's earlier results cover $\\mu=1,\\lambda=0$ (since then $\\mu>\\lambda$). So the only case still open is: local graphs in $\\mathrm{SRG}(v,k,\\lambda,1)$ with $\\lambda\\ge1$. No strongly regular graph with $\\mu=1$ and $\\lambda\\ge1$ is currently known.",
+   "source_tex": "\\label{conj:weetman-finite}\nEvery locally strongly regular graph is finite.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2610.36620-07",
+   "label": "conj:scak",
+   "attribution": null,
+   "statement": "All graphs are simple, undirected and connected, and may a priori be infinite but are locally finite. Let $s\\ge2$, $c\\ge1$, $a\\ge0$ and $k\\ge1$ be integers. Following Terwilliger (1983) and Brouwer–Cohen–Neumaier, §1.17, a connected graph $G$ is an $(s,c,a,k)$-graph if:\n(i) $G$ is $k$-regular;\n(ii) any two vertices at distance $i<s$ are joined by a unique geodesic, and no edge joins two vertices at the same distance $i<s-1$ from a vertex. Equivalently, $G$ has girth at least $2s-1$, so the intersection numbers $c_i=1$ for $1\\le i\\le s-1$ and $a_i=0$ for $i\\le s-2$ are well defined.\n(iii) For any two vertices $x,y$ with $d(x,y)=s$, there are exactly $c$ geodesics (paths of length $s$) from $x$ to $y$.\n(iv) For any two vertices $x,y$ with $d(x,y)=s-1$, there are exactly $a$ neighbours $z$ of $y$ with $d(x,z)=s-1$.\nFor $s=2$ this is exactly an amply regular graph with $\\lambda=a$ and $\\mu=c$. (Ambiguity: the paper does not restate the definition. The version above is the standard one and matches the paper's examples: $C_{2s}$ is an $(s,2,0,2)$-graph and the doubled Odd graphs are $(3,2,0,k)$-graphs.)\n\nConjecture: For every integer $s\\ge2$ there exists a constant $C_s$, depending only on $s$, such that every connected $(s,c,a,k)$-graph $G$ with $c>1$ and $c\\ge a$ satisfies\n$$\\operatorname{diam}(G)\\le C_s\\,\\frac{k}{c}.$$\n(In particular such $G$ would be finite.) Known lower bounds on the constant are $C_s\\ge s$ (from $C_{2s}$) and $C_3\\ge4$ (from doubled Odd graphs). The case $s=2$ follows from the paper's bound $\\operatorname{diam}\\le 2k/\\mu+1$, which proves the Qiao–Park–Koolen conjecture.",
+   "source_tex": "\\label{conj:scak}\nFor every integer $s\\ge2$, there exists a constant $C_s$ depending only on $s$ such that every connected $(s,c,a,k)$-graph $G$ with $c>1$ and $c\\ge a$ satisfies\n\\[\n \\diam(G)\\le C_s\\frac{k}{c}.\n\\]",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2610.36620-08",
+   "label": null,
+   "attribution": null,
+   "statement": "Let $G$ be a finite, simple, connected graph on $v$ vertices. $G$ is called amply regular with parameters $(v,k,\\lambda,\\mu)$ if (i) $G$ is $k$-regular, (ii) any two adjacent vertices have exactly $\\lambda$ common neighbours, and (iii) any two vertices at distance exactly $2$ have exactly $\\mu$ common neighbours. Let $\\operatorname{diam}(G)$ be the maximum graph distance between two vertices.\n\nConjecture: every connected amply regular graph with parameters $(v,k,\\lambda,\\mu)$ and $\\mu>2$ satisfies\n$$\\operatorname{diam}(G)\\le \\frac{2k}{\\lambda+2}.$$\n\nContext: this restricts the conjecture of Brouwer, Cohen and Neumaier (Distance-Regular Graphs, 1989). Their version says that every amply regular graph with $\\mu>1$, except the icosahedron, satisfies this bound. The paper refutes that version with $\\mu=\\lambda=2$: the $m$-fold Cartesian powers of the icosahedron, which have parameters $(12^m,5m,2,2)$ and diameter $3m$. For $\\mu>\\lambda+1$ the paper proves the bound. So the remaining open range is $3\\le\\mu\\le\\lambda+1$.\n\nConventions: the source does not state finiteness or connectedness explicitly. The standard reading, assumed here, is finite and connected; for a disconnected graph the diameter would be infinite. Equality holds, for example, for hypercubes ($\\mu=2$), halved $n$-cubes with $n$ even, $J(2d,d)$, the Gosset graph and the halved 6-cube.",
+   "source_tex": "Any amply regular graph with parameters $(v,k,\\lambda,\\mu)$ with $\\mu> 2$ has diameter at most $2k/(\\lambda +2)$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Structural Graph Theory"
+}

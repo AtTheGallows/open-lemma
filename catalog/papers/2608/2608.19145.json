@@ -1,0 +1,29 @@
+{
+ "arxiv": "2608.19145",
+ "version": "v1",
+ "title": "The critical probability for percolation on finite graphs",
+ "authors": [
+  "Micha Christoph",
+  "Patryk Morawski",
+  "Yuval Wigderson"
+ ],
+ "date": "2026-08-19",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "We determine the critical probability for Bernoulli bond percolation on essentially any finite graph. Namely, letting $λ(G)$ denote the spectral radius (maximum eigenvalue) of $G$, we prove that the critical probability is at $1/λ(G)$: above this probability there is typically a component of order $Ω(λ(G))$, whereas below it all components are of order at most $O(\\sqrt{|G|})$. These results in particular confirm a conjecture of Krivelevich and Samotij about percolation on graphs of a given average degree, and vastly extend theorems of Bollobás, Borgs, Chayes, and Riordan, who proved analogous results but only for dense graphs. Our theorems are optimal in many regimes, and also demonstrate that percolation has an unexpectedly subtle behaviour on graphs whose spectral radius is roughly the square root of their maximum degree.",
+ "problems": [
+  {
+   "id": "2608.19145-01",
+   "label": "conj:long cycle",
+   "attribution": null,
+   "statement": "Let $G$ be a finite simple graph and $p\\in[0,1]$. $G_p$ denotes the random spanning subgraph of $G$ obtained by keeping each edge independently with probability $p$ (Bernoulli bond percolation). The average degree of $G$ is $d(G)=2|E(G)|/|V(G)|$.\n\n**Conjecture (Krivelevich–Samotij).** For every $\\varepsilon>0$ there exist $d_0>0$ and $\\gamma>0$ such that the following holds. Let $(G_n)$ be any sequence of graphs with $|V(G_n)|\\to\\infty$. Suppose each $G_n$ has average degree $d_n\\ge d_0$ ($d_n$ may depend on $n$), and $p_n\\ge (1+\\varepsilon)/d_n$. Then\n$$\\Pr\\big[(G_n)_{p_n}\\text{ contains a cycle of length at least }\\gamma d_n\\big]\\to 1 \\quad (n\\to\\infty).$$\n\nNotes on interpretation: \"a.a.s. as $|G|\\to\\infty$\" is read as above, i.e. for sequences of graphs, with $d_0,\\gamma$ depending only on $\\varepsilon$ and uniform over all sequences. The source does not say explicitly whether the average degree has to be exactly $d$ or at least $d$. Because $d_0$ and $\\gamma$ are fixed constants, the two readings are essentially equivalent. Known results: for $d$-regular $G$ the conjecture holds (Krivelevich–Samotij). For general $G$ with $p\\ge C/d$ and $C$ large, a cycle of length $(1-\\gamma)d$ exists (arXiv 2607.02483). Since $\\lambda(G)\\ge d$, the paper's main theorem gives a component of order $\\Omega(\\lambda(G))$ when $p\\ge(1+\\varepsilon)/d$, but it does not give a long cycle.",
+   "source_tex": "\\label{conj:long cycle}\nFor every $\\varepsilon>0$ there exist $d_0,\\gamma>0$ such that the following holds. If $G$ is a graph of average degree $d\\geq d_0$ and $p\\geq (1+\\varepsilon)/d$, then $G_p$ contains a cycle of length at least $\\gamma d$ a.a.s.\\ as $\\ab G \\to \\infty$.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Random & Probabilistic"
+}

@@ -1,0 +1,27 @@
+{
+ "arxiv": "2612.01781",
+ "version": "v1",
+ "title": "A structural extension of a random version of Sperner's theorem",
+ "authors": [
+  "Jiabao Yang"
+ ],
+ "date": "2026-12-01",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "Let $M$ be the bipartite graph with parts $\\binom{[2k-1]}{k}$ and $\\binom{[2k-1]}{k-1}$, where two sets are adjacent if one contains the other. Let $N(A)$ denote the neighborhood of $A$ in $M$, and let $X$ be obtained by choosing each vertex independently with probability $p$. A family $A$ in one part is closed if adding any other vertex of that part enlarges $N(A)$, and is 2-linked if $A\\cup N(A)$ induces a connected graph. For $\\ell\\in\\{1,2\\}$ and fixed $p>1-2^{-2/\\ell}$, Balogh and Krueger proved that there is a constant $c>0$ such that, with probability $1-o(1/k)$, every closed, 2-linked family $A$ in either part with $\\lvert A\\rvert\\ge\\ell$ and $\\lvert N(A)\\rvert\\ge(1+1/(2k))\\lvert A\\rvert$ satisfies $\\lvert N(A)\\cap X\\rvert-\\lvert A\\cap X\\rvert\\ge c(\\lvert N(A)\\rvert-\\lvert A\\rvert)$. This bound implies a random version of Sperner's theorem. In this paper, we prove their conjecture that the same bound holds for every fixed integer $\\ell\\ge1$. To this end, we combine their strong container lemma and their estimate for small families with a lower bound on the number of chosen vertices in a minimal vertex cover. We also show that the condition $p>1-2^{-2/\\ell}$ for this expansion bound is best possible. As an application, we prove a second conjecture of Balogh and Krueger. Fix an integer $\\ell\\ge1$ and $p\\in(1-2^{-2/\\ell},1)$, and choose each subset of $[n]$ independently with probability $p$. With high probability, there is a middle layer such that every maximum antichain is contained in that layer and its two adjacent layers, and every 2-linked component of its intersection with either adjacent layer is a defect of size less than $\\ell$. In particular, for every fixed $p\\in(0,1)$, every maximum antichain is contained in three consecutive layers with high probability.",
+ "problems": [
+  {
+   "id": "2612.01781-03",
+   "label": "conj:three-layers",
+   "attribution": "Balogh and Krueger",
+   "statement": "Let $\\mathcal B_n=2^{[n]}$ be the Boolean lattice of all subsets of $[n]=\\{1,\\dots,n\\}$, ordered by inclusion, and let $\\mathcal L_r=\\binom{[n]}{r}$ be its $r$-th layer. For $p\\in[0,1]$, let $(\\mathcal B_n)_p$ be the random subfamily obtained by including each subset of $[n]$ independently with probability $p$. An antichain in $X\\subseteq\\mathcal B_n$ is a subfamily $\\mathcal F\\subseteq X$ in which no member is a proper subset of another. It is maximum if it has the largest possible cardinality among antichains in $X$.\n\nConjecture (Balogh–Krueger, Conjecture 2). Let $p=p(n)\\in[0,1]$ satisfy $pn\\to\\infty$ as $n\\to\\infty$. Then, with probability tending to $1$ as $n\\to\\infty$, there exists $r$ such that every maximum antichain $\\mathcal F$ in $X=(\\mathcal B_n)_p$ satisfies $\\mathcal F\\subseteq\\mathcal L_{r-1}\\cup\\mathcal L_r\\cup\\mathcal L_{r+1}$.\n\nNotes. (i) The source says \"every maximum antichain is contained in three consecutive layers\". It does not say explicitly whether the same three layers must work for all maximum antichains at once. The corollary proved for fixed $p$ uses one common middle layer for all of them. The weaker reading, in which each maximum antichain lies in some three consecutive layers that may depend on the antichain, is also possible. (ii) The paper (Yang, 2026) proves the statement for every fixed $p\\in(0,1)$. The open case is $p=p(n)\\to0$ with $pn\\to\\infty$.",
+   "source_tex": "{BK}}]\\label{conj:three-layers}\nIf $p=p(n)\\in[0,1]$ satisfies $pn\\to\\infty$, then, with high probability, every maximum antichain in $(\\B_n)_p$ is contained in three consecutive layers.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Random & Probabilistic"
+}

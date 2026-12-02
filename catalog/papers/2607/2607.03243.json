@@ -1,0 +1,63 @@
+{
+ "arxiv": "2607.03243",
+ "version": "v1",
+ "title": "On Ramsey-type problems for paths and cycles with few colour changes",
+ "authors": [
+  "Peter Allen",
+  "Julia Böttcher",
+  "Dennis Clemens",
+  "Fabian Hamann",
+  "Jozef Skokan",
+  "Anusch Taraz"
+ ],
+ "date": "2026-07-03",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "In 1967, Gerencser and Gyárfás determined the exact values of the two-colour Ramsey numbers of paths. In a footnote, they made the following observation: Every $2$-edge-coloured complete graph contains a Hamilton path with at most one colour change. Later, this led to a challenging and still wide open conjecture about covering edge-coloured complete graphs with monochromatic paths. Inspired by the original statement, we study paths and cycles with few colour changes in $3$-edge-coloured complete graphs. For this, we introduce a new Ramsey-type parameter: For $q,k \\in \\mathbb{N}$ and a graph $G$, let $R_q^k(G)$ denote the smallest $N \\in \\mathbb{N}$ such that every $q$-edge-coloured complete graph on $N$ vertices contains a copy of $G$ with at most $k$ vertices that are incident to edges in $G$ of different colours. For paths, we show that $R_3^1(P_n) = \\frac{3n}{2} + O(1)$, and for even cycles, we show that $R_3^2(C_n) = \\frac{3n}{2} + o(n)$.",
+ "problems": [
+  {
+   "id": "2607.03243-01",
+   "label": "conj:path.cover",
+   "attribution": "Gyárfás",
+   "statement": "Let $n,q\\in\\mathbb{N}$ and let the edges of the complete graph $K_n$ (simple, on $n$ vertices) be coloured arbitrarily with $q$ colours, i.e. $c:E(K_n)\\to\\{1,\\dots,q\\}$. A monochromatic path is a path in $K_n$ all of whose edges have the same colour; a single vertex (and the empty set) counts as a (trivial) monochromatic path. Conjecture (Gyárfás, 1989): the vertex set $V(K_n)$ can be covered by (the vertex sets of) at most $q$ monochromatic paths, i.e. there exist monochromatic paths $P_1,\\dots,P_q$ with $V(P_1)\\cup\\dots\\cup V(P_q)=V(K_n)$.\nRemarks on conventions: as stated in the source, the paths are only required to cover (not necessarily be vertex-disjoint) and are not required to have distinct colours; since a cover by $q$ paths can be turned into a partition by deleting overlapping vertices from subpaths only when endpoints allow it, the covering and partitioning versions are not trivially identical, but the stated version is the covering one. Known: $q=2$ (Gerencsér–Gyárfás, even a Hamilton path with one colour change) and $q=3$ (Pokrovskiy 2014, even a partition into three monochromatic paths); open for $q\\ge4$. The cycle analogue (Erdős–Gyárfás–Pyber) is false for $q\\ge3$.",
+   "source_tex": "\\label{conj:path.cover}\n    Let $n,q \\in \\mathbb{N}$, and let the edges of $K_n$ be coloured with $q$ colours. Then, the vertices of $K_n$ can be covered by $q$ monochromatic paths.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2607.03243-02",
+   "label": "conj:spanning.good.path",
+   "attribution": null,
+   "statement": "**Definitions.** For $q\\in\\mathbb{N}$, a $q$-edge-colouring of the complete graph $K_N$ is any map $c:E(K_N)\\to\\{1,\\dots,q\\}$; it is not required to be proper, and not every colour has to be used. Let $H\\subseteq K_N$ be a copy of a graph $G$. A vertex $v$ of $H$ is a *colour-change vertex* if $v$ is incident to two edges of $H$ that have different colours. $R_q^k(G)$ is the smallest $N$ such that every $q$-edge-colouring of $K_N$ contains a copy of $G$ with at most $k$ colour-change vertices. For the path $P_n$ on $n$ vertices, a colour-change vertex is an internal vertex whose two path edges have different colours. Trivially $R_q^k(P_n)\\ge n$.\n\n**Conjecture (Allen–Böttcher–Clemens–Hamann–Skokan–Taraz).** For all $k,n\\in\\mathbb{N}$, $R_k^{k-1}(P_n)=n$. Equivalently, every $k$-edge-colouring of $K_n$ contains a Hamilton path with at most $k-1$ colour-change vertices, i.e. a Hamilton path that is the concatenation of at most $k$ monochromatic subpaths, where consecutive subpaths share an endpoint.\n\n**Known cases.** $k=1$ is trivial. $k=2$ is the Gerencsér–Gyárfás observation. The conjecture implies Gyárfás' conjecture that the vertices of every $k$-edge-coloured $K_n$ can be partitioned into at most $k$ monochromatic paths. The case $k\\ge3$ is open; the paper proves only $R_3^1(P_n)=3n/2+O(1)$.",
+   "source_tex": "\\label{conj:spanning.good.path}\n    For all $k,n \\in \\mathbb{N}$, we have $R_k^{k-1}(P_n) = n$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2607.03243-03",
+   "label": "conj:spanning.good.cycle",
+   "attribution": null,
+   "statement": "Let $K_N$ be the complete simple graph on $N$ vertices, and let $c:E(K_N)\\to[q]$ be an arbitrary edge-colouring with $q$ colours, where not every colour has to be used. For a subgraph $G\\subseteq K_N$, a vertex $v\\in V(G)$ is a *colour-change vertex* of $G$ if the edges of $G$ incident to $v$ do not all have the same colour. For $q,k\\in\\mathbb N$ and a graph $G$, $R_q^k(G)$ is the least $N$ such that every $q$-edge-colouring of $K_N$ contains a copy of $G$ with at most $k$ colour-change vertices. For a cycle $C_n$ ($n\\ge 3$), a colour-change vertex is a vertex whose two cycle edges have different colours.\n\n**Conjecture (Allen–Böttcher–Clemens–Hamann–Skokan–Taraz).** For all $k,n\\in\\mathbb N$ (with $n\\ge 3$ so that $C_n$ is defined), $R_k^k(C_n)=n$. Equivalently, every $k$-edge-colouring of $K_n$ has a Hamilton cycle with at most $k$ colour-change vertices.\n\n**Remark: the literal statement fails for small $n$.** Take $n=4$, $k=3$ and colour the three perfect matchings of $K_4$ with three different colours. Each of the three Hamilton cycles of $K_4$ is the union of two of these matchings, so its colours alternate and all 4 vertices are colour-change vertices, which is more than $k=3$. More generally, for every even $n$, a proper edge-colouring of $K_n$ with $k=n-1$ colours (a 1-factorization) has no Hamilton cycle with fewer than $n>k$ colour-change vertices. The intended reading is probably \"for fixed $k$ and $n$ sufficiently large\" (or $n\\ge n_0(k)$), but the paper does not say so.",
+   "source_tex": "\\label{conj:spanning.good.cycle}\n    For all $k,n \\in \\mathbb{N}$, we have $R_k^{k}(C_n) = n$.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "verified",
+   "formal": "double",
+   "novelty": "clear",
+   "kind": "disproved",
+   "outcome": "Statement as written is false (k = 3, all n ≥ 4)",
+   "result_url": "https://github.com/Javiops/conjeturas-resultados/tree/main/results/allen-et-al-hamilton-cycle-colour-changes",
+   "lean_url": "https://github.com/Javiops/conjeturas-resultados/tree/main/lean/Conjeturas/Arxiv26070324303",
+   "solver": "Javiops",
+   "agent": "Claude",
+   "authors": "pending"
+  }
+ ],
+ "subarea": "Ramsey Theory"
+}

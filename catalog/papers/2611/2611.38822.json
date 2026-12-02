@@ -1,0 +1,27 @@
+{
+ "arxiv": "2611.38822",
+ "version": "v1",
+ "title": "Promise Graph Coloring is NP-Hard",
+ "authors": [
+  "Sebastian Meyer"
+ ],
+ "date": "2026-11-28",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "Given any pair (G, H) of finite graphs (undirected, without loops, non-bipartite) with a graph homomorphism G to H, the decision problem that decides for any graph K wether there is a graph homomorphism K to G or no graph homomorphism K to H (where it is promised that one case happens) is NP hard. In other words, the Brakensiek-Guruswami-Conjecture is true. In addition to the new result, this paper should serve as a more readable version of OpenAIs paper 106 on hardness of finding large independent sets in three-colorable graphs.",
+ "problems": [
+  {
+   "id": "2611.38822-01",
+   "label": null,
+   "attribution": null,
+   "statement": "Setting (as written in the source, with its inconsistencies flagged). Let $V$ be a finite set, $n\\ge 1$ an integer, and $E\\subseteq V^n$ (an $n$-ary relation on $V$). For an integer $m\\ge1$, call $I\\subseteq V^m$ *independent* if there is no $n\\times m$ matrix whose $m$ columns all lie in $I$... [source literally says: \"no matrix with columns in $I$ and rows in $E$\", i.e. no $m\\times n$ matrix $M$ with every column in $I\\subseteq V^m$ and every row in $E\\subseteq V^n$].\n\nHypothesis (junta-type stability): there is a probability measure $\\mu$ on $V$ (presumably extended to the product measure $\\mu^{\\otimes m}$ on $V^m$) and a function $j:(0,1)\\to\\mathbb N$ such that for every $\\varepsilon\\in(0,1)$, every $m$, and every independent $I\\subseteq V^m$ there exists $J\\subseteq V^m$ depending on at most $j(\\varepsilon)$ coordinates with $\\mu(I\\setminus J)\\le\\varepsilon$ and such that the number of distinct matrices with columns in $J$ and rows in $E$ is at most $\\varepsilon\\cdot|E|$ (normalization unclear; presumably $\\varepsilon|E|^m$ or a fraction of all such matrices).\n\nConjectured conclusion: the following promise problem is NP-complete (NP-hard). Input: a finite set $K$ and a relation $L\\subseteq K^{n}$ (source writes $K^m$). YES: there is a map $K\\to V$ sending every tuple of $L$ into $E$. NO: there is no \"independent set\" in $K$ of size $|K|\\cdot$(something)/$k$ (source writes \"size $V(G)/k$\", copied from a preceding theorem where $k$ is an \"integer in $(0,1)$\"; neither $G$ nor $k$ is defined in this statement, nor is independence in $(K,L)$).\n\nAMBIGUITY: the statement is not well-defined as written: $m$ vs $n$ arity confusion, undefined $G$ and $k$, undefined notion of independent set in $(K,L)$ (presumably a set $S\\subseteq K$ containing no tuple of $L$, with NO case \"no independent set of relative size $\\ge 1/k$\", or measure $\\ge\\delta$), and unclear normalization of the \"$\\varepsilon|E|$\" count. The intended meaning appears to be: a junta/dictatorship-type stability theorem for independent sets in the product structure $(V,E)^m$ implies NP-hardness of distinguishing $(K,L)\\to(V,E)$ from \"every independent set of $(K,L)$ is small\", by reduction from gap (multi-)label cover as in the graph case.",
+   "source_tex": "Let $V$ be a (finite) set, $n$ a positive integer and $E\\subset V^n$ a subset.\n\n\tA subset $I\\subseteq V^m$ is called independent, if there is no matrix with columns in $I$ and rows in $E$.\n\n\tAssume that there is a probability measure $\\mu$ on $V$ and a function $j\\colon (0,1)\\to \\IN$ such that for every $\\varepsilon\\in(0,1)$ and every independent set $I\\subset V^m$ there is a set $J\\subset V^m$, depending on at most $j$ coordinates such that $\\mu(I\\setminus J)\\le \\varepsilon$ and such that the number of different matrices with columns in $J$ and rows in\n\t$E$ is at most $\\varepsilon\\cdot |E|$.\n\n\tIn this case, the promise problem\n\t\\begin{description}\n\t\t\\item[Input:] A set $K$ with a subset $L$ of $K^m$,\n\t\t\\item[Output: Yes] if there is a map $K\\to V$ that maps tuples in $L$ to tuples in $E$,\n\t\t\\item[Output: No] if there is no independent set in $K$ with size $V(G)/k$.\n\t\\end{description}\n\tis NP complete.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Other Combinatorics"
+}

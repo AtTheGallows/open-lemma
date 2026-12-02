@@ -1,0 +1,89 @@
+{
+ "arxiv": "2604.04550",
+ "version": "v3",
+ "title": "Matroid analogues of Gal's conjecture",
+ "authors": [
+  "Basile Coron",
+  "Luis Ferroni",
+  "Shiyue Li"
+ ],
+ "date": "2026-04-06",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "Well-known conjectures of Charney--Davis, Gal, and Nevo--Petersen predict increasingly strong positivity phenomena for the $h$-vectors of flag simplicial spheres. In this paper, we formulate and prove matroid analogues of these conjectures in the setting of Chow polynomials of matroids with building sets. We introduce a new class of matroids with building sets, called complete built matroids, encompassing many prominent families of built matroids such as arbitrary matroids with maximal building sets and braid matroids with minimal building sets. For complete built matroids, we prove $γ$-positivity as an analogue of Gal's conjecture, via a combinatorial formula for the $γ$-coefficients. We further realize the $γ$-vector as the $f$-vector of a simplicial complex, as an analogue of the Nevo--Petersen conjecture. As an application, we obtain a new formula for the $γ$-polynomial of the Poincaré polynomial of $\\overline{\\mathcal{M}}_{0,n}$, together with new coefficient inequalities. We also study flag built matroids, and prove $γ$-positivity of their Chow polynomials, extending several known results. Our proofs crucially use toric geometry and tropical intersection theory. Finally, we construct an infinite family of flag chordal nestohedra whose $h$-polynomials are not real-rooted, invalidating a natural strengthening of our result at this level of generality.",
+ "problems": [
+  {
+   "id": "2604.04550-02",
+   "label": "conj:chow-rr-braid-min",
+   "attribution": null,
+   "statement": "For $n\\ge 2$ let $\\overline{\\mathcal M}_{0,n+1}$ be the Deligne–Mumford–Knudsen moduli space of stable genus-0 curves with $n+1$ marked points, a smooth projective variety of dimension $n-2$ whose cohomology is concentrated in even degrees. Its Poincaré polynomial is $P_{\\overline{\\mathcal M}_{0,n+1}}(t)=\\sum_{i=0}^{n-2}\\dim H^{2i}(\\overline{\\mathcal M}_{0,n+1};\\mathbb Q)\\,t^i$. Equivalently, $P_{\\overline{\\mathcal M}_{0,n+1}}(t)=\\underline{\\mathrm H}(\\mathsf{Br}_n,\\mathcal G_{\\min})(t)$. Here $\\mathsf{Br}_n$ is the braid matroid, i.e. the graphic matroid of the complete graph $K_n$, whose flats correspond to set partitions of $[n]$. $\\mathcal G_{\\min}$ is its minimal building set, namely the connected flats, which correspond to subsets $S\\subseteq[n]$ with $|S|\\ge 2$. $\\underline{\\mathrm H}(\\mathsf M,\\mathcal G)$ is the Hilbert–Poincaré series of the Feichtner–Yuzvinsky Chow ring $\\underline{\\mathrm{CH}}(\\mathsf M,\\mathcal G)$. Concretely, the coefficients can be computed exactly, e.g. by Keel's presentation or Manin's generating-function recursion. Conjecture (Aluffi–Chen–Marcolli, Conjecture 1): for every $n\\ge 2$, all roots of $P_{\\overline{\\mathcal M}_{0,n+1}}(t)$ are real. These roots are then necessarily negative, since the polynomial has positive coefficients and is palindromic.",
+   "source_tex": "\\label{conj:chow-rr-braid-min}\n    The Poincaré polynomial $P_{\\overline{\\mathcal{M}}_{0, n+1}}(t) = \\H(\\Braid_n, \\G_{\\min})(t)$ of the moduli space $\\overline{\\mathcal{M}}_{0, n+1}$ is real-rooted.",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2604.04550-03",
+   "label": "conj:charney-davis",
+   "attribution": "Charney–Davis conjecture",
+   "statement": "Let $\\Delta$ be a finite simplicial complex. $\\Delta$ is \\emph{flag} if every minimal non-face of $\\Delta$ has exactly 2 elements (equivalently, $\\Delta$ is the clique complex of its 1-skeleton). $\\Delta$ is a \\emph{simplicial sphere} of dimension $d-1$ if its geometric realization is homeomorphic to the sphere $S^{d-1}$. For $i\\ge 0$, $f_i(\\Delta)$ is the number of faces of $\\Delta$ with exactly $i$ vertices. This is a cardinality convention, so $f_0(\\Delta)=1$ counts the empty face. \\textbf{Conjecture (Charney–Davis, 1995).} If $\\Delta$ is a flag simplicial sphere of dimension $2n-1$ ($n\\ge 1$), then\n$$\\widetilde{\\gamma}_n(\\Delta):=\\sum_{i=0}^{2n} f_i(\\Delta)\\,(-2)^{n-i}\\;\\ge\\;0.$$\nEquivalently: write $h(\\Delta;x)=\\sum_{i=0}^{2n} f_i(\\Delta)x^i(1-x)^{2n-i}=\\sum_{i=0}^{n}\\gamma_i(\\Delta)x^i(1+x)^{2n-2i}$, which is possible because $h$ is palindromic by Dehn–Sommerville. Then $\\gamma_n(\\Delta)=(-1)^n h(\\Delta;-1)=2^n\\widetilde{\\gamma}_n(\\Delta)\\ge 0$. Up to the sign $(-1)^n$, this is the statement that $h(\\Delta;-1)$ has sign $(-1)^n$ or is zero. In the original formulation, the hypothesis may be weakened to flag generalized homology spheres. The paper states it only for simplicial spheres.",
+   "source_tex": "\\label{conj:charney-davis}\n    If $\\Delta$ is a flag simplicial sphere of dimension $2n-1$, then the \\emph{Charney--Davis quantity},\n    \\[\n    \\widetilde{\\gamma}_{n}(\\Delta) :=  \\sum_{i=0}^{2n} f_i(\\Delta) (-2)^{n-i},\n    \\]\n    is nonnegative.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2604.04550-04",
+   "label": "conj:gal",
+   "attribution": "Gal's conjecture",
+   "statement": "Let $\\Delta$ be a finite simplicial complex that is a simplicial sphere of dimension $d-1$ (i.e. its geometric realization is homeomorphic to $S^{d-1}$). $\\Delta$ is \\emph{flag} if every minimal non-face of $\\Delta$ has exactly 2 elements (equivalently, $\\Delta$ is the clique complex of its 1-skeleton). Let $f_i(\\Delta)$ be the number of faces with $i$ vertices ($f_0=1$ for the empty face), and define $h(\\Delta;x)=\\sum_{i=0}^{d} f_i(\\Delta)\\,x^i(1-x)^{d-i}$. By the Dehn--Sommerville relations $h(\\Delta;x)$ is palindromic of degree $d$, so it can be uniquely written as\n$$h(\\Delta;x)=\\sum_{i=0}^{\\lfloor d/2\\rfloor}\\gamma_i(\\Delta)\\,x^i(1+x)^{d-2i},\\qquad \\gamma_i(\\Delta)\\in\\mathbb Z.$$\n\\textbf{Conjecture (Gal, 2005).} If $\\Delta$ is a flag simplicial sphere, then $\\gamma_i(\\Delta)\\ge 0$ for all $0\\le i\\le\\lfloor d/2\\rfloor$.\n(Remark: in the source, \"simplicial sphere\" is meant topologically; Gal's original formulation is often stated for flag homology spheres, which is a stronger version.)",
+   "source_tex": "\\label{conj:gal}\n    If $\\Delta$ is a flag simplicial sphere, then the polynomial $h(\\Delta;x)$ is $\\gamma$-positive.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2604.04550-05",
+   "label": "conj:nevo-petersen",
+   "attribution": "Nevo–Petersen conjecture",
+   "statement": "Let $\\Delta$ be a simplicial complex that is a simplicial sphere of dimension $d-1$ (its geometric realization is homeomorphic to $S^{d-1}$). Call $\\Delta$ *flag* if every minimal nonface of $\\Delta$ has exactly 2 elements, i.e. $\\Delta$ is the clique complex of its 1-skeleton. Let $f_i(\\Delta)$ be the number of faces with $i$ vertices ($f_0=1$, counting the empty face). The $h$-polynomial is $h(\\Delta;x)=\\sum_{i=0}^d f_i(\\Delta)x^i(1-x)^{d-i}$. By the Dehn–Sommerville equations it is palindromic, so it has a unique expansion\n$$h(\\Delta;x)=\\sum_{i=0}^{\\lfloor d/2\\rfloor}\\gamma_i(\\Delta)\\,x^i(1+x)^{d-2i},\\qquad \\gamma_i(\\Delta)\\in\\mathbb Z.$$\nSet $\\gamma(\\Delta)=(\\gamma_0,\\dots,\\gamma_{\\lfloor d/2\\rfloor})$.\n\n**Conjecture (Nevo–Petersen 2011, Conj. 1.4).** If $\\Delta$ is a flag simplicial sphere, then there is a simplicial complex $\\Gamma$ with $f(\\Gamma)=\\gamma(\\Delta)$, i.e. $f_i(\\Gamma)=\\gamma_i(\\Delta)$ for all $i$ (with $f_i$ counting faces with $i$ vertices, so $f_0(\\Gamma)=1=\\gamma_0$). Equivalently, $\\gamma(\\Delta)$ satisfies the Kruskal–Katona inequalities.\n\n(This conjecture implies Gal's conjecture, $\\gamma_i(\\Delta)\\ge 0$, which in turn implies the Charney–Davis conjecture. A stronger version asks for $\\Gamma$ to be balanced. The source states the conjecture for flag simplicial spheres; Nevo–Petersen also consider flag homology spheres.)",
+   "source_tex": "\\label{conj:nevo-petersen}\n    If $\\Delta$ is a flag simplicial sphere, then there exists a simplicial complex $\\Gamma$ such that $\\gamma(\\Delta) = f(\\Gamma)$.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2604.04550-06",
+   "label": "conj:complete-implies-koszul",
+   "attribution": null,
+   "statement": "Let $\\mathrm{M}$ be a (loopless) matroid with lattice of flats $\\mathcal{L}$, and let $\\mathcal{G}\\subseteq\\mathcal{L}\\setminus\\{\\hat 0\\}$ be a building set containing $\\hat 1$ (a \"built matroid\" $(\\mathrm{M},\\mathcal{G})$). Its Chow ring is the Feichtner–Yuzvinsky ring\n$$\\underline{\\mathrm{CH}}(\\mathrm{M},\\mathcal{G})=\\mathbb{Q}[x_G : G\\in\\mathcal{G}]\\big/\\big(I+J\\big),$$\nwhere $I$ is generated by the monomials $\\prod_{G\\in S}x_G$ for every non-nested subset $S\\subseteq\\mathcal{G}$, and $J$ by the elements $\\big(\\sum_{G\\supseteq F,\\,G\\in\\mathcal G} x_G\\big)^{d(F,S)}$, which are the relations attached to flats $F$ and nested sets $S$ in the standard Feichtner–Yuzvinsky presentation. It is a standard graded Artinian Gorenstein algebra.\n**Conjecture (Coron–Ferroni–Li).** If $(\\mathrm{M},\\mathcal{G})$ is a *complete built matroid*, then $\\underline{\\mathrm{CH}}(\\mathrm{M},\\mathcal{G})$ is a Koszul algebra: it is quadratic and $\\mathbb{Q}$ has a linear free resolution over it.\n**Ambiguity:** the excerpt does not give the definition of \"complete built matroid\". The paper only says that this class contains every matroid with the maximal building set $\\mathcal{G}_{\\max}$ and the braid matroids with the minimal building set, and is contained among the cases where $\\gamma$-positivity is proved. Without that definition the statement is not fully fixed. Known cases: $\\mathcal{G}_{\\max}$ (Mastroeni–McCullough), supersolvable built lattices (Coron), braid matroids with the minimal building set (Dotsenko).",
+   "source_tex": "\\label{conj:complete-implies-koszul}\n    If $(\\M,\\G)$ is a complete built matroid, then the Chow ring of $(\\M,\\G)$ is Koszul.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2604.04550-07",
+   "label": "conj:flag-implies-koszul",
+   "attribution": null,
+   "statement": "Let $\\mathrm{M}$ be a loopless matroid with lattice of flats $\\mathcal{L}$ (bottom $\\hat0$, top $\\hat1=E$). A building set $\\mathcal{G}\\subseteq\\mathcal{L}\\setminus\\{\\hat0\\}$ is a subset such that for every $F\\in\\mathcal{L}\\setminus\\{\\hat0\\}$, with $\\max\\mathcal{G}_{\\le F}=\\{G_1,\\dots,G_k\\}$, the join map $\\prod_{i}[\\hat0,G_i]\\to[\\hat0,F]$ is a lattice isomorphism; we assume $\\hat1\\in\\mathcal{G}$ (the pair $(\\mathrm{M},\\mathcal{G})$ is a \"built matroid\"). A subset $S\\subseteq\\mathcal{G}$ is nested if for every set of pairwise incomparable elements $G_1,\\dots,G_t\\in S$ with $t\\ge2$, the join $G_1\\vee\\dots\\vee G_t\\notin\\mathcal{G}$. The (Feichtner–Yuzvinsky) Chow ring over a field $\\Bbbk$ is\n$$\\underline{\\mathrm{CH}}(\\mathrm{M},\\mathcal{G})=\\Bbbk[x_G: G\\in\\mathcal{G}]\\,/\\,(I+J),$$\nwhere $I$ is generated by the monomials $\\prod_{G\\in S}x_G$ for $S\\subseteq\\mathcal{G}$ not nested, and $J$ by the linear forms $\\sum_{G\\ni a}x_G$ (or the standard equivalent presentation), one for each atom $a$ of $\\mathcal{L}$; it is a standard graded Artinian Gorenstein algebra. The built matroid $(\\mathrm{M},\\mathcal{G})$ is called flag if its nested set complex is a flag simplicial complex, i.e. every minimal non-nested subset of $\\mathcal{G}$ has exactly 2 elements (so $I$, and hence the Chow ring, is quadratic). [Ambiguity: the precise definition of \"flag built matroid\" is given earlier in the paper and is not in the excerpt; the above is the natural reading, possibly up to the convention of whether $\\hat1$ is included in the nested set complex. The field $\\Bbbk$ is not specified; presumably $\\mathbb{Q}$ or any field.]\n\nConjecture: If $(\\mathrm{M},\\mathcal{G})$ is a flag built matroid, then $\\underline{\\mathrm{CH}}(\\mathrm{M},\\mathcal{G})$ is a Koszul algebra, i.e. $\\operatorname{Tor}_i^{\\underline{\\mathrm{CH}}}(\\Bbbk,\\Bbbk)_j=0$ whenever $j\\ne i$.",
+   "source_tex": "\\label{conj:flag-implies-koszul}\n    If $(\\M,\\G)$ is a flag built matroid, then the Chow ring of $(\\M,\\G)$ is Koszul.\\footnote{This question was also raised independently by Spencer Backman.}",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Matroids"
+}

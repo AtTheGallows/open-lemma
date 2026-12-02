@@ -1,0 +1,31 @@
+{
+ "arxiv": "2604.03735",
+ "version": "v2",
+ "title": "Approximation Algorithms for Matroid-Intersection Coloring with Applications to Rota's Basis Conjecture",
+ "authors": [
+  "Stephen Arndt",
+  "Benjamin Moseley",
+  "Kirk Pruhs",
+  "Chaitanya Swamy",
+  "Michael Zlatin"
+ ],
+ "date": "2026-04-04",
+ "category": "cs.DS",
+ "area": "Computer Science",
+ "abstract": "We study algorithmic matroid intersection coloring. Given $k$ matroids on a common ground set $U$ of $n$ elements, the goal is to partition $U$ into the fewest number of color classes, where each color class is independent in all matroids. It is known that $2χ_{\\max}$ colors suffice to color the intersection of two matroids, $(2k-1)χ_{\\max}$ colors suffice for general $k$, where $χ_{\\max}$ is the maximum chromatic number of the individual matroids. However, these results are non-constructive, leveraging techniques such as topological Hall's theorem and Sperner's Lemma. We provide the first polynomial-time algorithms to color two or more general matroids where the approximation ratio depends only on $k$ and, in particular, is independent of $n$. For two matroids, we constructively match the $2χ_{\\max}$ existential bound, yielding a 2-approximation for the Matroid Intersection Coloring problem. For $k$ matroids we achieve a $(k^2-k)χ_{\\max}$ coloring, which is the first $O(1)$-approximation for constant $k$. Our approach introduces a novel matroidal structure we call a \\emph{flexible decomposition}. We use this to formally reduce general matroid intersection coloring to graph coloring while avoiding the limitations of partition reduction techniques, and without relying on non-constructive topological machinery. Furthermore, we give a \\emph{fully polynomial randomized approximation scheme} (FPRAS) for coloring the intersection of two matroids when $χ_{\\max}$ is large. This yields the first polynomial-time constructive algorithm for an asymptotic variant of Rota's Basis Conjecture. This constructivizes Montgomery and Sauermann's recent asymptotic breakthrough and generalizes it to arbitrary matroids.",
+ "problems": [
+  {
+   "id": "2604.03735-01",
+   "label": "rota",
+   "attribution": "Rota's Basis Conjecture",
+   "statement": "Let $M=(U,\\mathcal I)$ be a matroid of rank $r\\ge 1$ whose ground set $U$ (so $|U|=r^2$) is the disjoint union of $r$ bases $B^1,\\dots,B^r$ of $M$. Conjecture (Rota, 1989): there exist $r$ pairwise disjoint bases $T_1,\\dots,T_r$ of $M$ with $|T_i\\cap B^j|=1$ for all $i,j\\in\\{1,\\dots,r\\}$ (rainbow/transversal bases). Equivalently, if $M_2$ is the partition matroid on $U$ with parts $B^1,\\dots,B^r$ and capacity 1 on each part, then $\\chi(M\\cap M_2)=r$, where $\\chi$ is the minimum number of sets that are independent in both $M$ and $M_2$ needed to partition $U$. The statement is for arbitrary (not necessarily representable) matroids. (Known: true for real-representable matroids when $r$ is $p\\pm1$ for an odd prime $p$ (Huang–Rota, Drisko, Glynn, via the Alon–Tarsi conjecture); asymptotically true by Montgomery–Sauermann; $\\chi\\le 2r-2$ from the Polymath project. Here the conjecture is only cited; the paper does not prove it.)",
+   "source_tex": "\\label{rota}\nLet $\\mat_1=(\\gset,\\inds_1)$ be a rank-$r$ matroid where $\\gset$ can be partitioned into $r$\ndisjoint bases $B^1, B^2, \\dots, B^r$.\nThen, there exist $r$ disjoint bases $T_1,\\ldots,T_r$ such that $|T_i\\cap B^j|=1$ for all\n$i,j=1,\\ldots,r$. The bases $T_i$ are sometimes called rainbow bases, or transversal bases.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Algorithms"
+}

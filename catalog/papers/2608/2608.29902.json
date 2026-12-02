@@ -1,0 +1,30 @@
+{
+ "arxiv": "2608.29902",
+ "version": "v1",
+ "title": "Fair Division of Graphs: Beyond Traceability",
+ "authors": [
+  "Nicolas Bousquet",
+  "Frank Connor",
+  "Agnès Totschnig",
+  "Sébastien Zeitoun"
+ ],
+ "date": "2026-08-30",
+ "category": "cs.GT",
+ "area": "Computer Science",
+ "abstract": "In this paper, we study fair division problems in which resources are structured as graphs and agents must receive connected bundles. This connectivity requirement fundamentally alters the problem, making it significantly more challenging than its classical counterpart. We focus on the fairness notion of $\\mathrm{EF1}_{\\mathrm{outer}}$, where envy can be eliminated by removing at most one vertex whose deletion does not disconnect the bundle -- a critical constraint for applications such as land division and network allocation. Our first result extends prior work by establishing the existence of $\\mathrm{EF1}_{\\mathrm{outer}}$ allocations for an infinite family of non-traceable graphs (that is, graphs that do not admit a Hamiltonian path), answering a central open question and generalizing Bilò et al.'s result for traceable graphs. We then make progress on a conjecture concerning the $\\mathrm{EF1}_{\\mathrm{outer}}$ spectrum of trees due to Chen and Zwicker. Finally, we complement our structural results with algorithmic insights, showing that deciding the existence of an $\\mathrm{EF1}_{\\mathrm{outer}}$ allocation is NP-complete even for binary additive valuations, thereby resolving an open complexity question. Taken together, our results deepen the connection between graph theory and fair division, and offer new tools for studying fairness in structured resource environments.",
+ "problems": [
+  {
+   "id": "2608.29902-01",
+   "label": "conj:spectrum",
+   "attribution": null,
+   "statement": "Setting. Let $G=(V,E)$ be a finite, simple, connected graph whose vertices are indivisible goods. There are $k\\ge 1$ agents. An allocation is an ordered partition $(A_1,\\dots,A_k)$ of $V$ (every vertex is allocated; bundles may be empty) such that every nonempty $A_i$ induces a connected subgraph $G[A_i]$. Agents have valuations $v_i:2^V\\to\\mathbb{R}_{\\ge0}$. Allocation is $\\mathrm{EF1}_{\\mathrm{outer}}$ if for all $i\\neq j$, either $v_i(A_i)\\ge v_i(A_j)$, or there exists $g\\in A_j$ such that $G[A_j\\setminus\\{g\\}]$ is connected (i.e., $g$ is not a cut vertex of $G[A_j]$, an 'outer' good) and $v_i(A_i)\\ge v_i(A_j\\setminus\\{g\\})$.\n\nSpectrum. Fix a valuation class $\\mathcal{V}$. The $\\mathrm{EF1}_{\\mathrm{outer}}$ spectrum of $G$ (Chen–Zwicker) is the infinite sequence $(s_k)_{k\\ge1}$ with $s_k=\\text{yes}$ iff every instance on $G$ with $k$ agents whose valuations lie in $\\mathcal{V}$ admits an $\\mathrm{EF1}_{\\mathrm{outer}}$ allocation.\n\nConjecture (Chen–Zwicker). For every connected graph $G$, the spectrum has the form $\\text{yes}^a\\,\\text{no}^b\\,\\text{yes}^\\infty$ with $a\\ge1$, $b\\ge0$; equivalently, the set $\\{k: s_k=\\text{no}\\}$ is a (possibly empty) set of consecutive integers.\n\nAmbiguity: the excerpt does not fix the valuation class $\\mathcal{V}$. In the surrounding paper the relevant classes are common (identical for all agents) monotone valuations, common additive, and common binary additive valuations ($v(S)=|S\\cap W|$ for a fixed $W\\subseteq V$); the paper proves the conjecture for common binary additive valuations on trees. Whether the original conjecture is intended for common or arbitrary (distinct) valuations, and for monotone or additive ones, must be checked against Chen–Zwicker (2024). It is known that $s_k=\\text{yes}$ for all $k\\ge |V|$ (threshold $<|V|$), and that traceable graphs have spectrum $\\text{yes}^\\infty$ (Igarashi).",
+   "source_tex": "\\cite{Chen2024}\\label{conj:spectrum}\n    The \\EFO spectrum of any connected graph must be composed of an initial yes string, followed by a (possibly empty) no string, followed by an infinite string of yes.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Game Theory"
+}

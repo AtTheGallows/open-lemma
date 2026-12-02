@@ -1,0 +1,39 @@
+{
+ "arxiv": "2610.23280",
+ "version": "v1",
+ "title": "Note on the largest prime factors of consecutive integers",
+ "authors": [
+  "Zhiyuan Yang"
+ ],
+ "date": "2026-10-16",
+ "category": "math.NT",
+ "area": "Number Theory",
+ "abstract": "In this paper, we give an alternative proof of Tao-Teräväinen's results by showing \\begin{align*} &\\#\\{n\\leq x:P^+(n-1)<P^+(n)<P^+(n+1)>\\max_iP^+(n+a_i)\\}\\gg x,\\\\&\\#\\{n\\leq x:P^+(n-1)>P^+(n)<P^+(n+1)>\\max_iP^+(n+a_i)\\}\\gg x, \\end{align*} where the $a_i$ are at most finite in number, with $|a_i| = O(1)$. We also obtain some comparison results for five numbers under the Elliott-Halberstam conjecture for friable integers. For any $\\varepsilon>0$, we also show \\begin{align*} &\\#\\left\\{n\\leq x:1\\leq \\frac{P^+(n+1)}{P^+(n)}<1+\\varepsilon\\right\\}\\gg_\\varepsilon \\frac{x}{\\log x}, \\end{align*} which improves a previous result $\\gg x(\\log x)^{-50}$ due to S. Kim (2020).",
+ "problems": [
+  {
+   "id": "2610.23280-01",
+   "label": null,
+   "attribution": null,
+   "statement": "For a positive integer $m$, let $P^+(m)$ denote the largest prime factor of $m$, with the convention $P^+(1)=1$. Conjecture (Erdős–Turán, 1930s): as $x\\to\\infty$,\n$$\\#\\{n\\le x:\\ P^+(n)<P^+(n+1)\\}\\sim \\tfrac12 x,$$\ni.e. the set of positive integers $n$ with $P^+(n)<P^+(n+1)$ has natural density exactly $1/2$. (Note: equality $P^+(n)=P^+(n+1)$ is impossible for $n\\ge 2$, because $n$ and $n+1$ are coprime. So the conjecture is equivalent to saying that the events $P^+(n)<P^+(n+1)$ and $P^+(n)>P^+(n+1)$ each have density $1/2$.)",
+   "source_tex": "(Erd\\H{o}s-Turán) For $x\\rightarrow\\infty$, we have\n\t\t\\begin{align*}\n\t\t\t\\#\\{n\\leq x:P^+(n)<P^+(n+1)\\}\\sim \\frac{1}{2}x.\n\t\t\\end{align*}",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2610.23280-02",
+   "label": null,
+   "attribution": null,
+   "statement": "For an integer $m\\ge 1$ let $P^+(m)$ denote the largest prime factor of $m$, with the convention $P^+(1)=1$. Conjecture (De Koninck–Doyon, 2011): Fix an integer $k\\ge 2$ and let $(a_1,\\dots,a_k)$ be any permutation of $(0,1,\\dots,k-1)$. Then, as $x\\to\\infty$,\n$$\\#\\{n\\le x:\\ P^+(n+a_1)<P^+(n+a_2)<\\cdots<P^+(n+a_k)\\}\\sim \\frac{x}{k!}.$$\nEquivalently, the $k!$ relative orderings of $P^+(n),P^+(n+1),\\dots,P^+(n+k-1)$ each occur with natural asymptotic density $1/k!$. (For distinct $n+i$ the largest prime factors are distinct except when both equal 1, i.e. ties essentially never occur for $n\\ge 2$, so the orderings partition the integers.) The case $k=2$ is the Erdős–Turán conjecture $\\#\\{n\\le x: P^+(n)<P^+(n+1)\\}\\sim x/2$. The phrase \"let $n$ be a large number\" in the source is redundant, since $n$ is the counting variable.",
+   "source_tex": "(De Koninck-Doyon) Fix an arbitrary integer $k\\geq 2$ and let $n$ be a large number. Let $a_1,a_2,\\cdots,a_k$ be any permutation of the numbers $0,1,\\cdots,k-1$. Then we have\\begin{align*}\n\t\t\t\\#\\{n\\leq x:P^+(n+a_1)<P^+(n+a_2)<\\cdots<P^+(n+a_k)\\}\\sim\\frac{1}{k!}x.\n\t\t\\end{align*}",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Analytic Number Theory"
+}

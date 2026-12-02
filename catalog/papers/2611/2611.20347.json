@@ -1,0 +1,51 @@
+{
+ "arxiv": "2611.20347",
+ "version": "v3",
+ "title": "Pair Correlation Conjecture for the Zeros of Artin $L$-functions I: Simple and Critical Zeros",
+ "authors": [
+  "Vincent Nguyen"
+ ],
+ "date": "2026-11-16",
+ "category": "math.NT",
+ "area": "Number Theory",
+ "abstract": "In 1973, Montgomery posed the pair correlation conjecture (PCC) for the zeros of the Riemann zeta function. Motivated by PCC, Montgomery conjectured that the nontrivial zeros of the Riemann zeta function are almost surely simple, and proved that at least $2/3$ are simple assuming the Riemann hypothesis (RH). In 1978, Mueller and Gallagher were able to prove asymptotically $100\\%$ are simple assuming PCC and RH. Recently, Goldston et al. noticed that the assumption of RH can be removed in Mueller and Gallagher's method. In fact, assuming PCC by itself without RH is sufficient to prove that asymptotically $100\\%$ of the nontrivial zeros are both simple and on the critical line. We adapt the notion of horizontal multiplicity from Goldston et al. to show that the nontrivial zeros of Artin $L$-functions attached to irreducible linear representation of the Galois group over $\\mathbb{Q}$ are almost surely simple and lie on the critical line without assuming the generalized Riemann hypothesis (GRH). We will assume the appropriate version of PCC along with some other widely believed conjectures.",
+ "problems": [
+  {
+   "id": "2611.20347-01",
+   "label": null,
+   "attribution": "Zero Density Hypothesis",
+   "statement": "Let $K/\\mathbb{Q}$ be a finite Galois extension and $\\rho:\\mathrm{Gal}(K/\\mathbb{Q})\\to \\mathrm{GL}_d(\\mathbb{C})$ an irreducible representation, with Artin $L$-function $L(s,\\rho)$, conductor $A_\\rho$, and completed function $\\xi(s,\\rho)=A_\\rho^{s/2}\\pi^{-(m_\\rho s+n_-)/2}\\Gamma(s/2)^{n_+}\\Gamma((s+1)/2)^{n_-}L(s,\\rho)$ satisfying $\\xi(s,\\rho)=W(\\rho)\\xi(1-s,\\rho^*)$, $|W(\\rho)|=1$. Assume Artin's holomorphy conjecture (AC): $L(s,\\rho)$ is entire for nontrivial irreducible $\\rho$. Nontrivial zeros $\\rho_0=\\beta+i\\gamma$ are the zeros of $\\xi(s,\\rho)$ (equivalently zeros of $L(s,\\rho)$ in $0<\\beta<1$). For $\\sigma\\ge 1/2$, $T\\ge 2$, let $N_\\sigma(T,\\rho)=\\#\\{\\beta+i\\gamma: L(\\beta+i\\gamma,\\rho)=0,\\ 0<\\beta<1,\\ 0\\le\\gamma\\le T,\\ \\beta>\\sigma\\}$ (counted with multiplicity). Hypothesis (ZDH): there exists $\\alpha=\\alpha(\\rho)>0$ such that\n$$N_\\sigma(T,\\rho)\\ll_\\rho T^{1-\\alpha(\\sigma-\\frac12)}\\log T$$\nuniformly for $1/2\\le\\sigma\\le1$ and $T\\ge2$ (implied constant may depend on $\\rho$; uniformity is only in $\\sigma$ and $T$). Note: the paper uses this as an assumed hypothesis; it is known for Dirichlet $L$-functions (Selberg) and some degree-2 $L$-functions, but open for general Artin $L$-functions of higher degree.",
+   "source_tex": "Assume \\textbf{AC}. Let $\\rho : \\Gal(K/\\mathbb{Q}) \\to \\GL_d(\\mathbb{C})$ be an irreducible representation. Let $N_\\sigma(T, \\rho)$ denotes the number of nontrivial zeros of $L(s, \\rho)$ with $0 \\leq \\gamma \\leq T$ and $\\beta > \\sigma$. There exists a positive $\\alpha > 0$ such that $$N_\\sigma(T, \\rho) \\ll T^{1 - \\alpha(\\sigma - \\frac{1}{2})}\\log T$$\nuniformly for $1/2 \\leq \\sigma \\leq 1$ and $T \\geq 2$.",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2611.20347-02",
+   "label": null,
+   "attribution": "Pair Correlation Conjecture",
+   "statement": "Let $K/\\mathbb{Q}$ be a finite Galois extension and $\\rho:\\mathrm{Gal}(K/\\mathbb{Q})\\to \\mathrm{GL}_d(\\mathbb{C})$ an irreducible representation (the paper's main interest is nontrivial $\\rho$; trivial $\\rho$ gives $\\zeta(s)$). Assume Artin's holomorphy conjecture (AC): $L(s,\\rho)$ is entire for nontrivial irreducible $\\rho$. Set $\\mathcal{L}_\\rho=\\frac{m_\\rho}{2\\pi}\\log T$, where $m_\\rho$ is a constant attached to $\\rho$. The excerpt does not define it. Presumably $m_\\rho=d=\\deg\\rho$, so that $N(T)\\sim 2T\\mathcal{L}_\\rho$ counts zeros with $|\\gamma|\\le T$, but this is an **ambiguity**. For $\\lambda>0$ define\n$$\\mathcal{N}(\\lambda,\\rho)=\\#\\{(\\varrho,\\varrho') : |\\gamma|,|\\gamma'|\\le T,\\ 0<(\\gamma-\\gamma')\\mathcal{L}_\\rho\\le\\lambda\\},$$\nwhere $\\varrho=\\beta+i\\gamma$ and $\\varrho'=\\beta'+i\\gamma'$ range over the nontrivial zeros of $L(s,\\rho)$ counted with multiplicity. Both positive and negative ordinates are included, since the zeros need not be symmetric about the real axis.\n**Conjecture (PCC).** As $T\\to\\infty$,\n$$\\mathcal{N}(\\lambda,\\rho)=2T\\mathcal{L}_\\rho\\int_0^\\lambda\\Big(1-\\Big(\\frac{\\sin\\pi\\alpha}{\\pi\\alpha}\\Big)^2\\Big)d\\alpha+o(T\\mathcal{L}_\\rho),$$\nuniformly for $\\lambda$ in each compact interval $0<\\lambda_0\\le\\lambda\\le\\lambda_1<\\infty$.",
+   "source_tex": "Assume \\textbf{AC}. Let $\\rho : \\Gal(K/\\mathbb{Q}) \\to \\GL_d(\\mathbb{C})$ be an irreducible representation. For $\\lambda > 0$, $$\\mathcal{N}(\\lambda, \\rho) = 2T\\mathcal{L}_\\rho\\int_0^\\lambda \\left(1 - \\left(\\frac{\\sin(\\pi \\alpha)}{\\pi \\alpha} \\right)^2 \\right) \\,d\\alpha + o(T\\mathcal{L}_\\rho), \\quad (T \\to \\infty)$$\nuniformly in each interval $0 < \\lambda_0 = U_0 \\mathcal{L}_\\rho \\leq \\lambda = U\\mathcal{L}_\\rho \\leq \\lambda_1 = U_1 \\mathcal{L}_\\rho < \\infty$.",
+   "self_contained": false,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2611.20347-03",
+   "label": null,
+   "attribution": "Horizontal Multiplicity Hypothesis",
+   "statement": "Let $K/\\mathbb{Q}$ be a finite Galois extension and $\\rho:\\mathrm{Gal}(K/\\mathbb{Q})\\to\\mathrm{GL}_d(\\mathbb{C})$ a nontrivial irreducible representation, with Artin $L$-function $L(s,\\rho)$. (The paper also assumes the Artin conjecture (AC), so $L(s,\\rho)$ is entire.) Write the nontrivial zeros as $\\varrho=\\beta+i\\gamma$, counted with multiplicity. For each ordinate $\\gamma$ define the horizontal multiplicity\n$$H(\\gamma,\\rho)=\\#\\{\\varrho'=\\beta'+i\\gamma' : \\gamma'=\\gamma\\}$$\n(counted with multiplicity). This is the number of nontrivial zeros, counted with multiplicity, that have imaginary part exactly $\\gamma$, whether or not they lie on the critical line. Define\n$$N^{\\circledast}(T,\\rho)=\\sum_{\\substack{\\varrho,\\varrho'\\\\ |\\gamma|,|\\gamma'|\\le T,\\ \\gamma=\\gamma'}}1=\\sum_{\\varrho:\\,|\\gamma|\\le T}H(\\gamma,\\rho).$$\nLet $\\mathcal{L}_\\rho$ be the normalising density factor from the Riemann–von Mangoldt formula for $L(s,\\rho)$, chosen so that $\\#\\{\\varrho: |\\gamma|\\le T\\}\\sim 2T\\mathcal{L}_\\rho$. Typically $\\mathcal{L}_\\rho=\\frac{1}{2\\pi}\\log\\big(A_\\rho (T/2\\pi)^{d}\\big)$ or a similar expression, roughly $\\frac{d}{2\\pi}\\log T$. The exact definition is in an earlier part of the paper that is not reproduced here.\n\nConjecture (HMH): as $T\\to\\infty$,\n$$N^{\\circledast}(T,\\rho)\\sim 2T\\mathcal{L}_\\rho.$$\n\nEquivalently, asymptotically 100% of the nontrivial zeros of $L(s,\\rho)$ are simple and lie on the critical line $\\Re s=1/2$. The paper proves HMH conditionally on AC, a zero-density hypothesis (ZDH) and the pair correlation conjecture (PCC) for $L(s,\\rho)$. Unconditionally the conjecture remains open.",
+   "source_tex": "Let $\\rho : \\Gal(K/\\mathbb{Q}) \\to \\GL_d(\\mathbb{C})$ be a nontrivial irreducible representation. As $T \\to \\infty$ we have\n    $$N^\\circledast(T, \\rho) \\sim 2T\\mathcal{L}_\\rho.$$",
+   "self_contained": false,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Analytic Number Theory"
+}

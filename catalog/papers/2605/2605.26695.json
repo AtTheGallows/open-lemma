@@ -1,0 +1,39 @@
+{
+ "arxiv": "2605.26695",
+ "version": "v1",
+ "title": "A Degree-Preserving Builder--Chooser Game",
+ "authors": [
+  "András London"
+ ],
+ "date": "2026-05-26",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "We propose a degree-preserving variant of the Builder--Chooser clique game of Pettie, Tardos, and Walczak. In each round, Builder chooses a matching, performs a degree-preserving growth (DPG) step by replacing the chosen edges with edges incident to a new vertex. Then partitions the entire edge set into two parts, and Chooser keeps one part. We begin the study of this game with the first nontrivial target, namely forcing a triangle. For triangle-free initial graphs we prove an exact one-round criterion, derive an exact one-round threshold on paths and exact forcing times on cycles, and identify the $5$-cycle as the first genuine two-round example. We then formulate a one-round criterion for larger cliques, prove a sharp exact result for forcing $K_4$ from triangle-free seeds. We establish general lower bounds on clique-forcing times from clique-free seeds, and isolate a conjectural template-amplifier lemma which, if proved, would imply that every clique is forceable from some triangle-free seed.",
+ "problems": [
+  {
+   "id": "2605.26695-01",
+   "label": "conj:universality",
+   "attribution": "Clique universality",
+   "statement": "**Juego (reconstruido a partir del resumen y del contexto; el texto citado no da la definición formal).** Todos los grafos son finitos y simples. Partimos de un grafo semilla $G_0$. En la ronda $t=1,2,\\dots$, con el grafo actual $G_{t-1}$:\n1. **Paso DPG.** Builder elige un emparejamiento $M_t$ de $G_{t-1}$, borra las aristas de $M_t$ y añade un vértice nuevo $w_t$ adyacente a los $2|M_t|$ extremos de $M_t$. Así cada vértice antiguo conserva su grado. El resultado es el *grafo intermedio* $H_t$.\n2. **Partición.** Builder reparte $E(H_t)$ en dos partes $E_1\\sqcup E_2$. Chooser se queda con una de ellas, elegida de forma adversaria, y $G_t$ es el subgrafo generador de $H_t$ con esas aristas.\n\nBuilder **fuerza** $F$ en la ronda $t$ si tiene una estrategia que garantiza, contra cualquier Chooser, que el grafo intermedio $H_t$ admite una partición en la que ambas partes contienen una copia de $F$. De forma equivalente, $F\\subseteq G_t$ pase lo que pase. $\\tau_F(G_0)$ es la menor ronda $t$ en la que Builder puede forzar $F$, y vale $\\infty$ si nunca puede.\n\nPara $k\\ge 3$ se define $\\rho(k)=\\min\\{\\tau_{K_k}(G_0): G_0 \\text{ sin triángulos}\\}$, con $\\rho(k)=\\infty$ si el conjunto es vacío.\n\n**Hechos conocidos (del artículo).**\n- $\\rho(3)=1$: desde $C_4$ se fuerza un triángulo en una ronda.\n- $\\rho(4)=3$.\n- $\\rho(k)\\ge k-1$ para todo $k\\ge 4$.\n\n**Conjetura.** Para todo $k\\ge 3$, $\\rho(k)<\\infty$. Es decir, para cada $k$ existe una semilla sin triángulos desde la que Builder puede forzar $K_k$.\n\n**Ambigüedades a confirmar en la fuente.**\n- Si el emparejamiento puede ser vacío.\n- Si una de las partes de la partición puede ser vacía.\n- Si el tiempo cuenta la ronda en la que aparecen dos copias en el intermedio o la ronda siguiente.\n- Si el grafo final retiene solo la parte elegida o todo $H_t$.\n\nNinguna de estas variantes debería afectar a la finitud de $\\rho(k)$, pero conviene confirmarlas.",
+   "source_tex": "\\label{conj:universality}\nFor every $k\\ge 3$,\n\\[\n\\rhoK(k)<\\infty.\n\\]\nEquivalently, every clique can be forced from some triangle-free seed.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2605.26695-02",
+   "label": "conj:amplifier",
+   "attribution": "Supported-clique amplification",
+   "statement": "**The game (London 2026; degree-preserving variant of the Pettie–Tardos–Walczak Builder–Chooser game).** All graphs are finite and simple. A position is a graph $G$. One round goes as follows.\n(1) **DPG step.** Builder picks a matching $M=\\{a_1b_1,\\dots,a_mb_m\\}$ of the current graph. All edges of $M$ are deleted, and a new vertex $w$ is added that is adjacent to every endpoint $a_1,b_1,\\dots,a_m,b_m$. Every vertex keeps its degree, and $w$ has degree $2m$.\n(2) **Split.** Builder partitions the entire edge set of the resulting graph into two parts $E_1\\sqcup E_2$. Chooser keeps one part, the other part is deleted, and the vertex set stays the same.\n\nFor a graph property or target $\\mathcal P$, Builder **forces** $\\mathcal P$ from $G$ if Builder has a strategy that guarantees the current graph satisfies $\\mathcal P$ after finitely many rounds, whatever Chooser does. $\\tau_{K_r}(G)$ is the least number of rounds in which Builder can force a copy of $K_r$ (a subgraph) from $G$, and it is $\\infty$ if Builder cannot force one.\n\n**Supported copies.** A *supported copy of $K_r$* in $G$ is a pair $(F',S)$ such that:\n- $F'\\subseteq G$ is a subgraph isomorphic to $K_r$;\n- $S\\subseteq E(G)$ is a matching in which every vertex of $F'$ lies in exactly one edge of $S$;\n- the endpoints of $S$-edges that lie outside $F'$ are not in $V(F')$.\n\nTwo supported copies $(F'_1,S_1)$ and $(F'_2,S_2)$ are *compatible* if $V(F'_1)\\cap V(F'_2)=\\emptyset$ and $S_1\\cup S_2$ is a matching.\n\n**Conjecture (supported-clique amplification).** Let $r\\ge 3$. Suppose there is a triangle-free graph $G$ with $\\tau_{K_r}(G)<\\infty$. Then there is a triangle-free graph $G'$ from which Builder can force a position that contains two compatible supported copies of $K_r$.\n\n(Using a lemma of the paper, two compatible supported copies of $K_r$ force $K_{r+1}$ in one more round. So by induction the conjecture implies that every $K_k$ can be forced from some triangle-free seed.)\n\n**Ambiguities not fixed by the excerpt:**\n- whether the matching may be empty;\n- whether a part of the partition may be empty;\n- whether \"forcing\" asks for the configuration at some moment or at the end of a fixed number of rounds.\n\nThe paper says its proof of $\\rho(4)=3$ amounts to the case $r=3$. So the cases that remain open are $r\\ge 4$.",
+   "source_tex": "\\label{conj:amplifier}\nFor every $r\\ge 3$, if there exists a triangle-free graph $G$ such that\n\\[\n\\tau_{K_r}(G)<\\infty,\n\\]\nthen there exists a triangle-free graph $G'$ such that Builder can force two compatible\nsupported copies of $K_r$ from $G'$.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Games on Graphs"
+}

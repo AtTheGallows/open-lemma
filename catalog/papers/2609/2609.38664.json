@@ -1,0 +1,30 @@
+{
+ "arxiv": "2609.38664",
+ "version": "v4",
+ "title": "The Bias Conjecture for One-Parameter, Non-Isotrivial Elliptic Curve Families",
+ "authors": [
+  "Lucas Chen",
+  "Joshua Im",
+  "Steven J. Miller",
+  "Devayani Pradhan"
+ ],
+ "date": "2026-09-29",
+ "category": "math.AG",
+ "area": "Algebraic Geometry",
+ "abstract": "We investigate Miller's bias conjecture for general one-parameter families of elliptic curves over $\\mathbb{Q}$ with non-constant $j$-invariants. Utilizing methods developed by Michel, we view the second moment as the sum of distinct cohomological components: a main $p^2$ term, a $p^{3/2}$ term arising from the first cohomology over the projective line, and terms of order $p$ or lower corresponding to singular fibers. By assuming the generalized Sato-Tate conjecture, we employ representation and motive theory to demonstrate that the coefficient of the $p^{3/2}$ term averages to zero in the limit. We then independently analyze the lower-order contributions without assuming Sato-Tate. By applying the Chebotarev density theorem and analyzing Galois representations, we show that the contributions to the order $p$ term from additive singular fibers average to a non-positive value. Consequently, the only remaining average contribution to the $p$ term is $-B_pp$, where $B_p$ denotes the number of ``bad'' points where the discriminant vanishes. Because $B_p$ averages to a strictly positive value, the overall coefficient of the $p$ term averages to a strictly negative value in the limit, thereby establishing the bias conjecture for these families.",
+ "problems": [
+  {
+   "id": "2609.38664-02",
+   "label": null,
+   "attribution": null,
+   "statement": "Let $\\mathcal{E}: y^2 = x^3 + A(T)x + B(T)$, with $A,B\\in\\mathbb{Z}[T]$, be a one-parameter family of elliptic curves over $\\mathbb{Q}(T)$ (non-constant, with nonzero discriminant $\\Delta(T)$). For a prime $p$ and $t\\in\\mathbb{F}_p$ let $a_t(p) = -\\sum_{x\\in\\mathbb{F}_p}\\left(\\frac{x^3+A(t)x+B(t)}{p}\\right)$ (so $a_t(p)=p+1-\\#E_t(\\mathbb{F}_p)$ at good fibres), and let the second moment be $\\mathcal{A}_2(p)=\\sum_{t\\in\\mathbb{F}_p} a_t(p)^2$. By Michel (1995), via the Grothendieck–Lefschetz trace formula applied to the $\\ell$-adic sheaf $\\mathcal{F}=R^1\\pi_*\\overline{\\mathbb{Q}}_\\ell$ of the associated elliptic surface (more precisely to $\\mathcal{F}\\otimes\\mathcal{F}$ / $\\mathrm{Sym}^2\\mathcal{F}$), one has a canonical decomposition\n$$\\mathcal{A}_2(p) = \\sum_{w} \\mathcal{C}_{w,p}\\, p^{w/2},$$\nwhere the $w=4$ term is the main term $p^2$ (coefficient 1), the $w=3$ term arises from $H^1_c(\\mathbb{P}^1,\\cdot)$ (its coefficient is a normalized trace of Frobenius on that cohomology, bounded in terms of the family), and the terms with $w\\le 2$ arise from the singular fibres (points where $\\Delta$ vanishes, including additive/multiplicative reduction contributions). The coefficients $\\mathcal{C}_{w,p}$ are the ones attached to this cohomological decomposition (the paper notes that a $w=3$ coefficient of size $O(p^{-1/2})$ is still counted as part of the $w=3$ term, not the $w=2$ term).\n\nConjecture (refined bias conjecture). Let $w_0$ be the largest $w<4$ such that $\\mathcal{C}_{w,p}$ does not average to $0$ over primes, i.e. such that $\\lim_{X\\to\\infty}\\frac{1}{\\pi(X)}\\sum_{p\\le X}\\mathcal{C}_{w,p}\\neq 0$ (or fails to be $0$). Then this average of $\\mathcal{C}_{w_0,p}$ over primes is strictly negative.\n\nAmbiguities: the precise definition of the coefficients $\\mathcal{C}_{w,p}$ depends on the cohomological decomposition (implicit in Michel and Kazalicki–Naskręcki) and is not fully spelled out in the excerpt; \"averages\" is interpreted as the natural-density average over primes $p\\le X$ as $X\\to\\infty$; the class of families (all one-parameter families, including isotrivial ones, vs. only non-constant $j$) is implicitly \"the same conditions\" as Miller's original bias conjecture. The paper proves this conditionally on generalized Sato–Tate for families with non-constant $j$-invariant; the general statement (e.g. isotrivial families) remains open.",
+   "source_tex": "Let $\\Cc_{w,p}$ be the coefficient of $p^{w/2}$ in the cohomological decomposition of the second moment. For the largest $w<4$ where $\\Cc_{w,p}$ does not average to $0$, $\\Cc_{w,p}$ instead averages to less than $0$ over the primes.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Enumerative & Moduli"
+}

@@ -1,0 +1,41 @@
+{
+ "arxiv": "2610.28768",
+ "version": "v1",
+ "title": "Schäffer's conjecture for even $k \\le 42$",
+ "authors": [
+  "Imin Chen",
+  "Stephen Choi",
+  "James Houle"
+ ],
+ "date": "2026-10-20",
+ "category": "math.NT",
+ "area": "Number Theory",
+ "abstract": "In 1956, Schäffer made a conjecture on the whole number solutions to the Diophantine equation $S_k(x):=1^k+2^k+\\cdots+x^k=y^n$. In this paper we show how for even $k$, we can descend to a long list of three coupled equations of the form $Ax^p-By^p=1$, where $A,B\\in\\mathbb{Q}$. To this system, we apply the modular method, linear forms in logarithms, and local methods. As a result, we prove Schäffer's conjecture for even $k \\le 42$.",
+ "problems": [
+  {
+   "id": "2610.28768-01",
+   "label": "main",
+   "attribution": null,
+   "statement": "For positive integers $k$ and $x$, let $S_k(x)=1^k+2^k+\\cdots+x^k$. \\textbf{Conjecture (Schäffer, 1956).} Consider the equation $S_k(x)=y^n$ with $x,y,k,n\\in\\mathbb{N}=\\{1,2,3,\\dots\\}$ and $n\\ge 2$. If $(k,n)\\notin\\{(1,2),(3,2),(3,4),(5,2)\\}$, its only solutions are the trivial solutions $(x,y)=(1,1)$, valid for every $k,n$, and the single sporadic solution $(x,y,k,n)=(24,70,2,2)$, since $1^2+\\cdots+24^2=4900=70^2$. For each of the four exceptional pairs $(k,n)$ there are infinitely many solutions $(x,y)$. Convention: we read $\\mathbb{N}$ as the positive integers. The source does not say this explicitly, but if $x=0$ were allowed, $(0,0)$ would be another trivial solution. Known status: the conjecture is open in general. Prior work proves it for even $k\\le 58$ with $n=2$ (Jacobson–Pintér–Walsh), for odd $k<170$ with $n$ even (Pintér), and in further cases (Bennett–Győry–Pintér). This paper proves it for every $n$ when $k$ is even and $k\\le 42$.",
+   "source_tex": "\\textit{(Sch\\\"affer's Conjecture)} Let $S_k(x) = 1^k + 2^k + \\cdots + x^k$. Then the only solutions to the equation\n    \\begin{equation}\n        \\label{main}\n        S_k(x) = y^n\n    \\end{equation}\n    in $x, y, k, n \\in \\N$ and $n \\ge 2$ is the trivial solution $(x,y,k,n) = (1,1,k,n)$ unless\n    \\begin{equation}\n        \\label{infinite-families}\n        (k,n) \\in \\left\\{ (1,2), (3,2), (3,4), (5,2) \\right\\},\n    \\end{equation}\n    in which case there are infinitely many solutions in $x,y \\in \\N$, or\n    \\[\n        (x,y,k,n) = (24,70,2,2).\n    \\]",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2610.28768-02",
+   "label": "abc-fermat",
+   "attribution": null,
+   "statement": "Let $a,b,c$ be non-zero, pairwise coprime integers such that there is no relation $\\epsilon_1 a+\\epsilon_2 b+\\epsilon_3 c=0$ with $(\\epsilon_1,\\epsilon_2,\\epsilon_3)\\in\\{-1,0,1\\}^3\\setminus\\{(0,0,0)\\}$ (this excludes the cases with evident solutions of the form $x,y,z\\in\\{-1,0,1\\}$). Conjecture (Kraus): there is a constant $g(a,b,c)$ such that for every prime $p>g(a,b,c)$ the equation $a x^p+b y^p+c z^p=0$ has a local obstruction, i.e. there is some place (in practice an auxiliary prime $q$) at which the equation has no non-trivial local solution of the relevant type, which rules out non-trivial primitive integer solutions $(x,y,z)$, $\\gcd(x,y,z)=1$, $xyz\\neq 0$. Ambiguity: the source does not define \"local obstruction\" precisely. The most plausible reading, following Kraus, is that there is a prime $q$ such that the equation has no solution modulo $q$ (or in $\\mathbb{Z}_q$) with $q\\nmid xyz$, or no primitive solution in $\\mathbb{Z}_q$. The paper notes that for a prime $q\\nmid pabc$ this requires $q\\equiv 1 \\pmod p$ and $q<((p-1)(p-2))^2$.",
+   "source_tex": "Let $a,b,c$ be non-zero pairwise coprime integers which do not satisfy a linear relation with coefficients in $\\left\\{ -1, 0, 1 \\right\\}$. There is a constant $g(a,b,c)$ such that for all primes $p > g(a,b,c)$, the equation\n  \\begin{equation}\n  \\label{abc-fermat}\n      a x^p + b y^p + c z^p = 0\n  \\end{equation}\n  has a local obstruction.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Diophantine Problems"
+}

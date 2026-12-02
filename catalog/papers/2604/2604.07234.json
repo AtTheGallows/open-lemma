@@ -1,0 +1,40 @@
+{
+ "arxiv": "2604.07234",
+ "version": "v1",
+ "title": "The Random Subsequence Model and Uniform Codes for the Deletion Channel",
+ "authors": [
+  "Ryan Jeong",
+  "Francisco Pernice"
+ ],
+ "date": "2026-04-08",
+ "category": "cs.IT",
+ "area": "Computer Science",
+ "abstract": "We introduce the Random Subsequence Model, a spin glass model on pairs of random strings $(X,Y) \\in \\{0,1\\}^N \\times \\{0,1\\}^M$ whose partition function counts subsequence embeddings of $Y$ into $X$. We study two variants: the null model, where $X$ and $Y$ are independent and uniform, and the planted model, where $X$ is uniform and $Y$ is a uniformly-random length-$M$ subsequence of $X$. We connect the Random Subsequence Model to longstanding problems in various fields, including the best rate achievable by uniformly-random codes in the deletion channel, the longest common subsequence problem between two random strings, and models of directed polymers in statistical physics. In the regime where $N,M\\to\\infty$ at a fixed ratio $α= M/N \\in (0,1)$, we exhibit strict asymptotic separations between the null annealed free energy and the quenched free energies of the null and planted models at all values of the density parameter $α$. This suggests that these models are in a spin glass phase at zero temperature throughout the entire dense regime. As a consequence, we show that uniformly-random codes achieve a positive rate in the deletion channel for all deletion probabilities $p\\in [0,1),$ settling multiple conjectures of the second author, Isik and Weissman (2024) and proving the first such positive rate result for the regime $p \\geq 1/2$. We also give an exact analytic formula for the annealed free energy of the planted model for all values of the density parameter. This implies a corresponding analytic upper bound on the best rate achievable by uniformly-random codes in the deletion channel, complementing the lower bound from our first result. Our upper and lower bounds for the capacity of the deletion channel under uniform codes are far closer to each other than the best known upper and lower bounds for the capacity of the deletion channel.",
+ "problems": [
+  {
+   "id": "2604.07234-01",
+   "label": "conj:planted-jensen-gap",
+   "attribution": null,
+   "statement": "For binary strings $X\\in\\{0,1\\}^N$, $Y\\in\\{0,1\\}^M$ ($M\\le N$), let the partition function be the number of subsequence embeddings of $Y$ into $X$:\n$$Z_{X,Y}=\\#\\{(i_1<i_2<\\dots<i_M)\\subseteq[N] : X_{i_j}=Y_j\\ \\forall j\\}.$$\nPlanted model: $X$ is uniform on $\\{0,1\\}^N$, and $Y$ is obtained by choosing a uniformly random $M$-subset $S\\subseteq[N]$ and setting $Y=X|_S$ (so $Z_{X,Y}\\ge 1$). Fix $\\alpha\\in(0,1)$ and let $M=M(N)$ with $M/N\\to\\alpha$ (e.g. $M=\\lfloor\\alpha N\\rfloor$). Define the planted quenched and planted annealed free energies\n$$f_{\\mathrm{pl}}(\\alpha)=\\lim_{N\\to\\infty}\\frac1N\\,\\mathbb E_{\\mathrm{pl}}[\\log Z_{X,Y}],\\qquad f^{\\mathrm{ann}}_{\\mathrm{pl}}(\\alpha)=\\lim_{N\\to\\infty}\\frac1N\\log \\mathbb E_{\\mathrm{pl}}[Z_{X,Y}]$$\n(the paper treats these limits as existing; it gives an explicit formula for the annealed one, $f^{\\mathrm{ann}}_{\\mathrm{pl}}(\\alpha)=-\\log x_\\alpha-\\alpha\\log y_\\alpha$ with $x_c,y_c$ the explicit algebraic quantities from its Theorem on the annealed planted free energy, up to the normalization used there). Equivalently, by Nishimori, $\\mathbb E_{\\mathrm{pl}}[Z]=\\mathbb E_{\\mathrm{null}}[Z^2]/\\mathbb E_{\\mathrm{null}}[Z]$ with $X,Y$ independent uniform.\n\nConjecture: for every $\\alpha\\in(0,1)$, $f_{\\mathrm{pl}}(\\alpha)<f^{\\mathrm{ann}}_{\\mathrm{pl}}(\\alpha)$ (strict inequality; the non-strict one is Jensen). Motivation: $f_{\\mathrm{pl}}(1-p)$ determines the best rate of uniformly random codes on the binary deletion channel with deletion probability $p$, and the analogous strict gap for the null model is proved in the paper.",
+   "source_tex": "\\label{conj:planted-jensen-gap}\n    It holds for any $\\alpha \\in (0, 1)$ that\n    \\begin{align*}\n        \\fpl(\\alpha) < \\fplann(\\alpha).\n    \\end{align*}",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2604.07234-02",
+   "label": "conj:MF-rank-one-comp",
+   "attribution": null,
+   "statement": "**General partition function.** Let $B=(B_{ij})\\in\\mathbb{R}_{\\ge 0}^{N\\times M}$ with $M\\le N$. Define $Z_{n,m}$ for $0\\le m\\le n$ by $Z_{n,0}=1$, $Z_{n,m}=0$ for $m>n$, and\n$$Z_{n,m}=B_{n,m}\\,Z_{n-1,m-1}+Z_{n-1,m}.$$\nEquivalently, $Z_{N,M}(B)=\\sum_{1\\le i_1<\\dots<i_M\\le N}\\prod_{j=1}^M B_{i_j,j}$, where the sum runs over all strictly increasing maps $[M]\\to[N]$.\n\n**Models.**\n- *Null Random Subsequence Model:* $X\\in\\{0,1\\}^N$ and $Y\\in\\{0,1\\}^M$ are independent and uniform, and $B_{ij}=\\mathbf 1\\{X_i=Y_j\\}$. Then $Z_{N,M}$ counts the embeddings of $Y$ as a subsequence of $X$. This $B$ is a \"rank-one\" structured matrix.\n- *Bernoulli Matching Model (BMM):* the $B_{ij}$ are i.i.d. $\\mathrm{Unif}\\{0,1\\}$.\n- *Strict-Weak polymer $\\mathrm{SW}(a,b)$:* the $B_{ij}$ are i.i.d. $\\mathrm{Gamma}(a,b)$, with $(a,b)=(1,1/2)$. This is an exponential law. The text does not say whether $b=1/2$ is a rate (mean $2$) or a scale (mean $1/2$).\n\n**Free energies.** For $\\alpha=M/N$ fixed with $N\\to\\infty$, each quenched free energy is $f(\\alpha)=\\lim_{N\\to\\infty}\\frac1N\\mathbb E\\log Z_{N,\\lfloor\\alpha N\\rfloor}$, assuming the limit exists. This gives $f_{\\mathrm{null}}(\\alpha)$, $f^{\\mathrm{BMM}}(\\alpha)$ and $f^{\\mathrm{SW}(1,1/2)}(\\alpha)$.\n\n**Conjecture (Jeong–Pernice).** For all $\\alpha\\in[0,1]$,\n$$f_{\\mathrm{null}}(\\alpha)\\le f^{\\mathrm{BMM}}(\\alpha)\\le f^{\\mathrm{SW}(1,1/2)}(\\alpha).$$\n\n**Ambiguities, stated explicitly:**\n1. Normalisation: $1/N$ versus $1/M$, and possibly a convention involving $\\log\\binom{N}{M}$. The excerpt does not define it.\n2. Gamma parametrisation: rate versus scale.\n3. In the null model and in BMM, $Z=0$ with positive probability, and for $\\alpha$ above a threshold (about $1/2$, or the LCS constant) it is $0$ with high probability. So $\\mathbb E\\log Z=-\\infty$ there. The paper presumably uses a convention (e.g. conditioning on $Z>0$, or the value $-\\infty$) that the excerpt does not show.",
+   "source_tex": "\\label{conj:MF-rank-one-comp}\n    For all $\\alpha \\in [0,1]$, it holds that\n    \\begin{align*}\n        f_{\\mathrm{null}}(\\alpha)\\leq f^{\\mathrm{BMM}}(\\alpha) \\leq f^{\\mathrm{SW}(1,1/2)}(\\alpha).\n    \\end{align*}",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Information & Coding Theory"
+}

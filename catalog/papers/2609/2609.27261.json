@@ -1,0 +1,65 @@
+{
+ "arxiv": "2609.27261",
+ "version": "v1",
+ "title": "The intersection of local Arthur packets for even orthogonal groups and applications",
+ "authors": [
+  "Alexander Hazeltine",
+  "Baiying Liu",
+  "Chi-Heng Lo"
+ ],
+ "date": "2026-09-23",
+ "category": "math.RT",
+ "area": "Algebra",
+ "abstract": "We give algorithms to explicitly compute local Arthur packets and their intersections for even orthogonal groups $G_n$ over $p$-adic fields using extended multi-segments. In addition, we provide an algorithm which determines whether a representation of $G_n$ lies in a local Arthur packet. As applications, these results are used to identify distinguished parameters, prove the closure ordering conjecture, the enhanced Shahidi conjecture, the weak local Arthur packet conjecture, and the good parity unitary dual conjecture for $G_n$.",
+ "problems": [
+  {
+   "id": "2609.27261-02",
+   "label": "conj closure",
+   "attribution": null,
+   "statement": "Let $F$ be a non-Archimedean local field and $\\mathrm{G}$ a connected reductive group over $F$, $G=\\mathrm{G}(F)$. Assume a theory of local Arthur packets for $G$ exists as in Arthur's conjecture [Art89, Conj. 6.1]: to each local Arthur parameter $\\psi: W_F\\times \\SL_2(\\BC)\\times\\SL_2(\\BC)\\to {}^L G$ (bounded on $W_F$) there is a finite multiset $\\Pi_\\psi$ of irreducible admissible representations of $G$, and $\\phi_\\psi(w)=\\psi(w,\\mathrm{diag}(|w|^{1/2},|w|^{-1/2}),\\mathrm{diag}(|w|^{1/2},|w|^{-1/2}))$ is the associated $L$-parameter. A representation $\\pi$ is of Arthur type if $\\Psi(\\pi):=\\{\\psi:\\pi\\in\\Pi_\\psi\\}\\neq\\emptyset$; $\\phi_\\pi$ is its $L$-parameter (local Langlands correspondence). For an infinitesimal character $\\lambda$, the $L$-parameters $\\Phi_\\lambda(G)$ with infinitesimal character $\\lambda$ correspond bijectively to orbits of $H_\\lambda=Z_{\\widehat G}(\\lambda(\\mathrm{Frob}))$ on the Vogan variety $V_\\lambda=\\{X\\in\\widehat{\\mathfrak g}: \\mathrm{Ad}(\\lambda(\\mathrm{Frob}))X=q^{-1}X\\}$ (roughly; $\\phi\\mapsto C_\\phi$, the orbit of the nilpotent $X_\\phi$ coming from $d\\phi$ of the $\\SL_2$). The closure ordering is $\\phi_1\\geq_C\\phi_2$ iff $\\overline{C_{\\phi_1}}\\supseteq C_{\\phi_2}$; restrict to Arthur parameters via $\\psi\\mapsto\\phi_\\psi$ (all members of $\\Pi_\\psi$ share the infinitesimal character of $\\phi_\\psi$). Conjecture: for every $\\pi$ of Arthur type there exist unique $\\psi^{max}(\\pi),\\psi^{min}(\\pi)\\in\\Psi(\\pi)$ such that for every $\\psi\\in\\Psi(\\pi)$,\n$$\\phi_\\pi\\geq_C\\phi_{\\psi^{max}(\\pi)}\\geq_C\\phi_\\psi\\geq_C\\phi_{\\psi^{min}(\\pi)}.$$\n(For disconnected groups such as $\\OO(W_n)$ one uses $\\widehat{G}$-conjugacy and $H_\\lambda$-orbits instead of $H_\\lambda^\\circ$-orbits; the present paper proves this analogue for even orthogonal groups $G_n$. It was previously proved for $\\Sp_{2n}$ and split $\\SO_{2n+1}$ in HLLZ25. The general case for arbitrary connected reductive $G$ remains open and depends on the existence of the Arthur packet theory.)",
+   "source_tex": "{HLLZ25}}]\\label{conj closure}\nLet $\\mathrm{G}$ be a connected reductive group defined over a non-Archimedean local field $F$. Assume that there is a local Arthur packets theory for $G=\\mathrm{G}(F)$ as conjectured in \\cite[Conjecture 6.1]{Art89}. Let $\\pi$ be an irreducible admissible representation of $G$ which is of Arthur type. Then, there are unique elements $\\psi^{max}(\\pi)$ and $\\psi^{min}(\\pi)$ in $\\Psi(\\pi)$ such that\n\\begin{align*}\n  \\phi_{\\pi} \\geq_C   \\phi_{\\psi^{max}(\\pi)} \\geq_C \\phi_\\psi \\geq_C \\phi_{\\psi^{min}(\\pi)},\n\\end{align*}\nfor any local Arthur parameter $\\psi \\in \\Psi(\\pi)$.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2609.27261-03",
+   "label": "conj enhanced Shahidi",
+   "attribution": null,
+   "statement": "Let $F$ be a non-archimedean local field of characteristic zero and let $\\mathrm{G}$ be a connected reductive group which is quasi-split over $F$; write $G=\\mathrm{G}(F)$. Assume that a theory of local Arthur packets exists for $G$ as conjectured by Arthur [Art89, Conj. 6.1]. That is, every local Arthur parameter $\\psi: W_F\\times \\mathrm{SL}_2(\\mathbb{C})\\times \\mathrm{SL}_2(\\mathbb{C})\\to {}^L\\mathrm{G}$ (with bounded image on $W_F$) has an associated finite multiset $\\Pi_\\psi$ of irreducible admissible representations of $G$. Here $\\psi$ is called tempered if its restriction to the second (Arthur) $\\mathrm{SL}_2(\\mathbb{C})$ is trivial. Fix a Whittaker datum $\\mathfrak{w}$ for $G$; a representation is generic if it is $\\mathfrak{w}$-generic, i.e. has a nonzero Whittaker functional. Conjecture (Liu–Shahidi [LS22, Conj. 1.5]): a local Arthur parameter $\\psi\\in\\Psi(G)$ is tempered if and only if $\\Pi_\\psi$ contains a generic member.\n\nContext: this is known for split $\\mathrm{Sp}_{2n}$ and split $\\mathrm{SO}_{2n+1}$ ([HLL24], [HLLZ25]). The source paper proves an analogue for the disconnected group $\\mathrm{O}(W_n^+)$, the quasi-split even orthogonal group. For that group, \"generic\" has to be made precise via the extensions $\\mu^{\\pm}$ of the Whittaker character to $\\langle U,c\\rangle$ (see [AG17b, §2.2]). The general conjecture, for arbitrary quasi-split $\\mathrm{G}$, remains open.",
+   "source_tex": "{LS22}}, Enhanced Shahidi Conjecture]\\label{conj enhanced Shahidi}\nLet $\\mathrm{G}$ be a connected reductive group which is quasi-split over $F$. Assume that there is a local Arthur packets theory for $G=\\mathrm{G}(F)$ as conjectured in \\cite[Conjecture 6.1]{Art89}. Then, a local Arthur parameter $\\psi \\in \\Psi(G)$ is tempered if and only if $ \\Pi_{\\psi}$ has a generic member.",
+   "self_contained": false,
+   "well_known": true,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2609.27261-04",
+   "label": "conj weak local A-packets",
+   "attribution": null,
+   "statement": "Let $F$ be a $p$-adic field with $p$ sufficiently large, and let $G$ be a connected reductive group over $F$ that is an inner form of a split group. Let $\\widehat G(\\mathbb C)$ be its complex dual group. Let $\\Pi_{\\mathrm{unip}}(G)$ be the set of irreducible smooth representations of $G(F)$ with unipotent cuspidal support. Lusztig's local Langlands correspondence attaches to each $\\pi\\in\\Pi_{\\mathrm{unip}}(G)$ an unramified $L$-parameter $\\phi_\\pi$ (trivial on inertia) and an irreducible character $\\varepsilon_\\pi$ of the component group $A_{\\phi_\\pi}$. For an unramified $L$-parameter $\\phi$, let $\\lambda_\\phi$ denote its infinitesimal character (the restriction of $\\phi$ to $W_F$, together with the diagonal $\\mathrm{SL}_2$ data, as in the paper). Set $\\Pi_{\\lambda}(G)=\\{\\pi\\in\\Pi_{\\mathrm{unip}}(G):\\lambda_{\\phi_\\pi}=\\lambda\\}$. For a nilpotent orbit $\\mathcal O\\subset\\mathrm{Lie}\\,\\widehat G(\\mathbb C)$, let $\\phi_{\\mathcal O}$ be the tempered $L$-parameter that is trivial on $W_F$ and whose $\\mathrm{SL}_2$ part corresponds to $\\mathcal O$ via Jacobson–Morozov, and put $\\lambda_{\\mathcal O}:=\\lambda_{\\phi_{\\mathcal O}}$. Let $\\mathrm{WF}(\\pi)$ be the geometric wavefront set of $\\pi$ and $d_{BV}$ the Barbasch–Vogan duality. The weak local Arthur packet is\n$$\\Pi^{\\mathrm{weak}}_{\\mathcal O}(G):=\\{\\pi\\in\\Pi_{\\lambda_{\\mathcal O}}(G): \\mathrm{WF}(\\pi)=\\{d_{BV}(\\mathcal O)\\}\\}$$\n(equivalently $\\mathrm{WF}(\\pi)\\le d_{BV}(\\mathcal O)$, by the Ciubotaru–Mason-Brown–Okada wavefront formula).\n\nConjecture (CMO). Assume $G$ has a theory of local Arthur packets. Then for every nilpotent orbit $\\mathcal O$ of $\\widehat G(\\mathbb C)$, $\\Pi^{\\mathrm{weak}}_{\\mathcal O}(G)$ is a union of local Arthur packets of $G$.\n\nRemarks: it is not specified exactly which local Arthur packets are meant (presumably those of Arthur parameters with infinitesimal character $\\lambda_{\\mathcal O}$), and for general $G$ the statement depends on a hypothetical theory of Arthur packets. Known cases: split $\\mathrm{SO}_{2n+1}$ and $\\mathrm{Sp}_{2n}$ for $p\\gg0$ (Liu–Lo, Gaetz–Okada); the minimal distinguished orbit of $F_4$ in a modified form using ABV packets; this paper proves it for even orthogonal groups $G_n$.",
+   "source_tex": "\\label{conj weak local A-packets}\n    Assume that there is a theory of local Arthur packets for $G$. Then $ \\Pi_{\\cO}^{\\weak}(G)$ is a union of local Arthur packets of $G$.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2609.27261-05",
+   "label": "conj weak LAP Lpar",
+   "attribution": null,
+   "statement": "Let $F$ be a $p$-adic field and $G$ a connected reductive group over $F$ (in the paper, a pure inner form of a split group), with complex dual group $\\widehat G$ and Lie algebra $\\widehat{\\mathfrak g}$. Let $\\mathcal O\\subset\\widehat{\\mathfrak g}$ be a nilpotent orbit (in the paper's context, relevant to the weak local Arthur packet conjecture; whether $\\mathcal O$ must be special is not stated in the excerpt). Choose an $\\mathfrak{sl}_2$-triple $(e,h,f)$ with $e\\in\\mathcal O$ and let $\\lambda_{\\mathcal O}=\\tfrac12 h$ be the associated (real, unramified) infinitesimal character; let $\\phi_{\\mathcal O}$ be the L-parameter that is trivial on $W_F$ (up to $|\\cdot|^{\\lambda_{\\mathcal O}}$) and given on $\\mathrm{SL}_2(\\mathbb C)$ by the triple, i.e. $\\phi_{\\mathcal O}$ has orbit $\\mathcal O_{\\phi_{\\mathcal O}}=\\mathcal O$. Let $\\Phi_{\\lambda_{\\mathcal O}}(G)$ be the set of ($\\widehat G$-conjugacy classes of, $G$-relevant) L-parameters $\\phi:W_F\\times\\mathrm{SL}_2(\\mathbb C)\\to{}^LG$ with infinitesimal character $\\lambda_{\\mathcal O}$. For $\\phi$ let $\\mathcal O_\\phi$ be the nilpotent orbit of $d\\phi|_{\\mathrm{SL}_2}\\begin{pmatrix}0&1\\\\0&0\\end{pmatrix}$. Let $d_{BV}$ be the Barbasch–Vogan duality from nilpotent orbits of $\\widehat{\\mathfrak g}$ to (special) nilpotent orbits of $\\mathfrak g$, which is order-reversing. Define\n$$\\Phi_{\\mathcal O}(G)=\\{\\phi\\in\\Phi_{\\lambda_{\\mathcal O}}(G):\\ d_{BV}(\\mathcal O_\\phi)=d_{BV}(\\mathcal O)\\}.$$\n(Note: all such $\\phi$ satisfy $\\phi_{\\mathcal O}\\ge_C\\phi$ in the closure ordering of the Vogan variety.)\nConjecture: every $\\phi\\in\\Phi_{\\mathcal O}(G)$ is of Arthur type, i.e. there is a local Arthur parameter $\\psi:W_F\\times\\mathrm{SL}_2(\\mathbb C)\\times\\mathrm{SL}_2(\\mathbb C)\\to{}^LG$ (bounded on $W_F$) with $\\phi=\\phi_\\psi$, where $\\phi_\\psi(w,x)=\\psi\\big(w,x,\\mathrm{diag}(|w|^{1/2},|w|^{-1/2})\\big)$.\nKnown: true for $\\mathrm{Sp}_{2n},\\mathrm{SO}_{2n+1},\\mathrm{O}_{2n}$ (Liu–Lo) and for the minimal distinguished orbit of $F_4$. Some conventions (exact definition of $\\Phi_{\\lambda_{\\mathcal O}}$, whether $\\mathcal O$ is required special, choice of normalization) are taken from earlier parts of the paper not included in the excerpt.",
+   "source_tex": "\\label{conj weak LAP Lpar}\n    The set $\\Phi_{\\cO}(G)$ consists of $L$-parameters of Arthur type.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Representation Theory"
+}

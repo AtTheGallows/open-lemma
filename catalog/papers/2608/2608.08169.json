@@ -1,0 +1,27 @@
+{
+ "arxiv": "2608.08169",
+ "version": "v2",
+ "title": "The lower-bound problem for regular induced subgraphs of type-based random graphs",
+ "authors": [
+  "Ariel Edgardo Levy"
+ ],
+ "date": "2026-08-08",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "For a graph G let F(G) denote the largest order of a regular induced subgraph of G, and let f(n) = min{F(G) : |V(G)| = n}. A problem of Erdos, Fajtlowicz and Staton asks whether f(n)/log n -> infinity. Dyson and McKay have recently proved f(n) <= (sqrt(2e)+o(1)) sqrt(n) via a type-based random model (arXiv:2604.08215). This paper concerns the opposite direction within the type-based family. We conjecture that every model of the family satisfies F(G) >= (sqrt(2e)-o(1)) sqrt(n) asymptotically almost surely, so that sqrt(2e) is the optimal constant obtainable from the family, and we prove the corresponding statement at exponent level -- F(G) >= n^{1/2-eps} -- conditionally on two explicitly stated hypotheses: a local limit lower bound for inhomogeneous degree sequences, and a correlation estimate at sublinear overlaps. The complementary overlap range, including full overlap, requires no correlation hypothesis. We further record the exact-curvature first-moment computation that independently identifies sqrt(2e), including a uniform trace bound on its determinant correction, and certified exact computations at orders up to 48 consistent with the predicted crossover F ~ min(n^{2/3}, sqrt(n/L)). This version substantially revises v1; see the note in Section 1.",
+ "problems": [
+  {
+   "id": "2608.08169-01",
+   "label": "conj:main",
+   "attribution": null,
+   "statement": "All graphs are finite and simple. For a graph $G$, let $F(G)$ be the largest order of an induced subgraph of $G$ that is regular, meaning all its vertices have the same degree. Fix $0<p_0<1/2$. Let $W:[0,1]^2\\to[p_0,1-p_0]$ be symmetric and Lipschitz, and let $L$ be its least Lipschitz constant. Assume $L>0$, so $W$ is not constant. The type-based random graph $G\\sim\\mathcal G(n,W)$ is built as follows: draw $x_1,\\dots,x_n$ i.i.d. uniform on $[0,1]$, then for each pair $i<j$ independently join $i\\sim j$ with probability $W(x_i,x_j)$.\n\n**Conjecture.** For every such $W$ (with $W$, $p_0$, $L$ fixed and $n\\to\\infty$), asymptotically almost surely\n$$F(G)\\ge(\\sqrt{2e}-o(1))\\sqrt n.$$\n\nContext: Dyson–McKay proved $f(n)=\\min_{|V(G)|=n}F(G)\\le(\\sqrt{2e}+o(1))\\sqrt n$ using a model of essentially this kind. The conjecture says that no fixed $W$ in this family does better. The family excludes discontinuous or step kernels, kernels taking the values $0$ or $1$, and $n$-dependent kernels.\n\nPossible ambiguity to report: the abstract mentions a predicted crossover $F\\sim\\min(n^{2/3},\\sqrt{n/L})$. Read literally, for fixed but large $L$, $\\sqrt{n/L}$ could fall below $\\sqrt{2e}\\sqrt n$, which would contradict the conjecture's uniform constant. The text does not settle how the constant depends on $L$. That heuristic should probably be read only up to constants or as $L$ varies with $n$, but this needs checking against the original paper.",
+   "source_tex": "\\label{conj:main}\nLet $W$ be as in Definition~\\ref{def:model} with $L>0$ and let $G\\sim\\mathcal G(n,W)$.\nThen asymptotically almost surely\n\\[\n  F(G)\\;\\ge\\;(\\sqrt{2e}-o(1))\\sqrt n .\n\\]",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Random & Probabilistic"
+}

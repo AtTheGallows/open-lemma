@@ -1,0 +1,30 @@
+{
+ "arxiv": "2610.34772",
+ "version": "v1",
+ "title": "The $e$-expansion of integral form Macdonald polynomials",
+ "authors": [
+  "Jim Haglund",
+  "Jang Soo Kim",
+  "Jaeseong Oh",
+  "Meesue Yoo"
+ ],
+ "date": "2026-10-26",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "In this paper, we investigate the expansion of the integral form Macdonald polynomials $J_μ(x;q,t)$ in the elementary symmetric function basis. Motivated by the connection between chromatic symmetric functions and LLT polynomials, we conjecture the $e$-positivity of a normalization of $J_μ(x;q,t)$. We verify the conjecture when $μ$ is either a hook or a two-column partition. In the hook case, we express the $e$-coefficients as weighted sums over compositions. In the two-column case, we derive explicit formulas for the $e$-coefficients.",
+ "problems": [
+  {
+   "id": "2610.34772-01",
+   "label": "conj:epositivity",
+   "attribution": null,
+   "statement": "Let $J_\\mu(x;q,t)$ be Macdonald's integral form Macdonald polynomial indexed by a partition $\\mu\\vdash n$: $J_\\mu = c_\\mu(q,t)P_\\mu(x;q,t)$, with $c_\\mu(q,t)=\\prod_{s\\in\\mu}(1-q^{a(s)}t^{l(s)+1})$, where $a(s)$ and $l(s)$ are the arm and leg lengths and $P_\\mu$ is the monic Macdonald $P$-function. Equivalently (Macdonald's identity, as used in the paper), $J_\\mu(x;q,t^{-1}) = t^{-\\sum_{i\\ge1} i\\mu_i}\\,\\tilde H_\\mu[(t-1)X;q,t]$, where $\\tilde H_\\mu$ is the modified Macdonald polynomial and $[\\,\\cdot\\,]$ denotes plethysm. Let $e_\\lambda$ be the elementary symmetric functions.\n\nConjecture (Haglund–Kim–Oh–Yoo): for every partition $\\mu$ with $|\\mu|=n$ and every positive integer $k$, the symmetric function\n$$F_{\\mu,k}(x;q) := q^{k\\sum_{i\\ge1} i\\mu_i}\\,\\frac{J_\\mu(x;q,q^{-k})}{(q-1)^{n}}$$\nis $e$-positive. That is, when we write $F_{\\mu,k}=\\sum_{\\lambda\\vdash n} a_{\\mu,\\lambda}^{(k)}(q)\\,e_\\lambda$, every coefficient $a^{(k)}_{\\mu,\\lambda}(q)$ is a polynomial in $q$ with nonnegative integer coefficients.\n\nNote on ambiguity: the source only says \"$e$-positive\". By analogy with the Shareshian–Wachs conjecture cited there, we read this as coefficients in $\\mathbb{Z}_{\\ge0}[q]$. It is implicit that the division by $(q-1)^n$ and the power of $q$ give polynomials, not just rational functions or Laurent polynomials. This should be checked. The paper proves the conjecture when $\\mu$ is a hook or has at most two columns.",
+   "source_tex": "\\label{conj:epositivity}\n  For any partition \\( \\mu \\) and any positive integer\n  \\( k \\), the following is \\( e \\)-positive:\n\\begin{equation}\\label{eq:Schurpositivity}\n  q^{k\\sum_{i\\ge1} i \\mu_i}\\frac{J_\\mu (x;q,q^{-k})}{(q-1)^{|\\mu|}}.\n\\end{equation}",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ],
+ "subarea": "Symmetric Functions"
+}
