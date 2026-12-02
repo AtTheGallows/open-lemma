@@ -7,7 +7,7 @@
   // Math is left untouched for KaTeX auto-render.
   function statementHtml(text) {
     const keep = [];
-    let t = String(text || '').replace(/\r/g, '').replace(MATH, (m) => { keep.push(m); return `\u0000${keep.length - 1}\u0000`; });
+    let t = String(text || '').replace(/\r/g, '').replace(/\\\$/g, '\u0001').replace(MATH, (m) => { keep.push(m); return `\u0000${keep.length - 1}\u0000`; });
     t = esc(t)
       .replace(/\\label\{[^}]*\}/g, '')
       .replace(/\*\*([^*\n]+)\*\*/g, '<strong>$1</strong>')
@@ -24,7 +24,8 @@
       });
       return `<p>${out}</p>`;
     });
-    return paras.join('').replace(/\u0000(\d+)\u0000/g, (_, i) => esc(keep[+i]));
+    // an escaped dollar sign gets its own node, so the math renderer never pairs it with another one
+    return paras.join('').replace(/\u0000(\d+)\u0000/g, (_, i) => esc(keep[+i]).replace(/\u0001/g, '\\$')).replace(/\u0001/g, '<span>$</span>');
   }
 
   const STATUS = ['Open', 'Settled in Lean', 'Confirmed by authors'];

@@ -6,6 +6,7 @@ import path from 'node:path';
 import crypto from 'node:crypto';
 import { fileURLToPath } from 'node:url';
 import './src/shared.js';
+import { cleanStatement } from './clean.mjs';
 
 const OL = globalThis.OL;
 const { esc } = OL;
@@ -27,6 +28,7 @@ const papers = [];
       for (const p of f.endsWith('.jsonl') ? text.split('\n').filter(Boolean).map((l) => JSON.parse(l)) : [JSON.parse(text)]) {
         p.key = p.key || p.arxiv; p.source = p.source || 'arxiv';
         p.url = p.url || `https://arxiv.org/abs/${p.arxiv}${p.version || ''}`;
+        for (const q of p.problems || []) if (q.statement) q.statement = cleanStatement(q.statement, p.source);
         papers.push(p);
       }
     }

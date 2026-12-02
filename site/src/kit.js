@@ -10,16 +10,16 @@
     '2611.02749-01': 'Common basis for the N!/2 modules', '2610.42038-01': 'Ehrhart positivity of Berenstein–Zelevinsky polytopes',
     '2609.03827-01': 'Sylvester matroids and linear presentations', '2606.11094-02': 'Curvature CD(0,∞) implies CD(0,d)',
     '2606.02210-02': 'Clique counts in vertex-coloured Turán problems', '2606.03613-03': 'Maximum size of town families mod k',
-    '2607.03243-03': 'Hamilton cycles with few colour changes',
+    '2607.03243-03': 'Hamilton cycles with few colour changes', '2607.22297-01': 'Directions of p² points in AG(4,p)',
   };
   const RESULT = {
     '2606.16642-02': ['Proved', 'swanepoel-tropical-equilateral-dimension'], '2607.12912-02': ['Proved for large n', 'chen-parker-zerbib-stable-hilton-milner'],
     '2611.02749-01': ['Disproved at N = 6', 'khoroshkin-makedonskyi-common-basis'], '2610.42038-01': ['Disproved in type C₃', 'de-loera-mcallister-ehrhart-positivity'],
     '2609.03827-01': ['Disproved by AG(3,3)', 'fouli-et-al-sylvester-linear-presentation'], '2606.11094-02': ['Disproved', 'blachar-pajot-salez-curvature-dimension'],
     '2606.02210-02': ['Disproved for small n', 'frankl-gryaznov-talebanfard-clique-count'], '2606.03613-03': ['Disproved at k = 6', 'zou-town-families-parity'],
-    '2607.03243-03': ['False as stated', 'allen-et-al-hamilton-cycle-colour-changes'],
+    '2607.03243-03': ['False as stated', 'allen-et-al-hamilton-cycle-colour-changes'], '2607.22297-01': ['Part (i) disproved at p = 7', 'alderson-additive-codes-prime-case'],
   };
-  const SENT = {"2606.16642-02": "pending", "2606.02210-02": "notified", "2606.03613-03": "pending", "2606.11094-02": "notified", "2611.02749-01": "notified", "2607.03243-03": "pending", "2607.12912-02": "notified", "2609.03827-01": "notified", "2610.42038-01": "notified"};
+  const SENT = {"2606.16642-02": "pending", "2606.02210-02": "notified", "2606.03613-03": "pending", "2606.11094-02": "notified", "2611.02749-01": "notified", "2607.03243-03": "pending", "2607.12912-02": "notified", "2609.03827-01": "notified", "2610.42038-01": "notified", "2607.22297-01": "pending"};
   const RES = 'https://github.com/Javiops/conjeturas-resultados/tree/main/';
   const cat = (OL.data || fetch(ROOT + 'data/catalog.json' + V).then(function (r) { return r.json(); })).then(function (c) {
     c.problems = []; c.settled = [];

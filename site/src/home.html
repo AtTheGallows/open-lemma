@@ -177,9 +177,9 @@ body { font: 400 16px/1.5 var(--sans); }
     if (!PK.support) { const sent = c.settled.filter(function (s) { return s.sent; }).length; $('prize').innerHTML = '<b class="big">' + sent + '</b><h3>Sent to the authors</h3><p>Every result goes to the people who posed the problem, with your name on it.</p>'; $('nav-prizes').textContent = 'Credit'; }
     const top = c.settled[0], first = c.settled.filter(function (s) { return s.proved; }).pop() || top;
     $('news-list').innerHTML = [
+      ['2 Dec 2026', 'Alderson’s conjecture, part (i), is false', '49 points in AG(4,7) whose directions contain no line, checked in Lean 4. Part (ii) is still open.', (c.settled.filter(function (s) { return s.id === '2607.22297-01'; })[0] || top).lean, 'Lean proof'],
       ['2 Dec 2026', 'Swanepoel’s conjecture is proved', 'The tropical equilateral dimension of ℝⁿ, checked in Lean 4.', (c.settled.filter(function (s) { return s.id === '2606.16642-02'; })[0] || top).url, 'Read the result'],
       ['2 Dec 2026', PK.fmt(c.papers.filter(function (p) { return p.f === 2; }).reduce(function (a, p) { return a + p.p.length; }, 0)) + ' OEIS conjectures added', 'Conjectures left as comments in the On-Line Encyclopedia of Integer Sequences, with Wikipedia’s list of unsolved problems.', '{{PROBLEMS}}', 'Browse them'],
-      ['2 Dec 2026', c.settled.filter(function (s) { return !s.proved; }).length + ' conjectures disproved', 'Counterexamples found by computer search and verified in Lean.', '#results', 'See all results'],
     ].map(function (n) { return '<article><time>' + n[0] + '</time><h4>' + esc(n[1]) + '</h4><p>' + esc(n[2]) + '</p><a href="' + n[3] + '"' + (/^http/.test(n[3]) ? ' target="_blank" rel="noopener"' : '') + '>' + n[4] + '</a></article>'; }).join('');
     show(0); if (!reduce) timer = setInterval(function () { if (!hold && !document.hidden && !document.querySelector('.pk-layer')) show(k + 1); }, 5200);
     // belt of real open problems: plain-text titles only, newest first
