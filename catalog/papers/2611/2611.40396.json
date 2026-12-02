@@ -1,0 +1,52 @@
+{
+ "arxiv": "2611.40396",
+ "version": "v1",
+ "title": "On a class of competition-diffusion-advection systems: multiple species",
+ "authors": [
+  "Mingxuan He",
+  "Peng Zhou"
+ ],
+ "date": "2026-11-30",
+ "category": "math.AP",
+ "area": "Analysis & Dynamics",
+ "abstract": "",
+ "subarea": "Partial Differential Equations",
+ "problems": [
+  {
+   "id": "2611.40396-01",
+   "label": "D.Conj",
+   "attribution": null,
+   "statement": "Given $3\\leq N\\in\\mathbb{N}$ and nonconstant $r=r(x)$ with $\\int_\\Omega r(x)\\mathrm{d}x\\geq0$. If $0<d_1<\\cdots<d_N$, then $(\\theta_{d_1},0,\\cdots,0)$ is globally asymptotically stable among all nonnegative and nontrivial initial data, where $\\theta_{d_1}$ is the unique positive solution of\n$$\n\\begin{cases}\nd_1\\Delta\\theta_{d_1}+\\Big(r(x)-\\theta_{d_1}\\Big)\\theta_{d_1}=0,\\quad&x\\in\\Omega,\\\\\n\\partial_{\\boldsymbol{\\nu}}\\theta_{d_1}=0,\\quad&x\\in\\partial\\Omega.\n\\end{cases}\n$$",
+   "source_tex": "\\label{D.Conj}\nGiven $3\\leq N\\in\\mathbb{N}$ and nonconstant $r=r(x)$ with $\\int_\\Omega r(x)\\mathrm{d}x\\geq0$. If $0<d_1<\\cdots<d_N$, then $(\\theta_{d_1},0,\\cdots,0)$ is globally asymptotically stable among all nonnegative and nontrivial initial data, where $\\theta_{d_1}$ is the unique positive solution of\n$$\n\\begin{cases}\nd_1\\Delta\\theta_{d_1}+\\Big(r(x)-\\theta_{d_1}\\Big)\\theta_{d_1}=0,\\quad&x\\in\\Omega,\\\\\n\\partial_{\\boldsymbol{\\nu}}\\theta_{d_1}=0,\\quad&x\\in\\partial\\Omega.\n\\end{cases}\n$$",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2611.40396-02",
+   "label": "Conj.Ban",
+   "attribution": null,
+   "statement": "Given $(r,P)$ satisfying {\\bf(H)} and $\\{q_i\\}_{i=1}^N\\subset(0,\\infty)$, there exist two positive constants $0<\\underline{R}\\leq\\overline{R}<\\infty$ such that\n\\begin{enumerate}[label=$(\\roman*)$]\n    \\itemif $\\frac{q_1}{d_1}=\\max\\limits_{1\\leq i\\leq N}\\frac{q_i}{d_i}\\leq\\underline{R}$, then species $u_1$ dominates;\n\n    \\itemif $\\frac{q_1}{d_1}=\\min\\limits_{1\\leq i\\leq N}\\frac{q_i}{d_i}\\geq\\overline{R}$, then species $u_1$ dominates.\n\\end{enumerate}\nMoreover, for the special case $q_1=\\cdots=q_N$ or $d_1=\\cdots=d_N$, \n\\begin{enumerate}[label=$(\\roman*)$, start=3]\n\t\\itemif $\\max\\limits_{1\\leq i\\leq N}\\frac{q_i}{d_i}\\leq\\underline{R}$, then the species with the maximal $\\frac{q_i}{d_i}$ (strongest advection or slowest diffusion) dominates;\n    \n    \\itemif $\\min\\limits_{1\\leq i\\leq N}\\frac{q_i}{d_i}\\geq\\overline{R}$, then the species with the minimal $\\frac{q_i}{d_i}$ (weakest advection or fastest diffusion) dominates.\n\\end{enumerate}",
+   "source_tex": "\\label{Conj.Ban}\nGiven $(r,P)$ satisfying {\\bf(H)} and $\\{q_i\\}_{i=1}^N\\subset(0,\\infty)$, there exist two positive constants $0<\\underline{R}\\leq\\overline{R}<\\infty$ such that\n\\begin{enumerate}[label=$(\\roman*)$]\n    \\item\\label{Conj.Ban.i} if $\\frac{q_1}{d_1}=\\max\\limits_{1\\leq i\\leq N}\\frac{q_i}{d_i}\\leq\\underline{R}$, then species $u_1$ dominates;\n\n    \\item\\label{Conj.Ban.ii} if $\\frac{q_1}{d_1}=\\min\\limits_{1\\leq i\\leq N}\\frac{q_i}{d_i}\\geq\\overline{R}$, then species $u_1$ dominates.\n\\end{enumerate}\nMoreover, for the special case $q_1=\\cdots=q_N$ or $d_1=\\cdots=d_N$, \n\\begin{enumerate}[label=$(\\roman*)$, start=3]\n\t\\item\\label{Conj.Ban.iii} if $\\max\\limits_{1\\leq i\\leq N}\\frac{q_i}{d_i}\\leq\\underline{R}$, then the species with the maximal $\\frac{q_i}{d_i}$ (strongest advection or slowest diffusion) dominates;\n    \n    \\item\\label{Conj.Ban.iv} if $\\min\\limits_{1\\leq i\\leq N}\\frac{q_i}{d_i}\\geq\\overline{R}$, then the species with the minimal $\\frac{q_i}{d_i}$ (weakest advection or fastest diffusion) dominates.\n\\end{enumerate}",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2611.40396-03",
+   "label": "Conj.ex",
+   "attribution": null,
+   "statement": "Given $(r,P)$ satisfying {\\bf(H')} and $\\{q_i\\}_{i=1}^N\\subset(0,\\infty)$. \n\\begin{enumerate}[label=$(\\roman*)$]\n    \\itemIf $d_1=\\cdots=d_N$, then the species with the minimal $q_i$ dominates;\n\n    \\itemIf $d_i\\neq d_j$ for some $i\\neq j$, then there exist two positive constants $0<\\underline{q}\\leq\\overline{q}<\\infty$ depending only on $r(x,t)$, $P(x)$ and $\\Omega$ such that\n    \\begin{enumerate}[label=$(\\roman{enumi}.\\arabic*)$]\n        \\itemif $\\max\\limits_{1\\leq i\\leq N}q_i<\\underline{q}$, then the species with the minimal $q_i$ and $d_i$ dominates;\n\n        \\itemif $\\min\\limits_{1\\leq i\\leq N}q_i>\\overline{q}$, then the species with the minimal $q_i$ and $\\displaystyle \\frac{q_i}{d_i}$ dominates.\n    \\end{enumerate}\n\\end{enumerate}",
+   "source_tex": "\\label{Conj.ex}\nGiven $(r,P)$ satisfying {\\bf(H')} and $\\{q_i\\}_{i=1}^N\\subset(0,\\infty)$. \n\\begin{enumerate}[label=$(\\roman*)$]\n    \\item\\label{Conj.ex.i} If $d_1=\\cdots=d_N$, then the species with the minimal $q_i$ dominates;\n\n    \\item\\label{Conj.ex.ii} If $d_i\\neq d_j$ for some $i\\neq j$, then there exist two positive constants $0<\\underline{q}\\leq\\overline{q}<\\infty$ depending only on $r(x,t)$, $P(x)$ and $\\Omega$ such that\n    \\begin{enumerate}[label=$(\\roman{enumi}.\\arabic*)$]\n        \\item\\label{Conj.ex.ii.1} if $\\max\\limits_{1\\leq i\\leq N}q_i<\\underline{q}$, then the species with the minimal $q_i$ and $d_i$ dominates;\n\n        \\item\\label{Conj.ex.ii.2} if $\\min\\limits_{1\\leq i\\leq N}q_i>\\overline{q}$, then the species with the minimal $q_i$ and $\\displaystyle \\frac{q_i}{d_i}$ dominates.\n    \\end{enumerate}\n\\end{enumerate}",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ]
+}

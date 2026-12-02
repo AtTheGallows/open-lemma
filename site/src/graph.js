@@ -123,11 +123,11 @@
     const late = [];
     cat.papers.forEach(function (p, i) {
       const s = cat.subs[p.s], c = HUES[s.a % 10];
-      seg([s.x, s.y, s.z], [p.x, p.y, p.z], c, 0.2);
-      pt(p.x, p.y, p.z, c, 7, rnd());
+      const fine = p.f === 2; // OEIS comments: a fine cloud of points with no edges
+      if (!fine) { seg([s.x, s.y, s.z], [p.x, p.y, p.z], c, 0.2); pt(p.x, p.y, p.z, c, 7, rnd()); }
       p.p.forEach(function (q, j) {
-        seg([p.x, p.y, p.z], [q[4], q[5], q[6]], c, 0.5);
-        if (q[1]) late.push([q[4], q[5], q[6]]); else pt(q[4], q[5], q[6], c, 15 + rnd() * 7, rnd());
+        if (!fine) seg([p.x, p.y, p.z], [q[4], q[5], q[6]], c, 0.5);
+        if (q[1]) late.push([q[4], q[5], q[6]]); else pt(q[4], q[5], q[6], c, fine ? 6 + rnd() * 4 : 15 + rnd() * 7, rnd());
         pick.push([q[4], q[5], q[6], i, j]);
       });
     });

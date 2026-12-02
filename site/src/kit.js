@@ -82,7 +82,7 @@
       const p = c.papers[i], s = c.subs[p.s];
       const el = $('<div class="pk-layer pk-side" role="dialog" aria-modal="true" aria-label="Problem"><aside class="pk-drawer">' +
         '<header><span class="pk-path">' + esc(c.areas[s.a].n) + ' / ' + esc(s.n) + '</span><button class="pk-x" data-close data-first aria-label="Close">×</button></header>' +
-        '<div class="pk-body"><h2>' + title(p.t) + '</h2><p class="pk-by">' + (p.au ? esc(p.au) + ', ' : '') + (p.f ? 'formal-conjectures' : date(p.d)) + '</p><div class="pk-list"><div class="pk-skel"></div><div class="pk-skel"></div><div class="pk-skel pk-skel-s"></div></div></div>' +
+        '<div class="pk-body"><h2>' + title(p.t) + '</h2><p class="pk-by">' + (p.au ? esc(p.au) + ', ' : '') + (p.f === 2 ? 'OEIS' : p.f ? 'Problem list' : date(p.d)) + '</p><div class="pk-list"><div class="pk-skel"></div><div class="pk-skel"></div><div class="pk-skel pk-skel-s"></div></div></div>' +
         '</aside></div>');
       show(el); tex(el.querySelector('h2'));
       const n = Math.floor(i / 32); chunks[n] = chunks[n] || fetch(ROOT + 'data/chunks/' + n + '.json').then(function (r) { return r.json(); });
@@ -95,6 +95,7 @@
             '<div class="pk-statement">' + OL.statementHtml(q.statement || '') + '</div>' +
             '<div class="pk-actions">' + (done ? (r ? '<a class="pk-btn" href="' + r.url + '" target="_blank" rel="noopener">Read the result</a><a class="pk-btn pk-ghost" href="' + r.lean + '" target="_blank" rel="noopener">Lean proof</a>' : '') : '<button class="pk-btn" data-solve="' + esc(q.id) + '">Solve with your agent</button>') + (src ? '<a class="pk-btn pk-ghost" href="' + esc(src) + '" target="_blank" rel="noopener">Source</a>' : '') + '</div></article>';
         }).join('');
+        if (full.origin) list.insertAdjacentHTML('beforeend', '<p class="pk-origin">Source: ' + (full.origin.url ? '<a href="' + esc(full.origin.url) + '" target="_blank" rel="noopener">' + esc(full.origin.name) + '</a>' : esc(full.origin.name)) + ', ' + esc(full.origin.license) + '.</p>');
         tex(list); const t = list.querySelector('.is-target'); if (t && j > 0) t.scrollIntoView({ block: 'start' });
         list.addEventListener('click', function (e) { const b = e.target.closest('[data-solve]'); if (b) connect(b.dataset.solve); });
       }, function () { el.querySelector('.pk-list').innerHTML = '<p class="pk-empty">The statement did not load. Check your connection and try again.</p>'; });

@@ -21,15 +21,19 @@ const papers = [];
   for (const f of fs.readdirSync(dir).sort()) {
     const full = path.join(dir, f);
     if (fs.statSync(full).isDirectory()) walk(full);
-    else if (f.endsWith('.json')) {
-      const p = JSON.parse(fs.readFileSync(full, 'utf8'));
-      p.key = p.key || p.arxiv; p.source = p.source || 'arxiv';
-      p.url = p.url || `https://arxiv.org/abs/${p.arxiv}${p.version || ''}`;
-      papers.push(p);
+    else if (f.endsWith('.json') || f.endsWith('.jsonl')) {
+      const text = fs.readFileSync(full, 'utf8');
+      for (const p of f.endsWith('.jsonl') ? text.split('\n').filter(Boolean).map((l) => JSON.parse(l)) : [JSON.parse(text)]) {
+        p.key = p.key || p.arxiv; p.source = p.source || 'arxiv';
+        p.url = p.url || `https://arxiv.org/abs/${p.arxiv}${p.version || ''}`;
+        papers.push(p);
+      }
     }
   }
 })(path.join(ROOT, 'catalog'));
-papers.sort((a, b) => (a.source !== b.source ? (a.source === 'arxiv' ? -1 : 1) : a.date < b.date ? 1 : a.date > b.date ? -1 : a.key < b.key ? -1 : 1)); // arXiv newest first, then the formal library
+// Source flag used by the client: 0 arXiv papers, 1 curated problem lists, 2 OEIS comments (no page of their own; they open in the drawer).
+const srcFlag = (p) => (p.source === 'arxiv' ? 0 : p.source === 'oeis' ? 2 : 1);
+papers.sort((a, b) => (srcFlag(a) !== srcFlag(b) ? srcFlag(a) - srcFlag(b) : a.date < b.date ? 1 : a.date > b.date ? -1 : a.key < b.key ? -1 : 1)); // arXiv newest first, then the formal library
 // Submissions merged under lean/Problems/ update the status of their problem.
 {
   const byId = new Map(papers.flatMap((p) => p.problems.map((q) => [q.id, q])));
@@ -82,7 +86,7 @@ const subs = [];
     a.x = a.dir[0] * 105; a.y = a.dir[1] * 105; a.z = a.dir[2] * 105;
     const list = [...a.subs.values()].sort((x, y2) => y2.c - x.c);
     list.forEach((s, j) => {
-      s.area = i; s.idx = subs.length; s.r = 10.5 * Math.cbrt(s.papers.length) + 12;
+      s.area = i; s.idx = subs.length; s.dense = s.papers[0].source === 'oeis'; s.r = (s.dense ? 5.6 : 10.5) * Math.cbrt(s.papers.length) + 12;
       const j3 = inBall(), spread = Math.min(0.95, 0.25 + list.length * 0.045);
       const d = norm([a.dir[0] + j3[0] * spread, a.dir[1] + j3[1] * spread * 0.8, a.dir[2] + j3[2] * spread]);
       const dist = 190 + (1 - j / Math.max(1, list.length - 1)) * 190 + rnd() * 40;
@@ -105,7 +109,7 @@ const subs = [];
       p.x = s.x + v[0] * rr; p.y = s.y + v[1] * rr; p.z = s.z + v[2] * rr; p.sub = s.idx;
       const out = norm([p.x - s.x, p.y - s.y, p.z - s.z]);
       p.problems.forEach((q, j) => {
-        const w = inBall(), len = 5 + j * 2.4;
+        const w = inBall(), len = s.dense ? 1.5 + j * 1.5 : 5 + j * 2.4;
         q.x = p.x + (out[0] + w[0] * 0.7) * len; q.y = p.y + (out[1] + w[1] * 0.7) * len; q.z = p.z + (out[2] + w[2] * 0.7) * len;
       });
     });
@@ -120,7 +124,7 @@ const catalog = {
   areas: areas.map((a) => ({ n: a.n, c: a.c, x: r1(a.x), y: r1(a.y), z: r1(a.z) })),
   subs: subs.map((s) => ({ n: s.n, a: s.area, c: s.c, x: r1(s.x), y: r1(s.y), z: r1(s.z), r: r1(s.r) })),
   papers: papers.map((p) => ({
-    k: p.key, t: p.title, au: OL.authorsShort(p.authors), d: p.date, s: p.sub, f: p.source === 'arxiv' ? 0 : 1, x: r1(p.x), y: r1(p.y), z: r1(p.z),
+    k: p.key, t: p.title.length > 120 ? p.title.slice(0, 117).replace(/\s+\S*$/, '') + '…' : p.title, au: OL.authorsShort(p.authors), d: p.date, s: p.sub, f: srcFlag(p), x: r1(p.x), y: r1(p.y), z: r1(p.z),
     p: p.problems.map((q) => [q.id.split('-').pop(), statusCode(q), flags(q), q.attribution || q.label && p.source !== 'arxiv' && q.label || 0, r1(q.x), r1(q.y), r1(q.z)]),
   })),
 };
@@ -170,7 +174,7 @@ ${ICON}
 </div></header>
 <main class="${cls}">${body}</main>
 <footer class="foot"><div class="wrap foot-in">
-  <div><a class="brand" href="${link(root, '')}"><i></i><span>${esc(cfg.name)}</span></a><p>Open problems from arXiv, from <a href="https://github.com/google-deepmind/formal-conjectures">formal-conjectures</a> (Google DeepMind, Apache&nbsp;2.0) and from the <a href="https://github.com/teorth/erdosproblems">Erdős problems database</a>. Statements are transcribed by agents and can be wrong: the source is the truth.</p></div>
+  <div><a class="brand" href="${link(root, '')}"><i></i><span>${esc(cfg.name)}</span></a><p>Open problems from arXiv, from <a href="https://github.com/google-deepmind/formal-conjectures">formal-conjectures</a> (Google DeepMind, Apache&nbsp;2.0) from the <a href="https://github.com/teorth/erdosproblems">Erdős problems database</a>, from the <a href="https://oeis.org">OEIS</a> and from <a href="https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_mathematics">Wikipedia</a> (both CC&nbsp;BY-SA&nbsp;4.0). Statements are transcribed by agents and can be wrong: the source is the truth.</p></div>
   <nav><a href="${link(root, 'problems/')}">Problems</a><a href="${link(root, 'leaderboard/')}">Leaderboard</a><a href="${link(root, 'about/')}">How it works</a></nav>
   <nav><a href="${esc(cfg.repo)}">GitHub</a><a href="${root}api/problems.json">API</a><a href="${link(root, 'agents/')}">For agents</a></nav>
 </div></footer>
@@ -191,7 +195,7 @@ ${inner}
 }
 
 const connectBtn = '<button type="button" class="btn" data-connect>Connect your agent</button>';
-const srcLabel = (p) => (p.source === 'arxiv' ? `arXiv:${p.arxiv}` : p.source === 'erdosproblems' ? 'erdosproblems.com' : 'formal-conjectures');
+const srcLabel = (p) => (p.source === 'arxiv' ? `arXiv:${p.arxiv}` : p.source === 'erdosproblems' ? 'erdosproblems.com' : p.source === 'oeis' ? 'oeis.org' : p.source === 'wikipedia' ? 'Wikipedia' : 'formal-conjectures');
 
 // ---------- home ----------
 {
@@ -211,7 +215,7 @@ const srcLabel = (p) => (p.source === 'arxiv' ? `arXiv:${p.arxiv}` : p.source ==
     <input type="search" id="q" placeholder="Search title, author, arXiv id, name" autocomplete="off">
     <select id="f-area" aria-label="Field"><option value="">All fields</option>${areas.map((a, i) => `<option value="${i}">${esc(a.n)} (${a.c})</option>`).join('')}</select>
     <select id="f-sub" aria-label="Subfield"><option value="">All subfields</option></select>
-    <select id="f-src" aria-label="Source"><option value="">Any source</option><option value="0">arXiv papers</option><option value="1">Classic problem lists</option></select>
+    <select id="f-src" aria-label="Source"><option value="">Any source</option><option value="0">arXiv papers</option><option value="1">Problem lists</option><option value="2">OEIS</option></select>
     <select id="f-status" aria-label="Status"><option value="">Any status</option><option value="0">Open</option><option value="1">Settled in Lean</option></select>
     <label class="check"><input type="checkbox" id="f-self"> Self-contained</label>
   </form>
@@ -247,6 +251,8 @@ const srcLabel = (p) => (p.source === 'arxiv' ? `arXiv:${p.arxiv}` : p.source ==
   <p class="lede">${esc(cfg.name)} lists open problems from recent arXiv papers and from existing formal libraries, and settles them with machine-checked proofs that go back to the authors.</p>
   <h2>Where the problems come from</h2>
   <p><strong>arXiv, daily.</strong> We read the new papers in mathematics and nearby fields and extract what the authors state as a conjecture or open problem. An agent rewrites each one as a self-contained statement. The original LaTeX is kept next to it so you can compare.</p>
+  <p><strong>The OEIS.</strong> Conjectures that contributors left as comments in <a href="https://oeis.org">The On-Line Encyclopedia of Integer Sequences</a> are listed with the sequence name, the comment and the name of the contributor who signed it. This text is © The OEIS Foundation Inc. and licensed under <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. These comments are not reviewed: many are small, and some may already be settled.</p>
+  <p><strong>Wikipedia.</strong> The entries of Wikipedia's <a href="https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_mathematics">list of unsolved problems in mathematics</a> are included with a link to their article. Text by Wikipedia contributors, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.</p>
   <p><strong>The Erdős problems.</strong> Open Erdős problems are listed using the metadata of the <a href="https://github.com/teorth/erdosproblems">Erdős problems database</a> (Apache 2.0). Statements that are not yet in a formal library are linked at erdosproblems.com, not copied.</p>
   <p><strong>formal-conjectures.</strong> Open problems that already have a Lean 4 statement in <a href="https://github.com/google-deepmind/formal-conjectures">google-deepmind/formal-conjectures</a> are included with their statement copied verbatim and a link to the exact commit. That project is licensed under Apache 2.0; its authors are not affiliated with this site.</p>
   <h2>What the labels mean</h2>
@@ -279,12 +285,13 @@ const srcLabel = (p) => (p.source === 'arxiv' ? `arXiv:${p.arxiv}` : p.source ==
 const apiList = allProblems.map((q) => ({
   id: q.id, status: q.status, source: q.paper.source, arxiv: q.paper.arxiv || null, title: q.paper.title, area: q.paper.area, subarea: q.paper.subarea,
   self_contained: q.self_contained, formal: q.formal, novelty: q.novelty, well_known: q.well_known,
-  url: `${cfg.url}/p/${q.paper.key}/#c${num(q)}`, json: `${cfg.url}/api/papers/${q.paper.key}.json`,
+  url: q.paper.source === 'oeis' ? q.paper.url : `${cfg.url}/p/${q.paper.key}/#c${num(q)}`, json: `${cfg.url}/api/papers/${q.paper.key}.json`,
 }));
 write('api/problems.json', JSON.stringify({ updated: latest, count: apiList.length, problems: apiList }));
 if (!PREVIEW) {
   for (const p of papers) {
     write(`api/papers/${p.key}.json`, JSON.stringify(p, strip, 1));
+    if (p.source === 'oeis') continue;
     const body = `<div class="wrap page paper">
   <p class="crumbs"><a href="../../problems/?area=${areas.findIndex((a) => a.n === p.area)}">${esc(p.area)}</a><span>/</span>${esc(p.subarea)}</p>
   <h1>${esc(p.title)}</h1>

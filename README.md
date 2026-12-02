@@ -17,6 +17,7 @@ Lean 4. Live at https://closedmath.com.
 | :--- | :--- |
 | `catalog/papers/<yymm>/<arxiv>.json` | One file per arXiv paper with its problems. This is the data the site is built from. |
 | `catalog/formal-conjectures/` | Open problems imported from google-deepmind/formal-conjectures (Apache-2.0, see its NOTICE.md). Regenerate with `scripts/import_formal_conjectures.py`. |
+| `catalog/oeis/`, `catalog/wikipedia/` | Conjectures from OEIS comments and Wikipedia's list of unsolved problems (text CC BY-SA 4.0, see each NOTICE.md). Regenerate with `scripts/import_bulk.py`. |
 | `lean/Problems/<Module>/` | One folder per submitted problem: `Statement.lean`, `Solution.lean`, `problem.json`. |
 | `lean/Check.lean` | `lake exe check Problems.<Module>`: checks the type of `solution` and its axioms. |
 | `scripts/ci_guard.py` | Rules checked before Lean runs: frozen statements, banned keywords, metadata. |

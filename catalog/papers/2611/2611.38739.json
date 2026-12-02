@@ -1,0 +1,51 @@
+{
+ "arxiv": "2611.38739",
+ "version": "v1",
+ "title": "Exact eigenvalue counts for the disk",
+ "authors": [
+  "Matthias Baur"
+ ],
+ "date": "2026-11-28",
+ "category": "math.SP",
+ "area": "Analysis & Dynamics",
+ "abstract": "",
+ "subarea": "Spectral Theory",
+ "problems": [
+  {
+   "id": "2611.38739-01",
+   "label": "thm:weyl_neumann",
+   "attribution": null,
+   "statement": "For every $x>0$ the function $\\nu\\mapsto J_\\nu'(x)$ has infinitely many zeros. All of them are real and simple, and if they are\ndenoted by $\\nu_1'(x)>\\nu_2'(x)>...$, then $\\nu_m'(x)>-m$ for all $m\\in\\N$. Moreover, for $R>0$ and $\\mu>0$,\n\\begin{equation}N_{<}(\\mu,\\tilde{H}_0^{D_R})=\\sum_{m=1}^{\\infty}\\Bigl(\\bigl\\lceil\\nu_m'(R\\sqrt\\mu)\\bigr\\rceil+m-1\\Bigr)\n=\\frac{|D_R|}{4\\pi}\\mu+\\sum_{m=1}^{\\infty}  \\bigl\\{-\\nu_m'(R\\sqrt\\mu) \\bigr\\},\n\\end{equation}\nwhere only finitely many terms of the first series are different from zero and the second series converges.",
+   "source_tex": "\\label{thm:weyl_neumann}\nFor every $x>0$ the function $\\nu\\mapsto J_\\nu'(x)$ has infinitely many zeros. All of them are real and simple, and if they are\ndenoted by $\\nu_1'(x)>\\nu_2'(x)>...$, then $\\nu_m'(x)>-m$ for all $m\\in\\N$. Moreover, for $R>0$ and $\\mu>0$,\n\\begin{equation}\\label{eq:weyl_neumann}\nN_{<}(\\mu,\\tilde{H}_0^{D_R})=\\sum_{m=1}^{\\infty}\\Bigl(\\bigl\\lceil\\nu_m'(R\\sqrt\\mu)\\bigr\\rceil+m-1\\Bigr)\n=\\frac{|D_R|}{4\\pi}\\mu+\\sum_{m=1}^{\\infty}  \\bigl\\{-\\nu_m'(R\\sqrt\\mu) \\bigr\\},\n\\end{equation}\nwhere only finitely many terms of the first series are different from zero and the second series converges.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2611.38739-02",
+   "label": "thm:landau_neumann",
+   "attribution": null,
+   "statement": "Let $j\\in\\N_0$. For every $z>0$ the polynomial $\\beta \\mapsto Q_j(\\beta,z)$ has $j+1$ distinct real zeros\n$\\beta_1^{(j)}(z)>...>\\beta_{j+1}^{(j)}(z)$, and they satisfy $\\beta_{m}^{(j)}(z)> -m$ for $m=1, ..., j+1$. Moreover, for\n$R>0$, $B>0$ and $\\phi=BR^2/2$,\n\\begin{equation}N_{<}((2j+1)B,\\tilde{H}_B^{D_R})=\\sum_{m=1}^{j+1}\\Bigl(\\bigl\\lceil\\beta^{(j)}_m(\\phi)\\bigr\\rceil+m-1\\Bigr)\n=(j+1)\\phi+\\sum_{m=1}^{j+1} \\bigl\\{-\\beta^{(j)}_m(\\phi)\\bigr\\}.\n\\end{equation}\nIn particular,\n\\begin{equation}(j+1)\\phi \\leq N_<((2j+1)B,\\tilde{H}_B^{D_R}) < (j+1)(\\phi+1) ,\n\\end{equation}\nwith equality on the left if and only if all $\\beta^{(j)}_m(\\phi)$ are integers.",
+   "source_tex": "\\label{thm:landau_neumann}\nLet $j\\in\\N_0$. For every $z>0$ the polynomial $\\beta \\mapsto Q_j(\\beta,z)$ has $j+1$ distinct real zeros\n$\\beta_1^{(j)}(z)>...>\\beta_{j+1}^{(j)}(z)$, and they satisfy $\\beta_{m}^{(j)}(z)> -m$ for $m=1, ..., j+1$. Moreover, for\n$R>0$, $B>0$ and $\\phi=BR^2/2$,\n\\begin{equation}\\label{eq:landau_neumann}\nN_{<}((2j+1)B,\\tilde{H}_B^{D_R})=\\sum_{m=1}^{j+1}\\Bigl(\\bigl\\lceil\\beta^{(j)}_m(\\phi)\\bigr\\rceil+m-1\\Bigr)\n=(j+1)\\phi+\\sum_{m=1}^{j+1} \\bigl\\{-\\beta^{(j)}_m(\\phi)\\bigr\\}.\n\\end{equation}\nIn particular,\n\\begin{equation}\\label{eq:twosided_neumann}\n(j+1)\\phi \\leq N_<((2j+1)B,\\tilde{H}_B^{D_R}) < (j+1)(\\phi+1) ,\n\\end{equation}\nwith equality on the left if and only if all $\\beta^{(j)}_m(\\phi)$ are integers.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2611.38739-03",
+   "label": "thm:counting_neumann",
+   "attribution": null,
+   "statement": "Let $d\\ge2$, $R>0$ and $\\mu>0$. Then\n\\begin{equation}N_<(\\mu, -\\Delta_{B_R^d}^N)=\\sum_{m: \\,\\tilde\\nu_m(R\\sqrt{\\mu}) > \\frac{d-2}{2}}A_d\\bigl(\\bigl\\lceil\\tilde\\nu_m(R\\sqrt\\mu)- \\tfrac{d-2}{2}\\bigr\\rceil -1\\bigr),\n\\end{equation}\nwith $A_d$ from Theorem~\\ref{thm:counting_d3}.",
+   "source_tex": "\\label{thm:counting_neumann}\nLet $d\\ge2$, $R>0$ and $\\mu>0$. Then\n\\begin{equation}\\label{eq:counting_neumann_d}\nN_<(\\mu, -\\Delta_{B_R^d}^N)=\\sum_{m: \\,\\tilde\\nu_m(R\\sqrt{\\mu}) > \\frac{d-2}{2}}A_d\\bigl(\\bigl\\lceil\\tilde\\nu_m(R\\sqrt\\mu)- \\tfrac{d-2}{2}\\bigr\\rceil -1\\bigr),\n\\end{equation}\nwith $A_d$ from Theorem~\\ref{thm:counting_d3}.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ]
+}

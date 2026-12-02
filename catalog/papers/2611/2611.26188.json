@@ -1,0 +1,88 @@
+{
+ "arxiv": "2611.26188",
+ "version": "v1",
+ "title": "Approximation Algorithms for Asymmetric Multi-Path TSP",
+ "authors": [
+  "Manuel Christalla",
+  "Vera Traub"
+ ],
+ "date": "2026-11-19",
+ "category": "cs.DS",
+ "area": "Computer Science",
+ "abstract": "",
+ "subarea": "Algorithms",
+ "problems": [
+  {
+   "id": "2611.26188-01",
+   "label": null,
+   "attribution": null,
+   "statement": "An instance of Asymmetric Multi-Path TSP consists of a digraph $G=(V,E)$ with edge costs $c\\colon E \\to \\bR_{\\geq 0}$ and terminal pairs $(s_1,t_1), \\dots, (s_k,t_k)$ with $s_i,t_i \\in V$ for all $i \\in [k]$.\n\nThe task is to find $s_i$-$t_i$-walks $P_i$ for each $i \\in [k]$ such that $V = \\bigcup_{i = 1}^k V(P_i)$ and the total cost $\\sum_{i=1}^k c(P_i)$ is minimized, or to decide that no such collection of walks exists.",
+   "source_tex": "An instance of Asymmetric Multi-Path TSP consists of a digraph $G=(V,E)$ with edge costs $c\\colon E \\to \\bR_{\\geq 0}$ and terminal pairs $(s_1,t_1), \\dots, (s_k,t_k)$ with $s_i,t_i \\in V$ for all $i \\in [k]$.\n\nThe task is to find $s_i$-$t_i$-walks $P_i$ for each $i \\in [k]$ such that $V = \\bigcup_{i = 1}^k V(P_i)$ and the total cost $\\sum_{i=1}^k c(P_i)$ is minimized, or to decide that no such collection of walks exists.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2611.26188-02",
+   "label": null,
+   "attribution": null,
+   "statement": "An instance of Asymmetric Single-Source/Single-Sink Multi-Path TSP (Asymmetric SSSS Multi-Path TSP) consists of a digraph $G=(V,E)$ with edge costs $c\\colon E \\to \\bR_{\\geq 0}$ and two distinct vertices $s,t \\in V$, as well as an integer $k \\geq 1$.\n\nThe task is to find $s$-$t$-walks $P_1, \\dots, P_k$ such that $V = \\bigcup_{i = 1}^k V(P_i)$ and $\\sum_{i=1}^k c(P_i)$ is minimized, or to decide that no such collection of walks exists.",
+   "source_tex": "An instance of Asymmetric Single-Source/Single-Sink Multi-Path TSP (Asymmetric SSSS Multi-Path TSP) consists of a digraph $G=(V,E)$ with edge costs $c\\colon E \\to \\bR_{\\geq 0}$ and two distinct vertices $s,t \\in V$, as well as an integer $k \\geq 1$.\n\nThe task is to find $s$-$t$-walks $P_1, \\dots, P_k$ such that $V = \\bigcup_{i = 1}^k V(P_i)$ and $\\sum_{i=1}^k c(P_i)$ is minimized, or to decide that no such collection of walks exists.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2611.26188-03",
+   "label": null,
+   "attribution": null,
+   "statement": "An instance of Asymmetric Multi-Depot TSP consists of a digraph $G=(V,E)$ with edge costs $c\\colon E \\to \\bR_{\\geq 0}$ and a set $T = \\{t_1, \\dots, t_k \\} \\subseteq V$ of terminals.\n\nThe task is to find an Eulerian multi-subset $F\\subseteq E$ of edges such that each strongly connected component of $(V,F)$ contains at least one terminal $t_i \\in T$ and the total cost~$c(F)$ is minimized, or to decide that no such multi-set of edges exists.",
+   "source_tex": "An instance of Asymmetric Multi-Depot TSP consists of a digraph $G=(V,E)$ with edge costs $c\\colon E \\to \\bR_{\\geq 0}$ and a set $T = \\{t_1, \\dots, t_k \\} \\subseteq V$ of terminals.\n\nThe task is to find an Eulerian multi-subset $F\\subseteq E$ of edges such that each strongly connected component of $(V,F)$ contains at least one terminal $t_i \\in T$ and the total cost~$c(F)$ is minimized, or to decide that no such multi-set of edges exists.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2611.26188-04",
+   "label": null,
+   "attribution": null,
+   "statement": "An instance of the Asymmetric Regret-Bounded Vehicle Routing Problem consists of a complete digraph~$G=(V,E)$ with a root vertex $r \\in V$, edge costs $c\\colon E \\to \\bR_{\\geq 0}$ satisfying the triangle inequality, and a regret bound~$R \\in \\bR_{\\geq 0}$.\n\nThe task is to find a minimum number of $r$-rooted paths $P_1, \\dots, P_k$ such that every vertex is covered and each path $P_i$ has regret at most $R$, that is,\n\\[\n\\regret(P_i) \\ \\coloneqq\\ c(P_i) \\ -\\ c(r,v_i) \\ \\leq\\ R,\n\\]\nwhere $v_i$ is the endpoint of $P_i$.",
+   "source_tex": "An instance of the Asymmetric Regret-Bounded Vehicle Routing Problem consists of a complete digraph~$G=(V,E)$ with a root vertex $r \\in V$, edge costs $c\\colon E \\to \\bR_{\\geq 0}$ satisfying the triangle inequality, and a regret bound~$R \\in \\bR_{\\geq 0}$.\n\nThe task is to find a minimum number of $r$-rooted paths $P_1, \\dots, P_k$ such that every vertex is covered and each path $P_i$ has regret at most $R$, that is,\n\\[\n\\regret(P_i) \\ \\coloneqq\\ c(P_i) \\ -\\ c(r,v_i) \\ \\leq\\ R,\n\\]\nwhere $v_i$ is the endpoint of $P_i$.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2611.26188-05",
+   "label": null,
+   "attribution": null,
+   "statement": "Is there a $\\rho$-approximation algorithm for the Asymmetric Multi-Path TSP in time $n^{g(k)}$ for some function $g$ and some constant $\\rho \\geq 1$, which is independent of the number $k$ of terminal pairs?",
+   "source_tex": "Is there a $\\rho$-approximation algorithm for the Asymmetric Multi-Path TSP in time $n^{g(k)}$ for some function $g$ and some constant $\\rho \\geq 1$, which is independent of the number $k$ of terminal pairs?",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2611.26188-06",
+   "label": null,
+   "attribution": null,
+   "statement": "Is the integrality gap of the standard LP relaxation~\\eqref{lp:multi_path_primal} for the Single-Source/Single-Sink Multi-Path TSP bounded by a constant?",
+   "source_tex": "Is the integrality gap of the standard LP relaxation~\\eqref{lp:multi_path_primal} for the Single-Source/Single-Sink Multi-Path TSP bounded by a constant?",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ]
+}

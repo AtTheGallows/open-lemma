@@ -1,0 +1,30 @@
+{
+ "arxiv": "2611.25519",
+ "version": "v1",
+ "title": "The computational complexity of bosonic Lindbladian fixed points",
+ "authors": [
+  "En-Jui Kuo",
+  "Arsalan Motamedi",
+  "Mohammad Hafezi",
+  "Saeed Mehraban"
+ ],
+ "date": "2026-11-19",
+ "category": "quant-ph",
+ "area": "Mathematical Physics",
+ "abstract": "",
+ "subarea": "Quantum Information",
+ "problems": [
+  {
+   "id": "2611.25519-01",
+   "label": "prob:FP",
+   "attribution": null,
+   "statement": "Let $\\mathcal L$ be a well-defined Lindbladian (see the definition above)\nwith Hamiltonian degree at most $k$ and jump-operator\ndegree at most $\\ell$, whose coefficients are specified\nwith polynomially many bits of precision.\n\nWe consider the following computational problems.\n\n\\begin{enumerate}\n    \\item \\textbf{Observable estimation\n    ($\\textsc{FP}^{k,\\ell}_{\\varepsilon}$):}\n    Given an observable $O$ of constant degree, with  polynomially bounded sum of the absolute values of the monomial coefficients,\n    and a stationary state $\\rho_*$ specified according\n    to one of the conventions above, estimate\n    \\[\n        \\Tr(\\rho_* O)\n    \\]\n    to within additive error $\\varepsilon$.\n\n    We promise that\n    \\[\n        \\Tr\\big[\n        (\\mathbb I+\\hat N)^{\\deg(O)}\\rho_*\n        \\big]\n        \\leq \\poly(n),\n    \\]\n    where $n$ denotes the input size and $\\hat N$\n    is the total photon-number operator.\n\n    \\item \\textbf{Photon-number sampling\n    ($\\textsc{SampFP}^{k,\\ell}_{\\varepsilon}$):}\n    Given a stationary state $\\rho_*$ specified\n    according to one of the conventions above,\n    sample from its photon-number distribution\n    to within total variation distance $\\varepsilon$.\n\n    \\item \\textbf{Stationary-state existence\n    ($\\exists\\textsc{FP}^{k,\\ell}$):}\n    Given $\\mathcal L$, determine whether there\n    exists a stationary density operator $\\rho_*$\n    satisfying\n    \\[\n        \\mathcal T_t(\\rho_*)=\\rho_*\n        \\qquad \\text{for all }t\\geq 0.\n    \\]\n\\end{enumerate}\n\n\\paragraph{Reachability:} As a separate attribute to the problem definition we specify if fixed point is accessible from a given initial state. This is particularly relevant to item 3 of the conventions in \\Cref{def:fixed-conventions}. Given an efficiently preparable initial\nstate $\\rho_0$ satisfying\n\\[\n    \\Tr\\big[(\\mathbb I+\\hat N)^{d/2}\\rho_0\\big]\n    \\leq \\poly(n),\n    \\qquad\n    d=\\max\\{k,\\ell,\\deg(O)\\},\n\\]\nwe say that $\\rho_*$ is efficiently accessible\nfrom $\\rho_0$ if there exists\na time $t\\leq\\poly(n)$ such that\n\\[\n    \\|\\mathcal T_t(\\rho_0)-\\rho_*\\|_1\n    \\leq o(1).\n\\]",
+   "source_tex": "Let $\\mathcal L$ be a well-defined Lindbladian (see the definition above)\nwith Hamiltonian degree at most $k$ and jump-operator\ndegree at most $\\ell$, whose coefficients are specified\nwith polynomially many bits of precision.\n\nWe consider the following computational problems.\n\n\\begin{enumerate}\n    \\item \\textbf{Observable estimation\n    ($\\textsc{FP}^{k,\\ell}_{\\varepsilon}$):}\n    Given an observable $O$ of constant degree, with  polynomially bounded sum of the absolute values of the monomial coefficients,\n    and a stationary state $\\rho_*$ specified according\n    to one of the conventions above, estimate\n    \\[\n        \\Tr(\\rho_* O)\n    \\]\n    to within additive error $\\varepsilon$.\n\n    We promise that\n    \\[\n        \\Tr\\big[\n        (\\mathbb I+\\hat N)^{\\deg(O)}\\rho_*\n        \\big]\n        \\leq \\poly(n),\n    \\]\n    where $n$ denotes the input size and $\\hat N$\n    is the total photon-number operator.\n\n    \\item \\textbf{Photon-number sampling\n    ($\\textsc{SampFP}^{k,\\ell}_{\\varepsilon}$):}\n    Given a stationary state $\\rho_*$ specified\n    according to one of the conventions above,\n    sample from its photon-number distribution\n    to within total variation distance $\\varepsilon$.\n\n    \\item \\textbf{Stationary-state existence\n    ($\\exists\\textsc{FP}^{k,\\ell}$):}\n    Given $\\mathcal L$, determine whether there\n    exists a stationary density operator $\\rho_*$\n    satisfying\n    \\[\n        \\mathcal T_t(\\rho_*)=\\rho_*\n        \\qquad \\text{for all }t\\geq 0.\n    \\]\n\\end{enumerate}\n\n\\paragraph{Reachability:} As a separate attribute to the problem definition we specify if fixed point is accessible from a given initial state. This is particularly relevant to item 3 of the conventions in \\Cref{def:fixed-conventions}. Given an efficiently preparable initial\nstate $\\rho_0$ satisfying\n\\[\n    \\Tr\\big[(\\mathbb I+\\hat N)^{d/2}\\rho_0\\big]\n    \\leq \\poly(n),\n    \\qquad\n    d=\\max\\{k,\\ell,\\deg(O)\\},\n\\]\nwe say that $\\rho_*$ is efficiently accessible\nfrom $\\rho_0$ if there exists\na time $t\\leq\\poly(n)$ such that\n\\[\n    \\|\\mathcal T_t(\\rho_0)-\\rho_*\\|_1\n    \\leq o(1).\n\\]\n\n\n\\label{prob:FP}",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ]
+}
