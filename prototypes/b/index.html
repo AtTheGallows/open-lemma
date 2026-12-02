@@ -1,0 +1,108 @@
+<title>Open Lemma Atlas</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="Prototype B: the 3D map of open problems as a full-screen application.">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="assets/katex/katex.min.css">
+<link rel="stylesheet" href="kit.css">
+<style>
+:root { --sans: "Geist", "Inter", system-ui, -apple-system, "Segoe UI", sans-serif; --glass: rgba(255, 255, 255, .82); --sh: 0 0 0 1px rgba(10, 10, 11, .07), 0 1px 2px rgba(10, 10, 11, .05), 0 12px 32px -12px rgba(10, 10, 11, .18); }
+html, body { height: 100%; } body { font: 400 15px/1.45 var(--sans); overflow: hidden; }
+.stage { position: fixed; inset: 0; background: radial-gradient(60% 60% at 52% 50%, rgba(240, 20, 42, .07), rgba(240, 20, 42, .015) 55%, #fff 80%); }
+#graph { position: absolute; inset: 0; width: 100%; height: 100%; display: block; cursor: grab; touch-action: none; opacity: 0; transition: opacity 1.2s; } .stage.is-ready #graph { opacity: 1; } #graph.is-drag { cursor: grabbing; } #graph.is-hit { cursor: pointer; }
+.labels { position: absolute; inset: 0; pointer-events: none; overflow: hidden; }
+.lab { position: absolute; left: 0; top: 0; white-space: nowrap; opacity: 0; will-change: transform, opacity; font-family: var(--sans); background: none; border: 0; padding: 4px 8px; color: var(--ink); text-shadow: 0 0 6px #fff, 0 0 12px #fff, 0 0 2px #fff; border-radius: 999px; }
+.lab-core { font-size: 13px; font-weight: 600; cursor: default; } .lab-area { font-size: 13px; font-weight: 500; display: inline-flex; align-items: center; gap: 7px; } .lab-area::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: var(--c, var(--red)); }
+.lab-sub { font-size: 12px; color: var(--soft); background: rgba(255, 255, 255, .85); }
+.ring { position: absolute; left: 0; top: 0; width: 26px; height: 26px; border-radius: 50%; border: 1.5px solid var(--ink); pointer-events: none; }
+.tip { position: absolute; z-index: 5; max-width: 320px; pointer-events: none; background: var(--ink); color: #fff; border-radius: 10px; padding: 9px 12px; font-size: 13px; line-height: 1.35; } .tip b { display: block; font-weight: 500; } .tip span { color: rgba(255, 255, 255, .6); font-size: 12px; }
+.glass { background: var(--glass); backdrop-filter: blur(16px) saturate(1.4); -webkit-backdrop-filter: blur(16px) saturate(1.4); box-shadow: var(--sh); }
+.bar { position: fixed; z-index: 10; left: var(--gut-l); right: var(--gut-r); top: calc(16px + env(safe-area-inset-top, 0px)); display: grid; grid-template-columns: 1fr minmax(0, 520px) 1fr; gap: 16px; align-items: start; pointer-events: none; } .bar > * { pointer-events: auto; }
+.brand { justify-self: start; display: inline-flex; align-items: center; gap: 10px; height: 46px; padding: 0 16px 0 14px; border-radius: 14px; font-weight: 600; font-size: 15.5px; letter-spacing: -.02em; white-space: nowrap; } .brand i { width: 10px; height: 10px; border-radius: 50%; background: var(--red); }
+.search { position: relative; }
+.search input { width: 100%; height: 46px; border: 0; border-radius: 14px; padding: 0 56px 0 44px; font: 400 15px var(--sans); color: var(--ink); background: var(--glass); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); box-shadow: var(--sh); } .search input::placeholder { color: var(--muted); } .search input:focus { outline: 2px solid var(--red); outline-offset: 0; }
+.search svg, .search kbd { z-index: 1; } .search svg { position: absolute; left: 15px; top: 14px; color: var(--muted); pointer-events: none; } .search kbd { position: absolute; right: 12px; top: 12px; font: 400 12px var(--mono); color: var(--muted); border-radius: 6px; padding: 2px 6px; box-shadow: inset 0 0 0 1px var(--line-2); pointer-events: none; }
+.hits { position: absolute; left: 0; right: 0; top: 54px; border-radius: 14px; padding: 6px; background: #fff; box-shadow: var(--sh), 0 30px 60px -20px rgba(10, 10, 11, .25); max-height: min(60vh, 440px); overflow: auto; overscroll-behavior: contain; }
+.hits button { display: block; width: 100%; text-align: left; border: 0; background: none; border-radius: 10px; padding: 9px 12px; } .hits button[aria-selected=true] { background: var(--surface); } .hits b { display: block; font-weight: 500; font-size: 14.5px; line-height: 1.3; overflow-wrap: break-word; } .hits small { color: var(--muted); font-size: 12.5px; } .hits p { padding: 12px; color: var(--muted); font-size: 14px; }
+.right { justify-self: end; display: flex; gap: 8px; }
+.cta { height: 46px; padding: 0 18px; border-radius: 14px; border: 0; background: var(--red); color: #fff; font-weight: 500; font-size: 15px; white-space: nowrap; box-shadow: 0 8px 20px -8px rgba(240, 20, 42, .6); transition: background .15s, transform .1s; } .cta:hover { background: var(--red-deep); } .cta:active { transform: scale(.98); }
+.rail { position: fixed; z-index: 8; border-radius: 16px; padding: 8px; }
+.rail h2 { font-size: 12.5px; font-weight: 500; color: var(--muted); padding: 6px 10px 6px; display: flex; justify-content: space-between; } .rail h2 b { color: var(--ink); font-weight: 500; font-variant-numeric: tabular-nums; }
+.fields { left: var(--gut-l); top: 50%; transform: translateY(-50%); width: 232px; }
+.fields button { display: flex; justify-content: space-between; gap: 10px; width: 100%; border: 0; background: none; border-radius: 9px; padding: 7px 10px; font-size: 14px; text-align: left; } .fields button span { font: 400 12.5px var(--mono); color: var(--muted); font-variant-numeric: tabular-nums; } .fields button[aria-pressed=true] { background: var(--ink); color: #fff; } .fields button[aria-pressed=true] span { color: rgba(255, 255, 255, .6); }
+.settled { right: var(--gut-r); top: 50%; transform: translateY(-50%); width: 300px; max-height: calc(100dvh - 190px); overflow: auto; overscroll-behavior: contain; }
+.settled button { display: block; width: 100%; border: 0; background: none; text-align: left; border-radius: 10px; padding: 9px 10px; } .settled b { display: block; font-weight: 500; font-size: 14px; line-height: 1.3; } .settled small { display: flex; align-items: center; gap: 7px; font: 400 12px var(--mono); color: var(--red-deep); margin-top: 3px; } .settled small.p { color: var(--ink); } .settled small::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: currentColor; }
+.title { position: fixed; z-index: 6; left: 0; right: 0; bottom: calc(26px + env(safe-area-inset-bottom, 0px)); text-align: center; pointer-events: none; padding: 0 var(--gut-r) 0 var(--gut-l); transition: opacity .4s; }
+.title h1 { font-size: clamp(22px, 2.6vw, 36px); font-weight: 600; letter-spacing: -.035em; line-height: 1.1; } .title h1 em { font-style: normal; color: var(--red); } .title p { margin-top: 6px; color: var(--muted); font-size: 14px; }
+.stage.is-focus ~ .title { opacity: 0; }
+.tools { position: fixed; z-index: 8; right: var(--gut-r); bottom: calc(20px + env(safe-area-inset-bottom, 0px)); display: flex; border-radius: 12px; overflow: hidden; } .tools button { border: 0; background: none; height: 38px; min-width: 40px; padding: 0 12px; font-size: 14px; color: var(--soft); } .tools button + button { box-shadow: inset 1px 0 0 var(--line); }
+.crumb { position: fixed; z-index: 8; left: var(--gut-l); bottom: calc(20px + env(safe-area-inset-bottom, 0px)); display: flex; align-items: center; gap: 12px; opacity: 0; visibility: hidden; transition: opacity .3s; font-size: 14px; color: var(--soft); } .stage.is-focus ~ .crumb { opacity: 1; visibility: visible; }
+.crumb button { border: 0; height: 38px; padding: 0 14px; border-radius: 12px; font-size: 14px; font-weight: 500; }
+.m-only { display: none; }
+@media (hover: hover) { .fields button:not([aria-pressed=true]):hover, .settled button:hover, .tools button:hover, .hits button:hover { background: var(--surface); } }
+@media (max-width: 1180px) { .settled { display: none; } .m-only { display: inline-flex; align-items: center; } .bar { grid-template-columns: auto minmax(0, 1fr) auto; } }
+@media (max-width: 860px) {
+  .bar { grid-template-columns: 1fr auto; row-gap: 10px; top: calc(12px + env(safe-area-inset-top, 0px)); } .search { grid-column: 1 / -1; grid-row: 2; } .search kbd { display: none; } .brand { height: 42px; } .cta { height: 42px; padding: 0 14px; font-size: 14px; } .m-only { display: none; }
+  .fields { left: 0; right: 0; top: auto; bottom: calc(env(safe-area-inset-bottom, 0px) + 12px); transform: none; width: auto; background: none; box-shadow: none; backdrop-filter: none; -webkit-backdrop-filter: none; display: flex; gap: 6px; overflow-x: auto; padding: 4px var(--gut-r) 4px var(--gut-l); scrollbar-width: none; border-radius: 0; } .fields::-webkit-scrollbar { display: none; } .fields h2 { display: none; }
+  .fields button { flex: none; width: auto; background: var(--glass); box-shadow: var(--sh); border-radius: 999px; padding: 8px 12px; backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); }
+  .title { bottom: calc(72px + env(safe-area-inset-bottom, 0px)); } .tools { display: none; } .crumb { bottom: auto; top: calc(124px + env(safe-area-inset-top, 0px)); }
+  .results-m { position: fixed; z-index: 8; right: var(--gut-r); top: calc(124px + env(safe-area-inset-top, 0px)); height: 36px; padding: 0 12px; border: 0; border-radius: 999px; font-size: 13.5px; font-weight: 500; display: inline-flex; align-items: center; gap: 7px; } .results-m::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: var(--ink); }
+}
+@media (min-width: 861px) { .results-m { display: none; } }
+.sheet .pk-drawer header b { font-weight: 600; font-size: 16px; } .sheet .settled { position: static; display: block; transform: none; width: auto; max-height: none; box-shadow: none; background: none; padding: 12px; }
+</style>
+<div class="stage" id="hero"><canvas id="graph" aria-label="Three-dimensional map of open problems by field"></canvas><div id="labels" class="labels" aria-hidden="true"></div><div class="ring" id="ring" hidden></div><div class="tip" id="tip" hidden></div></div>
+<div class="title"><h1>The open problems of mathematics<em>.</em></h1><p id="count">One red point each. Black ones are settled.</p></div>
+<div class="crumb"><button class="glass" id="back">← All fields</button><span id="crumb"></span></div>
+<header class="bar">
+  <a class="brand glass" href="#"><i></i>Open Lemma</a>
+  <div class="search"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="q" type="search" placeholder="Search open problems" autocomplete="off" aria-label="Search open problems" aria-controls="hits"><kbd>/</kbd><div class="hits" id="hits" role="listbox" hidden></div></div>
+  <div class="right"><button class="cta" data-connect>Connect your agent</button></div>
+</header>
+<nav class="rail fields glass" id="fields" aria-label="Fields"><h2>Fields</h2></nav>
+<aside class="rail settled glass" id="settled" aria-label="Settled results"><h2>Settled in Lean <b id="settled-n"></b></h2></aside>
+<button class="results-m glass" id="results-m"></button>
+<div class="tools glass"><button id="zoom-in" aria-label="Zoom in">+</button><button id="zoom-out" aria-label="Zoom out">−</button><button id="zoom-fit">Reset</button></div>
+<script>window.OL_ROOT = ''; window.OL_CFG = { preview: true }; window.OL_GRAPH = { off: window.innerWidth > 1180 ? -0.03 : 0, oy: window.innerWidth < 861 ? 0.04 : 0.05, zoom: window.innerWidth < 861 ? 1.5 : 1.12 };</script>
+<script src="assets/katex/katex.min.js"></script><script src="assets/katex/auto-render.min.js"></script>
+<script src="assets/shared.js"></script><script src="assets/graph.js"></script><script src="kit.js"></script>
+<script>
+(function () {
+  'use strict';
+  const esc = PK.esc, q = document.getElementById('q'), hits = document.getElementById('hits'), fields = document.getElementById('fields'), settled = document.getElementById('settled');
+  PK.cat.then(function (c) {
+    OL.openPaper = function (i, num) { const j = Math.max(0, c.papers[i].p.findIndex(function (x) { return x[0] === num; })); PK.open(i, j); };
+    document.getElementById('count').textContent = PK.fmt(c.open) + ' open, one red point each. ' + c.settled.length + ' settled, in black.';
+    const order = c.areas.map(function (a, i) { return i; }).sort(function (a, b) { return c.areas[b].c - c.areas[a].c; });
+    fields.insertAdjacentHTML('beforeend', order.map(function (i) { return '<button data-a="' + i + '" aria-pressed="false">' + esc(c.areas[i].n) + '<span>' + PK.fmt(c.areas[i].c) + '</span></button>'; }).join(''));
+    const press = function (a) { [].forEach.call(fields.querySelectorAll('button'), function (b) { b.setAttribute('aria-pressed', +b.dataset.a === a); }); };
+    fields.addEventListener('click', function (e) { const b = e.target.closest('[data-a]'); if (!b) return; press(+b.dataset.a); OL.graph.focusArea(+b.dataset.a); });
+    ['back', 'zoom-fit'].forEach(function (id) { document.getElementById(id).addEventListener('click', function () { press(-1); }); });
+    const rows = c.settled.map(function (s, k) { return '<button data-k="' + k + '"><b>' + esc(s.name) + '</b><small' + (s.proved ? ' class="p"' : '') + '>' + esc(s.verdict) + '</small></button>'; }).join('');
+    document.getElementById('settled-n').textContent = c.settled.length; settled.insertAdjacentHTML('beforeend', rows);
+    const go = function (e) { const b = e.target.closest('[data-k]'); if (!b) return; const s = c.settled[+b.dataset.k]; OL.graph.select(s.i, true); PK.open(s.i, s.j); };
+    settled.addEventListener('click', go);
+    const rm = document.getElementById('results-m'); rm.textContent = c.settled.length + ' settled';
+    rm.addEventListener('click', function () { const el = PK.$('<div class="pk-layer pk-side sheet" role="dialog" aria-modal="true" aria-label="Settled results"><aside class="pk-drawer"><header><b>Settled in Lean</b><button class="pk-x" data-close data-first aria-label="Close">×</button></header><div class="pk-body" style="padding:0"><div class="settled">' + rows + '</div></div></aside></div>'); el.addEventListener('click', go); PK.show(el); });
+    // search
+    let sel = 0, found = [];
+    const render = function () {
+      const t = q.value.trim().toLowerCase(); if (!t) { hits.hidden = true; return; }
+      found = []; for (let i = 0; i < c.papers.length && found.length < 7; i++) { const p = c.papers[i]; if ((p.t + ' ' + p.au + ' ' + p.k).toLowerCase().indexOf(t) >= 0) found.push(i); }
+      sel = 0; hits.hidden = false;
+      hits.innerHTML = found.length ? found.map(function (i, n) { const p = c.papers[i]; return '<button role="option" data-i="' + i + '" aria-selected="' + (n === 0) + '"><b>' + PK.t(p.t) + '</b><small>' + esc(c.areas[c.subs[p.s].a].n) + ' / ' + esc(c.subs[p.s].n) + '</small></button>'; }).join('') : '<p>No problem matches “' + esc(q.value.trim()) + '”.</p>';
+      PK.tex(hits);
+    };
+    const pick = function (i) { hits.hidden = true; q.blur(); OL.graph.select(i, true); PK.open(i, 0); };
+    q.addEventListener('input', render); q.addEventListener('focus', render);
+    q.addEventListener('keydown', function (e) {
+      if (e.key === 'Enter' && found.length) { e.preventDefault(); pick(found[sel]); }
+      else if ((e.key === 'ArrowDown' || e.key === 'ArrowUp') && found.length) { e.preventDefault(); sel = (sel + (e.key === 'ArrowDown' ? 1 : found.length - 1)) % found.length; [].forEach.call(hits.children, function (b, n) { b.setAttribute('aria-selected', n === sel); }); }
+      else if (e.key === 'Escape') { hits.hidden = true; q.blur(); }
+    });
+    hits.addEventListener('mousedown', function (e) { const b = e.target.closest('[data-i]'); if (b) { e.preventDefault(); pick(+b.dataset.i); } });
+    document.addEventListener('pointerdown', function (e) { if (!e.target.closest('.search')) hits.hidden = true; });
+    document.addEventListener('keydown', function (e) { if (e.key === '/' && document.activeElement !== q && !document.querySelector('.pk-layer')) { e.preventDefault(); q.focus(); } });
+  });
+})();
+</script>

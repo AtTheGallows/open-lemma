@@ -93,7 +93,7 @@
     const r = cv.getBoundingClientRect(); dpr = Math.min(window.devicePixelRatio || 1, 2);
     W = r.width; H = r.height; cv.width = Math.round(W * dpr); cv.height = Math.round(H * dpr); gl.viewport(0, 0, cv.width, cv.height);
   }
-  const overview = function () { return maxR * (W < 860 ? 2.1 : 1.56) * Math.max(1, (H / W) * 0.95); };
+  const overview = function () { const z = (window.OL_GRAPH || {}).zoom || 1; return maxR * (W < 860 ? 2.1 : 1.56) * Math.max(1, (H / W) * 0.95) / z; };
 
   function build() {
     const pts = [], lines = [];
@@ -167,7 +167,7 @@
     const a = f / asp, c = (fr + n) / (fr - n), d = -2 * fr * n / (fr - n);
     const tx = -(sx * ex + sy * ey + sz * ez), ty = -(ux * ex + uy * ey + uz * ez), tz = -(fx * ex + fy * ey + fz * ez);
     // clip.w is the distance along the view direction; on wide screens the tree sits right of centre
-    const og = focus >= 0 ? 0 : cur ? cur.off : (W >= 860 ? 0.4 : 0), yg = focus >= 0 ? 0 : cur ? cur.oy : (W >= 860 ? 0 : -0.3); offK += (og - offK) * 0.07; oyK += (yg - oyK) * 0.07; const off = offK, oy = oyK;
+    const cfgG = window.OL_GRAPH || {}, og = focus >= 0 ? 0 : cur ? cur.off : cfgG.off != null ? cfgG.off : (W >= 860 ? 0.4 : 0), yg = focus >= 0 ? 0 : cur ? cur.oy : cfgG.oy != null ? cfgG.oy : (W >= 860 ? 0 : -0.3); offK += (og - offK) * 0.07; oyK += (yg - oyK) * 0.07; const off = offK, oy = oyK;
     M[0] = a * sx + off * fx; M[4] = a * sy + off * fy; M[8] = a * sz + off * fz; M[12] = a * tx + off * tz;
     M[1] = f * ux + oy * fx; M[5] = f * uy + oy * fy; M[9] = f * uz + oy * fz; M[13] = f * ty + oy * tz;
     M[2] = c * fx; M[6] = c * fy; M[10] = c * fz; M[14] = c * tz + d;
