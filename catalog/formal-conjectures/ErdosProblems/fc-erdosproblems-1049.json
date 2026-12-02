@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-1049",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 1049",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/1049",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/1049.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-1049-01",
+   "label": "Erdos1049.erdos_1049",
+   "attribution": null,
+   "statement": "Let $t>1$ be a rational number. Is\n$\\sum_{n=1}^\\infty\\frac{1}{t^n-1}=\\sum_{n=1}^\\infty \\frac{\\tau(n)}{t^n}$ irrational, where\n$\\tau(n)$ counts the divisors of $n$?\n\nA conjecture of Chowla.",
+   "source_tex": "",
+   "lean": "theorem erdos_1049 :\n    ∀ t : ℚ, t > 1 → Irrational (∑' n : ℕ+, 1 / ((t : ℝ) ^ (n : ℕ) - 1))",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/1049.lean#L43",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

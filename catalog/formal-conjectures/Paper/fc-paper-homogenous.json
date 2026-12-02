@@ -1,0 +1,89 @@
+{
+ "key": "fc-paper-homogenous",
+ "source": "formal-conjectures",
+ "title": "Conjectures around homogeneous topological spaces",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 54",
+ "area": "Geometry & Topology",
+ "subarea": "Formalized Papers",
+ "abstract": "",
+ "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Paper/Homogenous.lean",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Paper/Homogenous.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-paper-homogenous-01",
+   "label": "Homogeneous.homogeneousSpace_exists_inj_tendsto",
+   "attribution": null,
+   "statement": "Problem 13 in [Ar2013]:\nIs it true that every infinite homogeneous compact hausdorff\nspace contains a non-trivial convergent sequence?",
+   "source_tex": "",
+   "lean": "theorem homogeneousSpace_exists_inj_tendsto :\n    ∀ (X : Type) (_ : TopologicalSpace X), ¬ Finite X → T2Space X → CompactSpace X →\n      HomogeneousSpace X → ∃ s : ℕ → X, s.Injective ∧ ∃ a : X, Tendsto s atTop (nhds a)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Paper/Homogenous.lean#L63",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-paper-homogenous-02",
+   "label": "Homogeneous.homogeneousSpace_exists_surjective",
+   "attribution": null,
+   "statement": "Problem 14 in [Ar2013]:\nIs it possible to represent an arbitrary compact hausdorff space as an image\nof a homogeneous compact space under a continuous mapping?",
+   "source_tex": "",
+   "lean": "theorem homogeneousSpace_exists_surjective :\n    ∀ (X : Type) (_ : TopologicalSpace X), T2Space X → CompactSpace X →\n      ∃ (Y : Type) (_ : TopologicalSpace Y), T2Space Y ∧ CompactSpace Y ∧ HomogeneousSpace Y ∧\n        ∃ f : Y → X, Continuous f ∧ f.Surjective",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Paper/Homogenous.lean#L72",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-paper-homogenous-03",
+   "label": "Homogeneous.firstCountableTopology_of_countablyMonolithicSpace",
+   "attribution": null,
+   "statement": "Problem 15 in [Ar2013]:\nIs every homogeneous ω-monolithic compact hausdorff space first countable?",
+   "source_tex": "",
+   "lean": "theorem firstCountableTopology_of_countablyMonolithicSpace :\n    ∀ (X : Type) (_ : TopologicalSpace X), T2Space X → CompactSpace X →\n      HomogeneousSpace X → CountablyMonolithicSpace X → FirstCountableTopology X",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Paper/Homogenous.lean#L94",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-paper-homogenous-04",
+   "label": "Homogeneous.countablyMonolithicSpace_card_lt",
+   "attribution": null,
+   "statement": "Problem 16 in [Ar2013]:\nIs the cardinality of every homogeneous ω-monolithic compact hausdorff space not greater than 𝔠?",
+   "source_tex": "",
+   "lean": "theorem countablyMonolithicSpace_card_lt :\n    ∀ (X : Type) (_ : TopologicalSpace X), T2Space X → CompactSpace X →\n      HomogeneousSpace X → CountablyMonolithicSpace X → #X ≤ 𝔠",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Paper/Homogenous.lean#L102",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-paper-homogenous-05",
+   "label": "Homogeneous.monolithicSpace_exists_nhds_generated_countable",
+   "attribution": null,
+   "statement": "Problem 17 in [Ar2013]:\nIs it true that every nonempty monolithic compact hausdorff space contains a point with a\nfirst countable neighborhood basis?\n\nNote: `Nonempty X` is required since the conclusion asserts the existence of a point.",
+   "source_tex": "",
+   "lean": "theorem monolithicSpace_exists_nhds_generated_countable :\n    ∀ (X : Type) (_ : TopologicalSpace X), T2Space X → CompactSpace X →\n      Nonempty X → MonolithicSpace X → ∃ x : X, (𝓝 x).IsCountablyGenerated",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Paper/Homogenous.lean#L152",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "key": "fc-wikipedia-pebblingnumberconjecture",
+ "source": "formal-conjectures",
+ "title": "Pebbling number conjecture",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5",
+ "area": "Combinatorics",
+ "subarea": "Classic Conjectures",
+ "abstract": "",
+ "url": "https://en.wikipedia.org/wiki/Graph_pebbling",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/PebblingNumberConjecture.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-wikipedia-pebblingnumberconjecture-01",
+   "label": "PebblingNumberConjecture.pebbling_number_conjecture",
+   "attribution": null,
+   "statement": "The pebbling number conjecture:\nthe pebbling number of a Cartesian product of connected graphs is at most equal to the product\nof the pebbling numbers of the factors. See\nAsplund, Hurlbert, and Kenter.",
+   "source_tex": "",
+   "lean": "theorem pebbling_number_conjecture {W : Type} [Fintype V] [Fintype W] [DecidableEq W]\n    (G : SimpleGraph V) (H : SimpleGraph W) (hG : G.Connected) (hH : H.Connected) :\n    PebblingNumber (G □ H) ≤ PebblingNumber G * PebblingNumber H",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/PebblingNumberConjecture.lean#L134",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

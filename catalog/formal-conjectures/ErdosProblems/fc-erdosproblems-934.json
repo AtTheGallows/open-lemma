@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-934",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 934",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5",
+ "area": "Combinatorics",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/934",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/934.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-934-01",
+   "label": "Erdos934.erdos_934",
+   "attribution": null,
+   "statement": "Let $h_t(d)$ be minimal such that every graph $G$ with $h_t(d)$ edges and maximal degree\n$\\leq d$ contains two edges whose shortest path between them has length $\\geq t$.\n\nEstimate $h_t(d)$.\n\nA problem of Erdős and Nešetřil [Er88]. Erdős wrote 'This problem seems to be interesting only\nif there is a nice expression for $h_t(d)$.' We read \"estimate\" as asking for an exact\nexpression, as in that remark: `h t d = erdos_934.answer t d` for all `1 ≤ t` and all `d`.",
+   "source_tex": "",
+   "lean": "theorem erdos_934 : ∀ t d : ℕ, 1 ≤ t → h t d = erdos_934.answer t d",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/934.lean#L91",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

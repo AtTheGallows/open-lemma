@@ -1,0 +1,47 @@
+{
+ "key": "fc-erdosproblems-910",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 910",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 54",
+ "area": "Geometry & Topology",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/910",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/910.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-910-01",
+   "label": "Erdos910.erdos_910.parts.i",
+   "attribution": null,
+   "statement": "Does every connected set in $\\mathbb{R}^n$ contain a connected subset which is not a point and not\nhomeomorphic to the original set?\n\nAsked by Erdős [Er44, p. 445], see also [Er82e, p. 77]. Following [Er44, pp. 443 and 445], a\nsingle point is not a connected set, so $X$ is required to have more than one point.\n\nErdős [Er82e, p. 77] reports that Rudin, assuming the continuum hypothesis, found counterexamples\nto both questions of this problem. The theorem of [Ru58] (`erdos_910.variants.rudin_CH`) does not\nsay that Rudin's set is homeomorphic to its connected subsets with more than one point. A\ncounterexample that assumes the continuum hypothesis would not disprove this statement in ZFC.",
+   "source_tex": "",
+   "lean": "theorem erdos_910.parts.i :\n    ∀ (n : ℕ) (X : Set (EuclideanSpace ℝ (Fin n))), IsConnected X → X.Nontrivial →\n      ∃ Y ⊆ X, IsConnected Y ∧ Y.Nontrivial ∧ ¬ Nonempty (Y ≃ₜ X)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/910.lean#L51",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-910-02",
+   "label": "Erdos910.erdos_910.parts.ii",
+   "attribution": null,
+   "statement": "If $n\\geq 2$ does every connected set in $\\mathbb{R}^n$ contain more than $2^{\\aleph_0}$ many\nconnected subsets?\n\nErdős [Er82e, p. 77] asks this for connected sets of dimension greater than one; [Er44, p. 446]\nasks, for these sets, for $2^{\\mathfrak{c}}$ connected subsets. The condition $n\\geq 2$ alone\nwould make the answer trivially no: a segment in $\\mathbb{R}^2$ has only $2^{\\aleph_0}$ connected\nsubsets, its intervals. So we require `1 < smallInductiveDimension X`, which agrees with the\ncovering dimension for subsets of $\\mathbb{R}^n$. As in `erdos_910.parts.i`, single points are not\ncounted as connected sets [Er44, p. 445].\n\nRudin's set $M$ [Ru58] has at most $2^{\\aleph_0}$ connected subsets, since each one with more than\none point is $M$ minus a countable set. But $M$ lies in Rudin's continuum\n$I=\\bigcap_n\\Gamma_n^*$, where each $\\Gamma_n$ is a chain of $2$-cells whose links have diameter\nless than $1/n$ [Ru58, 1.1-1.2], so $I$, and hence $M$, has dimension at most one. Rudin's set\ntherefore does not answer this question as Erdős states it.",
+   "source_tex": "",
+   "lean": "theorem erdos_910.parts.ii :\n    ∀ (n : ℕ) (X : Set (EuclideanSpace ℝ (Fin n))), IsConnected X →\n      1 < smallInductiveDimension X →\n      𝔠 < Cardinal.mk {Y : Set (EuclideanSpace ℝ (Fin n)) |\n        Y ⊆ X ∧ IsConnected Y ∧ Y.Nontrivial}",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/910.lean#L74",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

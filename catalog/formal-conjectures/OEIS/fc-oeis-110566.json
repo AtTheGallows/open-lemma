@@ -1,0 +1,33 @@
+{
+ "key": "fc-oeis-110566",
+ "source": "formal-conjectures",
+ "title": "$a(n) = \\operatorname{lcm}\\{1,2,\\dots,n\\}/\\operatorname{denom}(H(n))$",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "OEIS Conjectures",
+ "abstract": "",
+ "url": "https://oeis.org/A110566",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/110566.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-oeis-110566-01",
+   "label": "OeisA110566.conjecture",
+   "attribution": null,
+   "statement": "It is conjectured that every odd number occurs in this sequence.",
+   "source_tex": "",
+   "lean": "theorem conjecture :\n  ∀ m : ℕ, Odd m → ∃ n > 0, a n = m",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/110566.lean#L78",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

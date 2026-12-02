@@ -1,0 +1,103 @@
+{
+ "key": "fc-paper-riemannzetazeros",
+ "source": "formal-conjectures",
+ "title": "Simple zeros of the Riemann zeta function on the critical line",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Formalized Papers",
+ "abstract": "",
+ "url": "https://www-cdn.anthropic.com/95c246936988e43127bc6b2ceb7077c1dad2d68e.pdf",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Paper/RiemannZetaZeros.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-paper-riemannzetazeros-01",
+   "label": "riemannZeta.simple_prop_one_hundred",
+   "attribution": null,
+   "statement": "Almost all nontrivial zeros of `ζ` are simple and on the critical line.",
+   "source_tex": "",
+   "lean": "theorem simple_prop_one_hundred : ∃ o : ℝ → ℝ, o =o[atTop] (1 : ℝ → ℝ) ∧\n    ∀ T > 0, (1 - o T) * N riemannZeta T (2 * T) ≤ Ns riemannZeta T (2 * T)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Paper/RiemannZetaZeros.lean#L137",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-paper-riemannzetazeros-02",
+   "label": "riemannZeta.distinct_prop_one_hundred",
+   "attribution": null,
+   "statement": "Almost all nontrivial zeros of `ζ` are simple.",
+   "source_tex": "",
+   "lean": "theorem distinct_prop_one_hundred : ∃ o : ℝ → ℝ, o =o[atTop] (1 : ℝ → ℝ) ∧\n    ∀ T > 0, (1 - o T) * N riemannZeta T (2 * T) ≤ Nd riemannZeta T (2 * T)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Paper/RiemannZetaZeros.lean#L154",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-paper-riemannzetazeros-03",
+   "label": "DirichletCharacter.simple_prop_lt",
+   "attribution": null,
+   "statement": "Is the proportion of simple zeros of `L(s, χ)`, `χ` primitive, on the critical line\nunconditionally larger than the Montgomery–Taylor bound `2 - c_MT⁻¹ = 0.6725…`?",
+   "source_tex": "",
+   "lean": "theorem simple_prop_lt (hχ : χ.IsPrimitive) : ∃ c > 2 - montgomeryTaylorConst⁻¹, ∃ o : ℝ → ℝ,\n    o =o[atTop] (1 : ℝ → ℝ) ∧\n    ∀ T > 0, (c - o T) * N (LFunction χ) T (2 * T) ≤ Ns (LFunction χ) T (2 * T)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Paper/RiemannZetaZeros.lean#L207",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-paper-riemannzetazeros-04",
+   "label": "DirichletCharacter.simple_prop_one_hundred",
+   "attribution": null,
+   "statement": "Almost all nontrivial zeros of `L(s, χ)`, `χ` primitive, are simple and on the critical\nline.",
+   "source_tex": "",
+   "lean": "theorem simple_prop_one_hundred (hχ : χ.IsPrimitive) : ∃ o : ℝ → ℝ, o =o[atTop] (1 : ℝ → ℝ) ∧\n    ∀ T > 0, (1 - o T) * N (LFunction χ) T (2 * T) ≤ Ns (LFunction χ) T (2 * T)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Paper/RiemannZetaZeros.lean#L215",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-paper-riemannzetazeros-05",
+   "label": "DirichletCharacter.distinct_prop_lt",
+   "attribution": null,
+   "statement": "Is the proportion of distinct zeros of `L(s, χ)`, `χ` primitive, unconditionally larger than\nthe Montgomery–Taylor bound `(3 - c_MT⁻¹) / 2 = 0.8362…`?",
+   "source_tex": "",
+   "lean": "theorem distinct_prop_lt (hχ : χ.IsPrimitive) : ∃ c > (3 - montgomeryTaylorConst⁻¹) / 2,\n    ∃ o : ℝ → ℝ, o =o[atTop] (1 : ℝ → ℝ) ∧\n      ∀ T > 0, (c - o T) * N (LFunction χ) T (2 * T) ≤ Nd (LFunction χ) T (2 * T)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Paper/RiemannZetaZeros.lean#L222",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-paper-riemannzetazeros-06",
+   "label": "DirichletCharacter.distinct_prop_one_hundred",
+   "attribution": null,
+   "statement": "Almost all nontrivial zeros of `L(s, χ)`, `χ` primitive, are simple.",
+   "source_tex": "",
+   "lean": "theorem distinct_prop_one_hundred (hχ : χ.IsPrimitive) : ∃ o : ℝ → ℝ, o =o[atTop] (1 : ℝ → ℝ) ∧\n    ∀ T > 0, (1 - o T) * N (LFunction χ) T (2 * T) ≤ Nd (LFunction χ) T (2 * T)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Paper/RiemannZetaZeros.lean#L229",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

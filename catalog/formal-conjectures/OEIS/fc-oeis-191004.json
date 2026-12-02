@@ -1,0 +1,61 @@
+{
+ "key": "fc-oeis-191004",
+ "source": "formal-conjectures",
+ "title": "Representations of $n = p + q + (n \\bmod 2)q$ with Jacobi symbol constraints",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "OEIS Conjectures",
+ "abstract": "",
+ "url": "https://oeis.org/A191004",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/191004.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-oeis-191004-01",
+   "label": "OeisA191004.conjecture_1",
+   "attribution": null,
+   "statement": "Conjecture: $a(n) > 0$ for all $n > 5$.\n- _Zhi-Wei Sun_, Dec 30 2012",
+   "source_tex": "",
+   "lean": "theorem conjecture_1 (n : ℕ) (hn : 5 < n) : 0 < a n",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/191004.lean#L80",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-oeis-191004-02",
+   "label": "OeisA191004.conjecture_2",
+   "attribution": null,
+   "statement": "Refinement conjecture (odd case): Any odd number $2n+1 > 64$ not among $105, 247, 255, 1105$ can be\nwritten as $p + 2q$, where $p$ and $q$ are primes, and $\\left(\\frac{q}{p'}\\right) = 1$ for any prime\ndivisor $p'$ of $2n+1$.\n- _Zhi-Wei Sun_, Dec 30 2012",
+   "source_tex": "",
+   "lean": "theorem conjecture_2 (m : ℕ) (hm : 64 < m) (hodd : Odd m)\n    (hnot : m ∉ ({105, 247, 255, 1105} : Finset ℕ)) :\n    ∃ p q : ℕ, p.Prime ∧ q.Prime ∧ m = p + 2 * q ∧\n      ∀ p' ∈ m.primeFactors, jacobiSym (q : ℤ) p' = 1",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/191004.lean#L90",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-oeis-191004-03",
+   "label": "OeisA191004.conjecture_3",
+   "attribution": null,
+   "statement": "Refinement conjecture (even case): Any even number $m = 2n > 8$ not among $32$ and $152$ can be\nwritten as $p + q$, where $p$ and $q \\le m/2$ are primes, and\n$\\left(\\frac{(q+1)/2}{p'}\\right) = 1$ for any prime divisor $p'$ of $m+1$.\n(The OEIS comment writes $q \\le n/2$ after renaming the argument of $a(\\cdot)$ to $2n$, which is a\nslip for $q \\le (2n)/2 = n = m/2$, matching the bound in the definition of $a(2n)$ and yielding the\nstated exceptional set $\\{32, 152\\}$.)\n- _Zhi-Wei Sun_, Dec 30 2012",
+   "source_tex": "",
+   "lean": "theorem conjecture_3 (m : ℕ) (hm : 8 < m) (heven : Even m)\n    (hnot : m ∉ ({32, 152} : Finset ℕ)) :\n    ∃ p q : ℕ, p.Prime ∧ q.Prime ∧ m = p + q ∧ q ≤ m / 2 ∧\n      ∀ p' ∈ (m + 1).primeFactors, jacobiSym (((q + 1) / 2) : ℤ) p' = 1",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/191004.lean#L106",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

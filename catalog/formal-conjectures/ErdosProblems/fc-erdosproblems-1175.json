@@ -1,0 +1,61 @@
+{
+ "key": "fc-erdosproblems-1175",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 1175",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5",
+ "area": "Combinatorics",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/1175",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/1175.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-1175-01",
+   "label": "Erdos1175.erdos_1175",
+   "attribution": null,
+   "statement": "Let $\\kappa$ be an uncountable cardinal. Must there exist a cardinal $\\lambda$ such that every\ngraph with chromatic number $\\lambda$ contains a triangle-free subgraph with chromatic number\n$\\kappa$?\n\nShelah proved that a negative answer is consistent when\n$\\kappa = \\lambda = \\aleph_1$ (see `erdos_1175.variants.aleph_one`).",
+   "source_tex": "",
+   "lean": "theorem erdos_1175 :\n    ∀ (κ : Cardinal), ℵ₀ < κ →\n      ∃ (μ : Cardinal),\n        ∀ (V : Type*) (G : SimpleGraph V), G.chromaticCardinal = μ →\n          ∃ (H : G.Subgraph), H.coe.CliqueFree 3 ∧ H.coe.chromaticCardinal = κ",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/1175.lean#L55",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-1175-02",
+   "label": "Erdos1175.erdos_1175.variants.aleph_one",
+   "attribution": null,
+   "statement": "The case $\\kappa = \\lambda = \\aleph_1$ of Problem 1175: does every graph with chromatic number\n$\\aleph_1$ contain a triangle-free subgraph with chromatic number $\\aleph_1$?\n\nShelah proved that a negative answer is consistent with ZFC [KoSh88, Theorem 1]: there is a\nmodel of ZFC containing a graph with chromatic number $\\aleph_1$ all of whose triangle-free\nsubgraphs have countable chromatic number. Consistency results about models of ZFC are not\ndirectly formalizable inside Lean's fixed model, so only the underlying question is recorded\nhere. Note that this concerns only the choice $\\lambda = \\aleph_1$; it does not rule out a\nlarger $\\lambda$ in `erdos_1175`.",
+   "source_tex": "",
+   "lean": "theorem erdos_1175.variants.aleph_one :\n    ∀ (V : Type*) (G : SimpleGraph V), G.chromaticCardinal = ℵ_ 1 →\n      ∃ (H : G.Subgraph), H.coe.CliqueFree 3 ∧ H.coe.chromaticCardinal = ℵ_ 1",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/1175.lean#L74",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-1175-03",
+   "label": "Erdos1175.erdos_1175.variants.threshold_formulation",
+   "attribution": null,
+   "statement": "**Threshold reformulation variant.** Replaces `chromaticCardinal = λ` in the hypothesis\nof `erdos_1175` with `λ ≤ chromaticCardinal` (a graph of chromatic number ≥ λ has a\ntriangle-free subgraph of chromatic number κ). This is a strengthening of `erdos_1175`\n(see `erdos_1175.test.threshold_implies_exact`).",
+   "source_tex": "",
+   "lean": "theorem erdos_1175.variants.threshold_formulation :\n    ∀ (κ : Cardinal), ℵ₀ < κ →\n      ∃ (μ : Cardinal),\n        ∀ (V : Type*) (G : SimpleGraph V), μ ≤ G.chromaticCardinal →\n          ∃ (H : G.Subgraph), H.coe.CliqueFree 3 ∧ H.coe.chromaticCardinal = κ",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/1175.lean#L86",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

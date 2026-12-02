@@ -1,0 +1,47 @@
+{
+ "key": "fc-erdosproblems-644",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 644",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5",
+ "area": "Combinatorics",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/644",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/644.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-644-01",
+   "label": "Erdos644.erdos_644.parts.i",
+   "attribution": null,
+   "statement": "Let $f(k,r)$ be minimal such that if $A_1,A_2,\\ldots$ is a family of sets, all of size $k$, such\nthat for every collection of $r$ of the $A_is$ there is some pair $\\{x,y\\}$ which intersects all of\nthe $A_j$, then there is some set of size $f(k,r)$ which intersects all of the sets $A_i$. Is it\ntrue that\n$$f(k,7)=(1+o(1))\\frac{3}{4}k?$$",
+   "source_tex": "",
+   "lean": "theorem erdos_644.parts.i :\n    (fun k ↦ ((Hypergraph.subfamilyTransversalBound k 7 2).toNat : ℝ)) ~[atTop]\n      (fun k ↦ (3 / 4 : ℝ) * k)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/644.lean#L95",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-644-02",
+   "label": "Erdos644.erdos_644.parts.ii",
+   "attribution": null,
+   "statement": "Is it true that for any $r\\geq 3$ there exists some constant $c_r$ such that\n$$f(k,r)=(1+o(1))c_rk?$$",
+   "source_tex": "",
+   "lean": "theorem erdos_644.parts.ii :\n    ∀ r : ℕ, 3 ≤ r → ∃ c : ℝ, 0 < c ∧\n    (fun k ↦ ((Hypergraph.subfamilyTransversalBound k r 2).toNat : ℝ)) ~[atTop]\n      (fun k ↦ c * k)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/644.lean#L105",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

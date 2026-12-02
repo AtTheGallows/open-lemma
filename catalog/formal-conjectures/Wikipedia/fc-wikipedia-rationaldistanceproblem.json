@@ -1,0 +1,33 @@
+{
+ "key": "fc-wikipedia-rationaldistanceproblem",
+ "source": "formal-conjectures",
+ "title": "Rational distance problem",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11 51",
+ "area": "Number Theory",
+ "subarea": "Classic Conjectures",
+ "abstract": "",
+ "url": "https://en.wikipedia.org/wiki/Unit_square#Rational_distance_problem",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/RationalDistanceProblem.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-wikipedia-rationaldistanceproblem-01",
+   "label": "RationalDistanceProblem.rational_distance_problem",
+   "attribution": null,
+   "statement": "Does there exist a point in the plane at rational distance from all four vertices of the unit square?",
+   "source_tex": "",
+   "lean": "theorem rational_distance_problem :\n    ∃ P : ℝ² , ∀ i, ¬ Irrational (dist P (UnitSquareCorners i))",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/RationalDistanceProblem.lean#L44",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

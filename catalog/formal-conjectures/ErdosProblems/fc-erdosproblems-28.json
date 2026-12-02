@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-28",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 28",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/28",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/28.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-28-01",
+   "label": "Erdos28.erdos_28",
+   "attribution": null,
+   "statement": "If $A ⊆ \\mathbb{N}$ is such that $A + A$ contains all but finitely many integers then\n $\\limsup 1_A ∗ 1_A(n) = \\infty$.",
+   "source_tex": "",
+   "lean": "theorem erdos_28 (A : Set ℕ) (h : (A + A)ᶜ.Finite) :\n    limsup (fun (n : ℕ) => (sumRep A n : ℕ∞)) atTop = (⊤ : ℕ∞)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/28.lean#L39",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-64",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 64",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5",
+ "area": "Combinatorics",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/64",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/64.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-64-01",
+   "label": "Erdos64.erdos_64",
+   "attribution": null,
+   "statement": "Does every finite graph with minimum degree at least $3$\ncontain a cycle of length $2^k$ for some $k \\geq 2$?",
+   "source_tex": "",
+   "lean": "theorem erdos_64 :\n    ∀ (V : Type*) (G : SimpleGraph V) [Fintype V] [DecidableRel G.Adj],\n        G.minDegree ≥ 3 → ∃ (k : ℕ) (v : V) (c : G.Walk v v),\n            k ≥ 2 ∧ c.IsCycle ∧ c.length = 2^k",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/64.lean#L35",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

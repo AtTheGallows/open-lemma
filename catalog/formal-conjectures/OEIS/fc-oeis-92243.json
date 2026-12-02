@@ -1,0 +1,89 @@
+{
+ "key": "fc-oeis-92243",
+ "source": "formal-conjectures",
+ "title": "Tug of war score between prime gap increases and decreases",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "OEIS Conjectures",
+ "abstract": "",
+ "url": "https://oeis.org/A092243",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/92243.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-oeis-92243-01",
+   "label": "OeisA92243.conjecture1",
+   "attribution": null,
+   "statement": "Is the score $a(n) > 0$ for some $n > 250000$?",
+   "source_tex": "",
+   "lean": "theorem conjecture1 : ∃ n > 250000, a n > 0",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/92243.lean#L88",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-oeis-92243-02",
+   "label": "OeisA92243.conjecture2",
+   "attribution": null,
+   "statement": "Is the score $a(n)$ bounded from below?",
+   "source_tex": "",
+   "lean": "theorem conjecture2 : ∃ B : ℤ, ∀ n : ℕ, B ≤ a n",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/92243.lean#L94",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-oeis-92243-03",
+   "label": "OeisA92243.conjecture3",
+   "attribution": null,
+   "statement": "Is the score $a(n)$ bounded from above?",
+   "source_tex": "",
+   "lean": "theorem conjecture3 : ∃ B : ℤ, ∀ n : ℕ, a n ≤ B",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/92243.lean#L100",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-oeis-92243-04",
+   "label": "OeisA92243.conjecture4",
+   "attribution": null,
+   "statement": "Is the score $a(n) > 0$ for infinitely many values of $n$?",
+   "source_tex": "",
+   "lean": "theorem conjecture4 : Set.Infinite {n : ℕ | a n > 0}",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/92243.lean#L106",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-oeis-92243-05",
+   "label": "OeisA92243.conjecture5",
+   "attribution": null,
+   "statement": "Is the score $a(n) < 0$ for infinitely many values of $n$?",
+   "source_tex": "",
+   "lean": "theorem conjecture5 : Set.Infinite {n : ℕ | a n < 0}",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/92243.lean#L112",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

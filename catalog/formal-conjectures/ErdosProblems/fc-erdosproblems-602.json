@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-602",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 602",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 3 5",
+ "area": "Logic",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/602",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/602.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-602-01",
+   "label": "Erdos602.erdos_602",
+   "attribution": null,
+   "statement": "Does every almost-disjoint family of countably infinite sets whose pairwise\nintersections all have size ≠ 1 have Property B?\n\nFormally: let `α` be any type, let `(A_i)_{i ∈ I}` be a family of countably infinite subsets\nof `α` such that for all `i ≠ j`, the intersection `A_i ∩ A_j` is finite and\n`|A_i ∩ A_j| ≠ 1`. Does there exist a 2-colouring `f : α → Fin 2` such that no `A_i` is\nmonochromatic?\n\nThis is an open question about Property B for almost-disjoint families with a\nforbidden intersection size of 1.\n\n**Note:** This generalises the formulation in which the ground set is `ℕ`. Since every\ncountably infinite set is in bijection with `ℕ`, the two formulations are equivalent, but\nworking over an arbitrary ground type makes the statement apply immediately to, e.g.,\nalmost-disjoint families of countable subsets of an uncountable space.",
+   "source_tex": "",
+   "lean": "theorem erdos_602 :\n    ∀ {α : Type*} {I : Type*} (A : I → Set α),\n      (∀ i, (A i).Countable ∧ (A i).Infinite) →\n      (∀ i j, i ≠ j → (A i ∩ A j).Finite) →\n      (∀ i j, i ≠ j → Set.ncard (A i ∩ A j) ≠ 1) →\n      HasPropertyB I A",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/602.lean#L78",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "key": "fc-oeis-331631",
+ "source": "formal-conjectures",
+ "title": "Tripling until the seed's digits reappear",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "OEIS Conjectures",
+ "abstract": "",
+ "url": "https://oeis.org/A331631",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/331631.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-oeis-331631-01",
+   "label": "OeisA331631.conjecture",
+   "attribution": null,
+   "statement": "OEIS A331631 states:\nThe sequence is conjectured to be a permutation of the positive integers\n(see the Crossrefs section).",
+   "source_tex": "",
+   "lean": "theorem conjecture :\n    ∃ a : ℕ → ℕ, FollowsRule a ∧ Function.Injective a ∧\n      ∀ k > 0, ∃ n, a n = k",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/331631.lean#L255",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "key": "fc-wikipedia-densityhypothesis",
+ "source": "formal-conjectures",
+ "title": "Density hypothesis for Riemann zeta zeros",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11 30",
+ "area": "Number Theory",
+ "subarea": "Classic Conjectures",
+ "abstract": "",
+ "url": "https://en.wikipedia.org/wiki/Lindel%C3%B6f_hypothesis#The_density_hypothesis",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/DensityHypothesis.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-wikipedia-densityhypothesis-01",
+   "label": "DensityHypothesis.density_hypothesis_zeta_zeros",
+   "attribution": null,
+   "statement": "Density Hypothesis: for every $\\varepsilon > 0$, there exists $C > 0$ such that\n$N(\\sigma, T) \\le C \\, T^{2(1 - \\sigma) + \\varepsilon}$ for all $\\frac{1}{2} \\le \\sigma \\le 1$\nand $T \\ge 2$.",
+   "source_tex": "",
+   "lean": "theorem density_hypothesis_zeta_zeros (ε : ℝ) (hε : 0 < ε) :\n    ∃ C : ℝ, 0 < C ∧ ∀ σ T : ℝ, 1 / 2 ≤ σ → σ ≤ 1 → 2 ≤ T →\n      (zetaZeroCount σ T : ℝ) ≤ C * T ^ (2 * (1 - σ) + ε)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/DensityHypothesis.lean#L101",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

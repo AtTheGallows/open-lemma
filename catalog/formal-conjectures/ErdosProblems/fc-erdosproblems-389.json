@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-389",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 389",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/389",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/389.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-389-01",
+   "label": "Erdos389.erdos_389",
+   "attribution": null,
+   "statement": "Is it true that for every $n \\geq 1$ there is a $k$ such that\n$$\n  n(n + 1) \\cdots (n + k - 1) \\mid (n + k) \\cdots (n + 2k - 1)?\n$$",
+   "source_tex": "",
+   "lean": "theorem erdos_389 :\n    ∀ n ≥ 1, ∃ k ≥ 1, ∏ i ∈ Finset.range k, (n + i) ∣ ∏ i ∈ Finset.range k, (n + k + i)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/389.lean#L37",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

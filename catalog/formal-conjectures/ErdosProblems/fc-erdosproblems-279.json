@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-279",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 279",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/279",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/279.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-279-01",
+   "label": "Erdos279.erdos_279",
+   "attribution": null,
+   "statement": "Let $k\\geq 3$. Is there a choice of congruence classes $a_p\\pmod{p}$ for every prime $p$\nsuch that all sufficiently large integers can be written as $a_p+tp$ for some prime $p$\nand integer $t\\geq k$?",
+   "source_tex": "",
+   "lean": "theorem erdos_279 :  ∀ k : Nat, k ≥ 3 →\n    ∃ a : Nat → Nat, ∃ N : Nat, (∀ p : Nat, p.Prime → a p < p) ∧\n    ∀ n ≥ N, ∃ p : Nat, ∃ t ≥ k, p.Prime ∧ n = a p + t * p",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/279.lean#L35",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

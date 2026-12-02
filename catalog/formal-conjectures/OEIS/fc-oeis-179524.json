@@ -1,0 +1,89 @@
+{
+ "key": "fc-oeis-179524",
+ "source": "formal-conjectures",
+ "title": "Central binomial sum $a(n) = \\sum_{k=0}^n (-4)^k \\binom{n}{k}^2 \\binom{n-k}{k}^2$",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "OEIS Conjectures",
+ "abstract": "",
+ "url": "https://oeis.org/A179524",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/179524.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-oeis-179524-01",
+   "label": "OeisA179524.conjecture1",
+   "attribution": null,
+   "statement": "If $p$ is a prime with $p \\equiv 1, 9 \\pmod{20}$ and $p = x^2 + 5y^2$ with $x, y$ integers,\nthen $\\sum_{k=0}^{p-1} a(k) \\equiv 4x^2 - 2p \\pmod{p^2}$.\n- _Zhi-Wei Sun_, Jul 01 2010",
+   "source_tex": "",
+   "lean": "theorem conjecture1 (p : ℕ) (hp : p.Prime)\n    (h_mod : (p : ℤ) ≡ 1 [ZMOD 20] ∨ (p : ℤ) ≡ 9 [ZMOD 20])\n    (x y : ℤ) (h_sq : (p : ℤ) = x ^ 2 + 5 * y ^ 2) :\n    ∑ k ∈ Finset.range p, a k ≡ 4 * x ^ 2 - 2 * (p : ℤ) [ZMOD (p : ℤ) ^ 2]",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/179524.lean#L60",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-oeis-179524-02",
+   "label": "OeisA179524.conjecture2",
+   "attribution": null,
+   "statement": "If $p$ is a prime with $p \\equiv 3, 7 \\pmod{20}$ and $2p = x^2 + 5y^2$ with $x, y$ integers,\nthen $\\sum_{k=0}^{p-1} a(k) \\equiv 2x^2 - 2p \\pmod{p^2}$.\n- _Zhi-Wei Sun_, Jul 01 2010",
+   "source_tex": "",
+   "lean": "theorem conjecture2 (p : ℕ) (hp : p.Prime)\n    (h_mod : (p : ℤ) ≡ 3 [ZMOD 20] ∨ (p : ℤ) ≡ 7 [ZMOD 20])\n    (x y : ℤ) (h_sq : 2 * (p : ℤ) = x ^ 2 + 5 * y ^ 2) :\n    ∑ k ∈ Finset.range p, a k ≡ 2 * x ^ 2 - 2 * (p : ℤ) [ZMOD (p : ℤ) ^ 2]",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/179524.lean#L72",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-oeis-179524-03",
+   "label": "OeisA179524.conjecture3",
+   "attribution": null,
+   "statement": "If $p$ is a prime with $p \\equiv 11, 13, 17, 19 \\pmod{20}$,\nthen $\\sum_{k=0}^{p-1} a(k) \\equiv 0 \\pmod{p^2}$.\n- _Zhi-Wei Sun_, Jul 01 2010",
+   "source_tex": "",
+   "lean": "theorem conjecture3 (p : ℕ) (hp : p.Prime)\n    (h_mod : (p : ℤ) ≡ 11 [ZMOD 20] ∨ (p : ℤ) ≡ 13 [ZMOD 20] ∨\n      (p : ℤ) ≡ 17 [ZMOD 20] ∨ (p : ℤ) ≡ 19 [ZMOD 20]) :\n    ∑ k ∈ Finset.range p, a k ≡ 0 [ZMOD (p : ℤ) ^ 2]",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/179524.lean#L84",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-oeis-179524-04",
+   "label": "OeisA179524.conjecture4",
+   "attribution": null,
+   "statement": "$\\sum_{k=0}^{n-1}(20k+17)a(k) \\equiv 0 \\pmod n$ for all $n=1,2,3,\\dots$.\n- _Zhi-Wei Sun_, Jul 01 2010",
+   "source_tex": "",
+   "lean": "theorem conjecture4 (n : ℕ) (hn : 1 ≤ n) :\n    (n : ℤ) ∣ ∑ k ∈ Finset.range n, ((20 * (k : ℤ) + 17) * a k)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/179524.lean#L95",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-oeis-179524-05",
+   "label": "OeisA179524.conjecture5",
+   "attribution": null,
+   "statement": "$\\sum_{k=0}^{p-1}(20k+17)a(k) \\equiv p(10(-1/p)+7) \\pmod{p^2}$ for any odd prime $p$.\n- _Zhi-Wei Sun_, Jul 01 2010",
+   "source_tex": "",
+   "lean": "theorem conjecture5 (p : ℕ) [hp : Fact p.Prime] (_hp2 : p ≠ 2) :\n    (∑ k ∈ Finset.range p, ((20 * (k : ℤ) + 17) * a k)) ≡\n      (p : ℤ) * (10 * legendreSym p (-1) + 7) [ZMOD (p : ℤ) ^ 2]",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/179524.lean#L104",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

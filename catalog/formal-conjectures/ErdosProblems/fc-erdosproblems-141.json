@@ -1,0 +1,75 @@
+{
+ "key": "fc-erdosproblems-141",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 141",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5 11",
+ "area": "Combinatorics",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/141",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/141.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-141-01",
+   "label": "Erdos141.erdos_141",
+   "attribution": null,
+   "statement": "Let $k≥3$. Are there $k$ consecutive primes in arithmetic progression?",
+   "source_tex": "",
+   "lean": "theorem erdos_141 :\n    ∀ k ≥ 3, ∃ (s : Set ℕ), s.IsAPAndPrimeProgressionOfLength k",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/141.lean#L78",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-141-02",
+   "label": "Erdos141.erdos_141.variants.eleven",
+   "attribution": null,
+   "statement": "Are there $11$ consecutive primes in arithmetic progression?",
+   "source_tex": "",
+   "lean": "theorem erdos_141.variants.eleven :\n    ∃ (s : Set ℕ), s.IsAPAndPrimeProgressionOfLength 11",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/141.lean#L94",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-141-03",
+   "label": "Erdos141.erdos_141.variants.infinite_three",
+   "attribution": null,
+   "statement": "It is open, even for $k=3$, whether there are infinitely many such progressions.",
+   "source_tex": "",
+   "lean": "theorem erdos_141.variants.infinite_three :\n    (consecutivePrimeArithmeticProgressions 3).Infinite",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/141.lean#L108",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-141-04",
+   "label": "Erdos141.erdos_141.variants.infinite_general_case",
+   "attribution": null,
+   "statement": "Fix a $k \\geq 3$. Is it true that there are infinitely many arithmetic prime progressions of length $k$?",
+   "source_tex": "",
+   "lean": "theorem erdos_141.variants.infinite_general_case :\n    ∀ k ≥ 3, (consecutivePrimeArithmeticProgressions k).Infinite",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/141.lean#L116",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

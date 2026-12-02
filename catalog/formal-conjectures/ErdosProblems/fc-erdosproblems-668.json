@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-668",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 668",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 52",
+ "area": "Geometry & Topology",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/668",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/668.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-668-01",
+   "label": "Erdos668.erdos_668.parts.i",
+   "attribution": null,
+   "statement": "Is it true that the number of incongruent sets of $n$ points in $\\mathbb{R}^2$ which maximise the\nnumber of unit distances tends to infinity as $n\\to\\infty$?\n\nThe actual maximal number of unit distances is the subject of\nErdős Problem 90.\n\nTwo sets of points are congruent if an isometry of the plane maps one onto the other.",
+   "source_tex": "",
+   "lean": "theorem erdos_668.parts.i :\n    ∀ m : ℕ, ∀ᶠ n in atTop, ∃ A : Fin m → Finset ℝ²,\n      (∀ i, (A i).card = n ∧ unitDistNum (A i) = maxUnitDistances n) ∧\n      ∀ i j, i ≠ j → ¬ ∃ f : ℝ² ≃ᵢ ℝ², f '' A i = A j",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/668.lean#L54",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

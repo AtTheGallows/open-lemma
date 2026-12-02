@@ -1,0 +1,75 @@
+{
+ "key": "fc-paper-riemannzetamoments",
+ "source": "formal-conjectures",
+ "title": "Moments of the Riemann zeta function on the critical line",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Formalized Papers",
+ "abstract": "",
+ "url": "https://arxiv.org/abs/2602.04022",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Paper/RiemannZetaMoments.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-paper-riemannzetamoments-01",
+   "label": "RiemannZetaMoments.moment_isEquiv",
+   "attribution": null,
+   "statement": "The asymptotic behaviour of the $k$th moment of the Riemann zeta function\nis conjectured to be\n$$\n  \\frac{1}{T}\\int_0^T |\\zeta(1/2 + it)|^{2k}dt \\sim c_k \\log(T)^{k^2},\n$$\nfor some constant $c_k$.",
+   "source_tex": "",
+   "lean": "theorem moment_isEquiv (k : ℕ) : ∃ c > (0 : ℝ),\n    moment k ~[atTop] fun T ↦ c * T.log ^ (k ^ 2)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Paper/RiemannZetaMoments.lean#L70",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-paper-riemannzetamoments-02",
+   "label": "RiemannZetaMoments.moment_isEquiv₃",
+   "attribution": null,
+   "statement": "The constant in the asymptotic formula for the 3rd zeta moment is conjectured\nto be $42a_3/9!$ [CG98].",
+   "source_tex": "",
+   "lean": "theorem moment_isEquiv₃ : moment 3 ~[atTop] fun T ↦ 42 * arithmeticFactor 3 / 9 ! * T.log ^ 9",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Paper/RiemannZetaMoments.lean#L109",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-paper-riemannzetamoments-03",
+   "label": "RiemannZetaMoments.moment_isEquiv₄",
+   "attribution": null,
+   "statement": "The constant in the asymptotic formula for the 4th zeta moment is conjectured to\nbe $24024a_4/16!$ [CGo01].",
+   "source_tex": "",
+   "lean": "theorem moment_isEquiv₄ :\n    moment 4 ~[atTop] fun T ↦ 24024 * arithmeticFactor 4 / 16 ! * T.log ^ 16",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Paper/RiemannZetaMoments.lean#L115",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-paper-riemannzetamoments-04",
+   "label": "RiemannZetaMoments.moment_isEquivₖ",
+   "attribution": null,
+   "statement": "The Keating–Snaith conjecture [KS00] for the $k$th moment of the Riemann zeta function,\nprovides the value of $c_k$ in the asymptotic formula [Co26, §3.4.5].",
+   "source_tex": "",
+   "lean": "theorem moment_isEquivₖ (k : ℕ) : moment k ~[atTop]\n    fun T ↦ (arithmeticFactor k * ∏ j ∈ Finset.range k, (j ! : ℝ) / (j + k) !) *\n      T.log ^ (k ^ 2)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Paper/RiemannZetaMoments.lean#L122",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

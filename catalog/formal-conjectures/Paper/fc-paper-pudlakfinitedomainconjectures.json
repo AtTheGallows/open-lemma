@@ -1,0 +1,75 @@
+{
+ "key": "fc-paper-pudlakfinitedomainconjectures",
+ "source": "formal-conjectures",
+ "title": "Pudlák's conjectures on incompleteness in the finite domain",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 3 68",
+ "area": "Logic",
+ "subarea": "Formalized Papers",
+ "abstract": "",
+ "url": "https://arxiv.org/abs/1601.01487",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Paper/PudlakFiniteDomainConjectures.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-paper-pudlakfinitedomainconjectures-01",
+   "label": "PudlakFiniteDomain.sat_no_p_optimal_proof_system",
+   "attribution": null,
+   "statement": "**SAT has no p-optimal proof system** (Pudlák's conjecture `SAT` [Pu17]).\n\nNo proof system for `SAT` p-simulates every other proof system for `SAT`. Since the existence of\na p-optimal proof system depends only on the polynomial-time many-one degree of the language\n[KMT03], the conjecture is stated here for an arbitrary NP-complete language. Equivalently\n[Pu17], for every consistent polynomial-time axiomatized theory `T ⊇ S¹₂` there is a proof\nsystem for `SAT` whose soundness `T` cannot prove.",
+   "source_tex": "",
+   "lean": "theorem sat_no_p_optimal_proof_system (L : DecisionProblem) (hL : IsCompleteFor NP L) :\n    ¬∃ P : List Bool → List Bool, IsPOptimalProofSystem L P",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Paper/PudlakFiniteDomainConjectures.lean#L137",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-paper-pudlakfinitedomainconjectures-02",
+   "label": "PudlakFiniteDomain.tfnp_no_complete_problem",
+   "attribution": null,
+   "statement": "**TFNP has no complete problem** (Megiddo–Papadimitriou [MP91]; Pudlák's conjecture `TFNP`\n[Pu17]).\n\nNo total NP search problem is complete under polynomial-time many-one reductions of search\nproblems. Equivalently [Pu17], for every consistent polynomial-time axiomatized theory\n`T ⊇ S¹₂` some total NP search problem is not polynomially reducible to any total NP\nsearch problem provably total in `T`.",
+   "source_tex": "",
+   "lean": "theorem tfnp_no_complete_problem : ¬∃ T : TFNPProblem, T.IsComplete",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Paper/PudlakFiniteDomainConjectures.lean#L151",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-paper-pudlakfinitedomainconjectures-03",
+   "label": "PudlakFiniteDomain.up_no_complete_language",
+   "attribution": null,
+   "statement": "**UP has no complete language** (Hartmanis–Hemachandra [HH88]; Pudlák's conjecture `UP`\n[Pu17]).\n\nNo language accepted by an unambiguous polynomial-time verifier is complete for `UP` under\npolynomial-time many-one reductions.",
+   "source_tex": "",
+   "lean": "theorem up_no_complete_language : ¬∃ L : DecisionProblem, IsCompleteFor UP L",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Paper/PudlakFiniteDomainConjectures.lean#L162",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-paper-pudlakfinitedomainconjectures-04",
+   "label": "PudlakFiniteDomain.np_inter_conp_no_complete_language",
+   "attribution": null,
+   "statement": "**NP ∩ coNP has no complete language** (Pudlák's conjecture `NP ∩ coNP` [Pu17]).\n\nNo language in `NP ∩ coNP` is complete for that class under polynomial-time many-one\nreductions.",
+   "source_tex": "",
+   "lean": "theorem np_inter_conp_no_complete_language :\n    ¬∃ L : DecisionProblem, IsCompleteFor (NP ∩ coNP) L",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Paper/PudlakFiniteDomainConjectures.lean#L172",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

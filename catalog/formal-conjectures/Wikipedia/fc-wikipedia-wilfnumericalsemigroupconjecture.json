@@ -1,0 +1,33 @@
+{
+ "key": "fc-wikipedia-wilfnumericalsemigroupconjecture",
+ "source": "formal-conjectures",
+ "title": "Wilf's Conjecture on Numerical Semigroups",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11 20",
+ "area": "Number Theory",
+ "subarea": "Classic Conjectures",
+ "abstract": "",
+ "url": "https://en.wikipedia.org/wiki/Coin_problem#Wilf%27s_conjecture",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/WilfNumericalSemigroupConjecture.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-wikipedia-wilfnumericalsemigroupconjecture-01",
+   "label": "WilfNumericalSemigroupConjecture.wilf_numerical_semigroup_conjecture",
+   "attribution": null,
+   "statement": "**Wilf's Conjecture** [Wi78]: Every numerical semigroup $S \\le \\mathbb{N}$ obeys\n$c(S) \\le e(S) \\cdot n(S)$.",
+   "source_tex": "",
+   "lean": "theorem wilf_numerical_semigroup_conjecture {S : AddSubmonoid ℕ} (hS : IsNumericalSemigroup S) :\n    conductor S ≤ embeddingDim S * sporadicCount S",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/WilfNumericalSemigroupConjecture.lean#L97",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

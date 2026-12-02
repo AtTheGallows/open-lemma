@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-354",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 354",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/354",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/354.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-354-01",
+   "label": "Erdos354.erdos_354.parts.ii",
+   "attribution": null,
+   "statement": "Let $\\alpha,\\beta\\in \\mathbb{R}_{>0}$ such that $\\alpha/\\beta$ is irrational. Is\n$$\\{ \\lfloor \\alpha\\rfloor,\\lfloor \\gamma\\alpha\\rfloor,\\lfloor \\gamma^2\\alpha\\rfloor,\\ldots\\}\\cup\n\\{ \\lfloor \\beta\\rfloor,\\lfloor \\gamma\\beta\\rfloor,\\lfloor \\gamma^2\\beta\\rfloor,\\ldots\\}$$ complete?",
+   "source_tex": "",
+   "lean": "theorem erdos_354.parts.ii : ∃ γ ∈ Set.Ioo (1 : ℝ) 2, ∀ᵉ (α > 0) (β > 0), Irrational (α / β) →\n    IsAddCompleteNatSeq' (FloorMultiples.interleave α β γ)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/354.lean#L61",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

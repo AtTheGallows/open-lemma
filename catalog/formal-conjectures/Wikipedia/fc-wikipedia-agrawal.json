@@ -1,0 +1,47 @@
+{
+ "key": "fc-wikipedia-agrawal",
+ "source": "formal-conjectures",
+ "title": "Agrawal's conjecture",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Classic Conjectures",
+ "abstract": "",
+ "url": "https://en.wikipedia.org/wiki/Agrawal%27s_conjecture",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/Agrawal.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-wikipedia-agrawal-01",
+   "label": "AgrawalConjecture.agrawal_conjecture",
+   "attribution": null,
+   "statement": "**Agrawal's Primality Conjecture.**\n\nDoes the congruence $(X-1)^n \\equiv X^n - 1 \\pmod{n, X^r-1}$ imply\n$n$ is prime (with a specific exception for $n^2 \\equiv 1 \\pmod{r}$)?\n\nWhile the \"if\" direction is a known theorem, the \"only if\" direction\nremains a conjecture.",
+   "source_tex": "",
+   "lean": "theorem agrawal_conjecture :\n    ∀ (n r : ℕ), n > 1 → r > 0 → n.gcd r = 1 →\n      let R := Polynomial (ZMod n)\n      let X : R := Polynomial.X\n      let I : Ideal R := Ideal.span ({X^r - 1} : Set R)\n      Ideal.Quotient.mk I ((X - 1)^n) = Ideal.Quotient.mk I (X^n - 1) →\n      (n.Prime ∨ (n^2 : ZMod r) = 1)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/Agrawal.lean#L52",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-wikipedia-agrawal-02",
+   "label": "AgrawalConjecture.agrawal_conjecture.variants.popovych",
+   "attribution": null,
+   "statement": "**Roman B. Popovych Conjecture.**\nA stronger version of Agrawal's conjecture, which also considers the congruence\n$(X+2)^n \\equiv X^n + 2 \\pmod{n, X^r-1}$.\nIf both congruences hold, then $n$ is either prime or $n^2 \\equiv 1 \\pmod{r}$.\nThis variant was proposed by Roman B. Popovych in 2018.",
+   "source_tex": "",
+   "lean": "theorem agrawal_conjecture.variants.popovych :\n  ∀ (n r : ℕ), n > 1 → r > 0 → n.gcd r = 1 →\n    let R := Polynomial (ZMod n)\n    let X : R := Polynomial.X\n    let I : Ideal R := Ideal.span ({X^r - 1} : Set R)\n    Ideal.Quotient.mk I ((X - 1)^n) = Ideal.Quotient.mk I (X^n - 1) →\n    Ideal.Quotient.mk I ((X + 2)^n) = Ideal.Quotient.mk I (X^n + 2) →\n    (n.Prime ∨ (n^2 : ZMod r) = 1)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/Agrawal.lean#L69",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

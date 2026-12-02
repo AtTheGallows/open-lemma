@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-829",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 829",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/829",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/829.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-829-01",
+   "label": "Erdos829.erdos_829",
+   "attribution": null,
+   "statement": "**Erdős Problem 829 (open).**  Let $A \\subseteq \\mathbb{N}$ be the set of perfect cubes.  Is\nit true that $(1_A \\ast 1_A)(n) \\ll (\\log n)^{O(1)}$?  That is, does there exist a natural\nnumber $C$ such that the number of representations of $n$ as a sum of two cubes is\n$O((\\log n)^C)$ as $n \\to \\infty$?",
+   "source_tex": "",
+   "lean": "theorem erdos_829 :\n    ∃ C : ℕ, (fun n : ℕ => (sumRep cubes n : ℝ)) =O[atTop]\n      (fun n : ℕ => (Real.log n) ^ C)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/829.lean#L57",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

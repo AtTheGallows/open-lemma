@@ -1,0 +1,33 @@
+{
+ "key": "fc-oeis-115257",
+ "source": "formal-conjectures",
+ "title": "Partial sums of $\\binom{2n}{n}^2$",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "OEIS Conjectures",
+ "abstract": "",
+ "url": "https://oeis.org/A115257",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/115257.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-oeis-115257-01",
+   "label": "OeisA115257.conjecture",
+   "attribution": null,
+   "statement": "Conjecture: For any positive integer n, the polynomials Sum_{k=0}^n binomial(2k,k)^2*x^k\nand Sum_{k=0}^n binomial(2k,k)^2*x^k/(k+1) are irreducible over the field of rational numbers.\n- Zhi-Wei Sun, Mar 23 2013",
+   "source_tex": "",
+   "lean": "theorem conjecture :\n  ∀ (n : ℕ), 1 ≤ n → Irreducible (polyP n) ∧ Irreducible (polyQ n)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/115257.lean#L70",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

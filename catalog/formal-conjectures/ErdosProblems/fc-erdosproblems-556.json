@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-556",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 556",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5",
+ "area": "Combinatorics",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/556",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/556.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-556-01",
+   "label": "Erdos556.erdos_556",
+   "attribution": null,
+   "statement": "Erdős Problem 556 (Bondy–Erdős): for all $n \\ge 4$,\n$$R(C_n; 3) \\le 4n - 3.$$\nThe case $n = 3$ is excluded since $R(K_3; 3) = 17$.",
+   "source_tex": "",
+   "lean": "theorem erdos_556 (n : ℕ) (hn : 4 ≤ n) :\n    multicolourRamsey (cycleGraph n) 3 ≤ 4 * n - 3",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/556.lean#L60",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

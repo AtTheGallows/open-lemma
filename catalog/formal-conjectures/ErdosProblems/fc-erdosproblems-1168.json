@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-1168",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 1168",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5",
+ "area": "Combinatorics",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/1168",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/1168.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-1168-01",
+   "label": "Erdos1168.erdos_1168",
+   "attribution": null,
+   "statement": "**Erdős Problem 1168.** Prove that\n$$\\aleph_{\\omega+1} \\not\\to (\\aleph_{\\omega+1}, \\underbrace{3, 3, \\ldots}_{\\aleph_0})^2_{\\aleph_0}$$\nwithout assuming the generalized continuum hypothesis.\n\nA problem of Erdős, Hajnal, and Rado [EHR65]: the negative arrow is known under GCH;\nthe open problem asks for a ZFC proof. Here `ω = Ordinal.omega0`, so `ℵ_ (ω + 1)` is\nthe successor cardinal of the singular `ℵ_ω`.",
+   "source_tex": "",
+   "lean": "theorem erdos_1168 : ¬ CardinalCountableColorRamsey (ℵ_ (ω + 1))",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/1168.lean#L46",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "key": "fc-oeis-215926",
+ "source": "formal-conjectures",
+ "title": "Smallest deficient multiplier for non-deficiency",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "OEIS Conjectures",
+ "abstract": "",
+ "url": "https://oeis.org/A215926",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/215926.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-oeis-215926-01",
+   "label": "OeisA215926.conjecture_1",
+   "attribution": null,
+   "statement": "Conjecture: For every $n \\ge 2$, $a(n)$ is $1$, $3$, or a power of $2$.",
+   "source_tex": "",
+   "lean": "theorem conjecture_1 (n : ℕ) (hn : 2 ≤ n) :\n    a n = 1 ∨ a n = 3 ∨ (a n).isPowerOfTwo",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/215926.lean#L66",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-oeis-215926-02",
+   "label": "OeisA215926.conjecture_2",
+   "attribution": null,
+   "statement": "Conjecture: The first occurrence of $2^m$ happens at A014210$(m)$.\n\nWe require $m \\ge 1$ because for $m = 0$, the first occurrence of $2^0 = 1$ is at $n = 6$, whereas\n$\\mathrm{A014210}(0) = 2$ gives $a(2) = 3$.",
+   "source_tex": "",
+   "lean": "theorem conjecture_2 (m : ℕ) (hm : 1 ≤ m) :\n    IsLeast {n : ℕ | 2 ≤ n ∧ a n = 2 ^ m} (nextPrimeTwoPow m)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/215926.lean#L77",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

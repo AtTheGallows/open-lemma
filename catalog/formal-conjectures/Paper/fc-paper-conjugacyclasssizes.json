@@ -1,0 +1,33 @@
+{
+ "key": "fc-paper-conjugacyclasssizes",
+ "source": "formal-conjectures",
+ "title": "The $S_3$-conjecture (conjugacy classes of distinct sizes)",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 20",
+ "area": "Algebra",
+ "subarea": "Formalized Papers",
+ "abstract": "",
+ "url": "https://arxiv.org/abs/2606.22244",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Paper/ConjugacyClassSizes.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-paper-conjugacyclasssizes-01",
+   "label": "ConjugacyClassSizes.conjClassSizes_iff_sym_three",
+   "attribution": null,
+   "statement": "**Markel's $S_3$-conjecture** (1973): any nontrivial finite ah-group is isomorphic to $S_3$.\n\nThe conjecture is open in general; it is known to be true for solvable groups.",
+   "source_tex": "",
+   "lean": "theorem conjClassSizes_iff_sym_three\n    (G : Type) [Group G] [Fintype G] [Nontrivial G]\n    (h : HasDistinctConjClassSizes (G := G)) :\n    Nonempty (G ≃* Equiv.Perm (Fin 3))",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Paper/ConjugacyClassSizes.lean#L135",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

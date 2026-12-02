@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-733",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 733",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5 52",
+ "area": "Combinatorics",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/733",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/733.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-733-01",
+   "label": "Erdos733.erdos_733.variants.limit_exists",
+   "attribution": null,
+   "statement": "Erdős [Er81] writes that it is 'easy' to prove there are at least\n$$\\exp(cn^{1/2})$$\nmany such sequences for some constant $c>0$, but expected proving the upper bound to be\ndifficult. Once it is done, he asked for the existence and value of\n$$\\lim_{n\\to \\infty}\\frac{\\log f(n)}{n^{1/2}},$$\nwhere $f(n)$ counts the number of line-compatible sequences. Does this limit exist?\n\nIn [Er81], $f(n)$ counts the sequences of the numbers of points on all the lines determined by\n$n$ points, i.e. `(allLinesSequences n).ncard`; this set is finite, as a subset of\n`compatibleSequences n`.",
+   "source_tex": "",
+   "lean": "theorem erdos_733.variants.limit_exists :\n    ∃ c : ℝ, Tendsto\n      (fun n : ℕ ↦ Real.log ((allLinesSequences n).ncard : ℝ) / Real.sqrt n)\n      atTop (𝓝 c)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/733.lean#L122",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

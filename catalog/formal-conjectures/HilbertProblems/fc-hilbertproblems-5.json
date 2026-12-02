@@ -1,0 +1,47 @@
+{
+ "key": "fc-hilbertproblems-5",
+ "source": "formal-conjectures",
+ "title": "Hilbert's Fifth Problem and the Hilbert–Smith Conjecture",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 22 57 58",
+ "area": "Algebra",
+ "subarea": "Classic Conjectures",
+ "abstract": "",
+ "url": "https://en.wikipedia.org/wiki/Hilbert%E2%80%93Smith_conjecture",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/HilbertProblems/5.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-hilbertproblems-5-01",
+   "label": "Hilbert5.hilbert_smith_conjecture",
+   "attribution": null,
+   "statement": "**Hilbert–Smith conjecture**: every locally compact topological group acting continuously\nand faithfully on a connected finite-dimensional topological manifold is a Lie group.",
+   "source_tex": "",
+   "lean": "theorem hilbert_smith_conjecture {X : Type*}\n    [TopologicalSpace X] [T2Space X] [ConnectedSpace X]\n    [ChartedSpace (EuclideanSpace ℝ (Fin n)) X]\n    [IsTopologicalGroup G] [LocallyCompactSpace G]\n    [MulAction G X] [ContinuousSMul G X] [FaithfulSMul G X] :\n    AdmitsLieGroupStructure G",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/HilbertProblems/5.lean#L89",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-hilbertproblems-5-02",
+   "label": "Hilbert5.hilbert_smith_padic_formulation",
+   "attribution": null,
+   "statement": "**p-adic formulation**: the p-adic integers `ℤ_[p]` cannot act continuously and faithfully\non a connected finite-dimensional topological manifold. This is equivalent to\n`hilbert_smith_conjecture` by the Gleason–Yamabe theorem together with Newman's theorem on\nperiodic transformations of manifolds.",
+   "source_tex": "",
+   "lean": "theorem hilbert_smith_padic_formulation {X : Type*}\n    [TopologicalSpace X] [T2Space X] [ConnectedSpace X]\n    [ChartedSpace (EuclideanSpace ℝ (Fin n)) X]\n    (p : ℕ) [Fact p.Prime] [AddAction ℤ_[p] X] [ContinuousVAdd ℤ_[p] X] :\n    ¬ FaithfulVAdd ℤ_[p] X",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/HilbertProblems/5.lean#L132",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

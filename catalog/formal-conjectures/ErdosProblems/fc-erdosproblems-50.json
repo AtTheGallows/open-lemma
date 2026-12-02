@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-50",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 50",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/50",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/50.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-50-01",
+   "label": "Erdos50.erdos_50",
+   "attribution": null,
+   "statement": "Let $f$ be the asymptotic distribution function of $\\varphi(n)/n$, so that for each $c \\in [0,1]$,\n$f(c)$ is the natural density of $\\{n : \\varphi(n) < cn\\}$. Is it true that there is no $x$ such\nthat the derivative $f'(x)$ exists and is positive?",
+   "source_tex": "",
+   "lean": "theorem erdos_50 : ∀ᵉ (f : ℝ → ℝ) (hf : IsDistributionOfPhiRatio f),\n    ¬∃ x ∈ Icc (0 : ℝ) 1, ∃ y > 0, HasDerivWithinAt f y (Icc 0 1) x",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/50.lean#L79",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

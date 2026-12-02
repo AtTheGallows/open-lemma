@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-1042",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 1042",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 30",
+ "area": "Analysis & Dynamics",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/1042",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/1042.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-1042-01",
+   "label": "Erdos1042.erdos_1042.variants.universal",
+   "attribution": null,
+   "statement": "The first question of [EHP58, p. 139, Problem 6] read universally: for every closed $F$ of\ntransfinite diameter $1$ which is not contained in any closed disc of radius $1$, are there\ninfinitely many $n$ for which some $f$ with all roots in $F$ gives $n$ components?\n\nThis is not settled by [GhRa24], who prove it for closed lemniscates [GhRa24, Proposition 2.3]\nand conjecture the weaker statement $\\limsup_n C_n(F)/n=1$ for every compact $F$ of capacity $1$\n[GhRa24, §2.1.1]. \"Some $n$\" instead of infinitely many would be trivial ($n=1$).",
+   "source_tex": "",
+   "lean": "theorem erdos_1042.variants.universal :\n    ∀ F : Set ℂ, IsClosed F → transfiniteDiameter F = 1 →\n      (∀ c : ℂ, ¬ F ⊆ Metric.closedBall c 1) →\n      ∃ᶠ n : ℕ in atTop, ∃ f : ℂ[X], MonicWithRootsIn F n f ∧ numComponents f = n",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/1042.lean#L118",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

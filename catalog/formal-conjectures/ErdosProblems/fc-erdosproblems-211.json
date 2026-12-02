@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-211",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 211",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5 52",
+ "area": "Combinatorics",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/211",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/211.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-211-01",
+   "label": "Erdos211.erdos_211.variants.one_sixth",
+   "attribution": null,
+   "statement": "Erdős speculates that there are at least $(1+o(1))kn/6$ determined lines [Er84].\nThe asymptotic bound is uniform over $1 \\leq k < n$.",
+   "source_tex": "",
+   "lean": "theorem erdos_211.variants.one_sixth :\n  ∀ ε : ℝ, 0 < ε → ∃ N : ℕ, ∀ (n k : ℕ), N ≤ n → 1 ≤ k → k < n →\n    ∀ s : Finset ℝ², s.card = n →\n      (∀ L : AffineSubspace ℝ ℝ², IsLine L → (s.filter fun p => p ∈ L).card ≤ n - k) →\n      (1 - ε) / 6 * (k : ℝ) * (n : ℝ) ≤ ((determinedLines s).card : ℝ)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/211.lean#L67",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

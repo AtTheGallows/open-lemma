@@ -1,0 +1,47 @@
+{
+ "key": "fc-wikipedia-catalan",
+ "source": "formal-conjectures",
+ "title": "Catalan's conjecture and related Diophantine equations",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Classic Conjectures",
+ "abstract": "",
+ "url": "https://en.wikipedia.org/wiki/Catalan%27s_conjecture",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/Catalan.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-wikipedia-catalan-01",
+   "label": "Catalan.pillais_conjecture",
+   "attribution": null,
+   "statement": "For positive integers a, b, and c, there are only finitely many positive solutions (x, y, m, n) to the\nequation $ax^n - by^m = c$ where $(m, n) \\neq (2, 2)$ and $x, y > 1$.",
+   "source_tex": "",
+   "lean": "theorem pillais_conjecture (a b c : ℕ) (ha : 0 < a) (hb : 0 < b) (hc : 0 < c) :\n    { (x, y, m, n) : (ℕ × ℕ × ℕ × ℕ) |\n      1 < x ∧ 1 < y ∧ 1 < m ∧ 1 < n ∧ (m, n) ≠ (2, 2) ∧\n      a * x^n - b * y^m = c }.Finite",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/Catalan.lean#L48",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-wikipedia-catalan-02",
+   "label": "LebesgueNagell.lebesgue_nagell",
+   "attribution": null,
+   "statement": "**Lebesgue-Nagell Equation Conjecture**\n\nFor any odd prime $p$, the only integer solutions $(x, y)$ to the equation $x^2 - 2 = y^p$\nare $(x, y) = (\\pm 1, -1)$.\n\n*Reference:* Ethan Katz and Kyle Pratt, \"On the Lebesgue-Nagell equation $x^2 - 2 = y^p$\",\narXiv:2507.12397",
+   "source_tex": "",
+   "lean": "theorem lebesgue_nagell (p : ℕ) (hp : p.Prime) (hodd : Odd p) (x y : ℤ) :\n    x ^ 2 - 2 = y ^ p ↔ (x = 1 ∨ x = -1) ∧ y = -1",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/Catalan.lean#L70",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

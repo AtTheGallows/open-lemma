@@ -1,0 +1,61 @@
+{
+ "key": "fc-erdosproblems-835",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 835",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5",
+ "area": "Combinatorics",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/835",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/835.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-835-01",
+   "label": "Erdos835.erdos_835",
+   "attribution": null,
+   "statement": "Does there exist a $k>2$ such that the $k$-sized subsets of {1,...,2k} can be coloured with\n$k+1$ colours such that for every $A\\subset \\{1,\\ldots,2k\\}$ with $\\lvert A\\rvert=k+1$ all $k+1$\ncolours appear among the $k$-sized subsets of $A$?",
+   "source_tex": "",
+   "lean": "theorem erdos_835 : ∃ k > 2, Property k",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/835.lean#L52",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-835-02",
+   "label": "Erdos835.erdos_835.variants.johnson",
+   "attribution": null,
+   "statement": "Alternative statement of Erdős Problem 835 using the chromatic number of the Johnson graph.\nThis is equivalent to asking whether there exists $k > 2$ such that the chromatic number of the\nJohnson graph $J(2k, k)$ is $k+1$.",
+   "source_tex": "",
+   "lean": "theorem erdos_835.variants.johnson : ∃ l,\n    -- making sure k > 2\n    letI k := l + 3\n    J(2 * k, k).chromaticNumber = k + 1",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/835.lean#L69",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-835-03",
+   "label": "Erdos835.johnson_chromaticNumber",
+   "attribution": null,
+   "statement": "Is the chromatic number of `J(2 * k, k)` always at least `k + 2`?",
+   "source_tex": "",
+   "lean": "theorem johnson_chromaticNumber :\n    ∀ k ≥ 3, k + 2 ≤ J(2 * k, k).chromaticNumber",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/835.lean#L171",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

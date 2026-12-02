@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-319",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 319",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5",
+ "area": "Combinatorics",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/319",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/319.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-319-01",
+   "label": "Erdos319.erdos_319",
+   "attribution": null,
+   "statement": "What is the size of the largest $A\\subseteq\\{1, \\dots, N\\}$ such that there is a function\n$\\delta : A \\to \\{-1, 1\\}$ such that\n$$\n  \\sum_{n\\in A} \\frac{\\delta n}{n} = 0\n$$\nand\n$$\n  \\sum_{n\\in A'}\\frac{\\delta n}{n} \\neq 0\n$$\nfor all non-empty $A'\\subsetneq A$.",
+   "source_tex": "",
+   "lean": "theorem erdos_319 (N : ℕ) : IsGreatest\n    { #A | (A) (_ : A ⊆ Finset.Icc 1 N)\n      (_ : ∃ δ : ℕ → ℤˣ, ∑ n ∈ A, (δ n : ℚ) / n = 0 ∧\n        ∀ A' ⊂ A, A'.Nonempty → ∑ n ∈ A', (δ n : ℚ) / n ≠ 0) }\n    (erdos_319.answer N)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/319.lean#L47",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

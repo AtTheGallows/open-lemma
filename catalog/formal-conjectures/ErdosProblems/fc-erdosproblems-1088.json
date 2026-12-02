@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-1088",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 1088",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 51",
+ "area": "Geometry & Topology",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/1088",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/1088.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-1088-01",
+   "label": "Erdos1088.erdos_1088",
+   "attribution": null,
+   "statement": "Let $f_d(n)$ be the minimal $m$ such that any set of $m$ points in $\\mathbb{R}^d$ contains a set of\n$n$ points for which any two determined distances are distinct. Erdős Problem 1088 asks to\nestimate $f_d(n)$. In particular, is it true that, for every fixed $n \\geq 3$,\n$$\nf_d(n) = 2^{o(d)}\n$$\nas $d \\to \\infty$?\n\nThe little-$o$ condition is stated after taking the base-$2$ logarithm.",
+   "source_tex": "",
+   "lean": "theorem erdos_1088 :\n    ∀ n ≥ 3,\n      (fun d : ℕ ↦ Real.logb 2 (f d n : ℝ)) =o[atTop] (fun d : ℕ ↦ (d : ℝ))",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/1088.lean#L73",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

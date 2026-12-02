@@ -1,0 +1,75 @@
+{
+ "key": "fc-erdosproblems-321",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 321",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/321",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/321.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-321-01",
+   "label": "Erdos321.erdos_321",
+   "attribution": null,
+   "statement": "Let $R(N)$ be the size of the largest $A\\subseteq\\{1, ..., N\\}$ such that all sums\n$\\sum_{n\\in S} \\frac{1}{n}$ are distinct for $S\\subseteq A$. What is $R(N)$?",
+   "source_tex": "",
+   "lean": "theorem erdos_321 (N : ℕ) :\n    R N = erdos_321.answer N",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/321.lean#L49",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-321-02",
+   "label": "Erdos321.erdos_321.variants.isTheta",
+   "attribution": null,
+   "statement": "Let $R(N)$ be the size of the largest $A\\subseteq\\{1, ..., N\\}$ such that all sums\n$\\sum_{n\\in S} \\frac{1}{n}$ are distinct for $S\\subseteq A$. What is $\\Theta(R(N))$?",
+   "source_tex": "",
+   "lean": "theorem erdos_321.variants.isTheta :\n    (fun N ↦ (R N : ℝ)) =Θ[atTop] erdos_321.variants.isTheta.answer",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/321.lean#L69",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-321-03",
+   "label": "Erdos321.erdos_321.variants.isBigO",
+   "attribution": null,
+   "statement": "Let $R(N)$ be the size of the largest $A\\subseteq\\{1, ..., N\\}$ such that all sums $\\sum_{n\\in S} \\frac{1}{n}$ are distinct for $S\\subseteq A$. Find the simplest $g(N)$ such that $R(N) = O(g(N))$.",
+   "source_tex": "",
+   "lean": "theorem erdos_321.variants.isBigO :\n    (fun N ↦ (R N : ℝ)) =O[atTop] erdos_321.variants.isBigO.answer",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/321.lean#L79",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-321-04",
+   "label": "Erdos321.erdos_321.variants.isLittleO",
+   "attribution": null,
+   "statement": "Let $R(N)$ be the size of the largest $A\\subseteq\\{1, ..., N\\}$ such that all sums $\\sum_{n\\in S} \\frac{1}{n}$ are distinct for $S\\subseteq A$. Find the simplest $g(N)$ such that $R(N) = o(g(N))$.",
+   "source_tex": "",
+   "lean": "theorem erdos_321.variants.isLittleO :\n    (fun N ↦ (R N : ℝ)) =o[atTop] erdos_321.variants.isLittleO.answer",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/321.lean#L89",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

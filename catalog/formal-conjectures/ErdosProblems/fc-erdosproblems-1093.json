@@ -1,0 +1,47 @@
+{
+ "key": "fc-erdosproblems-1093",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 1093",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5",
+ "area": "Combinatorics",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/1093",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/1093.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-1093-01",
+   "label": "Erdos1093.erdos_1093.parts.i",
+   "attribution": null,
+   "statement": "Are there infinitely many binomial coefficients with deficiency 1?",
+   "source_tex": "",
+   "lean": "theorem erdos_1093.parts.i :\n    {x : ℕ × ℕ | let k := x.1; let n := x.2; 2 * k ≤ n ∧ deficiency n k = 1 ∧\n      ∀ p, p.Prime → (p ∣ choose n k) → k < p}.Infinite",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/1093.lean#L46",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-1093-02",
+   "label": "Erdos1093.erdos_1093.parts.ii",
+   "attribution": null,
+   "statement": "Are there only finitely many binomial coefficients with deficiency > 1?",
+   "source_tex": "",
+   "lean": "theorem erdos_1093.parts.ii :\n    {x : ℕ × ℕ | let k := x.1; let n := x.2; 2 * k ≤ n ∧ deficiency n k > 1 ∧\n      ∀ p, p.Prime → (p ∣ choose n k) → k < p}.Finite",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/1093.lean#L55",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

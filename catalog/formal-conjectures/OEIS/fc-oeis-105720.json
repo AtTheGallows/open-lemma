@@ -1,0 +1,33 @@
+{
+ "key": "fc-oeis-105720",
+ "source": "formal-conjectures",
+ "title": "Triangular matchstick numbers in the class of prime numbers",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "OEIS Conjectures",
+ "abstract": "",
+ "url": "https://oeis.org/A105720",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/105720.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-oeis-105720-01",
+   "label": "OeisA105720.conjecture.variants.infinitely_many_squares",
+   "attribution": null,
+   "statement": "Are there infinitely many $n$ such that $a(n)$ is a square?\nHeuristically $a(n) \\approx 1.5 n^2 \\log n$, so the expected number of squares up to $N$ grows like\n$\\sqrt{\\log N}$.",
+   "source_tex": "",
+   "lean": "theorem conjecture.variants.infinitely_many_squares :\n    Set.Infinite {n : ℕ | IsSquare (a n)}",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/105720.lean#L124",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

@@ -1,0 +1,75 @@
+{
+ "key": "fc-millennium-bsd",
+ "source": "formal-conjectures",
+ "title": "The Birch and Swinnerton-Dyer (BSD) Conjecture",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11 14",
+ "area": "Number Theory",
+ "subarea": "Classic Conjectures",
+ "abstract": "",
+ "url": "https://www.claymath.org/millennium/birch-and-swinnerton-dyer-conjecture/",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Millennium/BSD.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-millennium-bsd-01",
+   "label": "NumberField.weakBSD",
+   "attribution": null,
+   "statement": "The **weak Birch and Swinnerton-Dyer conjecture** ([DD2010], Conjecture 2.1 (1); the order\nstatement on its own is [Tate1966], Conjecture (A)).",
+   "source_tex": "",
+   "lean": "theorem weakBSD [E.IsElliptic] : WeakBSD E",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Millennium/BSD.lean#L91",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-millennium-bsd-02",
+   "label": "NumberField.strongBSD",
+   "attribution": null,
+   "statement": "The **strong Birch and Swinnerton-Dyer conjecture** ([DD2010], Conjecture 2.1).",
+   "source_tex": "",
+   "lean": "theorem strongBSD [E.IsElliptic] : StrongBSD E",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Millennium/BSD.lean#L96",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-millennium-bsd-03",
+   "label": "Rat.weakBSD",
+   "attribution": null,
+   "statement": "The **weak Birch and Swinnerton-Dyer conjecture** over `ℚ`, a Clay Millennium Prize Problem.",
+   "source_tex": "",
+   "lean": "theorem weakBSD : NumberField.WeakBSD E",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Millennium/BSD.lean#L113",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-millennium-bsd-04",
+   "label": "Rat.strongBSD",
+   "attribution": null,
+   "statement": "The **strong Birch and Swinnerton-Dyer conjecture** over `ℚ`.",
+   "source_tex": "",
+   "lean": "theorem strongBSD : NumberField.StrongBSD E",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Millennium/BSD.lean#L118",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

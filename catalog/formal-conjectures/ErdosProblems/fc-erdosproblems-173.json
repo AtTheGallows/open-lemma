@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-173",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 173",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5 51",
+ "area": "Combinatorics",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/173",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/173.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-173-01",
+   "label": "Erdos173.erdos_173",
+   "attribution": null,
+   "statement": "In any $2$-colouring of $\\mathbb{R}^2$, for all but at most one triangle $T$ (up to\ncongruence), there is a monochromatic congruent copy of $T$.\n\nThe colouring is arbitrary. No measurability is assumed. `≅` compares vertices with the same\nlabel, so the conclusion allows a relabelling `σ`.",
+   "source_tex": "",
+   "lean": "theorem erdos_173 : ∀ (c : ℝ² → Fin 2) (T₁ T₂ : Triangle ℝ ℝ²),\n    ¬ HasMonochromaticCopy c T₁ → ¬ HasMonochromaticCopy c T₂ →\n      ∃ σ : Equiv.Perm (Fin 3), T₁.points ∘ σ ≅ T₂.points",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/173.lean#L52",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

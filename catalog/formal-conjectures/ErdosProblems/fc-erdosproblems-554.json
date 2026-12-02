@@ -1,0 +1,47 @@
+{
+ "key": "fc-erdosproblems-554",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 554",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5",
+ "area": "Combinatorics",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/554",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/554.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-554-01",
+   "label": "Erdos554.erdos_554",
+   "attribution": null,
+   "statement": "Let $R_k(G)$ denote the minimal $m$ such that if the edges of $K_m$ are $k$-coloured then there\nis a monochromatic copy of $G$. Show that\n$$\\lim_{k\\to \\infty}\\frac{R_k(C_{2n+1})}{R_k(K_3)}=0$$\nfor any $n\\geq 2$.\n\nA problem of Erdős and Graham. The case $n = 1$ is excluded since $C_3 = K_3$. This problem is\n#23 in Ramsey Theory in the graphs problem collection.",
+   "source_tex": "",
+   "lean": "theorem erdos_554 (n : ℕ) (hn : 2 ≤ n) :\n    Tendsto (fun k : ℕ ↦ (multicolourGraphRamsey k (cycleGraph (2 * n + 1)) : ℝ) /\n      (multicolourGraphRamsey k (completeGraph (Fin 3)) : ℝ)) atTop (𝓝 0)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/554.lean#L84",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-554-02",
+   "label": "Erdos554.erdos_554.variants.n_eq_two",
+   "attribution": null,
+   "statement": "The problem is open even for $n = 2$:\n$$\\lim_{k\\to \\infty}\\frac{R_k(C_5)}{R_k(K_3)}=0.$$",
+   "source_tex": "",
+   "lean": "theorem erdos_554.variants.n_eq_two :\n    Tendsto (fun k : ℕ ↦ (multicolourGraphRamsey k (cycleGraph 5) : ℝ) /\n      (multicolourGraphRamsey k (completeGraph (Fin 3)) : ℝ)) atTop (𝓝 0)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/554.lean#L94",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

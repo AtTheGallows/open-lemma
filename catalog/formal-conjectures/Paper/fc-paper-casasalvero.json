@@ -1,0 +1,33 @@
+{
+ "key": "fc-paper-casasalvero",
+ "source": "formal-conjectures",
+ "title": "Casas-Alvero Conjecture",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 12",
+ "area": "Algebra",
+ "subarea": "Formalized Papers",
+ "abstract": "",
+ "url": "https://arxiv.org/pdf/math/0605090",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Paper/CasasAlvero.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-paper-casasalvero-01",
+   "label": "CasasAlvero.casas_alvero_conjecture",
+   "attribution": null,
+   "statement": "The Casas-Alvero conjecture states that in characteristic zero, if a monic polynomial `P`\nhas the Casas-Alvero property, then `P = (X - α)ᵈ` for some `α`.",
+   "source_tex": "",
+   "lean": "theorem casas_alvero_conjecture (hP' : HasCasasAlveroProp P) :\n    ∃ α : K, P = (X - C α) ^ P.natDegree",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Paper/CasasAlvero.lean#L124",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-450",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 450",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/450",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/450.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-450-01",
+   "label": "Erdos450.erdos_450",
+   "attribution": null,
+   "statement": "How large must $y=y(\\epsilon,n)$ be such that the number of integers in\n$(x,x+y)$ with a divisor in $(n,2n)$ is at most $\\epsilon y$?\n\nThe bound is required for every $x$ and every window length at least $y$, and\n$y(\\epsilon,n)$ is the least such threshold (or $\\infty$ if there is none).\nA **linear** scale $y \\le C(\\epsilon) n$ is known to suffice for fixed $\\epsilon$\nand all large $n$ (see `erdos_450.linear_scale_suffices`).",
+   "source_tex": "",
+   "lean": "theorem erdos_450 (ε : ℝ) (hε : 0 < ε) (n : ℕ) :\n    windowThreshold ε n = erdos_450.answer ε n",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/450.lean#L64",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

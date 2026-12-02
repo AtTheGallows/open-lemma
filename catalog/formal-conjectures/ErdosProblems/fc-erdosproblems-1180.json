@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-1180",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 1180",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/1180",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/1180.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-1180-01",
+   "label": "Erdos1180.erdos_1180.variants.optimal",
+   "attribution": null,
+   "statement": "Is $C_\\epsilon\\leq \\epsilon^{-1-o(1)}$? Here $C_\\epsilon$ is the number of summands needed for\nevery sufficiently large prime, as in `erdos_1180.variants.shparlinski` and\n`erdos_1180.variants.glibichuk`. For all primes no such bound holds, since when $p^\\epsilon < 2$\nthe only admissible denominator is $1$.",
+   "source_tex": "",
+   "lean": "theorem erdos_1180.variants.optimal : ∀ δ : ℝ, 0 < δ →\n    ∀ᶠ ε : ℝ in nhdsWithin 0 (Set.Ioi 0), ∃ P : ℕ, ∀ p : ℕ, P ≤ p → p.Prime → ∀ a : ZMod p,\n      ∃ s : Multiset ℕ, (s.card : ℝ) ≤ ε⁻¹ ^ (1 + δ) ∧ Represents ε p a s",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/1180.lean#L116",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

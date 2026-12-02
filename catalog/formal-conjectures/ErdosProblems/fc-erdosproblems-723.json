@@ -1,0 +1,47 @@
+{
+ "key": "fc-erdosproblems-723",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 723: The prime power conjecture.",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5",
+ "area": "Combinatorics",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/723",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/723.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-723-01",
+   "label": "Erdos723.erdos_723",
+   "attribution": null,
+   "statement": "If there is a finite projective plane of order $n$ then must $n$ be a prime power?",
+   "source_tex": "",
+   "lean": "theorem erdos_723 :\n    ∀ {P L : Type} (_: Membership P L) (_ : Fintype P) (_ : Fintype L),\n      ∀ pp : ProjectivePlane P L, IsPrimePow pp.order",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/723.lean#L36",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-723-02",
+   "label": "Erdos723.erdos_723.variants.eq_12",
+   "attribution": null,
+   "statement": "It is open whether there exists a projective plane of order 12.",
+   "source_tex": "",
+   "lean": "theorem erdos_723.variants.eq_12 :\n    ∃ (P L : Type) (_ : Membership P L) (_ : Fintype P) (_ : Fintype L) (pp : ProjectivePlane P L),\n      pp.order = 12",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/723.lean#L62",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

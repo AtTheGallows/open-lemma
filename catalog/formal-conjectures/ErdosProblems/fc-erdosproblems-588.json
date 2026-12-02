@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-588",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 588",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 52",
+ "area": "Geometry & Topology",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/588",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/588.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-588-01",
+   "label": "Erdos588.erdos_588",
+   "attribution": null,
+   "statement": "Let $f_k(n)$ be minimal such that if $n$ points in $\\mathbb{R}^2$ have no $k+1$ points on a line\nthen there must be at most $f_k(n)$ many lines containing at least $k$ points. Is it true that\n$$f_k(n) = o(n^2)$$\nfor $k \\geq 4$?\n\nThe case $k = 4$ is Erdős Problem 101. The restriction $k \\geq 4$ is needed: see\n`Erdos588.erdos_588.variants.three_not_isLittleO`.",
+   "source_tex": "",
+   "lean": "theorem erdos_588 :\n    ∀ k : ℕ, 4 ≤ k →\n      (fun n : ℕ ↦ (numLinesWithPointsMax k n : ℝ)) =o[atTop] (fun n : ℕ ↦ (n : ℝ) ^ 2)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/588.lean#L66",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

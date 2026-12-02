@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-624",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 624",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5",
+ "area": "Combinatorics",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/624",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/624.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-624-01",
+   "label": "Erdos624.erdos_624",
+   "attribution": null,
+   "statement": "Let $X$ be a finite set of size $n$ and $H(n)$ be such that there is a function\n$f:\\{A : A\\subseteq X\\}\\to X$ so that for every $Y\\subseteq X$ with $\\lvert Y\\rvert \\geq H(n)$\nwe have $\\left\\{ f(A) : A\\subseteq Y\\right\\}=X$.\nProve that $H(n)-\\log_2 n \\to \\infty$.",
+   "source_tex": "",
+   "lean": "theorem erdos_624 :\n    atTop.Tendsto (fun n : ℕ => H n - Real.logb 2 (n : ℝ)) atTop",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/624.lean#L60",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "key": "fc-greensopenproblems-26",
+ "source": "formal-conjectures",
+ "title": "Green's Open Problem 26",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5 11 15",
+ "area": "Combinatorics",
+ "subarea": "Green's Open Problems",
+ "abstract": "",
+ "url": "https://people.maths.ox.ac.uk/greenbj/papers/open-problems.pdf#problem.26",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/GreensOpenProblems/26.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-greensopenproblems-26-01",
+   "label": "Green26.green_26.variants.open",
+   "attribution": null,
+   "statement": "The analogous problem in $\\mathbb{F}^n_p$ remains open. [Gr24]",
+   "source_tex": "",
+   "lean": "theorem green_26.variants.open :\n    ∀ (p : ℕ) [Fact p.Prime],\n      (∃ C, ∀ n, ∀ A : Fin C → Set (𝔽 p n), (∀ i, IsCube (A i)) →\n      ∑ i, A i = univ)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/GreensOpenProblems/26.lean#L85",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

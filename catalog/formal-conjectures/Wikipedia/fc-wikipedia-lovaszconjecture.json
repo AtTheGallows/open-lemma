@@ -1,0 +1,33 @@
+{
+ "key": "fc-wikipedia-lovaszconjecture",
+ "source": "formal-conjectures",
+ "title": "Lovász's conjecture on Hamiltonian paths in vertex-transitive graphs (1970)",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5",
+ "area": "Combinatorics",
+ "subarea": "Classic Conjectures",
+ "abstract": "",
+ "url": "https://en.wikipedia.org/wiki/Lov%C3%A1sz_conjecture",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/LovaszConjecture.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-wikipedia-lovaszconjecture-01",
+   "label": "LovaszConjecture.lovasz_conjecture",
+   "attribution": null,
+   "statement": "**Lovász's conjecture (1970).**\n\nEvery finite connected vertex-transitive graph has a Hamiltonian path.",
+   "source_tex": "",
+   "lean": "theorem lovasz_conjecture :\n    ∀ {V : Type} [Fintype V] [DecidableEq V] (G : SimpleGraph V) [DecidableRel G.Adj],\n      G.Connected → IsVertexTransitive G → HasHamiltonianPath G",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/LovaszConjecture.lean#L60",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

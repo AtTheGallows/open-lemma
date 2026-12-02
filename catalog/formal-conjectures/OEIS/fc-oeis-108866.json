@@ -1,0 +1,33 @@
+{
+ "key": "fc-oeis-108866",
+ "source": "formal-conjectures",
+ "title": "Numerator of $\\sum_{k=1}^n 2^k/k$.",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "OEIS Conjectures",
+ "abstract": "",
+ "url": "https://oeis.org/A108866",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/108866.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-oeis-108866-01",
+   "label": "OeisA108866.conjecture",
+   "attribution": null,
+   "statement": "Conjecture: for $n > 3$,\n$\\textrm{numerator}(-2/n + \\sum_{k=1}^{n} \\frac{2^k}{k}) == 0 (\\textrm{mod} n^2)$\nif and only if n is prime.",
+   "source_tex": "",
+   "lean": "theorem conjecture {n : ℕ} (hn : n > 3) :\n    (ratExpression n).num ≡ 0 [ZMOD (n^2 : ℤ)] ↔ n.Prime",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/108866.lean#L76",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

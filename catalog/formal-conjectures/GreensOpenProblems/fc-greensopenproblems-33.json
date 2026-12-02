@@ -1,0 +1,33 @@
+{
+ "key": "fc-greensopenproblems-33",
+ "source": "formal-conjectures",
+ "title": "Ben Green's Open Problem 33",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5 11",
+ "area": "Combinatorics",
+ "subarea": "Green's Open Problems",
+ "abstract": "",
+ "url": "https://people.maths.ox.ac.uk/greenbj/papers/open-problems.pdf#problem.33",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/GreensOpenProblems/33.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-greensopenproblems-33-01",
+   "label": "Green33.green_33",
+   "attribution": null,
+   "statement": "Are there infinitely many $q$ for which there is a set $A \\subset \\mathbb{Z}/q\\mathbb{Z}$,\n$|A| = (\\sqrt{2} + o(1))q^{1/2}$, with $A + A = \\mathbb{Z}/q\\mathbb{Z}$? [Gr24]",
+   "source_tex": "",
+   "lean": "theorem green_33 :\n    ∀ ε : ℝ, 0 < ε →\n      ∃ᶠ q : ℕ+ in atTop,\n        ∃ A : Finset (ZMod q),\n          A + A = Finset.univ ∧\n          |((A.card : ℝ) / Real.sqrt q - Real.sqrt 2)| < ε",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/GreensOpenProblems/33.lean#L43",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

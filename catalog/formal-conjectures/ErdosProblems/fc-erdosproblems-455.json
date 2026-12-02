@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-455",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 455",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/455",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/455.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-455-01",
+   "label": "Erdos455.erdos_455:",
+   "attribution": null,
+   "statement": "Let `q : ℕ → ℕ` be a strictly increasing sequence of primes such that\n`q (n + 2) - q (n + 1) ≥ q (n + 1) - q n`. Must `lim q n / (n ^ 2) = ∞`?",
+   "source_tex": "",
+   "lean": "theorem erdos_455: ∀ q : ℕ → ℕ, StrictMono q →\n    (∀ n, (q n).Prime ∧ q (n + 2) - q (n + 1) ≥ q (n + 1) - q n) →\n    Tendsto (fun n : ℕ => (q n : ℝ) / n ^ 2) atTop atTop",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/455.lean#L36",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

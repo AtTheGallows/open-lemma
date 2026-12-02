@@ -1,0 +1,47 @@
+{
+ "key": "fc-oeis-38098",
+ "source": "formal-conjectures",
+ "title": "Number of primes $< n^3$",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "OEIS Conjectures",
+ "abstract": "",
+ "url": "https://oeis.org/A038098",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/38098.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-oeis-38098-01",
+   "label": "OeisA38098.conjecture1",
+   "attribution": null,
+   "statement": "Conjecture (i): for any integer $k > 2$, the sequence $\\pi(n^k)/n^k$ ($n = 2, 3, \\ldots$) is strictly\ndecreasing, where $\\pi(x)$ denotes the number of primes not exceeding $x$.\n- Zhi-Wei Sun, Oct 17 2015",
+   "source_tex": "",
+   "lean": "theorem conjecture1 (k : ℕ) (hk : 2 < k) (n : ℕ) (hn : 2 ≤ n) :\n    (Nat.primeCounting ((n + 1) ^ k) : ℚ) / ((n + 1) ^ k : ℚ) <\n    (Nat.primeCounting (n ^ k) : ℚ) / (n ^ k : ℚ)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/38098.lean#L67",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-oeis-38098-02",
+   "label": "OeisA38098.conjecture2",
+   "attribution": null,
+   "statement": "Conjecture (ii): all the numbers $\\pi(n^2)/n^2$ ($n = 1, 2, 3, \\ldots$) are pairwise distinct.\nMoreover, we have $\\pi(n^2)/n^2 > \\pi((n+1)^2)/(n+1)^2$ for all $n > 15646$.\n- Zhi-Wei Sun, Oct 17 2015",
+   "source_tex": "",
+   "lean": "theorem conjecture2 :\n    (∀ m n : ℕ, 1 ≤ m → 1 ≤ n →\n      (Nat.primeCounting (m ^ 2) : ℚ) / (m ^ 2 : ℚ) =\n      (Nat.primeCounting (n ^ 2) : ℚ) / (n ^ 2 : ℚ) → m = n) ∧\n    (∀ n : ℕ, 15646 < n →\n      (Nat.primeCounting ((n + 1) ^ 2) : ℚ) / ((n + 1) ^ 2 : ℚ) <\n      (Nat.primeCounting (n ^ 2) : ℚ) / (n ^ 2 : ℚ))",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/38098.lean#L78",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

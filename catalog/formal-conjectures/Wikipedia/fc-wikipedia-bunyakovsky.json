@@ -1,0 +1,33 @@
+{
+ "key": "fc-wikipedia-bunyakovsky",
+ "source": "formal-conjectures",
+ "title": "Bunyakovsky conjecture",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Classic Conjectures",
+ "abstract": "",
+ "url": "https://en.wikipedia.org/wiki/Bunyakovsky_conjecture",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/Bunyakovsky.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-wikipedia-bunyakovsky-01",
+   "label": "Bunyakovsky.bunyakovsky_conjecture",
+   "attribution": null,
+   "statement": "**Bunyakovsky conjecture**\nIf a polynomial $f$ over integers satisfies both Schinzel and Bunyakovsky conditions,\nthere exist infinitely many natural numbers $m$ such that $f(m)$ is prime.",
+   "source_tex": "",
+   "lean": "theorem bunyakovsky_conjecture (f : ℤ[X]) :\n    BunyakovskyCondition f ∧ SchinzelCondition {f} →\n    Infinite {n : ℕ | (f.eval (n : ℤ)).natAbs.Prime}",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/Bunyakovsky.lean#L37",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

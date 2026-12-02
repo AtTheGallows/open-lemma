@@ -1,0 +1,47 @@
+{
+ "key": "fc-greensopenproblems-5",
+ "source": "formal-conjectures",
+ "title": "Ben Green's Open Problem 5",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5 20",
+ "area": "Combinatorics",
+ "subarea": "Green's Open Problems",
+ "abstract": "",
+ "url": "https://people.maths.ox.ac.uk/greenbj/papers/open-problems.pdf#problem.5",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/GreensOpenProblems/5.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-greensopenproblems-5-01",
+   "label": "Green5.green_5",
+   "attribution": null,
+   "statement": "Which finite groups have the smallest biggest product-free sets?\n\nWe formalise this as: determine the supremum of exponents $\\alpha$ such that every nontrivial\nfinite group of order $n$ contains a product-free set of size $\\geq c n^{\\alpha}$ for some\nabsolute constant $c > 0$. (The trivial group is excluded since its only product-free subset\nis empty.) Kedlaya [Ke97] showed that $\\alpha = 11/14$ is admissible, and Green suggests this\nexponent may well be sharp; the candidate extremal family is the Ree groups ${}^2G_2(q)$,\n$q = 3^{2m+1}$.",
+   "source_tex": "",
+   "lean": "theorem green_5 :\n    IsLUB {α : ℝ | ∃ c > (0 : ℝ), ∀ (G : Type) [Group G] [Fintype G], Nontrivial G →\n      ∃ S : Finset G, IsProductFree (S : Set G) ∧\n        c * (Fintype.card G : ℝ) ^ α ≤ (S.card : ℝ)}\n      green_5.answer",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/GreensOpenProblems/5.lean#L56",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-greensopenproblems-5-02",
+   "label": "Green5.green_5.variants.sl_two",
+   "attribution": null,
+   "statement": "A good model problem would be to determine the largest product-free subsets of\n$\\mathrm{SL}_2(\\mathbb{F}_p)$.",
+   "source_tex": "",
+   "lean": "theorem green_5.variants.sl_two (p : ℕ) [Fact p.Prime] :\n    let S : Finset (SL₂ p) := (green_5.variants.sl_two.answer p)\n    MaximalFor (IsProductFree (M := SL₂ p)) Set.ncard (S : Set (SL₂ p))",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/GreensOpenProblems/5.lean#L84",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

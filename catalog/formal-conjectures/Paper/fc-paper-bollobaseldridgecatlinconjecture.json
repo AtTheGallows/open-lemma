@@ -1,0 +1,33 @@
+{
+ "key": "fc-paper-bollobaseldridgecatlinconjecture",
+ "source": "formal-conjectures",
+ "title": "The Bollobás–Eldridge–Catlin conjecture on graph packing (1978)",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5",
+ "area": "Combinatorics",
+ "subarea": "Formalized Papers",
+ "abstract": "",
+ "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Paper/BollobasEldridgeCatlinConjecture.lean",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Paper/BollobasEldridgeCatlinConjecture.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-paper-bollobaseldridgecatlinconjecture-01",
+   "label": "BollobasEldridgeCatlinConjecture.bollobas_eldridge_catlin_conjecture",
+   "attribution": null,
+   "statement": "**The Bollobás–Eldridge–Catlin conjecture (1978).**\n\nIf $G_1$ and $G_2$ are graphs on the same $n$ vertices with maximum degrees $\\Delta_1$,\n$\\Delta_2$ satisfying $(\\Delta_1 + 1)(\\Delta_2 + 1) \\le n + 1$, then $G_1$ and $G_2$ pack.",
+   "source_tex": "",
+   "lean": "theorem bollobas_eldridge_catlin_conjecture :\n    ∀ {V : Type} [Fintype V] [DecidableEq V] (G₁ G₂ : SimpleGraph V)\n      [DecidableRel G₁.Adj] [DecidableRel G₂.Adj],\n      (G₁.maxDegree + 1) * (G₂.maxDegree + 1) ≤ Fintype.card V + 1 → Packs G₁ G₂",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Paper/BollobasEldridgeCatlinConjecture.lean#L56",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

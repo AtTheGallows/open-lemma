@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-377",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 377",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/377",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/377.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-377-01",
+   "label": "Erdos377.erdos_377",
+   "attribution": null,
+   "statement": "Is there some absolute constant $C > 0$ such that\n$$\n  \\sum_{p \\leq n} 1_{p\\nmid {2n \\choose n}}\\frac{1}{p} \\leq C\n$$\nfor all $n$?",
+   "source_tex": "",
+   "lean": "theorem erdos_377 :\n    ∃ C > (0 : ℝ), ∀ (n : ℕ), sumInvPrimesNotDvdCentralBinom n ≤ C",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/377.lean#L49",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

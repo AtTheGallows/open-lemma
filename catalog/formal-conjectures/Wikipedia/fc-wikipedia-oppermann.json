@@ -1,0 +1,61 @@
+{
+ "key": "fc-wikipedia-oppermann",
+ "source": "formal-conjectures",
+ "title": "Oppermann's Conjecture",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Classic Conjectures",
+ "abstract": "",
+ "url": "https://en.wikipedia.org/wiki/Oppermann%27s_conjecture",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/Oppermann.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-wikipedia-oppermann-01",
+   "label": "Oppermann.oppermann_conjecture.parts.i",
+   "attribution": null,
+   "statement": "For every integer $x \\ge 2$ there exists a prime between $x(x-1)$ and $x^2$.",
+   "source_tex": "",
+   "lean": "theorem oppermann_conjecture.parts.i (x : ℕ) (hx : 2 ≤ x) :\n    ∃ p ∈ Ioo (x * (x - 1)) (x^2), p.Prime",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/Oppermann.lean#L38",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-wikipedia-oppermann-02",
+   "label": "Oppermann.oppermann_conjecture.parts.ii",
+   "attribution": null,
+   "statement": "For every integer $x \\ge 2$ there exists a prime between $x^2$ and $x(x+1)$.",
+   "source_tex": "",
+   "lean": "theorem oppermann_conjecture.parts.ii (x : ℕ) (hx : 2 ≤ x) :\n    ∃ p ∈ Ioo (x^2) (x * (x + 1)), p.Prime",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/Oppermann.lean#L46",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-wikipedia-oppermann-03",
+   "label": "Oppermann.oppermann_conjecture",
+   "attribution": null,
+   "statement": "**Oppermann's Conjecture**:\nFor every integer $x \\ge 2$, the following hold:\n- There exists a prime between $x(x-1)$ and $x^2$.\n- There exists a prime between $x^2$ and $x(x+1)$.",
+   "source_tex": "",
+   "lean": "theorem oppermann_conjecture (x : ℕ) (hx : 2 ≤ x) :\n    (∃ p ∈ Ioo (x * (x - 1)) (x^2), p.Prime) ∧\n    (∃ p ∈ Ioo (x^2) (x * (x + 1)), p.Prime)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/Oppermann.lean#L57",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

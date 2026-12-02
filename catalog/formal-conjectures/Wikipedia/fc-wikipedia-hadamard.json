@@ -1,0 +1,47 @@
+{
+ "key": "fc-wikipedia-hadamard",
+ "source": "formal-conjectures",
+ "title": "Hadamard's conjecture",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 15",
+ "area": "Algebra",
+ "subarea": "Classic Conjectures",
+ "abstract": "",
+ "url": "https://en.wikipedia.org/wiki/Hadamard_matrix#Hadamard_conjecture",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/Hadamard.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-wikipedia-hadamard-01",
+   "label": "Hadamard.HadamardConjecture",
+   "attribution": null,
+   "statement": "There exists a Hadamard matrix for all $n = 4k$.",
+   "source_tex": "",
+   "lean": "theorem HadamardConjecture (k : ℕ) : ∃ M, IsHadamard (n := 4 * k) M",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/Hadamard.lean#L153",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-wikipedia-hadamard-02",
+   "label": "Hadamard.HadamardConjecture.variants.«167»",
+   "attribution": null,
+   "statement": "The smallest order for which no Hadamard matrix is presently known is $668 = 4 * 167$.\nIs `hadamardConstant` larger than $668$?",
+   "source_tex": "",
+   "lean": "theorem HadamardConjecture.variants.«167» : 668 < hadamardConstant",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/Hadamard.lean#L212",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

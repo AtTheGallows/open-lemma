@@ -1,0 +1,61 @@
+{
+ "key": "fc-erdosproblems-359",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 359",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/359",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/359.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-359-01",
+   "label": "Erdos359.erdos_359.parts.i",
+   "attribution": null,
+   "statement": "Let $a_1< a_2 < ⋯ $ be an infinite sequence of integers such that $a_1=1$ and $a_{i+1}$ is the\nleast integer which is not a sum of consecutive earlier $a_j$s. Show that $a_k / k \\to \\infty$.",
+   "source_tex": "",
+   "lean": "theorem erdos_359.parts.i (A : ℕ → ℕ) (hA : IsGoodFor A 1) :\n    atTop.Tendsto (fun k ↦ (A k : ℝ) / k) atTop",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/359.lean#L42",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-359-02",
+   "label": "Erdos359.erdos_359.parts.ii",
+   "attribution": null,
+   "statement": "Let $a_1< a_2 < ⋯ $ be an infinite sequence of integers such that $a_1=1$ and $a_{i+1}$ is the\nleast integer which is not a sum of consecutive earlier $a_j$s. Show that $a_k / k ^ {1 + c} \\to 0$\nfor any $c > 0$.",
+   "source_tex": "",
+   "lean": "theorem erdos_359.parts.ii (A : ℕ → ℕ) (hA : IsGoodFor A 1) (c : ℝ) (hc : 0 < c):\n    atTop.Tendsto (fun k ↦ A k / (k : ℝ) ^ (1 + c)) (nhds 0)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/359.lean#L50",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-359-03",
+   "label": "Erdos359.erdos_359.variants.isGoodFor_1_asymptotic",
+   "attribution": null,
+   "statement": "Suppose monotone sequence $A$ satisfies the following: `A 0 = 1` and for all `j`, `A (j + 1)` is the\nsmallest natural number that cannot be written as a sum of consecutive terms of `A 0, ..., A j`.\nThen it is conjectured that $$a_k ~ \\frac{k \\log k}{\\log \\log k}$$.",
+   "source_tex": "",
+   "lean": "theorem erdos_359.variants.isGoodFor_1_asymptotic (A : ℕ → ℕ) (hA : IsGoodFor A 1) :\n    (fun k ↦ (A k : ℝ)) ~[atTop] (fun k ↦ k * (k : ℝ).log / (k : ℝ).log.log)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/359.lean#L66",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

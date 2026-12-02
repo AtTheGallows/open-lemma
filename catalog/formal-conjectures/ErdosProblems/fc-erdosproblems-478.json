@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-478",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 478",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/478",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/478.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-478-01",
+   "label": "Erdos478.erdos_478",
+   "attribution": null,
+   "statement": "Let $p$ be a prime and $$A_p = \\{ k! \\pmod{p} : 1\\leq k<p\\}.$$ Is it true that $$\\lvert A_p\\rvert \\sim (1-\\tfrac{1}{e})p?$$",
+   "source_tex": "",
+   "lean": "theorem erdos_478 :\n    Filter.Tendsto\n      (fun p : ℕ =>\n        (((Finset.Ico 1 p).image (fun k => Nat.factorial k % p)).card : ℝ) / p)\n      (Filter.atTop ⊓ Filter.principal {p : ℕ | p.Prime})\n      (nhds (1 - 1 / Real.exp 1))",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/478.lean#L45",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

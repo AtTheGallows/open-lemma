@@ -1,0 +1,33 @@
+{
+ "key": "fc-oeis-41",
+ "source": "formal-conjectures",
+ "title": "No powers as partition numbers",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "OEIS Conjectures",
+ "abstract": "",
+ "url": "https://oeis.org/A41",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/41.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-oeis-41-01",
+   "label": "OeisA41.noPowerPartitionNumber",
+   "attribution": null,
+   "statement": "There are no partition numbers $a(k)$ of the form $x^m$, with $x,m$ integers $>1$.\nSee comment by Zhi-Wei Sun (Dec 02 2013).",
+   "source_tex": "",
+   "lean": "theorem noPowerPartitionNumber : ∀ k, ¬IsPerfectPower (partitionNumber k)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/41.lean#L50",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "key": "fc-oeis-190969",
+ "source": "formal-conjectures",
+ "title": "Linear recurrence $a(n) = 5a(n-1) - 8a(n-2)$ with $a(0)=0, a(1)=1$",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "OEIS Conjectures",
+ "abstract": "",
+ "url": "https://oeis.org/A190969",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/190969.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-oeis-190969-01",
+   "label": "OeisA190969.conjecture_1",
+   "attribution": null,
+   "statement": "Conjecture: Let $S(p) := \\sum_{k=0}^{p-1} a(4k) \\binom{2k}{k}^3 / (-4096)^k$.\nThen $S(p) \\equiv 0 \\pmod{p^2}$ for every odd prime $p$.\n- _Zhi-Wei Sun_, Mar 13 2013",
+   "source_tex": "",
+   "lean": "theorem conjecture_1 (p : ℕ) (hp : p.Prime) (hp2 : p ≠ 2) :\n    sMod p 2 = 0",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/190969.lean#L74",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-oeis-190969-02",
+   "label": "OeisA190969.conjecture_2",
+   "attribution": null,
+   "statement": "Conjecture: Let $S(p) := \\sum_{k=0}^{p-1} a(4k) \\binom{2k}{k}^3 / (-4096)^k$.\nThen $S(p) \\equiv 0 \\pmod{p^3}$ for any odd prime $p \\equiv 1, 2, 4 \\pmod 7$.\n- _Zhi-Wei Sun_, Mar 13 2013",
+   "source_tex": "",
+   "lean": "theorem conjecture_2 (p : ℕ) (hp : p.Prime) (hp2 : p ≠ 2)\n    (h7 : p % 7 ∈ ({1, 2, 4} : Finset ℕ)) :\n    sMod p 3 = 0",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/190969.lean#L84",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

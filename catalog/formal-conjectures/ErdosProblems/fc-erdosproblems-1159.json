@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-1159",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 1159",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5 51",
+ "area": "Combinatorics",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/1159",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/1159.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-1159-01",
+   "label": "Erdos1159.erdos_1159",
+   "attribution": null,
+   "statement": "Determine whether there exists a constant $C>1$ such that the following holds.\n\nLet $P$ be a finite projective plane. Must there exist a set of points $S$ such that $1\\leq \\lvert S\\cap \\ell\\rvert \\leq C$ for all lines $\\ell$?",
+   "source_tex": "",
+   "lean": "theorem erdos_1159 :\n    ∃ C : ℕ, 1 < C ∧\n      ∀ (P L : Type) (_ : Membership P L) (_ : Fintype P) (_ : Fintype L),\n        ∀ _ : ProjectivePlane P L, ∃ S : Set P, ∀ l : L,\n          1 ≤ (S ∩ {p : P | p ∈ l}).ncard ∧ (S ∩ {p : P | p ∈ l}).ncard ≤ C",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/1159.lean#L43",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

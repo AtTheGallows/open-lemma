@@ -1,0 +1,61 @@
+{
+ "key": "fc-erdosproblems-36",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 36",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5 11",
+ "area": "Combinatorics",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/36",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/36.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-36-01",
+   "label": "Erdos36.erdos_36.variants.lower:",
+   "attribution": null,
+   "statement": "Find a better lower bound!",
+   "source_tex": "",
+   "lean": "theorem erdos_36.variants.lower:\n    ∃ (c : ℝ), 0.379005 < c ∧ c ≤ atTop.liminf MinOverlapQuotient ∧ c =\n      erdos_36.variants.lower.answer",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/36.lean#L364",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-36-02",
+   "label": "Erdos36.erdos_36.variants.upper",
+   "attribution": null,
+   "statement": "Find a better upper bound!",
+   "source_tex": "",
+   "lean": "theorem erdos_36.variants.upper :\n    ∃ (c : ℝ), c < 0.380926853433087 ∧ atTop.limsup MinOverlapQuotient ≤ c ∧ c =\n      erdos_36.variants.upper.answer",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/36.lean#L375",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-36-03",
+   "label": "Erdos36.erdos_36",
+   "attribution": null,
+   "statement": "Find the value of the limit of `MinOverlapQuotient`!",
+   "source_tex": "",
+   "lean": "theorem erdos_36 : atTop.Tendsto MinOverlapQuotient (𝓝 erdos_36.answer)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/36.lean#L393",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-352",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 352",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 51",
+ "area": "Geometry & Topology",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/352",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/352.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-352-01",
+   "label": "Erdos352.erdos_352",
+   "attribution": null,
+   "statement": "Is there some $c > 0$ such that every measurable $A \\subseteq \\mathbb{R}^2$ of measure $\\geq c$\n contains the vertices of a triangle of area 1?",
+   "source_tex": "",
+   "lean": "theorem erdos_352 :\n    ∃ c > (0: ℝ), ∀ A : Set ℝ², MeasurableSet A → ℙ A ≥ c.toEReal\n       → (∃ t : Affine.Triangle ℝ ℝ²,\n           (∀ p : Fin 3, t.points p ∈ A) ∧\n           EuclideanGeometry.triangle_area (t.points 0) (t.points 1) (t.points 2) = 1)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/352.lean#L38",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

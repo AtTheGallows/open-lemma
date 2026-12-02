@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-111",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 111",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5",
+ "area": "Combinatorics",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/111",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/111.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-111-01",
+   "label": "Erdos111.erdos_111",
+   "attribution": null,
+   "statement": "**Erdős Problem 111** (Erdős, Hajnal, Szemerédi [EHS82]):\n\nIf $G$ is a graph with chromatic number $\\aleph_1$, is it true that $h_G(n)/n \\to \\infty$?\n\nFormally: for every graph $G$ (on a type $V$) with chromatic cardinal $\\aleph_1$, the ratio\n$h_G(n)/n$ tends to infinity: for every constant $C$, all sufficiently large $n$ satisfy\n$h_G(n) > C \\cdot n$.",
+   "source_tex": "",
+   "lean": "theorem erdos_111 :\n    ∀ (V : Type) (G : SimpleGraph V), G.chromaticCardinal = ℵ_ 1 →\n      Filter.Tendsto (fun n : ℕ => (hG G n : ℝ) / n) Filter.atTop Filter.atTop",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/111.lean#L83",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

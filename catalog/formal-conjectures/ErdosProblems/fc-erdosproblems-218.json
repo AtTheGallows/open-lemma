@@ -1,0 +1,61 @@
+{
+ "key": "fc-erdosproblems-218",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 218",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/218",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/218.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-218-01",
+   "label": "Erdos218.erdos_218.variants.le",
+   "attribution": null,
+   "statement": "The set of indices $n$ for which a prime gap is followed by a larger or equal prime gap has a\nnatural density of $\\frac 1 2$.",
+   "source_tex": "",
+   "lean": "theorem erdos_218.variants.le : {n | primeGap n ≤ primeGap (n + 1)}.HasDensity <| 1 / 2",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/218.lean#L35",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-218-02",
+   "label": "Erdos218.erdos_218.variants.ge",
+   "attribution": null,
+   "statement": "The set of indices $n$ for which a prime gap is preceded by a larger or equal prime gap has a\nnatural density of $\\frac 1 2$.",
+   "source_tex": "",
+   "lean": "theorem erdos_218.variants.ge : {n | primeGap (n + 1) ≤ primeGap n}.HasDensity <| 1 / 2",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/218.lean#L43",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-218-03",
+   "label": "Erdos218.erdos_218.variants.infinite_equal_prime_gap",
+   "attribution": null,
+   "statement": "There are infinitely many indices $n$ such that the prime gap at $n$ is equal to the prime gap\nat $n+1$. This is equivalent to the existence of infinitely many arithmetic progressions of\nlength $3$, see `erdos_141.variants.infinite_three`.",
+   "source_tex": "",
+   "lean": "theorem erdos_218.variants.infinite_equal_prime_gap : {n | primeGap n = primeGap (n + 1)}.Infinite",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/218.lean#L52",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

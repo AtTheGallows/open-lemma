@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-569",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 569",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5",
+ "area": "Combinatorics",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/569",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/569.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-569-01",
+   "label": "Erdos569.erdos_569",
+   "attribution": null,
+   "statement": "Let $k\\geq 1$. What is the best possible $c_k$ such that\n$$R(C_{2k+1},H)\\leq c_k m$$\nfor any graph $H$ on $m$ edges without isolated vertices?\n\nThis problem is #34 in Ramsey Theory in the graphs problem collection.",
+   "source_tex": "",
+   "lean": "theorem erdos_569 :\n    ∀ (k : ℕ) (hk : 1 ≤ k),\n      sInf {C : ℝ | 0 < C ∧\n        ∀ (m : ℕ) (W : Type) [Fintype W] (H : SimpleGraph W) [DecidableRel H.Adj],\n          (∀ v, 0 < H.degree v) →\n          H.edgeSet.ncard = m →\n          (SimpleGraph.graphRamsey (SimpleGraph.cycleGraph (2 * k + 1)) H : ℝ) ≤ C * m} =\n            erdos_569.answer k",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/569.lean#L43",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

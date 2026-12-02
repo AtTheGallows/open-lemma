@@ -1,0 +1,47 @@
+{
+ "key": "fc-other-rule30",
+ "source": "formal-conjectures",
+ "title": "The Rule 30 Prize Problems",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 37 68",
+ "area": "Analysis & Dynamics",
+ "subarea": "Classic Conjectures",
+ "abstract": "",
+ "url": "https://writings.stephenwolfram.com/2019/10/announcing-the-rule-30-prizes/",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Other/Rule30.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-other-rule30-01",
+   "label": "Rule30.centerColumn_not_eventually_periodic",
+   "attribution": null,
+   "statement": "**Rule 30 Prize, Problem 1 (non-periodicity).** The center column of Rule 30 is not\neventually periodic: there is no positive period $p$ and threshold $N$ past which the column\nrepeats with period $p$.",
+   "source_tex": "",
+   "lean": "theorem centerColumn_not_eventually_periodic :\n    ¬ ∃ p : ℕ, 0 < p ∧ ∃ N : ℕ, ∀ t : ℕ, N ≤ t → centerColumn (t + p) = centerColumn t",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Other/Rule30.lean#L81",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-other-rule30-02",
+   "label": "Rule30.centerColumn_frequency_half",
+   "attribution": null,
+   "statement": "**Rule 30 Prize, Problem 2 (equal frequency).** Each color occurs on average equally often\nin the center column: the set of times at which it is black has natural density $1/2$. This is\nWolfram's phrasing that the discrete limit of $\\mathrm{Total}[c[t]]/t$ as $t \\to \\infty$ is\n$1/2$.",
+   "source_tex": "",
+   "lean": "theorem centerColumn_frequency_half :\n    {t : ℕ | centerColumn t}.HasDensity (1 / 2)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Other/Rule30.lean#L90",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

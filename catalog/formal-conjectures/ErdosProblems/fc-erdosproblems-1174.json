@@ -1,0 +1,47 @@
+{
+ "key": "fc-erdosproblems-1174",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 1174",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 3 5",
+ "area": "Logic",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/1174",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/1174.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-1174-01",
+   "label": "Erdos1174.erdos_1174.parts.i",
+   "attribution": null,
+   "statement": "**Erdős Problem 1174, part (i)** [Va99, 7.91]. A problem of Erdős and Hajnal:\ndoes there exist a graph $G$ with no $K_4$ such that every edge colouring of $G$\nwith countably many colours contains a monochromatic $K_3$?\n\nFor simplicity the colourings are given on all unordered pairs $\\operatorname{Sym}_2(V)$;\nonly the values on the edges of $G$ matter, since a monochromatic triangle is witnessed by\nedges alone.\n\nShelah proved that a graph with this property can consistently exist, so the\nproblem is not disprovable in ZFC; whether such a graph exists outright remains open.",
+   "source_tex": "",
+   "lean": "theorem erdos_1174.parts.i :\n    ∃ (V : Type) (G : SimpleGraph V), G.CliqueFree 4 ∧\n      ∀ c : Sym2 V → ℕ, ∃ x y z : V,\n        G.Adj x y ∧ G.Adj y z ∧ G.Adj x z ∧\n        c s(x, y) = c s(y, z) ∧ c s(y, z) = c s(x, z)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/1174.lean#L50",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-1174-02",
+   "label": "Erdos1174.erdos_1174.parts.ii",
+   "attribution": null,
+   "statement": "**Erdős Problem 1174, part (ii)** [Va99, 7.91]. A problem of Erdős and Hajnal:\ndoes there exist a graph $G$ with no $K_{\\aleph_1}$ (that is, every clique of $G$\nis countable) such that every edge colouring of $G$ with countably many colours\ncontains a monochromatic $K_{\\aleph_0}$ (an infinite clique all of whose edges\nreceive the same colour)?\n\nFor simplicity the colourings are given on all unordered pairs $\\operatorname{Sym}_2(V)$;\nonly the values on the edges of $G$ matter.\n\nShelah proved that a graph with this property can consistently exist, so the\nproblem is not disprovable in ZFC; whether such a graph exists outright remains open.",
+   "source_tex": "",
+   "lean": "theorem erdos_1174.parts.ii :\n    ∃ (V : Type) (G : SimpleGraph V),\n      (∀ S : Set V, G.IsClique S → #S ≤ ℵ₀) ∧\n      ∀ c : Sym2 V → ℕ, ∃ S : Set V, G.IsClique S ∧ S.Infinite ∧\n        ∃ k : ℕ, ∀ x ∈ S, ∀ y ∈ S, x ≠ y → c s(x, y) = k",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/1174.lean#L71",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

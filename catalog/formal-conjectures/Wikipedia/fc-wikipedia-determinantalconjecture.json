@@ -1,0 +1,33 @@
+{
+ "key": "fc-wikipedia-determinantalconjecture",
+ "source": "formal-conjectures",
+ "title": "Determinantal conjecture",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 15",
+ "area": "Algebra",
+ "subarea": "Classic Conjectures",
+ "abstract": "",
+ "url": "https://en.wikipedia.org/wiki/Determinantal_conjecture",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/DeterminantalConjecture.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-wikipedia-determinantalconjecture-01",
+   "label": "DeterminantalConjecture.determinantal_conjecture",
+   "attribution": null,
+   "statement": "Does the determinant of the sum $A + B$ of two $n \\times n$ normal\ncomplex matrices $A$ and $B$ always lie in the convex hull\nof the $n!$ points $\\prod\\_i (\\lambda(A)\\_i + \\lambda(B)\\_{\\sigma(i)})$?\nHere the numbers $\\lambda(A)\\_i$ and $\\lambda(B)\\_i$ are\nthe eigenvalues of $A$ and $B$, and $\\sigma$ is an element of the symmetric\ngroup $S\\_n$.",
+   "source_tex": "",
+   "lean": "theorem determinantal_conjecture\n    (n : Type) [Fintype n] [DecidableEq n]\n    (d1 d2 : n → ℂ) (U1 U2 : unitary (Matrix n n ℂ)) :\n    (U1 * Matrix.diagonal d1 * star U1 + U2 * Matrix.diagonal d2 * star U2).det\n      ∈ convexHull ℝ { ∏ i, (d1 i + d2 (σ i)) | σ : Equiv.Perm n }",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/DeterminantalConjecture.lean#L46",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

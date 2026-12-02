@@ -1,0 +1,33 @@
+{
+ "key": "fc-arxiv-2504-17644-margulis",
+ "source": "formal-conjectures",
+ "title": "A conjecture by Margulis on matrix groups",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11 15 22",
+ "area": "Number Theory",
+ "subarea": "Formalized Papers",
+ "abstract": "",
+ "url": "https://arxiv.org/abs/2504.17644v3",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Arxiv/2504.17644/Margulis.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-arxiv-2504-17644-margulis-01",
+   "label": "Margulis.conjecture_1_1",
+   "attribution": null,
+   "statement": "Let `D` be the diagonal group of `SL_n(ℝ)` where n ≥ 3.\nThen any relatively compact `D`-orbit in `SL_n(ℝ) / SL_n(ℤ)` is closed.",
+   "source_tex": "",
+   "lean": "theorem conjecture_1_1 {n : ℕ} (hn : 3 ≤ n)\n    (g : SL(n, ℝ) ⧸ Subgroup.map (map (Int.castRingHom ℝ)) ⊤)\n    (hg : IsCompact <| closure (MulAction.orbit (diagonalSubgroup (Fin n) ℝ) g)) :\n    IsClosed <| MulAction.orbit (diagonalSubgroup (Fin n) ℝ) g",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Arxiv/2504.17644/Margulis.lean#L42",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

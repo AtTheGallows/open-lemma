@@ -1,0 +1,33 @@
+{
+ "key": "fc-oeis-91591",
+ "source": "formal-conjectures",
+ "title": "Number of pairs of twin primes between $n^2$ and $(n+1)^2$",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "OEIS Conjectures",
+ "abstract": "",
+ "url": "https://oeis.org/A091591",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/91591.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-oeis-91591-01",
+   "label": "OeisA91591.conjecture",
+   "attribution": null,
+   "statement": "It is conjectured that $a(n)>0$ for all $n>122$.\nProving this would also prove Legendre's conjecture that there is a prime\nbetween $n^2$ and $(n+1)^2$. - _T. D. Noe_, Feb 28 2007",
+   "source_tex": "",
+   "lean": "theorem conjecture :\n    ∀ n : ℕ, n > 122 → a n > 0",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/91591.lean#L65",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

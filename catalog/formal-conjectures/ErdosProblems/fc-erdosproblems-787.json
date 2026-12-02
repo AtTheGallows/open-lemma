@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-787",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 787",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5 11",
+ "area": "Combinatorics",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/787",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/787.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-787-01",
+   "label": "Erdos787.erdos_787",
+   "attribution": null,
+   "statement": "Let $g(n)$ be maximal such that given any set $A\\subset \\mathbb{R}$ with $\\lvert A\\rvert=n$ there\nexists some $B\\subseteq A$ of size $\\lvert B\\rvert\\geq g(n)$ such that $b_1+b_2\\not\\in A$ for all\n$b_1\\neq b_2\\in B$.\n\nEstimate $g(n)$.",
+   "source_tex": "",
+   "lean": "theorem erdos_787 : (fun n ↦ (g ℝ n : ℝ)) =Θ[atTop] erdos_787.answer",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/787.lean#L95",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

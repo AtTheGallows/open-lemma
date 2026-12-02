@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-94",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 94",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5 52",
+ "area": "Combinatorics",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/94",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/94.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-94-01",
+   "label": "Erdos94.erdos_94.variants.regular_ngon",
+   "attribution": null,
+   "statement": "Erdős and Fishburn also make the stronger conjecture that $\\sum f(u_i)^2$ is maximal for the\nregular $n$-gon (for large enough $n$).",
+   "source_tex": "",
+   "lean": "theorem erdos_94.variants.regular_ngon : ∀ᶠ n : ℕ in atTop, ∀ P : Finset ℝ²,\n    P.card = n → ConvexIndep (P : Set ℝ²) →\n    ∑ u ∈ distanceSet P, (distanceMultiplicity P u : ℝ) ^ 2 ≤\n      ∑ u ∈ distanceSet (regularNGon n), (distanceMultiplicity (regularNGon n) u : ℝ) ^ 2",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/94.lean#L82",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

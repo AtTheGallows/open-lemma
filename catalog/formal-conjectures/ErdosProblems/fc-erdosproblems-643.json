@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-643",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 643",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5",
+ "area": "Combinatorics",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/643",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/643.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-643-01",
+   "label": "Erdos643.erdos_643.parts.i",
+   "attribution": null,
+   "statement": "Let $f(n;t)$ be minimal such that if a $t$-uniform hypergraph on $n$ vertices contains at least\n$f(n;t)$ edges then there must be four edges $A,B,C,D$ such that\n$$A\\cup B= C\\cup D$$\nand\n$$A\\cap B=C\\cap D=\\emptyset.$$\nEstimate $f(n;t)$ - in particular, is it true that for $t\\geq 3$\n$$f(n;t)=(1+o(1))\\binom{n}{t-1}?$$",
+   "source_tex": "",
+   "lean": "theorem erdos_643.parts.i :\n    ∀ t : ℕ, 1 ≤ t →\n      (fun n ↦ (forcingThreshold n t : ℝ)) ~[atTop] erdos_643.parts.i.answer t",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/643.lean#L62",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

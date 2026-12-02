@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-849",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 849",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/849",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/849.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-849-01",
+   "label": "Erdos849.erdos_849",
+   "attribution": null,
+   "statement": "Is it true that, for every integer $t\\geq1$, there is some integer $a$ such that ${n \\choose k} = a$\nwith $1\\leq k \\le \\frac{n}{2}$ has exactly $t$ solutions?",
+   "source_tex": "",
+   "lean": "theorem erdos_849 :\n    ∀ t ≥ 1, ∃ a : ℕ,\n      {n : ℕ | ∃ k ≥ 1, 2 * k ≤ n ∧ choose n k = a}.ncard = t",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/849.lean#L37",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

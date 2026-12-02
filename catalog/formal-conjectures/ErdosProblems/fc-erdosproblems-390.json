@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-390",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 390",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/390",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/390.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-390-01",
+   "label": "Erdos390.erdos_390",
+   "attribution": null,
+   "statement": "Does there exists a constant `c` such that `f n - 2 * n ~ c * (n / log n)`?",
+   "source_tex": "",
+   "lean": "theorem erdos_390 :\n    ∃ c,\n      (fun n => f n - 2 * n : ℕ → ℝ) ~[atTop] (fun n => c * n / log (n : ℝ))",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/390.lean#L50",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

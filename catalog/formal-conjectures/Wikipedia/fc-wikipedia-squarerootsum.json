@@ -1,0 +1,47 @@
+{
+ "key": "fc-wikipedia-squarerootsum",
+ "source": "formal-conjectures",
+ "title": "Polynomial-time computability of comparisons of sums of square roots",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 68",
+ "area": "Computer Science",
+ "subarea": "Classic Conjectures",
+ "abstract": "",
+ "url": "https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_computer_science",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/SquareRootSum.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-wikipedia-squarerootsum-01",
+   "label": "PolyTime.isPolyTime_squareRootSum",
+   "attribution": null,
+   "statement": "**Is the square-root sum problem polynomial time (single sum version)?**\n\n*Reference:* Wikipedia",
+   "source_tex": "",
+   "lean": "theorem isPolyTime_squareRootSum :\n    IsPolyTime (Function.uncurry squareRootSum)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/SquareRootSum.lean#L65",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-wikipedia-squarerootsum-02",
+   "label": "PolyTime.isPolyTime_squareRootSumTwoSided",
+   "attribution": null,
+   "statement": "**Is the square-root sum problem polynomial time (two sum version)?**\n\n*Reference:* Wikipedia",
+   "source_tex": "",
+   "lean": "theorem isPolyTime_squareRootSumTwoSided :\n    IsPolyTime (Function.uncurry squareRootSumTwoSided)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/SquareRootSum.lean#L85",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

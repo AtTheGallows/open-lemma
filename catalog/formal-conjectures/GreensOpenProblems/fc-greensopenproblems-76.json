@@ -1,0 +1,61 @@
+{
+ "key": "fc-greensopenproblems-76",
+ "source": "formal-conjectures",
+ "title": "Ben Green's Open Problem 76",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5 52",
+ "area": "Combinatorics",
+ "subarea": "Green's Open Problems",
+ "abstract": "",
+ "url": "https://people.maths.ox.ac.uk/greenbj/papers/open-problems.pdf#problem.76",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/GreensOpenProblems/76.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-greensopenproblems-76-01",
+   "label": "Green76.green_76",
+   "attribution": null,
+   "statement": "Let $A$ be a set of $n$ points in the plane. Can one select a set $A'$ of $n/2$ points, with the\nproperty that any axis-parallel rectangle containing $1000$ points of $A$ contains at least one\npoint of $A'$?\n\nWe read \"a set of $n/2$ points\" as at most $\\lfloor n/2 \\rfloor$ points, and \"containing $1000$\npoints\" as containing at least $1000$ points. The points of $A'$ need not lie in $A$. If\n$A' \\subseteq A$ is required, then the answer is no; see `green_76.variants.subset`.",
+   "source_tex": "",
+   "lean": "theorem green_76 :\n    ∀ A : Finset (ℝ × ℝ), ∃ A', #A' ≤ #A / 2 ∧ HitsRichRectangles 1000 A A'",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/GreensOpenProblems/76.lean#L64",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-greensopenproblems-76-02",
+   "label": "Green76.green_76.variants.exists_constant",
+   "attribution": null,
+   "statement": "Is there a constant $k$ such that the answer to `green_76` is yes with $1000$ replaced by $k$?\n[PT11, Problem 5] asks this in an equivalent form, with $k = C + 1$: is there a constant $C$ such\nthat every set of $n$ points in the plane has a set $Y$ of $n/2$ points such that every\naxis-parallel rectangle disjoint from $Y$ contains at most $C$ of the $n$ points?\n\nEach of `green_76` and `green_76.variants.weak_net` implies this.",
+   "source_tex": "",
+   "lean": "theorem green_76.variants.exists_constant :\n    ∃ k : ℕ, ∀ A : Finset (ℝ × ℝ), ∃ A', #A' ≤ #A / 2 ∧ HitsRichRectangles k A A'",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/GreensOpenProblems/76.lean#L77",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-greensopenproblems-76-03",
+   "label": "Green76.green_76.variants.weak_net",
+   "attribution": null,
+   "statement": "Do weak $\\varepsilon$-nets of size $O(1/\\varepsilon)$ exist for axis-parallel rectangles in the\nplane? [Gr24] believes that `green_76` is an instance of this question, which he states for\naxis-parallel boxes. With $k = \\varepsilon n$: is there a constant $C$ such that, for every\n$k \\ge 1$, every set $A$ of $n$ points in the plane has a set $A'$ of at most $Cn/k$ points that\nmeets every axis-parallel rectangle containing at least $k$ points of $A$?\n\nA positive answer implies `green_76.variants.exists_constant`, and it implies `green_76` if the\nconstant $C$ is at most $500$. [AES10, Theorem 2.2] gives such sets of size\n$O(\\varepsilon^{-1} \\log \\log \\varepsilon^{-1})$, even with $A' \\subseteq A$. When\n$A' \\subseteq A$ is required, this size is optimal [PT13, Theorem 4].",
+   "source_tex": "",
+   "lean": "theorem green_76.variants.weak_net :\n    ∃ C : ℝ, ∀ k : ℕ, 0 < k → ∀ A : Finset (ℝ × ℝ),\n      ∃ A', #A' ≤ C * #A / k ∧ HitsRichRectangles k A A'",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/GreensOpenProblems/76.lean#L94",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

@@ -1,0 +1,75 @@
+{
+ "key": "fc-oeis-179537",
+ "source": "formal-conjectures",
+ "title": "Central binomial sum $a(n) = \\sum_{k=0}^n \\binom{n}{k}^2 \\binom{n-k}{k}^2 (-16)^k$",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "OEIS Conjectures",
+ "abstract": "",
+ "url": "https://oeis.org/A179537",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/179537.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-oeis-179537-01",
+   "label": "OeisA179537.conjecture1",
+   "attribution": null,
+   "statement": "If $p$ is a prime with $(p/7) = 1$ and $p = x^2 + 7y^2$ with $x, y$ integers, then\n$\\sum_{k=0}^{p-1} (-1)^k a(k) \\equiv 4x^2 - 2p \\pmod{p^2}$.\n- _Zhi-Wei Sun_, Jul 17 2010",
+   "source_tex": "",
+   "lean": "theorem conjecture1 (p : ℕ) [Fact p.Prime] (hp7 : p ≠ 7)\n    (h_leg : letI : Fact (Nat.Prime 7) := ⟨by decide⟩; legendreSym 7 p = 1)\n    (x y : ℤ) (h_sq : (p : ℤ) = x ^ 2 + 7 * y ^ 2) :\n    (∑ k ∈ Finset.range p, (-1 : ℤ) ^ k * a k) ≡\n      4 * x ^ 2 - 2 * (p : ℤ) [ZMOD (p : ℤ) ^ 2]",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/179537.lean#L65",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-oeis-179537-02",
+   "label": "OeisA179537.conjecture2",
+   "attribution": null,
+   "statement": "If $p$ is a prime with $(p/7) = -1$, then\n$\\sum_{k=0}^{p-1} (-1)^k a(k) \\equiv 0 \\pmod{p^2}$.\n- _Zhi-Wei Sun_, Jul 17 2010",
+   "source_tex": "",
+   "lean": "theorem conjecture2 (p : ℕ) [Fact p.Prime] (hp7 : p ≠ 7)\n    (h_leg : letI : Fact (Nat.Prime 7) := ⟨by decide⟩; legendreSym 7 p = -1) :\n    (∑ k ∈ Finset.range p, (-1 : ℤ) ^ k * a k) ≡ 0 [ZMOD (p : ℤ) ^ 2]",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/179537.lean#L78",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-oeis-179537-03",
+   "label": "OeisA179537.conjecture3",
+   "attribution": null,
+   "statement": "$\\sum_{k=0}^{n-1} (42k + 37) (-1)^k a(k) \\equiv 0 \\pmod n$ for all $n \\ge 1$.\n- _Zhi-Wei Sun_, Jul 17 2010",
+   "source_tex": "",
+   "lean": "theorem conjecture3 (n : ℕ) (hn : 1 ≤ n) :\n    (n : ℤ) ∣ ∑ k ∈ Finset.range n, ((42 * (k : ℤ) + 37) * (-1 : ℤ) ^ k * a k)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/179537.lean#L88",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-oeis-179537-04",
+   "label": "OeisA179537.conjecture4",
+   "attribution": null,
+   "statement": "$\\sum_{k=0}^{p-1} (42k + 37) (-1)^k a(k) \\equiv p(21(p/7) + 16) \\pmod{p^2}$ for any prime $p \\ne 7$.\n- _Zhi-Wei Sun_, Jul 17 2010",
+   "source_tex": "",
+   "lean": "theorem conjecture4 (p : ℕ) [Fact p.Prime] (_hp7 : p ≠ 7) :\n    letI : Fact (Nat.Prime 7) := ⟨by decide⟩\n    (∑ k ∈ Finset.range p, ((42 * (k : ℤ) + 37) * (-1 : ℤ) ^ k * a k)) ≡\n      (p : ℤ) * (21 * legendreSym 7 p + 16) [ZMOD (p : ℤ) ^ 2]",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/179537.lean#L97",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

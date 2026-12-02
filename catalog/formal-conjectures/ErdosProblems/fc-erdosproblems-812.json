@@ -1,0 +1,47 @@
+{
+ "key": "fc-erdosproblems-812",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 812",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5",
+ "area": "Combinatorics",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/812",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/812.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-812-01",
+   "label": "Erdos812.erdos_812.parts.i",
+   "attribution": null,
+   "statement": "Is it true that $\\frac{R(n+1)}{R(n)}\\geq 1+c$ for some constant $c>0$, for all large $n$?",
+   "source_tex": "",
+   "lean": "theorem erdos_812.parts.i :\n    ∃ c > 0, ∀ᶠ n in atTop, (R (n + 1) : ℝ) / (R n : ℝ) ≥ 1 + c",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/812.lean#L43",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-812-02",
+   "label": "Erdos812.erdos_812.parts.ii",
+   "attribution": null,
+   "statement": "Is it true that $R(n+1)-R(n) \\gg n^2$?",
+   "source_tex": "",
+   "lean": "theorem erdos_812.parts.ii :\n    (fun n : ℕ ↦ (R (n + 1) : ℝ) - (R n : ℝ)) ≫ (fun n : ℕ ↦ (n : ℝ) ^ 2)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/812.lean#L51",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

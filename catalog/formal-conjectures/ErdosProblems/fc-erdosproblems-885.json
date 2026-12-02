@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-885",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 885",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/885",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/885.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-885-01",
+   "label": "Erdos885.erdos_885",
+   "attribution": null,
+   "statement": "Is it true that, for every $k \\geq 1$, there exist integers $N_1 < \\dots < N_k$ such that\n$|\\cap_i D(N_i)| \\geq k$?",
+   "source_tex": "",
+   "lean": "theorem erdos_885 : ∀ k ≥ 1,\n    ∃ Ns : Finset ℕ,\n      (∀ n ∈ Ns, 1 ≤ n) ∧\n      Ns.card = k ∧\n      (⋂ n ∈ Ns, factorDifferenceSet n).ncard ≥ k",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/885.lean#L65",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

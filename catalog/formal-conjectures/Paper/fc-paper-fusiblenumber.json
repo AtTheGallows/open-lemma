@@ -1,0 +1,33 @@
+{
+ "key": "fc-paper-fusiblenumber",
+ "source": "formal-conjectures",
+ "title": "Main conjecture on fusible numbers",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5",
+ "area": "Combinatorics",
+ "subarea": "Formalized Papers",
+ "abstract": "",
+ "url": "https://arxiv.org/abs/2003.14342",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Paper/FusibleNumber.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-paper-fusiblenumber-01",
+   "label": "FusibleNumber.conj_7_1",
+   "attribution": null,
+   "statement": "If `x` is a fusible number and `y` is its successor, then the interval `[x + 1, y + 1)` can be\ndivided into intervals `[ℓₙ, ℓₙ₊₁)`, such that the fusible numbers in `[ℓₙ, ℓₙ₊₁)` are obtained by\nfusing the `n + 1`st successor of `x` with a fusible number.\nThis formalization differs from Conjecture 7.1 in the paper in four ways:\n(1) it is obtained from Conjecture 7.1 by plugging in `n + 1` into `n`, which simplifies the expressions\n  and removes the need to assume `n ≥ 1`;\n(2) the `n + 1`st successor `s^(n+1)(x)` is replaced by the explicit value `x + (2 - 1 / 2 ^ n) * m`;\n(3) instead of defining `y` to be the successor of `x`, we assert that there is no fusible number\n  strictly between `x` and `y`;\n(4) instead of using `∃ z, IsFusible z ∧ q = s^(n+1)(x) ~ z` we use the value of `z` determined by the equality,\n  namely `z = 2 * q - 1 - s^(n+1)(x)`, and it is easy to see `z ∈ [x + 1 - m / 2 ^ n, x + 1)` as required.",
+   "source_tex": "",
+   "lean": "theorem conj_7_1 (x y q : ℚ) (n : ℕ) (fus_x : IsFusible x) (fus_y : IsFusible y) (lt : x < y)\n    (nmem_Ioo : ∀ z, IsFusible z → z ∉ Set.Ioo x y) :\n    let m := y - x\n    let ℓ (n : ℕ) := y + 1 - m / 2 ^ n\n    IsFusible q → q ∈ Set.Ico (ℓ n) (ℓ (n + 1)) → IsFusible (2 * q - 1 - x - (2 - 1 / 2 ^ n) * m)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Paper/FusibleNumber.lean#L72",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

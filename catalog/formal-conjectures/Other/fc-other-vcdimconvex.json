@@ -1,0 +1,47 @@
+{
+ "key": "fc-other-vcdimconvex",
+ "source": "formal-conjectures",
+ "title": "VCₙ dimension of convex sets in ℝⁿ, ℝⁿ⁺¹, ℝⁿ⁺²",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5 52",
+ "area": "Combinatorics",
+ "subarea": "Classic Conjectures",
+ "abstract": "",
+ "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Other/VCDimConvex.lean",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Other/VCDimConvex.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-other-vcdimconvex-01",
+   "label": "VCDimConvex.exists_exponential_bound_hasAddVCNDimAtMost_n_of_convex_rn_add_one",
+   "attribution": null,
+   "statement": "For every $n \\ge 1$ there exists some $d$ such that every convex set in $\\mathbb R^{n + 1}$ has\n$\\mathrm{VC}_n$ dimension at most $d$.\n\nThe bound can be taken to be $d = c^n$ for some constant $c \\ge 2$ independent of $n$.",
+   "source_tex": "",
+   "lean": "lemma exists_exponential_bound_hasAddVCNDimAtMost_n_of_convex_rn_add_one :\n    ∃ c : ℕ, 2 ≤ c ∧ ∀ (n : ℕ) (hn : 1 ≤ n),\n      ∀ C : Set (Fin (n + 1) → ℝ), Convex ℝ C → HasAddVCNDimAtMost C n (c ^ n)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Other/VCDimConvex.lean#L96",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-other-vcdimconvex-02",
+   "label": "VCDimConvex.hasAddVCNDimAtMost_n_two_of_convex_rn_add_one",
+   "attribution": null,
+   "statement": "Is it true that, for all $n$, every convex set in $\\mathbb R^{n + 1}$ has\n$\\mathrm{VC}_n$ dimension at most 3?",
+   "source_tex": "",
+   "lean": "lemma hasAddVCNDimAtMost_n_two_of_convex_rn_add_one :\n    ∀ ⦃n : ℕ⦄, n ≠ 0 → ∀ ⦃C : Set (EuclideanSpace ℝ (Fin (n + 1)))⦄,\n      Convex ℝ C → HasAddVCNDimAtMost C n 3",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Other/VCDimConvex.lean#L103",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

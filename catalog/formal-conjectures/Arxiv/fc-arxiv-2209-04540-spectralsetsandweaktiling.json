@@ -1,0 +1,47 @@
+{
+ "key": "fc-arxiv-2209-04540-spectralsetsandweaktiling",
+ "source": "formal-conjectures",
+ "title": "Spectral sets and weak tiling",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 42 46",
+ "area": "Analysis & Dynamics",
+ "subarea": "Formalized Papers",
+ "abstract": "",
+ "url": "https://arxiv.org/abs/2209.04540",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Arxiv/2209.04540/SpectralSetsAndWeakTiling.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-arxiv-2209-04540-spectralsetsandweaktiling-01",
+   "label": "NowhereDenseSpectralSet.exists_nowhereDense_spectralSet",
+   "attribution": null,
+   "statement": "[KLM2023, Problem 7.1] asks whether a bounded, measurable, nowhere dense subset\n$\\Omega \\subset \\mathbb{R}^d$ of positive measure can be spectral. The answer is known to be\nnegative for $d = 1$, so the dimension is restricted to $d \\ge 2$, where the problem is open.",
+   "source_tex": "",
+   "lean": "theorem exists_nowhereDense_spectralSet :\n    ∃ d : ℕ, 2 ≤ d ∧\n      ∃ Ω : Set (Fin d → ℝ), Bornology.IsBounded Ω ∧ MeasurableSet Ω ∧\n        IsNowhereDense Ω ∧ 0 < volume Ω ∧ isSpectral Ω",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Arxiv/2209.04540/SpectralSetsAndWeakTiling.lean#L48",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-arxiv-2209-04540-spectralsetsandweaktiling-02",
+   "label": "SpectralSetProduct.isSpectral_right_of_product_of_convexBody",
+   "attribution": null,
+   "statement": "[KLM2023, Problem 7.2] For every positive dimension $n$, a convex body $A$ and a bounded,\nmeasurable set $B$, must spectrality of $A \\times B$ imply spectrality of $B$?",
+   "source_tex": "",
+   "lean": "theorem isSpectral_right_of_product_of_convexBody :\n    ∀ (n m : ℕ), 0 < n → 0 < m →\n      spectralProductImpliesRightSpectral n m",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Arxiv/2209.04540/SpectralSetsAndWeakTiling.lean#L111",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

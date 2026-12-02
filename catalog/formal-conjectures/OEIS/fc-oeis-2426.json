@@ -1,0 +1,33 @@
+{
+ "key": "fc-oeis-2426",
+ "source": "formal-conjectures",
+ "title": "Central trinomial coefficients",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "OEIS Conjectures",
+ "abstract": "",
+ "url": "https://oeis.org/A002426",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/2426.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-oeis-2426-01",
+   "label": "OeisA2426.conjecture",
+   "attribution": null,
+   "statement": "An integer $n > 3$ is prime if and only if $a(n) \\equiv 1 \\pmod{n^2}$.\nWe have verified this for $n$ up to $8 \\cdot 10^5$, and proved that $a(p) \\equiv 1 \\pmod{p^2}$\nfor any prime $p > 3$ (cf. A277640).\n- Zhi-Wei Sun, Nov 30 2016",
+   "source_tex": "",
+   "lean": "theorem conjecture (n : ℕ) (hn : 3 < n) :\n    n.Prime ↔ a n ≡ 1 [MOD n ^ 2]",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/2426.lean#L64",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

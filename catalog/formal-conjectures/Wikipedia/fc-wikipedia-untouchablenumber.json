@@ -1,0 +1,33 @@
+{
+ "key": "fc-wikipedia-untouchablenumber",
+ "source": "formal-conjectures",
+ "title": "Untouchable Numbers",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Classic Conjectures",
+ "abstract": "",
+ "url": "https://en.wikipedia.org/wiki/Untouchable_number",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/UntouchableNumber.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-wikipedia-untouchablenumber-01",
+   "label": "UntouchableNumber.unique_odd_untouchable_conjecture",
+   "attribution": null,
+   "statement": "**Unique Odd Untouchable Conjecture:** Among odd integers, $5$ is the unique untouchable\nvalue.",
+   "source_tex": "",
+   "lean": "theorem unique_odd_untouchable_conjecture {m : ℕ} (hodd : Odd m) :\n    m.IsUntouchable ↔ m = 5",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/UntouchableNumber.lean#L110",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "key": "fc-wikipedia-selfridge",
+ "source": "formal-conjectures",
+ "title": "Selfridge's conjectures",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Classic Conjectures",
+ "abstract": "",
+ "url": "https://en.wikipedia.org/wiki/John_Selfridge#Selfridge's_conjecture_about_primality_testing",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/Selfridge.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-wikipedia-selfridge-01",
+   "label": "Selfridge.selfridge_conjecture",
+   "attribution": null,
+   "statement": "**PSW conjecture** (Selfridge's test)\nLet $p$ be an odd number, with $p \\equiv \\pm 2 \\pmod{5}$, $2^{p-1} \\equiv 1 \\pmod{p}$\nand $F_{p+1} \\equiv 0 \\pmod{p}$, then $p$ is a prime number.",
+   "source_tex": "",
+   "lean": "theorem selfridge_conjecture (p : ℕ) (hp : IsSelfridge p) : p.Prime",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/Selfridge.lean#L73",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-wikipedia-selfridge-02",
+   "label": "Selfridge.selfridge_seq_conjecture",
+   "attribution": null,
+   "statement": "Selfridge conjectured that the number of prime factors of the `n`-th Fermat number does not grow\nmonotonically in $n$.",
+   "source_tex": "",
+   "lean": "theorem selfridge_seq_conjecture : ¬ Monotone fermatFactors",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/Selfridge.lean#L136",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "key": "fc-oeis-24356",
+ "source": "formal-conjectures",
+ "title": "Determinant of Hankel matrix of the first $2n-1$ prime numbers",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11 15",
+ "area": "Number Theory",
+ "subarea": "OEIS Conjectures",
+ "abstract": "",
+ "url": "https://oeis.org/A024356",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/24356.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-oeis-24356-01",
+   "label": "OeisA24356.conjecture",
+   "attribution": null,
+   "statement": "\"I conjecture that $a(4)$ is the only zero. - _Jon Perry_, Mar 22 2004\"\n\nStated as a biconditional: the claim that $a(4)$ is *the only* zero asserts both that $a(4) = 0$\nand that no other index vanishes. A bare implication `a n = 0 → n = 4` would be satisfied\nvacuously by a sequence with no zero at all. The existence direction is certified by `a_4`; the\nuniqueness direction is the open part.",
+   "source_tex": "",
+   "lean": "theorem conjecture : ∀ n : ℕ, a n = 0 ↔ n = 4",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/24356.lean#L85",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

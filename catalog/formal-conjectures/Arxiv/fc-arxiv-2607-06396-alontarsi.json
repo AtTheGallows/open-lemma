@@ -1,0 +1,33 @@
+{
+ "key": "fc-arxiv-2607-06396-alontarsi",
+ "source": "formal-conjectures",
+ "title": "The Alon-Tarsi short cycle cover conjecture",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5",
+ "area": "Combinatorics",
+ "subarea": "Formalized Papers",
+ "abstract": "",
+ "url": "https://arxiv.org/abs/2607.06396",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Arxiv/2607.06396/AlonTarsi.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-arxiv-2607-06396-alontarsi-01",
+   "label": "Arxiv.«2607.06396».alon_tarsi_short_cycle_cover",
+   "attribution": null,
+   "statement": "**Conjecture 4 (Alon-Tarsi, 1985), simple-graph specialization.** Every bridgeless simple graph\nhas a list of cycles covering\nevery edge, with $\\sum_{C} |E(C)| \\leq \\frac{7}{5}|E(G)|$.",
+   "source_tex": "",
+   "lean": "theorem alon_tarsi_short_cycle_cover :\n    ∀ (V : Type) [Fintype V] [DecidableEq V] (G : SimpleGraph V)\n      [DecidableRel G.Adj], G.IsBridgeless →\n      ∃ C : Multiset (Cycle G), IsCycleCover G C ∧\n        (totalLength C : ℚ) ≤ 7 / 5 * #G.edgeFinset",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Arxiv/2607.06396/AlonTarsi.lean#L89",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

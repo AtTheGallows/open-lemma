@@ -1,0 +1,33 @@
+{
+ "key": "fc-wikipedia-meanvalueproblem",
+ "source": "formal-conjectures",
+ "title": "Mean value problem",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 12",
+ "area": "Algebra",
+ "subarea": "Classic Conjectures",
+ "abstract": "",
+ "url": "https://en.wikipedia.org/wiki/Mean_value_problem",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/MeanValueProblem.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-wikipedia-meanvalueproblem-01",
+   "label": "MeanValueProblem.mean_value_problem",
+   "attribution": null,
+   "statement": "Given a complex polynomial $p$ of degree $d ≥ 2$ and a complex number $z$\nthere is a critical point $c$ of $p$, such that $|p(z)-p(c)|/|z-c| ≤ |p'(z)|$.",
+   "source_tex": "",
+   "lean": "lemma mean_value_problem (p : Polynomial ℂ) (hp : 2 ≤ p.degree) (z : ℂ) (K : ℝ):\n    ∃ c : ℂ, p.derivative.eval c = 0 ∧\n      ‖p.eval z - p.eval c‖ / ‖z - c‖ ≤ ‖p.derivative.eval z‖",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/MeanValueProblem.lean#L52",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

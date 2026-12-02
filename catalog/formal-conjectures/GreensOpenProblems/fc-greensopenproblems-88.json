@@ -1,0 +1,33 @@
+{
+ "key": "fc-greensopenproblems-88",
+ "source": "formal-conjectures",
+ "title": "Ben Green's Open Problem 88",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5 52",
+ "area": "Combinatorics",
+ "subarea": "Green's Open Problems",
+ "abstract": "",
+ "url": "https://people.maths.ox.ac.uk/greenbj/papers/open-problems.pdf#problem.88",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/GreensOpenProblems/88.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-greensopenproblems-88-01",
+   "label": "Green88.green_88",
+   "attribution": null,
+   "statement": "[Gr24, Problem 88]: Is there an absolute constant $\\delta > 0$ such that every pairwise\n$2$-comparable set $S \\subseteq [N]^3$ satisfies $|S| \\leq N^{2 - \\delta}$?",
+   "source_tex": "",
+   "lean": "theorem green_88 :\n    ∃ δ > (0 : ℝ), ∀ (N : ℕ) (S : Finset (Fin 3 → Fin N)),\n      (S : Set (Fin 3 → Fin N)).Pairwise IsComparable₂ →\n        (S.card : ℝ) ≤ (N : ℝ) ^ (2 - δ)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/GreensOpenProblems/88.lean#L44",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

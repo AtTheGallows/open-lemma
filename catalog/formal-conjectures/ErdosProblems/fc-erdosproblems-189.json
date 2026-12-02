@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-189",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 189",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5 51",
+ "area": "Combinatorics",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/189",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/189.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-189-01",
+   "label": "Erdos189.erdos_189.variants.parallelogram",
+   "attribution": null,
+   "statement": "Seems to be open, as of January 2025.",
+   "source_tex": "",
+   "lean": "theorem erdos_189.variants.parallelogram :\n    ¬ Erdos189For\n      (fun a b c d ↦\n        line[ℝ, a, b] ∥ line[ℝ, c, d] ∧\n        line[ℝ, a, d] ∥ line[ℝ, b, c])\n      (fun a b c d ↦ dist a b * dist b c * (∡ a b c).sin)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/189.lean#L82",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

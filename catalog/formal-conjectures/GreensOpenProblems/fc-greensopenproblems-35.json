@@ -1,0 +1,33 @@
+{
+ "key": "fc-greensopenproblems-35",
+ "source": "formal-conjectures",
+ "title": "Ben Green's Open Problem 35",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 26 28 42",
+ "area": "Analysis & Dynamics",
+ "subarea": "Green's Open Problems",
+ "abstract": "",
+ "url": "https://people.maths.ox.ac.uk/greenbj/papers/open-problems.pdf#problem.35",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/GreensOpenProblems/35.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-greensopenproblems-35-01",
+   "label": "Green35.green_35.lower",
+   "attribution": null,
+   "statement": "Lower bound for $c(p)$ for $1 < p \\le \\infty$, improving the known value $\\sqrt{4/7}$ at\n$p = 2$ or the known value $0.64$ at $p = \\infty$.",
+   "source_tex": "",
+   "lean": "theorem green_35.lower :\n    (∀ p, 1 < p → green_35.lower.answer p ≤ c p) ∧\n      (ENNReal.ofReal (Real.sqrt (4 / 7)) < green_35.lower.answer 2 ∨\n        0.64 < green_35.lower.answer ∞)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/GreensOpenProblems/35.lean#L72",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

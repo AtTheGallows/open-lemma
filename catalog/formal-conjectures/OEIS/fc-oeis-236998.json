@@ -1,0 +1,61 @@
+{
+ "key": "fc-oeis-236998",
+ "source": "formal-conjectures",
+ "title": "Number of $0 < k < n/2$ such that $\\phi(k)\\phi(n-k)$ is a square",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "OEIS Conjectures",
+ "abstract": "",
+ "url": "https://oeis.org/A236998",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/236998.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-oeis-236998-01",
+   "label": "OeisA236998.conjecture_1",
+   "attribution": null,
+   "statement": "Conjecture: (i) $a(n) > 0$ for all $n > 8$.",
+   "source_tex": "",
+   "lean": "theorem conjecture_1 (n : ℕ) (hn : 8 < n) : 0 < a n",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/236998.lean#L64",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-oeis-236998-02",
+   "label": "OeisA236998.conjecture_2",
+   "attribution": null,
+   "statement": "Conjecture: (ii) If $n > 20$, then $\\phi(k)\\phi(n-k) + 1$ is a square for some $0 < k < n/2$.",
+   "source_tex": "",
+   "lean": "theorem conjecture_2 (n : ℕ) (hn : 20 < n) :\n    ∃ k : ℕ, 0 < k ∧ 2 * k < n ∧ IsSquare (k.totient * (n - k).totient + 1)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/236998.lean#L71",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-oeis-236998-03",
+   "label": "OeisA236998.conjecture_3",
+   "attribution": null,
+   "statement": "Conjecture: (iii) If $n > 1$ is not among $4, 7, 60, 199, 267$, then $k\\phi(n-k)$ is a square for\nsome $0 < k < n$.",
+   "source_tex": "",
+   "lean": "theorem conjecture_3 (n : ℕ) (hn : 1 < n) (h4 : n ≠ 4) (h7 : n ≠ 7) (h60 : n ≠ 60)\n    (h199 : n ≠ 199) (h267 : n ≠ 267) :\n    ∃ k : ℕ, 0 < k ∧ k < n ∧ IsSquare (k * (n - k).totient)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/236998.lean#L80",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

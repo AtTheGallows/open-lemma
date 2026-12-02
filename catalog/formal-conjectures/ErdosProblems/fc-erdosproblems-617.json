@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-617",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 617",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5",
+ "area": "Combinatorics",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/617",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/617.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-617-01",
+   "label": "Erdos617.erdos_617",
+   "attribution": null,
+   "statement": "Let $r\\geq 3$. If the edges of $K_{r^2+1}$ are $r$-coloured then there exist $r+1$ vertices with at\nleast one colour missing on the edges of the induced $K_{r+1}$.\n\nIn other words, there is no balanced colouring.\n\nA conjecture of Erdős and Gyárfás [ErGy99].",
+   "source_tex": "",
+   "lean": "theorem erdos_617 (r : ℕ) (hr : r ≥ 3) {V : Type} [Fintype V] [DecidableEq V]\n    (hV : Fintype.card V = r^2 + 1) (coloring : Sym2 V → Fin r) :\n    ∃ (S : Finset V) (k : Fin r),\n      S.card = r + 1 ∧\n      ∀ u ∈ S, ∀ v ∈ S, u ≠ v → coloring s(u, v) ≠ k",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/617.lean#L42",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

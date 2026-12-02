@@ -1,0 +1,33 @@
+{
+ "key": "fc-oeis-105751",
+ "source": "formal-conjectures",
+ "title": "Imaginary part of $\\prod_{k=0}^n (1 + k \\cdot i)$, $i = \\sqrt{-1}$",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "OEIS Conjectures",
+ "abstract": "",
+ "url": "https://oeis.org/A105751",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/105751.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-oeis-105751-01",
+   "label": "OeisA105751.conjecture.variants.moll_p_mod_4_eq_1",
+   "attribution": null,
+   "statement": "Moll's conjecture 5.5 extends to this sequence and takes the form:\n(ii) for the other primes of type $2$, the p-adic valuation\n$\\nu_p(a(n)) \\sim n/(p - 1)$ as $n \\rightarrow \\infty$.\n\n(Type 2 primes consists of primes p == 1 (mod 4))",
+   "source_tex": "",
+   "lean": "theorem conjecture.variants.moll_p_mod_4_eq_1 {p : ℕ} (hp : p.Prime) (h_mod : p % 4 = 1) :\n    Tendsto (fun n ↦ ((p - 1 : ℚ) * (padicValInt p (a n) : ℚ)) / (n : ℚ)) atTop (nhds 1)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/105751.lean#L96",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

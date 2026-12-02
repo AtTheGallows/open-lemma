@@ -1,0 +1,33 @@
+{
+ "key": "fc-oeis-38107",
+ "source": "formal-conjectures",
+ "title": "Number of primes $< n^2$",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "OEIS Conjectures",
+ "abstract": "",
+ "url": "https://oeis.org/A038107",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/38107.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-oeis-38107-01",
+   "label": "OeisA38107.conjecture",
+   "attribution": null,
+   "statement": "Conjecture: all the numbers $\\sum_{i=j}^k \\frac{1}{a(i)}$ with $1 < j \\le k$ have pairwise distinct\nfractional parts.\n- Zhi-Wei Sun, Sep 24 2015",
+   "source_tex": "",
+   "lean": "theorem conjecture (j k j' k' : ℕ)\n    (hj : 1 < j) (hjk : j ≤ k) (hj' : 1 < j') (hj'k' : j' ≤ k')\n    (h_eq : Int.fract (∑ i ∈ Finset.Icc j k, (1 : ℝ) / (a i : ℝ)) =\n            Int.fract (∑ i ∈ Finset.Icc j' k', (1 : ℝ) / (a i : ℝ))) :\n    j = j' ∧ k = k'",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/38107.lean#L71",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

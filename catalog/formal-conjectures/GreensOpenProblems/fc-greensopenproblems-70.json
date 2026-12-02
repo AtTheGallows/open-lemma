@@ -1,0 +1,33 @@
+{
+ "key": "fc-greensopenproblems-70",
+ "source": "formal-conjectures",
+ "title": "Ben Green's Open Problem 70",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5 52",
+ "area": "Combinatorics",
+ "subarea": "Green's Open Problems",
+ "abstract": "",
+ "url": "https://people.maths.ox.ac.uk/greenbj/papers/open-problems.pdf#problem.70",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/GreensOpenProblems/70.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-greensopenproblems-70-01",
+   "label": "Green70.green_70",
+   "attribution": null,
+   "statement": "Fix integers $k, \\ell$. Is it true that, given a set of $n \\geq n_0(k, \\ell)$ points in\n$\\mathbb{R}^2$, either some $k$ of them lie on a line, or some $\\ell$ of them are 'mutually\nvisible', that is to say that line segment joining them contains no other point from the set?\n\nThis question was first raised by Kára, Pór and Wood [KPW05]. It is called the big-line-big-clique\nconjecture [PoWo10, Conjecture 1]. We read \"mutually visible\" as \"pairwise visible\". The cases\n$k \\leq 3$ are trivial: a set with no three collinear points has all pairs visible. For the\ncases $\\ell \\leq 5$, see `green_70.variants.five_visible`.",
+   "source_tex": "",
+   "lean": "theorem green_70 :\n    ∀ k ℓ : ℕ, ∃ n₀ : ℕ, ∀ P : Finset (ℝ × ℝ),\n      n₀ ≤ #P → HasCollinear k P ∨ HasMutuallyVisible ℓ P",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/GreensOpenProblems/70.lean#L81",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

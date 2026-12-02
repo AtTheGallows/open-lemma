@@ -1,0 +1,33 @@
+{
+ "key": "fc-wikipedia-gyarfassumnerconjecture",
+ "source": "formal-conjectures",
+ "title": "The Gyárfás–Sumner conjecture",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5",
+ "area": "Combinatorics",
+ "subarea": "Classic Conjectures",
+ "abstract": "",
+ "url": "https://en.wikipedia.org/wiki/Gy%C3%A1rf%C3%A1s%E2%80%93Sumner_conjecture",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/GyarfasSumnerConjecture.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-wikipedia-gyarfassumnerconjecture-01",
+   "label": "GyarfasSumnerConjecture.gyarfas_sumner_conjecture",
+   "attribution": null,
+   "statement": "**The Gyárfás–Sumner conjecture (Gyárfás 1975, Sumner 1981).**\n\nFor every finite tree $T$ the class of $T$-free graphs (graphs with no induced subgraph\nisomorphic to $T$) is $\\chi$-bounded: there is a function $f$ such that every $T$-free graph\n$G$ satisfies $\\chi(G) \\le f(\\omega(G))$.",
+   "source_tex": "",
+   "lean": "theorem gyarfas_sumner_conjecture :\n    ∀ {W : Type} [Fintype W] [DecidableEq W] (T : SimpleGraph W) [DecidableRel T.Adj],\n      T.IsTree → ∃ f : ℕ → ℕ, IsChiBoundedBy T f",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/GyarfasSumnerConjecture.lean#L58",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

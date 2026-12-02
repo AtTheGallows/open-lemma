@@ -1,0 +1,47 @@
+{
+ "key": "fc-erdosproblems-1169",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 1169",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 3",
+ "area": "Logic",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/1169",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/1169.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-1169-01",
+   "label": "Erdos1169.erdos_1169",
+   "attribution": null,
+   "statement": "Is it true that $\\omega_1^2 \\not\\to (\\omega_1^2, 3)^2$?\n\nA problem of Erdős and Hajnal. Hajnal [Ha71] proved this assuming the continuum hypothesis.\nThe source's displayed relation has blue target $3$; its introductory $k$ does not occur\nin that relation. See also erdosproblems.com/592.",
+   "source_tex": "",
+   "lean": "theorem erdos_1169 :\n    ¬ OrdinalRamsey ((ω_ 1) ^ (2 : ℕ)) ((ω_ 1) ^ (2 : ℕ)) (3 : Ordinal)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/1169.lean#L50",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-1169-02",
+   "label": "erdos_1169.variants.finite_blue_target",
+   "attribution": null,
+   "statement": "The finite-blue-target form asks whether $\\omega_1^2 \\not\\to (\\omega_1^2, k)^2$\nfor every $k \\ge 3$. The restriction excludes $k \\le 2$, where the positive relation holds.\nA colouring witnessing the negative relation with blue target $3$ also witnesses this form.",
+   "source_tex": "",
+   "lean": "theorem finite_blue_target :\n    ∀ k : ℕ, 3 ≤ k →\n      ¬ OrdinalRamsey ((ω_ 1) ^ (2 : ℕ)) ((ω_ 1) ^ (2 : ℕ)) (k : Ordinal)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/1169.lean#L64",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

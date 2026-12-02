@@ -1,0 +1,33 @@
+{
+ "key": "fc-greensopenproblems-86",
+ "source": "formal-conjectures",
+ "title": "Ben Green's Open Problem 86",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Green's Open Problems",
+ "abstract": "",
+ "url": "https://people.maths.ox.ac.uk/greenbj/papers/open-problems.pdf#problem.86",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/GreensOpenProblems/86.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-greensopenproblems-86-01",
+   "label": "Green86.green_86",
+   "attribution": null,
+   "statement": "Let $c > 0$. Let $A$ be a set of $n$ (distinct) integers. Does there exist $\\theta$ such that\nno interval of length $\\frac{1}{n}$ in $\\mathbb{R}/\\mathbb{Z}$ contains more than $n^c$ of the\nnumbers $\\theta a \\pmod 1$, $a \\in A$?\n\nWe read the question for every $c > 0$ and all $n \\ge n_0(c)$. For small $n$ it can fail: for\n$A = \\{0, 1, 3\\}$ and $3^c < 2$, three points with at most one in each interval of length\n$1/3$ must be equally spaced, which is impossible. Intervals are half-open; for the question\nover all $c > 0$ this does not matter, since a closed interval of length $1/n$ is covered by two\nhalf-open ones. [Gr24] reports that the answer is yes for $c > 1/3$ [KRS00], and that\n[Mo94, Problem 17 (4)] attributes the problem to Komlós and Ruzsa.",
+   "source_tex": "",
+   "lean": "theorem green_86 :\n    ∀ c : ℝ, 0 < c → ∃ n₀ : ℕ, ∀ A : Finset ℤ, n₀ ≤ #A →\n      ∃ θ : ℝ, ∀ t : ℝ, (numInInterval A θ t : ℝ) ≤ (#A : ℝ) ^ c",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/GreensOpenProblems/86.lean#L68",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

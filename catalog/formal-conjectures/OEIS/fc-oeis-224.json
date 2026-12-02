@@ -1,0 +1,33 @@
+{
+ "key": "fc-oeis-224",
+ "source": "formal-conjectures",
+ "title": "Number of squares $\\bmod n$",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "OEIS Conjectures",
+ "abstract": "",
+ "url": "https://oeis.org/A000224",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/224.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-oeis-224-01",
+   "label": "OeisA224.conjecture",
+   "attribution": null,
+   "statement": "$n^2 \\equiv 1 \\pmod{a(n)(a(n)-1)}$ if and only if $n$ is an odd prime.\n- Thomas Ordowski, Jun 08 2017",
+   "source_tex": "",
+   "lean": "theorem conjecture (n : ℕ) (hn : 1 < n) :\n    (n.Prime ∧ n ≠ 2) ↔ n ^ 2 ≡ 1 [MOD a n * (a n - 1)]",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/224.lean#L65",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

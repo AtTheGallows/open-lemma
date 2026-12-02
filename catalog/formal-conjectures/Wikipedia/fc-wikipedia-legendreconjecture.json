@@ -1,0 +1,33 @@
+{
+ "key": "fc-wikipedia-legendreconjecture",
+ "source": "formal-conjectures",
+ "title": "Legendre's conjecture",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Classic Conjectures",
+ "abstract": "",
+ "url": "https://en.wikipedia.org/wiki/Landau%27s_problems#Twin_prime_conjecture",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/LegendreConjecture.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-wikipedia-legendreconjecture-01",
+   "label": "LegendreConjecture.legendre_conjecture",
+   "attribution": null,
+   "statement": "Does there always exist at least one prime between consecutive perfect squares?",
+   "source_tex": "",
+   "lean": "theorem legendre_conjecture :\n    ∀ n ≥ 1, ∃ p ∈ Set.Ioo (n ^ 2) ((n + 1) ^ 2), Nat.Prime p",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/LegendreConjecture.lean#L38",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

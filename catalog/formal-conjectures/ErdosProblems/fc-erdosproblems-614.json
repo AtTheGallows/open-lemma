@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-614",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 614",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5",
+ "area": "Combinatorics",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/614",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/614.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-614-01",
+   "label": "Erdos614.erdos_614",
+   "attribution": null,
+   "statement": "Let $f(n,k)$ be minimal such that there is a graph with $n$ vertices and $f(n,k)$ edges\nwhere every set of $k+2$ vertices induces a subgraph with maximum degree at least $k$.\nDetermine $f(n,k)$.",
+   "source_tex": "",
+   "lean": "theorem erdos_614 :\n    ∀ n k, IsLeast {m : ℕ | ∃ G : SimpleGraph (Fin n), G.edgeFinset.card = m ∧\n      ∀ s : Finset (Fin n), s.card = k + 2 →\n        ∃ v : s, k ≤ (G.induce (s : Set (Fin n))).degree v} (erdos_614.answer n k)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/614.lean#L43",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

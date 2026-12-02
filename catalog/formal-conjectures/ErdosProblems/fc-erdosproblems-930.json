@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-930",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 930",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/930",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/930.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-930-01",
+   "label": "Erdos930.erdos_930",
+   "attribution": null,
+   "statement": "Is it true that, for every $r$, there is a $k$ such that\nif $I_1,\\ldots,I_r$ are disjoint intervals of consecutive integers,\nall of length at least $k$, then\n$$\n  \\prod_{1\\leq i\\leq r}\\prod_{m\\in I_i}m\n$$\nis not a perfect power?",
+   "source_tex": "",
+   "lean": "theorem erdos_930 :\n    ∀ r > 0, ∃ k, ∀ I₁ I₂ : Fin r → ℕ,\n      (∀ i : Fin r, 0 < I₁ i ∧ I₁ i + k ≤ I₂ i + 1) →\n        (∀ i j : Fin r, i < j → I₂ i < I₁ j) →\n          ¬ IsPower (∏ i : Fin r, ∏ m ∈ Icc (I₁ i) (I₂ i), m)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/930.lean#L49",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

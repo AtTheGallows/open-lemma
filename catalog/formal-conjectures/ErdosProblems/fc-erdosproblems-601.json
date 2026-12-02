@@ -1,0 +1,61 @@
+{
+ "key": "fc-erdosproblems-601",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 601",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5",
+ "area": "Combinatorics",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/601",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/601.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-601-01",
+   "label": "Erdos601.erdos_601",
+   "attribution": null,
+   "statement": "**Erdős Problem 601** ($500 prize).\n\nFor which limit ordinals $\\alpha$ does `HasPathOrIndepSetOfType α` hold?",
+   "source_tex": "",
+   "lean": "theorem erdos_601 :\n    ∀ α : Ordinal.{0}, Order.IsSuccLimit α →\n      (HasPathOrIndepSetOfType α ↔\n        erdos_601.answer α)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/601.lean#L66",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-601-02",
+   "label": "Erdos601.erdos_601.variants.universal",
+   "attribution": null,
+   "statement": "**Erdős–Hajnal–Milner conjecture** [Er81, Section VII]: every graph on a limit ordinal\n$\\alpha$ contains an infinite path or an independent set of order type $\\alpha$.",
+   "source_tex": "",
+   "lean": "theorem erdos_601.variants.universal :\n    ∀ α : Ordinal.{0}, Order.IsSuccLimit α → HasPathOrIndepSetOfType α",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/601.lean#L76",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-601-03",
+   "label": "erdos_601.variants.omega_1_omega_plus_2",
+   "attribution": null,
+   "statement": "**Erdős–Hajnal–Milner conjecture at $\\omega_1^{\\omega+2}$** [Er81, Section VII]: every\ngraph on $\\omega_1^{\\omega+2}$ contains an infinite path or an independent set of that\norder type. Erdős conjectured the positive answer. This is the first limit ordinal not\ncovered by the Erdős–Hajnal–Milner theorem.",
+   "source_tex": "",
+   "lean": "theorem omega_1_omega_plus_2 :\n    HasPathOrIndepSetOfType (ω_ 1 ^ (ω + 2))",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/601.lean#L102",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

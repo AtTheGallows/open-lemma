@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-1050",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 1050",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/1050",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/1050.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-1050-01",
+   "label": "Erdos1050.erdos_1050.variants.transcendental",
+   "attribution": null,
+   "statement": "**Erdős Problem 1050, variant [Er88c] (open).** Erdős conjectured that\n$\\sum_{n=1}^\\infty \\frac{1}{2^n + t}$ is *transcendental* for every integer $t \\ne 0$ — strictly\nstronger than the irrationality established by Borwein [Bo91]. This remains open.\n\nTwo exclusions make the series well-posed and the claim non-vacuous, exactly as in Borwein's theorem:\n$t \\ne -2^n$ for all $n \\ge 1$ (so no denominator vanishes), and $t \\ne 0$ (at $t = 0$ the series is\nthe rational $\\sum_{n \\ge 1} 2^{-n} = 1$, hence not transcendental).",
+   "source_tex": "",
+   "lean": "theorem erdos_1050.variants.transcendental :\n    ∀ t : ℤ, t ≠ 0 → (∀ n : ℕ, 1 ≤ n → t ≠ -(2 : ℤ) ^ n) →\n      Transcendental ℚ (∑' n : ℕ, (1 : ℝ) / ((2 : ℝ) ^ (n + 1) + (t : ℝ)))",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/1050.lean#L87",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

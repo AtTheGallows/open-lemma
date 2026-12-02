@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-562",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 562",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5",
+ "area": "Combinatorics",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/562",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/562.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-562-01",
+   "label": "Erdos562.erdos_562",
+   "attribution": null,
+   "statement": "Let $R_r(n)$ denote the $r$-uniform hypergraph Ramsey number: the minimal $m$ such that if we\n$2$-colour all edges of the complete $r$-uniform hypergraph on $m$ vertices then there must be some\nmonochromatic copy of the complete $r$-uniform hypergraph on $n$ vertices.\n\nProve that, for $r \\ge 3$,\n$$ \\log_{r-1} R_r(n) \\asymp_r n, $$\nwhere $\\log_{r-1}$ denotes the $(r-1)$-fold iterated logarithm.",
+   "source_tex": "",
+   "lean": "theorem erdos_562 :\n    ∀ r ≥ 3, (fun n ↦ log^[r - 1] (hypergraphRamsey r n)) =Θ[atTop] (fun n ↦ (n : ℝ))",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/562.lean#L43",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

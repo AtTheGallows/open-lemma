@@ -1,0 +1,103 @@
+{
+ "key": "fc-oeis-232194",
+ "source": "formal-conjectures",
+ "title": "Ways to write $n = x + y$ with $nx + y$ and $ny - x$ both prime",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "OEIS Conjectures",
+ "abstract": "",
+ "url": "https://oeis.org/A232194",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/232194.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-oeis-232194-01",
+   "label": "OeisA232194.conjecture_1",
+   "attribution": null,
+   "statement": "Conjecture (i), part 1: $a(n) > 0$ for all $n > 2$.",
+   "source_tex": "",
+   "lean": "theorem conjecture_1 (n : ℕ) (hn : n > 2) : a n > 0",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/232194.lean#L58",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-oeis-232194-02",
+   "label": "OeisA232194.conjecture_2",
+   "attribution": null,
+   "statement": "Conjecture (i), part 2: $a(n) = 1$ only for $n = 3, 4, 6, 20, 24$.",
+   "source_tex": "",
+   "lean": "theorem conjecture_2 (n : ℕ) :\n    a n = 1 ↔ n ∈ ({3, 4, 6, 20, 24} : Finset ℕ)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/232194.lean#L65",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-oeis-232194-03",
+   "label": "OeisA232194.conjecture_3",
+   "attribution": null,
+   "statement": "Conjecture (ii): Any positive integer $n$ not among $1, 30, 54$ can be written as $x + y$\n($x, y > 0$) with $nx + y$ and $ny + x$ both prime.",
+   "source_tex": "",
+   "lean": "theorem conjecture_3 (n : ℕ) (hn : n > 0) (hne : n ∉ ({1, 30, 54} : Finset ℕ)) :\n    ∃ x y : ℕ, 0 < x ∧ 0 < y ∧ x + y = n ∧\n      (n * x + y).Prime ∧ (n * y + x).Prime",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/232194.lean#L74",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-oeis-232194-04",
+   "label": "OeisA232194.conjecture_4",
+   "attribution": null,
+   "statement": "Conjecture (iii): Each integer $n > 1$ not equal to $8$ can be expressed as $x + y$ ($x, y > 0$)\nwith $nx^2 + y$ prime.",
+   "source_tex": "",
+   "lean": "theorem conjecture_4 (n : ℕ) (hn : n > 1) (hne : n ≠ 8) :\n    ∃ x y : ℕ, 0 < x ∧ 0 < y ∧ x + y = n ∧ (n * x ^ 2 + y).Prime",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/232194.lean#L84",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-oeis-232194-05",
+   "label": "OeisA232194.conjecture_5",
+   "attribution": null,
+   "statement": "Conjecture (iii), variant: Each integer $n > 1$ not equal to $8$ can be expressed as $x + y$\n($x, y > 0$) with $x^4 + ny$ prime.",
+   "source_tex": "",
+   "lean": "theorem conjecture_5 (n : ℕ) (hn : n > 1) (hne : n ≠ 8) :\n    ∃ x y : ℕ, 0 < x ∧ 0 < y ∧ x + y = n ∧ (x ^ 4 + n * y).Prime",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/232194.lean#L93",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-oeis-232194-06",
+   "label": "OeisA232194.conjecture_6",
+   "attribution": null,
+   "statement": "Conjecture (iv): Any integer $n > 5$ can be written as $p + q$ ($q > 0$) with $p$ and $nq^2 + 1$\nboth prime.",
+   "source_tex": "",
+   "lean": "theorem conjecture_6 (n : ℕ) (hn : n > 5) :\n    ∃ p q : ℕ, 0 < q ∧ p + q = n ∧ p.Prime ∧ (n * q ^ 2 + 1).Prime",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/232194.lean#L102",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

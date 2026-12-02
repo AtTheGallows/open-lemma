@@ -1,0 +1,75 @@
+{
+ "key": "fc-erdosproblems-282",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 282",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5",
+ "area": "Combinatorics",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/282",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/282.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-282-01",
+   "label": "Erdos282.erdos_282",
+   "attribution": null,
+   "statement": "Let $A\\subseteq \\mathbb{N}$ be an infinite set and consider the following\ngreedy algorithm for a rational $x\\in (0,1)$: choose the minimal $n\\in A$ not used\nso far such that $n\\geq 1/x$ and repeat with $x$ replaced by $x-\\frac{1}{n}$. If this\nterminates after finitely many steps then this produces a representation of\n$x$ as the sum of distinct unit fractions with denominators from $A$.\n\nDoes this process always terminate if $x$ has odd denominator and $A$ is the\nset of odd numbers?",
+   "source_tex": "",
+   "lean": "theorem erdos_282 {x : ℚ} (hx : x ∈ Set.Ioo 0 1) (hx_den : Odd x.den) :\n    greedyUnitFractionRem { n | Odd n } x =ᶠ[atTop] 0",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/282.lean#L67",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-282-02",
+   "label": "Erdos282.erdos_282.variants.general",
+   "attribution": null,
+   "statement": "More generally, for which pairs $x$ and $A$ does this process terminate?",
+   "source_tex": "",
+   "lean": "theorem erdos_282.variants.general (x : ℚ) (A : Set ℕ) :\n      greedyUnitFractionRem A x =ᶠ[atTop] 0 ↔ (x, A) ∈ erdos_282.variants.general.answer",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/282.lean#L75",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-282-03",
+   "label": "Erdos282.erdos_282.variants.graham",
+   "attribution": null,
+   "statement": "Graham has shown that $\\frac{m}{n}$ is the sum of distinct unit fractions\nwith denominators $\\equiv a\\pmod{d}$ if and only if\n$$\\left(\\frac{n}{(n,a,d)},\\frac{d}{(a,d)}\\right)=1.$$\nDoes the greedy algorithm always\nterminate in such cases?",
+   "source_tex": "",
+   "lean": "theorem erdos_282.variants.graham :\n    ∀ x : ℚ, x ∈ Set.Ioo 0 1 → ∀ a d : ℕ, 1 < d →\n      (x.den / x.den.gcd (a.gcd d)).gcd (d / a.gcd d) = 1 →\n      greedyUnitFractionRem { n | n ≡ a [MOD d] } x =ᶠ[atTop] 0",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/282.lean#L95",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-282-04",
+   "label": "Erdos282.erdos_282.variants.sq",
+   "attribution": null,
+   "statement": "Graham has also shown that $x$ is the sum of distinct unit fractions with\nsquare denominators if and only if $x\\in [0,\\pi^2/6-1)\\cup [1,\\pi^2/6)$. Does the\ngreedy algorithm for this always terminate? Erdős and Graham believe not - indeed, perhaps it\nfails to terminate almost always.",
+   "source_tex": "",
+   "lean": "theorem erdos_282.variants.sq :\n    ∀ x : ℚ, (x : ℝ) ∈ Set.Ico 0 (π ^ 2 / 6 - 1) ∪ Set.Ico 1 (π ^ 2 / 6) →\n      greedyUnitFractionRem { n | IsSquare n } x =ᶠ[atTop] 0",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/282.lean#L113",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

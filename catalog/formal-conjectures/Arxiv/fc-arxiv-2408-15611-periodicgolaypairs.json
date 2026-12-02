@@ -1,0 +1,33 @@
+{
+ "key": "fc-arxiv-2408-15611-periodicgolaypairs",
+ "source": "formal-conjectures",
+ "title": "Periodic Golay pairs of length 106",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5 11 68 94",
+ "area": "Combinatorics",
+ "subarea": "Formalized Papers",
+ "abstract": "",
+ "url": "https://arxiv.org/abs/2408.15611",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Arxiv/2408.15611/PeriodicGolayPairs.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-arxiv-2408-15611-periodicgolaypairs-01",
+   "label": "Arxiv.«2408.15611».exists_periodic_golay_pair_106",
+   "attribution": null,
+   "statement": "Does a periodic Golay pair of length $106$ exist? The cited paper identifies $106$ as the smallest\nlength for which existence is undecided. At this length, the displayed paper definition checks\nshifts $1,\\ldots,53$; `is_periodic_golay_pair_iff_half_range` proves that the all-nonzero-shifts\npredicate used here is equivalent.\n\n*Reference:* New Results on Periodic Golay Pairs",
+   "source_tex": "",
+   "lean": "theorem exists_periodic_golay_pair_106 :\n    ∃ A B : BinarySequence 106, IsPeriodicGolayPair A B",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Arxiv/2408.15611/PeriodicGolayPairs.lean#L165",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

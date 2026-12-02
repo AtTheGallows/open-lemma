@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-878",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 878",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/878",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/878.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-878-01",
+   "label": "Erdos878.erdos_878.parts.vi",
+   "attribution": null,
+   "statement": "Is it true that $H(x)\\ll x\\log\\log\\log\\log x$?",
+   "source_tex": "",
+   "lean": "theorem erdos_878.parts.vi :\n    H =O[atTop] fun x : ℕ ↦\n        (x : ℝ) * Real.log (Real.log (Real.log (Real.log (x : ℝ))))",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/878.lean#L189",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

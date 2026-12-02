@@ -1,0 +1,33 @@
+{
+ "key": "fc-oeis-102847",
+ "source": "formal-conjectures",
+ "title": "$a(0) = 1$, $a(n) = a(n-1)a(n-1) + 2$",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "OEIS Conjectures",
+ "abstract": "",
+ "url": "https://oeis.org/A102847",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/102847.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-oeis-102847-01",
+   "label": "OeisA102847.conjecture",
+   "attribution": null,
+   "statement": "Prime for $a(1) = 3$, $a(2) = 11$, $a(4) = 15131$; semiprime for $a(3) = 123 = 3 * 41$,\n$a(5) = 228947163 = 3 * 76315721$.\n$a(6)$, added by Jonathan Vos Post, has 4 prime factors.\n$a(7) = 41 * 811^2 * 106693969 * 317171188688357726699 * 8272236925540996054440172449761$.\nWhen is the next prime in the sequence?",
+   "source_tex": "",
+   "lean": "theorem conjecture : conjecture.answer = sInf {n : ℕ | 4 < n ∧ (a n).Prime}",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/102847.lean#L75",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

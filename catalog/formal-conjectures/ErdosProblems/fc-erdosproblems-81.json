@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-81",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 81",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5",
+ "area": "Combinatorics",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/81",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/81.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-81-01",
+   "label": "Erdos81.erdos_81",
+   "attribution": null,
+   "statement": "Let $G$ be a chordal graph on $n$ vertices - that is, $G$ has no induced cycles of\nlength greater than $3$. Can the edges of $G$ be partitioned into $n^2/6+O(n)$ many cliques?",
+   "source_tex": "",
+   "lean": "theorem erdos_81 :\n    ∃ C : ℝ, ∀ n : ℕ, ∀ G : SimpleGraph (Fin n), G.IsChordal →\n      ∃ P : Finset (Finset (Fin n)), G.IsCliqueEdgePartition P ∧\n        (P.card : ℝ) ≤ (n : ℝ) ^ 2 / 6 + C * n",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/81.lean#L41",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

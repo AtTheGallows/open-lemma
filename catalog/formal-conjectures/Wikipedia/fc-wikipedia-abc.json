@@ -1,0 +1,61 @@
+{
+ "key": "fc-wikipedia-abc",
+ "source": "formal-conjectures",
+ "title": "abc conjecture",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Classic Conjectures",
+ "abstract": "",
+ "url": "https://en.wikipedia.org/wiki/Abc_conjecture",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/ABC.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-wikipedia-abc-01",
+   "label": "ABC.abc",
+   "attribution": null,
+   "statement": "For every positive real number `ε`, there exist only finitely many triples `(a, b, c)` of coprime positive integers, with `a + b = c`, such that `c > rad(abc)^(1+ε)`",
+   "source_tex": "",
+   "lean": "theorem abc (ε : ℝ) (hε : 0 < ε) :\n    {(a, b, c) : ℕ × ℕ × ℕ | 0 < a ∧ 0 < b ∧ 0 < c ∧ ({a, b, c} : Set ℕ).Pairwise Nat.Coprime ∧\n    a + b = c ∧ (radical <| a * b * c : ℝ)^(1 + ε) < c}.Finite",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/ABC.lean#L63",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-wikipedia-abc-02",
+   "label": "ABC.abc.variants.lt_constant_mul",
+   "attribution": null,
+   "statement": "For every positive real number ε, there exists a constant `K_ε` such that for all triples (a, b, c) of coprime positive integers, with a + b = c we have `c < K_ε rad(abc)^(1+ε)`.",
+   "source_tex": "",
+   "lean": "theorem abc.variants.lt_constant_mul (ε : ℝ) (hε : 0 < ε) : ∃ K,\n    ∀ (a b c : ℕ), 0 < a → 0 < b → 0 < c → ({a, b, c} : Set ℕ).Pairwise Nat.Coprime → a + b = c →\n    c < K * (radical <| a * b * c : ℝ)^(1 + ε)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/ABC.lean#L72",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-wikipedia-abc-03",
+   "label": "ABC.abc.variants.quality",
+   "attribution": null,
+   "statement": "For every positive real number ε, there exist only finitely many triples `(a, b, c)` of coprime positive integers with `a + b = c` such that `q(a, b, c) > 1 + ε`.",
+   "source_tex": "",
+   "lean": "theorem abc.variants.quality (ε : ℝ) (hε : 0 < ε) :\n    {(a, b, c) : ℕ × ℕ × ℕ | 0 < a ∧ 0 < b ∧ 0 < c ∧ ({a, b, c} : Set ℕ).Pairwise Nat.Coprime ∧\n    a + b = c ∧ quality a b c > (1 + ε)}.Finite",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/ABC.lean#L81",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

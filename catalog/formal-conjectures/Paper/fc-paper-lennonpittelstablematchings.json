@@ -1,0 +1,33 @@
+{
+ "key": "fc-paper-lennonpittelstablematchings",
+ "source": "formal-conjectures",
+ "title": "Lennon–Pittel conjecture on random stable matchings",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5 60",
+ "area": "Combinatorics",
+ "subarea": "Formalized Papers",
+ "abstract": "",
+ "url": "https://etd.ohiolink.edu/acprod/odb_etd/ws/send_file/send?accession=osu1194991095&disposition=inline",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Paper/LennonPittelStableMatchings.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-paper-lennonpittelstablematchings-01",
+   "label": "LennonPittel.lennon_pittel_conjecture",
+   "attribution": null,
+   "statement": "The Lennon–Pittel conjecture states that for every\npositive nonincreasing sequence $\\varepsilon_n \\to 0$, the probability that the number $S_n$ of\nstable matchings is at least $\\varepsilon_n \\mathbb{E}[S_n]$ tends to one.",
+   "source_tex": "",
+   "lean": "theorem lennon_pittel_conjecture\n    (ε : ℕ → ℝ) (hε_pos : ∀ n, 0 < ε n) (hε_antitone : Antitone ε)\n    (hε_tendsto : Tendsto ε atTop (𝓝 0)) :\n    Tendsto\n      (fun n ↦\n        (StableMarriage.uniformProfile n).toMeasure\n          {p | (StableMarriage.numStableMatchings p : ℝ) ≥\n            ε n * StableMarriage.expectedNumStableMatchings n})\n      atTop (𝓝 1)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Paper/LennonPittelStableMatchings.lean#L53",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

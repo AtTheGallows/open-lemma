@@ -1,0 +1,61 @@
+{
+ "key": "fc-erdosproblems-18",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 18",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/18",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/18.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-18-01",
+   "label": "Erdos18.erdos_18a",
+   "attribution": null,
+   "statement": "**Conjecture 1.**\nAre there infinitely many practical numbers $m$ such that $h(m) < (\\log \\log m)^{O(1)}$?\n\nMore precisely: does there exist a constant $C > 0$ such that for infinitely many\npractical numbers $m$, we have $h(m) < (\\log \\log m)^C$?",
+   "source_tex": "",
+   "lean": "theorem erdos_18a :\n    ∃ C : ℝ, 0 < C ∧ ∃ᶠ m in atTop, Nat.IsPractical m ∧\n      (practicalH m : ℝ) < (log (log m)) ^ C",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/18.lean#L234",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-18-02",
+   "label": "Erdos18.erdos_18b",
+   "attribution": null,
+   "statement": "**Conjecture 2.**\nIs it true that $h(n!) < n^{o(1)}$? That is, for all $\\varepsilon > 0$,\nis $h(n!) < n^\\varepsilon$ for sufficiently large $n$?",
+   "source_tex": "",
+   "lean": "theorem erdos_18b :\n    ∀ ε : ℝ, 0 < ε → ∀ᶠ n : ℕ in atTop, (practicalH n.factorial : ℝ) < (n : ℝ) ^ ε",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/18.lean#L245",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-18-03",
+   "label": "Erdos18.erdos_18c",
+   "attribution": null,
+   "statement": "**Conjecture 3.**\nOr perhaps even $h(n!) < (\\log n)^{O(1)}$?\n\nErdős offered \\$250 for a proof or disproof.",
+   "source_tex": "",
+   "lean": "theorem erdos_18c :\n    ∃ C : ℝ, 0 < C ∧ ∀ᶠ n : ℕ in atTop, (practicalH n.factorial : ℝ) < (log n) ^ C",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/18.lean#L256",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

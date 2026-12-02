@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-13",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 13",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5 11",
+ "area": "Combinatorics",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/13",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/13.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-13-01",
+   "label": "Erdos13.erdos_13.variants.general",
+   "attribution": null,
+   "statement": "A general version asks, for a fixed $r \\in \\mathbb{N}$, if a set\n$A \\subseteq \\{1, ..., N\\}$ has no $a \\in A$ and $b_1, ..., b_r \\in A$ such that\n$a | (b_1 + ... + b_r)$ and $a < \\min(b_1, ..., b_r)$, then is it true that\n$|A| \\le N/(r+1) + O(1)$?",
+   "source_tex": "",
+   "lean": "theorem erdos_13.variants.general : ∀ r : ℕ, ∃ C : ℝ, ∀ N : ℕ,\n    ∀ A ⊆ Icc 1 N,\n    (∀ a ∈ A, ∀ (b : Fin r → ℕ), (∀ i, b i ∈ A) → (∀ i, a < b i) →\n      ¬ (a ∣ ∑ i, b i)) →\n    (A.card : ℝ) ≤ (N : ℝ) / (r + 1) + C",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/13.lean#L60",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

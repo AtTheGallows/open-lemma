@@ -1,0 +1,61 @@
+{
+ "key": "fc-greensopenproblems-74",
+ "source": "formal-conjectures",
+ "title": "Ben Green's Open Problem 74",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5 52",
+ "area": "Combinatorics",
+ "subarea": "Green's Open Problems",
+ "abstract": "",
+ "url": "https://people.maths.ox.ac.uk/greenbj/papers/open-problems.pdf#problem.74",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/GreensOpenProblems/74.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-greensopenproblems-74-01",
+   "label": "Green74.green_74",
+   "attribution": null,
+   "statement": "What is the largest subset of $[N]^d$ with no $5$ points on a $2$-plane?\n\nHere $[N] = \\{1, \\dots, N\\}$ as in [Gr24], and a $2$-plane is a $2$-dimensional affine subspace of\n$\\mathbb{R}^d$. We ask for the size $f(d, N)$ of a largest such subset (`maxNoFiveCoplanar`) as a\nfunction of $d$ and $N$; for its order of growth in $N$ see `green_74.variants.order`. For\n$d \\le 2$ any $5$ points are coplanar, so then $f(d, N) \\le 4$.",
+   "source_tex": "",
+   "lean": "theorem green_74 : ∀ d N : ℕ, maxNoFiveCoplanar d N = green_74.answer d N",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/GreensOpenProblems/74.lean#L73",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-greensopenproblems-74-02",
+   "label": "Green74.green_74.variants.order",
+   "attribution": null,
+   "statement": "For fixed $d$, what is the order of magnitude of $f(d, N)$, the size of the largest subset of\n$[N]^d$ with no $5$ points on a $2$-plane, as $N \\to \\infty$?\n\nThis asks for `green_74` up to constant factors that may depend on $d$.",
+   "source_tex": "",
+   "lean": "theorem green_74.variants.order :\n    ∀ d : ℕ, (fun N ↦ (maxNoFiveCoplanar d N : ℝ)) =Θ[atTop] green_74.variants.order.answer d",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/GreensOpenProblems/74.lean#L85",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-greensopenproblems-74-03",
+   "label": "Green74.green_74.variants.large",
+   "attribution": null,
+   "statement": "[Gr24] writes: \"I do not know if there can be such a set of size $N^{d-100}$.\" We read this as\nthe question whether, for every $d$, $f(d, N) \\ge N^{d - 100}$ for all sufficiently large $N$.\n\nThe exponent uses truncated subtraction, so the case $d \\le 100$ is trivial. For $d \\ge 2$,\n$[N]^d$ is covered by $N^{d-2}$ parallel coordinate $2$-planes, so $f(d, N) \\le 4N^{d-2}$; the\nquestion is whether the loss in the exponent can be kept at $100$ for every $d$ (Green's $100$\npresumably stands for an absolute constant).",
+   "source_tex": "",
+   "lean": "theorem green_74.variants.large :\n    ∀ d : ℕ, ∀ᶠ N in atTop, N ^ (d - 100) ≤ maxNoFiveCoplanar d N",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/GreensOpenProblems/74.lean#L99",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

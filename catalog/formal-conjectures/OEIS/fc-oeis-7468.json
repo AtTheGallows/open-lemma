@@ -1,0 +1,33 @@
+{
+ "key": "fc-oeis-7468",
+ "source": "formal-conjectures",
+ "title": "Sum of next $n$ primes",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "OEIS Conjectures",
+ "abstract": "",
+ "url": "https://oeis.org/A007468",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/7468.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-oeis-7468-01",
+   "label": "OeisA7468.conjecture",
+   "attribution": null,
+   "statement": "The only positive integer $n$ such that $a(n)$ is a perfect square is $n=38$.\n- Carlos Eduardo Olivieri, Mar 09 2015",
+   "source_tex": "",
+   "lean": "theorem conjecture (n : ℕ) (hn : 0 < n) : IsSquare (a n) ↔ n = 38",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/7468.lean#L71",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

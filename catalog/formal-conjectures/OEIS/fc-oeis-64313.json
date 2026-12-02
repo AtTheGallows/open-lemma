@@ -1,0 +1,33 @@
+{
+ "key": "fc-oeis-64313",
+ "source": "formal-conjectures",
+ "title": "Integer part of area of a regular polygon with $n$ sides each of length 1",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 51",
+ "area": "Geometry & Topology",
+ "subarea": "OEIS Conjectures",
+ "abstract": "",
+ "url": "https://oeis.org/A064313",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/64313.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-oeis-64313-01",
+   "label": "OeisA64313.conjecture",
+   "attribution": null,
+   "statement": "\"Usually (perhaps always?) $\\lfloor n^2 / (4\\pi) - \\pi / 12 \\rfloor$ for a polygon of circumference $n$.\nNote that the area of a circle with circumference $C$ is $C^2 / (4\\pi)$.\"",
+   "source_tex": "",
+   "lean": "theorem conjecture (n : ℕ) (hn : 3 ≤ n) :\n    a n = (Int.floor ((n : ℝ) ^ 2 / (4 * Real.pi) - Real.pi / 12)).toNat",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/64313.lean#L110",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

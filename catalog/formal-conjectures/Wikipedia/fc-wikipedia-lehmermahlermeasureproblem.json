@@ -1,0 +1,47 @@
+{
+ "key": "fc-wikipedia-lehmermahlermeasureproblem",
+ "source": "formal-conjectures",
+ "title": "Lehmer's Mahler measure problem",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Classic Conjectures",
+ "abstract": "",
+ "url": "https://en.wikipedia.org/wiki/Lehmer%27s_conjecture",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/LehmerMahlerMeasureProblem.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-wikipedia-lehmermahlermeasureproblem-01",
+   "label": "LehmerMahlerMeasureProblem.lehmer_mahler_measure_problem",
+   "attribution": null,
+   "statement": "Let `M(f)` denote the Mahler measure of `f`.\nThere exists a constant `μ>1` such that for any `f(x)∈ℤ[x], M(f)>1 → M(f)≥μ`.\nThat is, `lehmerConstant > 1`.",
+   "source_tex": "",
+   "lean": "theorem lehmer_mahler_measure_problem : 1 < lehmerConstant",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/LehmerMahlerMeasureProblem.lean#L58",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-wikipedia-lehmermahlermeasureproblem-02",
+   "label": "LehmerMahlerMeasureProblem.lehmer_mahler_measure_problem.variants.best",
+   "attribution": null,
+   "statement": "`μ=M(X^10 + X^9 - X^7 - X^6 - X^5 - X^4 - X^3 + X + 1)` is the best value for `lehmer_mahler_measure_problem`.",
+   "source_tex": "",
+   "lean": "theorem lehmer_mahler_measure_problem.variants.best :\n    mahlerMeasureZ lehmerPolynomial ≤ lehmerConstant",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/LehmerMahlerMeasureProblem.lean#L67",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

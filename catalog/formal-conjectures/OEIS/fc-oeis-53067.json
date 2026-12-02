@@ -1,0 +1,33 @@
+{
+ "key": "fc-oeis-53067",
+ "source": "formal-conjectures",
+ "title": "Concatenation of the next $n$ numbers",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "OEIS Conjectures",
+ "abstract": "",
+ "url": "https://oeis.org/A053067",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/53067.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-oeis-53067-01",
+   "label": "OeisA53067.conjecture",
+   "attribution": null,
+   "statement": "\"The second term is a prime. When is the next prime, if there is another?\n- _N. J. A. Sloane_, Dec 16 2016\"",
+   "source_tex": "",
+   "lean": "theorem conjecture :\n    conjecture.answer =\n      if h : ∃ n, 2 < n ∧ (a n).Prime then\n        some (sInf {n | 2 < n ∧ (a n).Prime})\n      else\n        none",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/53067.lean#L78",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "key": "fc-arxiv-1104-1579-cunninghamchain",
+ "source": "formal-conjectures",
+ "title": "Cunningham chains — Jones's conjecture",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Formalized Papers",
+ "abstract": "",
+ "url": "https://arxiv.org/abs/1104.1579",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Arxiv/1104.1579/CunninghamChain.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-arxiv-1104-1579-cunninghamchain-01",
+   "label": "CunninghamChain.infinitely_many_firstKind_chains",
+   "attribution": null,
+   "statement": "Jones's conjecture (first kind): for every positive integer $k$, there are\ninfinitely many primes $p$ that start a first-kind Cunningham chain of\nexactly length $k$.",
+   "source_tex": "",
+   "lean": "theorem infinitely_many_firstKind_chains (k : ℕ) (hk : 0 < k) :\n    Set.Infinite {p : ℕ | IsFirstKindChainOfLength p k}",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Arxiv/1104.1579/CunninghamChain.lean#L83",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-arxiv-1104-1579-cunninghamchain-02",
+   "label": "CunninghamChain.infinitely_many_secondKind_chains",
+   "attribution": null,
+   "statement": "Jones's conjecture (second kind): for every positive integer $k$, there are\ninfinitely many primes $p$ that start a second-kind Cunningham chain of\nexactly length $k$.",
+   "source_tex": "",
+   "lean": "theorem infinitely_many_secondKind_chains (k : ℕ) (hk : 0 < k) :\n    Set.Infinite {p : ℕ | IsSecondKindChainOfLength p k}",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Arxiv/1104.1579/CunninghamChain.lean#L93",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

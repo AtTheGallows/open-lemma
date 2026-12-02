@@ -1,0 +1,47 @@
+{
+ "key": "fc-erdosproblems-761",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 761",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5",
+ "area": "Combinatorics",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/761",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/761.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-761-01",
+   "label": "Erdos761.erdos_761.parts.i",
+   "attribution": null,
+   "statement": "The dichromatic number of $G$, denoted by $\\delta(G)$, is the minimum number $k$ of colours\nrequired such that, in any orientation of the edges of $G$, there is a $k$-colouring of the\nvertices of $G$ such that there are no monochromatic oriented cycles.\n\nMust a graph with large chromatic number have large dichromatic number?\n\nThis question is due to Erdős and Neumann-Lara. We read it for finite graphs: for every $k$ there\nis $m$ such that every finite graph with $\\chi(G)\\geq m$ has $\\delta(G)\\geq k$.",
+   "source_tex": "",
+   "lean": "theorem erdos_761.parts.i :\n    ∀ k : ℕ, ∃ m : ℕ, ∀ (V : Type*) [Finite V] (G : SimpleGraph V),\n      (m : ℕ∞) ≤ G.chromaticNumber → (k : ℕ∞) ≤ dichromaticNumber G",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/761.lean#L68",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-761-02",
+   "label": "Erdos761.erdos_761.parts.ii",
+   "attribution": null,
+   "statement": "The cochromatic number of $G$, denoted by $\\zeta(G)$, is the minimum number of colours needed to\ncolour the vertices of $G$ such that each colour class induces either a complete graph or empty\ngraph.\n\nMust a graph with large cochromatic number contain a graph with large dichromatic number?\n\nThis question is due to Erdős and Gimbel. We read it for finite graphs and subgraphs: for every\n$k$ there is $m$ such that every finite graph with $\\zeta(G)\\geq m$ has a subgraph $H$ with\n$\\delta(H)\\geq k$.",
+   "source_tex": "",
+   "lean": "theorem erdos_761.parts.ii :\n    ∀ k : ℕ, ∃ m : ℕ, ∀ (V : Type*) [Finite V] (G : SimpleGraph V),\n      (m : ℕ∞) ≤ G.cochromaticNumber →\n        ∃ H : G.Subgraph, (k : ℕ∞) ≤ dichromaticNumber H.coe",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/761.lean#L85",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

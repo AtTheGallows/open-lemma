@@ -1,0 +1,75 @@
+{
+ "key": "fc-oeis-34693",
+ "source": "formal-conjectures",
+ "title": "Smallest number $k$ such that $kn + 1$ is prime",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "OEIS Conjectures",
+ "abstract": "",
+ "url": "https://oeis.org/A34693",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/34693.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-oeis-34693-01",
+   "label": "OeisA34693.exists_k",
+   "attribution": null,
+   "statement": "Conjecture: for every $n > 1$ there exists a number $k < n$ such that $nk + 1$ is a prime.",
+   "source_tex": "",
+   "lean": "theorem exists_k {n : ℕ} (hn : 1 < n) : ∃ k < n, (n * k + 1).Prime",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/34693.lean#L61",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-oeis-34693-02",
+   "label": "OeisA34693.exists_k_stronger",
+   "attribution": null,
+   "statement": "A stronger conjecture: for every n there exists a number $k < 1 + n^{0.75}$ such that\n$nk + 1$ is a prime.",
+   "source_tex": "",
+   "lean": "theorem exists_k_stronger {n : ℕ} (hn : 0 < n) : ∃ k : ℕ,\n    k < 1 + (Real.nthRoot 4 n) ^ 3 ∧ (n * k + 1).Prime",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/34693.lean#L67",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-oeis-34693-03",
+   "label": "OeisA34693.a_isBigO",
+   "attribution": null,
+   "statement": "Conjecture: $a(n) = O(\\log(n)\\log(\\log(n)))$.",
+   "source_tex": "",
+   "lean": "theorem a_isBigO : (fun n ↦ (a n : ℝ)) =O[atTop] (fun n ↦ Real.log n * Real.log (Real.log n))",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/34693.lean#L96",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-oeis-34693-04",
+   "label": "OeisA34693.a_unbounded",
+   "attribution": null,
+   "statement": "Counter-conjecture to `a_isBigO`: $a(n) / (\\log n \\log \\log n)$ is unbounded.",
+   "source_tex": "",
+   "lean": "theorem a_unbounded : ¬BddAbove (Set.range fun n ↦ a n / (Real.log n * Real.log (Real.log n)))",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/34693.lean#L101",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

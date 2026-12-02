@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-344",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 344",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5 11",
+ "area": "Combinatorics",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/344",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/344.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-344-01",
+   "label": "Erdos344.erdos_344.variants.sqrt_two",
+   "attribution": null,
+   "statement": "The stronger conjecture that this is true under\n$$\\lvert A\\cap \\{1,\\ldots,N\\}\\rvert\\geq (2N)^{1/2}$$\nseems to be still open (this would be best possible as shown by [Er61b]).\n\nThe bound is required for all sufficiently large $N$: at $N=1$, it is impossible since\n$\\lvert A\\cap\\{1\\}\\rvert\\leq 1<\\sqrt{2}$.",
+   "source_tex": "",
+   "lean": "theorem erdos_344.variants.sqrt_two :\n    ∀ A : Set ℕ, (∀ᶠ N : ℕ in atTop, Real.sqrt (2 * N) ≤ A.countUpTo N) →\n      IsSubcomplete A",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/344.lean#L71",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

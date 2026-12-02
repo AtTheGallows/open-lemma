@@ -1,0 +1,33 @@
+{
+ "key": "fc-wikipedia-sumneruniversaltournamentconjecture",
+ "source": "formal-conjectures",
+ "title": "Sumner's universal tournament conjecture (1971)",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5",
+ "area": "Combinatorics",
+ "subarea": "Classic Conjectures",
+ "abstract": "",
+ "url": "https://en.wikipedia.org/wiki/Sumner%27s_conjecture",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/SumnerUniversalTournamentConjecture.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-wikipedia-sumneruniversaltournamentconjecture-01",
+   "label": "SumnerUniversalTournamentConjecture.sumner_conjecture",
+   "attribution": null,
+   "statement": "**Sumner's universal tournament conjecture (1971).**\n\nEvery tournament on $2n - 2$ vertices contains every oriented tree on $n \\ge 2$ vertices as a\nsubgraph.",
+   "source_tex": "",
+   "lean": "theorem sumner_conjecture :\n    ∀ (n : ℕ), 2 ≤ n →\n      ∀ {W : Type} [Fintype W] [DecidableEq W] (D : Digraph W) [DecidableRel D.Adj],\n        Fintype.card W = n → IsOrientedTree D →\n        ∀ {V : Type} [Fintype V] [DecidableEq V] (G : Digraph V) [DecidableRel G.Adj],\n          Fintype.card V = 2 * n - 2 → G.IsTournament → Embeds D G",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/SumnerUniversalTournamentConjecture.lean#L57",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

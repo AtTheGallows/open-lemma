@@ -1,0 +1,47 @@
+{
+ "key": "fc-oeis-182510",
+ "source": "formal-conjectures",
+ "title": "Recurrence with bitwise XOR",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "OEIS Conjectures",
+ "abstract": "",
+ "url": "https://oeis.org/A182510",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/182510.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-oeis-182510-01",
+   "label": "OeisA182510.conjecture1",
+   "attribution": null,
+   "statement": "Conjecture: the sequence contains 8 zeros.",
+   "source_tex": "",
+   "lean": "theorem conjecture1 : Set.ncard {n : ℕ | a n = 0} = 8",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/182510.lean#L64",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-oeis-182510-02",
+   "label": "OeisA182510.conjecture2",
+   "attribution": null,
+   "statement": "Conjecture: more positive terms than negative.\n\nAs $n \\to \\infty$, the count of positive terms is greater than the count of negative terms.\n\nThe requirement that $n$ is large enough is needed, since the claim fails for $n = 100$.",
+   "source_tex": "",
+   "lean": "theorem conjecture2 :\n    ∀ᶠ n in Filter.atTop,\n      ((Finset.range n).filter (fun k => a k < 0)).card <\n        ((Finset.range n).filter (fun k => 0 < a k)).card",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/182510.lean#L75",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "key": "fc-oeis-238902",
+ "source": "formal-conjectures",
+ "title": "Number of integers $0 < k \\le n$ such that $\\pi(\\pi(k n))$ is a square",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "OEIS Conjectures",
+ "abstract": "",
+ "url": "https://oeis.org/A238902",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/238902.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-oeis-238902-01",
+   "label": "OeisA238902.conjecture_1",
+   "attribution": null,
+   "statement": "Conjecture (i): $a(n) > 0$ for all $n > 0$.",
+   "source_tex": "",
+   "lean": "theorem conjecture_1 (n : ℕ) (hn : 0 < n) : 0 < a n",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/238902.lean#L69",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-oeis-238902-02",
+   "label": "OeisA238902.conjecture_2",
+   "attribution": null,
+   "statement": "Conjecture (ii): For every $n = 1, 2, 3, \\dots$, there exists a positive integer\n$k \\le (n + 1) / 2$ such that $\\pi(\\pi(k n))$ is a triangular number.",
+   "source_tex": "",
+   "lean": "theorem conjecture_2 (n : ℕ) (hn : 0 < n) :\n    ∃ k : ℕ, 0 < k ∧ k ≤ (n + 1) / 2 ∧\n      (Nat.primeCounting (Nat.primeCounting (k * n))).IsTriangular",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/238902.lean#L77",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

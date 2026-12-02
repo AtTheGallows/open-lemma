@@ -1,0 +1,103 @@
+{
+ "key": "fc-wikipedia-mandelbrot",
+ "source": "formal-conjectures",
+ "title": "Conjectures about the Mandelbrot and Multibrot sets",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 37",
+ "area": "Analysis & Dynamics",
+ "subarea": "Classic Conjectures",
+ "abstract": "",
+ "url": "https://en.wikipedia.org/wiki/Mandelbrot_set#Local_connectivity",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/Mandelbrot.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-wikipedia-mandelbrot-01",
+   "label": "Mandelbrot.MLC",
+   "attribution": null,
+   "statement": "The MLC conjecture, stating that the mandelbrot set is locally connected.",
+   "source_tex": "",
+   "lean": "theorem MLC : LocallyConnectedSpace mandelbrotSet",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/Mandelbrot.lean#L111",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-wikipedia-mandelbrot-02",
+   "label": "Mandelbrot.MLC_general_exponent",
+   "attribution": null,
+   "statement": "A stronger version of the MLC conjecture, stating that all multibrots are locally connected.\nNote that we don't need to require `2 ≤ n` because the conjecture holds in the trivial cases `n = 0`\nand `n = 1` too.",
+   "source_tex": "",
+   "lean": "theorem MLC_general_exponent (n : ℕ) : LocallyConnectedSpace (multibrotSet n)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/Mandelbrot.lean#L118",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-wikipedia-mandelbrot-03",
+   "label": "Mandelbrot.density_of_hyperbolicity",
+   "attribution": null,
+   "statement": "The density of hyperbolicity conjecture, stating that the set of all parameters `c` for which\n`fun z ↦ z ^ 2 + c` has an attracting cycle is dense in the Mandelbrot set.",
+   "source_tex": "",
+   "lean": "theorem density_of_hyperbolicity :\n    mandelbrotSet ⊆ closure {c | ∃ m z, IsAttractingCycle (fun z ↦ z ^ 2 + c) m z}",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/Mandelbrot.lean#L147",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-wikipedia-mandelbrot-04",
+   "label": "Mandelbrot.density_of_hyperbolicity_general_exponent",
+   "attribution": null,
+   "statement": "The density of hyperbolicity conjecture for Multibrot sets, stating that the set of all\nparameters `c` for which `fun z ↦ z ^ n + c` has an attracting cycle is dense in `multibrotSet n`.\nNote that we need to require `2 ≤ n` because the conjecture is trivially false for `n = 1`.",
+   "source_tex": "",
+   "lean": "theorem density_of_hyperbolicity_general_exponent {n : ℕ} (hn : 2 ≤ n) :\n    multibrotSet n ⊆ closure {c | ∃ m z, IsAttractingCycle (fun z ↦ z ^ n + c) m z}",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/Mandelbrot.lean#L155",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-wikipedia-mandelbrot-05",
+   "label": "Mandelbrot.volume_frontier_mandelbrotSet_eq_zero",
+   "attribution": null,
+   "statement": "The boundary of the Mandelbrot set is conjectured to have zero area.",
+   "source_tex": "",
+   "lean": "theorem volume_frontier_mandelbrotSet_eq_zero : volume (frontier mandelbrotSet) = 0",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/Mandelbrot.lean#L166",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-wikipedia-mandelbrot-06",
+   "label": "Mandelbrot.volume_frontier_multibrotSet_eq_zero",
+   "attribution": null,
+   "statement": "The boundary of any Multibrot set is conjectured to have zero area.\nNote that we don't need to exclude the trivial cases `n = 0` and `n = 1` because the conjecture\nholds for them.",
+   "source_tex": "",
+   "lean": "theorem volume_frontier_multibrotSet_eq_zero {n : ℕ} : volume (frontier (multibrotSet n)) = 0",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/Mandelbrot.lean#L173",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-949",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 949",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5",
+ "area": "Combinatorics",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/949",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/949.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-949-01",
+   "label": "Erdos949.erdos_949",
+   "attribution": null,
+   "statement": "Let $S \\subseteq \\mathbb{R}$ be a set containing no solutions to $a + b = c$.\nMust there be a set $A \\subseteq \\mathbb{R} \\setminus S$ of cardinality continuum such that\n$A + A \\subseteq \\mathbb{R}\\setminus S$?",
+   "source_tex": "",
+   "lean": "theorem erdos_949 :\n    ∀ S : Set ℝ, (∀ a ∈ S, ∀ b ∈ S, a + b ∉ S) → ∃ A ⊆ Sᶜ, #A = 𝔠 ∧ A + A ⊆ Sᶜ",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/949.lean#L40",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

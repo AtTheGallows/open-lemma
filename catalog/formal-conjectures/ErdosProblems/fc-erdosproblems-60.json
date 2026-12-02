@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-60",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 60",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5",
+ "area": "Combinatorics",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/60",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/60.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-60-01",
+   "label": "Erdos60.erdos_60",
+   "attribution": null,
+   "statement": "Does every graph on $n$ vertices with $>\\mathrm{ex}(n;C_4)$ edges contain $\\gg n^{1/2}$ many\ncopies of $C_4$?",
+   "source_tex": "",
+   "lean": "theorem erdos_60 :\n    ∃ c : ℝ, c > 0 ∧\n      ∀ᶠ n : ℕ in atTop,\n        ∀ (G : SimpleGraph (Fin n)) [DecidableRel G.Adj],\n          (extremalNumber n (cycleGraph 4) < G.edgeFinset.card) →\n          (c * Real.sqrt (n : ℝ) ≤ ({ H' : G.Subgraph | Nonempty (H'.coe ≃g cycleGraph 4) }.ncard : ℝ))",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/60.lean#L41",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

@@ -1,0 +1,75 @@
+{
+ "key": "fc-greensopenproblems-40",
+ "source": "formal-conjectures",
+ "title": "Ben Green's Open Problem 40",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5 94",
+ "area": "Combinatorics",
+ "subarea": "Green's Open Problems",
+ "abstract": "",
+ "url": "https://people.maths.ox.ac.uk/greenbj/papers/open-problems.pdf#problem.40",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/GreensOpenProblems/40.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-greensopenproblems-40-01",
+   "label": "Green40.green_40",
+   "attribution": null,
+   "statement": "Does $f(r) \\to \\infty$? [Gr24]",
+   "source_tex": "",
+   "lean": "theorem green_40 : Tendsto f atTop (𝓝 ⊤)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/GreensOpenProblems/40.lean#L67",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-greensopenproblems-40-02",
+   "label": "Green40.green_40.f_eq_one_for_all",
+   "attribution": null,
+   "statement": "The possibility that f(r) = 1 for all r has not been ruled out [Gr24]",
+   "source_tex": "",
+   "lean": "theorem green_40.f_eq_one_for_all : ∀ r, f r = 1",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/GreensOpenProblems/40.lean#L84",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-greensopenproblems-40-03",
+   "label": "Green40.green_40.variants.arbitrary_subsets",
+   "attribution": null,
+   "statement": "Does $\\tilde{f}(r) \\to \\infty$? [Gr24]",
+   "source_tex": "",
+   "lean": "theorem green_40.variants.arbitrary_subsets : Tendsto f_tilde atTop (𝓝 ⊤)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/GreensOpenProblems/40.lean#L120",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-greensopenproblems-40-04",
+   "label": "Green40.green_40.variants.all_n",
+   "attribution": null,
+   "statement": "Does $f_{\\text{all}}(r) \\to \\infty$? [Gr24]\n\nThe target filter is `𝓝 ⊤`, as in `green_40` and `green_40.variants.arbitrary_subsets`. On\n`ℝ≥0∞`, `atTop` is the principal ultrafilter at `⊤`, so `Tendsto f_all atTop atTop` would say\nthat `f_all r = ⊤` for all large `r` rather than that `f_all r → ∞`.",
+   "source_tex": "",
+   "lean": "theorem green_40.variants.all_n : Tendsto f_all atTop (𝓝 ⊤)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/GreensOpenProblems/40.lean#L168",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

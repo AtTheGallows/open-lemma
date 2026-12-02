@@ -1,0 +1,61 @@
+{
+ "key": "fc-paper-reedomegadeltachi",
+ "source": "formal-conjectures",
+ "title": "Reed's omega, delta, and chi conjecture",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5",
+ "area": "Combinatorics",
+ "subarea": "Formalized Papers",
+ "abstract": "",
+ "url": "https://onlinelibrary.wiley.com/doi/10.1002/(SICI",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Paper/ReedOmegaDeltaChi.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-paper-reedomegadeltachi-01",
+   "label": "ReedOmegaDeltaChi.reed_omega_delta_chi_conjecture",
+   "attribution": null,
+   "statement": "For a graph $G$, we define $\\Delta(G)$ to be the maximum degree, $\\omega(G)$ to be the size of the\nlargest clique subgraph, and $\\chi(G)$ to be the chromatic number. Reed's omega, delta, and chi\nconjecture states that $$\\chi(G) \\leq \\lceil \\frac{1}{2}(\\omega(G) + \\Delta(G) + 1) \\rceil.$$",
+   "source_tex": "",
+   "lean": "theorem reed_omega_delta_chi_conjecture :\n  ∀ {V : Type} (G : SimpleGraph V),\n    let χ := G.chromaticNumber\n    let ω := G.ecliqueNum\n    let Δ := G.emaxDegree\n    2 * χ ≤ ω + Δ + 2",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Paper/ReedOmegaDeltaChi.lean#L41",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-paper-reedomegadeltachi-02",
+   "label": "ReedOmegaDeltaChi.reed_omega_delta_chi_conjecture_for_finite_graphs",
+   "attribution": null,
+   "statement": "For a finite graph $G$, we define $\\Delta(G)$ to be the maximum degree, $\\omega(G)$ to be the\nsize of the largest clique subgraph, and $\\chi(G)$ to be the chromatic number. Reed's omega,\ndelta, and chi conjecture states that $$\\chi(G) \\leq \\lceil \\frac{1}{2}(\\omega(G) + \\Delta(G) + 1) \\rceil.$$",
+   "source_tex": "",
+   "lean": "theorem reed_omega_delta_chi_conjecture_for_finite_graphs :\n  ∀ {V : Type} [Fintype V] [DecidableEq V] (G : SimpleGraph V) [DecidableRel G.Adj],\n    let χ := G.chromaticNumber\n    let ω := G.cliqueNum\n    let Δ := G.maxDegree\n    2 * χ ≤ ω + Δ + 2",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Paper/ReedOmegaDeltaChi.lean#L55",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-paper-reedomegadeltachi-03",
+   "label": "ReedOmegaDeltaChi.reed_conjecture_Δ_6_ω_2",
+   "attribution": null,
+   "statement": "The simplest open case is when $\\Delta(G) = 6$ and $\\omega(G) = 2$.",
+   "source_tex": "",
+   "lean": "theorem reed_conjecture_Δ_6_ω_2 :\n  ∀ {V : Type} (G : SimpleGraph V), G.emaxDegree = 6 ∧ G.cliqueNum = 2 → G.chromaticNumber ≤ 5",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Paper/ReedOmegaDeltaChi.lean#L67",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

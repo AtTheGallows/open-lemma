@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-461",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 461",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/461",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/461.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-461-01",
+   "label": "Erdos461.erdos_461",
+   "attribution": null,
+   "statement": "Let $s_t(n)$ be the $t$-smooth component of $n$ - that is, the product of all primes $p$ (with\nmultiplicity) dividing $n$ such that $p<t$. Let $f(n,t)$ count the number of distinct possible\nvalues for $s_t(m)$ for $m\\in [n+1,n+t]$. Is it true that\n$$f(n,t)\\gg t$$\n(uniformly, for all $t$ and $n$)?\n\nErdős and Graham report they can show\n$$f(n,t) \\gg \\frac{t}{\\log t}.$$",
+   "source_tex": "",
+   "lean": "theorem erdos_461 :\n    ∃ c : ℝ, 0 < c ∧ ∀ n t : ℕ, c * (t : ℝ) ≤ (f n t : ℝ)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/461.lean#L53",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

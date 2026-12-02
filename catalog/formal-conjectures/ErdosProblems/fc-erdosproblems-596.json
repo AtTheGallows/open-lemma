@@ -1,0 +1,47 @@
+{
+ "key": "fc-erdosproblems-596",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 596",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5",
+ "area": "Combinatorics",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/596",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/596.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-596-01",
+   "label": "Erdos596.erdos_596",
+   "attribution": null,
+   "statement": "**Erdős Problem 596** (Erdős–Hajnal, [Er87]). For which finite graph pairs $(G_1, G_2)$ is it\ntrue that\n\n  (1) for every $n \\geq 1$ there is a graph $H$ without a $G_1$ such that any\n      $n$-colouring of $H$'s edges contains a monochromatic $G_2$, and yet\n  (2) for every graph $H$ without a $G_1$ there is an $\\aleph_0$-colouring of $H$'s edges\n      with no monochromatic $G_2$?\n\nErdős and Hajnal originally conjectured that no such pair exists; but $(C_4, C_6)$\nwitnesses it (Nešetřil–Rödl + Erdős–Hajnal). The full question is to characterise the\nclass of all such pairs, recorded here as the unknown `erdos_596.answer`.\n\nSee Problem 595 for the specific case $(G_1, G_2) = (K_4, K_3)$.",
+   "source_tex": "",
+   "lean": "theorem erdos_596 :\n    ∀ {U₁ U₂ : Type} [Finite U₁] [Finite U₂] (G₁ : SimpleGraph U₁) (G₂ : SimpleGraph U₂),\n      IsErdosHajnalExceptional G₁ G₂ ↔ erdos_596.answer G₁ G₂",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/596.lean#L58",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-596-02",
+   "label": "Erdos596.erdos_596.variants.K4_K3_exceptional_iff",
+   "attribution": null,
+   "statement": "Whether $(K_4, K_3)$ is Erdős–Hajnal exceptional is precisely the content of\nErdős Problem 595. The finite Ramsey property holds (Folkman 1970, Nešetřil–Rödl\n[NeRo75]); the open part is whether every $K_4$-free graph is a countable union of\ntriangle-free graphs.",
+   "source_tex": "",
+   "lean": "theorem erdos_596.variants.K4_K3_exceptional_iff :\n    IsErdosHajnalExceptional (completeGraph (Fin 4)) (completeGraph (Fin 3))",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/596.lean#L105",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

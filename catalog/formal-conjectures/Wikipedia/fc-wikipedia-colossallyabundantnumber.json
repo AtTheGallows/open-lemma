@@ -1,0 +1,47 @@
+{
+ "key": "fc-wikipedia-colossallyabundantnumber",
+ "source": "formal-conjectures",
+ "title": "Alaoglu–Erdős Conjectures on Colossally Abundant Numbers",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Classic Conjectures",
+ "abstract": "",
+ "url": "https://oeis.org/A004490",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/ColossallyAbundantNumber.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-wikipedia-colossallyabundantnumber-01",
+   "label": "ColossallyAbundantNumber.alaoglu_erdos_colossally_abundant_prime_ratio_conjecture",
+   "attribution": null,
+   "statement": "**Alaoglu–Erdős Prime-Ratio Conjecture** [AE44]: whenever $m < n$ satisfy\n`AreConsecutiveColossallyAbundant m n`, $n = p m$ for some prime $p$.",
+   "source_tex": "",
+   "lean": "theorem alaoglu_erdos_colossally_abundant_prime_ratio_conjecture (m n : ℕ)\n    (h : AreConsecutiveColossallyAbundant m n) :\n    ∃ p : ℕ, p.Prime ∧ n = p * m",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/ColossallyAbundantNumber.lean#L172",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-wikipedia-colossallyabundantnumber-02",
+   "label": "ColossallyAbundantNumber.alaoglu_erdos_prime_powers_rational_conjecture",
+   "attribution": null,
+   "statement": "**Alaoglu–Erdős Rational Prime-Powers Conjecture** [AE44]: if $p \\ne q$ are primes and\n$x \\in \\mathbb{R}$ satisfies $p^x \\in \\mathbb{Q}$ and $q^x \\in \\mathbb{Q}$, then\n$x \\in \\mathbb{Z}$.",
+   "source_tex": "",
+   "lean": "theorem alaoglu_erdos_prime_powers_rational_conjecture (p q : ℕ) (x : ℝ)\n    (hp : p.Prime) (hq : q.Prime) (hpq : p ≠ q)\n    (hr₁ : ∃ r₁ : ℚ, (p : ℝ) ^ x = r₁) (hr₂ : ∃ r₂ : ℚ, (q : ℝ) ^ x = r₂) :\n    ∃ k : ℤ, x = k",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/ColossallyAbundantNumber.lean#L181",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

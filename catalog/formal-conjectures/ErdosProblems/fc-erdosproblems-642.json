@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-642",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 642",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5",
+ "area": "Combinatorics",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/642",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/642.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-642-01",
+   "label": "Erdos642.erdos_642",
+   "attribution": null,
+   "statement": "Let $f(n)$ be the maximal number of edges in a graph on $n$ vertices such that all cycles have more\nvertices than chords. Is it true that $f(n)\\ll n$?\n\nA problem of Hamburger and Szegedy. A chord is an edge between two vertices of the cycle which are\nnot consecutive in the cycle.",
+   "source_tex": "",
+   "lean": "theorem erdos_642 :\n    (fun n : ℕ => (maxEdges n : ℝ)) =O[atTop] (fun n : ℕ => (n : ℝ))",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/642.lean#L62",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

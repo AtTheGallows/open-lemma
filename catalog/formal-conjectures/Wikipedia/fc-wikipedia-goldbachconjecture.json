@@ -1,0 +1,33 @@
+{
+ "key": "fc-wikipedia-goldbachconjecture",
+ "source": "formal-conjectures",
+ "title": "Goldbach's conjecture",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Classic Conjectures",
+ "abstract": "",
+ "url": "https://en.wikipedia.org/wiki/Landau%27s_problems#Twin_prime_conjecture",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/GoldbachConjecture.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-wikipedia-goldbachconjecture-01",
+   "label": "GoldbachConjecture.goldbach",
+   "attribution": null,
+   "statement": "Can every even integer greater than 2 be written as the sum of two primes?",
+   "source_tex": "",
+   "lean": "theorem goldbach :\n    ∀ n : ℕ, 2 < n → Even n → ∃ p q, Prime p ∧ Prime q ∧ n = p + q",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/GoldbachConjecture.lean#L36",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

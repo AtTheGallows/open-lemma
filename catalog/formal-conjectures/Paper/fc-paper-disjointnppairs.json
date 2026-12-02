@@ -1,0 +1,47 @@
+{
+ "key": "fc-paper-disjointnppairs",
+ "source": "formal-conjectures",
+ "title": "Complete disjoint NP pairs",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 3 68",
+ "area": "Logic",
+ "subarea": "Formalized Papers",
+ "abstract": "",
+ "url": "https://arxiv.org/abs/1601.01487",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Paper/DisjointNPPairs.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-paper-disjointnppairs-01",
+   "label": "DisjointNPPairs.no_complete_disjoint_NP_pair",
+   "attribution": null,
+   "statement": "**There is no complete disjoint NP pair** (Razborov [Ra94]; Pudlák's conjecture `DisjNP` [Pu17]).\n\nNo disjoint NP pair is complete under polynomial-time many-one reductions of pairs. This is the\nstrongest of the \"incompleteness in the finite domain\" conjectures: it implies that no\nlength-optimal propositional proof system exists [Ra94, KMT03], hence `NP ≠ coNP` and `P ≠ NP`.\nEquivalently [Pu17], for every consistent polynomial-time axiomatized theory `T ⊇ S¹₂` some\ndisjoint NP pair is not provably disjoint in `T`.",
+   "source_tex": "",
+   "lean": "theorem no_complete_disjoint_NP_pair : ¬∃ A B : DecisionProblem, IsCompleteNPPair A B",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Paper/DisjointNPPairs.lean#L113",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-paper-disjointnppairs-02",
+   "label": "DisjointNPPairs.no_complete_disjoint_coNP_pair",
+   "attribution": null,
+   "statement": "**There is no complete disjoint coNP pair** (Pudlák's conjecture `DisjCoNP` [Pu17]).\n\nNo disjoint coNP pair is complete under polynomial-time many-one reductions of pairs. This\nimplies that `TFNP` has no complete problem and that `SAT` has no p-optimal proof system\n[Pu17, Kh22].",
+   "source_tex": "",
+   "lean": "theorem no_complete_disjoint_coNP_pair : ¬∃ A B : DecisionProblem, IsCompleteCoNPPair A B",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Paper/DisjointNPPairs.lean#L124",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

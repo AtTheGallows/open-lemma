@@ -1,0 +1,47 @@
+{
+ "key": "fc-wikipedia-maximalprimegap",
+ "source": "formal-conjectures",
+ "title": "Shanks's asymptotic conjecture for maximal prime gaps",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Classic Conjectures",
+ "abstract": "",
+ "url": "https://en.wikipedia.org/wiki/Cram%C3%A9r%27s_conjecture#Shanks_conjecture",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/MaximalPrimeGap.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-wikipedia-maximalprimegap-01",
+   "label": "MaximalPrimeGap.shanks_maximal_prime_gap_conjecture",
+   "attribution": null,
+   "statement": "Shanks's maximal prime gap conjecture (1964): the maximal prime gap $G(x)$ starting below $x$\nsatisfies $G(x) \\sim (\\log x)^2$ as $x \\to \\infty$ (contradicted by Granville's refinement\npredicting $\\limsup_{n \\to \\infty} g_n / (\\log p_n)^2 \\ge 2e^{-\\gamma}$).",
+   "source_tex": "",
+   "lean": "theorem shanks_maximal_prime_gap_conjecture :\n    (fun x : ℝ => (sup_primeGap x : ℝ)) ~[Filter.atTop]\n      (fun x : ℝ => (Real.log x) ^ 2)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/MaximalPrimeGap.lean#L94",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-wikipedia-maximalprimegap-02",
+   "label": "MaximalPrimeGap.shanks_maximal_prime_gap_conjecture.variants.record_indices",
+   "attribution": null,
+   "statement": "Record-index consequence of Shanks's conjecture (derived as a corollary of\n`shanks_maximal_prime_gap_conjecture` rather than stated directly on Wikipedia): as $n$ runs\nthrough indices with `IsMaximalPrimeGapIndex n`, the ratio $g_n / (\\log p_n)^2$ converges to\n$1$.",
+   "source_tex": "",
+   "lean": "theorem shanks_maximal_prime_gap_conjecture.variants.record_indices :\n    Filter.Tendsto\n      (fun k : {n : ℕ // IsMaximalPrimeGapIndex n} =>\n        (primeGap k.1 : ℝ) / (Real.log (Nat.nth Nat.Prime k.1 : ℝ)) ^ 2)\n      Filter.atTop (nhds 1)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/MaximalPrimeGap.lean#L104",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

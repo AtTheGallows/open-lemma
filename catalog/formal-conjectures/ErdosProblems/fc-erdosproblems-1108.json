@@ -1,0 +1,47 @@
+{
+ "key": "fc-erdosproblems-1108",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 1108",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/1108",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/1108.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-1108-01",
+   "label": "Erdos1108.erdos_1108.parts.i",
+   "attribution": null,
+   "statement": "For each $k \\geq 2$, does the set $A = \\left\\{ \\sum_{n\\in S}n! : S\\subset \\mathbb{N}_{\\geq 1}\\text{ finite}\\right\\}$ of all finite sums of distinct factorials contain only finitely many $k$-th powers?",
+   "source_tex": "",
+   "lean": "theorem erdos_1108.parts.i : ∀ k ≥ 2,\n    Set.Finite { a | a ∈ FactorialSums ∧ ∃ m : ℕ, m ^ k = a }",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/1108.lean#L44",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-1108-02",
+   "label": "Erdos1108.erdos_1108.parts.ii",
+   "attribution": null,
+   "statement": "Does the set $A = \\left\\{ \\sum_{n\\in S}n! : S\\subset \\mathbb{N}_{\\geq 1}\\text{ finite}\\right\\}$ of all finite sums of distinct factorials contain only finitely many powerful numbers\n(`Nat.Powerful`)?",
+   "source_tex": "",
+   "lean": "theorem erdos_1108.parts.ii :\n     {a ∈ FactorialSums | a.Powerful}.Finite",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/1108.lean#L53",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

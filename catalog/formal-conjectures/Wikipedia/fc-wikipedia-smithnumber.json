@@ -1,0 +1,33 @@
+{
+ "key": "fc-wikipedia-smithnumber",
+ "source": "formal-conjectures",
+ "title": "McDaniel's Theorem on Smith Numbers and the Smith Brothers Problem",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Classic Conjectures",
+ "abstract": "",
+ "url": "https://en.wikipedia.org/wiki/Smith_number",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/SmithNumber.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-wikipedia-smithnumber-01",
+   "label": "SmithNumber.infinite_smith_brothers",
+   "attribution": null,
+   "statement": "Do infinitely many consecutive base-$10$ Smith-number pairs $(n, n + 1)$ (Smith brothers) exist?",
+   "source_tex": "",
+   "lean": "theorem infinite_smith_brothers :\n    {n : ℕ | IsSmithNumber 10 n ∧ IsSmithNumber 10 (n + 1)}.Infinite",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/SmithNumber.lean#L108",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

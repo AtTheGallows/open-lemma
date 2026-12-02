@@ -1,0 +1,75 @@
+{
+ "key": "fc-paper-kaplanskyuinvariant",
+ "source": "formal-conjectures",
+ "title": "Kaplansky's problem on the values of the $u$-invariant",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11 12",
+ "area": "Number Theory",
+ "subarea": "Formalized Papers",
+ "abstract": "",
+ "url": "https://doi.org/10.2969/jmsj/00520200",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Paper/KaplanskyUInvariant.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-paper-kaplanskyuinvariant-01",
+   "label": "KaplanskyUInvariant.u_invariant_values",
+   "attribution": null,
+   "statement": "**The values of the $u$-invariant**, stated as in [MerkurjevParimala2025, §5.1]: which integers\nare $u$-invariants of fields (of characteristic not $2$)? The question goes back to\n[Kaplansky1953], who conjectured that only powers of $2$ occur\n(`u_invariant_values.variants.kaplansky_conjecture`). Every positive even integer is a\n$u$-invariant (`u_invariant_values.variants.even`), $3$, $5$ and $7$ are not\n(`u_invariant_values.variants.not_three`, `u_invariant_values.variants.not_five`,\n`u_invariant_values.variants.not_seven`), and it is expected that every odd integer $\\ge 9$ is\n(`u_invariant_values.variants.odd`). Granting the preprint [Karpenko2026]\n(`u_invariant_values.variants.karpenko`), the answer is known for every $n$ except $n = 2^r - 1$\nand $n = 2^r - 3$ with $r \\ge 4$.",
+   "source_tex": "",
+   "lean": "theorem u_invariant_values :\n    ∀ n, n ∈ u_invariant_values.answer ↔ IsUInvariant n",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Paper/KaplanskyUInvariant.lean#L136",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-paper-kaplanskyuinvariant-02",
+   "label": "KaplanskyUInvariant.u_invariant_values.variants.odd",
+   "attribution": null,
+   "statement": "The expectation recorded in [MerkurjevParimala2025, §5.1]: every odd integer $\\ge 9$ is a\n$u$-invariant. By `u_invariant_values.variants.karpenko` this is open exactly for the integers\n$2^r - 1$ and $2^r - 3$ with $r \\ge 4$.",
+   "source_tex": "",
+   "lean": "theorem u_invariant_values.variants.odd :\n    ∀ n, Odd n → 9 ≤ n → IsUInvariant n",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Paper/KaplanskyUInvariant.lean#L230",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-paper-kaplanskyuinvariant-03",
+   "label": "KaplanskyUInvariant.u_invariant_values.variants.thirteen",
+   "attribution": null,
+   "statement": "The smallest open case of the form $2^r - 3$: is there a field of $u$-invariant $13$?",
+   "source_tex": "",
+   "lean": "theorem u_invariant_values.variants.thirteen : IsUInvariant 13",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Paper/KaplanskyUInvariant.lean#L236",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-paper-kaplanskyuinvariant-04",
+   "label": "KaplanskyUInvariant.u_invariant_values.variants.fifteen",
+   "attribution": null,
+   "statement": "The smallest open case of the form $2^r - 1$: is there a field of $u$-invariant $15$?",
+   "source_tex": "",
+   "lean": "theorem u_invariant_values.variants.fifteen : IsUInvariant 15",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Paper/KaplanskyUInvariant.lean#L241",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

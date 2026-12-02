@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-428",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 428",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/428",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/428.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-428-01",
+   "label": "Erdos428.erdos_428",
+   "attribution": null,
+   "statement": "Is there a set $A\\subseteq \\mathbb{N}$ such that, for infinitely many $n$, all of $n-a$\nare prime for all $a\\in A$ with $0 < a < n$ and $$\\liminf\\frac{\\lvert A\\cap [1,x]\\rvert}{\\pi(x)}>0?$$",
+   "source_tex": "",
+   "lean": "theorem erdos_428 :\n    ∃ A : Set ℕ,\n      (∃ᶠ n in atTop, ∀ a ∈ A, 0 < a → a < n → (n - a).Prime) ∧\n      liminf (fun n ↦ primeDensityRatio A n) atTop > 0",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/428.lean#L43",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

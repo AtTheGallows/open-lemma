@@ -1,0 +1,47 @@
+{
+ "key": "fc-wikipedia-lychrelnumbers",
+ "source": "formal-conjectures",
+ "title": "Lychrel numbers in base 10",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Classic Conjectures",
+ "abstract": "",
+ "url": "https://en.wikipedia.org/wiki/Lychrel_number",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/LychrelNumbers.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-wikipedia-lychrelnumbers-01",
+   "label": "LychrelNumbers.no_lychrel_numbers_base10",
+   "attribution": null,
+   "statement": "**Lychrel conjecture (base 10):** conjecturally, there are no Lychrel numbers in base 10.\n\nEquivalently, every positive integer eventually becomes a palindrome under the Lychrel iteration.",
+   "source_tex": "",
+   "lean": "theorem no_lychrel_numbers_base10 :\n    ∀ n : ℕ, 0 < n → ¬ IsLychrel10 n",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/LychrelNumbers.lean#L74",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-wikipedia-lychrelnumbers-02",
+   "label": "LychrelNumbers.isLychrel10_196",
+   "attribution": null,
+   "statement": "The first widely studied open case: whether `196` is a base-10 Lychrel number.",
+   "source_tex": "",
+   "lean": "theorem isLychrel10_196 : IsLychrel10 196",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/LychrelNumbers.lean#L82",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

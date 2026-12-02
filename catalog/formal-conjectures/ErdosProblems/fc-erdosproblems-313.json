@@ -1,0 +1,47 @@
+{
+ "key": "fc-erdosproblems-313",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 313",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/313",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/313.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-313-01",
+   "label": "Erdos313.erdos_313",
+   "attribution": null,
+   "statement": "Are there infinitely many pairs `(m, P)` where `m ≥ 2` is an integer\nand `P` is a set of distinct primes such that the following equation holds:\n$\\sum_{p \\in P} \\frac{1}{p} = 1 - \\frac{1}{m}$?",
+   "source_tex": "",
+   "lean": "theorem erdos_313 : erdos313Solutions.Infinite",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/313.lean#L46",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-313-02",
+   "label": "Erdos313.erdos_313.variants.primary_pseudoperfect_are_infinite",
+   "attribution": null,
+   "statement": "It is conjectured that the set of primary pseudoperfect numbers is infinite.",
+   "source_tex": "",
+   "lean": "theorem erdos_313.variants.primary_pseudoperfect_are_infinite :\n    Set.Infinite {n | IsPrimaryPseudoperfect n}",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/313.lean#L67",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

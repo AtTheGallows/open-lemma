@@ -1,0 +1,47 @@
+{
+ "key": "fc-wikipedia-wieferichmirimanoffprime",
+ "source": "formal-conjectures",
+ "title": "Can a prime $p$ satisfy $2^{p-1} \\equiv 1 \\pmod{p^2}$ and $3^{p-1} \\equiv 1 \\pmod{p^2}$?",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Classic Conjectures",
+ "abstract": "",
+ "url": "https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_mathematics",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/WieferichMirimanoffPrime.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-wikipedia-wieferichmirimanoffprime-01",
+   "label": "WieferichMirimanoffPrime.exists_isWieferichPrime_and_isMirimanoffPrime",
+   "attribution": null,
+   "statement": "Can a prime $p$ satisfy $2^{p-1} \\equiv 1 \\pmod{p^2}$ and $3^{p-1} \\equiv 1 \\pmod{p^2}$\nsimultaneously? That is, does there exist a prime $p$ that is both a Wieferich prime and a\nMirimanoff prime? Wikipedia's list of unsolved problems poses this question, citing\nJ. B. Dobson, On Lerch's formula for the Fermat quotient.\nLenstra gave a heuristic argument against the existence of such a prime (see Dobson, Section 9).",
+   "source_tex": "",
+   "lean": "theorem exists_isWieferichPrime_and_isMirimanoffPrime :\n    ∃ p : ℕ, IsWieferichPrime p ∧ IsMirimanoffPrime p",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/WieferichMirimanoffPrime.lean#L50",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-wikipedia-wieferichmirimanoffprime-02",
+   "label": "WieferichMirimanoffPrime.isMirimanoffPrime_iff",
+   "attribution": null,
+   "statement": "Are $11$ and $1006003$ the only Mirimanoff primes? They are the only known ones: Dorais and Klyve\nfound no other below $9.7 \\times 10^{14}$.",
+   "source_tex": "",
+   "lean": "theorem isMirimanoffPrime_iff :\n    ∀ p, IsMirimanoffPrime p ↔ p = 11 ∨ p = 1006003",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/WieferichMirimanoffPrime.lean#L59",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

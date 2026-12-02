@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-572",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 572",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5",
+ "area": "Combinatorics",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/572",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/572.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-572-01",
+   "label": "Erdos572.erdos_572",
+   "attribution": null,
+   "statement": "Show that for $k\\geq 3$\n$$\\mathrm{ex}(n;C_{2k})\\gg n^{1+\\frac{1}{k}}.$$\n\nThis problem is #46 in Extremal Graph Theory in the graphs problem collection.",
+   "source_tex": "",
+   "lean": "theorem erdos_572 (k : ℕ) (hk : 3 ≤ k) :\n    ∃ c > (0 : ℝ), ∀ᶠ (n : ℕ) in atTop,\n      c * (n : ℝ) ^ (1 + 1 / (k : ℝ)) ≤\n        (SimpleGraph.extremalNumber n (SimpleGraph.cycleGraph (2 * k)) : ℝ)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/572.lean#L46",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

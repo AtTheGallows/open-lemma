@@ -1,0 +1,47 @@
+{
+ "key": "fc-arxiv-0805-3777-tensorrank",
+ "source": "formal-conjectures",
+ "title": "Generic and maximal rank of 3-tensors",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 14 15",
+ "area": "Algebraic Geometry",
+ "subarea": "Formalized Papers",
+ "abstract": "",
+ "url": "https://arxiv.org/abs/0805.3777",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Arxiv/0805.3777/TensorRank.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-arxiv-0805-3777-tensorrank-01",
+   "label": "Arxiv.«0805.3777».isGenericRank_of_le_critical",
+   "attribution": null,
+   "statement": "**Friedland's conjecture.** In the critical range $m_3 \\leq (m_1 - 1)(m_2 - 1)$, and away from the\nformats $(3, 2p+1, 2p+1)$, the generic rank of a tensor of format $(m_1, m_2, m_3)$ is the value\n$\\lceil m_1m_2m_3 / (m_1 + m_2 + m_3 - 2) \\rceil$ predicted by a dimension count\n[Fri12, Conjecture 5.1]. The boundary $m_3 = (m_1-1)(m_2-1)$ is settled by\n`isGenericRank_of_eq_critical` [Fri12, (5.11)]. It is known for $m_1 \\leq 4$ and for $(n, n, n)$,\nand has been verified numerically throughout the critical range for $m_3 \\leq 20$\n[BFZ24, Section 4.5].",
+   "source_tex": "",
+   "lean": "theorem isGenericRank_of_le_critical {m₁ m₂ m₃ : ℕ} (h₁ : 3 ≤ m₁) (h₁₂ : m₁ ≤ m₂) (h₂₃ : m₂ ≤ m₃)\n    (h : m₃ ≤ (m₁ - 1) * (m₂ - 1)) (hexc : ∀ p : ℕ, (m₁, m₂, m₃) ≠ (3, 2 * p + 1, 2 * p + 1)) :\n    IsGenericRank [m₁, m₂, m₃] (m₁ * m₂ * m₃ ⌈/⌉ (m₁ + m₂ + m₃ - 2))",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Arxiv/0805.3777/TensorRank.lean#L278",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-arxiv-0805-3777-tensorrank-02",
+   "label": "Arxiv.«0805.3777».isMaxRank_cube",
+   "attribution": null,
+   "statement": "**Open problem.** Determine the maximal rank of a complex $n \\times n \\times n$ tensor. No formula\nis known: for $n = 1, 2, 3$ the values are `1`, `3` and `5`, while for $4 \\leq n \\leq 7$ only\nthe bounds in `isMaxRank_cube_bounds`, such as $7 \\leq \\operatorname{mrank}(4,4,4) \\leq 10$,\nare available [BFZ24, (4.25)-(4.28)].",
+   "source_tex": "",
+   "lean": "theorem isMaxRank_cube {n : ℕ} (hn : 1 ≤ n) :\n    IsMaxRank [n, n, n] (isMaxRank_cube.answer n)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Arxiv/0805.3777/TensorRank.lean#L362",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

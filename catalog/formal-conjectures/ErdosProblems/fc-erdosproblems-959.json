@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-959",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 959",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 52",
+ "area": "Geometry & Topology",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/959",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/959.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-959-01",
+   "label": "Erdos959.erdos_959",
+   "attribution": null,
+   "statement": "Let $A\\subseteq \\mathbb{R}^2$ be a set of size $n$ and let $\\{d_1,\\ldots,d_k\\}$ be\nthe set of distinct distances determined by $A$. Let $f(d)$ be the number of times\nthe distance $d$ is determined, ordered so that\n$f(d_1)\\geq f(d_2)\\geq \\cdots \\geq f(d_k)$. Estimate\n$$\\max (f(d_1)-f(d_2)),$$\nwhere the maximum is taken over all $A$ of size $n$ (this is `extremalGap n`).",
+   "source_tex": "",
+   "lean": "theorem erdos_959 :\n    (fun n ↦ (extremalGap n : ℝ)) =Θ[atTop] erdos_959.answer",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/959.lean#L85",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

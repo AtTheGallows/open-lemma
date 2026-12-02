@@ -1,0 +1,89 @@
+{
+ "key": "fc-erdosproblems-950",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 950",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/855",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/950.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-950-01",
+   "label": "Erdos950.erdos_950.parts.i",
+   "attribution": null,
+   "statement": "Is it true that $\\liminf f(n)=1$?",
+   "source_tex": "",
+   "lean": "theorem erdos_950.parts.i :\n    atTop.liminf (fun n : ℕ ↦ (f n : EReal)) = 1",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/950.lean#L48",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-950-02",
+   "label": "Erdos950.erdos_950.parts.ii",
+   "attribution": null,
+   "statement": "Is it true that $\\limsup f(n)=\\infty$?",
+   "source_tex": "",
+   "lean": "theorem erdos_950.parts.ii :\n    atTop.limsup (fun n : ℕ ↦ (f n : EReal)) = ⊤",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/950.lean#L56",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-950-03",
+   "label": "Erdos950.erdos_950.parts.iii",
+   "attribution": null,
+   "statement": "Is it true that $f(n)=o(\\log\\log n)$ for all $n$?",
+   "source_tex": "",
+   "lean": "theorem erdos_950.parts.iii :\n    f =o[atTop] (fun n : ℕ ↦ Real.log (Real.log n))",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/950.lean#L64",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-950-04",
+   "label": "Erdos950.erdos_950.variants.weaker_pi",
+   "attribution": null,
+   "statement": "Erdős writes that a 'weaker conjecture which is perhaps not quite inaccessible' is that,\nfor every $\\epsilon>0$, if $x$ is sufficiently large there exists $y<x$ such that\n$\\pi(x)< \\pi(y)+\\epsilon \\pi(x-y)$. Compare this to [855].",
+   "source_tex": "",
+   "lean": "theorem erdos_950.variants.weaker_pi :\n    ∀ ε > 0, ∀ᶠ x in atTop, ∃ y < x,\n      (π x : ℝ) < (π y : ℝ) + ε * (π (x - y) : ℝ)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/950.lean#L85",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-950-05",
+   "label": "Erdos950.erdos_950.variants.sum_primes",
+   "attribution": null,
+   "statement": "The study of $f(p)$ is even harder, and Erdős could not prove that\n$\\sum_{p<x}f(p)^2\\sim \\pi(x)$.",
+   "source_tex": "",
+   "lean": "theorem erdos_950.variants.sum_primes :\n    (fun x : ℕ ↦ ∑ p ∈ (Finset.range x).filter Prime, (f p) ^ 2) ~[atTop]\n      fun x ↦ (π x : ℝ)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/950.lean#L107",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "key": "fc-wikipedia-eswarathasanlevineconjecture",
+ "source": "formal-conjectures",
+ "title": "Eswarathasan–Levine conjectures on harmonic numerators",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Classic Conjectures",
+ "abstract": "",
+ "url": "https://oeis.org/A092101",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/EswarathasanLevineConjecture.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-wikipedia-eswarathasanlevineconjecture-01",
+   "label": "EswarathasanLevineConjecture.eswarathasan_levine_harmonic_conjecture",
+   "attribution": null,
+   "statement": "Eswarathasan–Levine finiteness conjecture (1991): $J_p$ is finite for every prime $p$.",
+   "source_tex": "",
+   "lean": "theorem eswarathasan_levine_harmonic_conjecture {p : ℕ} (hp : p.Prime) :\n    (harmonicNumDivisibleSet p).Finite",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/EswarathasanLevineConjecture.lean#L90",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-wikipedia-eswarathasanlevineconjecture-02",
+   "label": "EswarathasanLevineConjecture.eswarathasan_levine_harmonic_primes_infinite",
+   "attribution": null,
+   "statement": "Eswarathasan–Levine harmonic-prime conjecture (1991): infinitely many primes $p$ satisfy\n$|J_p| = 3$.",
+   "source_tex": "",
+   "lean": "theorem eswarathasan_levine_harmonic_primes_infinite :\n    {p : ℕ | IsHarmonicPrime p}.Infinite",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/EswarathasanLevineConjecture.lean#L97",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

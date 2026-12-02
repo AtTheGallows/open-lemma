@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-41",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 41",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/41",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/41.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-41-01",
+   "label": "Erdos41.erdos_41",
+   "attribution": null,
+   "statement": "Let $A \\subset \\mathbb{N}$ be an infinite set such that the triple sums $a+b+c$ are all distinct\nfor $a,b,c \\in A$ (aside from the trivial coincidences). Is it true that\n$$\\liminf_{N \\to \\infty} \\frac{\\lvert A \\cap \\{1,\\ldots,N\\}\\rvert}{N^{1/3}}=0?$$",
+   "source_tex": "",
+   "lean": "theorem erdos_41 (A : Set ℕ) (h_triple : NtupleCondition A 3) (h_infinite : A.Infinite) :\n    Filter.atTop.liminf (fun N => (A ∩ Icc 1 N).ncard / (N : ℝ)^(1/3 : ℝ)) = 0",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/41.lean#L55",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

@@ -1,0 +1,75 @@
+{
+ "key": "fc-erdosproblems-422",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 422",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/422",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/422.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-422-01",
+   "label": "Erdos422.erdos_422",
+   "attribution": null,
+   "statement": "Let $f(1) = f(2) = 1$ and for $n > 2$\n$$\nf(n) = f(n - f(n - 1)) + f(n - f(n - 2)).\n$$\nDoes $f(n)$ miss infinitely many integers?",
+   "source_tex": "",
+   "lean": "theorem erdos_422 :\n    ∀ f : ℕ+ → ℕ+, IsHofstadterQ f → Set.Infinite {n | ∀ x, f x ≠ n}",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/422.lean#L78",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-422-02",
+   "label": "Erdos422.erdos_422.variants.surjective",
+   "attribution": null,
+   "statement": "Is $f$ surjective?",
+   "source_tex": "",
+   "lean": "theorem erdos_422.variants.surjective :\n    ∀ f : ℕ+ → ℕ+, IsHofstadterQ f → f.Surjective",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/422.lean#L86",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-422-03",
+   "label": "Erdos422.erdos_422.variants.growth_rate",
+   "attribution": null,
+   "statement": "How does $f$ grow?",
+   "source_tex": "",
+   "lean": "theorem erdos_422.variants.growth_rate :\n    ∀ f : ℕ+ → ℕ+, IsHofstadterQ f →\n    (fun n ↦ (f n : ℝ)) =O[atTop] erdos_422.variants.growth_rate.answer",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/422.lean#L96",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-422-04",
+   "label": "Erdos422.erdos_422.variants.well_defined",
+   "attribution": null,
+   "statement": "Is $f(n)$ well-defined for all $n$?",
+   "source_tex": "",
+   "lean": "theorem erdos_422.variants.well_defined : ∃ f : ℕ+ → ℕ+, IsHofstadterQ f",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/422.lean#L141",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

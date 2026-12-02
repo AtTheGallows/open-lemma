@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-840",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 840",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5 11",
+ "area": "Combinatorics",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/840",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/840.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-840-01",
+   "label": "Erdos840.erdos_840",
+   "attribution": null,
+   "statement": "Let $f(N)$ be the size of the largest quasi-Sidon subset $A\\subset\\{1,\\ldots,N\\}$, where we say\nthat $A$ is quasi-Sidon if\n$$\\lvert A+A\\rvert=(1+o(1))\\binom{\\lvert A\\rvert}{2}.$$\nHow does $f(N)$ grow?\n\nFollowing [Er81h, p. 175], we ask for the largest $c$ such that there are quasi-Sidon sets\n$A \\subseteq \\{1, \\ldots, N\\}$ with $\\lvert A\\rvert = (1+o(1))cN^{1/2}$.",
+   "source_tex": "",
+   "lean": "theorem erdos_840 : IsLUB {c : ℝ | IsQuasiSidonConstant c} erdos_840.answer",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/840.lean#L69",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

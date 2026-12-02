@@ -1,0 +1,47 @@
+{
+ "key": "fc-erdosproblems-242",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 242",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/242",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/242.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-242-01",
+   "label": "Erdos242.erdos_242",
+   "attribution": null,
+   "statement": "For every $n>2$ there exist distinct integers $1 ≤ x < y < z$\nsuch that $\\frac 4 n = \\frac 1 x + \\frac 1 y + \\frac 1 z$.",
+   "source_tex": "",
+   "lean": "theorem erdos_242 (n : ℕ) (hn : 2 < n) :\n    ∃ x y z : ℕ, 1 ≤ x ∧ x < y ∧ y < z ∧\n      (4 / n : ℚ) = 1 / x + 1 / y + 1 / z",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/242.lean#L40",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-242-02",
+   "label": "Erdos242.erdos_242.variants.schinzel_generalization",
+   "attribution": null,
+   "statement": "Schinzel conjectured (see [Si56]) the generalisation that, for any fixed $a$, if $n$ is sufficiently\nlarge in terms of $a$ then there exist distinct integers $1\\leq x < y < z$ such that\n$\\frac{a}{n} = \\frac{1}{x}+\\frac{1}{y}+\\frac{1}{z}.$",
+   "source_tex": "",
+   "lean": "theorem erdos_242.variants.schinzel_generalization\n    (a : ℕ) (ha : 0 < a) :\n    ∀ᶠ (n : ℕ) in Filter.atTop, ∃ x y z : ℕ, 1 ≤ x ∧ x < y ∧ y < z ∧\n      (a / n : ℚ) = 1 / x + 1 / y + 1 / z",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/242.lean#L51",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

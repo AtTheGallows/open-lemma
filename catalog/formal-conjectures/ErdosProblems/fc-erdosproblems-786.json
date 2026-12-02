@@ -1,0 +1,47 @@
+{
+ "key": "fc-erdosproblems-786",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 786",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/786",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/786.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-786-01",
+   "label": "Erdos786.erdos_786.parts.i",
+   "attribution": null,
+   "statement": "Let $\\epsilon > 0$. Is there some set $A\\subset\\mathbb{N}$ of density $> 1 - \\epsilon$\nsuch that $a_1\\cdots a_r = b_1\\cdots b_s$ with $a_i, b_j\\in A$ can only hold when\n$r = s$?",
+   "source_tex": "",
+   "lean": "theorem erdos_786.parts.i : ∀ ε > 0, ε ≤ 1 →\n    ∃ (A : Set ℕ) (δ : ℝ), 0 ∉ A ∧ 1 - ε < δ ∧ A.HasDensity δ ∧ A.IsMulCardSet",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/786.lean#L54",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-786-02",
+   "label": "Erdos786.erdos_786.parts.ii",
+   "attribution": null,
+   "statement": "Is there some set $A\\subset\\{1, ..., N\\}$ of size $\\geq (1 - o(1))N$ such that\n$a_1\\cdots a_r = b_1\\cdots b_s$ with $a_i, b_j\\in A$ can only hold when\n$r = s$?",
+   "source_tex": "",
+   "lean": "theorem erdos_786.parts.ii :\n    ∃ (A : ℕ → Set ℕ) (f : ℕ → ℝ) (_ : f =o[atTop] (1 : ℕ → ℝ)),\n    ∀ N, A N ⊆ Set.Icc 1 (N + 1) ∧ (1 - f N) * N ≤ (A N).ncard ∧ (A N).IsMulCardSet",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/786.lean#L64",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

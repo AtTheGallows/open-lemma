@@ -1,0 +1,33 @@
+{
+ "key": "fc-greensopenproblems-66",
+ "source": "formal-conjectures",
+ "title": "Ben Green's Open Problem 66",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Green's Open Problems",
+ "abstract": "",
+ "url": "https://people.maths.ox.ac.uk/greenbj/papers/open-problems.pdf#section.8",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/GreensOpenProblems/66.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-greensopenproblems-66-01",
+   "label": "Green66.green_66",
+   "attribution": null,
+   "statement": "Is there always a sum of two squares between $X - \\frac{1}{10}X^{1/4}$ and $X$?\nWe formalize this as an eventual statement for sufficiently large real $X$.",
+   "source_tex": "",
+   "lean": "theorem green_66 :\n    ∀ᶠ X : ℝ in atTop,\n      ∃ n : ℕ, IsSumOfTwoSquares n ∧\n        (n : ℝ) ∈ Set.Icc (X - (1 / 10 : ℝ) * X ^ (1 / 4 : ℝ)) X",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/GreensOpenProblems/66.lean#L41",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

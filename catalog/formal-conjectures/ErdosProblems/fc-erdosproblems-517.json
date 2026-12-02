@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-517",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 517",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 30",
+ "area": "Analysis & Dynamics",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/517",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/517.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-517-01",
+   "label": "Erdos517.erdos_517",
+   "attribution": null,
+   "statement": "If `f(z) = ∑ aₖzⁿₖ` is an entire function (with `aₖ ≠ 0` for all `k`) such that `nₖ / k → ∞`,\nis it true that `f` assumes every value infinitely often?",
+   "source_tex": "",
+   "lean": "theorem erdos_517 : ∀ {f : ℂ → ℂ} {n : ℕ → ℕ} (hn : HasFabryGaps n)\n    {a : ℕ → ℂ} (ha : ∀ k, a k ≠ 0) (hf : ∀ z, HasSum (fun k => a k * z ^ n k) (f z)) (z : ℂ),\n    {x : ℂ | f x = z}.Infinite",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/517.lean#L38",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

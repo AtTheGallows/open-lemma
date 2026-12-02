@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-467",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 467",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/467",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/467.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-467-01",
+   "label": "Erdos467.erdos_467",
+   "attribution": null,
+   "statement": "For every sufficiently large $x$, choose a congruence class $a_p\\pmod p$ for each prime $p\\leq x$.\nCan the primes be decomposed into two nonempty sets $A$ and $B$ such that every $n<x$ lies in a\nchosen class from $A$ and in a chosen class from $B$?\n\nThis follows the interpretation on the Erdős Problems website, which notes that the original\nsource omits some crucial quantifiers.",
+   "source_tex": "",
+   "lean": "theorem erdos_467 :\n    ∀ᶠ x in atTop, ∃ residue : ℕ → ℕ, ∃ A B : Finset ℕ,\n      PrimePartitionUpTo x A B ∧ CongruenceCover x residue A B",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/467.lean#L62",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

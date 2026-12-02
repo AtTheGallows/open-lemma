@@ -1,0 +1,33 @@
+{
+ "key": "fc-wikipedia-resolutionofsingularities",
+ "source": "formal-conjectures",
+ "title": "Resolution of singularities",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 14",
+ "area": "Algebraic Geometry",
+ "subarea": "Classic Conjectures",
+ "abstract": "",
+ "url": "https://en.wikipedia.org/wiki/Resolution_of_singularities",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/ResolutionOfSingularities.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-wikipedia-resolutionofsingularities-01",
+   "label": "AlgebraicGeometry.resolution_of_singularities",
+   "attribution": null,
+   "statement": "**Resolution of singularities in positive characteristic.**\nLet $k$ be a perfect field of characteristic $p > 0$ and let $X$ be an integral scheme that is\nseparated and of finite type over $k$. Then there is an integral scheme $Y$ that is smooth over\n$k$ together with a proper birational morphism $Y \\to X$.\n\nThis is open from dimension four on; see [Hau2010]. Perfectness of $k$ is needed for the\nconclusion as stated; see `exists_not_hasResolution_of_not_perfectField`.",
+   "source_tex": "",
+   "lean": "theorem resolution_of_singularities (k : Type u) [Field k] [PerfectField k] (p : ℕ)\n    [Fact p.Prime] [CharP k p] {X : Scheme.{u}} (sX : X ⟶ Spec (.of k)) [IsIntegral X]\n    [LocallyOfFiniteType sX] [QuasiCompact sX] [IsSeparated sX] :\n    Scheme.HasResolution sX",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/ResolutionOfSingularities.lean#L105",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

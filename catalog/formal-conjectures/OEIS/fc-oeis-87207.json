@@ -1,0 +1,33 @@
+{
+ "key": "fc-oeis-87207",
+ "source": "formal-conjectures",
+ "title": "Binary representation of primes that divide a number, in decimal",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "OEIS Conjectures",
+ "abstract": "",
+ "url": "https://oeis.org/A087207",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/87207.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-oeis-87207-01",
+   "label": "OeisA87207.conjecture",
+   "attribution": null,
+   "statement": "Starting at any $n$ and iterating the map $n \\mapsto a(n)$, we will always reach $0$.\n- _Antti Karttunen_, Jun 18,20 2017",
+   "source_tex": "",
+   "lean": "theorem conjecture (n : ℕ) : ∃ k : ℕ, (a^[k]) n = 0",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/87207.lean#L65",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "key": "fc-greensopenproblems-18",
+ "source": "formal-conjectures",
+ "title": "Ben Green's Open Problem 18",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5 11 20",
+ "area": "Combinatorics",
+ "subarea": "Green's Open Problems",
+ "abstract": "",
+ "url": "https://people.maths.ox.ac.uk/greenbj/papers/open-problems.pdf#problem.18",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/GreensOpenProblems/18.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-greensopenproblems-18-01",
+   "label": "Green18.green_18",
+   "attribution": null,
+   "statement": "Suppose that $G$ is a finite group, and let $A \\subset G \\times G$ be a subset of density $\\alpha$.\nIs it true that there are $\\gg_\\alpha |G|^3$ triples $x, y, g$ such that $(x, y), (gx, y), (x, gy)$\nall lie in $A$?\n\nNote: A is taken as $\\alpha$-dense, i.e. $|A| \\ge \\alpha |G|^2$ [Au16, Question 2]",
+   "source_tex": "",
+   "lean": "theorem green_18 :\n    ∀ α > 0, ∃ c > 0, ∃ m₀ : ℕ,\n      ∀ (G : Type*) [Group G] [Fintype G] [DecidableEq G] (A : Finset (G × G)),\n      Fintype.card G ≥ m₀ →\n      (A.card : ℝ) ≥ α * (Fintype.card G) ^ 2 →\n      (numNaiveCorners A : ℝ) ≥ c * (Fintype.card G) ^ 3",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/GreensOpenProblems/18.lean#L60",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-563",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 563",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5",
+ "area": "Combinatorics",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/563",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/563.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-563-01",
+   "label": "Erdos563.erdos_563",
+   "attribution": null,
+   "statement": "Let $F(n,\\alpha)$ denote the smallest $m$ such that there exists a $2$-colouring of the edges of\n$K_n$ so that every $X\\subseteq [n]$ with $\\lvert X\\rvert\\geq m$ contains more than\n$\\alpha \\binom{\\lvert X\\rvert}{2}$ many edges of each colour.\n\nProve that, for every $0\\leq \\alpha < 1/2$,\n$$F(n,\\alpha)\\sim c_\\alpha\\log n$$\nfor some constant $c_\\alpha$ depending only on $\\alpha$.\n\nThis problem is #39 in Ramsey Theory in the graphs problem collection.",
+   "source_tex": "",
+   "lean": "theorem erdos_563 :\n    ∀ (α : ℝ), 0 ≤ α → α < 1 / 2 →\n      ∃ (c : ℝ), 0 < c ∧\n        Tendsto (fun n : ℕ => (F n α : ℝ) / Real.log n) atTop (nhds c)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/563.lean#L67",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

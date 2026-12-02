@@ -1,0 +1,47 @@
+{
+ "key": "fc-oeis-105210",
+ "source": "formal-conjectures",
+ "title": "Conjectures associated with A105210",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "OEIS Conjectures",
+ "abstract": "",
+ "url": "https://oeis.org/A105210",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/105210.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-oeis-105210-01",
+   "label": "OeisA105210.conjecture_disjoint_starting_values",
+   "attribution": null,
+   "statement": "Cormier and Selfridge found 5 starting values for which the sequences appear to not merge.\nThe sequences were checked up to 10^8.",
+   "source_tex": "",
+   "lean": "theorem conjecture_disjoint_starting_values :\n    ∀ j k : ℕ,\n      j ∈ ({1, 393, 412, 668, 932} : Set ℕ) →\n      k ∈ ({1, 393, 412, 668, 932} : Set ℕ) →\n      j ≠ k →\n      sequenceSet j ∩ sequenceSet k = ∅",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/105210.lean#L88",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-oeis-105210-02",
+   "label": "OeisA105210.conjecture",
+   "attribution": null,
+   "statement": "This suggests that there may be infinitely many different (non-merging) sequences obtained\nby choosing different starting values.",
+   "source_tex": "",
+   "lean": "theorem conjecture :\n  ∃ K : Set ℕ,\n    Set.Infinite K ∧\n    (∀ k ∈ K, 1 ≤ k) ∧\n    (∀ j k : ℕ,\n      j ∈ K → k ∈ K → j ≠ k →\n      sequenceSet j ∩ sequenceSet k = ∅)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/105210.lean#L101",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

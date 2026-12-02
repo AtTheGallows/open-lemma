@@ -34,13 +34,13 @@
       const lite = cat.papers[idx];
       panel.hidden = false;
       body.innerHTML = '<p class="meta">Loading…</p>';
-      if (!quiet) { try { history.replaceState(null, '', '#' + OL.hashId(lite.i + '-' + (num || lite.p[0][0]))); } catch (e) {} }
-      loadPaper(idx, lite.i).then(function (p) {
+      if (!quiet) { try { history.replaceState(null, '', '#' + OL.hashId(lite.k + '-' + (num || lite.p[0][0]))); } catch (e) {} }
+      loadPaper(idx, lite.k).then(function (p) {
         const sub = cat.subs[lite.s], area = cat.areas[sub.a];
         let h = '<p class="crumbs">' + OL.esc(area.n) + ' / ' + OL.esc(sub.n) + '</p><h2>' + OL.esc(p.title) + '</h2>';
-        h += '<p class="byline">' + OL.esc(p.authors.join(', ')) + '</p>';
-        h += '<p class="meta"><a href="https://arxiv.org/abs/' + OL.esc(p.arxiv) + '" target="_blank" rel="noopener">arXiv:' + OL.esc(p.arxiv) + '</a> · ' + OL.esc(p.category) + ' · ' + OL.esc(p.date);
-        if (!cfg.preview) h += ' · <a href="' + root + 'p/' + OL.esc(p.arxiv) + '/">Full page</a>';
+        if (p.authors.length) h += '<p class="byline">' + OL.esc(p.authors.join(', ')) + '</p>';
+        h += '<p class="meta"><a href="' + OL.esc(p.url) + '" target="_blank" rel="noopener">' + (p.source === 'arxiv' ? 'arXiv:' + OL.esc(p.arxiv) : 'formal-conjectures') + '</a>' + (p.category ? ' · ' + OL.esc(p.category) : '') + ' · ' + OL.esc(p.date);
+        if (!cfg.preview) h += ' · <a href="' + root + 'p/' + OL.esc(p.key) + '/">Full page</a>';
         h += '</p>';
         p.problems.forEach(function (q) { h += OL.problemHtml(q, cfg, { focus: num && q.id.endsWith('-' + num) && p.problems.length > 1 }); });
         body.innerHTML = h;
@@ -55,11 +55,11 @@
   document.getElementById('panel-close').addEventListener('click', close);
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !panel.hidden) close(); });
   function fromHash() {
-    const m = /^#p-(\d{4})-(\d{5})-(\d+)$/.exec(location.hash);
+    const m = /^#(p-[a-z0-9-]+)-(\d+)$/.exec(location.hash);
     if (!m) return;
     OL.data.then(function (cat) {
-      const idx = cat.papers.findIndex(function (p) { return p.i === m[1] + '.' + m[2]; });
-      if (idx >= 0) { OL.openPaper(idx, m[3], true); if (OL.graph) OL.graph.select(idx, true); }
+      const idx = cat.papers.findIndex(function (p) { return OL.hashId(p.k) === m[1]; });
+      if (idx >= 0) { OL.openPaper(idx, m[2], true); if (OL.graph) OL.graph.select(idx, true); }
     });
   }
   window.addEventListener('hashchange', fromHash);

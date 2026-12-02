@@ -1,0 +1,33 @@
+{
+ "key": "fc-wikipedia-eulersumofpowers",
+ "source": "formal-conjectures",
+ "title": "Euler's sum of powers conjecture",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Classic Conjectures",
+ "abstract": "",
+ "url": "https://en.wikipedia.org/wiki/Euler's_sum_of_powers_conjecture",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/EulerSumOfPowers.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-wikipedia-eulersumofpowers-01",
+   "label": "EulerSumOfPowers.eulers_sum_of_powers_conjecture",
+   "attribution": null,
+   "statement": "Euler's sum of powers conjecture states that for integers $n > 1$ and $k > 1$,\nif the sum of $n$ positive integers each raised to the $k$-th power equals another integer\nraised to the $k$-th power, then $n ≥ k$.\n\nThe conjecture is known to be false for $k = 4$ and $k = 5$,\nbut remains open for $k ≥ 6$.",
+   "source_tex": "",
+   "lean": "theorem eulers_sum_of_powers_conjecture (n k b : ℕ) (hn : 1 < n) (hk : 5 < k) (a : Fin n → ℕ)\n    (ha : ∀ i, a i > 0) (hsum : ∑ i, (a i) ^ k = b ^ k) : k ≤ n",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/EulerSumOfPowers.lean#L39",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

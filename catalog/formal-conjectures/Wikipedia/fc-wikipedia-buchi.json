@@ -1,0 +1,47 @@
+{
+ "key": "fc-wikipedia-buchi",
+ "source": "formal-conjectures",
+ "title": "Büchi's problem",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Classic Conjectures",
+ "abstract": "",
+ "url": "https://en.wikipedia.org/wiki/B%C3%BCchi%27s_problem",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/Buchi.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-wikipedia-buchi-01",
+   "label": "Buchi.buchi_problem",
+   "attribution": null,
+   "statement": "**Büchi's problem**\nThere exists a positive integer $M$ such that, for all integers $x$ and $a$,\nif $(x+n)^2 + a$ is a square for $M$ consecutive values of $n$, then $a = 0$.",
+   "source_tex": "",
+   "lean": "theorem buchi_problem :\n    ∃ M : ℕ, 1 ≤ M ∧ IsBuchi M",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/Buchi.lean#L42",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-wikipedia-buchi-02",
+   "label": "Buchi.buchi_problem_M5",
+   "attribution": null,
+   "statement": "**Büchi's problem (first open case, $M = 5$)**:\nFor all integers $x$ and $a$, if $(x+n)^2 + a$ is a perfect square for $n = 0, 1, 2, 3, 4$,\nthen $a = 0$.\n\nNon-trivial sequences of length 3 and 4 are known to exist, so $M = 5$ is the first open case.",
+   "source_tex": "",
+   "lean": "theorem buchi_problem_M5 : IsBuchi 5",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/Buchi.lean#L55",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

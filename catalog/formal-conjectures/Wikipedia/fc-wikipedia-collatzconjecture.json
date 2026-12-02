@@ -1,0 +1,33 @@
+{
+ "key": "fc-wikipedia-collatzconjecture",
+ "source": "formal-conjectures",
+ "title": "Collatz conjecture",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11 37",
+ "area": "Number Theory",
+ "subarea": "Classic Conjectures",
+ "abstract": "",
+ "url": "https://en.wikipedia.org/wiki/Collatz_conjecture",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/CollatzConjecture.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-wikipedia-collatzconjecture-01",
+   "label": "CollatzConjecture.collatz_conjecture",
+   "attribution": null,
+   "statement": "Now form a sequence beginning with any positive integer, where each subsequent term is obtained\nby applying the operation defined above to the previous term.\nThe **Collatz conjecture** states that for any positive integer $n$, there exists a natural number\n$m$ such that the $m$-th term of the sequence is 1.",
+   "source_tex": "",
+   "lean": "theorem collatz_conjecture (n : ℕ) (hn : n > 0) : ∃ m, collatzStep^[m] n = 1",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/CollatzConjecture.lean#L53",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

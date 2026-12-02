@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-595",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 595",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5",
+ "area": "Combinatorics",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/595",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/595.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-595-01",
+   "label": "Erdos595.erdos_595",
+   "attribution": null,
+   "statement": "**Erdős Problem 595 (\\$250)**: Is there an infinite graph $G$ which contains no $K_4$ and is\nnot the union of countably many triangle-free graphs?\n\nA problem of Erdős and Hajnal [Er87].",
+   "source_tex": "",
+   "lean": "theorem erdos_595 :\n    ∃ (V : Type*) (_ : Infinite V) (G : SimpleGraph V),\n      G.CliqueFree 4 ∧ ¬IsCountableUnionOfTriangleFree G",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/595.lean#L54",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

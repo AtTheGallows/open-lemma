@@ -1,0 +1,61 @@
+{
+ "key": "fc-oeis-167918",
+ "source": "formal-conjectures",
+ "title": "Smallest index $k > n$ such that $(p_k+p_{k+1})/(p_n+p_{n+1})$ is an integer $\\ge 2$",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "OEIS Conjectures",
+ "abstract": "",
+ "url": "https://oeis.org/A167918",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/167918.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-oeis-167918-01",
+   "label": "OeisA167918.conjecture_infinite",
+   "attribution": null,
+   "statement": "Conjecture: the sequence is infinite, that is, for every $n \\geq 1$ there is some $k > n$\nwith $S(n) \\mid S(k)$, so that $a(n)$ is defined.",
+   "source_tex": "",
+   "lean": "theorem conjecture_infinite (n : ℕ) (hn : n > 0) : ∃ k > n, S n ∣ S k",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/167918.lean#L203",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-oeis-167918-02",
+   "label": "OeisA167918.conjecture1",
+   "attribution": null,
+   "statement": "Conjecture: $f(n, k) = 2$ for infinitely many cases, where $k = a(n)$.\n\nNo hypothesis on the existence of $a(n)$ is needed: if no suitable $k > n$ exists then\n$a(n) = 0$ and $S(0) = 4 < 2 S(n)$, so such $n$ cannot be witnesses.",
+   "source_tex": "",
+   "lean": "theorem conjecture1 (M : ℕ) :\n    ∃ n : ℕ, n ≥ M ∧ n > 0 ∧ S (a n) = 2 * S n",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/167918.lean#L213",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-oeis-167918-03",
+   "label": "OeisA167918.conjecture2",
+   "attribution": null,
+   "statement": "Open problem: is the ratio $f(n, k)$ bounded, where $k = a(n)$?\n\nNo hypothesis on the existence of $a(n)$ is needed: if no suitable $k > n$ exists then\n$a(n) = 0$ and $S(0) / S(n) = 4 / S(n) = 0$ for $n > 0$, so such $n$ do not affect boundedness.\nWhen $a(n) \\neq 0$ we have $S(n) \\mid S(a(n))$ by definition, so the division is exact.",
+   "source_tex": "",
+   "lean": "theorem conjecture2 : ∃ C : ℕ, ∀ n : ℕ, n > 0 → S (a n) / S n ≤ C",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/167918.lean#L225",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

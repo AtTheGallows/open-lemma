@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-267",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 267",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/267",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/267.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-267-01",
+   "label": "Erdos267.erdos_267.variants.generalisation_ratio_limit_to_infinity",
+   "attribution": null,
+   "statement": "Let $F_1=F_2=1$ and $F_{n+1} = F_n + F_{n-1}$ be the Fibonacci sequence.\nLet $n_1 < n_2 < \\dots$ be an infinite sequence with $\\frac {n_k}{k} \\to \\infty$. Must\n$\\sum_k \\frac 1 {F_{n_k}}$ be irrational?",
+   "source_tex": "",
+   "lean": "theorem erdos_267.variants.generalisation_ratio_limit_to_infinity : ∀ (n : ℕ → ℕ),\n    StrictMono n → Filter.Tendsto (fun k => (n (k+1) / k.succ : ℝ)) Filter.atTop Filter.atTop →\n    Irrational (∑' k, 1 / (Nat.fib <| n k))",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/267.lean#L47",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

@@ -1,0 +1,61 @@
+{
+ "key": "fc-erdosproblems-456",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 456",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/456",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/456.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-456-01",
+   "label": "Erdos456.erdos_456.parts.i",
+   "attribution": null,
+   "statement": "Is it true that $m_n<p_n$ for almost all $n$?",
+   "source_tex": "",
+   "lean": "theorem erdos_456.parts.i :\n    Tendsto (fun N ↦ (count (fun n ↦ m n < p n) N : ℝ) / (N : ℝ)) atTop (𝓝 1)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/456.lean#L52",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-456-02",
+   "label": "Erdos456.erdos_456.parts.ii",
+   "attribution": null,
+   "statement": "Does $p_n/m_n \\to \\infty$ for almost all $n$?",
+   "source_tex": "",
+   "lean": "theorem erdos_456.parts.ii :\n    ∃ A : Set ℕ, Tendsto (fun N ↦ (count (· ∈ A) N : ℝ) / (N : ℝ)) atTop (𝓝 1) ∧\n      Tendsto (fun n ↦ (p n : ℝ) / (m n : ℝ)) (atTop ⊓ 𝓟 A) atTop",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/456.lean#L61",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-456-03",
+   "label": "Erdos456.erdos_456.parts.iii",
+   "attribution": null,
+   "statement": "Are there infinitely many primes $p$ such that $p-1$ is the only $n$ for which $m_n=p$?",
+   "source_tex": "",
+   "lean": "theorem erdos_456.parts.iii :\n    { q | q.Prime ∧ ∀ n, m n = q ↔ n = q - 1 }.Infinite",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/456.lean#L70",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

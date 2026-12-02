@@ -1,0 +1,89 @@
+{
+ "key": "fc-wikipedia-koethe",
+ "source": "formal-conjectures",
+ "title": "Köthe conjecture",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 16",
+ "area": "Algebra",
+ "subarea": "Classic Conjectures",
+ "abstract": "",
+ "url": "https://en.wikipedia.org/wiki/K%C3%B6the_conjecture",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/Koethe.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-wikipedia-koethe-01",
+   "label": "Koethe.KotheConjecture",
+   "attribution": null,
+   "statement": "The **Köthe conjecture**: In any ring, the sum of two nil left ideals is nil.",
+   "source_tex": "",
+   "lean": "theorem KotheConjecture (I J : Ideal R) (hI : IsNil I) (hJ : IsNil J) : IsNil (I + J)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/Koethe.lean#L115",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-wikipedia-koethe-02",
+   "label": "Koethe.KotherConjecture.variants.le_KotherRadical",
+   "attribution": null,
+   "statement": "The **Köthe conjecture**: every left nil radical is contained in the Köthe radical.",
+   "source_tex": "",
+   "lean": "theorem KotherConjecture.variants.le_KotherRadical {I : Ideal R} (hI : IsNil I) :\n    (I : Set R) ⊆ KotheRadical R",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/Koethe.lean#L120",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-wikipedia-koethe-03",
+   "label": "Koethe.KotherConjecture.variants.general_matrix",
+   "attribution": null,
+   "statement": "The **Köthe conjecture**: for any nil ideal `I` of `R`, the matrix ideal `M_n(I)` is a nil ideal\nof the matrix ring `M_n(R)`.",
+   "source_tex": "",
+   "lean": "theorem KotherConjecture.variants.general_matrix {I : TwoSidedIdeal R} (hI : IsNil I)\n    (n : Type*) [Fintype n] : IsNil (matrix n I)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/Koethe.lean#L128",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-wikipedia-koethe-04",
+   "label": "Koethe.KotherConjecture.variants.two_by_two_matrix",
+   "attribution": null,
+   "statement": "The **Köthe conjecture**: for any nil ideal `I` of `R`, the matrix ideal `M_2(I)` is a nil ideal\nof the matrix ring `M_2(R)`.",
+   "source_tex": "",
+   "lean": "theorem KotherConjecture.variants.two_by_two_matrix {I : TwoSidedIdeal R} (hI : IsNil I) :\n    IsNil (matrix (Fin 2) I)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/Koethe.lean#L135",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-wikipedia-koethe-05",
+   "label": "Koethe.KotherConjecture.variants.matrixOver_KotherRadical",
+   "attribution": null,
+   "statement": "The **Köthe conjecture**: for any finite index type `n`, the Köthe radical of the matrix\nring `M_n(R)` is the ideal `M_n(Nil*(R))` of matrices with entries in the Köthe radical of `R`.",
+   "source_tex": "",
+   "lean": "theorem KotherConjecture.variants.matrixOver_KotherRadical (n : Type*) [Fintype n] :\n    matrix n (Nil* R) = Nil* (Matrix n n R)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/Koethe.lean#L143",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

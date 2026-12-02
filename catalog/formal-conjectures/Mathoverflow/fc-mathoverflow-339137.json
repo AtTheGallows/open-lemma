@@ -1,0 +1,33 @@
+{
+ "key": "fc-mathoverflow-339137",
+ "source": "formal-conjectures",
+ "title": "Mathoverflow 339137",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 12",
+ "area": "Algebra",
+ "subarea": "MathOverflow",
+ "abstract": "",
+ "url": "https://mathoverflow.net/questions/339137",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Mathoverflow/339137.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-mathoverflow-339137-01",
+   "label": "Mathoverflow339137.mathoverflow_339137",
+   "attribution": null,
+   "statement": "Let $P(x), Q(x) ∈ ℝ[x]$ be two monic polynomials with non-negative coefficients.\nIf $R(x) = P(x)Q(x)$ is a $0,1$ polynomial (coefficients only from $\\{0,1\\}$), then $P(x)$ and $Q(x)$\nare also $0, 1$ polynomials.",
+   "source_tex": "",
+   "lean": "theorem mathoverflow_339137 (P Q R : ℝ[X]) (hP: P.Monic) (hQ : Q.Monic)\n    (hp : ∀ c ∈ P.coeffs, 0 ≤ c) (hq : ∀ c ∈ Q.coeffs, 0 ≤ c)\n    (h : R = P * Q) (hR : IsZeroOne R) :\n    IsZeroOne P ∧ IsZeroOne Q",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Mathoverflow/339137.lean#L53",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

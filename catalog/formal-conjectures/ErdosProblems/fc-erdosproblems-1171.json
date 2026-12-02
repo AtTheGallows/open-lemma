@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-1171",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 1171",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5",
+ "area": "Combinatorics",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/1171",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/1171.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-1171-01",
+   "label": "Erdos1171.erdos_1171",
+   "attribution": null,
+   "statement": "**Erdős Problem 1171.** Is it true that for all finite $k < \\omega$,\n$$\\omega_1^2 \\to (\\omega_1 \\cdot \\omega, \\underbrace{3, \\ldots, 3}_{k})^2_{k+1}?$$\n\nIn any $(k+1)$-coloring of the pairs of the complete graph on $\\omega_1^2$, either\nthere is a color-0 set of order type $\\omega_1 \\cdot \\omega$, or there is a\nmonochromatic triangle $K_3$ in some non-zero color. The case $k = 1$\n(`erdos_1171.variants.k_one`) is the Erdős–Hajnal theorem [EH74].",
+   "source_tex": "",
+   "lean": "theorem erdos_1171 :\n    ∀ k : ℕ, OrdinalMultiColorRamsey (ω_ 1 ^ 2) (ω_ 1 * ω) 3 k",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/1171.lean#L43",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

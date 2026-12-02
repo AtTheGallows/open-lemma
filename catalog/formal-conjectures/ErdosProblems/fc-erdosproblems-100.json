@@ -1,0 +1,47 @@
+{
+ "key": "fc-erdosproblems-100",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 100",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 52",
+ "area": "Geometry & Topology",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/100",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/100.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-100-01",
+   "label": "Erdos100.erdos_100",
+   "attribution": null,
+   "statement": "Is the diameter of $A$ at least $Cn$ for some constant $C > 0$?",
+   "source_tex": "",
+   "lean": "theorem erdos_100 :\n    ∃ C > (0 : ℝ), ∀ᶠ n in atTop, ∀ A : Finset ℝ²,\n      A.card = n →\n      DistancesSeparated A →\n      diam (A : Set ℝ²) > C * n",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/100.lean#L44",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-100-02",
+   "label": "Erdos100.erdos_100.variants.strong",
+   "attribution": null,
+   "statement": "Stronger conjecture: diameter $\\geq n - 1$ for sufficiently large $n$.",
+   "source_tex": "",
+   "lean": "theorem erdos_100.variants.strong :\n    ∀ᶠ n in atTop, ∀ A : Finset ℝ²,\n      A.card = n →\n      DistancesSeparated A →\n      diam (A : Set ℝ²) ≥ n - 1",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/100.lean#L53",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

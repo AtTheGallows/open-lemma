@@ -1,0 +1,61 @@
+{
+ "key": "fc-erdosproblems-323",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 323",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/323",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/323.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-323-01",
+   "label": "Erdos323.erdos_323.parts.i",
+   "attribution": null,
+   "statement": "Is it true that $f_{k,k}(x) \\gg_\\epsilon x^{1-\\epsilon}$ for all $\\epsilon>0$?\n\nThis would have significant applications to Waring's problem. Erdős and Graham describe this as\n'unattackable by the methods at our disposal'.",
+   "source_tex": "",
+   "lean": "theorem erdos_323.parts.i :\n    ∀ k ≥ 1, ∀ ε > (0 : ℝ),\n      (fun (x : ℕ) ↦ (x : ℝ) ^ (1 - ε)) =O[atTop] (fun (x : ℕ) ↦ (f k k x : ℝ))",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/323.lean#L47",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-323-02",
+   "label": "Erdos323.erdos_323.parts.ii",
+   "attribution": null,
+   "statement": "Is it true that if $m < k$ then $f_{k,m}(x) \\gg x^{m/k}$ for sufficiently large $x$?",
+   "source_tex": "",
+   "lean": "theorem erdos_323.parts.ii :\n    ∀ k m : ℕ, 1 ≤ m → m < k →\n      (fun (x : ℕ) ↦ (x : ℝ) ^ ((m : ℝ) / (k : ℝ))) =O[atTop] (fun (x : ℕ) ↦ (f k m x : ℝ))",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/323.lean#L56",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-323-03",
+   "label": "Erdos323.erdos_323.variants.k_gt_2",
+   "attribution": null,
+   "statement": "For $k>2$ it is not known if $f_{k,k}(x)=o(x)$.",
+   "source_tex": "",
+   "lean": "theorem erdos_323.variants.k_gt_2 :\n    ∀ k > 2, (fun (x : ℕ) ↦ (f k k x : ℝ)) =o[atTop] (fun (x : ℕ) ↦ (x : ℝ))",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/323.lean#L75",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

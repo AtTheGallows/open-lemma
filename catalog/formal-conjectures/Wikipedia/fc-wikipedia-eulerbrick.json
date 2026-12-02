@@ -1,0 +1,89 @@
+{
+ "key": "fc-wikipedia-eulerbrick",
+ "source": "formal-conjectures",
+ "title": "Open questions regarding the existence of Euler bricks",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11 12",
+ "area": "Number Theory",
+ "subarea": "Classic Conjectures",
+ "abstract": "",
+ "url": "https://en.wikipedia.org/wiki/Euler_brick",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/EulerBrick.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-wikipedia-eulerbrick-01",
+   "label": "EulerBrick.perfect_euler_brick_existence",
+   "attribution": null,
+   "statement": "Is there a perfect Euler brick?",
+   "source_tex": "",
+   "lean": "theorem perfect_euler_brick_existence :\n    ∃ a b c : ℕ+, IsPerfectCuboid a b c",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/EulerBrick.lean#L55",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-wikipedia-eulerbrick-02",
+   "label": "EulerBrick.four_dim_euler_brick_existence",
+   "attribution": null,
+   "statement": "Is there an Euler brick in $4$-dimensional space?",
+   "source_tex": "",
+   "lean": "theorem four_dim_euler_brick_existence :\n    ∃ sides : Fin 4 → ℕ+, IsEulerHyperBrick 4 sides",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/EulerBrick.lean#L63",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-wikipedia-eulerbrick-03",
+   "label": "EulerBrick.n_dim_euler_brick_existence",
+   "attribution": null,
+   "statement": "Is there an Euler brick in $n$-dimensional space for any $n > 3$?",
+   "source_tex": "",
+   "lean": "theorem n_dim_euler_brick_existence :\n∀ n > 3, ∃ sides : Fin n → ℕ+, IsEulerHyperBrick n sides",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/EulerBrick.lean#L71",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-wikipedia-eulerbrick-04",
+   "label": "EulerBrick.cuboidTwo",
+   "attribution": null,
+   "statement": "The second Cuboid conjecture",
+   "source_tex": "",
+   "lean": "theorem cuboidTwo : CuboidTwo",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/EulerBrick.lean#L124",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-wikipedia-eulerbrick-05",
+   "label": "EulerBrick.cuboidThree",
+   "attribution": null,
+   "statement": "The third Cuboid conjecture",
+   "source_tex": "",
+   "lean": "theorem cuboidThree : CuboidThree",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/EulerBrick.lean#L146",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

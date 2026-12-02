@@ -1,0 +1,75 @@
+{
+ "key": "fc-erdosproblems-626",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 626",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5",
+ "area": "Combinatorics",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/626",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/626.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-626-01",
+   "label": "Erdos626.erdos_626.parts.i",
+   "attribution": null,
+   "statement": "Let $k \\geq 4$ and let $g_k(n)$ denote the largest $m$ such that there is a graph on $n$\nvertices with chromatic number $k$ and girth $> m$ (i.e. containing no cycle of length\n$\\leq m$). Does\n$$\\lim_{n\\to\\infty}\\frac{g_k(n)}{\\log n}$$\nexist?\n\nBy `Erdos626.erdos_626.variants.kostochka` and `Erdos626.erdos_626.variants.erdos_upper`, the\nlimit, if it exists, is a positive real number.",
+   "source_tex": "",
+   "lean": "theorem erdos_626.parts.i :\n    ∀ k : ℕ, 4 ≤ k → ∃ L : ℝ,\n      Tendsto (fun n : ℕ ↦ (g k n : ℝ) / Real.log n) atTop (𝓝 L)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/626.lean#L85",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-626-02",
+   "label": "Erdos626.erdos_626.parts.ii",
+   "attribution": null,
+   "statement": "Let $h^{(m)}(n)$ be the maximal chromatic number of a graph on $n$ vertices with girth $> m$.\nDoes\n$$\\lim_{n\\to\\infty}\\frac{\\log h^{(m)}(n)}{\\log n}$$\nexist, and what is its value? The value is asked for in\n`Erdos626.erdos_626.variants.h_odd_conjecture` and `Erdos626.erdos_626.variants.h_even_conjecture`.",
+   "source_tex": "",
+   "lean": "theorem erdos_626.parts.ii :\n    ∀ m : ℕ, ∃ L : ℝ,\n      Tendsto (fun n : ℕ ↦ Real.log (h m n : ℝ) / Real.log n) atTop (𝓝 L)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/626.lean#L124",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-626-03",
+   "label": "Erdos626.erdos_626.variants.h_odd_conjecture",
+   "attribution": null,
+   "statement": "Erdős conjectured that the bound in `Erdos626.erdos_626.variants.h_upper_odd` is sharp: for\nodd $m$,\n$$\\lim_{n\\to\\infty}\\frac{\\log h^{(m)}(n)}{\\log n} = \\frac{2}{m+1}.$$",
+   "source_tex": "",
+   "lean": "theorem erdos_626.variants.h_odd_conjecture :\n    ∀ m : ℕ, Odd m → Tendsto (fun n : ℕ ↦ Real.log (h m n : ℝ) / Real.log n) atTop\n      (𝓝 (2 / ((m : ℝ) + 1)))",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/626.lean#L160",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-626-04",
+   "label": "Erdos626.erdos_626.variants.h_even_conjecture",
+   "attribution": null,
+   "statement": "For even $m$, Erdős had no good guess for the value of the limit, other than that it should\nlie in $\\left[\\frac{2}{m+2}, \\frac{2}{m}\\right]$. He could not prove this even for $m = 4$.\n\nThe existence of the limit is open, so we state the claim for the lower and upper limits: for\nevery $\\varepsilon > 0$, eventually\n$n^{2/(m+2) - \\varepsilon} \\leq h^{(m)}(n) \\leq n^{2/m + \\varepsilon}$. We require $m \\geq 2$,\nsince $2/m$ is undefined for $m = 0$. The upper half is known: girth $> m$ implies girth\n$> m - 1$, so $h^{(m)}(n) \\leq h^{(m-1)}(n)$, and `Erdos626.erdos_626.variants.h_upper_odd` for\nthe odd number $m - 1$ gives the exponent $2/m$.",
+   "source_tex": "",
+   "lean": "theorem erdos_626.variants.h_even_conjecture :\n    ∀ m : ℕ, Even m → 2 ≤ m → ∀ ε > (0 : ℝ), ∀ᶠ n : ℕ in atTop,\n      (n : ℝ) ^ (2 / ((m : ℝ) + 2) - ε) ≤ (h m n : ℝ) ∧\n        (h m n : ℝ) ≤ (n : ℝ) ^ (2 / (m : ℝ) + ε)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/626.lean#L177",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "key": "fc-arxiv-2607-08630-balistergyorischelp",
+ "source": "formal-conjectures",
+ "title": "The Balister–Győri–Schelp conjecture",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5",
+ "area": "Combinatorics",
+ "subarea": "Formalized Papers",
+ "abstract": "",
+ "url": "https://arxiv.org/abs/2607.08630",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Arxiv/2607.08630/BalisterGyoriSchelp.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-arxiv-2607-08630-balistergyorischelp-01",
+   "label": "Arxiv.«2607.08630».balister_gyori_schelp_conjecture",
+   "attribution": null,
+   "statement": "The **Balister–Győri–Schelp conjecture** (Conjecture 1):\nfor $s \\ge 2$, every zero-sum list of $2^{s-1}$ nonzero vectors in $\\mathbb{F}_2^s$ is the\nprescribed-difference profile of a perfect matching of $\\mathbb{F}_2^s$.\n\nThe equivalence $e$ indexes the two endpoints of each pair and ensures that the pairs are disjoint\nand exhaust the ambient vector space.",
+   "source_tex": "",
+   "lean": "theorem balister_gyori_schelp_conjecture (s : ℕ) (hs : 2 ≤ s)\n    (v : Fin (2 ^ (s - 1)) → 𝔽₂ s)\n    (hv_nonzero : ∀ i, v i ≠ 0)\n    (hv_sum : ∑ i, v i = 0) :\n    ∃ e : Fin (2 ^ (s - 1)) × Fin 2 ≃ 𝔽₂ s,\n      ∀ i, e (i, 0) + e (i, 1) = v i",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Arxiv/2607.08630/BalisterGyoriSchelp.lean#L45",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

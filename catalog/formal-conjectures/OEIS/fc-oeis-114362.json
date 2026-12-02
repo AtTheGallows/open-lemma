@@ -1,0 +1,33 @@
+{
+ "key": "fc-oeis-114362",
+ "source": "formal-conjectures",
+ "title": "Numerator of $\\zeta(4n)/\\zeta(2n)^2$ (with $a(0)=2$ instead of $-2$)",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "OEIS Conjectures",
+ "abstract": "",
+ "url": "https://oeis.org/A114362",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/114362.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-oeis-114362-01",
+   "label": "OeisA114362.conjecture1",
+   "attribution": null,
+   "statement": "Conjecture: if an integer $n > 1$ is odd, then $\\zeta(2n)/\\zeta(n)^2$ is irrational.\nCf. W. Kohnen (link) and my conjecture in A348829. - Thomas Ordowski, Jan 05 2022",
+   "source_tex": "",
+   "lean": "theorem conjecture1 (n : ℕ) (hn_gt_one : 1 < n) (hn_odd : Odd n) :\n    Irrational ((riemannZeta (2 * n : ℂ) / (riemannZeta (n : ℂ)) ^ 2).re)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/114362.lean#L89",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

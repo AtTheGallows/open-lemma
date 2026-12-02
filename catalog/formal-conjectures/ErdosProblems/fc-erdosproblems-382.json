@@ -1,0 +1,47 @@
+{
+ "key": "fc-erdosproblems-382",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 382",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/382",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/382.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-382-01",
+   "label": "Erdos382.erdos_382.parts.i",
+   "attribution": null,
+   "statement": "Let $u \\leq v$ be such that the largest prime dividing $\\prod_{u \\leq m \\leq v} m$ appears with\nexponent at least $2$. Is it true that $v - u = v^{o(1)}$?\n\nWe read this as: for every $\\epsilon > 0$, every such pair with $v$ large enough satisfies\n$v - u \\leq v^{\\epsilon}$. Cambie observed that this question reduces to old conjectures on gaps\nbetween primes; for example, it follows from Cramér's conjecture. See also Erdős Problems 380 and\n383.",
+   "source_tex": "",
+   "lean": "theorem erdos_382.parts.i :\n    ∀ ε > (0 : ℝ), ∀ᶠ v : ℕ in atTop, ∀ u : ℕ, LargestPrimeRepeated u v →\n      ((v - u : ℕ) : ℝ) ≤ (v : ℝ) ^ ε",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/382.lean#L104",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-382-02",
+   "label": "Erdos382.erdos_382.parts.ii",
+   "attribution": null,
+   "statement": "Let $u \\leq v$ be such that the largest prime dividing $\\prod_{u \\leq m \\leq v} m$ appears with\nexponent at least $2$. Can $v - u$ be arbitrarily large?\n\nThat is, for every $k$, is there such a pair with $v - u \\geq k$? Cambie gives a heuristic that\nsuggests the answer is yes.",
+   "source_tex": "",
+   "lean": "theorem erdos_382.parts.ii :\n    ∀ k : ℕ, ∃ u v : ℕ, LargestPrimeRepeated u v ∧ k ≤ v - u",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/382.lean#L117",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

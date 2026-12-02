@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-396",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 396",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/396",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/396.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-396-01",
+   "label": "Erdos396.erdos_396",
+   "attribution": null,
+   "statement": "Is it true that for every $k$ there exists $n$ such that\n$$\\prod_{0\\leq i\\leq k}(n-i) \\mid \\binom{2n}{n}?$$",
+   "source_tex": "",
+   "lean": "theorem erdos_396 : ∀ k : ℕ, ∃ n : ℕ, descFactorial n (k + 1) ∣ centralBinom n",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/396.lean#L37",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

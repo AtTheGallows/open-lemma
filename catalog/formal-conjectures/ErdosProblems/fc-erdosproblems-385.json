@@ -1,0 +1,61 @@
+{
+ "key": "fc-erdosproblems-385",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 385",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/385",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/385.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-385-01",
+   "label": "Erdos385.erdos_385.parts.i",
+   "attribution": null,
+   "statement": "Let $F(n) := \\max\\{m + p(m) \\mid m < n \\textrm{ composite}\\}$ where $p(m)$ is the least\nprime divisor of $m$. Is it true that $F(n)>n$ for all sufficiently large $n$?",
+   "source_tex": "",
+   "lean": "theorem erdos_385.parts.i : ∀ᶠ n in atTop, n < F n",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/385.lean#L58",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-385-02",
+   "label": "Erdos385.erdos_385.parts.ii",
+   "attribution": null,
+   "statement": "Let $F(n) := \\max\\{m + p(m) \\mid m < n \\textrm{ composite}\\}$ where $p(m)$ is the least\nprime divisor of $m$. Does $F(n) - n \\to \\infty$ as $n\\to\\infty$?",
+   "source_tex": "",
+   "lean": "theorem erdos_385.parts.ii : atTop.Tendsto (fun n ↦ F n - n) atTop",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/385.lean#L64",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-385-03",
+   "label": "Erdos385.erdos_385.variants.lb",
+   "attribution": null,
+   "statement": "A question of Erdős, Eggleton, and Selfridge, who write that in fact it is possible that\nthis quantity is always at least $n+(1-o(1))\\sqrt{n}$",
+   "source_tex": "",
+   "lean": "theorem erdos_385.variants.lb : ∃ (e : ℕ → ℝ) (he : e =o[atTop] (1 : ℕ → ℝ)),\n    ∀ n, n + (1 - e n) * √n ≤ F n",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/385.lean#L70",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

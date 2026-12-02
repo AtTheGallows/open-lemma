@@ -1,0 +1,61 @@
+{
+ "key": "fc-erdosproblems-1055",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 1055",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/1055",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/1055.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-1055-01",
+   "label": "Erdos1055.erdos_1055",
+   "attribution": null,
+   "statement": "A prime $p$ is in class $1$ if the only prime divisors of $p+1$ are\n$2$ or $3$. In general, a prime $p$ is in class $r$ if every prime factor\nof $p+1$ is in some class $\\leq r-1$, with equality for at least one prime factor.\nAre there infinitely many primes in each class?",
+   "source_tex": "",
+   "lean": "theorem erdos_1055 (r) : {p | p.Prime ∧ IsOfClass r p}.Infinite",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/1055.lean#L71",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-1055-02",
+   "label": "Erdos1055.erdos_1055.variants.erdos_limit",
+   "attribution": null,
+   "statement": "A prime $p$ is in class $1$ if the only prime divisors of $p+1$ are\n$2$ or $3$. In general, a prime $p$ is in class $r$ if every prime factor\nof $p+1$ is in some class $\\leq r-1$, with equality for at least one prime factor.\nIf $p_r$ is the least prime in class $r$, then how does $p_r^{1/r}$ behave?\nErdos conjectured that this tends to infinity.",
+   "source_tex": "",
+   "lean": "theorem erdos_1055.variants.erdos_limit :\n    Filter.atTop.Tendsto (fun r ↦ (p r : ℝ) ^ (1 / r : ℝ)) Filter.atTop",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/1055.lean#L80",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-1055-03",
+   "label": "Erdos1055.erdos_1055.variants.selfridge_limit",
+   "attribution": null,
+   "statement": "A prime $p$ is in class $1$ if the only prime divisors of $p+1$ are\n$2$ or $3$. In general, a prime $p$ is in class $r$ if every prime factor\nof $p+1$ is in some class $\\leq r-1$, with equality for at least one prime factor.\nIf $p_r$ is the least prime in class $r$, then how does $p_r^{1/r}$ behave?\nSelfridge conjectured that this is bounded.",
+   "source_tex": "",
+   "lean": "theorem erdos_1055.variants.selfridge_limit :\n    ∃ M, ∀ r, (p r : ℝ) ^ (1 / r : ℝ) ≤ M",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/1055.lean#L90",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

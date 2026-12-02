@@ -1,0 +1,61 @@
+{
+ "key": "fc-erdosproblems-790",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 790",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5 11",
+ "area": "Combinatorics",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/790",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/790.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-790-01",
+   "label": "Erdos790.erdos_790.parts.i",
+   "attribution": null,
+   "statement": "Let $l(n)$ be maximal such that if $A\\subset\\mathbb{Z}$ with $\\lvert A\\rvert=n$\nthen there exists a sum-free $B\\subseteq A$ with $\\lvert B\\rvert \\geq l(n)$ - that is,\n$B$ is such that there are no solutions to $a_1=a_2+\\cdots+a_r$\nwith $a_i\\in B$ all distinct.\nEstimate $l(n)$.\n\nThis is interpreted as asking for the order of growth of $l(n)$.",
+   "source_tex": "",
+   "lean": "theorem erdos_790.parts.i :\n    (fun n ↦ (l n : ℝ)) =Θ[atTop] erdos_790.parts.i.answer",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/790.lean#L67",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-790-02",
+   "label": "Erdos790.erdos_790.parts.iii",
+   "attribution": null,
+   "statement": "Is it true that $l(n)<n^{1-c}$ for some $c>0$?\nThe inequality is interpreted as holding for all sufficiently large $n$.",
+   "source_tex": "",
+   "lean": "theorem erdos_790.parts.iii :\n    ∃ c : ℝ, 0 < c ∧ ∀ᶠ n : ℕ in atTop,\n      (l n : ℝ) < (n : ℝ) ^ (1 - c)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/790.lean#L81",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-790-03",
+   "label": "Erdos790.erdos_790.variants.near_linear",
+   "attribution": null,
+   "statement": "Choi, Komlós and Szemerédi suggest in the closing paragraph of [CKS75]\nthat $l(n)\\geq n^{1-o(1)}$.",
+   "source_tex": "",
+   "lean": "theorem erdos_790.variants.near_linear :\n    ∀ ε : ℝ, 0 < ε → ∀ᶠ n : ℕ in atTop,\n      (n : ℝ) ^ (1 - ε) ≤ (l n : ℝ)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/790.lean#L104",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

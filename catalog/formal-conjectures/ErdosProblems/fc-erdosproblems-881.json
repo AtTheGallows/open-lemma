@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-881",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 881",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5 11",
+ "area": "Combinatorics",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/881",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/881.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-881-01",
+   "label": "Erdos881.erdos_881",
+   "attribution": null,
+   "statement": "Let `A ⊂ ℕ` be an additive basis of order `k` which is minimal in the sense that\nif `B ⊂ A` is any infinite set, then `A \\ B` is not a basis of order `k`.\n\nMust there exist an infinite `B ⊂ A` such that `A \\ B`\nis an additive basis of order `k + 1`?",
+   "source_tex": "",
+   "lean": "theorem erdos_881 :\n    ∀ (k : ℕ) (A : Set ℕ),\n      IsMinimalAsymptoticAddBasisOfOrder k A →\n        ∃ (B : Set ℕ), B ⊆ A ∧ B.Infinite ∧\n          (A \\ B).IsAsymptoticAddBasisOfOrder (k + 1)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/881.lean#L53",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

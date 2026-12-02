@@ -1,0 +1,75 @@
+{
+ "key": "fc-erdosproblems-288",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 288",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/288",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/288.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-288-01",
+   "label": "Erdos288.erdos_288",
+   "attribution": null,
+   "statement": "Is it true that there are only finitely many pairs of intervals $I_1$, $I_2$ such that\n$$\n\\sum_{n_1 \\in I_1} \\frac{1}{n_1} + \\sum_{n_2 \\in I_2} \\frac{1}{n_2} \\in \\mathbb{N}?\n$$",
+   "source_tex": "",
+   "lean": "theorem erdos_288 : Set.Finite { I : Fin 2 → ℕ+ × ℕ+ |\n    ∀ j, (I j).1 ≤ (I j).2 ∧\n      ∃ n : ℕ+, (∑ j : Fin 2, ∑ nⱼ ∈ Set.Icc (I j).1 (I j).2, (nⱼ⁻¹ : ℚ)) = n }",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/288.lean#L37",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-288-02",
+   "label": "Erdos288.erdos_288.variants.i2_card_eq_1",
+   "attribution": null,
+   "statement": "This is still open even if $|I_2| = 1$.",
+   "source_tex": "",
+   "lean": "theorem erdos_288.variants.i2_card_eq_1 : Set.Finite { (I, n₂) : (ℕ+ × ℕ+) × ℕ+ |\n    I.1 ≤ I.2 ∧ ∃ n : ℕ+, ∑ n₁ ∈ Set.Icc I.1 I.2, (n₁⁻¹ : ℚ) + (n₂⁻¹ : ℚ) = n }",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/288.lean#L46",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-288-03",
+   "label": "Erdos288.erdos_288.variants.k_intervals",
+   "attribution": null,
+   "statement": "It is perhaps true with two intervals replaced by any $k$ intervals.",
+   "source_tex": "",
+   "lean": "theorem erdos_288.variants.k_intervals : ∀ k, Set.Finite { I : Fin k → ℕ+ × ℕ+ |\n    ∀ j, (I j).1 ≤ (I j).2 ∧\n      ∃ n : ℕ+, (∑ j : Fin k, ∑ nⱼ ∈ Set.Icc (I j).1 (I j).2, (nⱼ⁻¹ : ℚ)) = n }",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/288.lean#L54",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-288-04",
+   "label": "Erdos288.erdos_288.variants.exists_k_gt_2",
+   "attribution": null,
+   "statement": "Is it true for any $k > 2$ that only finitely many $k$ intervals satisfy this condition?",
+   "source_tex": "",
+   "lean": "theorem erdos_288.variants.exists_k_gt_2 :\n    ∃ k > 2, Set.Finite { I : Fin k → ℕ+ × ℕ+ |\n      ∀ j, (I j).1 ≤ (I j).2 ∧\n        ∃ n : ℕ+, (∑ j : Fin k, ∑ nⱼ ∈ Set.Icc (I j).1 (I j).2, (nⱼ⁻¹ : ℚ)) = n }",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/288.lean#L63",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

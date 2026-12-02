@@ -1,0 +1,75 @@
+{
+ "key": "fc-wikipedia-fermat",
+ "source": "formal-conjectures",
+ "title": "Open questions about Fermat numbers",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Classic Conjectures",
+ "abstract": "",
+ "url": "https://en.wikipedia.org/wiki/Fermat_number",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/Fermat.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-wikipedia-fermat-01",
+   "label": "Fermat.fermat_number_are_composite",
+   "attribution": null,
+   "statement": "Are Fermat numbers composite for all `n > 4`?",
+   "source_tex": "",
+   "lean": "theorem fermat_number_are_composite : ∀ n > 4, ¬Prime n.fermatNumber",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/Fermat.lean#L34",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-wikipedia-fermat-02",
+   "label": "Fermat.infinite_fermat_primes",
+   "attribution": null,
+   "statement": "Are there infinitely many Fermat primes?",
+   "source_tex": "",
+   "lean": "theorem infinite_fermat_primes : Infinite {n : ℕ | Prime n.fermatNumber}",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/Fermat.lean#L41",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-wikipedia-fermat-03",
+   "label": "Fermat.infinite_fermat_composite",
+   "attribution": null,
+   "statement": "Are there infinitely many composite Fermat numbers?",
+   "source_tex": "",
+   "lean": "theorem infinite_fermat_composite : Infinite {n : ℕ | ¬Prime n.fermatNumber}",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/Fermat.lean#L48",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-wikipedia-fermat-04",
+   "label": "Fermat.exists_fermat_not_squarefree",
+   "attribution": null,
+   "statement": "Does a Fermat number exist that is not square-free?",
+   "source_tex": "",
+   "lean": "theorem exists_fermat_not_squarefree : ∃ n : ℕ, ¬Squarefree n.fermatNumber",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/Fermat.lean#L55",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "key": "fc-oeis-38771",
+ "source": "formal-conjectures",
+ "title": "Smallest composite $c$ such that $\\textrm{primorial}(n) + c$ is prime",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "OEIS Conjectures",
+ "abstract": "",
+ "url": "https://oeis.org/A038771",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/38771.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-oeis-38771-01",
+   "label": "OeisA38771.conjecture1",
+   "attribution": null,
+   "statement": "Conjecture:\n$\\liminf_{n \\to \\infty} \\frac{a(n)}{p_{n+1}^2} = 1 <$\n$\\limsup_{n \\to \\infty} \\frac{a(n)}{p_{n+1}^2} = 2$.\n- Charles R Greathouse IV and Thomas Ordowski, Apr 24 2015",
+   "source_tex": "",
+   "lean": "theorem conjecture1 :\n    let p_next_sq (n : ℕ) : ℝ := ((Nat.nth Nat.Prime n : ℝ)) ^ 2\n    let seq (n : ℕ) : ℝ := (a n : ℝ) / p_next_sq n\n    (liminf seq atTop = 1) ∧ (limsup seq atTop = 2)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/38771.lean#L139",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-oeis-38771-02",
+   "label": "OeisA38771.conjecture2",
+   "attribution": null,
+   "statement": "All the terms in this sequence have exactly two prime factors.\nThis conjecture is true for the first 133 terms.\n- Dmitry Kamenetsky, Jan 06 2019",
+   "source_tex": "",
+   "lean": "theorem conjecture2 (n : ℕ) : (a n).IsSemiprime",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/38771.lean#L151",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

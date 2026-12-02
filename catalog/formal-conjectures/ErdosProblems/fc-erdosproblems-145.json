@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-145",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 145",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/145",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/145.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-145-01",
+   "label": "Erdos145.erdos_145",
+   "attribution": null,
+   "statement": "Let $s_1 < s_2 < \\cdots$ be the sequence of squarefree numbers. Is it true that, for any\n$\\alpha\\geq 0$,\n$$\n\\lim_{x\\to\\infty} \\frac{1}{x}\\sum_{s_n\\leq x}(s_{n+1}-s_n)^\\alpha\n$$\nexists?",
+   "source_tex": "",
+   "lean": "theorem erdos_145 :\n    ∀ α ≥ (0 : ℝ), ∃ β : ℝ,\n      atTop.Tendsto (fun x : ℝ ↦ 1 / x * ∑ n ∈ A x, (s (n + 1) - s n : ℝ) ^ α) (𝓝 β)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/145.lean#L49",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

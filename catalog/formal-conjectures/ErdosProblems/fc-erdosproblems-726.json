@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-726",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 726",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/726",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/726.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-726-01",
+   "label": "Erdos726.erdos_726",
+   "attribution": null,
+   "statement": "As $n\\to \\infty$ ranges over integers\n$\\sum_{p\\leq n}1_{n\\in (p/2,p)\\pmod{p}}\\frac{1}{p}\\sim \\frac{\\log\\log n}{2}$?\n\nA conjecture of Erdős, Graham, Ruzsa, and Straus [EGRS75].\n\nBy $n\\in (p/2,p)\\pmod{p}$ we mean $n\\equiv r\\pmod{p}$ for some integer $r$ with $p/2<r<p$.\nThe remainder `n % p` is computed in `ℕ` before casting to `ℝ`.",
+   "source_tex": "",
+   "lean": "theorem erdos_726 :\n    (fun n : ℕ ↦ ∑ p ∈ (range (n + 1)).filter\n        (fun p : ℕ ↦ p.Prime ∧ (p : ℝ) / 2 < ((n % p : ℕ) : ℝ)),\n      (1 : ℝ) / (p : ℝ))\n    ~[atTop] (fun n : ℕ ↦ Real.log (Real.log (n : ℝ)) / 2)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/726.lean#L46",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

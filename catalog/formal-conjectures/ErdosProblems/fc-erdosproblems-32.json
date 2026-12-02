@@ -1,0 +1,47 @@
+{
+ "key": "fc-erdosproblems-32",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 32",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/32",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/32.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-32-01",
+   "label": "Erdos32.erdos_32",
+   "attribution": null,
+   "statement": "Does there exist a set $A \\subseteq \\mathbb{N}$ such that $|A \\cap \\{1, \\ldots, N\\}| = o((\\log N)^2)$\nand every sufficiently large integer can be written as $p + a$ for some prime $p$ and $a \\in A$?",
+   "source_tex": "",
+   "lean": "theorem erdos_32 : ∃ A : Set ℕ,\n    IsAdditiveComplementToPrimes A ∧\n    (fun N => (((Finset.Icc 1 N).filter (· ∈ A)).card : ℝ)) =o[atTop]\n      fun N => (Real.log N) ^ 2",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/32.lean#L74",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-32-02",
+   "label": "Erdos32.erdos_32.variants.log_bound",
+   "attribution": null,
+   "statement": "Can the bound $O(\\log N)$ be achieved for an additive complement to the primes? [Guy04] writes\nthat Erdős offered \\$50 for the solution.",
+   "source_tex": "",
+   "lean": "theorem erdos_32.variants.log_bound : ∃ A : Set ℕ,\n    IsAdditiveComplementToPrimes A ∧\n    (fun N => (((Finset.Icc 1 N).filter (· ∈ A)).card : ℝ)) =O[atTop]\n      fun N => Real.log N",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/32.lean#L86",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

@@ -1,0 +1,75 @@
+{
+ "key": "fc-oeis-79727",
+ "source": "formal-conjectures",
+ "title": "$a(n) = \\sum_{k=0}^n \\binom{2k}{k}^3$",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "OEIS Conjectures",
+ "abstract": "",
+ "url": "https://oeis.org/A079727",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/79727.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-oeis-79727-01",
+   "label": "OeisA79727.conjecture1",
+   "attribution": null,
+   "statement": "Conjecture 1 (Peter Bala, 2024):\nIf prime $p$ is in A003625 then $a(p^2) \\equiv 8 + p^2 \\pmod{p^3}$.",
+   "source_tex": "",
+   "lean": "theorem conjecture1 (p : ℕ) (hp : OeisA3625.A p) :\n    a (p ^ 2) ≡ 8 + p ^ 2 [MOD p ^ 3]",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/79727.lean#L68",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-oeis-79727-02",
+   "label": "OeisA79727.conjecture2",
+   "attribution": null,
+   "statement": "Conjecture 2 (Peter Bala, 2024):\nIf prime $p$ is in A003625 then $a(p(p-1)) \\equiv p^2 \\pmod{p^3}$.",
+   "source_tex": "",
+   "lean": "theorem conjecture2 (p : ℕ) (hp : OeisA3625.A p) :\n    a (p * (p - 1)) ≡ p ^ 2 [MOD p ^ 3]",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/79727.lean#L77",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-oeis-79727-03",
+   "label": "OeisA79727.conjecture3",
+   "attribution": null,
+   "statement": "Conjecture 3 (Peter Bala, 2024):\nIf prime $p$ is in A003625 then $a((p^2-1)/2) \\equiv p^2 \\pmod{p^4}$.",
+   "source_tex": "",
+   "lean": "theorem conjecture3 (p : ℕ) (hp : OeisA3625.A p) :\n    a ((p ^ 2 - 1) / 2) ≡ p ^ 2 [MOD p ^ 4]",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/79727.lean#L86",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-oeis-79727-04",
+   "label": "OeisA79727.conjecture4",
+   "attribution": null,
+   "statement": "Conjecture 4 (Peter Bala, 2024):\nIf $n$ is a product of distinct primes from A003625 then $a((n-1)/2)$ is divisible by $n^2$.",
+   "source_tex": "",
+   "lean": "theorem conjecture4 (S : Finset ℕ) (hS : ∀ p ∈ S, OeisA3625.A p) :\n    (∏ p ∈ S, p) ^ 2 ∣ a ((∏ p ∈ S, p - 1) / 2)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/79727.lean#L95",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

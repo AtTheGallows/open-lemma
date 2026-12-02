@@ -1,0 +1,33 @@
+{
+ "key": "fc-oeis-401006",
+ "source": "formal-conjectures",
+ "title": "Decimal concatenation of a cofactor and the largest prime factor",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "OEIS Conjectures",
+ "abstract": "",
+ "url": "https://oeis.org/A401006",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/401006.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-oeis-401006-01",
+   "label": "OeisA401006.eventually_prime",
+   "attribution": null,
+   "statement": "If we start at $n \\ge 2$, and repeatedly apply the map $k \\mapsto a(k)$, we will eventually\nreach a prime, which is then a fixed point.\n\n— OEIS A401006",
+   "source_tex": "",
+   "lean": "theorem eventually_prime : ∀ n : ℕ, 2 ≤ n → ReachesPrime n",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/401006.lean#L214",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

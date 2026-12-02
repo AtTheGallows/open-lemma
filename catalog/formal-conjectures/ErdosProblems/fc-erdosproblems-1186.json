@@ -1,0 +1,47 @@
+{
+ "key": "fc-erdosproblems-1186",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 1186",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5 11",
+ "area": "Combinatorics",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/1186",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/1186.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-1186-01",
+   "label": "Erdos1186.erdos_1186",
+   "attribution": null,
+   "statement": "Let $\\delta_k$ be such that in any $2$-colouring of $\\{1,\\ldots,n\\}$ there exist at least\n$(\\delta_k+o(1))n^2$ many monochromatic $k$-term arithmetic progressions. Give reasonable bounds\n(or even an asymptotic formula) for $\\delta_k$.\n\nWe read \"reasonable bounds\" as determining the order of magnitude of $\\delta_k$ as $k \\to \\infty$.",
+   "source_tex": "",
+   "lean": "theorem erdos_1186 : δ =Θ[atTop] erdos_1186.answer",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/1186.lean#L92",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-1186-02",
+   "label": "Erdos1186.erdos_1186.variants.prs_conjecture",
+   "attribution": null,
+   "statement": "Parrilo, Robertson, and Saracino [PRS08] have proved\n$$0.0511\\approx \\frac{1675}{32768}\\leq \\delta_3 \\leq \\frac{117}{2192}\\approx 0.0533,$$\nand conjectured the upper bound is correct.\n\nThis is the conjecture $\\delta_3 = \\frac{117}{2192}$.",
+   "source_tex": "",
+   "lean": "theorem erdos_1186.variants.prs_conjecture : δ 3 = 117 / 2192",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/1186.lean#L130",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

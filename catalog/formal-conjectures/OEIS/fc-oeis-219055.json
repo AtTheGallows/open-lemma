@@ -1,0 +1,47 @@
+{
+ "key": "fc-oeis-219055",
+ "source": "formal-conjectures",
+ "title": "Representations of $n$ using prime pairs with prime gaps of $6$",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "OEIS Conjectures",
+ "abstract": "",
+ "url": "https://oeis.org/A219055",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/219055.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-oeis-219055-01",
+   "label": "OeisA219055.conjecture_1",
+   "attribution": null,
+   "statement": "Conjecture: $a(n) > 0$ for all even $n > 8012$ and odd $n > 15727$.",
+   "source_tex": "",
+   "lean": "theorem conjecture_1 (n : ℕ) (hn : (Even n ∧ 8012 < n) ∨ (Odd n ∧ 15727 < n)) : a n > 0",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/219055.lean#L63",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-oeis-219055-02",
+   "label": "OeisA219055.conjecture_2",
+   "attribution": null,
+   "statement": "Conjecture: For any two multiples $d_1$ and $d_2$ of\n$6$, all sufficiently large integers $n$ can be written as $p + q(3 - (-1)^n)/2$ with $p > q$ and\n$p, q, p - d_1, q + d_2$ all prime.\n- _Zhi-Wei Sun_",
+   "source_tex": "",
+   "lean": "theorem conjecture_2 (d₁ d₂ : ℤ) (hd₁ : 6 ∣ d₁) (hd₂ : 6 ∣ d₂) :\n    ∃ N : ℕ, ∀ n : ℕ, N ≤ n →\n      ∃ p q p' q' : ℕ, q < p ∧ p.Prime ∧ q.Prime ∧ p'.Prime ∧ q'.Prime ∧\n        (p : ℤ) - d₁ = p' ∧ (q : ℤ) + d₂ = q' ∧ n = p + (1 + n % 2) * q",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/219055.lean#L73",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

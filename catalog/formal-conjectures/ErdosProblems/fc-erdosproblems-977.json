@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-977",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 977",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/977",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/977.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-977-01",
+   "label": "Erdos977.erdos_977.variants.factorial",
+   "attribution": null,
+   "statement": "In [Er65b] Erdős also asks about $P(n!+1)$: is it true that $P(n!+1)/n\\to\\infty$? This appears to\nbe open still. Murty and Wong [MuWo02] proved that $P(n!+1)>(1+o(1))n\\log n$ assuming the abc\nconjecture.",
+   "source_tex": "",
+   "lean": "theorem erdos_977.variants.factorial :\n    Tendsto (fun n : ℕ ↦ (Nat.maxPrimeFac (n.factorial + 1) : ℝ) / n) atTop atTop",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/977.lean#L81",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-593",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 593",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5",
+ "area": "Combinatorics",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/593",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/593.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-593-01",
+   "label": "Erdos593.erdos_593",
+   "attribution": null,
+   "statement": "**Erdős Problem 593 (\\$500)**: Characterize those finite 3-uniform hypergraphs which appear\nin every 3-uniform hypergraph of chromatic number $> \\aleph_0$.\n\nThe answer is the set of obligatory finite 3-uniform hypergraphs, represented here on the\nlabelled vertex sets `Fin n`.\n\nTwo-colorability (Property B) is a necessary condition, see\n`erdos_593.variants.obligatory_implies_two_colorable`, but it is not sufficient: two triples\nsharing a pair form a 2-colorable hypergraph that is not obligatory, see\n`erdos_593.variants.common_pair_not_obligatory`. In the graph case ($r = 2$) the problem is\ncompletely solved by Erdős–Galvin–Hajnal [EGH75]: the obligatory graphs are exactly the finite\nbipartite graphs.\n\nA resolution has been claimed by E. Li (arXiv:2606.24882, 2026); at the time of writing\nerdosproblems.com still lists the problem as open.",
+   "source_tex": "",
+   "lean": "theorem erdos_593 :\n    {p : Σ n : ℕ, UniformHypergraph (Fin n) 3 | p.2.IsObligatory} = erdos_593.answer",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/593.lean#L64",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

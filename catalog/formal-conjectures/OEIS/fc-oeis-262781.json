@@ -1,0 +1,61 @@
+{
+ "key": "fc-oeis-262781",
+ "source": "formal-conjectures",
+ "title": "Representations of $n$ as $x^2 + \\phi(y^2) + \\phi(z^2)$",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "OEIS Conjectures",
+ "abstract": "",
+ "url": "https://oeis.org/A262781",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/262781.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-oeis-262781-01",
+   "label": "OeisA262781.conjecture_1",
+   "attribution": null,
+   "statement": "Conjecture (i): $a(n) > 0$ for all $n > 6$.",
+   "source_tex": "",
+   "lean": "theorem conjecture_1 (n : ℕ) (hn : 6 < n) : 0 < a n",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/262781.lean#L69",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-oeis-262781-02",
+   "label": "OeisA262781.conjecture_2",
+   "attribution": null,
+   "statement": "Conjecture (i): $a(n) = 1$ only for\n$n = 3, 5, 9, 10, 17, 20, 24, 25, 31, 36, 45, 73, 80, 101, 136, 145, 388, 649$.",
+   "source_tex": "",
+   "lean": "theorem conjecture_2 (n : ℕ) :\n    a n = 1 ↔ n ∈ singletons",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/262781.lean#L77",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-oeis-262781-03",
+   "label": "OeisA262781.conjecture_3",
+   "attribution": null,
+   "statement": "Conjecture (ii): For any integer $n > 4$, we can write $2n$ as $\\phi(p^2) + \\phi(x^2) + \\phi(y^2)$\nwith $p$ prime and $p \\le x \\le y$.",
+   "source_tex": "",
+   "lean": "theorem conjecture_3 (n : ℕ) (hn : 4 < n) :\n    ∃ p x y : ℕ, p.Prime ∧ p ≤ x ∧ x ≤ y ∧\n      2 * n = Nat.totient (p ^ 2) + Nat.totient (x ^ 2) + Nat.totient (y ^ 2)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/262781.lean#L86",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

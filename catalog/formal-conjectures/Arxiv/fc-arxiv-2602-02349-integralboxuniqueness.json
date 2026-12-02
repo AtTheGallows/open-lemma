@@ -1,0 +1,33 @@
+{
+ "key": "fc-arxiv-2602-02349-integralboxuniqueness",
+ "source": "formal-conjectures",
+ "title": "Uniqueness of minimum-surface integral boxes",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11 52",
+ "area": "Number Theory",
+ "subarea": "Formalized Papers",
+ "abstract": "",
+ "url": "https://arxiv.org/abs/2602.02349",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Arxiv/2602.02349/IntegralBoxUniqueness.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-arxiv-2602-02349-integralboxuniqueness-01",
+   "label": "Arxiv.«2602.02349».minimum_surface_box_unique",
+   "attribution": null,
+   "statement": "Is the sorted tuple of edge lengths of a minimum-surface integral box unique for every\npositive volume and every dimension at least two? Rotgé and Tenenbaum write:\n\"We leave this question open for the time being\" after discussing uniqueness of $(P_{n,k})$.",
+   "source_tex": "",
+   "lean": "theorem minimum_surface_box_unique :\n    ∀ n : ℕ, 1 ≤ n → ∀ k : ℕ, 2 ≤ k → ∃! d : SideTuple n k, IsMinimizer d",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Arxiv/2602.02349/IntegralBoxUniqueness.lean#L140",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

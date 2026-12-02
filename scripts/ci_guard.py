@@ -45,11 +45,11 @@ def module_of(pid: str) -> str:
 
 
 def in_catalog(pid: str) -> bool:
-    arxiv = pid.rsplit("-", 1)[0]
-    f = ROOT / "catalog" / "papers" / arxiv[:4] / f"{arxiv}.json"
-    if not f.exists():
-        return False
-    return any(p["id"] == pid for p in json.loads(f.read_text(encoding="utf-8"))["problems"])
+    key = pid.rsplit("-", 1)[0]
+    for f in (ROOT / "catalog").rglob(f"{key}.json"):
+        if any(p["id"] == pid for p in json.loads(f.read_text(encoding="utf-8"))["problems"]):
+            return True
+    return False
 
 
 def main() -> int:

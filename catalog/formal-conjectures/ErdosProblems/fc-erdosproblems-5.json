@@ -1,0 +1,61 @@
+{
+ "key": "fc-erdosproblems-5",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 5",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/5",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/5.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-5-01",
+   "label": "Erdos5.erdos_5",
+   "attribution": null,
+   "statement": "Let $C\\geq 0$. Is there an infinite sequence of $n_i$ such that\n$$\\lim_{i\\to \\infty}\\frac{p_{n_i+1}-p_{n_i}}{\\log n_i}=C?$$\n\nWe formalise \"an infinite sequence of $n_i$\" as a strictly monotone sequence of indices\n`n : ℕ → ℕ`. Note that the numerator is the gap between the two *consecutive* primes\n$p_{n_i}$ and $p_{n_i+1}$, which is `primeGap (n i)`, and not the gap between the primes\nindexed by two consecutive members of the sequence.",
+   "source_tex": "",
+   "lean": "theorem erdos_5 : ∀ C : ℝ, 0 ≤ C →\n    ∃ n : ℕ → ℕ, StrictMono n ∧ Tendsto (fun i => normalizedGap (n i)) atTop (𝓝 C)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/5.lean#L84",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-5-02",
+   "label": "Erdos5.erdos_5.variants.limit_point_set",
+   "attribution": null,
+   "statement": "Let $S$ be the set of limit points of $(p_{n+1}-p_n)/\\log n$. This problem asks whether\n$S=[0,\\infty]$.\n\nSince $\\infty\\in S$ is known (see `erdos_5.variants.westzynthius`), the open content is the\nequality of the finite part of $S$ with $[0,\\infty)$.",
+   "source_tex": "",
+   "lean": "theorem erdos_5.variants.limit_point_set : limitPointSet = Ici 0",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/5.lean#L96",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-5-03",
+   "label": "Erdos5.erdos_5.variants.dense",
+   "attribution": null,
+   "statement": "In [Er65b], [Er85c], and [Er97c] Erdős asks whether $S$ is everywhere dense (but Weisenberg\nnotes that clearly $S$ is closed so this is equivalent to asking whether $S=[0,\\infty]$).",
+   "source_tex": "",
+   "lean": "theorem erdos_5.variants.dense : Ici (0 : ℝ) ⊆ closure limitPointSet",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/5.lean#L207",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

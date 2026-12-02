@@ -1,0 +1,33 @@
+{
+ "key": "fc-oeis-5258",
+ "source": "formal-conjectures",
+ "title": "Apéry numbers",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11 12",
+ "area": "Number Theory",
+ "subarea": "OEIS Conjectures",
+ "abstract": "",
+ "url": "https://oeis.org/A005258",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/5258.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-oeis-5258-01",
+   "label": "OeisA5258.conjecture",
+   "attribution": null,
+   "statement": "For each $n = 1, 2, 3, \\dots$ the polynomial\n$a_n(x) = \\sum_{k=0}^n \\binom{n}{k}^2 \\binom{n+k}{k} x^k$\nis irreducible over the field of rational numbers.\n- Zhi-Wei Sun, Mar 21 2013",
+   "source_tex": "",
+   "lean": "theorem conjecture (n : ℕ) (hn : 1 ≤ n) : Irreducible (aperyPoly n)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/5258.lean#L67",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-785",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 785",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/785",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/785.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-785-01",
+   "label": "Erdos785.erdos_785.variants.chen_conjecture",
+   "attribution": null,
+   "statement": "Chen conjectures that this should be true with $3/2$.",
+   "source_tex": "",
+   "lean": "theorem erdos_785.variants.chen_conjecture :\n    ∀ A B : Set ℕ, A.Infinite → B.Infinite → 0 ∉ A → 0 ∉ B → IsAdditiveComplement A B →\n      limsup (fun x : ℕ => ((counting A x * counting B x : ℝ) / (x : ℝ) : EReal)) atTop\n          < ((3 / 2 : ℝ) : EReal) →\n        Tendsto (fun x : ℕ => (counting A x * counting B x : ℝ) - (x : ℝ)) atTop atTop",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/785.lean#L184",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

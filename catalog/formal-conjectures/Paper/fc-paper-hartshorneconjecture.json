@@ -1,0 +1,33 @@
+{
+ "key": "fc-paper-hartshorneconjecture",
+ "source": "formal-conjectures",
+ "title": "Hartshorne's conjecture on Vector Bundles",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 14",
+ "area": "Algebraic Geometry",
+ "subarea": "Formalized Papers",
+ "abstract": "",
+ "url": "https://projecteuclid.org/journals/bulletin-of-the-american-mathematical-society-new-series/volume-80/issue-6/Varieties-of-small-codimension-in-projective-space/bams/1183535999.full",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Paper/HartshorneConjecture.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-paper-hartshorneconjecture-01",
+   "label": "AlgebraicGeometry.Scheme.harthshorne_conjecture",
+   "attribution": null,
+   "statement": "There are no indecomposable vector bundles of rank 2 on $\\mathbb{P}^n$ for $n \\ge 7$.\nThis is Conjecture 6.3 in [Har1974].",
+   "source_tex": "",
+   "lean": "theorem harthshorne_conjecture (n : ℕ) (hn : 7 ≤ n)\n    (𝓕 : VectorBundles ℙ(Fin (n + 1); Spec (.of ℂ)))\n    (h𝓕 : 𝓕.rank = 2) :\n    Nonempty (𝓕.Splitting (Fin 2))",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Paper/HartshorneConjecture.lean#L85",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

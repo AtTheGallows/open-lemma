@@ -1,0 +1,47 @@
+{
+ "key": "fc-oeis-63880",
+ "source": "formal-conjectures",
+ "title": "Conjectures associated with A063880",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "OEIS Conjectures",
+ "abstract": "",
+ "url": "https://oeis.org/A063880",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/63880.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-oeis-63880-01",
+   "label": "OeisA63880.mod_216_of_a",
+   "attribution": null,
+   "statement": "All members of the sequence satisfy $n \\equiv 108 \\pmod{216}$.",
+   "source_tex": "",
+   "lean": "theorem mod_216_of_a {n : ℕ} (h : A n) : n % 216 = 108",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/63880.lean#L86",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-oeis-63880-02",
+   "label": "OeisA63880.unique_primitive_108",
+   "attribution": null,
+   "statement": "$108$ is the only primitive term.",
+   "source_tex": "",
+   "lean": "theorem unique_primitive_108 {n : ℕ} (h : IsPrimitiveTerm n) : n = 108",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/63880.lean#L220",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

@@ -1,0 +1,75 @@
+{
+ "key": "fc-erdosproblems-766",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 766",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5",
+ "area": "Combinatorics",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/766",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/766.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-766-01",
+   "label": "Erdos766.erdos_766.parts.i",
+   "attribution": null,
+   "statement": "Let $f(n;k,l)=\\min \\mathrm{ex}(n;G)$, where $G$ ranges over all graphs with $k$ vertices and $l$\nedges.\n\nGive good estimates for $f(n;k,l)$ in the range $k<l\\leq k^2/4$.\n\nIn [Er64c, p. 33] this question is asked for $f_1(n;k,l)$ (`Erdos766.forcingNumber`), which\nforces at least one graph with $k$ vertices and $l$ edges rather than one fixed graph; we follow\nthe source. The question for the function of erdosproblems.com is\n`Erdos766.erdos_766.variants.minExtremalNumber_estimate`.",
+   "source_tex": "",
+   "lean": "theorem erdos_766.parts.i :\n    ∀ k l : ℕ, k < l → l ≤ k ^ 2 / 4 →\n      (fun n ↦ (forcingNumber n k l : ℝ)) =Θ[atTop] erdos_766.parts.i.answer k l",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/766.lean#L105",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-766-02",
+   "label": "Erdos766.erdos_766.parts.ii",
+   "attribution": null,
+   "statement": "For fixed $k$ and large $n$ is $f(n;k,l)$ a strictly monotone function of $l$?\n\nAs in `Erdos766.erdos_766.parts.i`, $f$ is $f_1$ of [Er64c], and we use the range\n$k<l\\leq k^2/4$ in which the question is asked there; here `k ^ 2 / 4` is $\\lfloor k^2/4\\rfloor$.\nThe question for the function of erdosproblems.com is\n`Erdos766.erdos_766.variants.minExtremalNumber_strictMonoOn`.",
+   "source_tex": "",
+   "lean": "theorem erdos_766.parts.ii :\n    ∀ k : ℕ, ∀ᶠ n : ℕ in atTop,\n      StrictMonoOn (forcingNumber n k) (Set.Ioc k (k ^ 2 / 4))",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/766.lean#L119",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-766-03",
+   "label": "Erdos766.erdos_766.variants.minExtremalNumber_estimate",
+   "attribution": null,
+   "statement": "The estimate question of `Erdos766.erdos_766.parts.i` for the function\n$\\min \\mathrm{ex}(n;G)$ of erdosproblems.com (`Erdos766.minExtremalNumber`).",
+   "source_tex": "",
+   "lean": "theorem erdos_766.variants.minExtremalNumber_estimate :\n    ∀ k l : ℕ, k < l → l ≤ k ^ 2 / 4 →\n      (fun n ↦ ((minExtremalNumber n k l).toNat : ℝ)) =Θ[atTop]\n        erdos_766.variants.minExtremalNumber_estimate.answer k l",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/766.lean#L144",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-766-04",
+   "label": "Erdos766.erdos_766.variants.minExtremalNumber_strictMonoOn",
+   "attribution": null,
+   "statement": "The monotonicity question of `Erdos766.erdos_766.parts.ii` for the function\n$\\min \\mathrm{ex}(n;G)$ of erdosproblems.com (`Erdos766.minExtremalNumber`).",
+   "source_tex": "",
+   "lean": "theorem erdos_766.variants.minExtremalNumber_strictMonoOn :\n    ∀ k : ℕ, ∀ᶠ n : ℕ in atTop,\n      StrictMonoOn (minExtremalNumber n k) (Set.Ioc k (k ^ 2 / 4))",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/766.lean#L155",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-1038",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 1038",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 28",
+ "area": "Analysis & Dynamics",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/1038",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/1038.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-1038-01",
+   "label": "Erdos1038.erdos_1038.parts.i",
+   "attribution": null,
+   "statement": "What is the infimum of `|{x ∈ ℝ : |f x| < 1}|` over all nonconstant monic polynomials `f` such\nthat all of its roots are real and contained in `[-1,1]`?",
+   "source_tex": "",
+   "lean": "theorem erdos_1038.parts.i : erdos_1038.parts.i.answer =\n    ⨅ f : {f : Polynomial ℝ // f.Monic ∧ f ≠ 1 ∧\n    (f.roots.filter fun x => x ∈ Set.Icc (-1 : ℝ) 1).card = f.natDegree},\n    volume {x | |f.1.eval x| < 1}",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/1038.lean#L44",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

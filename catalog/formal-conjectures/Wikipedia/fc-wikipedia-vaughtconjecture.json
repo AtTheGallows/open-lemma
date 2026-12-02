@@ -1,0 +1,33 @@
+{
+ "key": "fc-wikipedia-vaughtconjecture",
+ "source": "formal-conjectures",
+ "title": "Vaught conjecture",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 3",
+ "area": "Logic",
+ "subarea": "Classic Conjectures",
+ "abstract": "",
+ "url": "https://en.wikipedia.org/wiki/Vaught_conjecture",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/VaughtConjecture.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-wikipedia-vaughtconjecture-01",
+   "label": "VaughtConjecture.vaught_conjecture",
+   "attribution": null,
+   "statement": "The Vaught conjecture states that for a countable language L and a complete L-Theory T\nthe number of countable models of T (up to isomorphism) is finite, $\\aleph_0$ or $2^{\\aleph_0}$.",
+   "source_tex": "",
+   "lean": "theorem vaught_conjecture {L : FirstOrder.Language} (hL : Countable L.Symbols)\n                          {T : L.Theory} (hT : T.IsComplete) :\n  numberOfCountableModels T ≤ Cardinal.aleph0 ∨ numberOfCountableModels T = Cardinal.continuum",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/VaughtConjecture.lean#L44",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "key": "fc-oeis-120424",
+ "source": "formal-conjectures",
+ "title": "Half-Fibonacci sequence",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "OEIS Conjectures",
+ "abstract": "",
+ "url": "https://oeis.org/A120424",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/120424.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-oeis-120424-01",
+   "label": "OeisA120424.conjecture1",
+   "attribution": null,
+   "statement": "Conjecture (1): The natural density of even terms in the sequence is $1/2$.",
+   "source_tex": "",
+   "lean": "theorem conjecture1 :\n    Filter.Tendsto (fun n : ℕ => ((Finset.filter (fun k => a k % 2 = 0) (Finset.range n)).card\n        : ℝ) / (n : ℝ))\n      Filter.atTop (nhds (1 / 2 : ℝ))",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/120424.lean#L66",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-oeis-120424-02",
+   "label": "OeisA120424.conjecture2",
+   "attribution": null,
+   "statement": "Conjecture (2): There are infinitely many consecutive pairs that differ by 1.",
+   "source_tex": "",
+   "lean": "theorem conjecture2 :\n    Set.Infinite {n : ℕ | a (n + 1) = a n + 1 ∨ a n = a (n + 1) + 1}",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/120424.lean#L75",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

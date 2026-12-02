@@ -1,0 +1,75 @@
+{
+ "key": "fc-greensopenproblems-37",
+ "source": "formal-conjectures",
+ "title": "Ben Green's Open Problem 37",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5 11",
+ "area": "Combinatorics",
+ "subarea": "Green's Open Problems",
+ "abstract": "",
+ "url": "https://people.maths.ox.ac.uk/greenbj/papers/open-problems.pdf#problem.37",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/GreensOpenProblems/37.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-greensopenproblems-37-01",
+   "label": "Green37.green_37",
+   "attribution": null,
+   "statement": "Given a natural number `N`, what is the smallest size of a subset of `ℕ` that contains, for each `d = 1, …, N`,\nan arithmetic progression of length `k` with common difference `d`.",
+   "source_tex": "",
+   "lean": "theorem green_37 (N k : ℕ) :\n    IsLeast { m | ∃ A : Finset ℕ, A.card = m ∧ IsAPCover (A : Set ℕ) N k }\n      (green_37.answer N k)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/GreensOpenProblems/37.lean#L53",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-greensopenproblems-37-02",
+   "label": "Green37.green_37_asymptotic",
+   "attribution": null,
+   "statement": "Asymptotic version: determine the asymptotic behavior of `m(N, k)` as `N` grows.\nThe solver should determine a function `f : ℕ → ℕ → ℝ` such that, for each `k`,\n`f k` eventually equals `(fun N ↦ (m N k : ℝ))`.",
+   "source_tex": "",
+   "lean": "theorem green_37_asymptotic (k : ℕ) :\n    ∀ᶠ N in atTop, (m N k : ℝ) = green_37_asymptotic.answer k N",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/GreensOpenProblems/37.lean#L66",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-greensopenproblems-37-03",
+   "label": "Green37.green_37_theta",
+   "attribution": null,
+   "statement": "Determine, for each `k`, the asymptotic equivalence class (theta) of `m(N, k)` as `N` grows.",
+   "source_tex": "",
+   "lean": "theorem green_37_theta (k : ℕ) :\n    (fun N ↦ (m N k : ℝ)) =Θ[atTop] green_37_theta.answer k",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/GreensOpenProblems/37.lean#L74",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-greensopenproblems-37-04",
+   "label": "Green37.green_37_lower_bound",
+   "attribution": null,
+   "statement": "Writing `F_k(N)` for `m(N, k)`, Green conjectures that `F_k(N) ≫_k N^(1 - c_k)` for some\nsequence `c_k` with `c_k → 0` as `k → ∞`.\nThe restriction to `0 < k` excludes the degenerate case `m(N, 0) = 0`.",
+   "source_tex": "",
+   "lean": "theorem green_37_lower_bound :\n    ∃ c : ℕ → ℝ, Tendsto c atTop (nhds 0) ∧\n      ∀ k, 0 < k → (fun N : ℕ ↦ (N : ℝ) ^ (1 - c k)) =O[atTop] fun N ↦ (m N k : ℝ)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/GreensOpenProblems/37.lean#L101",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

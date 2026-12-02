@@ -1,0 +1,47 @@
+{
+ "key": "fc-wikipedia-taxicab",
+ "source": "formal-conjectures",
+ "title": "Taxicab numbers",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Classic Conjectures",
+ "abstract": "",
+ "url": "https://en.wikipedia.org/wiki/Taxicab_number",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/Taxicab.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-wikipedia-taxicab-01",
+   "label": "Taxicab.taxicab_for_5_2_2",
+   "attribution": null,
+   "statement": "Taxicab number for $k=5$, $m=2$, and $n=2$ is not known.\nWhether such a number exists is also not known.",
+   "source_tex": "",
+   "lean": "theorem taxicab_for_5_2_2 : ∃ x : ℕ, IsTaxicabFor 5 2 2 x",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/Taxicab.lean#L101",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-wikipedia-taxicab-02",
+   "label": "Taxicab.taxicab_for_5_2_n",
+   "attribution": null,
+   "statement": "Taxicab number for $k=5$ and $m=2$ is not-known for any $n ≥ 2$.\nWhether such a number exists is also not known.",
+   "source_tex": "",
+   "lean": "theorem taxicab_for_5_2_n : ∃ n : ℕ, n ≥ 2 ∧ (∃ x : ℕ, IsTaxicabFor 5 2 n x)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/Taxicab.lean#L107",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

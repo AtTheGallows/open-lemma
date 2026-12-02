@@ -1,0 +1,33 @@
+{
+ "key": "fc-books-bugeauddistributionmoduloone-problem10-61",
+ "source": "formal-conjectures",
+ "title": "Bugeaud Collection of Conjectures and Open Questions: Pisot orbits on the Cantor set",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11 37",
+ "area": "Number Theory",
+ "subarea": "Problems from Books",
+ "abstract": "",
+ "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Books/BugeaudDistributionModuloOne/Problem10_61.lean",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Books/BugeaudDistributionModuloOne/Problem10_61.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-books-bugeauddistributionmoduloone-problem10-61-01",
+   "label": "Bugeaud61.problem_10_61",
+   "attribution": null,
+   "statement": "Problem 10.61. Let $\\alpha > 2$ be a Pisot number. For every $\\xi \\in C(\\alpha)$ the\nsequence $(\\xi \\alpha^n)_{n \\ge 1}$ is not uniformly distributed modulo one.",
+   "source_tex": "",
+   "lean": "theorem problem_10_61 (α : ℝ) (hα : IsPisot α) (hα2 : 2 < α) :\n    ∀ ξ ∈ pisotCantorSet α, ¬ IsEquidistributedModuloOne fun n : ℕ => ξ * α ^ (n + 1)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Books/BugeaudDistributionModuloOne/Problem10_61.lean#L89",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

@@ -1,0 +1,61 @@
+{
+ "key": "fc-wikipedia-hyperperfectnumber",
+ "source": "formal-conjectures",
+ "title": "Hyperperfect numbers",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Classic Conjectures",
+ "abstract": "",
+ "url": "https://en.wikipedia.org/wiki/Hyperperfect_number",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/HyperperfectNumber.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-wikipedia-hyperperfectnumber-01",
+   "label": "HyperperfectNumber.mccranie_odd_hyperperfect_conjecture",
+   "attribution": null,
+   "statement": "McCranie's odd-$k$ conjecture (2000): for odd $k > 1$, every $k$-hyperperfect integer $n$ satisfies\n$n = p^2 q$ with primes $p = (3k + 1)/2$ and $q = 3k + 4$.",
+   "source_tex": "",
+   "lean": "theorem mccranie_odd_hyperperfect_conjecture {k n : ℕ} (hk_odd : Odd k) (hk : 1 < k)\n    (hn : IsHyperperfect k n) :\n    ((3 * k + 1) / 2).Prime ∧ (3 * k + 4).Prime ∧ n = ((3 * k + 1) / 2) ^ 2 * (3 * k + 4)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/HyperperfectNumber.lean#L92",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-wikipedia-hyperperfectnumber-02",
+   "label": "HyperperfectNumber.minoli_bear_hyperperfect_conjecture",
+   "attribution": null,
+   "statement": "Minoli and Bear's conjecture (1975; Guy 2004, §B2, pp. 74–75): for every integer $k \\ge 1$, at\nleast one $k$-hyperperfect integer exists.",
+   "source_tex": "",
+   "lean": "theorem minoli_bear_hyperperfect_conjecture :\n    ∀ k ≥ 1, ∃ n, IsHyperperfect k n",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/HyperperfectNumber.lean#L114",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-wikipedia-hyperperfectnumber-03",
+   "label": "HyperperfectNumber.infinitely_many_hyperperfect_numbers",
+   "attribution": null,
+   "statement": "Infinitely many non-perfect hyperperfect integers ($k \\ge 2$, listed in\nOEIS A007592) exist. This follows from\n`minoli_bear_hyperperfect_conjecture` (Guy 2004, §B2, pp. 74–75), because\n$n - 1 = k(\\sigma_1(n) - n - 1)$ uniquely fixes $k$ for any $n > 1$ (for $k = 1$, cf.\n`PerfectNumbers.infinitely_many_perfect`).",
+   "source_tex": "",
+   "lean": "theorem infinitely_many_hyperperfect_numbers :\n    {n : ℕ | ∃ k ≥ 2, IsHyperperfect k n}.Infinite",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/HyperperfectNumber.lean#L126",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

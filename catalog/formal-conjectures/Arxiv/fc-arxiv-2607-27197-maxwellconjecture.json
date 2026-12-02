@@ -1,0 +1,47 @@
+{
+ "key": "fc-arxiv-2607-27197-maxwellconjecture",
+ "source": "formal-conjectures",
+ "title": "The Maxwell conjecture",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 31 78",
+ "area": "Analysis & Dynamics",
+ "subarea": "Formalized Papers",
+ "abstract": "",
+ "url": "https://arxiv.org/abs/2607.27197",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Arxiv/2607.27197/MaxwellConjecture.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-arxiv-2607-27197-maxwellconjecture-01",
+   "label": "Arxiv.«2607.27197».maxwell_conjecture.variants.three_charges",
+   "attribution": null,
+   "statement": "Maxwell's conjecture for three point charges of arbitrary strengths: if all critical points of\nthe potential of three point charges are non-degenerate, then there are at most $(3-1)^2 = 4$ of\nthem. This remains open.\n\n*Reference:* arXiv:2607.27197",
+   "source_tex": "",
+   "lean": "theorem maxwell_conjecture.variants.three_charges :\n    ∀ (q : Fin 3 → ℝ) (a : Fin 3 → EuclideanSpace ℝ (Fin 3)), Function.Injective a →\n      (∀ j, q j ≠ 0) →\n      (∀ x ∈ equilibria q a, HasNondegenerateHessianAt (potential q a) x) →\n      (equilibria q a).encard ≤ 4",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Arxiv/2607.27197/MaxwellConjecture.lean#L247",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-arxiv-2607-27197-maxwellconjecture-02",
+   "label": "Arxiv.«2607.27197».maxwell_conjecture.variants.polynomial_bound",
+   "attribution": null,
+   "statement": "Is the number of equilibria of $n$ point charges bounded by a polynomial in $n$?\n\nWith the quadratic bound of Maxwell's conjecture gone, the gap between the known bounds is\nwide: the constructions of Arathoon–Ball–Kvalheim give configurations with at least $10n$\nequilibria asymptotically, while the best known upper bounds — $2^{2n^2}(3n)^{2n}$ by\nGabrielov–Novikov–Shapiro, $5 \\cdot 9^{3+n}$ by Zolotov and $2^n (3n-2)^3$ by\nEdelsbrunner–Fillmore–Oliveira — are all exponential in $n$.\n\n*References:* arXiv:2607.27197,\nCounting equilibria of the electrostatic potential",
+   "source_tex": "",
+   "lean": "theorem maxwell_conjecture.variants.polynomial_bound :\n    ∃ C d : ℕ, ∀ (n : ℕ), 0 < n → ∀ (q : Fin n → ℝ) (a : Fin n → EuclideanSpace ℝ (Fin 3)),\n      Function.Injective a → (∀ j, q j ≠ 0) →\n      (∀ x ∈ equilibria q a, HasNondegenerateHessianAt (potential q a) x) →\n      (equilibria q a).encard ≤ (C * n ^ d : ℕ)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Arxiv/2607.27197/MaxwellConjecture.lean#L267",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

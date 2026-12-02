@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-295",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 295",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5 11",
+ "area": "Combinatorics",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/295",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/295.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-295-01",
+   "label": "Erdos295.erdos_295",
+   "attribution": null,
+   "statement": "Let $k(N)$ denote the smallest $k$ such that there exists\n$N ≤ n_1 < ⋯ < n_k$ with $\\frac 1 {n_1} + ... + \\frac 1 {n_k} = 1$\n\nIs it true that $\\lim_{N \\to \\infty} k(N) - (e - 1)N = \\infty$?",
+   "source_tex": "",
+   "lean": "theorem erdos_295 :\n    Filter.atTop.Tendsto (fun N => k N - (rexp 1 - 1)*N) Filter.atTop",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/295.lean#L60",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

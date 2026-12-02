@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-365",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 365",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/365",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/365.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-365-01",
+   "label": "Erdos365.erdos_365.parts.ii",
+   "attribution": null,
+   "statement": "Is the number of positive $n\\leq x$ such that $n$ and $n+1$ are both powerful bounded\nby $(\\log x)^{O(1)}$?",
+   "source_tex": "",
+   "lean": "theorem erdos_365.parts.ii :\n    ∃ C : ℝ, 0 < C ∧ ∃ k : ℕ, ∀ᶠ x : ℕ in Filter.atTop,\n      ({n : ℕ | 0 < n ∧ n ≤ x ∧ Nat.Powerful n ∧ Nat.Powerful (n + 1)}.ncard : ℝ) ≤\n        C * (Real.log x) ^ k",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/365.lean#L92",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

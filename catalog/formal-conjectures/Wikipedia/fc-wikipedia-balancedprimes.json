@@ -1,0 +1,47 @@
+{
+ "key": "fc-wikipedia-balancedprimes",
+ "source": "formal-conjectures",
+ "title": "Balanced prime conjecture",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Classic Conjectures",
+ "abstract": "",
+ "url": "https://en.wikipedia.org/wiki/Balanced_prime",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/BalancedPrimes.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-wikipedia-balancedprimes-01",
+   "label": "BalancedPrimes.balanced_primes",
+   "attribution": null,
+   "statement": "Let $p_k$ be the $k$-th prime number.\nAre there infinitely many $n$ such that $(p_n + p_{n+2}) / 2$ is prime?",
+   "source_tex": "",
+   "lean": "theorem balanced_primes :\n    {n : ℕ | Prime ((Nat.nth Prime n + Nat.nth Prime (n + 2)) / 2)}.Infinite",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/BalancedPrimes.lean#L37",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-wikipedia-balancedprimes-02",
+   "label": "BalancedPrimes.balanced_primes_order",
+   "attribution": null,
+   "statement": "Let $p_k$ be the $k$-th prime number.\nAre there infinitely many $n$ such that\n$p_n = \\dfrac{\\sum_{i = 1} ^ k p_{n - i} + p_{n + i}}{2*k}$?",
+   "source_tex": "",
+   "lean": "theorem balanced_primes_order :\n    ∀ k > 0, {n : ℕ | k ≤ n ∧ 2 * k * Nat.nth Prime n = ∑ i ∈ .Ioc 0 k,\n      ((n - i).nth Prime + (n + i).nth Prime)}.Infinite",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/BalancedPrimes.lean#L47",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

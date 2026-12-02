@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-273",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 273",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5 11",
+ "area": "Combinatorics",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/273",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/273.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-273-01",
+   "label": "Erdos273.erdos_273",
+   "attribution": null,
+   "statement": "Is there a covering system all of whose moduli are of the form $p-1$ for some primes $p \\geq 5$?",
+   "source_tex": "",
+   "lean": "theorem erdos_273 : ∃ c : StrictCoveringSystem ℤ, ∀ i, ∃ (p : ℕ), p.Prime ∧ 5 ≤ p ∧\n    c.moduli i = Ideal.span {↑(p - 1)}",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/273.lean#L33",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

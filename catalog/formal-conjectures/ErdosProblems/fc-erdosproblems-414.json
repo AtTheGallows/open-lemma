@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-414",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 414",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/414",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/414.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-414-01",
+   "label": "Erdos414.erdos_414",
+   "attribution": null,
+   "statement": "Let $h_1(n) = h(n)$ and $h_k(n) = h(h_{k-1}(n))$. Is it true, for any $m,n$, there exist\n$i$ and $j$ such that $h_i(m) = h_j(n)$?",
+   "source_tex": "",
+   "lean": "theorem erdos_414 : ∀ᵉ  (m > 0) (n > 0), ∃ i j, h^[i] m = h^[j] n",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/414.lean#L39",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

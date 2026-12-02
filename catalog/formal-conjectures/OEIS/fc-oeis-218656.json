@@ -1,0 +1,75 @@
+{
+ "key": "fc-oeis-218656",
+ "source": "formal-conjectures",
+ "title": "Partitions $2n + 1 = x + y$ with $x^4 + y^4$ prime",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "OEIS Conjectures",
+ "abstract": "",
+ "url": "https://oeis.org/A218656",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/218656.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-oeis-218656-01",
+   "label": "OeisA218656.conjecture_1",
+   "attribution": null,
+   "statement": "Conjecture: $a(n) > 0$ for all $n \\ge 1$.",
+   "source_tex": "",
+   "lean": "theorem conjecture_1 (n : ℕ) (hn : 1 ≤ n) : 0 < a n",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/218656.lean#L113",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-oeis-218656-02",
+   "label": "OeisA218656.conjecture_2",
+   "attribution": null,
+   "statement": "Conjecture: If $x^4 + y^4$ in the definition of $a(n)$ is\nreplaced by $x^2 + y^2$, then the count is positive for all $n \\ge 1$.\n- _Thomas Ordowski_, Nov 03 2012",
+   "source_tex": "",
+   "lean": "theorem conjecture_2 (n : ℕ) (hn : 1 ≤ n) :\n    ∃ x : ℕ, 1 ≤ x ∧ x ≤ n ∧ Nat.Prime (x ^ 2 + (2 * n + 1 - x) ^ 2)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/218656.lean#L122",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-oeis-218656-03",
+   "label": "OeisA218656.conjecture_3",
+   "attribution": null,
+   "statement": "Conjecture: If $x^4 + y^4$ in the definition of $a(n)$ is replaced by $x^8 + y^8$, then the count\nis positive for all $n \\ge 1$ except for $2n + 1 \\in \\{7, 9, 55, 73, 75, 105\\}$\n(i.e., $n \\in \\{3, 4, 27, 36, 37, 52\\}$).\n- _Thomas Ordowski_, Nov 03 2012; exceptions noted by _Mauro Fiorentini_, Sep 22 2023",
+   "source_tex": "",
+   "lean": "theorem conjecture_3 (n : ℕ) (hn : 1 ≤ n) (h_exc : n ∉ ({3, 4, 27, 36, 37, 52} : Set ℕ)) :\n    ∃ x : ℕ, 1 ≤ x ∧ x ≤ n ∧ Nat.Prime (x ^ 8 + (2 * n + 1 - x) ^ 8)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/218656.lean#L133",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-oeis-218656-04",
+   "label": "OeisA218656.conjecture_4",
+   "attribution": null,
+   "statement": "Conjecture: If $x^4 + y^4$ in the definition of $a(n)$ is replaced by $x^{16} + y^{16}$, then the\ncount is positive for all $n \\ge 1$ except for $2n + 1 \\in \\{5, 9\\}$ (i.e., $n \\in \\{2, 4\\}$).\n- _Thomas Ordowski_, Nov 03 2012; exceptions noted by _Mauro Fiorentini_, Sep 22 2023",
+   "source_tex": "",
+   "lean": "theorem conjecture_4 (n : ℕ) (hn : 1 ≤ n) (h_exc : n ∉ ({2, 4} : Set ℕ)) :\n    ∃ x : ℕ, 1 ≤ x ∧ x ≤ n ∧ Nat.Prime (x ^ 16 + (2 * n + 1 - x) ^ 16)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/218656.lean#L143",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

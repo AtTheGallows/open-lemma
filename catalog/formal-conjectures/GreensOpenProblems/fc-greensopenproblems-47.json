@@ -1,0 +1,33 @@
+{
+ "key": "fc-greensopenproblems-47",
+ "source": "formal-conjectures",
+ "title": "Green's Open Problem 47",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Green's Open Problems",
+ "abstract": "",
+ "url": "https://people.maths.ox.ac.uk/greenbj/papers/open-problems.pdf#problem.47",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/GreensOpenProblems/47.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-greensopenproblems-47-01",
+   "label": "Green47.green_47.variants.finite_exceptions",
+   "attribution": null,
+   "statement": "In Green and Harper's formulation [GH14, Conjecture 1.7], the quadratic containment\nis allowed to fail on a finite subset of $A$.",
+   "source_tex": "",
+   "lean": "theorem green_47.variants.finite_exceptions :\n    ∀ A : Set ℕ,\n      (∀ᶠ p in atTop, Nat.Prime p → Set.ncard (Set.image (fun a : ℕ => (a : ZMod p)) A) ≤ (p + 1) / 2) →\n      ((fun X : ℕ => ((A ∩ Set.Iic X).ncard : ℝ)) ≪ (fun X : ℕ => Real.sqrt (X : ℝ) / (Real.log (X : ℝ)) ^ 100))\n      ∨ (∃ P : Polynomial ℚ, P.degree = 2 ∧ {a ∈ A | ¬∃ z : ℤ, (a : ℚ) = P.eval (z : ℚ)}.Finite)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/GreensOpenProblems/47.lean#L63",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

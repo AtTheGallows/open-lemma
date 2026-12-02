@@ -1,0 +1,47 @@
+{
+ "key": "fc-oeis-228624",
+ "source": "formal-conjectures",
+ "title": "Determinant of square/cube sum matrix",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "OEIS Conjectures",
+ "abstract": "",
+ "url": "https://oeis.org/A228624",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/228624.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-oeis-228624-01",
+   "label": "OeisA228624.conjecture_1",
+   "attribution": null,
+   "statement": "Conjecture: $a(n)$ is nonzero for any $n > 21$.",
+   "source_tex": "",
+   "lean": "theorem conjecture_1 (n : ℕ) (hn : n > 21) : a n ≠ 0",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/228624.lean#L71",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-oeis-228624-02",
+   "label": "OeisA228624.conjecture_2",
+   "attribution": null,
+   "statement": "Conjecture: Let $A(n)$ be the $n \\times n$ determinant\nwith $(i,j)$-entry equal to $1$ or $0$ according as $i + j$ is a cube or not. Then $A(n)$ is\nnonzero for any $n > 176$.\n- _Zhi-Wei Sun_",
+   "source_tex": "",
+   "lean": "theorem conjecture_2 (n : ℕ) (hn : n > 176) : b n ≠ 0",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/228624.lean#L81",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

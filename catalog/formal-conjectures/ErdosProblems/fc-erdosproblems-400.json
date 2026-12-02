@@ -1,0 +1,47 @@
+{
+ "key": "fc-erdosproblems-400",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 400",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/400",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/400.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-400-01",
+   "label": "Erdos400.erdos_400.parts.i",
+   "attribution": null,
+   "statement": "Can one show that $\\sum_{n\\leq x}g_k(n) \\sim c_k x\\log x$ for some constant $c_k$?",
+   "source_tex": "",
+   "lean": "theorem erdos_400.parts.i :\n    ∀ᵉ (k ≥ 2), ∃ c : ℝ,\n      (fun x : ℕ ↦ (∑ n ∈ Icc 1 x, (g k n : ℝ))) ~[atTop]\n      (fun x : ℕ ↦ c * x * Real.log x)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/400.lean#L44",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-400-02",
+   "label": "Erdos400.erdos_400.parts.ii",
+   "attribution": null,
+   "statement": "Is it true that there is a constant $c_k$ such that for almost all $n < x$ we have\n$g_k(n)=c_k\\log x+o(\\log x)$?",
+   "source_tex": "",
+   "lean": "theorem erdos_400.parts.ii :\n    ∀ᵉ (k ≥ 2), ∃ c : ℝ, ∀ ε > 0,\n      Tendsto (fun x : ℕ ↦\n        (((Icc 1 x).filter (fun n ↦\n          |(g k n : ℝ) - c * Real.log x| ≤ ε * Real.log x)).card : ℝ) / x)\n        atTop (𝓝 1)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/400.lean#L55",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

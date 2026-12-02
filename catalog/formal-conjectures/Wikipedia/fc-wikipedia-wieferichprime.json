@@ -1,0 +1,75 @@
+{
+ "key": "fc-wikipedia-wieferichprime",
+ "source": "formal-conjectures",
+ "title": "Wieferich primes",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Classic Conjectures",
+ "abstract": "",
+ "url": "https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_mathematics",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/WieferichPrime.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-wikipedia-wieferichprime-01",
+   "label": "WieferichPrime.infinite_isWieferichPrime",
+   "attribution": null,
+   "statement": "There are infinitely many Wieferich primes.",
+   "source_tex": "",
+   "lean": "theorem infinite_isWieferichPrime : {p : ℕ | IsWieferichPrime p}.Infinite",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/WieferichPrime.lean#L46",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-wikipedia-wieferichprime-02",
+   "label": "WieferichPrime.isWieferichPrime_iff",
+   "attribution": null,
+   "statement": "Are $1093$ and $3511$ the only Wieferich primes? They are the only known ones: PrimeGrid's search,\ncompleted in 2022, shows that any other Wieferich prime exceeds $2^{64}$. On the other hand, the\nheuristic count of $\\log \\log x$ Wieferich primes up to $x$ predicts that there are infinitely\nmany, see `infinite_isWieferichPrime`.",
+   "source_tex": "",
+   "lean": "theorem isWieferichPrime_iff :\n    ∀ p, IsWieferichPrime p ↔ p = 1093 ∨ p = 3511",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/WieferichPrime.lean#L56",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-wikipedia-wieferichprime-03",
+   "label": "WieferichPrime.infinite_isWieferichPrimeBase",
+   "attribution": null,
+   "statement": "For any given integer $a > 0$, are there infinitely many primes $p$ such that\n$a^{p-1} \\equiv 1 \\pmod{p^2}$? The case $a = 1$ is trivial, since every prime qualifies\n(`isWieferichPrimeBase_one_iff`). So is the case $a = 0$ under our definition\n(`isWieferichPrimeBase_zero_iff`), which is why the source's restriction to $a > 0$ is dropped.",
+   "source_tex": "",
+   "lean": "theorem infinite_isWieferichPrimeBase :\n    ∀ a : ℕ, {p : ℕ | IsWieferichPrimeBase a p}.Infinite",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/WieferichPrime.lean#L67",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-wikipedia-wieferichprime-04",
+   "label": "WieferichPrime.exists_isWieferichPrimeBase_47",
+   "attribution": null,
+   "statement": "Are there any Wieferich primes to base $47$? None is currently known.",
+   "source_tex": "",
+   "lean": "theorem exists_isWieferichPrimeBase_47 : ∃ p, IsWieferichPrimeBase 47 p",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/WieferichPrime.lean#L73",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

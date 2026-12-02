@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-579",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 579",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5",
+ "area": "Combinatorics",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/579",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/579.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-579-01",
+   "label": "Erdos579.erdos_579",
+   "attribution": null,
+   "statement": "Let $\\delta > 0$. If $n$ is sufficiently large and $G$ is a graph on $n$ vertices with no\n$K_{2,2,2}$ (the octahedron) and at least $\\delta n^2$ edges, must $G$ contain an independent\nset of size $\\gg_\\delta n$?\n\nThis is a problem of Erdős, Hajnal, Sós, and Szemerédi [EHSS83]. It is **open**; they proved\nthe statement for $\\delta > 1/8$ (see `erdos_579.variants.ehss_large_delta`), and the\ndifficulty is to push the edge-density threshold down to an arbitrary $\\delta > 0$.\n\nHere $K_{2,2,2}$ is the complete tripartite graph with all parts of size $2$, encoded as\n`completeMultipartiteGraph (fun _ : Fin 3 => Fin 2)`; \"contains no $K_{2,2,2}$\" is expressed\nvia `SimpleGraph.Free`.",
+   "source_tex": "",
+   "lean": "theorem erdos_579 :\n    ∀ δ : ℝ, 0 < δ → ∃ c : ℝ, 0 < c ∧ ∀ᶠ n : ℕ in atTop,\n      ∀ G : SimpleGraph (Fin n), octahedron.Free G →\n        δ * (n : ℝ) ^ 2 ≤ G.edgeFinset.card →\n          c * n ≤ (G.indepNum : ℝ)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/579.lean#L55",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

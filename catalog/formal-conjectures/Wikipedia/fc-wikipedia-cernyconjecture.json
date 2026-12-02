@@ -1,0 +1,33 @@
+{
+ "key": "fc-wikipedia-cernyconjecture",
+ "source": "formal-conjectures",
+ "title": "Černý Conjecture",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 68",
+ "area": "Computer Science",
+ "subarea": "Classic Conjectures",
+ "abstract": "",
+ "url": "https://en.wikipedia.org/wiki/Synchronizing_word",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/CernyConjecture.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-wikipedia-cernyconjecture-01",
+   "label": "CernyConjecture.cerny_conjecture",
+   "attribution": null,
+   "statement": "**Černý Conjecture**: Every synchronizing DFA with $n$ states admits a\nsynchronizing word of length at most $(n - 1)^2$.",
+   "source_tex": "",
+   "lean": "theorem cerny_conjecture :\n    ∀ {α : Type*} {σ : Type*} [Fintype σ] (M : DFA α σ) (hM : M.IsSynchronizing) ,\n    ∃ w : List α, M.IsSynchronizingWord w ∧ w.length ≤ (Fintype.card σ - 1)^2",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/CernyConjecture.lean#L60",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "key": "fc-oeis-53000",
+ "source": "formal-conjectures",
+ "title": "$a(n) = (\\text{smallest prime} > n^2) - n^2$",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "OEIS Conjectures",
+ "abstract": "",
+ "url": "https://oeis.org/A053000",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/53000.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-oeis-53000-01",
+   "label": "OeisA53000.conjecture",
+   "attribution": null,
+   "statement": "Conjecture: $a(n) \\le 1 + \\phi(n)$ for $n > 0$. This improves on Oppermann's conjecture, which says\n$a(n) < n$.\n- Thomas Ordowski, Dec 17 2014",
+   "source_tex": "",
+   "lean": "theorem conjecture (n : ℕ) (hn : 0 < n) : a n ≤ 1 + n.totient",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/53000.lean#L57",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

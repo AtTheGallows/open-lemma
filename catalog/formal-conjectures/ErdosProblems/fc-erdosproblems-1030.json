@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-1030",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 1030",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5",
+ "area": "Combinatorics",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/1030",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/1030.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-1030-01",
+   "label": "Erdos1030.erdos_1030",
+   "attribution": null,
+   "statement": "Let $R(k,l)$ be the usual Ramsey number: the smallest $n$ such that if the edges of $K_n$ are\ncoloured red and blue then there exists either a red $K_k$ or a blue $K_l$.\n\nProve the existence of some $c>0$ such that\n$$\\lim_{k\\to \\infty}\\frac{R(k+1,k)}{R(k,k)}> 1+c.$$\n\nA problem of Erdős and Sós.",
+   "source_tex": "",
+   "lean": "theorem erdos_1030 :\n    ∃ c > (0 : ℝ), ∃ L : ℝ,\n      Tendsto (fun k : ℕ ↦\n        (SimpleGraph.classicalRamsey (k + 1) k : ℝ) /\n          (SimpleGraph.classicalRamsey k k : ℝ)) atTop (nhds L) ∧\n      L > 1 + c",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/1030.lean#L45",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

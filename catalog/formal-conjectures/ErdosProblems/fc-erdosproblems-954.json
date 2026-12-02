@@ -1,0 +1,47 @@
+{
+ "key": "fc-erdosproblems-954",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 954",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/954",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/954.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-954-01",
+   "label": "Erdos954.erdos_954",
+   "attribution": null,
+   "statement": "Let $0=a_0<a_1<a_2<\\cdots$ be the sequence of integers defined by $a_0=0$ and $a_1=1$, and\n$a_{k+1}$ is the smallest integer $n$ for which the number of solutions to $a_i+a_j \\leq n$\n(with $0\\leq i\\leq j\\leq k$ and $j\\geq 1$) is $<n$.\n\nIs the number of solutions to $a_i+a_j \\leq x$ equal to $x+O(x^{1/4+o(1)})$?\n\nThe sequence was constructed by Rosen [Er77c, p. 71]. We read $O(x^{1/4+o(1)})$ as\n$O(x^{1/4+\\varepsilon})$ for every $\\varepsilon>0$, and use the version with $a_0=0$.",
+   "source_tex": "",
+   "lean": "theorem erdos_954 :\n    ∀ ε > (0 : ℝ), (fun x : ℕ ↦ (solutionCount x : ℝ) - x) =O[atTop]\n      (fun x : ℕ ↦ (x : ℝ) ^ ((1 : ℝ) / 4 + ε))",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/954.lean#L87",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-954-02",
+   "label": "Erdos954.erdos_954.variants.upper",
+   "attribution": null,
+   "statement": "Erdős and Rosen could not even prove that the number of solutions to $a_i+a_j\\leq x$ is at most\n$(1+o(1))x$ [Er77c, p. 71].",
+   "source_tex": "",
+   "lean": "theorem erdos_954.variants.upper :\n    ∀ ε > (0 : ℝ), ∀ᶠ x : ℕ in atTop, (solutionCount x : ℝ) ≤ (1 + ε) * x",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/954.lean#L97",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

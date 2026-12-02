@@ -1,0 +1,33 @@
+{
+ "key": "fc-paper-primetuples",
+ "source": "formal-conjectures",
+ "title": "Prime Tuples Conjecture",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Formalized Papers",
+ "abstract": "",
+ "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Paper/PrimeTuples.lean",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Paper/PrimeTuples.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-paper-primetuples-01",
+   "label": "PrimeTuplesConjecture.prime_tuples_conjecture",
+   "attribution": null,
+   "statement": "For any `k ≥ 2`, let `a₁,...,aₖ` and `b₁,...,bₖ` be integers with `aᵢ > 0`. Suppose that for\nevery prime `p` there exists an integer `n` such that `p ∤ ∏ i, (aᵢ n + bᵢ)`. Then there exist\ninfinitely many `n` such that `aᵢ n + bᵢ` is prime for all `i`.",
+   "source_tex": "",
+   "lean": "theorem prime_tuples_conjecture {k : ℕ} (hk : 2 ≤ k) (a : Fin k → ℕ+) (b : Fin k → ℕ)\n    (hab : ∀ p, p.Prime → ∃ n, ¬ p ∣ ∏ i, (a i * n + b i)) :\n    Set.Infinite {n | ∀ i : Fin k, (a i * n + b i).Prime}",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Paper/PrimeTuples.lean#L37",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

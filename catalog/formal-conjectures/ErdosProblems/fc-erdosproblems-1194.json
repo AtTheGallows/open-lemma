@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-1194",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 1194",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5 11",
+ "area": "Combinatorics",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/1194",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/1194.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-1194-01",
+   "label": "Erdos1194.erdos_1194",
+   "attribution": null,
+   "statement": "Let $A\\subset\\mathbb{N}$ be such that every integer $n\\geq 1$ can be written uniquely as\n$a_n-b_n$ for some $a_n,b_n\\in A$. How fast must $a_n/n$ increase?\n\nA question of Erdős [Er80, p. 100]. Here $a_n$ is the larger element of the representation of\n$n$, not the $n$th element of $A$. We read \"must increase\" as: the answer is the set of\nnon-decreasing $G$ such that every such $A$ has $a_n \\geq c\\,n\\,G(n)$ for infinitely many $n$,\nfor some $c>0$ depending on $A$.",
+   "source_tex": "",
+   "lean": "theorem erdos_1194 :\n    {G : ℕ → ℝ | Monotone G ∧ ∀ A : Set ℕ, IsPerfectDifferenceSetInt A →\n      ∃ c > (0 : ℝ), HasLargeElement A (fun n ↦ c * G n * n)} = erdos_1194.answer",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/1194.lean#L100",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

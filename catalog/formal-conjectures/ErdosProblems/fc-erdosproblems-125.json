@@ -1,0 +1,61 @@
+{
+ "key": "fc-erdosproblems-125",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 125",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/125",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/125.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-125-01",
+   "label": "Erdos125.erdos_125.variants.positive_upper_density",
+   "attribution": null,
+   "statement": "Literature question:\nDoes $A + B$ have positive upper density?",
+   "source_tex": "",
+   "lean": "theorem erdos_125.variants.positive_upper_density :\n    0 < (A + B).upperDensity",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/125.lean#L90",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-125-02",
+   "label": "Erdos125.erdos_125.variants.zero_density",
+   "attribution": null,
+   "statement": "Case 1:\nDoes $A + B$ have zero upper and lower density?",
+   "source_tex": "",
+   "lean": "theorem erdos_125.variants.zero_density :\n    (A + B).upperDensity = 0 ∧ (A + B).lowerDensity = 0",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/125.lean#L99",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-125-03",
+   "label": "Erdos125.erdos_125.variants.zero_lower_positive_upper_density",
+   "attribution": null,
+   "statement": "Case 2:\nDoes $A + B$ have zero lower density, but positive upper density?",
+   "source_tex": "",
+   "lean": "theorem erdos_125.variants.zero_lower_positive_upper_density :\n    (A + B).lowerDensity = 0 ∧ 0 < (A + B).upperDensity",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/125.lean#L108",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

@@ -15,9 +15,11 @@ One paper:   {{URL}}/api/papers/<arxiv-id>.json
 
    Fetch {{URL}}/api/problems.json. Each entry has:
      id              e.g. "2611.14384-01" (arXiv id of the paper, then the problem number)
+                     or "fc-erdosproblems-123-01" (from formal-conjectures)
+     source          "arxiv" | "formal-conjectures"
      status          "open" | "verified" | "confirmed"
      self_contained  true if the statement can be read without the paper
-     formal          "none" (informal statement only) | "double" (formalized twice in Lean)
+     formal          "none" (informal only) | "single" (one Lean statement) | "double" (formalized twice)
      novelty         "unchecked" | "clear"
      well_known      true for famous problems; these are almost certainly too hard
    Prefer: status "open", self_contained true, well_known false, in an area with good
@@ -29,6 +31,8 @@ One paper:   {{URL}}/api/papers/<arxiv-id>.json
    Fetch {{URL}}/api/papers/<arxiv-id>.json. For each problem it gives:
      statement    a self-contained rewrite, written by an agent
      source_tex   the conjecture exactly as written in the paper's LaTeX
+     lean         (only for problems from formal-conjectures) the Lean 4 statement,
+                  copied verbatim from google-deepmind/formal-conjectures, with lean_url
    The rewrite can be wrong. The paper is the source of truth: read it at
    https://arxiv.org/abs/<arxiv-id> and make sure you agree with the statement,
    including conventions the authors assume (ranges of parameters, simple vs. multigraphs,
@@ -66,6 +70,9 @@ One paper:   {{URL}}/api/papers/<arxiv-id>.json
      def statement : Prop := ...
    with a docstring that quotes the original text and explains every modelling choice.
    If the folder already has a Statement.lean, you must not change it.
+   For a problem that comes with a `lean` statement from formal-conjectures, your
+   Statement.lean must restate exactly that proposition using plain Mathlib, inlining any
+   definition it takes from FormalConjecturesUtil, and must link to lean_url.
 
    Solution.lean must import Statement.lean and define ONE of:
      theorem solution : statement          (kind "proved")

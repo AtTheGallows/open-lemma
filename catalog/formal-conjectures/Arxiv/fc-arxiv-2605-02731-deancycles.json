@@ -1,0 +1,47 @@
+{
+ "key": "fc-arxiv-2605-02731-deancycles",
+ "source": "formal-conjectures",
+ "title": "Dean's conjecture on cycles of length divisible by k",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5",
+ "area": "Combinatorics",
+ "subarea": "Formalized Papers",
+ "abstract": "",
+ "url": "https://arxiv.org/abs/2605.02731",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Arxiv/2605.02731/DeanCycles.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-arxiv-2605-02731-deancycles-01",
+   "label": "Arxiv.«2605.02731».dean_conjecture",
+   "attribution": null,
+   "statement": "**Conjecture 1.1 (Dean, 1988).** For every integer $k \\geq 3$, every finite simple graph with\nminimum degree at least $k$ contains a cycle whose length is divisible by $k$.\n\nA cycle has length at least `3`, so the divisor is never `0` and the statement is not\nsatisfied for a trivial reason. `SimpleGraph.minDegree` is `0` on a graph with no vertices and\non a graph with no edges, so the hypothesis excludes both.",
+   "source_tex": "",
+   "lean": "theorem dean_conjecture :\n    ∀ (k : ℕ), 3 ≤ k → ∀ (V : Type) [Fintype V] [DecidableEq V]\n      (G : SimpleGraph V) [DecidableRel G.Adj], k ≤ G.minDegree →\n        ∃ m ∈ G.cycleLengths, k ∣ m",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Arxiv/2605.02731/DeanCycles.lean#L51",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-arxiv-2605-02731-deancycles-02",
+   "label": "Arxiv.«2605.02731».dean_conjecture.variants.five",
+   "attribution": null,
+   "statement": "The case $k = 5$. This is the only case of the conjecture that is still open.",
+   "source_tex": "",
+   "lean": "theorem dean_conjecture.variants.five :\n    ∀ (V : Type) [Fintype V] [DecidableEq V] (G : SimpleGraph V)\n      [DecidableRel G.Adj], 5 ≤ G.minDegree → ∃ m ∈ G.cycleLengths, 5 ∣ m",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Arxiv/2605.02731/DeanCycles.lean#L61",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

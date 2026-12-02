@@ -1,0 +1,33 @@
+{
+ "key": "fc-oeis-214560",
+ "source": "formal-conjectures",
+ "title": "Number of $0$'s in the binary expansion of $n^2$",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "OEIS Conjectures",
+ "abstract": "",
+ "url": "https://oeis.org/A214560",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/214560.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-oeis-214560-01",
+   "label": "OeisA214560.conjecture",
+   "attribution": null,
+   "statement": "Conjecture: For every $x \\ge 0$, there is an $i$ such that $a(n) > x$\nfor all $n > i$.",
+   "source_tex": "",
+   "lean": "theorem conjecture (x : ℕ) : ∃ i : ℕ, ∀ n > i, x < a n",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/214560.lean#L58",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

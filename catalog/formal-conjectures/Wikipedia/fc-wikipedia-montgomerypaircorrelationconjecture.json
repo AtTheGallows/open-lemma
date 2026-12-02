@@ -1,0 +1,47 @@
+{
+ "key": "fc-wikipedia-montgomerypaircorrelationconjecture",
+ "source": "formal-conjectures",
+ "title": "Montgomery's GUE pair correlation conjecture for zeta zeros",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11 30",
+ "area": "Number Theory",
+ "subarea": "Classic Conjectures",
+ "abstract": "",
+ "url": "https://en.wikipedia.org/wiki/Montgomery%27s_pair_correlation_conjecture",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/MontgomeryPairCorrelationConjecture.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-wikipedia-montgomerypaircorrelationconjecture-01",
+   "label": "MontgomeryPairCorrelationConjecture.montgomery_pair_correlation_conjecture",
+   "attribution": null,
+   "statement": "Montgomery's Pair Correlation Conjecture (1973): given `RiemannHypothesis`, for every\n$0 < \\alpha < \\beta$, the normalized pair count of critical-line zeros of $\\zeta(s)$ in $(0, T]$\nwith normalized spacing in $[\\alpha, \\beta]$ converges to\n$\\int_\\alpha^\\beta \\left(1 - \\operatorname{sinc}(\\pi u)^2\\right) du$ as $T \\to \\infty$.",
+   "source_tex": "",
+   "lean": "theorem montgomery_pair_correlation_conjecture (hRH : RiemannHypothesis)\n    (α β : ℝ) (hα : 0 < α) (hαβ : α < β) :\n    Filter.Tendsto\n      (fun T : ℝ => (zetaPairCorrelationCount T α β : ℝ) / ((T / (2 * Real.pi)) * Real.log T))\n      Filter.atTop\n      (nhds (∫ u in α..β, guePairKernel u))",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/MontgomeryPairCorrelationConjecture.lean#L114",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-wikipedia-montgomerypaircorrelationconjecture-02",
+   "label": "MontgomeryPairCorrelationConjecture.montgomery_pair_correlation_conjecture.variants.general_interval",
+   "attribution": null,
+   "statement": "General-interval form of Montgomery's Pair Correlation Conjecture: given `RiemannHypothesis`,\nfor any fixed $\\alpha \\le \\beta$, the normalized pair count converges to\n$\\int_\\alpha^\\beta \\left(1 - \\operatorname{sinc}(\\pi u)^2\\right) du + \\mathbf{1}_{0 \\in [\\alpha,\n\\beta]}$ as $T \\to \\infty$.",
+   "source_tex": "",
+   "lean": "theorem montgomery_pair_correlation_conjecture.variants.general_interval\n    (hRH : RiemannHypothesis) (α β : ℝ) (hαβ : α ≤ β) :\n    Filter.Tendsto\n      (fun T : ℝ => (zetaPairCorrelationCount T α β : ℝ) / ((T / (2 * Real.pi)) * Real.log T))\n      Filter.atTop\n      (nhds ((∫ u in α..β, guePairKernel u) + if (0 : ℝ) ∈ Set.Icc α β then 1 else 0))",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/MontgomeryPairCorrelationConjecture.lean#L128",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

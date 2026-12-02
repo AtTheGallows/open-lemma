@@ -1,0 +1,33 @@
+{
+ "key": "fc-oeis-187759",
+ "source": "formal-conjectures",
+ "title": "Number of ways to write $n = x + y$ ($0 < x < y < n$) with $6x \\pm 1$ and $6y \\pm 1$ prime",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "OEIS Conjectures",
+ "abstract": "",
+ "url": "https://oeis.org/A187759",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/187759.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-oeis-187759-01",
+   "label": "OeisA187759.conjecture",
+   "attribution": null,
+   "statement": "Conjecture: If $n > 200$ is not among $211, 226, 541, 701$, then $a(n) > 0$.\n- _Zhi-Wei Sun_, Jan 03 2013",
+   "source_tex": "",
+   "lean": "theorem conjecture (n : ℕ) (hn : 200 < n) (hnot : n ∉ ({211, 226, 541, 701} : Finset ℕ)) :\n    0 < a n",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/187759.lean#L70",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

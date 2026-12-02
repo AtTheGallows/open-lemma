@@ -1,0 +1,33 @@
+{
+ "key": "fc-wikipedia-hajosconjecture",
+ "source": "formal-conjectures",
+ "title": "Hajós' conjecture (1961) — disproved",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5",
+ "area": "Combinatorics",
+ "subarea": "Classic Conjectures",
+ "abstract": "",
+ "url": "https://en.wikipedia.org/wiki/Hadwiger_conjecture_(graph_theory",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/HajosConjecture.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-wikipedia-hajosconjecture-01",
+   "label": "HajosConjecture.hajos_conjecture.variants.five_six",
+   "attribution": null,
+   "statement": "**The cases $k = 5$ and $k = 6$ remain open.**\n\nWhether every $5$-chromatic graph contains a subdivision of $K_5$, and every $6$-chromatic graph\na subdivision of $K_6$, is unknown (see [Th05]).",
+   "source_tex": "",
+   "lean": "theorem hajos_conjecture.variants.five_six :\n    ∀ {V : Type} [Fintype V] (G : SimpleGraph V) (k : ℕ), k = 5 ∨ k = 6 →\n      (k : ℕ∞) ≤ G.chromaticNumber → ContainsSubdivision (completeGraph (Fin k)) G",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/HajosConjecture.lean#L97",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

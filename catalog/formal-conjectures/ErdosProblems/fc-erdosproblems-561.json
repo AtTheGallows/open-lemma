@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-561",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 561",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5",
+ "area": "Combinatorics",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/561",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/561.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-561-01",
+   "label": "Erdos561.erdos_561",
+   "attribution": null,
+   "statement": "Let $\\hat{R}(G)$ denote the size Ramsey number, the minimal number of edges $m$ such that there\nis a graph $H$ with $m$ edges such that in any $2$-colouring of the edges of $H$ there is a\nmonochromatic copy of $G$.\n\nLet $F_1$ and $F_2$ be the union of stars. More precisely, let\n$F_1=\\cup_{i\\leq s}K_{1,n_i}$ and $F_2=\\cup_{j\\leq t}K_{1,m_j}$ with\n$n_1\\geq\\cdots\\geq n_s\\geq1$ and $m_1\\geq\\cdots\\geq m_t\\geq1$. Prove that\n$$\\hat{R}(F_1,F_2)=\\sum_{2\\leq k\\leq s+t}l_k$$\nwhere\n$$l_k=\\max\\{n_i+m_j-1:i+j=k\\}.$$\n\nThe unions are vertex-disjoint, and $s,t\\geq1$. Lean indices start at zero, so the condition\n$i+j=k$ is represented by $(i+1)+(j+1)=k$.",
+   "source_tex": "",
+   "lean": "theorem erdos_561 :\n    ∀ (s t : ℕ), 1 ≤ s → 1 ≤ t →\n    ∀ (n : Fin s → ℕ) (m : Fin t → ℕ),\n      Antitone n → Antitone m → (∀ i, 1 ≤ n i) → (∀ j, 1 ≤ m j) →\n      sizeRamsey F(s, n) F(t, m) =\n        ∑ k ∈ Finset.Icc 2 (s + t),\n          ((Finset.univ : Finset (Fin s × Fin t)).filter\n            (fun p ↦ (p.1.val + 1) + (p.2.val + 1) = k)).sup\n              (fun p ↦ n p.1 + m p.2 - 1)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/561.lean#L58",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

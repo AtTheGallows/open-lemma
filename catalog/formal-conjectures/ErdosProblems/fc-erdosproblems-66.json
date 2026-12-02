@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-66",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 66",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/66",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/66.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-66-01",
+   "label": "Erdos66.erdos_66",
+   "attribution": null,
+   "statement": "Is there and $A \\subset \\mathbb{N}$ is such that\n$$\\lim_{n\\to \\infty}\\frac{1_A\\ast 1_A(n)}{\\log n}$$\nexists and is $\\ne 0$?",
+   "source_tex": "",
+   "lean": "theorem erdos_66 : ∃ (A : Set ℕ) (c : ℝ), c ≠ 0 ∧\n    Tendsto (fun n ↦ (sumRep A n : ℝ) / Real.log n) atTop (𝓝 c)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/66.lean#L40",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

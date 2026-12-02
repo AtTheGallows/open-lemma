@@ -1,0 +1,47 @@
+{
+ "key": "fc-wikipedia-cohenlenstraheuristics",
+ "source": "formal-conjectures",
+ "title": "Cohen–Lenstra Heuristics for Quadratic Class Groups",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Classic Conjectures",
+ "abstract": "",
+ "url": "https://en.wikipedia.org/wiki/Class_number_problem#Real_quadratic_fields",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/CohenLenstraHeuristics.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-wikipedia-cohenlenstraheuristics-01",
+   "label": "CohenLenstraHeuristics.cohen_lenstra_imaginary_quadratic_p_sylow_conjecture",
+   "attribution": null,
+   "statement": "**Cohen–Lenstra Heuristic (Imaginary Quadratic Case, $u = 0$)** [CL84; Co93, §5.10]: given an\nodd prime $p$ and finite abelian $p$-group $G$, the fraction of imaginary quadratic discriminants\n$|D(d)| \\le X$ whose $p$-Sylow class-group subgroup is isomorphic to $G$ tends to\n`cohenLenstraWeight p 0 G`. (Wikipedia notes only the existence of the heuristics and their\n$\\approx 75.45\\%$ real-quadratic prediction; this odd-$p$-part formula comes from [CL84] and\n[Co93, §5.10].)",
+   "source_tex": "",
+   "lean": "theorem cohen_lenstra_imaginary_quadratic_p_sylow_conjecture (p : ℕ) [Fact p.Prime] (hp : p ≠ 2)\n    (G : Type*) [CommGroup G] [Fintype G] (hG : IsPGroup p G) :\n    Filter.Tendsto\n      (fun X : ℕ =>\n        (((imagQuadRadicandsUpTo X).filter (HasQuadPSylowIso p G)).card : ℝ) /\n          ((imagQuadRadicandsUpTo X).card : ℝ))\n      Filter.atTop (nhds (cohenLenstraWeight p 0 G))",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/CohenLenstraHeuristics.lean#L83",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-wikipedia-cohenlenstraheuristics-02",
+   "label": "CohenLenstraHeuristics.cohen_lenstra_real_quadratic_p_sylow_conjecture",
+   "attribution": null,
+   "statement": "**Cohen–Lenstra Heuristic (Real Quadratic Case, $u = 1$)** [CL84; Co93, §5.10]: given an odd\nprime $p$ and finite abelian $p$-group $G$, the fraction of real quadratic discriminants\n$0 < D(d) \\le X$ whose $p$-Sylow class-group subgroup is isomorphic to $G$ tends to\n`cohenLenstraWeight p 1 G`. (Wikipedia notes only the existence of the heuristics and their\n$\\approx 75.45\\%$ prediction; this odd-$p$-part formula comes from [CL84] and [Co93, §5.10].)",
+   "source_tex": "",
+   "lean": "theorem cohen_lenstra_real_quadratic_p_sylow_conjecture (p : ℕ) [Fact p.Prime] (hp : p ≠ 2)\n    (G : Type*) [CommGroup G] [Fintype G] (hG : IsPGroup p G) :\n    Filter.Tendsto\n      (fun X : ℕ =>\n        (((realQuadRadicandsUpTo X).filter (HasQuadPSylowIso p G)).card : ℝ) /\n          ((realQuadRadicandsUpTo X).card : ℝ))\n      Filter.atTop (nhds (cohenLenstraWeight p 1 G))",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/CohenLenstraHeuristics.lean#L99",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

@@ -1,0 +1,89 @@
+{
+ "key": "fc-wikipedia-dickson",
+ "source": "formal-conjectures",
+ "title": "Dickson's conjecture",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Classic Conjectures",
+ "abstract": "",
+ "url": "https://en.wikipedia.org/wiki/Dickson%27s_conjecture",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/Dickson.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-wikipedia-dickson-01",
+   "label": "Dickson.dickson_conjecture",
+   "attribution": null,
+   "statement": "**Dickson's conjecture**\nIf a finite set of linear integer forms $f_i(n) = a_i n+b_i$ satisfies Schinzel condition,\nthere exist infinitely many natural numbers $m$ such that $f_i(m)$ are primes for all $i$.",
+   "source_tex": "",
+   "lean": "theorem dickson_conjecture (fs : Finset ℤ[X]) (hfs : ∀ f ∈ fs, f.degree = 1 ∧ BunyakovskyCondition f)\n    (hfs' : SchinzelCondition fs) : Infinite {n : ℕ | ∀ f ∈ fs, (f.eval (n : ℤ)).natAbs.Prime}",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/Dickson.lean#L43",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-wikipedia-dickson-02",
+   "label": "Dickson.generalized_twin_primes",
+   "attribution": null,
+   "statement": "**The generalized twin-prime conjecture**\nFor any positive integer $k$ there are infinitely many primes $p$ such that $p + 2k$ is prime.",
+   "source_tex": "",
+   "lean": "theorem generalized_twin_primes (k : ℕ) (hk : 0 < k) :\n    Infinite {p : ℕ | p.Prime ∧ (p + 2 * k).Prime}",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/Dickson.lean#L54",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-wikipedia-dickson-03",
+   "label": "Dickson.infinite_safe_primes",
+   "attribution": null,
+   "statement": "**The infinitude of Sophie Germain primes**\nThere are infinitely many primes $p$ such that $2p + 1$ is prime.",
+   "source_tex": "",
+   "lean": "theorem infinite_safe_primes :\n    Infinite {p : ℕ | Prime p ∧ Prime (2 * p + 1)}",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/Dickson.lean#L63",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-wikipedia-dickson-04",
+   "label": "Dickson.infinite_cousin_primes",
+   "attribution": null,
+   "statement": "**The infinitude of cousin primes**\nThere are infinitely many primes $p$ such that $p + 4$ is prime.",
+   "source_tex": "",
+   "lean": "theorem infinite_cousin_primes :\n    Infinite {p : ℕ | Prime p ∧ Prime (p + 4)}",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/Dickson.lean#L72",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-wikipedia-dickson-05",
+   "label": "Dickson.infinite_sexy_primes",
+   "attribution": null,
+   "statement": "**The infinitude of sexy primes**\nThere are infinitely many primes $p$ such that $p + 6$ is prime.",
+   "source_tex": "",
+   "lean": "theorem infinite_sexy_primes :\n    Infinite {p : ℕ | Prime p ∧ Prime (p + 6)}",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/Dickson.lean#L81",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

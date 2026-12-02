@@ -1,0 +1,33 @@
+{
+ "key": "fc-arxiv-2606-03696-bondylongestcycles",
+ "source": "formal-conjectures",
+ "title": "Bondy's conjecture on longest cycles in highly connected graphs",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5",
+ "area": "Combinatorics",
+ "subarea": "Formalized Papers",
+ "abstract": "",
+ "url": "https://arxiv.org/abs/2606.03696",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Arxiv/2606.03696/BondyLongestCycles.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-arxiv-2606-03696-bondylongestcycles-01",
+   "label": "Arxiv.«2606.03696».bondy_conjecture",
+   "attribution": null,
+   "statement": "**Conjecture 1 (Bondy, 1980).** Let $k \\geq 1$ and let $G$ be a $k$-connected graph on $n$\nvertices. If $\\delta(G) \\geq \\frac{n + k(k-1)}{k+1}$, then for every longest cycle $C$ of $G$,\nevery path in $G - V(C)$ has at most $k-1$ vertices.\n\nThe bound on the number of vertices of a path is written as `+ 1 ≤ k` rather than `≤ k - 1`,\nbecause subtraction on `ℕ` is truncated. The two forms agree for `k ≥ 1`.\n\nA longest cycle is a cycle whose length is the circumference of `G`.",
+   "source_tex": "",
+   "lean": "theorem bondy_conjecture :\n    ∀ (k : ℕ), 1 ≤ k → ∀ (V : Type) [Fintype V] [DecidableEq V]\n      (G : SimpleGraph V) [DecidableRel G.Adj], IsKConnected G k →\n      ((Fintype.card V : ℝ) + k * (k - 1)) / (k + 1) ≤ G.minDegree →\n      ∀ (a : V) (C : G.Walk a a), C.IsCycle → C.length = G.circumference →\n      ∀ (u v : offWalk C) (P : (G.induce (offWalk C)).Walk u v), P.IsPath →\n        P.support.length + 1 ≤ k",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Arxiv/2606.03696/BondyLongestCycles.lean#L60",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

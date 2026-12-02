@@ -1,0 +1,33 @@
+{
+ "key": "fc-oeis-69922",
+ "source": "formal-conjectures",
+ "title": "Number of primes $p$ such that $n^n \\le p \\le n^n + n^2$",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "OEIS Conjectures",
+ "abstract": "",
+ "url": "https://oeis.org/A069922",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/69922.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-oeis-69922-01",
+   "label": "OeisA69922.conjecture",
+   "attribution": null,
+   "statement": "Question: for any $n > 0$, is there at least one prime $p$ such that $n^n \\le p \\le n^n + n^2$?\nIn this case, that would be stronger than the Schinzel conjecture: \"for $m > 1$ there's at least\none prime $p$ such that $m \\le p \\le m + \\log(m)^2$\" since $n^2 < \\log(n^n)^2 = n^2 \\log(n)^2$.",
+   "source_tex": "",
+   "lean": "theorem conjecture (n : ℕ) (hn : 0 < n) : 1 ≤ a n",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/69922.lean#L69",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

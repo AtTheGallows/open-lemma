@@ -1,0 +1,61 @@
+{
+ "key": "fc-erdosproblems-500",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 500",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5",
+ "area": "Combinatorics",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/500",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/500.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-500-01",
+   "label": "Erdos500.erdos_500",
+   "attribution": null,
+   "statement": "What is $\\mathrm{ex}_3(n,K_4^3)$? That is, the largest number of $3$-edges which can placed on $n$\nvertices so that there exists no $K_4^3$, a set of 4 vertices which is covered by all 4 possible\n$3$-edges.\n\nSee also 712 for the general case.",
+   "source_tex": "",
+   "lean": "theorem erdos_500 :\n    (fun n ↦ Hypergraph.cliqueExtremalNumber n 3 4) = erdos_500.answer",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/500.lean#L52",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-500-02",
+   "label": "Erdos500.erdos_500.variants.turan_conjecture",
+   "attribution": null,
+   "statement": "Turán observed that dividing the vertices into three equal parts $X_1,X_2,X_3$, and taking the\nedges to be those triples that either have exactly one vertex in each part or two vertices in\n$X_i$ and one vertex in $X_{i+1}$ (where $X_4=X_1$) shows that\n$$\\mathrm{ex}_3(n,K_4^3)\\geq\\left(\\frac{5}{9}+o(1)\\right)\\binom{n}{3}.$$\nThis is probably the truth.",
+   "source_tex": "",
+   "lean": "theorem erdos_500.variants.turan_conjecture :\n    (fun n ↦ (Hypergraph.cliqueExtremalNumber n 3 4 : ℝ)) ~[atTop]\n      fun n ↦ 5 / 9 * (n.choose 3 : ℝ)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/500.lean#L76",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-500-03",
+   "label": "Erdos500.erdos_500.variants.asymptotic",
+   "attribution": null,
+   "statement": "The asymptotic form of the question: what is the Turán density\n$$\\pi(K_4^3)=\\lim_{n\\to\\infty}\\frac{\\mathrm{ex}_3(n,K_4^3)}{\\binom{n}{3}}?$$\nBy `erdos_500.variants.lower_bound`, $\\pi(K_4^3)\\geq\\frac{5}{9}$.\nTurán's conjecture says that $\\pi(K_4^3)=\\frac{5}{9}$.",
+   "source_tex": "",
+   "lean": "theorem erdos_500.variants.asymptotic :\n    Tendsto (fun n : ℕ ↦ (Hypergraph.cliqueExtremalNumber n 3 4 : ℝ) / (n.choose 3 : ℝ))\n      atTop (𝓝 erdos_500.variants.asymptotic.answer)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/500.lean#L112",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

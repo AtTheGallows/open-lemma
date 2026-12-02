@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-1106",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 1106",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/1106",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/1106.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-1106-01",
+   "label": "Erdos1106.erdos_1106.parts.ii",
+   "attribution": null,
+   "statement": "Let $p(n)$ be the partition number of $n$ and $F(n)$ be the number of distinct prime factors of\n$\\prod_{i= 1} ^ {n} p(n)$, $F(n)>n$ for sufficiently large $n$.",
+   "source_tex": "",
+   "lean": "theorem erdos_1106.parts.ii :\n    ∀ᶠ n in atTop, #(∏ i ∈ Icc 1 n, partitionNumber i).primeFactors > n",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/1106.lean#L51",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

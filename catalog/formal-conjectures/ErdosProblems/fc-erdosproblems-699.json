@@ -1,0 +1,47 @@
+{
+ "key": "fc-erdosproblems-699",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 699",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/699",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/699.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-699-01",
+   "label": "Erdos699.erdos_699",
+   "attribution": null,
+   "statement": "**Erdős Problem 699.** Is it true that for every $1 \\le i < j \\le n / 2$ there exists a prime\n$p \\ge i$ with $p \\mid \\gcd\\big(\\binom{n}{i}, \\binom{n}{j}\\big)$?",
+   "source_tex": "",
+   "lean": "theorem erdos_699 :\n    ∀ n i j : ℕ,\n      1 ≤ i →\n      i < j →\n      j ≤ n / 2 →\n      ∃ p : ℕ, p.Prime ∧ i ≤ p ∧ p ∣ Nat.gcd (Nat.choose n i) (Nat.choose n j)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/699.lean#L42",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-699-02",
+   "label": "Erdos699.erdos_szekeres_strengthening",
+   "attribution": null,
+   "statement": "Erdős and Szekeres conjectured that, apart from a finite exceptional set of triples `(n, i, j)`,\none can always take `p > i` in the prime divisor statement.",
+   "source_tex": "",
+   "lean": "theorem erdos_szekeres_strengthening :\n    ∃ E : Finset (ℕ × ℕ × ℕ), ∀ n i j : ℕ,\n      1 ≤ i →\n      i < j →\n      j ≤ n / 2 →\n      (n, i, j) ∉ E →\n      ∃ p : ℕ, p.Prime ∧ i < p ∧ p ∣ Nat.gcd (Nat.choose n i) (Nat.choose n j)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/699.lean#L53",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

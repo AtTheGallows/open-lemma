@@ -1,0 +1,47 @@
+{
+ "key": "fc-erdosproblems-713",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 713",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5",
+ "area": "Combinatorics",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/713",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/713.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-713-01",
+   "label": "Erdos713.erdos_713.parts.i",
+   "attribution": null,
+   "statement": "Is it true that, for every bipartite graph $G$, there exists some $\\alpha\\in [1,2)$ and $c>0$ such that $$\\mathrm{ex}(n;G)\\sim cn^\\alpha?$$\n\nThe condition that $G$ have at least two edges excludes degenerate forbidden graphs whose\nextremal number is eventually zero, for which the displayed asymptotic with $c>0$ is impossible.",
+   "source_tex": "",
+   "lean": "theorem erdos_713.parts.i :\n    ∀ (q : ℕ) (G : SimpleGraph (Fin q)), G.IsBipartite → 2 ≤ G.edgeFinset.card →\n      ∃ α c : ℝ, α ∈ Set.Ico 1 2 ∧ 0 < c ∧\n        Asymptotics.IsEquivalent atTop\n          (fun n : ℕ => (extremalNumber n G : ℝ))\n          (fun n : ℕ => c * (n : ℝ) ^ α)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/713.lean#L49",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-713-02",
+   "label": "Erdos713.erdos_713.parts.ii",
+   "attribution": null,
+   "statement": "Must $\\alpha$ be rational?\n\nThe same nondegeneracy condition on $G$ is used as in part (i). Rationality means that the real\nnumber $\\alpha$ lies in the image of the canonical embedding $\\mathbb{Q}\\to\\mathbb{R}$.",
+   "source_tex": "",
+   "lean": "theorem erdos_713.parts.ii :\n    ∀ (q : ℕ) (G : SimpleGraph (Fin q)), G.IsBipartite → 2 ≤ G.edgeFinset.card →\n      ∀ α c : ℝ, α ∈ Set.Ico 1 2 → 0 < c →\n        Asymptotics.IsEquivalent atTop\n          (fun n : ℕ => (extremalNumber n G : ℝ))\n          (fun n : ℕ => c * (n : ℝ) ^ α) →\n        α ∈ Set.range ((↑) : ℚ → ℝ)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/713.lean#L65",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

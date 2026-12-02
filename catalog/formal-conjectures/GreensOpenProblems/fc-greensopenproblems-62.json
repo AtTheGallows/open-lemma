@@ -1,0 +1,33 @@
+{
+ "key": "fc-greensopenproblems-62",
+ "source": "formal-conjectures",
+ "title": "Ben Green's Open Problem 62",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Green's Open Problems",
+ "abstract": "",
+ "url": "https://people.maths.ox.ac.uk/greenbj/papers/open-problems.pdf#problem.62",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/GreensOpenProblems/62.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-greensopenproblems-62-01",
+   "label": "Green62.green_62",
+   "attribution": null,
+   "statement": "Let $p$ be a large prime, and let $A$ be the set of all primes less than $p$.\nIs every $x \\in \\{1, \\ldots, p-1\\}$ congruent to some product $a_1 a_2$ where $a_1, a_2 \\in A$?",
+   "source_tex": "",
+   "lean": "theorem green_62 :\n    ∀ᶠ p in atTop, p.Prime →\n      let A := (Finset.range p).filter Nat.Prime\n      ∀ x : ℕ, 1 ≤ x ∧ x < p →\n        ∃ a₁ ∈ A, ∃ a₂ ∈ A, (x : ZMod p) = (a₁ * a₂ : ZMod p)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/GreensOpenProblems/62.lean#L41",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "key": "fc-mathoverflow-34145",
+ "source": "formal-conjectures",
+ "title": "Mathoverflow 34145",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 51",
+ "area": "Geometry & Topology",
+ "subarea": "MathOverflow",
+ "abstract": "",
+ "url": "https://mathoverflow.net/q/34145",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Mathoverflow/34145.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-mathoverflow-34145-01",
+   "label": "Mathoverflow34145.rectangles_cover_unit_square",
+   "attribution": null,
+   "statement": "Can a unit square be covered by rectangles of width `1 / (n + 1)` and height `1 / (n + 2)`?",
+   "source_tex": "",
+   "lean": "theorem rectangles_cover_unit_square :\n    ∃ c : Configuration, ∀ p ∈ unitSquare, ∃ n, p ∈ (c.rect n).toSet",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Mathoverflow/34145.lean#L146",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-mathoverflow-34145-02",
+   "label": "Mathoverflow34145.rectangles_pack_unit_square",
+   "attribution": null,
+   "statement": "Equivalently, can a unit square be packed with rectangles of width `1 / (n + 1)` and height\n`1 / (n + 2)`?",
+   "source_tex": "",
+   "lean": "theorem rectangles_pack_unit_square :\n    ∃ c : Configuration, (∀ n, (c.rect n).toSet ⊆ unitSquare) ∧ c.IsPacking",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Mathoverflow/34145.lean#L153",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

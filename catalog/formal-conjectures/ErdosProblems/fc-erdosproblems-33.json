@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-33",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 33",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/33",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/33.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-33-01",
+   "label": "Erdos33.erdos_33",
+   "attribution": null,
+   "statement": "Let `A ⊆ ℕ` be a set such that every integer can be written as `n^2 + a`\nfor some `a` in `A` and `n ≥ 0`. What is the smallest possible value of\n`lim sup n → ∞ |A ∩ {1, …, N}| / N^(1/2)`?",
+   "source_tex": "",
+   "lean": "theorem erdos_33 : ⨅ A : {A : Set ℕ | AdditiveBasisCondition A}, Filter.atTop.limsup (fun N =>\n    (A.1 ∩ Icc 1 N).ncard / (√N : EReal)) = erdos_33.answer",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/33.lean#L47",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

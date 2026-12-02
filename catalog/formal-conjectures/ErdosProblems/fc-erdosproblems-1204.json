@@ -1,0 +1,47 @@
+{
+ "key": "fc-erdosproblems-1204",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 1204",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/1204",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/1204.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-1204-01",
+   "label": "Erdos1204.erdos_1204.parts.i",
+   "attribution": null,
+   "statement": "We call a sequence of integers $0\\leq a_1<\\cdots <a_k$ admissible if it is missing at least one\ncongruence class modulo every prime $p$. Let $A(k)=\\min a_k$. Estimate $A(k)$ - in particular, is\nit true that\n$$A(k)\\sim k\\log k?$$",
+   "source_tex": "",
+   "lean": "theorem erdos_1204.parts.i :\n    (fun k : ℕ ↦ (A k : ℝ)) ~[atTop] fun k : ℕ ↦ (k : ℝ) * Real.log k",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/1204.lean#L71",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-1204-02",
+   "label": "Erdos1204.erdos_1204.parts.ii",
+   "attribution": null,
+   "statement": "We call a sequence of integers $0\\leq a_1<\\cdots <a_k$ admissible if it is missing at least one\ncongruence class modulo every prime $p$. Estimate\n$$B(k)=\\min \\frac{a_1+\\cdots+a_k}{k}.$$\n\nWe read \"estimate\" as finding an asymptotic formula, since $B(k)\\asymp k\\log k$ already follows\nfrom the known bounds for $A(k)$ (as $a_j\\geq A(j)$).",
+   "source_tex": "",
+   "lean": "theorem erdos_1204.parts.ii : B ~[atTop] erdos_1204.parts.ii.answer",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/1204.lean#L86",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

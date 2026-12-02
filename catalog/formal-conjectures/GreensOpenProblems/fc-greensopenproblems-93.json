@@ -1,0 +1,33 @@
+{
+ "key": "fc-greensopenproblems-93",
+ "source": "formal-conjectures",
+ "title": "Ben Green's Open Problem 93",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11 12 60",
+ "area": "Number Theory",
+ "subarea": "Green's Open Problems",
+ "abstract": "",
+ "url": "https://people.maths.ox.ac.uk/greenbj/papers/open-problems.pdf#problem.93",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/GreensOpenProblems/93.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-greensopenproblems-93-01",
+   "label": "Green93.green_93",
+   "attribution": null,
+   "statement": "Is a random polynomial with coefficients in $\\{0,1\\}$ and nonzero constant term almost surely\nirreducible?\n\nMore precisely, writing $p_n$ for the probability that\n$1 + a_1 x + \\cdots + a_{n-1} x^{n-1} + x^n$ is irreducible, where the $a_i$ are independent and\ntake the values $0$ and $1$ with equal probability, does $p_n \\to 1$?\n\nThe probability $p_n$ is `irreducibleProb 1 n`. The conjecture is due to Odlyzko and Poonen\n[BrVa19, Section 1].",
+   "source_tex": "",
+   "lean": "theorem green_93 : Tendsto (fun n : ℕ ↦ irreducibleProb 1 n) atTop (𝓝 1)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/GreensOpenProblems/93.lean#L99",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

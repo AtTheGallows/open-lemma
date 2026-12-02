@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-1184",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 1184",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/1184",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/1184.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-1184-01",
+   "label": "Erdos1184.erdos_1184",
+   "attribution": null,
+   "statement": "Let $f(n,k)$ count the number of $1\\leq i\\leq k$ such that $P(n+i)>k$ (where $P(m)$ is the\nlargest prime divisor of $m$). Is it true that, if $\\alpha>1$ is such that $n=k^{\\alpha+o(1)}$,\nthen\n$$f(n,k)=(1-\\rho(\\alpha)+o(1))k,$$\nwhere $\\rho$ is the Dickman function?\n\nErdős [Er76e, p. 272] writes that it seems certain that $f(n,k)=(1-c_\\alpha+o(1))k$ for\n$\\log n=(\\alpha+o(1))\\log k$, where $U(k^\\alpha,k)=(c_\\alpha+o(1))k^\\alpha$ and $U(x,k)$ counts the\n$m\\leq x$ with $P(m)\\leq k$; so $c_\\alpha=\\rho(\\alpha)$. He also reports that Ramachandra, Shorey\nand Tijdeman proved $f(n,k)\\geq k-\\pi(k)$ for $n>\\exp(c(\\log k)^2)$.\n\nWe read $n=k^{\\alpha+o(1)}$ as: $n=n(k)$ is any function of\n$k$ with $\\log n(k)/\\log k\\to\\alpha$. The conclusion is $f(n(k),k)/k\\to 1-\\rho(\\alpha)$. This is\nequivalent to the uniform statement: for every $\\varepsilon>0$ there are $\\delta>0$ and $K$ such\nthat $\\lvert f(n,k)/k-(1-\\rho(\\alpha))\\rvert<\\varepsilon$ whenever $k\\ge K$ and\n$\\lvert\\log n/\\log k-\\alpha\\rvert<\\delta$. The Dickman function is given by `IsDickman`, which\nhas exactly one solution on $[0,\\infty)$, so the hypothesis `IsDickman ρ` is satisfiable and\ndetermines $\\rho(\\alpha)$ for $\\alpha>1$.",
+   "source_tex": "",
+   "lean": "theorem erdos_1184 :\n    ∀ ρ : ℝ → ℝ, IsDickman ρ → ∀ α : ℝ, 1 < α → ∀ n : ℕ → ℕ,\n      Tendsto (fun k : ℕ => Real.log (n k) / Real.log k) atTop (𝓝 α) →\n        Tendsto (fun k : ℕ => (f (n k) k : ℝ) / k) atTop (𝓝 (1 - ρ α))",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/1184.lean#L86",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

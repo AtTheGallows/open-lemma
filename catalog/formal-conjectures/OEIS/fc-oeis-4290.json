@@ -1,0 +1,33 @@
+{
+ "key": "fc-oeis-4290",
+ "source": "formal-conjectures",
+ "title": "Least positive multiple of $n$ in base 10 with digits 0 and 1",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "OEIS Conjectures",
+ "abstract": "",
+ "url": "https://oeis.org/A004290",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/4290.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-oeis-4290-01",
+   "label": "OeisA4290.conjecture",
+   "attribution": null,
+   "statement": "It is known that $a(10^k - 1) = (10^{9k} - 1) / 9$ for all $k$.\nIs $a(n) < a(10^k - 1)$ for all $n < 10^k - 1$?\n- David Radcliffe, Aug 01 2025",
+   "source_tex": "",
+   "lean": "theorem conjecture (k : ℕ) :\n    ∀ n < 10 ^ k - 1, a n < a (10 ^ k - 1)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/4290.lean#L129",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

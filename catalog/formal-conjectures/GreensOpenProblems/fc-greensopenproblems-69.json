@@ -1,0 +1,47 @@
+{
+ "key": "fc-greensopenproblems-69",
+ "source": "formal-conjectures",
+ "title": "Ben Green's Open Problem 69",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5 14 52",
+ "area": "Combinatorics",
+ "subarea": "Green's Open Problems",
+ "abstract": "",
+ "url": "https://people.maths.ox.ac.uk/greenbj/papers/open-problems.pdf#problem.69",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/GreensOpenProblems/69.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-greensopenproblems-69-01",
+   "label": "Green69.green_69",
+   "attribution": null,
+   "statement": "Fix a number $k$. Let $A \\subset \\mathbb{R}^2$ be a set of $n$ points, with no more than $k$ on\nany line. Suppose that, for at least $\\delta n^2$ pairs of points $(x, y) \\in A \\times A$, the\nline $xy$ contains a third point of $A$. Is there some cubic curve containing at least $cn$\npoints of $A$, for some $c = c(k, \\delta) > 0$?\n\nWe count ordered pairs of distinct points (`numPairsWithThird`), and a cubic curve is the zero set\nof any nonzero real polynomial of degree at most $3$ (`OnCubic`), reducible ones included. The\nconstant $c$ depends only on $k$ and $\\delta$. Small $n$ are harmless, since any $9$ points lie on\na cubic curve. [Gr24] notes that very little is known, except when $\\delta = 1 - O(1/n)$, where the\nstatement follows from the main results of [GT13].",
+   "source_tex": "",
+   "lean": "theorem green_69 :\n    ∀ k : ℕ, ∀ δ : ℝ, 0 < δ → ∃ c : ℝ, 0 < c ∧ ∀ A : Finset (ℝ × ℝ), AtMostOnLine k A →\n      δ * (#A : ℝ) ^ 2 ≤ numPairsWithThird A → ∃ S ⊆ A, c * #A ≤ #S ∧ OnCubic S",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/GreensOpenProblems/69.lean#L87",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-greensopenproblems-69-02",
+   "label": "Green69.green_69.variants.elekes_szabo",
+   "attribution": null,
+   "statement": "**Elekes–Szabó conjecture.** If a set $H$ of points in the plane has at least $c|H|^2$ triple\nlines (lines containing at least three points of $H$), then ten or more points of $H$ lie on a\n(possibly degenerate) cubic, provided that $|H| > n_0(c)$ [ES13, Conjecture 2.1].\n\n[Gr24] states it with $cn^2$ collinear triples in place of triple lines, and notes that it is much\nweaker than `green_69` but should hold without the assumption of no more than $k$ points on a\nline. The two forms are equivalent: $10$ collinear points lie on a cubic, and otherwise each\ntriple line contains at most $\\binom{9}{3}$ collinear triples. The bound $n_0(c)$ is needed, since\na set of fewer than $10$ points can have $c|H|^2$ triple lines for small $c$. For points on an\nirreducible curve of bounded degree, see [ES13, Theorem 2.2].",
+   "source_tex": "",
+   "lean": "theorem green_69.variants.elekes_szabo :\n    ∀ c : ℝ, 0 < c → ∃ n₀ : ℕ, ∀ A : Finset (ℝ × ℝ), n₀ < #A →\n      c * (#A : ℝ) ^ 2 ≤ (tripleLines A).ncard → ∃ S ⊆ A, #S = 10 ∧ OnCubic S",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/GreensOpenProblems/69.lean#L105",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

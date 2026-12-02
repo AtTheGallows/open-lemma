@@ -1,0 +1,61 @@
+{
+ "key": "fc-oeis-38552",
+ "source": "formal-conjectures",
+ "title": "Conjectures associated with A038552",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "OEIS Conjectures",
+ "abstract": "",
+ "url": "https://oeis.org/A038552",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/38552.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-oeis-38552-01",
+   "label": "OeisA38552.mod_24_of_isA038552",
+   "attribution": null,
+   "statement": "All terms of A038552 are congruent to $19 \\pmod{24}$.",
+   "source_tex": "",
+   "lean": "theorem mod_24_of_isA038552 {n k : ℕ} (h : IsA038552 n k) : k % 24 = 19",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/38552.lean#L117",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-oeis-38552-02",
+   "label": "OeisA38552.isA038552_eq_largestNegFundDisc",
+   "attribution": null,
+   "statement": "A038552 also gives the largest absolute value of negative fundamental discriminant\nfor each class number.",
+   "source_tex": "",
+   "lean": "theorem isA038552_eq_largestNegFundDisc {n k : ℕ} (h : IsA038552 n k) :\n    IsLargestNegFundDiscrForClassNumber (n := n) k",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/38552.lean#L123",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-oeis-38552-03",
+   "label": "OeisA38552.largestEven_lt_largestOdd_negFundDisc",
+   "attribution": null,
+   "statement": "For even class number $n$, let $k$ be the largest odd number such that the quadratic field\nwith discriminant $-k$ has class number $n$, and let $k'$ be the largest even such number, when\nthey exist. Then $k > k'$.",
+   "source_tex": "",
+   "lean": "theorem largestEven_lt_largestOdd_negFundDisc {n k k' : ℕ} (hn : Even n)\n    (hk : IsGreatest {m : ℕ | Odd m ∧ IsFundamentalDiscr (-m : ℤ) ∧\n      classNumberOfDiscriminant (-m : ℤ) = n} k)\n    (hk' : IsGreatest {m : ℕ | Even m ∧ IsFundamentalDiscr (-m : ℤ) ∧\n      classNumberOfDiscriminant (-m : ℤ) = n} k') : k' < k",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/38552.lean#L131",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

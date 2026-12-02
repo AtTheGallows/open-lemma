@@ -1,0 +1,47 @@
+{
+ "key": "fc-erdosproblems-727",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 727",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/727",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/727.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-727-01",
+   "label": "Erdos727.erdos_727",
+   "attribution": null,
+   "statement": "Let $k ≥ 2$. Does $((n+k)!)^2∣(2n)!$ hold for infinitely many $n$?",
+   "source_tex": "",
+   "lean": "theorem erdos_727 : ∀ k ≥ 2,\n    Set.Infinite {n : ℕ | (Nat.factorial (n + k)) ^ 2 ∣ Nat.factorial (2 * n)}",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/727.lean#L36",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-727-02",
+   "label": "Erdos727.erdos_727.variants.k_2",
+   "attribution": null,
+   "statement": "It is open even for $k = 2$.\nLet $k = 2$. Does $((n+k)!)^2∣(2n)!$ hold for infinitely many n?",
+   "source_tex": "",
+   "lean": "theorem erdos_727.variants.k_2 :\n    letI k := 2\n    Set.Infinite {n : ℕ | (Nat.factorial (n + k)) ^ 2 ∣ Nat.factorial (2 * n)}",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/727.lean#L45",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

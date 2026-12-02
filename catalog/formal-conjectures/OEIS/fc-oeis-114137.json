@@ -1,0 +1,47 @@
+{
+ "key": "fc-oeis-114137",
+ "source": "formal-conjectures",
+ "title": "Difference between first odd semiprime $> 2^n$ and $2^n$",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "OEIS Conjectures",
+ "abstract": "",
+ "url": "https://oeis.org/A114137",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/114137.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-oeis-114137-01",
+   "label": "OeisA114137.conjecture1",
+   "attribution": null,
+   "statement": "In this powers of 2 sequence, does 1 occur infinitely often?",
+   "source_tex": "",
+   "lean": "theorem conjecture1 :\n  Set.Infinite {n : ℕ | a n = 1}",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/114137.lean#L106",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-oeis-114137-02",
+   "label": "OeisA114137.conjecture2",
+   "attribution": null,
+   "statement": "Does every odd number occur?",
+   "source_tex": "",
+   "lean": "theorem conjecture2 :\n  ∀ k : ℕ, Odd k → ∃ n : ℕ, a n = k",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/114137.lean#L114",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "key": "fc-wikipedia-andrewscurtis",
+ "source": "formal-conjectures",
+ "title": "The Andrews-Curtis conjecture",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 20",
+ "area": "Algebra",
+ "subarea": "Classic Conjectures",
+ "abstract": "",
+ "url": "https://en.wikipedia.org/wiki/Andrews%E2%80%93Curtis_conjecture",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/AndrewsCurtis.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-wikipedia-andrewscurtis-01",
+   "label": "AndrewsCurtis.andrews_curtis_conjecture",
+   "attribution": null,
+   "statement": "**The Andrews-Curtis conjecture.**\n\nEvery normally generating `n`-tuple in the free group of rank `n` is\nAndrews-Curtis equivalent to the standard tuple of free generators.",
+   "source_tex": "",
+   "lean": "theorem andrews_curtis_conjecture (n : ℕ) (r : RelatorTuple n)\n    (hr : NormallyGenerates r) :\n    Equivalent r (standardRelators n)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/AndrewsCurtis.lean#L77",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

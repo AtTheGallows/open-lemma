@@ -1,0 +1,47 @@
+{
+ "key": "fc-wikipedia-lineararboricityconjecture",
+ "source": "formal-conjectures",
+ "title": "The linear arboricity conjecture",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5",
+ "area": "Combinatorics",
+ "subarea": "Classic Conjectures",
+ "abstract": "",
+ "url": "https://en.wikipedia.org/wiki/Linear_arboricity",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/LinearArboricityConjecture.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-wikipedia-lineararboricityconjecture-01",
+   "label": "LinearArboricityConjecture.linear_arboricity_conjecture",
+   "attribution": null,
+   "statement": "**The linear arboricity conjecture** (Akiyama–Exoo–Harary [AEH81]).\n\nThe edges of every graph of maximum degree `Δ` can be partitioned into at most `⌈(Δ + 1) / 2⌉`\nlinear forests.",
+   "source_tex": "",
+   "lean": "theorem linear_arboricity_conjecture {V : Type} [Fintype V] (G : SimpleGraph V)\n    [DecidableRel G.Adj] :\n    linearArboricity G ≤ (G.maxDegree + 2) / 2",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/LinearArboricityConjecture.lean#L77",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-wikipedia-lineararboricityconjecture-02",
+   "label": "LinearArboricityConjecture.linear_arboricity_conjecture.variants.regular",
+   "attribution": null,
+   "statement": "**The linear arboricity conjecture for regular graphs.**\n\nEvery nonempty `Δ`-regular graph with `0 < Δ` has linear arboricity exactly\n`⌈(Δ + 1) / 2⌉`. Since a nonempty `Δ`-regular\ngraph is easily seen to have linear arboricity strictly greater than `Δ / 2`, this form of\nthe conjecture is equivalent to the general upper bound; see [AEH81].",
+   "source_tex": "",
+   "lean": "theorem linear_arboricity_conjecture.variants.regular {V : Type} [Fintype V] [Nonempty V]\n    (G : SimpleGraph V) [DecidableRel G.Adj] (Δ : ℕ) (hΔ : 0 < Δ)\n    (hreg : ∀ v, G.degree v = Δ) :\n    linearArboricity G = (Δ + 2) / 2",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/LinearArboricityConjecture.lean#L91",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

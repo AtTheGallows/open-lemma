@@ -1,0 +1,33 @@
+{
+ "key": "fc-writtenonthewallii-graphconjecture84",
+ "source": "formal-conjectures",
+ "title": "Written on the Wall II - Conjecture 84",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5",
+ "area": "Combinatorics",
+ "subarea": "Written on the Wall II",
+ "abstract": "",
+ "url": "http://cms.dt.uh.edu/faculty/delavinae/research/wowII/",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/WrittenOnTheWallII/GraphConjecture84.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-writtenonthewallii-graphconjecture84-01",
+   "label": "WrittenOnTheWallII.GraphConjecture84.conjecture84",
+   "attribution": null,
+   "statement": "WOWII Conjecture 84\n(status O):\n\nFor a simple connected graph `G` with positive minimum degree,\n`tree(G) ≥ 2 · rad(G) / δ(G)`,\nwhere `tree(G)` is the number of vertices in a largest induced subtree,\n`rad(G)` is the radius, and `δ(G) = G.minDegree` is the minimum degree.\n\nThe hypothesis `0 < G.minDegree` follows from connectedness on a nontrivial\nvertex set, but is stated explicitly so the theorem reads as a real-valued\ninequality without `x / 0` corner cases.",
+   "source_tex": "",
+   "lean": "theorem conjecture84 (G : SimpleGraph α) [DecidableRel G.Adj]\n    (h : G.Connected) (hδ : 0 < G.minDegree) :\n    2 * (G.radius.toNat : ℝ) / (G.minDegree : ℝ) ≤ (largestInducedTreeSize G : ℝ)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/WrittenOnTheWallII/GraphConjecture84.lean#L58",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

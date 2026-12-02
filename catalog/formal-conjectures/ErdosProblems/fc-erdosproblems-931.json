@@ -1,0 +1,61 @@
+{
+ "key": "fc-erdosproblems-931",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 931",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/931",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/931.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-931-01",
+   "label": "Erdos931.erdos_931",
+   "attribution": null,
+   "statement": "Let $k_1 \\geq k_2 \\geq 3$. Are there only finitely many $n_2\\geq n_1 + k_1$\nsuch that\n$$\n  \\prod_{1\\leq i\\leq k_1}(n_1 + i)\\ \\text{and}\\ \\prod_{1\\leq j\\leq k_2} (n_2 + j)\n$$\nhave the same prime factors?",
+   "source_tex": "",
+   "lean": "theorem erdos_931 : ∀ᵉ (k₁ : ℕ) (k₂ ≥ 3), k₂ ≤ k₁ →\n    { (n₁, n₂) | n₁ + k₁ ≤ n₂ ∧\n      (∏ i ∈ Finset.Icc 1 k₁, (n₁ + i)).primeFactors =\n      (∏ j ∈ Finset.Icc 1 k₂, (n₂ + j)).primeFactors }.Finite",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/931.lean#L39",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-931-02",
+   "label": "Erdos931.erdos_931.variants.additional_condition",
+   "attribution": null,
+   "statement": "Erdős thought perhaps if the two products have the same factors then\n$n_2 > 2(n_1 + k_1)$.\nIt is an open question whether this is true when allowing a finite number of counterexamples.",
+   "source_tex": "",
+   "lean": "theorem erdos_931.variants.additional_condition : ∀ᵉ (k₁ : ℕ) (k₂ ≥ 3), k₂ ≤ k₁ →\n    {(n₁, n₂) | n₁ + k₁ ≤ n₂ ∧ n₂ ≤ 2 * (n₁ + k₁) ∧\n      (∏ i ∈ Finset.Icc 1 k₁, (n₁ + i)).primeFactors =\n      (∏ j ∈ Finset.Icc 1 k₂, (n₂ + j)).primeFactors}.Finite",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/931.lean#L51",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-931-03",
+   "label": "Erdos931.erdos_931.variants.exists_prime",
+   "attribution": null,
+   "statement": "Erdős was unable to prove that if the two products have the same factors\nthen there must exist a prime between $n_1$ and $n_2$.",
+   "source_tex": "",
+   "lean": "theorem erdos_931.variants.exists_prime (k₁ k₂ n₁ n₂ : ℕ) (h₁ : k₂ ≤ k₁) (h₂ : 3 ≤ k₂)\n    (h₃ : n₁ + k₁ ≤ n₂) (h₄ : (∏ i ∈ Finset.Icc 1 k₁, (n₁ + i)).primeFactors =\n      (∏ j ∈ Finset.Icc 1 k₂, (n₂ + j)).primeFactors) :\n    ∃ (p : ℕ), p.Prime ∧ n₁ ≤ p ∧ p ≤ n₂",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/931.lean#L75",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

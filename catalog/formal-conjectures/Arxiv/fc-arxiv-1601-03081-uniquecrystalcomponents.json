@@ -1,0 +1,33 @@
+{
+ "key": "fc-arxiv-1601-03081-uniquecrystalcomponents",
+ "source": "formal-conjectures",
+ "title": "Unique Crystal Components",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11 26",
+ "area": "Number Theory",
+ "subarea": "Formalized Papers",
+ "abstract": "",
+ "url": "https://arxiv.org/abs/1601.03081",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Arxiv/1601.03081/UniqueCrystalComponents.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-arxiv-1601-03081-uniquecrystalcomponents-01",
+   "label": "Arxiv.«1601.03081».crystals_components_unique",
+   "attribution": null,
+   "statement": "If $n = ab$ is a crystal, then there are no other pairs of\npositive integers $c, d > 1$, different from the couple $a, b$, such that $n = cd$ and\n$B(c, d) ∈ ℕ$, i.e., the components of the crystals are unique.",
+   "source_tex": "",
+   "lean": "theorem crystals_components_unique (n a b c d : ℕ)\n    (hab : IsCrystalWithComponents n a b) (hcd : IsCrystalWithComponents n c d) :\n    ({a, b} : Finset ℕ) = {c, d}",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Arxiv/1601.03081/UniqueCrystalComponents.lean#L122",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

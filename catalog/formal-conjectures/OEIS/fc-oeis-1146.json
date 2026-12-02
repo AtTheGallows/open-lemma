@@ -1,0 +1,33 @@
+{
+ "key": "fc-oeis-1146",
+ "source": "formal-conjectures",
+ "title": "$a(n) = 2^(2^n)$",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "OEIS Conjectures",
+ "abstract": "",
+ "url": "https://oeis.org/A001146",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/1146.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-oeis-1146-01",
+   "label": "OeisA1146.conjecture",
+   "attribution": null,
+   "statement": "I conjecture that { $a(n)$ ; $n>1$ } are the numbers such that $n^4-1$ divides $2^n-1$,\nintersection of A247219 and A247165. - M. F. Hasler, Jul 25 2015\nThis formalizes the reverse direction.",
+   "source_tex": "",
+   "lean": "theorem conjecture :\n  ∀ k : ℕ, ((k^4 - 1) : ℕ) ∣ (2^k - 1 : ℕ) → k > 1 → ∃ n : ℕ, 2 ≤ n ∧ k = a n",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/1146.lean#L91",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

@@ -1,0 +1,61 @@
+{
+ "key": "fc-erdosproblems-1183",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 1183",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5",
+ "area": "Combinatorics",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/1183",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/1183.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-1183-01",
+   "label": "Erdos1183.erdos_1183.parts.i",
+   "attribution": null,
+   "statement": "Let $f(n)$ be maximal such that in any $2$-colouring of the subsets of $\\{1,\\ldots,n\\}$ there is\nalways a monochromatic family of at least $f(n)$ sets which is closed under taking unions and\nintersections. Estimate $f(n)$.\n\nLet $F(n)$ be defined similarly, except that we only require the family be closed under taking\nunions. Estimate $F(n)$. In particular, is it true that $F(n)\\geq n^{\\omega(n)}$ for some\n$\\omega(n)\\to \\infty$ as $n\\to \\infty$, and $F(n)<(1+o(1))^n$?\n\nThis is the first part, a problem of Erdős and Ulam [Er78, p. 39]. We read \"estimate\" as\n$f(n)=\\Theta(\\text{answer})$.",
+   "source_tex": "",
+   "lean": "theorem erdos_1183.parts.i :\n    (fun n : ℕ ↦ (f n : ℝ)) =Θ[atTop] erdos_1183.parts.i.answer",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/1183.lean#L74",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-1183-02",
+   "label": "Erdos1183.erdos_1183.parts.ii",
+   "attribution": null,
+   "statement": "Let $f(n)$ be maximal such that in any $2$-colouring of the subsets of $\\{1,\\ldots,n\\}$ there is\nalways a monochromatic family of at least $f(n)$ sets which is closed under taking unions and\nintersections. Estimate $f(n)$.\n\nLet $F(n)$ be defined similarly, except that we only require the family be closed under taking\nunions. Estimate $F(n)$. In particular, is it true that $F(n)\\geq n^{\\omega(n)}$ for some\n$\\omega(n)\\to \\infty$ as $n\\to \\infty$, and $F(n)<(1+o(1))^n$?\n\nThis is the second part. We read \"estimate\" as $F(n)=\\Theta(\\text{answer})$.",
+   "source_tex": "",
+   "lean": "theorem erdos_1183.parts.ii :\n    (fun n : ℕ ↦ (F n : ℝ)) =Θ[atTop] erdos_1183.parts.ii.answer",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/1183.lean#L92",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-1183-03",
+   "label": "Erdos1183.erdos_1183.parts.iii",
+   "attribution": null,
+   "statement": "Let $f(n)$ be maximal such that in any $2$-colouring of the subsets of $\\{1,\\ldots,n\\}$ there is\nalways a monochromatic family of at least $f(n)$ sets which is closed under taking unions and\nintersections. Estimate $f(n)$.\n\nLet $F(n)$ be defined similarly, except that we only require the family be closed under taking\nunions. Estimate $F(n)$. In particular, is it true that $F(n)\\geq n^{\\omega(n)}$ for some\n$\\omega(n)\\to \\infty$ as $n\\to \\infty$, and $F(n)<(1+o(1))^n$?\n\nThis is the third part, the \"in particular\" question: both conjuncts must hold. We state it as\nprinted in [Er78, p. 39]: $F(n) > n^c$ for every $c$ if $n > n_0(c)$, and\n$F(n) < (1+\\varepsilon)^n$ for every $\\varepsilon > 0$ if $n > n_0(\\varepsilon)$.",
+   "source_tex": "",
+   "lean": "theorem erdos_1183.parts.iii :\n    (∀ c : ℝ, ∀ᶠ n : ℕ in atTop, (n : ℝ) ^ c < (F n : ℝ)) ∧\n      ∀ ε : ℝ, 0 < ε → ∀ᶠ n : ℕ in atTop, (F n : ℝ) < (1 + ε) ^ n",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/1183.lean#L110",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

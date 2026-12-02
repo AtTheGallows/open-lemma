@@ -1,0 +1,33 @@
+{
+ "key": "fc-oeis-135508",
+ "source": "formal-conjectures",
+ "title": "Recurrence involving LCM: $a(n) = x(n+1)/x(n) - 2$",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "OEIS Conjectures",
+ "abstract": "",
+ "url": "https://oeis.org/A135508",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/135508.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-oeis-135508-01",
+   "label": "OeisA135508.conjecture",
+   "attribution": null,
+   "statement": "Conjecture: For prime $p$ such that $p-2$ is not a prime, $a(p-1) = p$.\n- _Bill McEachen_, Sep 26 2025",
+   "source_tex": "",
+   "lean": "theorem conjecture (p : ℕ) (hp : p.Prime) (hp_twin : ¬ (p - 2).Prime) : a (p - 1) = p",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/135508.lean#L68",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

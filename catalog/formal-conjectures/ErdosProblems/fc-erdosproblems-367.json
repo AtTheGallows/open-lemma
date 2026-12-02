@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-367",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 367",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/367",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/367.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-367-01",
+   "label": "Erdos367.erdos_367.parts.i",
+   "attribution": null,
+   "statement": "Let $B_2(n)$ be the $2$-full part of $n$ (that is, $B_2(n)=n/n'$ where $n'$ is the product of all\nprimes that divide $n$ exactly once). Is it true that, for every fixed $k \\geq 1$,\n$\\prod_{n \\leq m < n+k} B_2(m) \\ll n^{2+o(1)}$?",
+   "source_tex": "",
+   "lean": "theorem erdos_367.parts.i : ∀ k : ℕ, 1 ≤ k →\n    ∃ e : ℕ → ℝ,\n      e =o[atTop] (1 : ℕ → ℝ) ∧\n      ∀ᶠ n in atTop,\n        ((∏ m ∈ .Ico n (n + k), B 2 m : ℕ) : ℝ) ≤ (n : ℝ) ^ (2 + e n)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/367.lean#L46",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

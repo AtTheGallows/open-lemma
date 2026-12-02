@@ -1,0 +1,33 @@
+{
+ "key": "fc-oeis-110854",
+ "source": "formal-conjectures",
+ "title": "Conjectures associated with A110854",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "OEIS Conjectures",
+ "abstract": "",
+ "url": "https://oeis.org/A110854",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/110854.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-oeis-110854-01",
+   "label": "OeisA110854.conjecture",
+   "attribution": null,
+   "statement": "Do the absolute values cover A004275?\nA004275 is $1$ together with the nonnegative even numbers.\nThe conjecture asks whether every member of A004275 occurs as $|a(n)|$ for some\nterm of the sequence.",
+   "source_tex": "",
+   "lean": "theorem conjecture :\n  ∀ d : ℕ, (d = 1 ∨ Even d) → ∃ n > 0, d = (a n).natAbs",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/110854.lean#L106",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

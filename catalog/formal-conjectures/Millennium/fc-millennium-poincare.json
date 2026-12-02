@@ -1,0 +1,47 @@
+{
+ "key": "fc-millennium-poincare",
+ "source": "formal-conjectures",
+ "title": "The Poincaré Conjecture",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 54 57",
+ "area": "Geometry & Topology",
+ "subarea": "Classic Conjectures",
+ "abstract": "",
+ "url": "https://www.claymath.org/wp-content/uploads/2022/06/poincare.pdf",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Millennium/Poincare.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-millennium-poincare-01",
+   "label": "PoincareConjecture.poincare_conjecture.variants.smooth_dimension_four",
+   "attribution": null,
+   "statement": "The four dimensional case of the smooth version of the conjecture is still open.\nSee [Wang2017].",
+   "source_tex": "",
+   "lean": "theorem poincare_conjecture.variants.smooth_dimension_four : SmoothConjectureFor 4",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Millennium/Poincare.lean#L110",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-millennium-poincare-02",
+   "label": "PoincareConjecture.poincare_conjecture.variants.smooth_other_cases",
+   "attribution": null,
+   "statement": "It is conjectured that the only values of $n > 4$ for which the smooth version of the\nconjecture holds are $n = 5, 6, 12, 56, 61$. See Conjecture 1.17 in [Wang2017].",
+   "source_tex": "",
+   "lean": "theorem poincare_conjecture.variants.smooth_other_cases (n : ℕ) (hn : n > 4)\n    (hn' : n ∉ SmoothTrueValues) : ¬ SmoothConjectureFor n",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Millennium/Poincare.lean#L116",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

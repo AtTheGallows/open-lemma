@@ -1,0 +1,47 @@
+{
+ "key": "fc-arxiv-1701-08900-secondmoment",
+ "source": "formal-conjectures",
+ "title": "Pittel's second-moment conjecture for nearly balanced markets",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5 60 91",
+ "area": "Combinatorics",
+ "subarea": "Formalized Papers",
+ "abstract": "",
+ "url": "https://arxiv.org/abs/1701.08900",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Arxiv/1701.08900/SecondMoment.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-arxiv-1701-08900-secondmoment-01",
+   "label": "Arxiv.«1701.08900».second_moment",
+   "attribution": null,
+   "statement": "Pittel conjectures that if $d_n \\ge 1$ and $d_n/n \\to 0$, then the second moment of the number\n$S_n$ of stable matchings is $O((\\mathbb{E}[S_n])^2)$. The bound may depend on the sequence $d_n$.",
+   "source_tex": "",
+   "lean": "theorem second_moment (d : ℕ → ℕ) (hd : ∀ n, 1 ≤ d n)\n    (hd_limit : Tendsto (fun n ↦ (d n : ℝ) / n) atTop (𝓝 0)) :\n    ∃ C : ℝ, 0 < C ∧ ∀ᶠ n : ℕ in atTop,\n      secondMomentNumStableMatchings n (n + d n) ≤\n        C * (expectedNumStableMatchings n (n + d n)) ^ 2",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Arxiv/1701.08900/SecondMoment.lean#L45",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-arxiv-1701-08900-secondmoment-02",
+   "label": "Arxiv.«1701.08900».second_moment_one_extra_worker",
+   "attribution": null,
+   "statement": "Pittel's second-moment conjecture for a market with exactly one more worker than firm.",
+   "source_tex": "",
+   "lean": "theorem second_moment_one_extra_worker :\n    ∃ C : ℝ, 0 < C ∧ ∀ᶠ n : ℕ in atTop,\n      secondMomentNumStableMatchings n (n + 1) ≤\n        C * (expectedNumStableMatchings n (n + 1)) ^ 2",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Arxiv/1701.08900/SecondMoment.lean#L54",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

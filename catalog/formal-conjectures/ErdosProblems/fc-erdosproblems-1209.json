@@ -1,0 +1,61 @@
+{
+ "key": "fc-erdosproblems-1209",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 1209",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/429",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/1209.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-1209-01",
+   "label": "Erdos1209.erdos_1209.parts.iii.b",
+   "attribution": null,
+   "statement": "Are there $n$ such that $n+2^{2^k}$ is always squarefree?",
+   "source_tex": "",
+   "lean": "theorem erdos_1209.parts.iii.b :\n    ∃ n : ℕ, ∀ k : ℕ, Squarefree (n + 2 ^ (2 ^ k))",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/1209.lean#L205",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-1209-02",
+   "label": "Erdos1209.erdos_1209.parts.iii.c",
+   "attribution": null,
+   "statement": "Are there $n$ such that $n+2^{2^k}$ is infinitely often a prime?",
+   "source_tex": "",
+   "lean": "theorem erdos_1209.parts.iii.c :\n    ∃ n : ℕ, {k | (n + 2 ^ (2 ^ k)).Prime}.Infinite",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/1209.lean#L213",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-1209-03",
+   "label": "Erdos1209.erdos_1209.parts.iii.d",
+   "attribution": null,
+   "statement": "Are there $n$ such that $n+2^{2^k}$ is infinitely often squarefree?",
+   "source_tex": "",
+   "lean": "theorem erdos_1209.parts.iii.d :\n    ∃ n : ℕ, {k | Squarefree (n + 2 ^ (2 ^ k))}.Infinite",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/1209.lean#L221",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

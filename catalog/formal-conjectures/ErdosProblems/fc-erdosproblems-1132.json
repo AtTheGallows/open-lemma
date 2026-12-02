@@ -1,0 +1,47 @@
+{
+ "key": "fc-erdosproblems-1132",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 1132",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 41",
+ "area": "Analysis & Dynamics",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/1132",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/1132.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-1132-01",
+   "label": "Erdos1132.erdos_1132.parts.i",
+   "attribution": null,
+   "statement": "For $x_1,\\ldots,x_n\\in [-1,1]$ let\n$$l_k(x)=\\frac{\\prod_{i\\neq k}(x-x_i)}{\\prod_{i\\neq k}(x_k-x_i)},$$\nwhich are such that $l_k(x_k)=1$ and $l_k(x_i)=0$ for $i\\neq k$.\n\nLet $x_1,x_2,\\ldots\\in [-1,1]$ be an infinite sequence, and let\n$$L_n(x) = \\sum_{1\\leq k\\leq n}\\lvert l_k(x)\\rvert,$$\nwhere each $l_k(x)$ is defined above with respect to $x_1,\\ldots,x_n$.\n\nMust there exist $x\\in (-1,1)$ such that\n$$L_n(x) >\\frac{2}{\\pi}\\log n-O(1)$$\nfor infinitely many $n$?\n\nThis is the first part, asked in [Er67, p. 68] (see also [Va99, 2.43]); [Er61c, (4)] states it as\n\"quite possibly true\". Both papers consider an arbitrary triangular array of nodes; as on the\nproblem page, we take the first $n$ terms of one sequence, a special case. The nodes are required\nto be distinct, so that $l_k$ is defined. We let the constant $C$ in $O(1)$ depend on the sequence\nand on $x$, the weakest reading. In [Er61c, (4)] it is an absolute constant.",
+   "source_tex": "",
+   "lean": "theorem erdos_1132.parts.i :\n    ∀ x : ℕ → ℝ, (∀ k, x k ∈ Set.Icc (-1 : ℝ) 1) → Function.Injective x →\n      ∃ t ∈ Set.Ioo (-1 : ℝ) 1, ∃ C : ℝ, ∃ᶠ n : ℕ in atTop,\n        2 / Real.pi * Real.log n - C < lebesgueFunction n x t",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/1132.lean#L88",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-1132-02",
+   "label": "Erdos1132.erdos_1132.parts.ii",
+   "attribution": null,
+   "statement": "For $x_1,\\ldots,x_n\\in [-1,1]$ let\n$$l_k(x)=\\frac{\\prod_{i\\neq k}(x-x_i)}{\\prod_{i\\neq k}(x_k-x_i)},$$\nwhich are such that $l_k(x_k)=1$ and $l_k(x_i)=0$ for $i\\neq k$.\n\nLet $x_1,x_2,\\ldots\\in [-1,1]$ be an infinite sequence, and let\n$$L_n(x) = \\sum_{1\\leq k\\leq n}\\lvert l_k(x)\\rvert,$$\nwhere each $l_k(x)$ is defined above with respect to $x_1,\\ldots,x_n$.\n\nIs it true that\n$$\\limsup_{n\\to \\infty}\\frac{L_n(x)}{\\log n}\\geq \\frac{2}{\\pi}$$\nfor almost all $x\\in (-1,1)$?\n\nThis is the second part, asked in [Er67, p. 68] (\"Perhaps (7) holds for almost all $x_0$\"), again\nfor triangular arrays. The nodes are required to be distinct. We write the $\\limsup$ condition as:\nfor every $\\varepsilon>0$, there are infinitely many $n$ with\n$$L_n(x)\\geq\\left(\\frac{2}{\\pi}-\\varepsilon\\right)\\log n.$$\nThis is equivalent, and avoids the junk value of a real `limsup` of an unbounded sequence.\n\nThe problem page says that a result of Bernstein [Be31] implies that the set of such $x$ is\neverywhere dense. In [Er67, p. 68] Erdős derives this from his own unpublished bound (6), which\nsharpens a result of Bernstein. It also follows from `erdos_1132.variants.tao` with\n$\\omega(n)=\\log\\log n$.",
+   "source_tex": "",
+   "lean": "theorem erdos_1132.parts.ii :\n    ∀ x : ℕ → ℝ, (∀ k, x k ∈ Set.Icc (-1 : ℝ) 1) → Function.Injective x →\n      ∀ᵐ t ∂(volume.restrict (Set.Ioo (-1 : ℝ) 1)),\n        ∀ ε > (0 : ℝ), ∃ᶠ n : ℕ in atTop,\n          (2 / Real.pi - ε) * Real.log n ≤ lebesgueFunction n x t",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/1132.lean#L119",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

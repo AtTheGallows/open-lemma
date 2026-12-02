@@ -1,0 +1,47 @@
+{
+ "key": "fc-erdosproblems-1101",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 1101",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/1101",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/1101.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-1101-01",
+   "label": "Erdos1101.erdos_1101.parts.i",
+   "attribution": null,
+   "statement": "1. There is NO good sequence with polynomial growth.",
+   "source_tex": "",
+   "lean": "theorem erdos_1101.parts.i :\n    ¬ ∃ u, IsGood u ∧ ∃ k : ℕ, (fun n => (u n : ℝ)) =O[atTop] (fun n => (n : ℝ) ^ k)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/1101.lean#L61",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-1101-02",
+   "label": "Erdos1101.erdos_1101.parts.ii",
+   "attribution": null,
+   "statement": "2. There is a good sequence with sub-exponential growth.",
+   "source_tex": "",
+   "lean": "theorem erdos_1101.parts.ii :\n    ∃ u, IsGood u ∧ (fun n => Real.log (u n : ℝ)) =o[atTop] (fun n => (n : ℝ))",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/1101.lean#L67",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

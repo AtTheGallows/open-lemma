@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-969",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 969",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/969",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/969.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-969-01",
+   "label": "Erdos969.erdos_969",
+   "attribution": null,
+   "statement": "Let $Q(x)$ count the squarefree integers in $[1,x]$, and define $E(x)$ by\n$$Q(x)=\\frac{6}{\\pi^2}x+E(x).$$\nDetermine the order of magnitude of $E(x)$: an upper bound $E(x)=O(g(x))$ with a matching\noscillation bound $E(x)\\ne o(g(x))$.",
+   "source_tex": "",
+   "lean": "theorem erdos_969 :\n    let g := erdos_969.answer\n    (fun x => |squarefreeCountingError x|) =O[atTop] g ∧\n      ¬(fun x => |squarefreeCountingError x|) =o[atTop] g",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/969.lean#L57",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

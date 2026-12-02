@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-212",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 212",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 52",
+ "area": "Geometry & Topology",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/212",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/212.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-212-01",
+   "label": "Erdos212.erdos_212",
+   "attribution": null,
+   "statement": "Is there a dense subset of ℝ^2 such that all pairwise distances\nare rational?",
+   "source_tex": "",
+   "lean": "theorem erdos_212 :\n    ∃ u : Set ℂ, Dense u ∧ u.Pairwise fun c₁ c₂ => dist c₁ c₂ ∈ Set.range Rat.cast",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/212.lean#L35",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

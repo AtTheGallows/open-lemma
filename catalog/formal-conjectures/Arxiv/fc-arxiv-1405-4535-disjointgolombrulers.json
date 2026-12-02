@@ -1,0 +1,33 @@
+{
+ "key": "fc-arxiv-1405-4535-disjointgolombrulers",
+ "source": "formal-conjectures",
+ "title": "Disjoint Golomb rulers",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5 11 94",
+ "area": "Combinatorics",
+ "subarea": "Formalized Papers",
+ "abstract": "",
+ "url": "https://arxiv.org/abs/1405.4535",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Arxiv/1405.4535/DisjointGolombRulers.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-arxiv-1405-4535-disjointgolombrulers-01",
+   "label": "Arxiv.«1405.4535».disjoint_golomb_rulers",
+   "attribution": null,
+   "statement": "For positive $I$ and $J$, every set of $H(I,J)$ positive integers contains $I$ disjoint\n$J$-mark Golomb rulers. Here the minimum defining $H(I,J)$ is stated explicitly.",
+   "source_tex": "",
+   "lean": "theorem disjoint_golomb_rulers :\n    ∀ I J : ℕ, 0 < I → 0 < J →\n      ∃ N : ℕ, IsLeastDGRScope I J N ∧\n        ∀ A : Finset ℕ, (∀ a ∈ A, 0 < a) → A.card = N → HasDGRIn I J A",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Arxiv/1405.4535/DisjointGolombRulers.lean#L111",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

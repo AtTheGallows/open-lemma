@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-65",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 65",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5",
+ "area": "Combinatorics",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/65",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/65.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-65-01",
+   "label": "Erdos65.erdos_65.parts.ii",
+   "attribution": null,
+   "statement": "Is the sum $\\sum\\frac{1}{a_i}$ minimised when $G$ is a complete bipartite graph?\n\nThis problem is #65 in Extremal Graph Theory in the graphs problem collection.",
+   "source_tex": "",
+   "lean": "theorem erdos_65.parts.ii :\n    ∀ (k : ℝ) (hk : 0 < k),\n      ∀ (n : ℕ) (V : Type) [Fintype V] (G : SimpleGraph V),\n        0 < n →\n        Fintype.card V = n →\n        (G.edgeSet.ncard : ℝ) = k * n →\n        ∀ (A B : Type) [Fintype A] [Fintype B],\n          Fintype.card (A ⊕ B) = n →\n          ((completeBipartiteGraph A B).edgeSet.ncard : ℝ) = k * n →\n          (∑ᶠ a ∈ (completeBipartiteGraph A B).cycleLengths, (1 : ℝ) / a) ≤\n            (∑ᶠ a ∈ G.cycleLengths, (1 : ℝ) / a)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/65.lean#L65",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

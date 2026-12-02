@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-1070",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 1070",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5 52",
+ "area": "Combinatorics",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/1070",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/1070.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-1070-01",
+   "label": "Erdos1070.erdos_1070.parts.i",
+   "attribution": null,
+   "statement": "Let $f(n)$ be maximal such that, given any $n$ points in $\\mathbb{R}^2$, there exist $f(n)$ points\nsuch that no two are distance $1$ apart. Estimate $f(n)$. In particular, is it true that\n$f(n)\\geq n/4$?\n\nThis is the first part, a problem of Erdős [Er87b, p. 171]. Since $f(n)=\\Theta(n)$ is already\nknown, we ask for $\\lim f(n)/n$. The limit exists by Fekete's lemma, since placing two\nconfigurations far apart shows $f(a+b) \\leq f(a)+f(b)$.",
+   "source_tex": "",
+   "lean": "theorem erdos_1070.parts.i :\n    Tendsto (fun n : ℕ ↦ (f n : ℝ) / n) atTop (𝓝 erdos_1070.parts.i.answer)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/1070.lean#L75",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

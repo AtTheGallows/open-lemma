@@ -1,0 +1,33 @@
+{
+ "key": "fc-oeis-77408",
+ "source": "formal-conjectures",
+ "title": "Trajectory of 103 under the Reverse and Add! operation in base 3",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "OEIS Conjectures",
+ "abstract": "",
+ "url": "https://oeis.org/A077408",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/77408.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-oeis-77408-01",
+   "label": "OeisA77408.conjecture",
+   "attribution": null,
+   "statement": "$103$ is conjectured to be the smallest number such that the Reverse and Add! algorithm in base $3$\ndoes not lead to a palindrome. Its trajectory is conjectured to never reach a palindrome.",
+   "source_tex": "",
+   "lean": "theorem conjecture (n : ℕ) : ¬ IsBasePalindrome 3 (a n)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/77408.lean#L83",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

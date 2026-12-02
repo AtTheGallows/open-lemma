@@ -1,0 +1,89 @@
+{
+ "key": "fc-wikipedia-riemannzetavalues",
+ "source": "formal-conjectures",
+ "title": "Particular values of the Riemann zeta function",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11 33",
+ "area": "Number Theory",
+ "subarea": "Classic Conjectures",
+ "abstract": "",
+ "url": "https://en.wikipedia.org/wiki/Particular_values_of_the_Riemann_zeta_function",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/RiemannZetaValues.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-wikipedia-riemannzetavalues-01",
+   "label": "RiemannZetaValues.irrational_seven",
+   "attribution": null,
+   "statement": "$\\zeta(7)$ is irrational.",
+   "source_tex": "",
+   "lean": "theorem irrational_seven : ∃ x, Irrational x ∧ riemannZeta 7 = x",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/RiemannZetaValues.lean#L51",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-wikipedia-riemannzetavalues-02",
+   "label": "RiemannZetaValues.irrational_nine",
+   "attribution": null,
+   "statement": "$\\zeta(9)$ is irrational.",
+   "source_tex": "",
+   "lean": "theorem irrational_nine : ∃ x, Irrational x ∧ riemannZeta 9 = x",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/RiemannZetaValues.lean#L58",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-wikipedia-riemannzetavalues-03",
+   "label": "RiemannZetaValues.irrational_eleven",
+   "attribution": null,
+   "statement": "$\\zeta(11)$ is irrational.",
+   "source_tex": "",
+   "lean": "theorem irrational_eleven : ∃ x, Irrational x ∧ riemannZeta 11 = x",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/RiemannZetaValues.lean#L65",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-wikipedia-riemannzetavalues-04",
+   "label": "RiemannZetaValues.irrational_odd",
+   "attribution": null,
+   "statement": "$\\zeta(2n + 1)$ is irrational for any $n\\in\\mathbb{N}^{+}$.",
+   "source_tex": "",
+   "lean": "theorem irrational_odd (n : ℕ) (hn : 0 < n) :\n    ∃ x, Irrational x ∧ riemannZeta (2 * n + 1) = x",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/RiemannZetaValues.lean#L72",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-wikipedia-riemannzetavalues-05",
+   "label": "RiemannZetaValues.transcendental_three",
+   "attribution": null,
+   "statement": "Apéry's constant $\\zeta(3)$ is transcendental over $\\mathbb{Q}$ (cf. `irrational_three` for\nApéry's irrationality theorem [Ap79]).\n\n*Reference:* Wikipedia",
+   "source_tex": "",
+   "lean": "theorem transcendental_three : Transcendental ℚ (riemannZeta 3)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/RiemannZetaValues.lean#L112",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "key": "fc-greensopenproblems-77",
+ "source": "formal-conjectures",
+ "title": "Ben Green's Open Problem 77",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5 52",
+ "area": "Combinatorics",
+ "subarea": "Green's Open Problems",
+ "abstract": "",
+ "url": "https://people.maths.ox.ac.uk/greenbj/papers/open-problems.pdf#problem.77",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/GreensOpenProblems/77.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-greensopenproblems-77-01",
+   "label": "Green77.green_77",
+   "attribution": null,
+   "statement": "Given $n$ points in the unit disc, must there be a triangle of area at most $n^{-2+o(1)}$\ndetermined by them?",
+   "source_tex": "",
+   "lean": "theorem green_77 :\n    ∃ (o : ℕ → ℝ), Tendsto o atTop (𝓝 0) ∧\n      α ≪ fun n ↦ n ^ (-2 + o n)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/GreensOpenProblems/77.lean#L39",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

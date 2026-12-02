@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-383",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 383",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/383",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/383.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-383-01",
+   "label": "Erdos383.erdos_383",
+   "attribution": null,
+   "statement": "Is it true that for every $k$ there are infinitely many primes $p$ such that the largest prime\ndivisor of\n$$\n  \\prod_{i = 0}^k (p ^ 2 + i)\n$$\nis $p$?",
+   "source_tex": "",
+   "lean": "theorem erdos_383 :\n    ∀ k, {p : ℕ | p.Prime ∧ Nat.maxPrimeFac (∏ i ∈ Finset.Icc 0 k, (p ^ 2 + i)) = p}.Infinite",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/383.lean#L39",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

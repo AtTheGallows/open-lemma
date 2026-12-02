@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-1020",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 1020",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5",
+ "area": "Combinatorics",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/1020",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/1020.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-1020-01",
+   "label": "Erdos1020.erdos_1020",
+   "attribution": null,
+   "statement": "Let $f(n;r,k)$ be the maximal number of edges in an $r$-uniform hypergraph which contains no set of $k$ many independent edges.\n\nFor all $r\\geq 3$, $$f(n;r,k)=\\max\\left(\\binom{rk-1}{r}, \\binom{n}{r}-\\binom{n-k+1}{r}\\right).$$\n\nNote: the source states the formula with no range on `n` or `k`, but some restriction\nis needed: e.g. for `r = 3`, `k = 2`, `n = 4` no two disjoint triples fit in `4`\nvertices, so the left-hand side is `4.choose 3 = 4` while the right-hand side is\n`5.choose 3 = 10`. We require `k ≥ 1` and `n ≥ r*k - 1`: this is the smallest `n`\naccommodating the construction counted by the first term (all `r`-subsets of a fixed\n`(r*k - 1)`-set), and at `n = r*k - 1` the equality holds trivially, since the complete\n`r`-uniform hypergraph has no `k`-matching. The source's commentary likewise calls the\ncase `n < k*r` trivial.",
+   "source_tex": "",
+   "lean": "theorem erdos_1020 (r : ℕ) (hr : 3 ≤ r) (n k : ℕ) (hk : 0 < k)\n    (hrk : r * k - 1 ≤ n) :\n    f n r k = max ((r * k - 1).choose r)\n      (n.choose r - (n - k + 1).choose r)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/1020.lean#L73",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

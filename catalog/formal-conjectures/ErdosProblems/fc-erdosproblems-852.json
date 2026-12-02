@@ -1,0 +1,47 @@
+{
+ "key": "fc-erdosproblems-852",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 852",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/852",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/852.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-852-01",
+   "label": "Erdos852.erdos_852.parts.i",
+   "attribution": null,
+   "statement": "Let $d_n = p_{n+1} - p_n$, where $p_n$ is the $n$th prime. Let $h(x)$ be maximal such that for\nsome $n < x$ the numbers $d_n, d_{n+1}, \\ldots, d_{n+h(x)-1}$ are all distinct [Er85c]. Estimate\n$h(x)$. In particular, is it true that\n$$h(x) > (\\log x)^c$$\nfor some constant $c > 0$?\n\nThe statement avoids defining $h$. Since $h(x)$ is the longest such run, $h(x) > y$ holds exactly\nwhen some $n < x$ starts a run of $H > y$ distinct gaps. We state the question this way, with $x$\nreal. We read it as asking for one $c > 0$ such that the inequality holds for all large $x$.\n\nThe primes are indexed from $p_0 = 2$, as in `primeGap`. Shifting the index by one does not change\nthe question.",
+   "source_tex": "",
+   "lean": "theorem erdos_852.parts.i :\n    ∃ c : ℝ, 0 < c ∧ ∀ᶠ x : ℝ in atTop,\n      ∃ n : ℕ, (n : ℝ) < x ∧ ∃ H : ℕ, (Real.log x) ^ c < (H : ℝ) ∧ DistinctGapRun n H",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/852.lean#L81",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-852-02",
+   "label": "Erdos852.erdos_852.parts.ii",
+   "attribution": null,
+   "statement": "Let $d_n = p_{n+1} - p_n$, where $p_n$ is the $n$th prime. Let $h(x)$ be maximal such that for\nsome $n < x$ the numbers $d_n, d_{n+1}, \\ldots, d_{n+h(x)-1}$ are all distinct [Er85c]. Estimate\n$h(x)$. In particular, is it true that\n$$h(x) = o(\\log x)?$$\n\nThe statement avoids defining $h$. It says that for every $\\varepsilon > 0$ and all large real $x$,\nevery run of $H$ distinct gaps $d_n, \\ldots, d_{n+H-1}$ with $n < x$ satisfies\n$H \\leq \\varepsilon \\log x$. This is $h(x) \\leq \\varepsilon \\log x$, because $h(x)$ is the longest\nsuch run.\n\nThe indexing is as in `Erdos852.erdos_852.parts.i`.",
+   "source_tex": "",
+   "lean": "theorem erdos_852.parts.ii :\n    ∀ ε : ℝ, 0 < ε → ∀ᶠ x : ℝ in atTop,\n      ∀ n : ℕ, (n : ℝ) < x → ∀ H : ℕ, DistinctGapRun n H → (H : ℝ) ≤ ε * Real.log x",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/852.lean#L100",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

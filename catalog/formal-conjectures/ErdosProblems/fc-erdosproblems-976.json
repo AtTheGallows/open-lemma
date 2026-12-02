@@ -1,0 +1,61 @@
+{
+ "key": "fc-erdosproblems-976",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 976",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/976",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/976.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-976-01",
+   "label": "Erdos976.erdos_976",
+   "attribution": null,
+   "statement": "Let $f\\in \\mathbb{Z}[x]$ be an irreducible polynomial of degree $d\\geq 2$. Let $F_f(n)$ be maximal\nsuch that there exists $1\\leq m\\leq n$ with $f(m)$ is divisible by a prime $\\geq F_f(n)$.\nEquivalently, $F_f(n)$ is the greatest prime divisor of\n$$\\prod_{1\\leq m\\leq n}f(m).$$\nEstimate $F_f(n)$.\n\nWe read \"estimate\" as determining the order of magnitude of $F_f(n)$.",
+   "source_tex": "",
+   "lean": "theorem erdos_976 (f : ℤ[X]) (hf : Irreducible f) (hd : 2 ≤ f.natDegree) :\n    (fun n ↦ (F f n : ℝ)) =Θ[atTop] erdos_976.answer f",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/976.lean#L59",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-976-02",
+   "label": "Erdos976.erdos_976.parts.i",
+   "attribution": null,
+   "statement": "Let $f\\in \\mathbb{Z}[x]$ be an irreducible polynomial of degree $d\\geq 2$, and let $F_f(n)$ be the\ngreatest prime divisor of $\\prod_{1\\leq m\\leq n}f(m)$. Is it true that $F_f(n)\\gg n^{1+c}$ for some\nconstant $c>0$?",
+   "source_tex": "",
+   "lean": "theorem erdos_976.parts.i :\n    ∀ f : ℤ[X], Irreducible f → 2 ≤ f.natDegree →\n      ∃ c > (0 : ℝ), (fun n : ℕ ↦ (n : ℝ) ^ (1 + c)) =O[atTop] fun n ↦ (F f n : ℝ)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/976.lean#L69",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-976-03",
+   "label": "Erdos976.erdos_976.parts.ii",
+   "attribution": null,
+   "statement": "Let $f\\in \\mathbb{Z}[x]$ be an irreducible polynomial of degree $d\\geq 2$, and let $F_f(n)$ be the\ngreatest prime divisor of $\\prod_{1\\leq m\\leq n}f(m)$. Is it true that $F_f(n)\\gg n^d$?",
+   "source_tex": "",
+   "lean": "theorem erdos_976.parts.ii :\n    ∀ f : ℤ[X], Irreducible f → 2 ≤ f.natDegree →\n      (fun n : ℕ ↦ (n : ℝ) ^ f.natDegree) =O[atTop] fun n ↦ (F f n : ℝ)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/976.lean#L79",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

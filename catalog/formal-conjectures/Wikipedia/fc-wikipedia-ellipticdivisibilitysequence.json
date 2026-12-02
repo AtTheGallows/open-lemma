@@ -1,0 +1,33 @@
+{
+ "key": "fc-wikipedia-ellipticdivisibilitysequence",
+ "source": "formal-conjectures",
+ "title": "Prime values and primitive divisors in elliptic divisibility sequences",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11 14",
+ "area": "Number Theory",
+ "subarea": "Classic Conjectures",
+ "abstract": "",
+ "url": "https://en.wikipedia.org/wiki/Elliptic_divisibility_sequence",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/EllipticDivisibilitySequence.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-wikipedia-ellipticdivisibilitysequence-01",
+   "label": "EllipticDivisibilitySequence.einsiedler_everest_ward_finite_primes",
+   "attribution": null,
+   "statement": "Einsiedler–Everest–Ward Conjecture (2001): every non-periodic (`∀ n ≠ 0, W n ≠ 0`) normalized\nnonsingular elliptic divisibility sequence takes prime values $|W_n|$ at finitely many indices\n$n \\ge 1$. (Einsiedler–Everest–Ward, eq. (10), p. 5 also study sequences obtained by dividing out\nbad-reduction factors, which need not satisfy the elliptic divisibility recurrence.)",
+   "source_tex": "",
+   "lean": "theorem einsiedler_everest_ward_finite_primes :\n    ∀ W : ℤ → ℤ,\n      IsNonsingularEDS W →\n      (∀ n : ℤ, n ≠ 0 → W n ≠ 0) →\n      {n : ℕ | 1 ≤ n ∧ (W n).natAbs.Prime}.Finite",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/EllipticDivisibilitySequence.lean#L113",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

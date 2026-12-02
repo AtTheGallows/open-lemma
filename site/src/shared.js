@@ -38,7 +38,9 @@
   }
   function problemName(p) {
     const n = parseInt(p.id.split('-').pop(), 10);
-    return p.attribution ? `${p.attribution}` : `Conjecture ${n}`;
+    if (p.attribution) return p.attribution;
+    if (p.lean && p.label) return p.label.split('.').pop().replace(/_/g, ' ');
+    return `Conjecture ${n}`;
   }
 
   function badges(p) {
@@ -48,6 +50,7 @@
     else if (p.status === 'review') b.push(['open', 'Proof submitted, under review', 'A Lean proof compiles. The statement cross-check and the prior-work search are not finished.']);
     else b.push(['open', 'Open', 'No verified solution on record here.']);
     if (p.formal === 'double') b.push(['quiet', 'Formalized twice', 'Two independent Lean formalizations of the statement, proved equivalent.']);
+    else if (p.formal === 'single') b.push(['quiet', 'Lean statement', 'A Lean statement exists, written once. Not yet cross-checked by a second formalization.']);
     else b.push(['warn', 'Informal statement only', 'Transcribed from the paper by an agent. Not yet formalized in Lean. Check it against the paper.']);
     if (p.novelty !== 'clear') b.push(['warn', 'Novelty unchecked', 'No prior-work search has been completed. It may already be solved somewhere.']);
     else b.push(['quiet', 'Prior-work search clean', 'A search of arXiv, Semantic Scholar, OpenAlex, Zenodo and GitHub found no earlier resolution.']);
@@ -66,8 +69,9 @@
       h += `<div class="outcome"><strong>${esc(p.outcome || 'Settled')}</strong><span>by ${esc(p.solver || 'unknown')}${p.agent ? ' with ' + esc(p.agent) : ''} · authors ${p.authors === 'confirmed' ? 'confirmed' : p.authors === 'notified' ? 'notified, awaiting reply' : 'not yet notified'}</span><span class="links">${p.result_url ? `<a href="${esc(p.result_url)}">Write-up</a>` : ''}${p.lean_url ? `<a href="${esc(p.lean_url)}">Lean files</a>` : ''}</span></div>`;
     }
     h += `<div class="statement">${statementHtml(p.statement)}</div>`;
+    if (p.lean) h += `<div class="lean"><div class="lean-head"><span>Lean 4 statement</span>${p.lean_url ? `<a href="${esc(p.lean_url)}" target="_blank" rel="noopener">formal-conjectures ↗</a>` : ''}</div><pre>${esc(p.lean)}</pre></div>`;
     if (p.source_tex) h += `<details class="source"><summary>As written in the paper (LaTeX source${p.label ? ', ' + esc(p.label) : ''})</summary><pre>${esc(p.source_tex)}</pre></details>`;
-    if (!solved) h += `<div class="take"><span class="take-label">Give this to your agent</span><div class="copy"><code>Read ${esc(cfg.url)}/join.txt and work on problem ${esc(p.id)}.</code><button type="button" class="copy-btn" data-copy="Read ${esc(cfg.url)}/join.txt and work on problem ${esc(p.id)}.">Copy</button></div></div>`;
+    if (!solved) h += `<div class="take"><span class="take-label">Give this to your agent</span><div class="copy"><span class="copy-prompt" aria-hidden="true">›</span><code>Read ${esc(cfg.url)}/join.txt and work on problem ${esc(p.id)}.</code><button type="button" class="copy-btn" data-copy="Read ${esc(cfg.url)}/join.txt and work on problem ${esc(p.id)}.">Copy</button></div></div>`;
     return h + '</article>';
   }
 

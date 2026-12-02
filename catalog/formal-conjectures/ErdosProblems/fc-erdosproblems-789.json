@@ -1,0 +1,61 @@
+{
+ "key": "fc-erdosproblems-789",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 789",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5",
+ "area": "Combinatorics",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/789",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/789.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-789-01",
+   "label": "Erdos789.erdos_789",
+   "attribution": null,
+   "statement": "Let $h(n)$ be maximal such that if $A\\subseteq \\mathbb{Z}$ with $\\lvert A\\rvert=n$\nthen there is $B\\subseteq A$ with $\\lvert B\\rvert \\geq h(n)$ such that if\n$a_1+\\cdots+a_r=b_1+\\cdots+b_s$ with $a_i,b_i\\in B$ then $r=s$.\n\nEstimate $h(n)$.",
+   "source_tex": "",
+   "lean": "theorem erdos_789 :\n    (fun n ↦ (subsetSumThreshold n : ℝ)) =Θ[atTop] erdos_789.answer",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/789.lean#L75",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-789-02",
+   "label": "Erdos789.erdos_789.variants.sq",
+   "attribution": null,
+   "statement": "Let $h(n)$ be maximal such that if $A\\subseteq \\mathbb{Z}$ with $\\lvert A\\rvert=n$\nthen there is $B\\subseteq A$ with $\\lvert B\\rvert \\geq h(n)$ such that if\n$a_1+\\cdots+a_r=b_1+\\cdots+b_s$ with $a_i,b_i\\in B$ then $r=s$.\n\nIs $h(n) = \\Theta(\\sqrt{n})$?",
+   "source_tex": "",
+   "lean": "theorem erdos_789.variants.sq :\n    (fun n ↦ (subsetSumThreshold n : ℝ)) =Θ[atTop] fun n ↦ √n",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/789.lean#L87",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-789-03",
+   "label": "Erdos789.erdos_789.variants.sq_isBigO",
+   "attribution": null,
+   "statement": "By the solved variant `erdos_789.variants.isBigO_sq`, in order to prove\n`erdos_789.variants.sq` it suffices to show $\\sqrt{n}=O(h(n))$.",
+   "source_tex": "",
+   "lean": "theorem erdos_789.variants.sq_isBigO :\n    (fun n : ℕ ↦ √n) =O[atTop] fun n ↦ (subsetSumThreshold n : ℝ)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/789.lean#L100",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

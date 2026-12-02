@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-538",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 538",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/538",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/538.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-538-01",
+   "label": "Erdos538.erdos_538",
+   "attribution": null,
+   "statement": "Let $r\\geq 2$ and suppose that $A\\subseteq\\{1,\\ldots,N\\}$ is such that, for any\n$m$, there are at most $r$ solutions to $m=pa$ where $p$ is prime and $a\\in A$.\nGive the best possible upper bound for $\\sum_{n\\in A}\\frac{1}{n}$.\n\nErdős observed that $\\sum_{n\\in A}\\frac{1}{n}\\ll r\\frac{\\log N}{\\log\\log N}$, and the\norder `Θ_r(log N / loglog N)` is known (see `erdos_538.matching_order`). The best possible\nupper bound is the asymptotic size of the largest reciprocal sum `maxMass r N` over\nadmissible `A`.",
+   "source_tex": "",
+   "lean": "theorem erdos_538 :\n    ∀ r : ℕ, 2 ≤ r → maxMass r ~[atTop] erdos_538.answer r",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/538.lean#L61",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

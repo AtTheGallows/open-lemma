@@ -1,0 +1,47 @@
+{
+ "key": "fc-erdosproblems-1013",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 1013",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5",
+ "area": "Combinatorics",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/1013",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/1013.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-1013-01",
+   "label": "Erdos1013.erdos_1013.parts.i",
+   "attribution": null,
+   "statement": "Let $h_3(k)$ be the minimal $n$ such that there exists a triangle-free graph on $n$ vertices with\nchromatic number $k$. Find an asymptotic for $h_3(k)$, and also prove\n$$\\lim_{k\\to \\infty}\\frac{h_3(k+1)}{h_3(k)}=1.$$\n\nThis is the first part.",
+   "source_tex": "",
+   "lean": "theorem erdos_1013.parts.i :\n    (fun k ↦ (h3 k : ℝ)) ~[atTop] erdos_1013.parts.i.answer",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/1013.lean#L69",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-1013-02",
+   "label": "Erdos1013.erdos_1013.parts.ii",
+   "attribution": null,
+   "statement": "Let $h_3(k)$ be the minimal $n$ such that there exists a triangle-free graph on $n$ vertices with\nchromatic number $k$. Find an asymptotic for $h_3(k)$, and also prove\n$$\\lim_{k\\to \\infty}\\frac{h_3(k+1)}{h_3(k)}=1.$$\n\nThis is the second part.",
+   "source_tex": "",
+   "lean": "theorem erdos_1013.parts.ii :\n    Tendsto (fun k : ℕ ↦ (h3 (k + 1) : ℝ) / h3 k) atTop (nhds 1)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/1013.lean#L81",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "key": "fc-oeis-230507",
+ "source": "formal-conjectures",
+ "title": "Triples summing to $n$ with $2m+1$ and $2m^3+1$ prime",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "OEIS Conjectures",
+ "abstract": "",
+ "url": "https://oeis.org/A230507",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/230507.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-oeis-230507-01",
+   "label": "OeisA230507.conjecture_1",
+   "attribution": null,
+   "statement": "Conjecture (i): $a(n) > 0$ for all $n > 2$.",
+   "source_tex": "",
+   "lean": "theorem conjecture_1 (n : ℕ) (hn : n > 2) : a n > 0",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/230507.lean#L67",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-oeis-230507-02",
+   "label": "OeisA230507.conjecture_2",
+   "attribution": null,
+   "statement": "Conjecture (ii): Any integer $n > 8$ can be written as $x + y + z$ ($x, y, z > 0$) with\n$2x + 1, 2y + 1, 2z - 1, 2x^4 - 1, 2y^4 - 1, 2z^4 - 1$ all prime.",
+   "source_tex": "",
+   "lean": "theorem conjecture_2 (n : ℕ) (hn : n > 8) :\n    ∃ x y z : ℕ, 0 < x ∧ 0 < y ∧ 0 < z ∧ x + y + z = n ∧\n      (2 * x + 1).Prime ∧ (2 * y + 1).Prime ∧ (2 * z - 1).Prime ∧\n      (2 * x ^ 4 - 1).Prime ∧ (2 * y ^ 4 - 1).Prime ∧ (2 * z ^ 4 - 1).Prime",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/230507.lean#L75",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-895",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 895",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5",
+ "area": "Combinatorics",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/895",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/895.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-895-01",
+   "label": "Erdos895.erdos_895.variants.hindman",
+   "attribution": null,
+   "statement": "Hajnal thought that there is in fact an independent set which is a Hindman set - that is, an\nindependent set of the shape\n$$\\left\\{ \\sum_{i\\in S}a_i : S\\subseteq \\{1,\\ldots,k\\}\\right\\}$$\nfor some $a_1,\\ldots,a_k$ (provided $n$ is sufficiently large depending on $k$).\n\nThe general question of an independent Hindman set remains open. Here the $a_i$ are taken to be\ndistinct positive integers and $S$ ranges over the nonempty subsets of $\\{1,\\ldots,k\\}$.",
+   "source_tex": "",
+   "lean": "theorem erdos_895.variants.hindman :\n    ∀ k : ℕ, ∀ᶠ n in atTop, ∀ G : SimpleGraph (Set.Icc 1 n), G.CliqueFree 3 →\n      ∃ a : Fin k → ℕ, StrictMono a ∧ ∃ I : Set (Set.Icc 1 n), G.IsIndepSet I ∧\n        Subtype.val '' I = {m | ∃ S : Finset (Fin k), S.Nonempty ∧ m = ∑ i ∈ S, a i}",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/895.lean#L72",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

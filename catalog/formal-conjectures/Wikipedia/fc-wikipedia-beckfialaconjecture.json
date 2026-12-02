@@ -1,0 +1,33 @@
+{
+ "key": "fc-wikipedia-beckfialaconjecture",
+ "source": "formal-conjectures",
+ "title": "Beck–Fiala theorem and conjecture",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5",
+ "area": "Combinatorics",
+ "subarea": "Classic Conjectures",
+ "abstract": "",
+ "url": "https://en.wikipedia.org/wiki/Beck%E2%80%93Fiala_theorem",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/BeckFialaConjecture.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-wikipedia-beckfialaconjecture-01",
+   "label": "BeckFiala.beck_fiala_conjecture",
+   "attribution": null,
+   "statement": "**The Beck–Fiala conjecture**\n\nThere exists a universal constant $C > 0$ such that every set system\n$S_1, \\dots, S_m \\subseteq [n]$ of degree at most $t$ admits a colouring\n$\\chi \\colon [n] \\to \\{-1, +1\\}$ with\n$\\left|\\sum_{j \\in S_i} \\chi(j)\\right| \\le C \\sqrt{t}$ for every $i$.",
+   "source_tex": "",
+   "lean": "theorem beck_fiala_conjecture :\n    ∃ C : ℝ, 0 < C ∧ ∀ (n m t : ℕ) (S : Fin m → Finset (Fin n)),\n      (∀ j, (Finset.univ.filter fun i => j ∈ S i).card ≤ t) →\n      ∃ χ : Fin n → ℝ, (∀ j, χ j = 1 ∨ χ j = -1) ∧\n        ∀ i, |∑ j ∈ S i, χ j| ≤ C * Real.sqrt t",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/BeckFialaConjecture.lean#L88",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

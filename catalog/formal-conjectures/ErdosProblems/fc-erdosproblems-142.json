@@ -1,0 +1,75 @@
+{
+ "key": "fc-erdosproblems-142",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 142",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/142",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/142.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-142-01",
+   "label": "Erdos142.erdos_142",
+   "attribution": null,
+   "statement": "Prove an asymptotic formula for $r_k(N)$, the largest possible size of a subset\nof $\\{1, \\dots, N\\}$ that does not contain any non-trivial $k$-term arithmetic progression.\nThat is, find $f_k$ with $r_k(N) / f_k(N) \\to 1$ as $N \\to \\infty$.",
+   "source_tex": "",
+   "lean": "theorem erdos_142 (k : ℕ) : (fun N => (r k N : ℝ)) ~[atTop] erdos_142.answer k",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/142.lean#L42",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-142-02",
+   "label": "Erdos142.erdos_142.variants.lower",
+   "attribution": null,
+   "statement": "Show that $r_k(N) = o_k(N / \\log N)$, where $r_k(N)$ the largest possible size of a subset\nof $\\{1, \\dots, N\\}$ that does not contain any non-trivial $k$-term arithmetic progression.",
+   "source_tex": "",
+   "lean": "theorem erdos_142.variants.lower (k : ℕ) (hk : 1 < k) :\n    (fun N => (r k N : ℝ)) =o[atTop] (fun N : ℕ => N / (N : ℝ).log)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/142.lean#L50",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-142-03",
+   "label": "Erdos142.erdos_142.variants.isTheta",
+   "attribution": null,
+   "statement": "Determine the order of magnitude of $r_k(N)$, the largest possible size of a subset\nof $\\{1, \\dots, N\\}$ that does not contain any non-trivial $k$-term arithmetic progression.\nThat is, find $f_k$ with $r_k(N) \\asymp_k f_k(N)$.",
+   "source_tex": "",
+   "lean": "theorem erdos_142.variants.isTheta (k : ℕ) :\n    (fun N => (r k N : ℝ)) =Θ[atTop] erdos_142.variants.isTheta.answer k",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/142.lean#L63",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-142-04",
+   "label": "Erdos142.erdos_142.variants.three",
+   "attribution": null,
+   "statement": "Prove an asymptotic formula for $r_3(N)$, the largest possible size of a subset\nof $\\{1, \\dots, N\\}$ that does not contain any non-trivial $3$-term arithmetic progression.\nThat is, find $f$ with $r_3(N) / f(N) \\to 1$ as $N \\to \\infty$.",
+   "source_tex": "",
+   "lean": "theorem erdos_142.variants.three : (fun N => (r 3 N : ℝ)) ~[atTop] erdos_142.variants.three.answer",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/142.lean#L78",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

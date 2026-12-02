@@ -1,0 +1,47 @@
+{
+ "key": "fc-oeis-236566",
+ "source": "formal-conjectures",
+ "title": "Ordered ways to write $2n = p + q$ with $p, q$ and $p_{p+2} + 2$ all prime",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "OEIS Conjectures",
+ "abstract": "",
+ "url": "https://oeis.org/A236566",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/236566.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-oeis-236566-01",
+   "label": "OeisA236566.conjecture_1",
+   "attribution": null,
+   "statement": "Conjecture: (i) $a(n) > 0$ for all $n > 2$.",
+   "source_tex": "",
+   "lean": "theorem conjecture_1 (n : ℕ) (hn : 2 < n) : 0 < a n",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/236566.lean#L86",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-oeis-236566-02",
+   "label": "OeisA236566.conjecture_2",
+   "attribution": null,
+   "statement": "Conjecture: (ii) If $n > 30$, then $2n + 1$ can be written as $2p + q$ with $p$, $q$ and\n$\\operatorname{prime}(p + 2) + 2$ all prime.",
+   "source_tex": "",
+   "lean": "theorem conjecture_2 (n : ℕ) (hn : 30 < n) :\n    ∃ p q : ℕ, p.Prime ∧ q.Prime ∧ (Nat.nth Nat.Prime (p + 1) + 2).Prime ∧\n      2 * n + 1 = 2 * p + q",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/236566.lean#L94",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

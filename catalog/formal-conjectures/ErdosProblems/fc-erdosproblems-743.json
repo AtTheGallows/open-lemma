@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-743",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 743",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5",
+ "area": "Combinatorics",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/743",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/743.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-743-01",
+   "label": "Erdos743.erdos_743",
+   "attribution": null,
+   "statement": "Let $T_2,\\ldots,T_n$ be a collection of trees such that $T_k$ has $k$ vertices. Can we always\nwrite $K_n$ as the edge disjoint union of the $T_k$?\n\nA conjecture of Gyárfás, known as the tree packing conjecture. We state it as a packing. For\nevery $n$ and all trees $T_k$ on the vertex set `Fin k`, $2 \\leq k \\leq n$, there are injective\nmaps\n$f_k : \\{0, \\ldots, k - 1\\} \\to \\{0, \\ldots, n - 1\\}$ such that the graphs $f_k(T_k)$ are\npairwise edge-disjoint (see `IsPacking`). Every tree with $k$ vertices is isomorphic to a tree\non `Fin k`, so this covers every collection of trees.\n\nA tree with $k$ vertices has $k - 1$ edges, and $\\sum_{k=2}^{n} (k - 1) = \\binom{n}{2}$ is the\nnumber of edges of $K_n$. Hence the copies $f_k(T_k)$ of a packing cover every edge of $K_n$.\nSo a packing is the same as a decomposition of $K_n$ into copies of $T_2, \\ldots, T_n$.",
+   "source_tex": "",
+   "lean": "theorem erdos_743 :\n    ∀ n : ℕ, ∀ T : (k : ℕ) → SimpleGraph (Fin k),\n      (∀ k ∈ Set.Icc 2 n, (T k).IsTree) → IsPacking n (Set.Icc 2 n) T",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/743.lean#L101",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

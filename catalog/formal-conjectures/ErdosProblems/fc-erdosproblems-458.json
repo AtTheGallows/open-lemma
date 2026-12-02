@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-458",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 458",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/458",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/458.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-458-01",
+   "label": "Erdos458.erdos_458",
+   "attribution": null,
+   "statement": "Let $\\operatorname{lcm}(1, \\dots, n)$ denote the least common multiple of $\\{1, \\dots, n\\}$.\nLet $p_k$ be the $k$-th prime.\nIs it true that for all $k \\geq 1$, $\\operatorname{lcm}(1, \\dots, p_{k+1}-1) < p_k \\cdot \\operatorname{lcm}(1, \\dots, p_k)$?",
+   "source_tex": "",
+   "lean": "theorem erdos_458 :\n    ∀ k : ℕ, lcm_upto ((k + 1).nth Prime - 1)\n     < k.nth Prime * lcm_upto (k.nth Prime)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/458.lean#L41",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

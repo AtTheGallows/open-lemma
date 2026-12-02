@@ -1,0 +1,47 @@
+{
+ "key": "fc-greensopenproblems-84",
+ "source": "formal-conjectures",
+ "title": "Ben Green's Open Problem 84",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5 11 30 42",
+ "area": "Combinatorics",
+ "subarea": "Green's Open Problems",
+ "abstract": "",
+ "url": "https://people.maths.ox.ac.uk/greenbj/papers/open-problems.pdf#problem.84",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/GreensOpenProblems/84.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-greensopenproblems-84-01",
+   "label": "Green84.green_84.variants.littlewood",
+   "attribution": null,
+   "statement": "Littlewood's problem asks \"whether there is in fact such a polynomial with\n$|P(z)| = (1 + o(1))\\sqrt{N}$ always\"; [Gr24] adds that \"the answer to this may well be no\".\n\nWe read it as for `green_84`: for every $\\varepsilon > 0$ and all sufficiently large $N$ there is\n$f : [N] \\to \\{-1, 1\\}$ with $\\bigl||\\hat f(\\theta)| - \\sqrt{N}\\bigr| \\le \\varepsilon\\sqrt{N}$ for\nall $\\theta$. With unimodular complex coefficients in place of $\\pm 1$ such polynomials exist,\nby Kahane's theorem `Erdos230.erdos_230.variants.ultraflat`. For $\\pm 1$ coefficients the upper\nhalf holds: for every $\\eta > 0$ and all large $N$ some choice gives $\\max_\\theta |\\hat f(\\theta)|\n\\le (1 + \\eta)\\sqrt{N}$ [OAI26a, Theorem 1.1] (which answers `Erdos1150.erdos_1150`), but that\ntheorem gives no lower bound for $|\\hat f|$.",
+   "source_tex": "",
+   "lean": "theorem green_84.variants.littlewood :\n    ∀ ε : ℝ, 0 < ε → ∀ᶠ N in atTop, ∃ f : ℕ → ℤ, IsSignOn N f ∧\n      ∀ θ : ℝ, |‖fourierSum N f θ‖ - √N| ≤ ε * √N",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/GreensOpenProblems/84.lean#L114",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-greensopenproblems-84-02",
+   "label": "Green84.green_84.variants.ultraflat_mod",
+   "attribution": null,
+   "statement": "[Gr24]: \"I am not sure if it known whether or not there exists, for infinitely many $q$, a subset\n$A \\subset \\mathbb{Z}/q\\mathbb{Z}$ of size $\\sim q^{1/3}$, all of whose nontrivial Fourier\ncoefficients have size $O(q^{1/6})$.\"\n\nWe read $\\sim$ as asymptotic equality, $|A_q| / q^{1/3} \\to 1$ as $q \\to \\infty$ in an infinite set\n$Q$, and the $O(q^{1/6})$ bound as uniform in $q \\in Q$. [Gr24] notes that $O(q^{1/6} \\log q)$\nfollows easily from a random construction.",
+   "source_tex": "",
+   "lean": "theorem green_84.variants.ultraflat_mod :\n    ∃ Q : Set ℕ, Q.Infinite ∧ ∃ C : ℝ, ∃ A : (q : ℕ) → Finset (ZMod q),\n      Tendsto (fun q ↦ (#(A q) : ℝ) / (q : ℝ) ^ ((1 : ℝ) / 3))\n        (atTop ⊓ Filter.principal Q) (𝓝 1) ∧\n      ∀ q ∈ Q, ∀ r : ZMod q, r ≠ 0 → ‖fourierMod (A q) r‖ ≤ C * (q : ℝ) ^ ((1 : ℝ) / 6)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/GreensOpenProblems/84.lean#L150",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

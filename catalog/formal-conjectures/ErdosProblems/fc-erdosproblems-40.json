@@ -1,0 +1,47 @@
+{
+ "key": "fc-erdosproblems-40",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 40",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/40",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/40.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-40-01",
+   "label": "Erdos40.erdos_40",
+   "attribution": null,
+   "statement": "For what functions $g(N) → \\infty$ is it true that\n$$\\lvert A\\cap \\{1,\\ldots,N\\}\\rvert \\gg \\frac{N^{1/2}}{g(N)}$$\nimplies $\\limsup 1_A\\ast 1_A(n)=\\infty$?",
+   "source_tex": "",
+   "lean": "theorem erdos_40 :\n    {g : ℕ → ℝ | Tendsto g atTop atTop ∧ Erdos40For g} = erdos_40.answer",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/40.lean#L52",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-40-02",
+   "label": "Erdos40.erdos_40.variants.weaker",
+   "attribution": null,
+   "statement": "Is there any function $g(N) → \\infty$ such that\n$$\\lvert A\\cap \\{1,\\ldots,N\\}\\rvert \\gg \\frac{N^{1/2}}{g(N)}$$\nimplies $\\limsup 1_A\\ast 1_A(n)=\\infty$?\n\nThis is a weaker form of Erdős Problem 40, which asks for all such $g$. Establishing\nthe implication for even one $g(N) → \\infty$ already answers Erdős Problem 28\npositively, because a basis of order $2$ satisfies\n$\\lvert A\\cap \\{1,\\ldots,N\\}\\rvert \\gg N^{1/2}$.",
+   "source_tex": "",
+   "lean": "theorem erdos_40.variants.weaker :\n    ∃ g : ℕ → ℝ, Tendsto g atTop atTop ∧ Erdos40For g",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/40.lean#L67",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

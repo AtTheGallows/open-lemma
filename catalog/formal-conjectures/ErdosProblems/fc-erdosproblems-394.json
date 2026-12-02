@@ -1,0 +1,47 @@
+{
+ "key": "fc-erdosproblems-394",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 394",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/394",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/394.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-394-01",
+   "label": "Erdos394.erdos_394.variants.hall_conjecture",
+   "attribution": null,
+   "statement": "Erdős and Hall conjecture that the sum is $o(x^2/(\\log x)^c)$ for any $c<\\log 2$.",
+   "source_tex": "",
+   "lean": "theorem erdos_394.variants.hall_conjecture :\n    ∀ c < Real.log 2, (fun x ↦ ∑ n ∈ Icc 1 ⌊x⌋₊,\n    (t 2 n : ℝ)) =o[atTop]\n    (fun x ↦ x ^ 2 / (Real.log x) ^ c)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/394.lean#L102",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-394-02",
+   "label": "Erdos394.erdos_394.variants.factorial_gap_conjecture",
+   "attribution": null,
+   "statement": "They ask about the behaviour of $t_{n-3}(n!)$ and also ask whether, for infinitely many $n$,\n$t_k(n!)< t_{k-1}(n!)-1$ for all $1\\leq k < n$.",
+   "source_tex": "",
+   "lean": "theorem erdos_394.variants.factorial_gap_conjecture :\n    Set.Infinite { n : ℕ | ∀ k, 2 ≤ k → k < n →\n    t k (n !) < t (k - 1) (n !) - 1 }",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/394.lean#L122",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

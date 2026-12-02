@@ -1,0 +1,33 @@
+{
+ "key": "fc-books-bugeauddistributionmoduloone-problem10-7",
+ "source": "formal-conjectures",
+ "title": "Bugeaud Collection of Conjectures and Open Questions: Confined Powers of Non-Pisot Numbers",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Problems from Books",
+ "abstract": "",
+ "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Books/BugeaudDistributionModuloOne/Problem10_7.lean",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Books/BugeaudDistributionModuloOne/Problem10_7.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-books-bugeauddistributionmoduloone-problem10-7-01",
+   "label": "Bugeaud07.problem_10_7",
+   "attribution": null,
+   "statement": "Problem 10.7. Let $\\varepsilon$ be a positive real number. Are there arbitrarily\nlarge real numbers $\\alpha$ such that $\\alpha$ is not a Pisot number and all the\nfractional parts $\\{\\alpha^n\\}$, $n \\ge 1$, are lying in an interval of length\n$\\varepsilon / \\alpha$? [Bug12b]",
+   "source_tex": "",
+   "lean": "theorem problem_10_7 :\n    ∀ ε : ℝ, 0 < ε → ∀ M : ℝ, ∃ α : ℝ, M < α ∧ ¬ IsPisot α ∧\n      ∃ c : ℝ, ∀ n : ℕ, 1 ≤ n → Int.fract (α ^ n) ∈ Set.Icc c (c + ε / α)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Books/BugeaudDistributionModuloOne/Problem10_7.lean#L41",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

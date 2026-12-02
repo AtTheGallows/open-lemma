@@ -1,0 +1,33 @@
+{
+ "key": "fc-oeis-111291",
+ "source": "formal-conjectures",
+ "title": "Number of refactorable numbers (A033950) $\\le 10^n$",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "OEIS Conjectures",
+ "abstract": "",
+ "url": "https://oeis.org/A111291",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/111291.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-oeis-111291-01",
+   "label": "OeisA111291.colton_conjecture",
+   "attribution": null,
+   "statement": "Colton's conjecture [Co99] as stated by Zelinsky [Ze02]: for every $n$, the number of\nrefactorable numbers $\\le n$ is at least half the number of primes $\\le n$, i.e.\n$\\pi(n) \\le 2\\,T(n)$.\n\nZelinsky [Ze02] proved this for all sufficiently large $n$ (see `conjecture`), with an explicit\nbound of $7.42 \\cdot 10^{13}$ beyond which it holds; the remaining range is open.",
+   "source_tex": "",
+   "lean": "theorem colton_conjecture : ∀ n : ℕ, Nat.primeCounting n ≤ 2 * countRefactorableNat n",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/111291.lean#L102",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

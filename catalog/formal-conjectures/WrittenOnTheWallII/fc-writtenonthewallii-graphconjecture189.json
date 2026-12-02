@@ -1,0 +1,33 @@
+{
+ "key": "fc-writtenonthewallii-graphconjecture189",
+ "source": "formal-conjectures",
+ "title": "Written on the Wall II - Conjecture 189",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5",
+ "area": "Combinatorics",
+ "subarea": "Written on the Wall II",
+ "abstract": "",
+ "url": "http://cms.dt.uh.edu/faculty/delavinae/research/wowII/",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/WrittenOnTheWallII/GraphConjecture189.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-writtenonthewallii-graphconjecture189-01",
+   "label": "WrittenOnTheWallII.GraphConjecture189.conjecture189",
+   "attribution": null,
+   "statement": "WOWII Conjecture 189\n(status O):\n\nFor a simple connected graph `G`, if `max_v distEven(v) ≤ 1 + σ(G)`,\nthen `G` has a Hamiltonian path.\n\nHere `distEven(v)` is the number of vertices at even distance from `v`, and\n`σ(G)` is the **second-smallest degree** of `G`'s degree sequence (per\nWOWII defEntry 65).",
+   "source_tex": "",
+   "lean": "theorem conjecture189 (G : SimpleGraph α) [DecidableRel G.Adj] (h : G.Connected)\n    (hσ : (Finset.univ.image (distEven G)).max' (by simp) ≤ 1 + secondSmallestDegree G) :\n    ∃ a b : α, ∃ p : G.Walk a b, p.IsHamiltonian",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/WrittenOnTheWallII/GraphConjecture189.lean#L54",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

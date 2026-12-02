@@ -1,0 +1,47 @@
+{
+ "key": "fc-paper-pfisterpythagorasnumber",
+ "source": "formal-conjectures",
+ "title": "Pfister's problem on the Pythagoras number of $\\mathbb{R}(X_1, \\dots, X_n)$",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11 12 14",
+ "area": "Number Theory",
+ "subarea": "Formalized Papers",
+ "abstract": "",
+ "url": "https://www.mathunion.org/fileadmin/ICM/Proceedings/ICM1970.1/ICM1970.1.ocr.pdf",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Paper/PfisterPythagorasNumber.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-paper-pfisterpythagorasnumber-01",
+   "label": "PfisterPythagorasNumber.pfister_problem",
+   "attribution": null,
+   "statement": "**Pfister's problem** (Problem 1 of [Pfister1971, §4]): what is the true value of\n$p(\\mathbb{R}(X_1, \\dots, X_n))$, as a function of $n$? It is $1$, $2$, $4$ for $n = 0, 1, 2$\n(`pfister_problem.variants.zero`, `pfister_problem.variants.one`, `pfister_problem.variants.two`)\nand open for every $n \\ge 3$, where only the bounds\n$n + 2 \\le p(\\mathbb{R}(X_1, \\dots, X_n)) \\le 2^n$ are known.",
+   "source_tex": "",
+   "lean": "theorem pfister_problem :\n    ∀ n, IsLeast (pythagorasBounds (MvRatFunc (Fin n) ℝ)) (pfister_problem.answer n)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Paper/PfisterPythagorasNumber.lean#L90",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-paper-pfisterpythagorasnumber-02",
+   "label": "PfisterPythagorasNumber.pfister_problem.variants.eq_two_pow",
+   "attribution": null,
+   "statement": "Pfister's problem in its common yes/no form (e.g. Question 0.2 of [Benoist2017]): is\n$p(\\mathbb{R}(X_1, \\dots, X_n)) = 2^n$ for every $n$, i.e. is Pfister's bound optimal? This\nholds for $n \\le 2$ and is open for every $n \\ge 3$.",
+   "source_tex": "",
+   "lean": "theorem pfister_problem.variants.eq_two_pow :\n    ∀ n : ℕ, IsLeast (pythagorasBounds (MvRatFunc (Fin n) ℝ)) (2 ^ n)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Paper/PfisterPythagorasNumber.lean#L100",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

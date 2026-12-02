@@ -1,0 +1,47 @@
+{
+ "key": "fc-erdosproblems-828",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 828",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/828",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/828.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-828-01",
+   "label": "Erdos828.erdos_828",
+   "attribution": null,
+   "statement": "Is it true that, for any $a \\in \\mathbb{Z}$, there are infinitely many $n$ such that\n$$\\phi(n) | n + a$$?",
+   "source_tex": "",
+   "lean": "theorem erdos_828 : ∀ a : ℤ, Set.Infinite {n : ℕ | ↑(φ n) ∣ n + a}",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/828.lean#L37",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-828-02",
+   "label": "Erdos828.erdos_828.variants.lehmer_conjecture",
+   "attribution": null,
+   "statement": "When $n > 1$, Lehmer conjectured that $\\phi(n) | n - 1$ if and only if $n$ is prime.",
+   "source_tex": "",
+   "lean": "theorem erdos_828.variants.lehmer_conjecture : ∀ n > 1, φ n ∣ n - 1 ↔ Prime n",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/828.lean#L44",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

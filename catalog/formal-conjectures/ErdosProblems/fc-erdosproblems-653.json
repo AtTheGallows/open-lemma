@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-653",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 653",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5 52",
+ "area": "Combinatorics",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/653",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/653.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-653-01",
+   "label": "Erdos653.erdos_653",
+   "attribution": null,
+   "statement": "Let $x_1,\\ldots,x_n\\in \\mathbb{R}^2$ and let $R(x_i)=\\#\\{ \\lvert x_j-x_i\\rvert : j\\neq i\\}$,\nwhere the points are ordered such that\n$$R(x_1)\\leq \\cdots \\leq R(x_n).$$\nLet $g(n)$ be the maximum number of distinct values the $R(x_i)$ can take. Is it true that\n$g(n) \\geq (1-o(1))n$?",
+   "source_tex": "",
+   "lean": "theorem erdos_653 : ∃ o : ℕ → ℝ, o =o[atTop] (1 : ℕ → ℝ) ∧\n    ∀ᶠ n in atTop, (1 - o n) * n ≤ maximalDistinctDistancesFrom n",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/653.lean#L38",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

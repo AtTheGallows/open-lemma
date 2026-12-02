@@ -1,0 +1,61 @@
+{
+ "key": "fc-paper-kurepa",
+ "source": "formal-conjectures",
+ "title": "Kurepa's conjecture",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Formalized Papers",
+ "abstract": "",
+ "url": "https://oeis.org/A3422",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Paper/Kurepa.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-paper-kurepa-01",
+   "label": "Kurepa.kurepa_conjecture",
+   "attribution": null,
+   "statement": "## Kurepa's conjecture\n\nFor all $n$, $$!n\\not\\equiv 0 \\mod n$$\n\nThis appears as B44 \"Sums of factorials.\"\nin Unsolved Problems in Number Theory\nby *Richard K. Guy*",
+   "source_tex": "",
+   "lean": "theorem kurepa_conjecture (n : ℕ) (h_n : 2 < n) : (!n : ℕ) % n ≠ 0",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Paper/Kurepa.lean#L50",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-paper-kurepa-02",
+   "label": "Kurepa.kurepa_conjecture.variants.prime",
+   "attribution": null,
+   "statement": "This statement can be reduced to the prime case only.",
+   "source_tex": "",
+   "lean": "theorem kurepa_conjecture.variants.prime (p : ℕ) (h_p : 2 < p) :\n    p.Prime → (!p : ℕ) % p ≠ 0",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Paper/Kurepa.lean#L57",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-paper-kurepa-03",
+   "label": "Kurepa.kurepa_conjecture.variants.gcd",
+   "attribution": null,
+   "statement": "An equivalent formulation in terms of the gcd of $n!$ and $!n$.",
+   "source_tex": "",
+   "lean": "theorem kurepa_conjecture.variants.gcd (n : ℕ) : 2 < n → (n !).gcd (! n) = 2",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Paper/Kurepa.lean#L96",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

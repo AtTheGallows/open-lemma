@@ -1,0 +1,33 @@
+{
+ "key": "fc-oeis-17666",
+ "source": "formal-conjectures",
+ "title": "Denominator of sum of reciprocals of divisors",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "OEIS Conjectures",
+ "abstract": "",
+ "url": "https://oeis.org/A017666",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/17666.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-oeis-17666-01",
+   "label": "OeisA17666.conjecture",
+   "attribution": null,
+   "statement": "If $a(n)$ is in A005153, then $n$ is in A005153.\n- Jaycob Coleman, Sep 27 2014\n\nWe require $0 < n$ because $a(0) = 1$ is in A005153 (practical numbers), but $0$ is not.",
+   "source_tex": "",
+   "lean": "theorem conjecture (n : ℕ) (hn : 0 < n) : OeisA5153.A (a n) → OeisA5153.A n",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/17666.lean#L63",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

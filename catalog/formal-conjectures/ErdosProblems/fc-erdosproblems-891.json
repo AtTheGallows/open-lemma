@@ -1,0 +1,47 @@
+{
+ "key": "fc-erdosproblems-891",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 891",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/891",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/891.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-891-01",
+   "label": "Erdos891.erdos_891",
+   "attribution": null,
+   "statement": "Let $2=p_1 < p_2 < \\cdots$ be the primes and $k\\geq 2$. Is it true that, for all sufficiently large\n$n$, there must exist an integer in $[n,n+p_1\\cdots p_k)$ with $>k$ many prime factors?",
+   "source_tex": "",
+   "lean": "theorem erdos_891 :\n    ∀ k ≥ 2, ∀ᶠ n in atTop,\n    ∃ m ∈ Ico n (n + ∏ i ∈ range k, i.nth Nat.Prime), k < ω m",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/891.lean#L42",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-891-02",
+   "label": "Erdos891.erdos_891.variants.case_k_2",
+   "attribution": null,
+   "statement": "This is unknown even for $k=2$ - that is, is it true that in every interval of $6$\n(sufficiently large) consecutive integers there must exist one with at least $3$ prime factors?",
+   "source_tex": "",
+   "lean": "theorem erdos_891.variants.case_k_2 :\n    ∀ᶠ n in atTop,\n      ∃ m ∈ Ico n (n + 6), 3 ≤ ω m",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/891.lean#L63",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

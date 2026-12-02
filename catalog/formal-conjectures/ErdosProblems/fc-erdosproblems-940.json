@@ -1,0 +1,61 @@
+{
+ "key": "fc-erdosproblems-940",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 940",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/940",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/940.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-940-01",
+   "label": "Erdos940.erdos_940",
+   "attribution": null,
+   "statement": "Let $r \\ge 3$. Is it true that the set of integers which are the sum of at most $r$ $r$-powerful numbers\nhas density $0$?",
+   "source_tex": "",
+   "lean": "theorem erdos_940 :\n    ∀ r ≥ 3,\n      {n : ℕ | ∃ (S : Multiset ℕ), S.card ≤ r ∧ (∀ s ∈ S, r.Full s) ∧ n = S.sum}.HasDensity 0",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/940.lean#L42",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-940-02",
+   "label": "Erdos940.erdos_940.variants.three_cubes",
+   "attribution": null,
+   "statement": "Is it true that the set of integers which are the sum of at most three cubes has density $0$?\n\nThe cubes are those of non-negative integers, which is what `Multiset ℕ` gives. This choice\ndecides the question: over `ℤ` a sum of three cubes is conjectured to represent every integer\nthat is not $\\pm 4 \\bmod 9$, which is density $7/9$.",
+   "source_tex": "",
+   "lean": "theorem erdos_940.variants.three_cubes :\n    {n : ℕ | ∃ (S : Multiset ℕ), S.card ≤ 3 ∧ n = (Multiset.map (· ^ 3) S).sum}.HasDensity 0",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/940.lean#L66",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-940-03",
+   "label": "Erdos940.erdos_940.variants.large_integers",
+   "attribution": null,
+   "statement": "Let $r \\ge 3$. Are there infinitely many integers which are not the sum of at most $r$-many\n$r$-powerful numbers?",
+   "source_tex": "",
+   "lean": "theorem erdos_940.variants.large_integers :\n    ∀ r ≥ 3, ¬ (∀ᶠ x in atTop, ∃ (S : Multiset ℕ), S.card ≤ r ∧ (∀ s ∈ S, r.Full s) ∧ x = S.sum)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/940.lean#L76",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

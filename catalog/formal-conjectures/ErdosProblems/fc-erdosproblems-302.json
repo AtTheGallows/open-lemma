@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-302",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 302",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/302",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/302.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-302-01",
+   "label": "Erdos302.erdos_302.parts.i",
+   "attribution": null,
+   "statement": "Let $f(N)$ be the size of the largest $A\\subseteq \\{1,\\ldots,N\\}$ such that there are no\nsolutions to\n$$\\frac{1}{a}= \\frac{1}{b}+\\frac{1}{c}$$\nwith distinct $a,b,c\\in A$? Estimate $f(N)$.\n\nThe colouring version of this is [303], which was solved by Brown and Rödl [BrRo91].",
+   "source_tex": "",
+   "lean": "theorem erdos_302.parts.i (f : ℕ → ℕ) (hf : ∀ N, IsMaxNoTripleCard N (f N)) :\n    Tendsto (fun N : ℕ => (f N : ℝ) / N) atTop (𝓝 erdos_302.parts.i.answer)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/302.lean#L65",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

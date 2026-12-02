@@ -1,0 +1,47 @@
+{
+ "key": "fc-erdosproblems-929",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 929",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/929",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/929.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-929-01",
+   "label": "Erdos929.erdos_929.parts.i",
+   "attribution": null,
+   "statement": "Let $k\\geq 2$ be large and let $S(k)$ be the minimal $x$ such that there is a positive density set\nof $n$ where\n$$n+1,n+2,\\ldots,n+k$$\nare all divisible by primes $\\leq x$.\n\nEstimate $S(k)$ - in particular, is it true that $S(k)\\geq k^{1-o(1)}$?\n\nA problem of Erdős [Er76d, p. 26]. This is the first part. We read \"estimate\" as\n$S(k) = \\Theta(\\text{answer})$ as $k \\to \\infty$.",
+   "source_tex": "",
+   "lean": "theorem erdos_929.parts.i : (fun k ↦ (S k : ℝ)) =Θ[atTop] erdos_929.parts.i.answer",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/929.lean#L74",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-929-02",
+   "label": "Erdos929.erdos_929.parts.ii",
+   "attribution": null,
+   "statement": "Let $k\\geq 2$ be large and let $S(k)$ be the minimal $x$ such that there is a positive density set\nof $n$ where\n$$n+1,n+2,\\ldots,n+k$$\nare all divisible by primes $\\leq x$.\n\nEstimate $S(k)$ - in particular, is it true that $S(k)\\geq k^{1-o(1)}$?\n\nThis is the second part. We read $o(1)$ as an arbitrary $\\varepsilon > 0$ for all large $k$.",
+   "source_tex": "",
+   "lean": "theorem erdos_929.parts.ii :\n    ∀ ε : ℝ, 0 < ε → ∀ᶠ k : ℕ in atTop, (k : ℝ) ^ (1 - ε) ≤ (S k : ℝ)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/929.lean#L88",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "key": "fc-paper-catchupconjecture",
+ "source": "formal-conjectures",
+ "title": "The Catch-Up game and conjecture",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11 91",
+ "area": "Number Theory",
+ "subarea": "Formalized Papers",
+ "abstract": "",
+ "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Paper/CatchUpConjecture.lean",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Paper/CatchUpConjecture.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-paper-catchupconjecture-01",
+   "label": "CatchUp.value_of_even_mul_succ_self_div_two",
+   "attribution": null,
+   "statement": "Let $T_N = \\sum_{k=1}^{N} k = \\frac{N(N+1)}{2}$.\nIf $T_N$ is even (equivalently $N \\equiv 0 \\pmod 4$ or $N \\equiv 3 \\pmod 4$),\nthen under optimal play the game `Catch-Up($\\{1, \\ldots, N\\}$)` ends in a draw.",
+   "source_tex": "",
+   "lean": "theorem value_of_even_mul_succ_self_div_two\n    (N : ℕ) (h_even : Even (N * (N + 1) / 2)) :\n    value (.Icc 1 N) = .draw",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Paper/CatchUpConjecture.lean#L182",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

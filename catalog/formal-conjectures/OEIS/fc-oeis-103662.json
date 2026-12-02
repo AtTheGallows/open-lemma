@@ -1,0 +1,33 @@
+{
+ "key": "fc-oeis-103662",
+ "source": "formal-conjectures",
+ "title": "Smallest power with base>1 and exponent $n$ without digit 0",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "OEIS Conjectures",
+ "abstract": "",
+ "url": "https://oeis.org/A103662",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/103662.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-oeis-103662-01",
+   "label": "OeisA103662.conjecture.variants.a_40",
+   "attribution": null,
+   "statement": "$a(40)$, if it exists, is not known.\n\nThis claim is rooted in the finiteness conjecture. The most direct mathematical expression\nof the open problem concerning $a(40)$ is the negation of the existence of a valid base.",
+   "source_tex": "",
+   "lean": "theorem conjecture.variants.a_40 :\n  ¬ ∃ (b : ℕ), IsValidZerolessPower 40 b",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/103662.lean#L124",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

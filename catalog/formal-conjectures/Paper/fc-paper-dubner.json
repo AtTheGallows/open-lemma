@@ -1,0 +1,33 @@
+{
+ "key": "fc-paper-dubner",
+ "source": "formal-conjectures",
+ "title": "Dubner's conjecture",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Formalized Papers",
+ "abstract": "",
+ "url": "https://scispace.com/pdf/twin-prime-conjectures-3icaxy6b0m.pdf",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Paper/Dubner.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-paper-dubner-01",
+   "label": "DubnerConjecture.dubner_conjecture",
+   "attribution": null,
+   "statement": "Every even number greater than 4208 is the sum of two twin primes.",
+   "source_tex": "",
+   "lean": "theorem dubner_conjecture (n : ℕ) (hn : 4208 < n) (h : Even n) :\n    ∃ p q : ℕ,\n      IsTwinPrime p ∧\n      IsTwinPrime q ∧\n      p + q = n",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Paper/Dubner.lean#L62",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

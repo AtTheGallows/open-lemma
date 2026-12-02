@@ -1,0 +1,47 @@
+{
+ "key": "fc-erdosproblems-611",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 611",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5",
+ "area": "Combinatorics",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/611",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/611.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-611-01",
+   "label": "Erdos611.erdos_611.parts.i",
+   "attribution": null,
+   "statement": "For a graph $G$ let $\\tau(G)$ denote the minimal number of vertices that include at least one\nfrom each maximal clique of $G$. Is it true that if all maximal cliques in $G$ have at least $cn$\nvertices then $\\tau(G) = o_c(n)$?\n\nHere $n$ is the number of vertices, and $o_c(n)$ is uniform over all such graphs on $n$ vertices.\n$\\tau(G)$ is `SimpleGraph.cliqueTransversalNumber`, which (as in Erdős Problem 151) ignores\nmaximal cliques on one vertex; this makes no difference here, since for large $n$ every maximal\nclique has at least $cn \\geq 2$ vertices.",
+   "source_tex": "",
+   "lean": "theorem erdos_611.parts.i :\n    ∀ c > (0 : ℝ), ∀ ε > (0 : ℝ), ∀ᶠ n : ℕ in atTop, ∀ G : SimpleGraph (Fin n),\n      AllMaximalCliquesAtLeast G (c * (n : ℝ)) →\n        (G.cliqueTransversalNumber : ℝ) ≤ ε * (n : ℝ)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/611.lean#L66",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-611-02",
+   "label": "Erdos611.erdos_611.parts.ii",
+   "attribution": null,
+   "statement": "For $0 < c < 1$, estimate the minimal $k_c(n)$ such that if every maximal clique in a graph $G$\non $n$ vertices has at least $k_c(n)$ vertices then $\\tau(G) < (1 - c)n$.\n\nWe require $c < 1$: for $c \\geq 1$ the bound $\\tau(G) < (1 - c)n \\leq 0$ is impossible, so\n$k_c(n)$ is degenerate. Erdős, Gallai, and Tuza [EGT92] proved a lower bound of the form\n$k_c(n) \\geq n^{c'/\\log\\log n}$ for some $c' > 0$ (as reported on erdosproblems.com).",
+   "source_tex": "",
+   "lean": "theorem erdos_611.parts.ii :\n    ∀ c : ℝ, 0 < c → c < 1 →\n      (fun n ↦ (cliqueThreshold c n : ℝ)) =Θ[atTop] erdos_611.parts.ii.answer c",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/611.lean#L83",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

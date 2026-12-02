@@ -1,0 +1,61 @@
+{
+ "key": "fc-oeis-255916",
+ "source": "formal-conjectures",
+ "title": "Representations of $n$ as a sum of generalized heptagonal, octagonal, and nonagonal numbers",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "OEIS Conjectures",
+ "abstract": "",
+ "url": "https://oeis.org/A255916",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/255916.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-oeis-255916-01",
+   "label": "OeisA255916.conjecture_1",
+   "attribution": null,
+   "statement": "Conjecture: $a(n) > 0$ for all $n$.\n- _Zhi-Wei Sun_",
+   "source_tex": "",
+   "lean": "theorem conjecture_1 (n : ℕ) : 0 < a n",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/255916.lean#L94",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-oeis-255916-02",
+   "label": "OeisA255916.conjecture_2",
+   "attribution": null,
+   "statement": "Conjecture (i): For $k \\ge j \\ge 3$, every nonnegative integer can be written as the sum of a\ngeneralized heptagonal number, a $j$-gonal number and a $k$-gonal number, if and only if $(j, k)$\nis among the following ordered pairs:\n$(3, k)$ ($k = 3..19, 21..24, 26, 27, 29, 30$),\n$(4, k)$ ($k = 4..11, 13, 14, 17, 19, 20, 23, 26$),\n$(5, 6), (5, 9), (6, 7), (8, 9)$.\n- _Zhi-Wei Sun_",
+   "source_tex": "",
+   "lean": "theorem conjecture_2 (j k : ℕ) (hjk : 3 ≤ j ∧ j ≤ k) :\n    (∀ n : ℕ, IsSumOfGmPjPk 7 n j k) ↔ (j, k) ∈ sunPolygonalPairsSet1",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/255916.lean#L107",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-oeis-255916-03",
+   "label": "OeisA255916.conjecture_3",
+   "attribution": null,
+   "statement": "Conjecture (ii): For $k \\ge j \\ge 3$, every nonnegative integer can be written as the sum of a\ngeneralized pentagonal number, a $j$-gonal number and a $k$-gonal number, if and only if $(j, k)$\nis among the following ordered pairs:\n$(3, k)$ ($k = 3..20, 22, 24, 25, 28..30, 32, 37$),\n$(4, k)$ ($k = 4..13, 15, 16, 18, 20..25, 27, 28, 31, 33, 34$),\n$(5, k)$ ($k = 6..12, 20$), $(6, k)$ ($k = 7..10$), $(7, 9), (7, 11), (8, 10), (9, 11)$.\n- _Zhi-Wei Sun_",
+   "source_tex": "",
+   "lean": "theorem conjecture_3 (j k : ℕ) (hjk : 3 ≤ j ∧ j ≤ k) :\n    (∀ n : ℕ, IsSumOfGmPjPk 5 n j k) ↔ (j, k) ∈ sunPolygonalPairsSet2",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/255916.lean#L121",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

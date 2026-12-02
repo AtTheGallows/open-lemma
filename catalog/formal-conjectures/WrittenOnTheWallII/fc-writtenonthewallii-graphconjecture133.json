@@ -1,0 +1,33 @@
+{
+ "key": "fc-writtenonthewallii-graphconjecture133",
+ "source": "formal-conjectures",
+ "title": "Written on the Wall II - Conjecture 133",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5",
+ "area": "Combinatorics",
+ "subarea": "Written on the Wall II",
+ "abstract": "",
+ "url": "http://cms.dt.uh.edu/faculty/delavinae/research/wowII/",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/WrittenOnTheWallII/GraphConjecture133.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-writtenonthewallii-graphconjecture133-01",
+   "label": "WrittenOnTheWallII.GraphConjecture133.conjecture133",
+   "attribution": null,
+   "statement": "WOWII Conjecture 133:\n\nFor a simple connected graph $G$,\n$\\operatorname{path}(G) \\ge \\operatorname{rad}(G) +\n(\\mathrm{avg}_v\\, l(v))^{cC_4(G)}$,\nwhere $\\operatorname{path}(G)$ is the path number of the graph (number of vertices of a largest induced path),\n$\\operatorname{rad}(G)$ is the radius (minimum eccentricity, as a natural number),\n$\\mathrm{avg}_v\\, l(v) = l(G)$ is the average independence number of vertex\nneighbourhoods, and $cC_4(G)$ is the $C_4$-free characteristic function\n(1 if $G$ is $C_4$-free, not necessarily induced, and 0 otherwise).",
+   "source_tex": "",
+   "lean": "theorem conjecture133 (G : SimpleGraph α) [DecidableRel G.Adj] (h : G.Connected) :\n    let rad := G.radius.toNat\n    let hasC4 := ∃ a b c d : α, a ≠ b ∧ a ≠ c ∧ a ≠ d ∧ b ≠ c ∧ b ≠ d ∧ c ≠ d ∧\n      G.Adj a b ∧ G.Adj b c ∧ G.Adj c d ∧ G.Adj d a\n    let cC4 : ℕ := if hasC4 then 0 else 1\n    (rad : ℝ) + l G ^ cC4 ≤ (path G : ℝ)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/WrittenOnTheWallII/GraphConjecture133.lean#L48",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

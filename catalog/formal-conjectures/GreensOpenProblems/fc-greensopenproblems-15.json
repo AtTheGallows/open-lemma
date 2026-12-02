@@ -1,0 +1,33 @@
+{
+ "key": "fc-greensopenproblems-15",
+ "source": "formal-conjectures",
+ "title": "Green's Open Problem 15",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5 11",
+ "area": "Combinatorics",
+ "subarea": "Green's Open Problems",
+ "abstract": "",
+ "url": "https://people.maths.ox.ac.uk/greenbj/papers/open-problems.pdf#problem.15",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/GreensOpenProblems/15.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-greensopenproblems-15-01",
+   "label": "Green15.green_15",
+   "attribution": null,
+   "statement": "Does there exist a Lipschitz function $f : \\mathbb{N} \\to \\mathbb{Z}$ whose graph\n$\\Gamma = \\{(n, f(n)) : n \\in \\mathbb{N}\\} \\subseteq \\mathbb{Z}^2$ is free of 3-term progressions?",
+   "source_tex": "",
+   "lean": "theorem green_15 :\n    ∃ K : ℝ≥0, ∃ f : ℕ → ℤ, LipschitzWith K f ∧\n      IsAPOfLengthFree {((n, f n) : ℤ × ℤ) | (n : ℕ)} 3",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/GreensOpenProblems/15.lean#L43",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

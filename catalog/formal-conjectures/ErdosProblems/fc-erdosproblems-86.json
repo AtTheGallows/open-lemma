@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-86",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 86",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5",
+ "area": "Combinatorics",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/86",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/86.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-86-01",
+   "label": "Erdos86.erdos_86",
+   "attribution": null,
+   "statement": "Let $Q_n$ be the $n$-dimensional hypercube graph (so that $Q_n$ has $2^n$ vertices and $n2^{n-1}$ edges). Is it true that every subgraph of $Q_n$ with $$\\geq \\left(\\frac{1}{2}+o(1)\\right)n2^{n-1}$$ many edges contains a $C_4$?",
+   "source_tex": "",
+   "lean": "theorem erdos_86 :\n    ∀ ε : ℝ, 0 < ε → ∀ᶠ n : ℕ in atTop, ∀ H : SimpleGraph (Fin n → Bool),\n      H ≤ hypercube n →\n        (1 / 2 + ε) * n * 2 ^ (n - 1 : ℕ) ≤ (H.edgeSet.ncard : ℝ) →\n          cycleGraph 4 ⊑ H",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/86.lean#L45",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

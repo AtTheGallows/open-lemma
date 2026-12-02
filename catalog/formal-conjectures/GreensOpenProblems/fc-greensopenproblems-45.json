@@ -1,0 +1,33 @@
+{
+ "key": "fc-greensopenproblems-45",
+ "source": "formal-conjectures",
+ "title": "Ben Green's Open Problem 45",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Green's Open Problems",
+ "abstract": "",
+ "url": "https://people.maths.ox.ac.uk/greenbj/papers/open-problems.pdf#problem.45",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/GreensOpenProblems/45.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-greensopenproblems-45-01",
+   "label": "Green45.green_45",
+   "attribution": null,
+   "statement": "Can we pick residue classes $a_p \\pmod{p}$, one for each prime $p \\leq N$, such that every\ninteger $\\leq N$ lies in at least $10$ of them?\n\nErdős remarks that he does not know how to answer it with $10$ replaced by $2$;\nthis is `Erdos689.erdos_689`.",
+   "source_tex": "",
+   "lean": "theorem green_45 :\n    ∀ᶠ N in .atTop, ∃ a : ℕ → ℕ, ∀ m ∈ Finset.Icc 1 N,\n      10 ≤ (Finset.Icc 1 N |>.filter fun p => p.Prime ∧ a p ≡ m [MOD p]).card",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/GreensOpenProblems/45.lean#L47",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

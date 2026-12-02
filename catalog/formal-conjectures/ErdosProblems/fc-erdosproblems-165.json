@@ -1,0 +1,47 @@
+{
+ "key": "fc-erdosproblems-165",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 165",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5",
+ "area": "Combinatorics",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/165",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/165.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-165-01",
+   "label": "Erdos165.erdos_165",
+   "attribution": null,
+   "statement": "Give an asymptotic formula for $R(3,k)$.",
+   "source_tex": "",
+   "lean": "theorem erdos_165 :\n    (fun k : ℕ ↦ (R(3, k) : ℝ)) ~[atTop] erdos_165.answer",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/165.lean#L60",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-165-02",
+   "label": "Erdos165.erdos_165.variants.conjecture",
+   "attribution": null,
+   "statement": "Campos, Jenssen, Michelen and Sahasrabudhe [CJMS25] and Hefty, Horn, King and Pfender [HHKP25]\nconjecture that $R(3,k) \\sim \\frac{k^2}{2\\log k}$.",
+   "source_tex": "",
+   "lean": "theorem erdos_165.variants.conjecture :\n    (fun k : ℕ ↦ (R(3, k) : ℝ)) ~[atTop] (fun k : ℕ ↦ (k : ℝ) ^ 2 / (2 * Real.log k))",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/165.lean#L69",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

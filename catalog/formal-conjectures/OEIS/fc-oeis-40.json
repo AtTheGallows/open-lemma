@@ -1,0 +1,33 @@
+{
+ "key": "fc-oeis-40",
+ "source": "formal-conjectures",
+ "title": "The prime numbers",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "OEIS Conjectures",
+ "abstract": "",
+ "url": "https://oeis.org/A000040",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/40.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-oeis-40-01",
+   "label": "OeisA40.conjecture",
+   "attribution": null,
+   "statement": "**Conjecture from Thomas Ordowski (2023)**:\n$\\log \\log a(n+1) - \\log \\log a(n) < 1/n$ for $n > 0$.",
+   "source_tex": "",
+   "lean": "theorem conjecture (n : ℕ) (hn : 0 < n) :\n    Real.log (Real.log (a (n + 1) : ℝ)) - Real.log (Real.log (a n : ℝ)) < 1 / (n : ℝ)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/40.lean#L72",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-114",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 114",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 28 30",
+ "area": "Analysis & Dynamics",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/114",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/114.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-114-01",
+   "label": "Erdos114.erdos_114",
+   "attribution": null,
+   "statement": "If $p(z) \\in \\mathbb{C}[z]$ is a monic polynomial of degree $n$, is the length of the curve\n$\\{z \\in \\mathbb{C} : \\lvert p(z)\\rvert = 1\\}$ maximised when $p(z) = z^n - 1$?\n\nWe require $n \\geq 1$. For $n = 0$ the only monic polynomial is $1$, whose level set is all of\n$\\mathbb{C}$, while $z^0 - 1 = 0$ has an empty level set.",
+   "source_tex": "",
+   "lean": "theorem erdos_114 :\n    ∀ n : ℕ, 1 ≤ n → ∀ p : ℂ[X], p.Monic → p.natDegree = n →\n      lemniscateLength p ≤ lemniscateLength (X ^ n - 1)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/114.lean#L53",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

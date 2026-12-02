@@ -1,0 +1,61 @@
+{
+ "key": "fc-erdosproblems-535",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 535",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5 11",
+ "area": "Combinatorics",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/535",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/535.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-535-01",
+   "label": "Erdos535.erdos_535",
+   "attribution": null,
+   "statement": "Let $r \\geq 3$, and let $f_r(N)$ denote the size of the largest subset of $\\{1,\\ldots,N\\}$\nsuch that no subset of size $r$ has the same pairwise greatest common divisor between all\nelements. Erdős [Er64] proved that $f_3(N) > N^{c/\\log\\log N}$ for some constant $c > 0$, and\nconjectured this should also be an upper bound; here we state the conjectural upper bound\nfor all $r \\geq 3$.\n\nSee also [536].",
+   "source_tex": "",
+   "lean": "theorem erdos_535 : ∀ r ≥ 3, ∃ c > (0 : ℝ),\n    ∀ᶠ (N : ℕ) in atTop,\n      (f r N : ℝ) ≤ (N : ℝ) ^ (c / log (log (N : ℝ)))",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/535.lean#L76",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-535-02",
+   "label": "Erdos535.erdos_535.variants.first_open_case",
+   "attribution": null,
+   "statement": "The first open case of Erdős Problem 535 is $r = 3$: there should exist $c > 0$ such that\n$f_3(N) \\leq N^{c/\\log\\log N}$ for all sufficiently large $N$.",
+   "source_tex": "",
+   "lean": "theorem erdos_535.variants.first_open_case : ∃ c > (0 : ℝ),\n    ∀ᶠ (N : ℕ) in atTop,\n      (f 3 N : ℝ) ≤ (N : ℝ) ^ (c / log (log (N : ℝ)))",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/535.lean#L86",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-535-03",
+   "label": "Erdos535.erdos_535.variants.sunflower_strong",
+   "attribution": null,
+   "statement": "Erdős [Er73] records that Abbott pointed out the ordinary sunflower conjecture\ndoes not seem to suffice here. The stronger auxiliary conjecture uses $Ω(n)=k$,\ni.e. prime factors counted with multiplicity; this stronger statement would imply\nthe conjectured upper bound for $f_r(N)$.",
+   "source_tex": "",
+   "lean": "theorem erdos_535.variants.sunflower_strong {r : ℕ} (hr : 3 ≤ r) :\n    ∃ c_r > (0 : ℝ),\n      ∀ k : ℕ, ∀ A : Finset ℕ,\n        AllBigOmega k A →\n        NoConstantPairwiseGcdCoprimeSubsets r A →\n        (A.card : ℝ) ≤ c_r ^ k",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/535.lean#L120",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

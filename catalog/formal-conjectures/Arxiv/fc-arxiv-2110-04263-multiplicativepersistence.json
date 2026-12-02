@@ -1,0 +1,33 @@
+{
+ "key": "fc-arxiv-2110-04263-multiplicativepersistence",
+ "source": "formal-conjectures",
+ "title": "Multiplicative persistence",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Formalized Papers",
+ "abstract": "",
+ "url": "https://oeis.org/A003001",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Arxiv/2110.04263/MultiplicativePersistence.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-arxiv-2110-04263-multiplicativepersistence-01",
+   "label": "Arxiv.«2110.04263».multiplicative_persistence_conjecture",
+   "attribution": null,
+   "statement": "The multiplicative-persistence conjecture: every natural number reaches a single decimal digit\nafter at most eleven iterations of the digit-product map.\n\nThe bound is sharp: $277777788888899$ has multiplicative persistence eleven.\n\n*Reference:* arXiv:2110.04263",
+   "source_tex": "",
+   "lean": "theorem multiplicative_persistence_conjecture :\n    ∀ n : ℕ, ∃ k ≤ 11, (digitProduct^[k]) n < 10",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Arxiv/2110.04263/MultiplicativePersistence.lean#L99",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

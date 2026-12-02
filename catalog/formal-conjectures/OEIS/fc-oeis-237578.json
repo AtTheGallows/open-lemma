@@ -1,0 +1,61 @@
+{
+ "key": "fc-oeis-237578",
+ "source": "formal-conjectures",
+ "title": "Number of $0 < k < n$ such that $\\pi(kn)$ is prime",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "OEIS Conjectures",
+ "abstract": "",
+ "url": "https://oeis.org/A237578",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/237578.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-oeis-237578-01",
+   "label": "OeisA237578.conjecture_1",
+   "attribution": null,
+   "statement": "Conjecture: $a(n) > 0$ for all $n > 2$.",
+   "source_tex": "",
+   "lean": "theorem conjecture_1 (n : ℕ) (hn : 2 < n) : 0 < a n",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/237578.lean#L58",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-oeis-237578-02",
+   "label": "OeisA237578.conjecture_2",
+   "attribution": null,
+   "statement": "and $a(n) = 1$ only for $n = 5, 8, 13$.",
+   "source_tex": "",
+   "lean": "theorem conjecture_2 (n : ℕ) :\n    a n = 1 ↔ n = 5 ∨ n = 8 ∨ n = 13",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/237578.lean#L65",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-oeis-237578-03",
+   "label": "OeisA237578.conjecture_3",
+   "attribution": null,
+   "statement": "Moreover, for each $n = 1, 2, 3, \\dots$, there is a positive integer $k < 3\\sqrt{n} + 3$ with\n$\\pi(kn)$ prime.",
+   "source_tex": "",
+   "lean": "theorem conjecture_3 (n : ℕ) (hn : 1 ≤ n) :\n    ∃ k : ℕ, 0 < k ∧ (k : ℝ) < 3 * Real.sqrt (n : ℝ) + 3 ∧\n      (Nat.primeCounting (k * n)).Prime",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/237578.lean#L74",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

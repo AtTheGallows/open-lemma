@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-769",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 769",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 52",
+ "area": "Geometry & Topology",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/769",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/769.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-769-01",
+   "label": "Erdos769.erdos_769.variants.growth_rate",
+   "attribution": null,
+   "statement": "What refuting $c(n)\\gg n^n$ leaves open: give good bounds for $c(n)$. Asked here on the\nscale the problem itself sets, $n^n$: does $c$ have a well-defined order\n$$\\lim_{n\\to\\infty}\\frac{\\log c(n)}{n\\log n}?$$\nThe refuted conjecture would have forced this limit to be at least $1$.\nThe cutoff condition is restricted to positive dimensions: in dimension zero,\nexact coverage permits only one tile, so no cutoff exists.",
+   "source_tex": "",
+   "lean": "theorem erdos_769.variants.growth_rate :\n    ∃ c : ℕ → ℕ, (∀ n, 0 < n → IsCutoff n (c n)) ∧\n      ∃ γ : ℝ, Tendsto (fun n : ℕ => Real.log (c n) / (n * Real.log n)) atTop (𝓝 γ)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/769.lean#L97",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

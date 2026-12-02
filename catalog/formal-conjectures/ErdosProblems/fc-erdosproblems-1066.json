@@ -1,0 +1,47 @@
+{
+ "key": "fc-erdosproblems-1066",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 1066",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5 52",
+ "area": "Combinatorics",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/1066",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/1066.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-1066-01",
+   "label": "Erdos1066.erdos_1066",
+   "attribution": null,
+   "statement": "Let $G$ be a graph given by $n$ points in $\\mathbb{R}^2$, where any two distinct points are at\nleast distance $1$ apart, and we draw an edge between two points if they are distance $1$ apart.\n\nLet $g(n)$ be maximal such that any such graph always has an independent set on at least $g(n)$\nvertices. Estimate $g(n)$, or perhaps $\\lim \\frac{g(n)}{n}$.\n\nWe ask for $\\lim g(n)/n$. The limit exists by Fekete's lemma, since placing two configurations far\napart shows $g(a+b) \\leq g(a)+g(b)$.",
+   "source_tex": "",
+   "lean": "theorem erdos_1066 :\n    Tendsto (fun n : ℕ ↦ (g n : ℝ) / n) atTop (𝓝 erdos_1066.answer)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/1066.lean#L84",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-1066-02",
+   "label": "Erdos1066.erdos_1066.variants.higher_dim",
+   "attribution": null,
+   "statement": "Pollack [Po85] also reports a letter from Erdős which poses the more general problem of, given\n$n$ points in $\\mathbb{R}^d$ with minimum distance $1$, let $g_d(n)$ be maximal such that there\nalways exist at least $g_d(n)$ many points which have minimum distance $>1$. Is it true that\n$g_d(n) \\gg n/d$ in general?\n\nWe read this with a constant independent of $d$ and $n$.",
+   "source_tex": "",
+   "lean": "theorem erdos_1066.variants.higher_dim :\n    ∃ c > (0 : ℝ), ∀ d n : ℕ, 1 ≤ d → c * n / d ≤ (gDim d n : ℝ)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/1066.lean#L126",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

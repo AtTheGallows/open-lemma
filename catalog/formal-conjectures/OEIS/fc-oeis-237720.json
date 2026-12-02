@@ -1,0 +1,61 @@
+{
+ "key": "fc-oeis-237720",
+ "source": "formal-conjectures",
+ "title": "Number of primes $p \\le (n+1)/2$ with $\\lfloor\\sqrt{n-p}\\rfloor$ prime",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "OEIS Conjectures",
+ "abstract": "",
+ "url": "https://oeis.org/A237720",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/237720.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-oeis-237720-01",
+   "label": "OeisA237720.conjecture_1",
+   "attribution": null,
+   "statement": "Conjecture (i): $a(n) > 0$ for all $n > 5$.",
+   "source_tex": "",
+   "lean": "theorem conjecture_1 (n : ℕ) (hn : 5 < n) : 0 < a n",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/237720.lean#L65",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-oeis-237720-02",
+   "label": "OeisA237720.conjecture_2",
+   "attribution": null,
+   "statement": "Conjecture: $a(n) = 1$ only for $n = 6, 23, 24, 111, 112, \\ldots, 120$.",
+   "source_tex": "",
+   "lean": "theorem conjecture_2 (n : ℕ) :\n    a n = 1 ↔ n = 6 ∨ n = 23 ∨ n = 24 ∨ (111 ≤ n ∧ n ≤ 120)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/237720.lean#L72",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-oeis-237720-03",
+   "label": "OeisA237720.conjecture_3",
+   "attribution": null,
+   "statement": "Conjecture (ii): For any integer $n > 2$, there is a prime $p < n$\nwith $\\lfloor\\sqrt{n+p}\\rfloor$ prime.",
+   "source_tex": "",
+   "lean": "theorem conjecture_3 (n : ℕ) (hn : 2 < n) :\n    ∃ p : ℕ, p.Prime ∧ p < n ∧ (Nat.sqrt (n + p)).Prime",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/237720.lean#L81",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

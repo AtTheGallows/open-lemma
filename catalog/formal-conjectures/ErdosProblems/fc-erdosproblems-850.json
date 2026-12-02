@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-850",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 850",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/850",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/850.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-850-01",
+   "label": "Erdos850.erdos_850",
+   "attribution": null,
+   "statement": "Can there exist two distinct integers $x$ and $y$ such that $x,y$ have the same prime factors,\n$x+1,y+1$ have the same prime factors, and $x+2,y+2$ also have the same prime factors?",
+   "source_tex": "",
+   "lean": "theorem erdos_850 :\n    ∃ x y : ℕ, x ≠ y ∧ x.primeFactors = y.primeFactors\n      ∧ (x + 1).primeFactors = (y + 1).primeFactors\n      ∧ (x + 2).primeFactors = (y + 2).primeFactors",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/850.lean#L34",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

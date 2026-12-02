@@ -1,0 +1,75 @@
+{
+ "key": "fc-erdosproblems-770",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 770",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/770",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/770.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-770-01",
+   "label": "Erdos770.erdos_770.parts.i",
+   "attribution": null,
+   "statement": "For every prime `p`, does the density of integers with `h n = p` exist?",
+   "source_tex": "",
+   "lean": "theorem erdos_770.parts.i : ∀ p : ℕ, p.Prime → ∃ a, HasDensity {n | h n = p} a",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/770.lean#L57",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-770-02",
+   "label": "Erdos770.erdos_770.parts.ii",
+   "attribution": null,
+   "statement": "Does `liminf h n = ∞`?",
+   "source_tex": "",
+   "lean": "theorem erdos_770.parts.ii : liminf h atTop = ⊤",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/770.lean#L62",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-770-03",
+   "label": "Erdos770.erdos_770.parts.iii",
+   "attribution": null,
+   "statement": "Is it true that if `p` is the greatest prime such that `p - 1 ∣ n` and `p > n ^ ε`, then\n`h n = p`?",
+   "source_tex": "",
+   "lean": "theorem erdos_770.parts.iii : ∀ ε > 0, ∀ᶠ n in atTop,\n    let p := sSup {m : ℕ | m.Prime ∧ m - 1 ∣ n}\n    p > (n : ℝ) ^ (ε : ℝ) → h n = p",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/770.lean#L68",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-770-04",
+   "label": "Erdos770.erdos_770.variants.three",
+   "attribution": null,
+   "statement": "It is probably true that `h n = 3` for infinitely many `n`.",
+   "source_tex": "",
+   "lean": "theorem erdos_770.variants.three : {n | h n = 3}.Infinite",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/770.lean#L75",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "key": "fc-oeis-245212",
+ "source": "formal-conjectures",
+ "title": "Difference between $n \\tau(n)$ and $\\sum_{d \\mid n, d < n} d \\tau(d)$",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "OEIS Conjectures",
+ "abstract": "",
+ "url": "https://oeis.org/A245212",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/245212.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-oeis-245212-01",
+   "label": "OeisA245212.conjecture",
+   "attribution": null,
+   "statement": "Conjecture: $a(n) = \\sigma(n)$ iff $n$ is a power of $2$ (A000079).",
+   "source_tex": "",
+   "lean": "theorem conjecture (n : ℕ) (h : 0 < n) :\n    a n = (σ 1 n : ℤ) ↔ ∃ k : ℕ, n = 2 ^ k",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/245212.lean#L59",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

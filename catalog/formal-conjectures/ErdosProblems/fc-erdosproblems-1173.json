@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-1173",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 1173",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 3",
+ "area": "Logic",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/1173",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/1173.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-1173-01",
+   "label": "Erdos1173.erdos_1173",
+   "attribution": null,
+   "statement": "**Erdős–Hajnal Problem 1173** [EH74]. Assume GCH. Let\n$f : \\omega_{\\omega+1} \\to [\\omega_{\\omega+1}]^{\\leq \\aleph_\\omega}$\nbe a set mapping such that $|f(\\alpha) \\cap f(\\beta)| < \\aleph_\\omega$ for all\n$\\alpha \\neq \\beta$. Does there exist a free set of cardinality $\\aleph_{\\omega+1}$?",
+   "source_tex": "",
+   "lean": "theorem erdos_1173 :\n    GCH →\n    ∀ f : (ω_ (ω + 1)).ToType → Set (ω_ (ω + 1)).ToType,\n      IsSetMapping f →\n      ∃ Y : Set (ω_ (ω + 1)).ToType, IsFreeSet f Y ∧ #Y = ℵ_ (ω + 1)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/1173.lean#L55",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

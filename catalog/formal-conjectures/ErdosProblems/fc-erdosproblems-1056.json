@@ -1,0 +1,47 @@
+{
+ "key": "fc-erdosproblems-1056",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 1056",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/1056",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/1056.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-1056-01",
+   "label": "Erdos1056.erdos_1056",
+   "attribution": null,
+   "statement": "Let $k ≥ 2$. Does there exist a prime $p$ and consecutive intervals $I_0,\\dots,I_k$\nsuch that $\\prod\\limits_{n{\\in}I_i}n \\equiv 1 \\mod n$ for all $1 \\le i \\le k$?",
+   "source_tex": "",
+   "lean": "theorem erdos_1056 :\n    ∀ k ≥ 2, ∃ (p : ℕ) (_ : p.Prime) (boundaries : Fin (k + 1) → ℕ) (_ : StrictMono boundaries),\n    AllModProdEqualsOne p boundaries",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/1056.lean#L44",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-1056-02",
+   "label": "Erdos1056.erdos_1056.variants.noll_simmons",
+   "attribution": null,
+   "statement": "Noll and Simmons asked, more generally, whether there are solutions to\n$q_1! \\equiv \\dots \\equiv q_k! \\mod p$ for arbitrarily large $k$ (with $q_1 < \\dots < q_k$).",
+   "source_tex": "",
+   "lean": "theorem erdos_1056.variants.noll_simmons :\n    ∀ᶠ k in Filter.atTop,\n    ∃ (p : ℕ) (_ : p.Prime) (Q : Fin k → ℕ) (_ : StrictMono Q) (_ : ∀ i, Q i < p),\n    ∀ i j : Fin k, (Q i)! ≡ (Q j)! [MOD p]",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/1056.lean#L74",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-345",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 345",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5 11",
+ "area": "Combinatorics",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/345",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/345.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-345-01",
+   "label": "Erdos345.erdos_345",
+   "attribution": null,
+   "statement": "Let $A\\subseteq \\mathbb{N}$ be a complete sequence, and define the threshold of completeness\n$T(A)$ to be the least integer $m$ such that all $n\\geq m$ are in\n$$P(A) = \\left\\{\\sum_{n\\in B}n : B\\subseteq A\\textrm{ finite }\\right\\}$$\n(the existence of $T(A)$ is guaranteed by completeness).\n\nIs it true that there are infinitely many $k$ such that $T(n^k)>T(n^{k+1})$?\n\nHere $T(n^k)$ means the threshold of the positive $k$-th powers. Least-threshold witnesses\nensure that the thresholds exist. We restrict to $k\\geq 1$, since the zeroth powers form\n$\\{1\\}$, which is incomplete. Positive powers are complete [Ki17].",
+   "source_tex": "",
+   "lean": "theorem erdos_345 :\n    {k : ℕ | 0 < k ∧ ∃ a b : ℕ, IsLeast (thresholds (kthPowers k)) a ∧\n      IsLeast (thresholds (kthPowers (k + 1))) b ∧ b < a}.Infinite",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/345.lean#L55",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

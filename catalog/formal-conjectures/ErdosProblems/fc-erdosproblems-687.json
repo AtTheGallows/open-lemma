@@ -1,0 +1,61 @@
+{
+ "key": "fc-erdosproblems-687",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 687",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/687",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/687.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-687-01",
+   "label": "Erdos687.erdos_687.parts.i",
+   "attribution": null,
+   "statement": "Let $Y(x)$ be the maximal $y$ such that there exists a choice of congruence classes $a_p$ for\nall primes $p\\leq x$ such that every integer in $[1,y]$ is congruent to at least one of the\n$a_p\\pmod{p}$. Give good estimates for $Y(x)$.\n\nWe formalise this as determining $Y(x)$ up to constant factors.",
+   "source_tex": "",
+   "lean": "theorem erdos_687.parts.i :\n    (fun x : ℕ ↦ (Y x : ℝ)) =Θ[atTop] erdos_687.parts.i.answer",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/687.lean#L164",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-687-02",
+   "label": "Erdos687.erdos_687.parts.iii",
+   "attribution": null,
+   "statement": "Or, even stronger, can one prove that $Y(x)\\ll x^{1+o(1)}$?\n\nWe read $Y(x)\\ll x^{1+o(1)}$ as $Y(x) = O(x^{1+\\varepsilon})$ for every fixed\n$\\varepsilon > 0$.",
+   "source_tex": "",
+   "lean": "theorem erdos_687.parts.iii :\n    ∀ ε > (0 : ℝ), (fun x : ℕ ↦ (Y x : ℝ)) =O[atTop] (fun x : ℕ ↦ (x : ℝ) ^ (1 + ε))",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/687.lean#L190",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-687-03",
+   "label": "Erdos687.erdos_687.variants.maier_pomerance",
+   "attribution": null,
+   "statement": "Maier and Pomerance [MaPo90] conjectured that $Y(x) \\ll x(\\log x)^{2+o(1)}$ (in this form it is\nstated in [FGKMT18]).\n\nWe read this as $Y(x) = O(x(\\log x)^{2+\\varepsilon})$ for every fixed $\\varepsilon > 0$.",
+   "source_tex": "",
+   "lean": "theorem erdos_687.variants.maier_pomerance :\n    ∀ ε > (0 : ℝ), (fun x : ℕ ↦ (Y x : ℝ)) =O[atTop]\n      (fun x : ℕ ↦ (x : ℝ) * Real.log x ^ (2 + ε))",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/687.lean#L219",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

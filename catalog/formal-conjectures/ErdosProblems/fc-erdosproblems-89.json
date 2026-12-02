@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-89",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 89",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 52",
+ "area": "Geometry & Topology",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/89",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/89.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-89-01",
+   "label": "Erdos89.erdos_89",
+   "attribution": null,
+   "statement": "Erdős [Er46] asked whether every set of $n$ distinct points in $\\mathbb{R}^2$\ndetermines $\\gg \\frac{n}{\\sqrt{\\log n}}$ many distinct distances.",
+   "source_tex": "",
+   "lean": "theorem erdos_89 :\n    (fun (n : ℕ) => n/(n : ℝ).log.sqrt) =O[atTop]\n      (fun n => (minimalDistinctDistances ℝ² n : ℝ))",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/89.lean#L50",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

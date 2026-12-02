@@ -1,0 +1,61 @@
+{
+ "key": "fc-oeis-234360",
+ "source": "formal-conjectures",
+ "title": "Number of integers $0 < k < n$ such that $(k + 1)^{\\phi(n - k)} + k$ is prime",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "OEIS Conjectures",
+ "abstract": "",
+ "url": "https://oeis.org/A234360",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/234360.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-oeis-234360-01",
+   "label": "OeisA234360.conjecture_1",
+   "attribution": null,
+   "statement": "Conjecture (i): $a(n) > 0$ for all $n > 1$.",
+   "source_tex": "",
+   "lean": "theorem conjecture_1 (n : ℕ) (hn : 1 < n) : 0 < a n",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/234360.lean#L64",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-oeis-234360-02",
+   "label": "OeisA234360.conjecture_3",
+   "attribution": null,
+   "statement": "Conjecture (ii): If $n > 1$, then $k(k + 1)^{\\phi(n - k)} + 1$ is prime for some $0 < k < n$.",
+   "source_tex": "",
+   "lean": "theorem conjecture_3 (n : ℕ) (hn : 1 < n) :\n    ∃ k, 0 < k ∧ k < n ∧ Nat.Prime (k * (k + 1) ^ (n - k).totient + 1)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/234360.lean#L86",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-oeis-234360-03",
+   "label": "OeisA234360.conjecture_4",
+   "attribution": null,
+   "statement": "Conjecture (ii): If $n > 3$, then $k(k + 1)^{\\phi(n - k) / 2} - 1$ is prime for some $0 < k < n$.",
+   "source_tex": "",
+   "lean": "theorem conjecture_4 (n : ℕ) (hn : 3 < n) :\n    ∃ k, 0 < k ∧ k < n ∧\n      ∃ p : ℕ, p.Prime ∧ (p + 1) ^ 2 = k ^ 2 * (k + 1) ^ (n - k).totient",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/234360.lean#L94",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

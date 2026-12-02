@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-883",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 883",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5 11",
+ "area": "Combinatorics",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/883",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/883.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-883-01",
+   "label": "Erdos883.erdos_883.parts.i",
+   "attribution": null,
+   "statement": "For $A\\subseteq \\{1,\\ldots,n\\}$ let $G(A)$ be the graph with vertex set $A$, where two\nintegers are joined by an edge if they are coprime.\n\nIs it true that if\n$$|A| > \\lfloor n/2 \\rfloor + \\lfloor n/3 \\rfloor - \\lfloor n/6 \\rfloor$$\nthen $G(A)$ contains all odd cycles of length $\\leq n/3 + 1$?\n\nA problem of Erdős and Sárközy [ErSa97].",
+   "source_tex": "",
+   "lean": "theorem erdos_883.parts.i :\n    ∀ (n : ℕ) (A : Finset ℕ),\n      A ⊆ Finset.Icc 1 n →\n      n / 2 + n / 3 - n / 6 < A.card →\n      ∀ l : ℕ, Odd l → 3 ≤ l → l ≤ n / 3 + 1 →\n        l ∈ (coprimeGraph.induce (A : Set ℕ)).oddCycleLengths",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/883.lean#L54",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

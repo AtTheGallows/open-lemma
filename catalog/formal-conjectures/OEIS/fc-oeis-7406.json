@@ -1,0 +1,33 @@
+{
+ "key": "fc-oeis-7406",
+ "source": "formal-conjectures",
+ "title": "Wolstenholme numbers",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "OEIS Conjectures",
+ "abstract": "",
+ "url": "https://oeis.org/A007406",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/7406.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-oeis-7406-01",
+   "label": "OeisA7406.conjecture",
+   "attribution": null,
+   "statement": "Conjecture: for $n > 3$, $\\gcd(n, a(n-1)) = \\text{A089026}(n)$.\n- Amiram Eldar and Thomas Ordowski, Jul 28 2019",
+   "source_tex": "",
+   "lean": "theorem conjecture (n : ℕ) (hn : 3 < n) :\n    Nat.gcd n (a (n - 1)) = OeisA89026.a n",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/7406.lean#L58",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

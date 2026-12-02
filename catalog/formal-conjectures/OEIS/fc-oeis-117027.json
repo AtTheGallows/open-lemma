@@ -1,0 +1,33 @@
+{
+ "key": "fc-oeis-117027",
+ "source": "formal-conjectures",
+ "title": "Determinants of 2 X 2 matrices of non-overlapping blocks of 4 consecutive primes",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "OEIS Conjectures",
+ "abstract": "",
+ "url": "https://oeis.org/A117027",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/117027.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-oeis-117027-01",
+   "label": "OeisA117027.conjecture",
+   "attribution": null,
+   "statement": "This suggests the ratio is approaching a limit close to 0.87.\n\nFormalized as: The sequence of ratios $P(N)/Neg(N)$ converges to a limit L,\nand L is in the interval (0.8, 0.9).",
+   "source_tex": "",
+   "lean": "theorem conjecture :\n  ∃ L : ℝ, Tendsto ratioSeq atTop (nhds L) ∧ 0.8 < L ∧ L < 0.9",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/117027.lean#L130",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

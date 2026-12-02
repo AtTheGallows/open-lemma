@@ -1,0 +1,47 @@
+{
+ "key": "fc-oeis-210186",
+ "source": "formal-conjectures",
+ "title": "Least integer $m > 1$ dividing no sum of two distinct primorials up to $P_n$",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "OEIS Conjectures",
+ "abstract": "",
+ "url": "https://oeis.org/A210186",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/210186.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-oeis-210186-01",
+   "label": "OeisA210186.conjecture_1",
+   "attribution": null,
+   "statement": "\"Conjecture: all the terms are primes.\"\n- _Zhi-Wei Sun_, Mar 18 2012",
+   "source_tex": "",
+   "lean": "theorem conjecture_1 (n : ℕ) (hn : 1 ≤ n) : (a n).Prime",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/210186.lean#L123",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-oeis-210186-02",
+   "label": "OeisA210186.conjecture_2",
+   "attribution": null,
+   "statement": "\"Conjecture: $a(n) < n^2$ for all $n > 1$.\"\n- _Zhi-Wei Sun_, Mar 18 2012",
+   "source_tex": "",
+   "lean": "theorem conjecture_2 (n : ℕ) (hn : 1 < n) : a n < n ^ 2",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/210186.lean#L131",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

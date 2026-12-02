@@ -1,0 +1,33 @@
+{
+ "key": "fc-arxiv-2507-17780-3",
+ "source": "formal-conjectures",
+ "title": "TxGraffiti Conjecture 3: independent domination versus saturation (regular)",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5",
+ "area": "Combinatorics",
+ "subarea": "Formalized Papers",
+ "abstract": "",
+ "url": "https://arxiv.org/abs/2507.17780",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Arxiv/2507.17780/3.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-arxiv-2507-17780-3-01",
+   "label": "Arxiv.«2507.17780».tx_graffiti_conjecture_3",
+   "attribution": null,
+   "statement": "TxGraffiti Conjecture 3:\nfor every $r$-regular graph $G$ ($r \\ge 1$),\n$$i(G) \\le \\mu^*(G).$$\n\nThis conjecture is **open**.",
+   "source_tex": "",
+   "lean": "theorem tx_graffiti_conjecture_3 (V : Type) [Fintype V] [DecidableEq V]\n    (G : SimpleGraph V) [DecidableRel G.Adj]\n    (r : ℕ) (_hReg : ∀ v, G.degree v = r) (_hr : 1 ≤ r) :\n    G.indepDominationNumber ≤ G.saturationNumber",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Arxiv/2507.17780/3.lean#L48",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

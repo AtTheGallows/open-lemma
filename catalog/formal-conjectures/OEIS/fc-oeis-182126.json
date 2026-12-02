@@ -1,0 +1,61 @@
+{
+ "key": "fc-oeis-182126",
+ "source": "formal-conjectures",
+ "title": "Product of two consecutive primes modulo the next prime",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "OEIS Conjectures",
+ "abstract": "",
+ "url": "https://oeis.org/A182126",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/182126.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-oeis-182126-01",
+   "label": "OeisA182126.conjecture1",
+   "attribution": null,
+   "statement": "Conjecture: For $x > 10^9$, the most frequent value in $a(n)$, $n=1\\dots x$, has form $120k$.",
+   "source_tex": "",
+   "lean": "theorem conjecture1 (x : ℕ) (hx : 10 ^ 9 < x) (v₀ : ℕ) (hv : IsMostFrequent x v₀) :\n    120 ∣ v₀",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/182126.lean#L86",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-oeis-182126-02",
+   "label": "OeisA182126.conjecture2",
+   "attribution": null,
+   "statement": "Let $b = \\mathrm{prime}(n+2) - \\mathrm{prime}(n)$ and $c = \\mathrm{prime}(n+2) - \\mathrm{prime}(n+1)$.\nConjecture: for $n > 61$, $a(n) = b \\cdot c$.\n- _Charles R Greathouse IV_, May 11 2012",
+   "source_tex": "",
+   "lean": "theorem conjecture2 (n : ℕ) (hn : 61 < n) :\n    let b := prime (n + 2) - prime n\n    let c := prime (n + 2) - prime (n + 1)\n    a n = b * c",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/182126.lean#L96",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-oeis-182126-03",
+   "label": "OeisA182126.conjecture3",
+   "attribution": null,
+   "statement": "Are 2, 7, 11, 13, 29 the only primes in this sequence?\n- _Hugo Pfoertner_, Sep 22 2025",
+   "source_tex": "",
+   "lean": "theorem conjecture3 (n : ℕ) (hn : 0 < n) :\n    (a n).Prime ↔ a n ∈ ([2, 7, 11, 13, 29] : List ℕ)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/182126.lean#L107",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

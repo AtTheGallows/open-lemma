@@ -1,0 +1,47 @@
+{
+ "key": "fc-erdosproblems-661",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 661",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 52",
+ "area": "Geometry & Topology",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/661",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/661.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-661-01",
+   "label": "Erdos661.erdos_661",
+   "attribution": null,
+   "statement": "Are there, for all large $n$, some points $x_1,\\ldots,x_n,y_1,\\ldots,y_n\\in \\mathbb{R}^2$ such that\nthe number of distinct distances $d(x_i,y_j)$ is\n$$o\\left(\\frac{n}{\\sqrt{\\log n}}\\right)?$$\n\nWe require all $2n$ points to be distinct; without any distinctness one could take all points\nequal and get a single distance. Writing $F(n)$ for the minimal number of such distances\n(`minimalCrossDistances ℝ² n`), the question asks whether $F(n) = o(n / \\sqrt{\\log n})$. This is\nequivalent to the existence, for all large $n$, of configurations whose count is at most $g(n)$\nfor some fixed $g(n) = o(n / \\sqrt{\\log n})$, since the infimum is attained.\n\nThe source adds that one can also ask this for points in $\\mathbb{R}^3$. Taken literally, the\nquestion is easy there, since a cubic grid of $2n$ points determines only $O(n^{2/3})$ distinct\ndistances, so we do not state it.",
+   "source_tex": "",
+   "lean": "theorem erdos_661 :\n    (fun n => (minimalCrossDistances ℝ² n : ℝ)) =o[atTop]\n      (fun (n : ℕ) => (n : ℝ) / (n : ℝ).log.sqrt)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/661.lean#L74",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-661-02",
+   "label": "Erdos661.erdos_661.variants.little_o_distinct_distances",
+   "attribution": null,
+   "statement": "Let $F(2n)$ be the minimal number of distinct distances $d(x_i, y_j)$ for $2n$ distinct points\n$x_1,\\ldots,x_n,y_1,\\ldots,y_n\\in \\mathbb{R}^2$, and $f(2n)$ the minimal number of distinct\ndistances determined by any $2n$ points in $\\mathbb{R}^2$. Is $F = o(f)$?\n\nHere $F(2n)$ of erdosproblems.com is `minimalCrossDistances ℝ² n` (indexed by $n$ points on each\nside) and $f(2n)$ is `minimalDistinctDistances ℝ² (2 * n)`. See also Erdős Problem 89.",
+   "source_tex": "",
+   "lean": "theorem erdos_661.variants.little_o_distinct_distances :\n    (fun n => (minimalCrossDistances ℝ² n : ℝ)) =o[atTop]\n      (fun n => (minimalDistinctDistances ℝ² (2 * n) : ℝ))",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/661.lean#L125",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

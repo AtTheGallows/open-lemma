@@ -1,0 +1,61 @@
+{
+ "key": "fc-erdosproblems-647",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 647",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/647",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/647.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-647-01",
+   "label": "Erdos647.erdos_647",
+   "attribution": null,
+   "statement": "Let $\\tau(n)$ count the number of divisors of $n$. Is there some $n > 24$ such that\n$$\n  \\max_{m < n}(m + \\tau(m)) \\leq n + 2?\n$$",
+   "source_tex": "",
+   "lean": "theorem erdos_647 : ∃ n > 24, ⨆ m : Fin n, m + σ 0 m ≤ n + 2",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/647.lean#L37",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-647-02",
+   "label": "Erdos647.erdos_647.variants.lim",
+   "attribution": null,
+   "statement": "Erdős says 'it is extremely doubtful' that there are infinitely many such $n$, and in\nfact suggests that\n$$\n  lim_{n\\to\\infty} \\max_{m < n}(\\tau(m) + m − n) = \\infty.\n$$",
+   "source_tex": "",
+   "lean": "theorem erdos_647.variants.lim :\n    atTop.Tendsto (fun n ↦ ⨆ m : Fin n, σ 0 m + m - n) atTop",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/647.lean#L51",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-647-03",
+   "label": "Erdos647.erdos_647.variants.infinite",
+   "attribution": null,
+   "statement": "Erdős says it 'seems certain' that for every $k$ there are infinitely many $n$\nfor which\n$$\n  \\max_{n−k < m < n}(m + \\tau(m)) ≤ n + 2.\n$$",
+   "source_tex": "",
+   "lean": "theorem erdos_647.variants.infinite :\n    ∀ k, { n | ⨆ m : Set.Ioo (n - k) n, ↑m + σ 0 m ≤ n + 2 }.Infinite",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/647.lean#L61",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

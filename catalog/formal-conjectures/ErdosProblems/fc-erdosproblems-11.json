@@ -1,0 +1,75 @@
+{
+ "key": "fc-erdosproblems-11",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 11",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/11",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/11.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-11-01",
+   "label": "Erdos11.erdos_11",
+   "attribution": null,
+   "statement": "Is every large odd integer $n$ the sum of a squarefree number and a power of 2?",
+   "source_tex": "",
+   "lean": "theorem erdos_11 :\n    ∀ᶠ n : ℕ in atTop, Odd n → ∃ k l : ℕ, Squarefree k ∧ n = k + 2 ^ l",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/11.lean#L36",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-11-02",
+   "label": "Erdos11.erdos_11.variants.all_odd",
+   "attribution": null,
+   "statement": "Every odd $n > 1$ is the sum of a squarefree number and a power of 2. This is the form in\nearlier versions of erdosproblems.com/11 and the hypothesis of [GrSo98]. It is stronger than\n`erdos_11`, which asks only about large $n$: a single exception would refute it.",
+   "source_tex": "",
+   "lean": "theorem erdos_11.variants.all_odd (n : ℕ) (hn : Odd n) (hn' : 1 < n) :\n    ∃ k l : ℕ, Squarefree k ∧ n = k + 2 ^ l",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/11.lean#L46",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-11-03",
+   "label": "Erdos11.erdos_11.variants.not_four_dvd",
+   "attribution": null,
+   "statement": "Erdős often asked this under the weaker assumption that $n > 1$\nis not divisible by 4.",
+   "source_tex": "",
+   "lean": "theorem erdos_11.variants.not_four_dvd (n : ℕ) (hn : ¬ 4 ∣ n) (hn' : 1 < n) :\n    ∃ k l : ℕ , Squarefree k ∧ n = k + 2^l",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/11.lean#L61",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-11-04",
+   "label": "Erdos11.erdos_11.variants.two_pow_two",
+   "attribution": null,
+   "statement": "Is every odd $n > 1$ the sum of a squarefree number and two powers of 2?",
+   "source_tex": "",
+   "lean": "theorem erdos_11.variants.two_pow_two (n : ℕ) (hn : Odd n) (hn' : 1 < n) :\n    ∃ k l m : ℕ , Squarefree k ∧ n = k + 2^l + 2^m",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/11.lean#L69",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

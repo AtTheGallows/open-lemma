@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-893",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 893",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5",
+ "area": "Combinatorics",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/893",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/893.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-893-01",
+   "label": "Erdos893.erdos_893",
+   "attribution": null,
+   "statement": "Does the limit $\\lim_{n\\to\\infty} \\frac{f(2n)}{f(n)}$ tend to infinity?\n\n(Other finite limits have been ruled out by [KoLu25], see below)",
+   "source_tex": "",
+   "lean": "theorem erdos_893 :\n    Tendsto (fun n : ℕ => (f (2 * n) : ℝ) / (f n : ℝ)) atTop atTop",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/893.lean#L47",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-1176",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 1176",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 3 5",
+ "area": "Logic",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/1176",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/1176.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-1176-01",
+   "label": "Erdos1176.erdos_1176",
+   "attribution": null,
+   "statement": "Let $G$ be a graph with chromatic number $\\aleph_1$. Is it true that there is a colouring of the\nedges with $\\aleph_1$ many colours such that, in any countable colouring of the vertices, there\nexists a vertex colour containing all edge colours?\n\nA problem of Erdős, Galvin, and Hajnal. The consistency of this was proved by Hajnal and Komjáth.",
+   "source_tex": "",
+   "lean": "theorem erdos_1176 :\n    ∀ {V : Type*} (G : SimpleGraph V), G.chromaticCardinal = aleph 1 →\n      ∃ (EColor : Type) (_ : mk EColor = aleph 1) (c_edge : G.edgeSet → EColor),\n        ∀ (VColor : Type) (_ : mk VColor ≤ aleph 0) (c_vert : V → VColor),\n          ∃ (vc : VColor),\n            ∀ (ec : EColor), ∃ (u v : V) (h : G.Adj u v),\n              c_vert u = vc ∧ c_vert v = vc ∧ c_edge ⟨s(u, v), h⟩ = ec",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/1176.lean#L40",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

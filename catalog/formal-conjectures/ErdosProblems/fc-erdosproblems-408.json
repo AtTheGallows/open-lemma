@@ -1,0 +1,47 @@
+{
+ "key": "fc-erdosproblems-408",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 408",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/408",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/408.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-408-01",
+   "label": "Erdos408.erdos_408.parts.i",
+   "attribution": null,
+   "statement": "Let $\\phi(n)$ be the Euler totient function and $\\phi_k(n)$ be the iterated $\\phi$ function, so\nthat $\\phi_1(n)=\\phi(n)$ and $\\phi_k(n)=\\phi(\\phi_{k-1}(n))$. Let\n$$f(n) = \\min\\{k : \\phi_k(n)=1\\}.$$\nDoes $f(n)/\\log n$ have a distribution function?\n\nWe ask for a distribution function $F$ (non-decreasing, with $F(-\\infty) = 0$ and\n$F(+\\infty) = 1$) such that, for every continuity point $c$ of $F$, the set\n$\\{n : f(n)/\\log n \\leq c\\}$ has natural density $F(c)$. For $n \\leq 1$ the quotient is $0$ in\nLean, which does not affect densities. Erdős, Granville, Pomerance and Spiro [EGPS90] proved\nthat the answer is yes, conditional on a form of the Elliott–Halberstam conjecture.",
+   "source_tex": "",
+   "lean": "theorem erdos_408.parts.i :\n    ∃ F : ℝ → ℝ, Monotone F ∧ Tendsto F atBot (𝓝 0) ∧ Tendsto F atTop (𝓝 1) ∧\n      ∀ c : ℝ, ContinuousAt F c →\n        {n : ℕ | (f n : ℝ) / Real.log n ≤ c}.HasDensity (F c)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/408.lean#L118",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-408-02",
+   "label": "Erdos408.erdos_408.parts.ii",
+   "attribution": null,
+   "statement": "Is $f(n)/\\log n$ almost always constant?\n\nWe read this as: is there a constant $\\alpha$ such that, for every $\\epsilon > 0$, the set of\n$n$ with $|f(n)/\\log n - \\alpha| < \\epsilon$ has natural density $1$? Erdős, Granville,\nPomerance and Spiro [EGPS90] proved that, conditional on a form of the Elliott–Halberstam\nconjecture, $f(n)$ has normal order $\\alpha \\log n$ for some constant $\\alpha > 0$, so that the\nanswer is yes under this hypothesis.",
+   "source_tex": "",
+   "lean": "theorem erdos_408.parts.ii :\n    ∃ α : ℝ, ∀ ε > (0 : ℝ),\n      {n : ℕ | |(f n : ℝ) / Real.log n - α| < ε}.HasDensity 1",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/408.lean#L134",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

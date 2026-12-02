@@ -1,0 +1,33 @@
+{
+ "key": "fc-wikipedia-classnumberproblem",
+ "source": "formal-conjectures",
+ "title": "Class number problem for real quadratic fields",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Classic Conjectures",
+ "abstract": "",
+ "url": "https://en.wikipedia.org/wiki/Class_number_problem",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/ClassNumberProblem.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-wikipedia-classnumberproblem-01",
+   "label": "ClassNumberProblem.class_number_problem",
+   "attribution": null,
+   "statement": "There are infinitely many real quadratic fields `ℚ(√d)` with class number one,\nwhere `d > 1` is a squarefree integer.",
+   "source_tex": "",
+   "lean": "theorem class_number_problem :\n    { d : ℤ | Squarefree d ∧ d > 1 ∧ IsClassNumberOne d }.Infinite",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/ClassNumberProblem.lean#L41",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

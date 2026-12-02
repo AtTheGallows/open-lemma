@@ -1,0 +1,47 @@
+{
+ "key": "fc-erdosproblems-560",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 560",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5",
+ "area": "Combinatorics",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/560",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/560.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-560-01",
+   "label": "Erdos560.erdos_560",
+   "attribution": null,
+   "statement": "Let $\\hat{R}(G)$ denote the size Ramsey number, the minimal number of edges $m$ such that there\nis a graph $H$ with $m$ edges such that in any $2$-colouring of the edges of $H$ there is a\nmonochromatic copy of $G$.\n\nDetermine\n$$\\hat{R}(K_{n,n}),$$\nwhere $K_{n,n}$ is the complete bipartite graph with $n$ vertices in each component.",
+   "source_tex": "",
+   "lean": "theorem erdos_560 : erdos_560.answer = (fun n : ℕ ↦ r̂(n))",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/560.lean#L61",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-560-02",
+   "label": "Erdos560.erdos_560.variants.conlon_fox_wigderson",
+   "attribution": null,
+   "statement": "Conlon, Fox, and Wigderson [CFW23] conjecture that\n$$\\hat{R}(K_{s,t})\\asymp s^2t2^s$$\nfor all $s\\leq t$, and so in particular we should have\n$$\\hat{R}(K_{n,n})\\asymp n^32^n.$$",
+   "source_tex": "",
+   "lean": "theorem erdos_560.variants.conlon_fox_wigderson :\n    (fun n : ℕ ↦ (r̂(n) : ℝ)) =Θ[atTop] (fun n : ℕ ↦ (n : ℝ) ^ 3 * 2 ^ n)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/560.lean#L91",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

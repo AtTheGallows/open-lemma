@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-1087",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 1087",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 52",
+ "area": "Geometry & Topology",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/1087",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/1087.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-1087-01",
+   "label": "Erdos1087.erdos_1087",
+   "attribution": null,
+   "statement": "Let $f(n)$ be minimal such that every set of $n$ points in $\\mathbb{R}^2$ contains at most $f(n)$\nmany sets of four points which are 'degenerate' in the sense that some pair are the same distance\napart. Estimate $f(n)$ - in particular, is it true that $f(n)\\leq n^{3+o(1)}$?\n\nHere a set of four points is degenerate if two of its six pairwise distances are equal, and\n$f(n)\\leq n^{3+o(1)}$ is read as $f(n) \\ll n^{3+\\varepsilon}$ for every $\\varepsilon > 0$.",
+   "source_tex": "",
+   "lean": "theorem erdos_1087 :\n    ∀ ε > (0 : ℝ), (fun n : ℕ ↦ (f n : ℝ)) =O[atTop] fun n : ℕ ↦ (n : ℝ) ^ (3 + ε)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/1087.lean#L76",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

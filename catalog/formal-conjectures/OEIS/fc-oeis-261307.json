@@ -1,0 +1,33 @@
+{
+ "key": "fc-oeis-261307",
+ "source": "formal-conjectures",
+ "title": "Prime values in recurrence $a(n+1) = |a(n) - \\gcd(a(n), 7n+6)|$",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "OEIS Conjectures",
+ "abstract": "",
+ "url": "https://oeis.org/A261307",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/261307.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-oeis-261307-01",
+   "label": "OeisA261307.conjecture",
+   "attribution": null,
+   "statement": "It is conjectured that for all $n > 2$, $a(n) = 0$ implies that $7n+6 = a(n+1)$ is prime,\ncf. A186259.",
+   "source_tex": "",
+   "lean": "theorem conjecture (n : ℕ) (hn : 2 < n) (ha : a n = 0) : Nat.Prime (7 * n + 6)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/261307.lean#L64",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

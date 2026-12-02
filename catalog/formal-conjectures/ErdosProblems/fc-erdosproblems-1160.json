@@ -1,0 +1,47 @@
+{
+ "key": "fc-erdosproblems-1160",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 1160",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 20",
+ "area": "Algebra",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/1160",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/1160.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-1160-01",
+   "label": "Erdos1160.erdos_1160",
+   "attribution": null,
+   "statement": "Let $g(n)$ denote the number of groups of order $n$. If $n\\leq 2^m$ then\n$g(n)\\leq g(2^m)$.\n\nThis is [Va99, 5.71] and an open problem (Question 22.16) in [BNV07], where its origin could not\nbe traced. It has been attributed to Erdős, Higman and others. Pantelidakis [Pa03] proved it for\nodd $n$ and $m\\geq 3619$.\n\nIt is a conjecture, not a question. We take $n\\geq 1$; for $n=0$ it holds trivially, since\n$g(0)=0$.",
+   "source_tex": "",
+   "lean": "theorem erdos_1160 : ∀ n m : ℕ, 0 < n → n ≤ 2 ^ m → g n ≤ g (2 ^ m)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/1160.lean#L72",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-1160-02",
+   "label": "Erdos1160.erdos_1160.variants.sum",
+   "attribution": null,
+   "statement": "Question 22.18 of [BNV07] suggests the even stronger conjecture\n$$\\sum_{n<2^m}g(n) \\leq g(2^m)$$\nfor all sufficiently large $m$ (perhaps even as soon as $m\\geq 7$).\n\nThe sum is over $1\\leq n<2^m$.",
+   "source_tex": "",
+   "lean": "theorem erdos_1160.variants.sum :\n    ∀ᶠ m : ℕ in atTop, ∑ n ∈ Finset.Ico 1 (2 ^ m), g n ≤ g (2 ^ m)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/1160.lean#L81",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

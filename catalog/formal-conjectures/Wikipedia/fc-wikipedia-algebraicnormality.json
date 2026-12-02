@@ -1,0 +1,47 @@
+{
+ "key": "fc-wikipedia-algebraicnormality",
+ "source": "formal-conjectures",
+ "title": "Normality of Irrational Algebraic Numbers",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11 12 41",
+ "area": "Number Theory",
+ "subarea": "Classic Conjectures",
+ "abstract": "",
+ "url": "https://en.wikipedia.org/wiki/Normal_number",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/AlgebraicNormality.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-wikipedia-algebraicnormality-01",
+   "label": "AlgebraicNormality.irrational_algebraic_absolutely_normal",
+   "attribution": null,
+   "statement": "Borel's normality conjecture [Bor50]: every irrational algebraic real is absolutely normal.",
+   "source_tex": "",
+   "lean": "theorem irrational_algebraic_absolutely_normal :\n    ∀ x : ℝ, IsIrrationalAlgebraic x → IsAbsolutelyNormal x",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/AlgebraicNormality.lean#L59",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-wikipedia-algebraicnormality-02",
+   "label": "AlgebraicNormality.irrational_algebraic_normal_in_some_base",
+   "attribution": null,
+   "statement": "The weaker normality conjecture: every irrational algebraic real is normal in at least one\ninteger base `b ≥ 2`.",
+   "source_tex": "",
+   "lean": "theorem irrational_algebraic_normal_in_some_base :\n    ∀ x : ℝ, IsIrrationalAlgebraic x → ∃ b : ℕ, 2 ≤ b ∧ IsNormalInBase b x",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/AlgebraicNormality.lean#L66",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

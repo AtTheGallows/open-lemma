@@ -1,0 +1,33 @@
+{
+ "key": "fc-paper-zagiermzv",
+ "source": "formal-conjectures",
+ "title": "Zagier's Conjecture on Multiple Zeta Values",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Formalized Papers",
+ "abstract": "",
+ "url": "https://oeis.org/A000931",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Paper/ZagierMZV.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-paper-zagiermzv-01",
+   "label": "ZagierMZV.zagier_conjecture",
+   "attribution": null,
+   "statement": "**Zagier's conjecture**\n\nThe $\\mathbb{Q}$-dimension of the vector space spanned by all multiple zeta values\nof weight $n$ equals $d_n$, where $d_n$ is the Zagier dimension sequence\nsatisfying $d_0 = 1$, $d_1 = 0$, $d_2 = 1$, and $d_n = d_{n-2} + d_{n-3}$ for $n \\geq 3$.",
+   "source_tex": "",
+   "lean": "theorem zagier_conjecture :\n    ∀ n : ℕ, Module.finrank ℚ (mzvSpanOfWeight n) = zagierDim n",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Paper/ZagierMZV.lean#L97",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

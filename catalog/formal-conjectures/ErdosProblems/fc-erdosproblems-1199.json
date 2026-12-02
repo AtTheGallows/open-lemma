@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-1199",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 1199",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5",
+ "area": "Combinatorics",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/1199",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/1199.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-1199-01",
+   "label": "Erdos1199.erdos_1199",
+   "attribution": null,
+   "statement": "Is it true that in any 2-colouring of $\\mathbb{N}$ there exists an infinite set $A$\nsuch that all elements of $A+A$ are the same colour?\n\nA conjecture of Owings [Ow74].",
+   "source_tex": "",
+   "lean": "theorem erdos_1199 :\n    ∀ (color : ℕ → Fin 2), ∃ (A : Set ℕ),\n    A.Infinite ∧ ∀ n ∈ (A+A), ∀ m ∈ (A+A), color n = color m",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/1199.lean#L43",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

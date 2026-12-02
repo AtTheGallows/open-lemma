@@ -1,0 +1,33 @@
+{
+ "key": "fc-paper-burningnumberconjecture",
+ "source": "formal-conjectures",
+ "title": "The burning number conjecture",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5",
+ "area": "Combinatorics",
+ "subarea": "Formalized Papers",
+ "abstract": "",
+ "url": "https://arxiv.org/abs/1507.06524",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Paper/BurningNumberConjecture.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-paper-burningnumberconjecture-01",
+   "label": "BurningNumberConjecture.burning_number_conjecture",
+   "attribution": null,
+   "statement": "**The burning number conjecture** (Bonato–Janssen–Roshanbin [BJR16]).\n\nEvery connected graph on `n` vertices can be burned in at most `⌈√n⌉` rounds: fires started at\none new vertex per round, each spreading to all neighbouring vertices every round, can burn\nthe whole graph in `⌈√n⌉` rounds.",
+   "source_tex": "",
+   "lean": "theorem burning_number_conjecture {V : Type} [Fintype V] (G : SimpleGraph V)\n    (hc : G.Connected) :\n    burningNumber G ≤ ⌈Real.sqrt (Fintype.card V)⌉₊",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Paper/BurningNumberConjecture.lean#L73",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

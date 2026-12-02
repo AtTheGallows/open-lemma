@@ -1,0 +1,33 @@
+{
+ "key": "fc-oeis-217703",
+ "source": "formal-conjectures",
+ "title": "Recurrence $a(n+1) = 2n(n+1)a(n) - n^4 a(n-1)$ and associated polynomials",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11 12",
+ "area": "Number Theory",
+ "subarea": "OEIS Conjectures",
+ "abstract": "",
+ "url": "https://oeis.org/A217703",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/217703.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-oeis-217703-01",
+   "label": "OeisA217703.conjecture_1",
+   "attribution": null,
+   "statement": "Conjecture, (i): $S_n(x)$ is irreducible over the field of rational numbers\nfor every $n = 1, 2, 3, \\dots$\n- _Zhi-Wei Sun_, Mar 20 2013",
+   "source_tex": "",
+   "lean": "theorem conjecture_1 (n : ℕ) (hn : 1 ≤ n) :\n    Irreducible (Polynomial.map (Int.castRingHom ℚ) (polyS n))",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/217703.lean#L78",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

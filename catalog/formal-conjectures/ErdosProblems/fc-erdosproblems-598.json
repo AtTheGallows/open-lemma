@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-598",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 598",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 3 5",
+ "area": "Logic",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/598",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/598.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-598-01",
+   "label": "Erdos598.erdos_598",
+   "attribution": null,
+   "statement": "**Erdős Problem 598:**\nLet $m$ be an infinite cardinal and $\\kappa$ be the successor cardinal of $2^{\\aleph_0}$.\nCan one colour the countable subsets of $m$ using $\\kappa$ many colours so that every\n$X \\subseteq m$ with $|X| = \\kappa$ contains subsets of all possible colours?",
+   "source_tex": "",
+   "lean": "theorem erdos_598 :\n    ∀ (m : Type*) [Infinite m],\n    ∃ c : { s : Set m // s.Countable } → κ.out,\n    ∀ X : Set m, #X = κ →\n    c '' { s : { sub : Set m // sub.Countable } | s.1 ⊆ X } = Set.univ",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/598.lean#L44",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

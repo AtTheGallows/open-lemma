@@ -1,0 +1,33 @@
+{
+ "key": "fc-arxiv-math-0110202-banachmazurrotation",
+ "source": "formal-conjectures",
+ "title": "Banach-Mazur Rotation Problem",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 46",
+ "area": "Analysis & Dynamics",
+ "subarea": "Formalized Papers",
+ "abstract": "",
+ "url": "https://arxiv.org/abs/math/0110202",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Arxiv/math.0110202/BanachMazurRotation.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-arxiv-math-0110202-banachmazurrotation-01",
+   "label": "Arxiv.«math.0110202».banach_mazur_rotation_problem",
+   "attribution": null,
+   "statement": "The Banach--Mazur rotation problem asks whether every separable Banach space whose group of linear\nisometric equivalences acts transitively on the unit sphere is linearly isometric to a Hilbert\nspace.",
+   "source_tex": "",
+   "lean": "theorem banach_mazur_rotation_problem :\n    ∀ (E : Type*) [NormedAddCommGroup E] [NormedSpace ℝ E] [CompleteSpace E] [SeparableSpace E]\n      [IsPretransitive (E ≃ₗᵢ[ℝ] E) (sphere (0 : E) 1)], ∃ (H : Type*) (_ : NormedAddCommGroup H)\n      (_ : InnerProductSpace ℝ H),\n      Nonempty (E ≃ₗᵢ[ℝ] H)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Arxiv/math.0110202/BanachMazurRotation.lean#L90",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

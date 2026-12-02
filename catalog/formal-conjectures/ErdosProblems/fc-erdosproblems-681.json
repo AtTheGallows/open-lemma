@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-681",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 681",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/681",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/681.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-681-01",
+   "label": "Erdos681.erdos_681",
+   "attribution": null,
+   "statement": "**Erdős problem 681.**\nIs it true that for all large $n$ there exists $k$\nsuch that $n + k$ is composite and $p(n+k) > k^2$,\nwhere $p(m)$ is the least prime factor of $m$ ?",
+   "source_tex": "",
+   "lean": "theorem erdos_681 :\n    ∀ᶠ n in .atTop, ∃ k > 0, (n + k).Composite ∧ ∀ p, IsLPF p (n + k) → p > k ^ 2",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/681.lean#L40",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

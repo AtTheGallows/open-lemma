@@ -1,0 +1,47 @@
+{
+ "key": "fc-erdosproblems-1057",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 1057",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/1057",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/1057.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-1057-01",
+   "label": "Erdos1057.erdos_1057",
+   "attribution": null,
+   "statement": "Is it true that $C(x)=x^{1-o(1)}$?\n\nThis is discussed in problem A13 of Guy's collection [Gu04].",
+   "source_tex": "",
+   "lean": "theorem erdos_1057 :\n    Tendsto (fun x ↦ Real.log (carmichaelCounting x) / Real.log x) atTop (𝓝 1)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/1057.lean#L57",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-1057-02",
+   "label": "Erdos1057.erdos_1057.variants.pomerance",
+   "attribution": null,
+   "statement": "Pomerance [Po89] gave a heuristic suggesting that this is the true order of growth, and in fact\n$C(x)= x \\exp\\left(-(1+o(1))\\frac{\\log x\\log\\log\\log x}{\\log\\log x}\\right)$.",
+   "source_tex": "",
+   "lean": "theorem erdos_1057.variants.pomerance :\n    Tendsto (fun x ↦\n      -(Real.log (carmichaelCounting x / x) * Real.log (Real.log x)) /\n      (Real.log x * Real.log (Real.log (Real.log x)))) atTop (𝓝 1)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/1057.lean#L77",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

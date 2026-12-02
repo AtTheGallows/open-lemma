@@ -1,0 +1,33 @@
+{
+ "key": "fc-oeis-110475",
+ "source": "formal-conjectures",
+ "title": "Number of symbols '' and '^' to write the canonical prime factorization of n",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "OEIS Conjectures",
+ "abstract": "",
+ "url": "https://oeis.org/A110475",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/110475.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-oeis-110475-01",
+   "label": "OeisA110475.conjecture",
+   "attribution": null,
+   "statement": "It is conjectured that $1,2,3,4,5,6,7,9,11$ are the only positive integers\nwhich cannot be represented as the sum of two elements of indices $n$ such that $a(n) = 1$.",
+   "source_tex": "",
+   "lean": "theorem conjecture :\n  ∀ m > 0, m ∉ exceptionalSet ↔ ∃ x y : ℕ, a x = 1 ∧ a y = 1 ∧ m = x + y",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/110475.lean#L94",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

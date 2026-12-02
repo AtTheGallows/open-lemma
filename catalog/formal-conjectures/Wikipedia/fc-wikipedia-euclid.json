@@ -1,0 +1,47 @@
+{
+ "key": "fc-wikipedia-euclid",
+ "source": "formal-conjectures",
+ "title": "Euclid Numbers conjecture",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Classic Conjectures",
+ "abstract": "",
+ "url": "https://en.wikipedia.org/wiki/Euclid_number",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/Euclid.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-wikipedia-euclid-01",
+   "label": "EuclidNumbers.infinite_prime_euclid_numbers",
+   "attribution": null,
+   "statement": "It is not known whether there is an infinite number of prime Euclid numbers.",
+   "source_tex": "",
+   "lean": "theorem infinite_prime_euclid_numbers : {n | (Euclid n).Prime}.Infinite",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/Euclid.lean#L39",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-wikipedia-euclid-02",
+   "label": "EuclidNumbers.euclid_numbers_are_square_free",
+   "attribution": null,
+   "statement": "It is not known whether every Euclid number is a square-free number.",
+   "source_tex": "",
+   "lean": "theorem euclid_numbers_are_square_free : (∀ n, Squarefree (Euclid n))",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/Euclid.lean#L46",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "key": "fc-greensopenproblems-38",
+ "source": "formal-conjectures",
+ "title": "Green's Open Problem 38",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5 11",
+ "area": "Combinatorics",
+ "subarea": "Green's Open Problems",
+ "abstract": "",
+ "url": "https://people.maths.ox.ac.uk/greenbj/papers/open-problems.pdf#problem.38",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/GreensOpenProblems/38.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-greensopenproblems-38-01",
+   "label": "Green38.green_38.upper",
+   "attribution": null,
+   "statement": "Can we improve the best upper bound? The base `c` must be positive, since `=O` compares\nnorms.",
+   "source_tex": "",
+   "lean": "theorem green_38.upper :\n    LargestAdmissibleCardinality ≤ᶠ[atTop] green_38.upper.answer ∧\n    ∃ c : ℝ, 0 < c ∧ c < C₂ ∧ green_38.upper.answer =O[atTop] (fun n ↦ c ^ n)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/GreensOpenProblems/38.lean#L106",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

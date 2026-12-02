@@ -1,0 +1,47 @@
+{
+ "key": "fc-books-uniformdistributionofsequences-equidistribution",
+ "source": "formal-conjectures",
+ "title": "Equidistributed Sequences",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Problems from Books",
+ "abstract": "",
+ "url": "https://store.doverpublications.com/products/9780486149998",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Books/UniformDistributionOfSequences/Equidistribution.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-books-uniformdistributionofsequences-equidistribution-01",
+   "label": "Equidistribution.isEquidistributedModuloOne_three_halves_pow",
+   "attribution": null,
+   "statement": "The sequence `(3/2)^n` is equidistributed modulo `1`.",
+   "source_tex": "",
+   "lean": "theorem isEquidistributedModuloOne_three_halves_pow :\n    IsEquidistributedModuloOne (fun n => (3 / 2 : ℝ)^n)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Books/UniformDistributionOfSequences/Equidistribution.lean#L81",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-books-uniformdistributionofsequences-equidistribution-02",
+   "label": "Equidistribution.isAccumulationPoint_three_halves_pow",
+   "attribution": null,
+   "statement": "Find an accumulation point of the sequence `(3/2)^n` modulo `1`.",
+   "source_tex": "",
+   "lean": "theorem isAccumulationPoint_three_halves_pow :\n    IsAccumulationPoint isAccumulationPoint_three_halves_pow.answer\n      (fun n => Int.fract <| (3 / 2 : ℝ)^n)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Books/UniformDistributionOfSequences/Equidistribution.lean#L114",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

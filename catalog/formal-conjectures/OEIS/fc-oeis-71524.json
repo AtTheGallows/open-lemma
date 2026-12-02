@@ -1,0 +1,47 @@
+{
+ "key": "fc-oeis-71524",
+ "source": "formal-conjectures",
+ "title": "Determinant of matrix with entries indicating primality of $i^2 + j^2$",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11 15",
+ "area": "Number Theory",
+ "subarea": "OEIS Conjectures",
+ "abstract": "",
+ "url": "https://oeis.org/A071524",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/71524.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-oeis-71524-01",
+   "label": "OeisA71524.conjecture1",
+   "attribution": null,
+   "statement": "Conjecture: $a(n) = 0$ for no $n > 28$.\n- _Zhi-Wei Sun_, Aug 26 2013",
+   "source_tex": "",
+   "lean": "theorem conjecture1 (n : ℕ) (hn : 28 < n) : a n ≠ 0",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/71524.lean#L85",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-oeis-71524-02",
+   "label": "OeisA71524.conjecture2",
+   "attribution": null,
+   "statement": "Conjecture (Generalization): For every $m \\in \\mathbb{N}$, the determinant `generalDet m n` is\nnonzero for all sufficiently large $n$.\n- _Zhi-Wei Sun_, Aug 26-27 2013",
+   "source_tex": "",
+   "lean": "theorem conjecture2 (m : ℕ) : ∃ N : ℕ, ∀ n : ℕ, N < n → generalDet m n ≠ 0",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/71524.lean#L94",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

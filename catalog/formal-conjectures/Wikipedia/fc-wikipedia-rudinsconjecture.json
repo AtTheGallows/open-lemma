@@ -1,0 +1,61 @@
+{
+ "key": "fc-wikipedia-rudinsconjecture",
+ "source": "formal-conjectures",
+ "title": "Rudin's conjecture on squares in arithmetic progressions",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Classic Conjectures",
+ "abstract": "",
+ "url": "https://en.wikipedia.org/wiki/Rudin%27s_conjecture",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/RudinsConjecture.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-wikipedia-rudinsconjecture-01",
+   "label": "RudinsConjecture.rudins_conjecture",
+   "attribution": null,
+   "statement": "**Rudin's conjecture.** The maximal number of squares among the first $N$ terms of a non-trivial\narithmetic progression grows at most like $\\sqrt{N}$:\n$$Q(N) = O(\\sqrt{N}).$$",
+   "source_tex": "",
+   "lean": "theorem rudins_conjecture :\n    (fun N : ℕ => (Qmax N : ℝ)) =O[atTop] fun N : ℕ => Real.sqrt N",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/RudinsConjecture.lean#L101",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-wikipedia-rudinsconjecture-02",
+   "label": "RudinsConjecture.rudins_conjecture_strong",
+   "attribution": null,
+   "statement": "A stronger form of Rudin's conjecture: for every $N \\ge 6$, the arithmetic progression\n$24 n + 1$ attains the maximum $Q(N)$.",
+   "source_tex": "",
+   "lean": "theorem rudins_conjecture_strong (N : ℕ) (hN : 6 ≤ N) : Q N 24 1 = Qmax N",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/RudinsConjecture.lean#L110",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-wikipedia-rudinsconjecture-03",
+   "label": "RudinsConjecture.rudins_conjecture_unique",
+   "attribution": null,
+   "statement": "The strongest form of Rudin's conjecture also asserts *uniqueness*: for $N \\ge 6$, any non-trivial\narithmetic progression attaining the maximum $Q(N)$ has common difference $24$. (Its initial term\nis then forced by $\\gcd(24, a) = 1$; the progression $24n + 1$ is the canonical representative.)",
+   "source_tex": "",
+   "lean": "theorem rudins_conjecture_unique (N : ℕ) (hN : 6 ≤ N) (q a : ℕ)\n    (hqa : IsNontrivial q a) (hmax : Q N q a = Qmax N) : q = 24",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/RudinsConjecture.lean#L119",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

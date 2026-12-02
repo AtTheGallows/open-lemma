@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-195",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 195",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5",
+ "area": "Combinatorics",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/195",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/195.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-195-01",
+   "label": "Erdos195.erdos_195",
+   "attribution": null,
+   "statement": "What is the largest $k$ such that in any permutation of $\\mathbb{Z}$ there must exist a\nmonotone $k$-term arithmetic progression $x_1 < \\cdots < x_k$?\n\nHere a permutation of $\\mathbb{Z}$ is a one-sided arrangement $a_1, a_2, a_3, \\ldots$ of the\nintegers, i.e. a bijection $\\mathbb{N} \\to \\mathbb{Z}$, and a monotone $k$-term arithmetic\nprogression is a subsequence $a_{i_1}, \\ldots, a_{i_k}$ with $i_1 < \\cdots < i_k$ forming an\nincreasing or decreasing arithmetic progression.",
+   "source_tex": "",
+   "lean": "theorem erdos_195 :\n    erdos_195.answer = sSup {k : ℕ | ∀ f : ℕ ≃ ℤ, HasMonotoneAP f k}",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/195.lean#L47",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

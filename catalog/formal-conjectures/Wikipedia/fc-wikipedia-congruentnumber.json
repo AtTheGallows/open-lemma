@@ -1,0 +1,47 @@
+{
+ "key": "fc-wikipedia-congruentnumber",
+ "source": "formal-conjectures",
+ "title": "Congruent Number",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Classic Conjectures",
+ "abstract": "",
+ "url": "https://en.wikipedia.org/wiki/Congruent_number",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/CongruentNumber.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-wikipedia-congruentnumber-01",
+   "label": "CongruentNumber.Tunnell_odd_converse",
+   "attribution": null,
+   "statement": "Tunnell's theorem (sufficient condition assuming BSD) for odd squarefree congruent numbers.",
+   "source_tex": "",
+   "lean": "theorem Tunnell_odd_converse (n : ℕ) (hsqf : Squarefree n) (hodd : Odd n) :\n    2 * (A n).ncard = (B n).ncard → congruentNumber n",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/CongruentNumber.lean#L119",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-wikipedia-congruentnumber-02",
+   "label": "CongruentNumber.Tunnell_even_converse",
+   "attribution": null,
+   "statement": "Tunnell's theorem (sufficient condition assuming BSD) for even squarefree congruent numbers.",
+   "source_tex": "",
+   "lean": "theorem Tunnell_even_converse (n : ℕ) (hsqf : Squarefree n) (heven : Even n) :\n    2 * (C n).ncard = (D n).ncard → congruentNumber n",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/CongruentNumber.lean#L125",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

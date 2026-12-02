@@ -1,0 +1,47 @@
+{
+ "key": "fc-wikipedia-grimm",
+ "source": "formal-conjectures",
+ "title": "Grimm's conjecture",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Classic Conjectures",
+ "abstract": "",
+ "url": "https://en.wikipedia.org/wiki/Grimm%27s_conjecture",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/Grimm.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-wikipedia-grimm-01",
+   "label": "Grimm.grimm_conjecture",
+   "attribution": null,
+   "statement": "**Grimm's Conjecture**\nIf $n, n+1, \\dots, n+k-1$ are all composite numbers, then there are $k$ distinct primes $p_i$\nsuch that $p_i$ divides $n + i$ for all $0 \\le i \\le k-1$.",
+   "source_tex": "",
+   "lean": "theorem grimm_conjecture (n k : ℕ) (hn : 1 ≤ n) (hk : 1 ≤ k)\n    (h : ∀ i : Fin k, (n + i).Composite) :\n    ∃ ps : Fin k ↪ ℕ,  ∀ i : Fin k, (ps i).Prime ∧ ps i ∣ (n + i)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/Grimm.lean#L38",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-wikipedia-grimm-02",
+   "label": "Grimm.grimm_conjecture_weak",
+   "attribution": null,
+   "statement": "**Grimm's Conjecture, weaker version**\nIf $n, n+1, \\dots, n+k-1$ are all composite numbers, then their product\nhas at least $k$ distinct prime divisors.",
+   "source_tex": "",
+   "lean": "theorem grimm_conjecture_weak (n k : ℕ) (hn : 1 ≤ n) (hk : 1 ≤ k)\n    (h : ∀ i : Fin k, (n + i).Composite) :\n    ∃ ps : Fin k ↪ ℕ,  ∀ i : Fin k, (ps i).Prime ∧ ∃ j : Fin k, ps i ∣ (n + j)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/Grimm.lean#L49",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

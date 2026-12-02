@@ -1,0 +1,61 @@
+{
+ "key": "fc-oeis-233544",
+ "source": "formal-conjectures",
+ "title": "Representations $n = k^2 + m$ ($0 < k^2 \\le m$) with $\\sigma(k^2) + \\phi(m)$ prime",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "OEIS Conjectures",
+ "abstract": "",
+ "url": "https://oeis.org/A233544",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/233544.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-oeis-233544-01",
+   "label": "OeisA233544.conjecture_1",
+   "attribution": null,
+   "statement": "Conjecture (i): $a(n) > 0$ for all $n > 1$.\n- _Zhi-Wei Sun_",
+   "source_tex": "",
+   "lean": "theorem conjecture_1 (n : ℕ) (hn : 1 < n) : 0 < a n",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/233544.lean#L73",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-oeis-233544-02",
+   "label": "OeisA233544.conjecture_2",
+   "attribution": null,
+   "statement": "Conjecture (ii): Any integer $n > 1$ can be written as $k + m$ with $k > 0$ and $m > 0$\nsuch that $\\sigma(k)^2 + \\phi(m)$ is prime.\n- _Zhi-Wei Sun_",
+   "source_tex": "",
+   "lean": "theorem conjecture_2 (n : ℕ) (hn : 1 < n) :\n    ∃ k m : ℕ, 0 < k ∧ 0 < m ∧ n = k + m ∧ Nat.Prime (σ 1 k ^ 2 + m.totient)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/233544.lean#L82",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-oeis-233544-03",
+   "label": "OeisA233544.conjecture_3",
+   "attribution": null,
+   "statement": "Conjecture (ii): Any integer $n > 1$ can be written as $k + m$ with $k > 0$ and $m > 0$\nsuch that $\\sigma(k) + \\phi(m)^2$ is prime.\n- _Zhi-Wei Sun_",
+   "source_tex": "",
+   "lean": "theorem conjecture_3 (n : ℕ) (hn : 1 < n) :\n    ∃ k m : ℕ, 0 < k ∧ 0 < m ∧ n = k + m ∧ Nat.Prime (σ 1 k + m.totient ^ 2)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/233544.lean#L92",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

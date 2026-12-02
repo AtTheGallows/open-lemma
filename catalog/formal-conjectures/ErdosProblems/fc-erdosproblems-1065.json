@@ -1,0 +1,47 @@
+{
+ "key": "fc-erdosproblems-1065",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 1065",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/1065",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/1065.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-1065-01",
+   "label": "Erdos1065.erdos_1065.parts.i",
+   "attribution": null,
+   "statement": "Are there infinitely many primes $p$ such that $p = 2^k * q + 1$\nfor some prime $q$ and $k ≥ 0$?\n\nThis is mentioned as B46\nin Unsolved Problems in Number Theory\nby *Richard K. Guy*",
+   "source_tex": "",
+   "lean": "theorem erdos_1065.parts.i :\n    Set.Infinite {p | ∃ q k, p.Prime ∧ q.Prime ∧ p = 2^k * q + 1}",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/1065.lean#L39",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-1065-02",
+   "label": "Erdos1065.erdos_1065.parts.ii",
+   "attribution": null,
+   "statement": "Are there infinitely many primes $p$ such that $p = 2^k 3^l q + 1$\nfor some prime $q$ and $k ≥ 0$, $l ≥ 0$?",
+   "source_tex": "",
+   "lean": "theorem erdos_1065.parts.ii :\n    Set.Infinite {p | ∃ q k l, p.Prime ∧ q.Prime ∧ p = 2^k * 3^l * q + 1}",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/1065.lean#L48",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

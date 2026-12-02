@@ -1,0 +1,61 @@
+{
+ "key": "fc-oeis-233549",
+ "source": "formal-conjectures",
+ "title": "Number of ways to write $n = p + q$ ($q > 0$) with $p$ and $(\\phi(p)\\phi(q))^4 + 1$ prime",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "OEIS Conjectures",
+ "abstract": "",
+ "url": "https://oeis.org/A233549",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/233549.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-oeis-233549-01",
+   "label": "OeisA233549.conjecture_1",
+   "attribution": null,
+   "statement": "Conjecture (i): $a(n) > 0$ for all $n > 2$.",
+   "source_tex": "",
+   "lean": "theorem conjecture_1 (n : ℕ) (hn : 2 < n) : 0 < a n",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/233549.lean#L64",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-oeis-233549-02",
+   "label": "OeisA233549.conjecture_2",
+   "attribution": null,
+   "statement": "Conjecture (ii): If $n > 2$ is not equal to $26$, then there is a prime $p < n$\nwith $(\\phi(p)\\phi(n-p))^2 + 1$ prime.",
+   "source_tex": "",
+   "lean": "theorem conjecture_2 (n : ℕ) (hn : 2 < n) (hne : n ≠ 26) :\n    ∃ p < n, p.Prime ∧ Nat.Prime ((p.totient * (n - p).totient) ^ 2 + 1)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/233549.lean#L72",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-oeis-233549-03",
+   "label": "OeisA233549.conjecture_3",
+   "attribution": null,
+   "statement": "Conjecture (iii): If $n > 3$ is different from $9$ and $16$, then there is a prime $p < n$\nwith $((p+1)\\phi(n-p))^2 + 1$ prime.",
+   "source_tex": "",
+   "lean": "theorem conjecture_3 (n : ℕ) (hn : 3 < n) (hne9 : n ≠ 9) (hne16 : n ≠ 16) :\n    ∃ p < n, p.Prime ∧ Nat.Prime (((p + 1) * (n - p).totient) ^ 2 + 1)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/233549.lean#L81",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

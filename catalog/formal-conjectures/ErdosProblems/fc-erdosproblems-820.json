@@ -1,0 +1,61 @@
+{
+ "key": "fc-erdosproblems-820",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 820",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/820",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/820.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-820-01",
+   "label": "Erdos820.erdos_820",
+   "attribution": null,
+   "statement": "Let $H(n)$ be the smallest integer $l$ such that there exists $k < l$ with $(k^n-1, l^n-1) = 1$.\nIs it true that $H(n) = 3$ infinitely often? That is, is $(2^n-1, 3^n-1) = 1$ for infinitely\nmany $n$ (see `Erdos820.H_eq_three_iff`)?\n\nThe request to estimate $H(n)$ is open-ended and not formalised; the variants below state the\nspecific questions that are asked. See also Erdős Problem 770.",
+   "source_tex": "",
+   "lean": "theorem erdos_820 : {n : ℕ | H n = 3}.Infinite",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/820.lean#L127",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-820-02",
+   "label": "Erdos820.erdos_820.variants.log_log_exponent",
+   "attribution": null,
+   "statement": "Is it true that there exists some constant $c > 0$ such that, for all $\\epsilon > 0$,\n$$\nH(n) > \\exp\\left(n^{(c-\\epsilon)/\\log\\log n}\\right)\n$$\nfor infinitely many $n$ and\n$$\nH(n) < \\exp\\left(n^{(c+\\epsilon)/\\log\\log n}\\right)\n$$\nfor all large enough $n$?",
+   "source_tex": "",
+   "lean": "theorem erdos_820.variants.log_log_exponent :\n    ∃ c > (0 : ℝ), ∀ ε > (0 : ℝ),\n      (∃ᶠ n : ℕ in atTop,\n        Real.exp ((n : ℝ) ^ ((c - ε) / Real.log (Real.log (n : ℝ)))) < (H n : ℝ)) ∧\n      ∀ᶠ n : ℕ in atTop,\n        (H n : ℝ) < Real.exp ((n : ℝ) ^ ((c + ε) / Real.log (Real.log (n : ℝ))))",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/820.lean#L142",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-820-03",
+   "label": "Erdos820.erdos_820.variants.two_pow_upper",
+   "attribution": null,
+   "statement": "Let $K(n)$ be the smallest $k$ such that $(k^n-1, 2^n-1) = 1$. Does a similar upper bound hold\nfor $K(n)$? That is, is there a constant $c > 0$ such that, for all $\\epsilon > 0$,\n$$\nK(n) < \\exp\\left(n^{(c+\\epsilon)/\\log\\log n}\\right)\n$$\nfor all large enough $n$?\n\nWe read \"similar\" as an upper bound of the same shape, with its own constant $c$, which need\nnot be the same as in `Erdos820.erdos_820.variants.log_log_exponent`.",
+   "source_tex": "",
+   "lean": "theorem erdos_820.variants.two_pow_upper :\n    ∃ c > (0 : ℝ), ∀ ε > (0 : ℝ), ∀ᶠ n : ℕ in atTop,\n      (K n : ℝ) < Real.exp ((n : ℝ) ^ ((c + ε) / Real.log (Real.log (n : ℝ))))",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/820.lean#L162",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

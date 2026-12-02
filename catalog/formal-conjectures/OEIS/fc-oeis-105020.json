@@ -1,0 +1,33 @@
+{
+ "key": "fc-oeis-105020",
+ "source": "formal-conjectures",
+ "title": "Array read by upward antidiagonals",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "OEIS Conjectures",
+ "abstract": "",
+ "url": "https://oeis.org/A105020",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/105020.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-oeis-105020-01",
+   "label": "OeisA105020.conjecture",
+   "attribution": null,
+   "statement": "A \"Goldbach Conjecture\" for this sequence: when there are $n$ terms between consecutive odd\nintegers $2n+1$ and $2n+3$ for $n > 0$, at least one will be the product of 2 primes\n(not necessarily distinct). Example: $n=3$ for consecutive odd integers $a(7) = 7$ and\n$a(11) = 9$ and of the 3 sequence entries $a(8) = 12$, $a(9) = 15$ and $a(10) = 16$ between\nthem, one is the product of 2 primes $a(9) = 15=3*5$. - _Michael Hiebl_, Jul 15 2007",
+   "source_tex": "",
+   "lean": "theorem conjecture :\n  ∀ (n i j : ℕ), 1 ≤ n →\n    a i = 2 * n + 1 →\n    a j = 2 * n + 3 →\n    j = i + n + 1 →\n    ∃ (k : ℕ),\n      i < k ∧\n      k < j ∧\n      (a k).IsSemiprime",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/105020.lean#L94",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

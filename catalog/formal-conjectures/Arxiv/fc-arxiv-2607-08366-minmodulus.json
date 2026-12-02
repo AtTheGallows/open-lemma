@@ -1,0 +1,33 @@
+{
+ "key": "fc-arxiv-2607-08366-minmodulus",
+ "source": "formal-conjectures",
+ "title": "Minimum modulus for the unique multiset-sum problem",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Formalized Papers",
+ "abstract": "",
+ "url": "https://arxiv.org/abs/2607.08366",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Arxiv/2607.08366/MinModulus.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-arxiv-2607-08366-minmodulus-01",
+   "label": "Arxiv.«2607.08366».min_modulus",
+   "attribution": null,
+   "statement": "**Conjecture 1 (Fonollosa, 2026).** For every $n \\geq 2$ and every\n$N < 2^n - 2^{\\lfloor \\log_2 n\\rfloor}$, no set of $n$ residues mod $N$ is valid.\n\nEquivalently the super-increasing set $\\{2^k - 1 : 0 \\leq k \\leq n-1\\}$ attains the least\nvalid modulus, which is `minModulus n`.\n\n`0 < N` excludes `N = 0`, where `ZMod 0` is `ℤ` rather than a finite modulus and `{1, 2}` is\nvalid, which would make the statement false for a reason unrelated to the question.",
+   "source_tex": "",
+   "lean": "theorem min_modulus :\n    ∀ n N : ℕ, 2 ≤ n → 0 < N → N < minModulus n →\n      ∀ A : Finset (ZMod N), #A = n → ¬ IsValidMod A",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Arxiv/2607.08366/MinModulus.lean#L85",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "key": "fc-oeis-70518",
+ "source": "formal-conjectures",
+ "title": "Value of $n$-th cyclotomic polynomial at $n$",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "OEIS Conjectures",
+ "abstract": "",
+ "url": "https://oeis.org/A070518",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/70518.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-oeis-70518-01",
+   "label": "OeisA70518.conjecture",
+   "attribution": null,
+   "statement": "$a(28341)$ is divisible by $283411^2$. What is the next $n$ such that $a(n)$ is not squarefree?",
+   "source_tex": "",
+   "lean": "theorem conjecture :\n    conjecture.answer =\n      if h : ∃ n, 28341 < n ∧ ¬ Squarefree (a n) then\n        some (sInf {n | 28341 < n ∧ ¬ Squarefree (a n)})\n      else\n        none",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/70518.lean#L77",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

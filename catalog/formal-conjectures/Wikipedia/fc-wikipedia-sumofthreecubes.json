@@ -1,0 +1,33 @@
+{
+ "key": "fc-wikipedia-sumofthreecubes",
+ "source": "formal-conjectures",
+ "title": "Sum of three cubes",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Classic Conjectures",
+ "abstract": "",
+ "url": "https://en.wikipedia.org/wiki/Sums_of_three_cubes",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/SumOfThreeCubes.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-wikipedia-sumofthreecubes-01",
+   "label": "SumOfThreeCubes.isSumOfThreeCubes_iff_mod_9",
+   "attribution": null,
+   "statement": "An integer `n : ℤ` can be written as a sum of three cubes (of integers) if and only if\n`n` is not `4` or `5` mod `9`.",
+   "source_tex": "",
+   "lean": "theorem isSumOfThreeCubes_iff_mod_9 :\n    ∀ n : ℤ, IsSumOfThreeCubes n ↔ ¬(n ≡ 4 [ZMOD 9] ∨ n ≡ 5 [ZMOD 9])",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/SumOfThreeCubes.lean#L93",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

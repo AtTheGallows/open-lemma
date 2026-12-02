@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-1063",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 1063",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/1063",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/1063.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-1063-01",
+   "label": "Erdos1063.erdos_1063.better_upper",
+   "attribution": null,
+   "statement": "Estimate $n_k$ by finding a better upper bound than Cambie's\n$n_k \\leq k \\cdot \\operatorname{lcm}(1, \\dotsc, k-1)$.\n\nThe comparator takes its least common multiple in `ℕ` and casts the result. Writing the\nascription as `((… ).lcm (fun n : ℕ => n) : ℝ)` instead puts it on the `Finset.lcm`\napplication, so the coercion lands on `n` and the `lcm` is taken in `ℝ`, where `lcm` of\nnon-zero elements is `1` and the whole comparator collapses to `k`.",
+   "source_tex": "",
+   "lean": "theorem erdos_1063.better_upper :\n    (fun k => (n k : ℝ)) =O[atTop] erdos_1063.better_upper.answer ∧\n    erdos_1063.better_upper.answer =o[atTop] fun k =>\n      (k : ℝ) * (((Finset.Icc 1 (k - 1)).lcm id : ℕ) : ℝ)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/1063.lean#L61",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

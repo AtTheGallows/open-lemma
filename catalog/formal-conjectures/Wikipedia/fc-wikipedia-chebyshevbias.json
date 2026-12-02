@@ -1,0 +1,47 @@
+{
+ "key": "fc-wikipedia-chebyshevbias",
+ "source": "formal-conjectures",
+ "title": "Chebyshev's bias",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Classic Conjectures",
+ "abstract": "",
+ "url": "https://en.wikipedia.org/wiki/Chebyshev%27s_bias",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/ChebyshevBias.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-wikipedia-chebyshevbias-01",
+   "label": "ChebyshevBias.rubinstein_sarnak_unconditional_chebyshev_bias",
+   "attribution": null,
+   "statement": "Unconditional Rubinstein–Sarnak Chebyshev bias conjecture modulo $4$ (obtained by removing GRH\nand the linear independence hypothesis LI from Rubinstein and Sarnak's conditional theorem): the\nset of $n \\in \\mathbb{N}$ satisfying $\\pi(n; 4, 3) > \\pi(n; 4, 1)$ admits a logarithmic density\n$\\delta \\in (1/2, 1)$.",
+   "source_tex": "",
+   "lean": "theorem rubinstein_sarnak_unconditional_chebyshev_bias :\n    ∃ δ : ℝ, (1 : ℝ) / 2 < δ ∧ δ < 1 ∧ Set.HasLogDensity chebyshevModFourLeadSet δ",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/ChebyshevBias.lean#L96",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-wikipedia-chebyshevbias-02",
+   "label": "ChebyshevBias.rubinstein_sarnak_unconditional_chebyshev_bias.variants.general_modulus",
+   "attribution": null,
+   "statement": "Unconditional general-modulus Chebyshev bias conjecture (obtained by removing GRH and the\nlinear independence hypothesis LI from Rubinstein and Sarnak's conditional theorem): for any\nmodulus $q \\ge 3$ and integers $a, b$ coprime to $q$ such that $a$ is a quadratic residue modulo\n$q$ and $b$ is a quadratic nonresidue modulo $q$, the set\n$\\{n \\in \\mathbb{N} : \\pi(n; q, b) > \\pi(n; q, a)\\}$ admits a logarithmic density\n$\\delta \\in (1/2, 1)$.",
+   "source_tex": "",
+   "lean": "theorem rubinstein_sarnak_unconditional_chebyshev_bias.variants.general_modulus\n    (q a b : ℕ) (hq : 3 ≤ q) (ha : a.Coprime q) (hb : b.Coprime q)\n    (hres : IsSquare (a : ZMod q)) (hnonres : ¬ IsSquare (b : ZMod q)) :\n    ∃ δ : ℝ, (1 : ℝ) / 2 < δ ∧ δ < 1 ∧\n      Set.HasLogDensity {n : ℕ | n.primeCountingMod q a < n.primeCountingMod q b} δ",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/ChebyshevBias.lean#L107",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

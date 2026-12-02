@@ -1,0 +1,33 @@
+{
+ "key": "fc-wikipedia-leinstergroup",
+ "source": "formal-conjectures",
+ "title": "Leinster Groups",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 20",
+ "area": "Algebra",
+ "subarea": "Classic Conjectures",
+ "abstract": "",
+ "url": "https://en.wikipedia.org/wiki/Leinster_group",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/LeinsterGroup.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-wikipedia-leinstergroup-01",
+   "label": "LeinsterGroup.infinitely_many_leinster_groups",
+   "attribution": null,
+   "statement": "**Conjecture:** Are there infinitely many Leinster groups?\n\nThis asks whether there exist infinitely many (non-isomorphic) finite groups that are\nLeinster groups.\n\nFormalized via the negation of \"Does there exist an n such that all Leinster groups have\norder less than n\".",
+   "source_tex": "",
+   "lean": "theorem infinitely_many_leinster_groups :\n    ¬∃ n : ℕ, ∀ G : Type, ∀ (_ : Group G) (_ : Fintype G),\n      IsLeinster G → Fintype.card G < n",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/LeinsterGroup.lean#L61",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

@@ -1,0 +1,103 @@
+{
+ "key": "fc-erdosproblems-340",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 340",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5",
+ "area": "Combinatorics",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/340",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/340.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-340-01",
+   "label": "Erdos340.erdos_340",
+   "attribution": null,
+   "statement": "Let $A = \\{1, 2, 4, 8, 13, 21, 31, 45, 66, 81, 97, \\ldots\\}$ be the greedy Sidon sequence:\nwe begin with $1$ and iteratively include the next smallest integer that preserves the\nSidon property (i.e. there are no non-trivial solutions to $a + b = c + d$). What is the\norder of growth of $A$? Is it true that $|A \\cap \\{1, \\ldots, N\\}| \\gg N^{1/2 - \\varepsilon}$\nfor all $\\varepsilon > 0$ and large $N$?",
+   "source_tex": "",
+   "lean": "theorem erdos_340 (ε : ℝ) (hε : ε > 0) :\n    (fun n : ℕ ↦ √n / n ^ ε) =O[atTop]\n      fun n : ℕ ↦ ((Set.range greedySidon ∩ Set.Icc 1 n).ncard : ℝ)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/340.lean#L80",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-340-02",
+   "label": "Erdos340.erdos_340.variants.isTheta",
+   "attribution": null,
+   "statement": "Let $A = \\{1, 2, 4, 8, 13, 21, 31, 45, 66, 81, 97, \\ldots\\}$ be the greedy Sidon sequence:\nwe begin with $1$ and iteratively include the next smallest integer that preserves the\nSidon property (i.e. there are no non-trivial solutions to $a + b = c + d$). What is the\norder of growth of $A$? Is it true that $|A \\cap \\{1, \\ldots, N\\}| \\gg N^{1/2 - \\varepsilon}$\nfor all $\\varepsilon > 0$ and large $N$?",
+   "source_tex": "",
+   "lean": "theorem erdos_340.variants.isTheta (ε : ℝ) (hε : ε > 0) :\n    (fun n : ℕ ↦ ((Set.range greedySidon ∩ Set.Icc 1 n).ncard : ℝ)) =Θ[atTop]\n      erdos_340.variants.isTheta.answer",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/340.lean#L95",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-340-03",
+   "label": "Erdos340.erdos_340.variants.sub_hasPosDensity",
+   "attribution": null,
+   "statement": "Erdős and Graham [ErGr80] also asked about the difference set $A - A$ and whether this has\npositive density.\n\n[ErGr80] Erdős, P. and Graham, R., Old and new problems and results in combinatorial number\ntheory. Monographies de L'Enseignement Mathematique (1980).",
+   "source_tex": "",
+   "lean": "theorem erdos_340.variants.sub_hasPosDensity :\n    Set.HasPosDensity (Set.range greedySidon - Set.range greedySidon)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/340.lean#L117",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-340-04",
+   "label": "Erdos340.erdos_340.variants._33_mem_sub",
+   "attribution": null,
+   "statement": "The smallest integer which is unknown to be in $A - A$ is $33$.",
+   "source_tex": "",
+   "lean": "theorem erdos_340.variants._33_mem_sub :\n    33 ∈ Set.range greedySidon - Set.range greedySidon",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/340.lean#L139",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-340-05",
+   "label": "Erdos340.erdos_340.variants.cofinite_sub",
+   "attribution": null,
+   "statement": "It may be true that all or almost all integers are in $A - A$.",
+   "source_tex": "",
+   "lean": "theorem erdos_340.variants.cofinite_sub :\n    ∀ᶠ n in cofinite, n ∈ Set.range greedySidon - Set.range greedySidon",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/340.lean#L151",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-340-06",
+   "label": "Erdos340.erdos_340.variants.co_density_zero_sub",
+   "attribution": null,
+   "statement": "It may be true that all or almost all integers are in $A - A$.",
+   "source_tex": "",
+   "lean": "theorem erdos_340.variants.co_density_zero_sub :\n    ∃ S : Set ℕ, S.HasDensity 0 ∧ ∀ n ∈ Sᶜ, n ∈ Set.range greedySidon - Set.range greedySidon",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/340.lean#L159",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

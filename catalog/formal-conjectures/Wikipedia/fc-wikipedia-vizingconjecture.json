@@ -1,0 +1,33 @@
+{
+ "key": "fc-wikipedia-vizingconjecture",
+ "source": "formal-conjectures",
+ "title": "Vizing's conjecture (1968)",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5",
+ "area": "Combinatorics",
+ "subarea": "Classic Conjectures",
+ "abstract": "",
+ "url": "https://en.wikipedia.org/wiki/Vizing%27s_conjecture",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/VizingConjecture.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-wikipedia-vizingconjecture-01",
+   "label": "VizingConjecture.vizing_conjecture",
+   "attribution": null,
+   "statement": "**Vizing's conjecture (1968).**\n\nFor all finite simple graphs $G$ and $H$, the domination number of the Cartesian (box)\nproduct satisfies $\\gamma(G \\,\\square\\, H) \\ge \\gamma(G)\\,\\gamma(H)$.",
+   "source_tex": "",
+   "lean": "theorem vizing_conjecture :\n    ∀ {α β : Type} [Fintype α] [Fintype β] [DecidableEq α] [DecidableEq β]\n      (G : SimpleGraph α) (H : SimpleGraph β),\n      G.dominationNumber * H.dominationNumber ≤ (G □ H).dominationNumber",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/VizingConjecture.lean#L49",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-477",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 477",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 12",
+ "area": "Algebra",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/477",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/477.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-477-01",
+   "label": "Erdos477.erdos_477.variants.X_pow_three",
+   "attribution": null,
+   "statement": "Probably there is no such $A$ for the polynomial $X^3$.",
+   "source_tex": "",
+   "lean": "theorem erdos_477.variants.X_pow_three :\n    letI f := X ^ 3\n    ∀ A : Set ℤ, ∃ z, ¬ ∃! a ∈ A ×ˢ (Set.range f.eval), z = a.1 + a.2",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/477.lean#L83",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

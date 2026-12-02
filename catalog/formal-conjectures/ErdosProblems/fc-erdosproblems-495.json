@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-495",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 495",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/495",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/495.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-495-01",
+   "label": "Erdos495.erdos_495",
+   "attribution": null,
+   "statement": "Let $\\alpha,\\beta \\in \\mathbb{R}$. Is it true that$$\\liminf_{n\\to \\infty} n \\| n\\alpha \\|\n  \\| n\\beta\\| =0$$? This is also known as the Littlewood conjecture.",
+   "source_tex": "",
+   "lean": "theorem erdos_495 : ∀ α β : ℝ, liminf (fun n : ℕ ↦ (n : ℝ) * distToNearestInt (n * α)\n  * distToNearestInt (n * β)) atTop = 0",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/495.lean#L37",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

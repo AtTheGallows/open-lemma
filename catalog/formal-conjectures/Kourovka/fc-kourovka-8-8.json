@@ -1,0 +1,33 @@
+{
+ "key": "fc-kourovka-8-8",
+ "source": "formal-conjectures",
+ "title": "Conjecture 8.8",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 20",
+ "area": "Algebra",
+ "subarea": "Kourovka Notebook",
+ "abstract": "",
+ "url": "https://arxiv.org/abs/1401.0300v46",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Kourovka/8_8.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-kourovka-8-8-01",
+   "label": "Kourovka.«8.8».kourovka_8_8b",
+   "attribution": null,
+   "statement": "Does there exist a non-cyclic finitely presented group $G$ which contains an\nelement $a$ such that each element of $G$ is conjugate to some power of $a$?\n\nHere a power of $a$ means $a^n$ for some $n \\in \\mathbb{Z}$.",
+   "source_tex": "",
+   "lean": "theorem kourovka_8_8b :\n    ∃ (G : Type) (_ : Group G), ¬ IsCyclic G ∧ Group.IsFinitelyPresented G ∧\n      ∃ a : G, ∀ g : G, ∃ n : ℤ, IsConj g (a ^ n)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Kourovka/8_8.lean#L56",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "key": "fc-greensopenproblems-36",
+ "source": "formal-conjectures",
+ "title": "Green's Open Problem 36",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5 20",
+ "area": "Combinatorics",
+ "subarea": "Green's Open Problems",
+ "abstract": "",
+ "url": "https://people.maths.ox.ac.uk/greenbj/papers/open-problems.pdf#problem.36",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/GreensOpenProblems/36.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-greensopenproblems-36-01",
+   "label": "Green36.green_36",
+   "attribution": null,
+   "statement": "Do the following exist, for arbitrarily large $n$? An abelian group $H$ with $|H| = n^{2+o(1)}$,\ntogether with subsets $A_1, ..., A_n, B_1, ..., B_n$ satisfying $|A_i||B_i| \\ge n^{2-o(1)}$ and\n$|A_i + B_i| = |A_i||B_i|$, such that the sets $A_i + B_i$ are disjoint from the sets $A_j + B_k$\n($j \\neq k$)?\n\nNOTE: according to [CKS05, 4.1], the conditions should be $A_i + B_j$ disjoint from $A_j + B_k$ for\n$i \\neq k$. See `green_36.variants.cks05`.",
+   "source_tex": "",
+   "lean": "theorem green_36 :\n    ∀ ε > (0 : ℝ), ∃ᶠ n in atTop,\n      ∃ (H : Type) (_ : AddCommGroup H) (_ : Finite H) (A B : Fin n → Finset H),\n        (n : ℝ) ^ (2 - ε) ≤ Nat.card H ∧ Nat.card H ≤ (n : ℝ) ^ (2 + ε) ∧\n        (∀ i, (n : ℝ) ^ (2 - ε) ≤ (A i).card * (B i).card) ∧\n        Green36Property A B",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/GreensOpenProblems/36.lean#L60",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-greensopenproblems-36-02",
+   "label": "Green36.green_36.variants.cks05",
+   "attribution": null,
+   "statement": "Variant using the exact simultaneous double product property from [CKS05, 4.1].",
+   "source_tex": "",
+   "lean": "theorem green_36.variants.cks05 :\n    ∀ ε > (0 : ℝ), ∃ᶠ n in atTop,\n      ∃ (H : Type) (_ : AddCommGroup H) (_ : Finite H) (A B : Fin n → Finset H),\n        (n : ℝ) ^ (2 - ε) ≤ Nat.card H ∧ Nat.card H ≤ (n : ℝ) ^ (2 + ε) ∧\n        (∀ i, (n : ℝ) ^ (2 - ε) ≤ (A i).card * (B i).card) ∧\n        SimultaneousDoubleProduct A B",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/GreensOpenProblems/36.lean#L70",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

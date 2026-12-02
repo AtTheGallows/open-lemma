@@ -1,0 +1,33 @@
+{
+ "key": "fc-wikipedia-refactorablenumber",
+ "source": "formal-conjectures",
+ "title": "Refactorable Numbers",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Classic Conjectures",
+ "abstract": "",
+ "url": "https://en.wikipedia.org/wiki/Refactorable_number",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/RefactorableNumber.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-wikipedia-refactorablenumber-01",
+   "label": "RefactorableNumber.infinitely_many_consecutive_refactorable_pairs",
+   "attribution": null,
+   "statement": "**Colton's Conjecture (1999, Conjecture 2):** Infinitely many positive integers $n$ satisfy\nboth $n$ and $n + 1$ refactorable.",
+   "source_tex": "",
+   "lean": "theorem infinitely_many_consecutive_refactorable_pairs :\n    {n : ℕ | n.IsRefactorable ∧ (n + 1).IsRefactorable}.Infinite",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/RefactorableNumber.lean#L69",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

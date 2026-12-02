@@ -1,0 +1,47 @@
+{
+ "key": "fc-erdosproblems-890",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 890",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/890",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/890.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-890-01",
+   "label": "Erdos890.erdos_890.parts.a",
+   "attribution": null,
+   "statement": "If $\\omega_k(n)$ counts the number of distinct prime factors of $n$ which are $>k$, then is it true\nthat, for every $k\\geq 1$,\n$$\\liminf_{n\\to \\infty}\\sum_{0\\leq i < k}\\omega_k(n+i)\\leq k?$$",
+   "source_tex": "",
+   "lean": "theorem erdos_890.parts.a :\n    ∀ k ≥ 1, liminf (fun n ↦ (∑ i ∈ range k, (ω_gt k (n + i) : EReal))) atTop ≤ k",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/890.lean#L49",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-890-02",
+   "label": "Erdos890.erdos_890.parts.b",
+   "attribution": null,
+   "statement": "Is it true that\n$$\\limsup_{n\\to \\infty}\\left(\\sum_{0\\leq i < k}\\omega(n+i)\\right) \\frac{\\log\\log n}{\\log n}=1,$$\nwhere $\\omega$ counts the number of distinct prime factors without restriction?",
+   "source_tex": "",
+   "lean": "theorem erdos_890.parts.b :\n    ∀ k ≥ 1, limsup (fun n ↦ (∑ i ∈ range k, (ω (n + i) : EReal)) *\n      (log (log n) / log n)) atTop = 1",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/890.lean#L59",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

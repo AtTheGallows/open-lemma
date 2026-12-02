@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-128",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 128",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5",
+ "area": "Combinatorics",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/128",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/128.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-128-01",
+   "label": "Erdos128.erdos_128",
+   "attribution": null,
+   "statement": "Let G be a graph with n vertices such that every induced subgraph on ≥ $n/2$\nvertices has more than $n^2/50$ edges. Must G contain a triangle?",
+   "source_tex": "",
+   "lean": "theorem erdos_128 :\n    ∀ (V : Type) [Fintype V] (G : SimpleGraph V),\n      (∀ V' : Set V, 2 * V'.ncard + 1 ≥ Fintype.card V →\n        50 * (G.induce V').edgeSet.ncard > Fintype.card V ^ 2) → ¬ G.CliqueFree 3",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/128.lean#L37",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

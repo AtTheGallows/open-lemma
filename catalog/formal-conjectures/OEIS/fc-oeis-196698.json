@@ -1,0 +1,47 @@
+{
+ "key": "fc-oeis-196698",
+ "source": "formal-conjectures",
+ "title": "Primes of the form $3^n \\pm 3^k \\pm 1$",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "OEIS Conjectures",
+ "abstract": "",
+ "url": "https://oeis.org/A196698",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/196698.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-oeis-196698-01",
+   "label": "OeisA196698.conjecture_1",
+   "attribution": null,
+   "statement": "\"Conjecture: all elements of this sequence are greater than $0$.\"",
+   "source_tex": "",
+   "lean": "theorem conjecture_1 (n : ℕ) (hn : 1 ≤ n) : 0 < a n",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/196698.lean#L66",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-oeis-196698-02",
+   "label": "OeisA196698.conjecture_2",
+   "attribution": null,
+   "statement": "\"I conjecture the contrary: infinitely many elements of this sequence are equal to $0$.\"\n- _Charles R Greathouse IV_, Nov 21 2011",
+   "source_tex": "",
+   "lean": "theorem conjecture_2 : Set.Infinite {n : ℕ | a n = 0}",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/196698.lean#L74",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

@@ -1,0 +1,103 @@
+{
+ "key": "fc-oeis-234694",
+ "source": "formal-conjectures",
+ "title": "Integers $0 < k < n$ with $p = k + \\mathrm{prime}(n - k)$ and $\\mathrm{prime}(p) - p + 1$ prime",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "OEIS Conjectures",
+ "abstract": "",
+ "url": "https://oeis.org/A234694",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/234694.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-oeis-234694-01",
+   "label": "OeisA234694.conjecture_1",
+   "attribution": null,
+   "statement": "Conjecture (i): $a(n) > 0$ for all $n > 9$.",
+   "source_tex": "",
+   "lean": "theorem conjecture_1 (n : ℕ) (hn : 9 < n) : 0 < a n",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/234694.lean#L86",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-oeis-234694-02",
+   "label": "OeisA234694.conjecture_2",
+   "attribution": null,
+   "statement": "Conjecture (i): For any integer $n > 51$ there is a positive integer $k < n$ such that\n$p = k + \\mathrm{prime}(n - k)$ and $\\mathrm{prime}(p) + p + 1$ are both prime.",
+   "source_tex": "",
+   "lean": "theorem conjecture_2 (n : ℕ) (hn : 51 < n) :\n    ∃ k, 0 < k ∧ k < n ∧\n      let p := k + Nat.nth Nat.Prime (n - k - 1)\n      p.Prime ∧ Nat.Prime (Nat.nth Nat.Prime (p - 1) + p + 1)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/234694.lean#L94",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-oeis-234694-03",
+   "label": "OeisA234694.conjecture_3",
+   "attribution": null,
+   "statement": "Conjecture (ii): If $n > 9$, then there is a positive integer $k < n$ such that\n$m - 1$ and $\\mathrm{prime}(m) + m$ are both prime, where $m = k + \\mathrm{prime}(n - k)$.",
+   "source_tex": "",
+   "lean": "theorem conjecture_3 (n : ℕ) (hn : 9 < n) :\n    ∃ k, 0 < k ∧ k < n ∧\n      let m := k + Nat.nth Nat.Prime (n - k - 1)\n      Nat.Prime (m - 1) ∧ Nat.Prime (Nat.nth Nat.Prime (m - 1) + m)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/234694.lean#L105",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-oeis-234694-04",
+   "label": "OeisA234694.conjecture_4",
+   "attribution": null,
+   "statement": "Conjecture (ii): If $n > 21$, then there is a positive integer $k < n$ such that\n$m - 1$ and $\\mathrm{prime}(m) - m$ are both prime, where $m = k + \\mathrm{prime}(n - k)$.",
+   "source_tex": "",
+   "lean": "theorem conjecture_4 (n : ℕ) (hn : 21 < n) :\n    ∃ k, 0 < k ∧ k < n ∧\n      let m := k + Nat.nth Nat.Prime (n - k - 1)\n      Nat.Prime (m - 1) ∧ Nat.Prime (Nat.nth Nat.Prime (m - 1) - m)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/234694.lean#L116",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-oeis-234694-05",
+   "label": "OeisA234694.conjecture_5",
+   "attribution": null,
+   "statement": "Conjecture (iii): If $n > 483$, then for some $0 < k < n$ both $\\mathrm{prime}(m) + m$\nand $\\mathrm{prime}(m) - m$ are prime, where $m = k + \\mathrm{prime}(n - k)$.",
+   "source_tex": "",
+   "lean": "theorem conjecture_5 (n : ℕ) (hn : 483 < n) :\n    ∃ k, 0 < k ∧ k < n ∧\n      let m := k + Nat.nth Nat.Prime (n - k - 1)\n      Nat.Prime (Nat.nth Nat.Prime (m - 1) + m) ∧\n      Nat.Prime (Nat.nth Nat.Prime (m - 1) - m)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/234694.lean#L127",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-oeis-234694-06",
+   "label": "OeisA234694.conjecture_6",
+   "attribution": null,
+   "statement": "Conjecture (iv): If $n > 3$, then there is a positive integer $k < n$ such that\n$\\mathrm{prime}(k + \\mathrm{prime}(n - k)) + 2$ is prime.",
+   "source_tex": "",
+   "lean": "theorem conjecture_6 (n : ℕ) (hn : 3 < n) :\n    ∃ k, 0 < k ∧ k < n ∧\n      let m := k + Nat.nth Nat.Prime (n - k - 1)\n      Nat.Prime (Nat.nth Nat.Prime (m - 1) + 2)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/234694.lean#L139",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

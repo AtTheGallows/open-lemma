@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-12",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 12",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/12",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/12.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-12-01",
+   "label": "Erdos12.erdos_12.parts.iii",
+   "attribution": null,
+   "statement": "Let $A$ be an infinite set such that there are no distinct $a,b,c \\in A$\nsuch that $a \\mid (b+c)$ and $b,c > a$. Is it true that $∑_{n \\in A} \\frac{1}{n} < \\infty$?",
+   "source_tex": "",
+   "lean": "theorem erdos_12.parts.iii :\n    ∀ (A : Set ℕ), IsGood A → Summable (fun (n : A) ↦ (1 / n : ℝ))",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/12.lean#L87",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

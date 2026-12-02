@@ -1,0 +1,33 @@
+{
+ "key": "fc-wikipedia-chowlaliouvilleconjecture",
+ "source": "formal-conjectures",
+ "title": "Chowla's Conjecture on Correlations of the Liouville Function",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Classic Conjectures",
+ "abstract": "",
+ "url": "https://en.wikipedia.org/wiki/Nilsequence#Equivalent_form_for_averaged_Chowla_and_Sarnak_conjectures",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/ChowlaLiouvilleConjecture.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-wikipedia-chowlaliouvilleconjecture-01",
+   "label": "ChowlaLiouvilleConjecture.chowla_liouville_conjecture",
+   "attribution": null,
+   "statement": "**Chowla's Conjecture** [Ch65, p. 96]: for every $k \\ge 1$ and every injective shift tuple\n`h : Fin k → ℕ`, the Cesàro average $\\frac{1}{N} \\sum_{n=1}^N \\prod_{i < k} \\lambda(n + h_i)$\ntends to $0$ as $N \\to \\infty$. This linear-shift correlation is the special case\n$f(x) = \\prod_{i < k} (x + h_i)$ of Chowla's polynomial conjecture [Ch65]. The hypothesis `1 ≤ k`\nexcludes the empty product $1$, and injectivity excludes repeated factors $\\lambda(n + h)^2 = 1$.",
+   "source_tex": "",
+   "lean": "theorem chowla_liouville_conjecture (k : ℕ) (hk : 1 ≤ k) (h : Fin k → ℕ)\n    (hh : Function.Injective h) :\n    Filter.Tendsto\n      (fun N : ℕ ↦\n        (∑ n ∈ Finset.Icc 1 N, ∏ i : Fin k, (ArithmeticFunction.liouville (n + h i) : ℝ)) /\n          (N : ℝ))\n      Filter.atTop (nhds 0)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/ChowlaLiouvilleConjecture.lean#L57",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

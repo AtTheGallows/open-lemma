@@ -1,0 +1,61 @@
+{
+ "key": "fc-erdosproblems-70",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 70",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 3",
+ "area": "Logic",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/70",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/70.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-70-01",
+   "label": "Erdos70.erdos_70",
+   "attribution": null,
+   "statement": "**Erdős Problem 70**: Let $\\mathfrak{c}$ be the order type of the real numbers,\nlet $\\beta$ be a countable ordinal, and let $2 \\le n < \\omega$.\nIs it true that $\\mathfrak{c} \\to (\\beta, n)^3_2$?\n\nNote: The cases $n \\le 3$ are trivially true (compare `omega_three`), so the\ngenuine content of the conjecture begins at $n = 4$.",
+   "source_tex": "",
+   "lean": "theorem erdos_70 :\n    ∀ᵉ (β : Ordinal.{0}) (n : ℕ) (_ : β.card ≤ ℵ₀) (_ : 2 ≤ n),\n      RealCardinalRamsey3 β n",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/70.lean#L113",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-70-02",
+   "label": "erdos_70.variants.omega_times_two_four",
+   "attribution": null,
+   "statement": "**First open case beyond Erdős–Rado**: $\\mathfrak{c} \\to (\\omega \\cdot 2, 4)^3_2$,\nwhere $\\mathfrak{c}$ is the order type of the real numbers.\n\nErdős and Rado proved $\\mathfrak{c} \\to (\\omega + n, 4)^3_2$ for every finite $n \\ge 2$\n(see `erdos_rado`), which covers all red ordinals below $\\omega \\cdot 2 = \\omega + \\omega$.\nThis variant asks whether the result extends to $\\beta = \\omega \\cdot 2$, the simplest\ncountable ordinal not covered by their theorem.",
+   "source_tex": "",
+   "lean": "theorem omega_times_two_four :\n    RealCardinalRamsey3 (ω * 2) 4",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/70.lean#L144",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-70-03",
+   "label": "erdos_70.variants.omega_one",
+   "attribution": null,
+   "statement": "**The relation at $\\omega_1$**: $\\mathfrak{c} \\to (\\omega_1, n)^3_2$ for finite $n \\ge 2$,\nwhere $\\omega_1 = \\aleph_1$ is the first uncountable ordinal.\n\nNote that $\\omega_1$ is *not* a countable ordinal, so this is not directly an instance of the\nmain Erdős problem (which asks for *countable* $\\beta$). Under CH, $\\omega_1 = \\mathfrak{c}.\\mathrm{ord}$,\nmaking this a self-referential question about $\\mathfrak{c}.\\mathrm{ord} \\to\n(\\mathfrak{c}.\\mathrm{ord}, n)^3_2$.",
+   "source_tex": "",
+   "lean": "theorem omega_one :\n    ∀ᵉ (n : ℕ) (_ : 2 ≤ n),\n      OrdinalCardinalRamsey3 (𝔠).ord (Cardinal.aleph 1).ord n",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/70.lean#L179",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

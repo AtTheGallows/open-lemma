@@ -1,0 +1,33 @@
+{
+ "key": "fc-wikipedia-minimalprime",
+ "source": "formal-conjectures",
+ "title": "Minimal primes in radix bases",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11 68",
+ "area": "Number Theory",
+ "subarea": "Classic Conjectures",
+ "abstract": "",
+ "url": "https://en.wikipedia.org/wiki/Minimal_prime_(recreational_mathematics",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/MinimalPrime.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-wikipedia-minimalprime-01",
+   "label": "MinimalPrime.base_seventeen_f19_family_minimal_prime_question",
+   "attribution": null,
+   "statement": "Unresolved base-$17$ candidate family $\\mathrm{F}1\\{9\\}$: does there exist $k \\in \\mathbb{N}$\nsuch that the integer with base-$17$ digits $15, 1, \\underbrace{9, \\dots, 9}_{k}$ (namely\n$15 \\cdot 17^{k + 1} + 17^k + \\sum_{i < k} 9 \\cdot 17^i$) satisfies\n`IsMinimalPrimeInBase 17`?",
+   "source_tex": "",
+   "lean": "theorem base_seventeen_f19_family_minimal_prime_question :\n    ∃ k : ℕ, IsMinimalPrimeInBase 17\n      (15 * 17 ^ (k + 1) + 17 ^ k + ∑ i ∈ Finset.range k, 9 * 17 ^ i)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/MinimalPrime.lean#L145",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

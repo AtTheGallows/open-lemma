@@ -1,0 +1,89 @@
+{
+ "key": "fc-greensopenproblems-68",
+ "source": "formal-conjectures",
+ "title": "Ben Green's Open Problem 68",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5 14 51",
+ "area": "Combinatorics",
+ "subarea": "Green's Open Problems",
+ "abstract": "",
+ "url": "https://people.maths.ox.ac.uk/greenbj/papers/open-problems.pdf#problem.68",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/GreensOpenProblems/68.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-greensopenproblems-68-01",
+   "label": "Green68.green_68",
+   "attribution": null,
+   "statement": "Suppose that $A \\subset \\mathbb{F}_p^2$ is a set meeting every line in at most 2 points. Is it true\nthat all except $o(p)$ points of $A$ lie on a cubic curve?\n\nSuch sets are called arcs. We read \"cubic curve\" as the zero set of a nonzero polynomial of total\ndegree at most $3$ in two variables over $\\mathbb{F}_p$. This includes conics and lines, and unions\nof these. The $o(p)$ is uniform in $A$: for every $\\varepsilon > 0$ and every large prime $p$, every\narc $A$ has all but at most $\\varepsilon p$ of its points on one such curve. Green asked a\nprojective form of this question in [Gr14, Section 4.4]. [Gr24] notes that the question is more\nnatural in projective space, and that the analogue over $\\mathbb{F}_q$ with $q = p^2$ is false,\nbecause of Hermitian quadrics.",
+   "source_tex": "",
+   "lean": "theorem green_68 :\n    ∀ ε : ℝ, 0 < ε → ∃ p₀ : ℕ, ∀ (p : ℕ) [Fact p.Prime], p₀ ≤ p →\n      ∀ A : Finset (Fin 2 → ZMod p), MeetsLinesInAtMost 2 A →\n        ∃ F : MvPolynomial (Fin 2) (ZMod p), F ≠ 0 ∧ F.totalDegree ≤ 3 ∧\n          (numOffCurve F A : ℝ) ≤ ε * p",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/GreensOpenProblems/68.lean#L89",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-greensopenproblems-68-02",
+   "label": "Green68.green_68.variants.bounded_intersection",
+   "attribution": null,
+   "statement": "More generally than in `green_68`, one may conjecture that if $A \\subset \\mathbb{F}_p^2$ meets\nevery line in $O(1)$ points, then all but $o(p)$ points of $A$ lie on a curve of degree $O(1)$\n[Gr24]. We read this as: for every $k$ there is a degree bound $d$ such that, for every\n$\\varepsilon > 0$ and every large prime $p$, every set meeting each line in at most $k$ points has\nall but at most $\\varepsilon p$ points on the zero set of a nonzero polynomial of total degree at\nmost $d$. The degree $d$ depends on $k$, not on $p$ or $\\varepsilon$.",
+   "source_tex": "",
+   "lean": "theorem green_68.variants.bounded_intersection :\n    ∀ k : ℕ, ∃ d : ℕ, ∀ ε : ℝ, 0 < ε → ∃ p₀ : ℕ, ∀ (p : ℕ) [Fact p.Prime], p₀ ≤ p →\n      ∀ A : Finset (Fin 2 → ZMod p), MeetsLinesInAtMost k A →\n        ∃ F : MvPolynomial (Fin 2) (ZMod p), F ≠ 0 ∧ F.totalDegree ≤ d ∧\n          (numOffCurve F A : ℝ) ≤ ε * p",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/GreensOpenProblems/68.lean#L123",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-greensopenproblems-68-03",
+   "label": "Green68.green_68.variants.f_four_little_o",
+   "attribution": null,
+   "statement": "Denote by $f_d(p)$ the size of the largest no-three-in-a-line set in $\\mathbb{F}_p^d$. Is\n$f_4(p) = o(p^3)$?\n\n[Gr24] reports that $f_2(p) \\sim p$ and $f_3(p) \\sim p^2$, and that the best known upper bound is\n$f_4(p) \\le (1 - c)p^3$ for a constant $c > 0$, due to Nagy and Szőnyi, a slight improvement of\nthe trivial bound.",
+   "source_tex": "",
+   "lean": "theorem green_68.variants.f_four_little_o :\n    ∀ ε : ℝ, 0 < ε → ∃ p₀ : ℕ, ∀ (p : ℕ) [Fact p.Prime], p₀ ≤ p →\n      (maxNoThreeCollinear 4 p : ℝ) ≤ ε * (p : ℝ) ^ 3",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/GreensOpenProblems/68.lean#L139",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-greensopenproblems-68-04",
+   "label": "Green68.green_68.variants.f_four_polynomial",
+   "attribution": null,
+   "statement": "Is $f_4(p) = O(p^{2+o(1)})$, where $f_d(p)$ is the size of the largest no-three-in-a-line set in\n$\\mathbb{F}_p^d$? We read $O(p^{2+o(1)})$ as: for every $\\varepsilon > 0$ there is $C$ with\n$f_4(p) \\le C p^{2+\\varepsilon}$ for all primes $p$. This is stronger than\n`green_68.variants.f_four_little_o`.",
+   "source_tex": "",
+   "lean": "theorem green_68.variants.f_four_polynomial :\n    ∀ ε : ℝ, 0 < ε → ∃ C : ℝ, ∀ (p : ℕ) [Fact p.Prime],\n      (maxNoThreeCollinear 4 p : ℝ) ≤ C * (p : ℝ) ^ (2 + ε)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/GreensOpenProblems/68.lean#L151",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-greensopenproblems-68-05",
+   "label": "Green68.green_68.variants.blocking_set",
+   "attribution": null,
+   "statement": "Let $\\mathrm{PG}(2, q)$ be the projective plane over $\\mathbb{F}_q$. Is there a set $B \\subset\n\\mathrm{PG}(2, q)$ (a \"blocking set\") meeting every line in at least 1, but at most 1000, points?\n\nA question of this kind goes back to Erdős (see [Gr24]). For $q$ not prime such sets exist in many\ncases [Gr24]. As $q$ ranges over sufficiently large primes, it is speculated that no such set\nexists [Gr24]. We state this speculation. Points of $\\mathrm{PG}(2, p)$ are the one-dimensional\nsubspaces of $\\mathbb{F}_p^3$ (`Projectivization`), and lines are the two-dimensional subspaces.",
+   "source_tex": "",
+   "lean": "theorem green_68.variants.blocking_set :\n    ∃ p₀ : ℕ, ∀ (p : ℕ) [Fact p.Prime], p₀ ≤ p →\n      ¬ ∃ B : Set (Projectivization (ZMod p) (Fin 3 → ZMod p)),\n        ∀ W : Submodule (ZMod p) (Fin 3 → ZMod p), Module.finrank (ZMod p) W = 2 →\n          1 ≤ Set.ncard {x ∈ B | x.submodule ≤ W} ∧ Set.ncard {x ∈ B | x.submodule ≤ W} ≤ 1000",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/GreensOpenProblems/68.lean#L166",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

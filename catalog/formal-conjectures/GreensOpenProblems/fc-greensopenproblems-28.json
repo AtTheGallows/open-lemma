@@ -1,0 +1,33 @@
+{
+ "key": "fc-greensopenproblems-28",
+ "source": "formal-conjectures",
+ "title": "Green's Open Problem 28",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 60",
+ "area": "Probability & Statistics",
+ "subarea": "Green's Open Problems",
+ "abstract": "",
+ "url": "https://people.maths.ox.ac.uk/greenbj/papers/open-problems.pdf#problem.28",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/GreensOpenProblems/28.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-greensopenproblems-28-01",
+   "label": "Green28.green_28",
+   "attribution": null,
+   "statement": "Suppose that $X, Y$ are two finitely-supported independent random variables taking integer values,\nand such that $X + Y$ is uniformly distributed on its range. Are $X$ and $Y$ themselves uniformly\ndistributed on their ranges?",
+   "source_tex": "",
+   "lean": "theorem green_28 :\n  ∀ (X Y : PMF ℤ), -- marginals, independence is built into indepSum\n    X.support.Finite ∧ Y.support.Finite ∧ IsUniformOnSupport (indepSum X Y) →\n      IsUniformOnSupport X ∧ IsUniformOnSupport Y",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/GreensOpenProblems/28.lean#L52",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

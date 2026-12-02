@@ -1,0 +1,61 @@
+{
+ "key": "fc-erdosproblems-174",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 174",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5 52",
+ "area": "Combinatorics",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/174",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/174.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-174-01",
+   "label": "Erdos174.erdos_174",
+   "attribution": null,
+   "statement": "A finite set $A\\subset \\mathbb{R}^n$ is called Ramsey if, for any $k\\geq 1$, there exists some\n$d=d(A,k)$ such that in any $k$-colouring of $\\mathbb{R}^d$ there exists a monochromatic copy\nof $A$. Characterise the Ramsey sets in $\\mathbb{R}^n$.\n\nA copy of $A$ is a set congruent to $A$, as in [EGMRSS73, p. 344].",
+   "source_tex": "",
+   "lean": "theorem erdos_174 (n : ℕ) :\n    {A : Set (EuclideanSpace ℝ (Fin n)) | IsRamsey A} = erdos_174.answer n",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/174.lean#L80",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-174-02",
+   "label": "Erdos174.erdos_174.variants.graham",
+   "attribution": null,
+   "statement": "Graham has conjectured that every spherical set is Ramsey.",
+   "source_tex": "",
+   "lean": "theorem erdos_174.variants.graham {n : ℕ} (A : Set (EuclideanSpace ℝ (Fin n)))\n    (hA : A.Finite) (hs : EuclideanGeometry.Cospherical A) : IsRamsey A",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/174.lean#L97",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-174-03",
+   "label": "Erdos174.erdos_174.variants.leader_russell_walters",
+   "attribution": null,
+   "statement": "Leader, Russell, and Walters [LRW12] have alternatively conjectured that a set is Ramsey if and\nonly if it is 'subtransitive': it can be embedded in some higher-dimensional set on which\nrotations act transitively.\n\nWe use the definition of [LRW12]: a subset of a finite set whose symmetry group acts\ntransitively.",
+   "source_tex": "",
+   "lean": "theorem erdos_174.variants.leader_russell_walters {n : ℕ}\n    (A : Set (EuclideanSpace ℝ (Fin n))) (hA : A.Finite) :\n    IsRamsey A ↔ IsSubtransitive A",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/174.lean#L110",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

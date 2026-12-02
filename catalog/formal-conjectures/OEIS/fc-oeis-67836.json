@@ -1,0 +1,33 @@
+{
+ "key": "fc-oeis-67836",
+ "source": "formal-conjectures",
+ "title": "Euclid–Fortunate prime coverage",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "OEIS Conjectures",
+ "abstract": "",
+ "url": "https://oeis.org/A067836",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/67836.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-oeis-67836-01",
+   "label": "OeisA67836.conjecture",
+   "attribution": null,
+   "statement": "OEIS A067836 asks: \"Do all primes occur in the sequence?\"",
+   "source_tex": "",
+   "lean": "theorem conjecture :\n    ∀ p, p.Prime → ∃ n ≥ 1, a n = p",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/67836.lean#L138",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

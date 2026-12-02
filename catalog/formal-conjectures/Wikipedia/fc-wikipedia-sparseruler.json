@@ -1,0 +1,33 @@
+{
+ "key": "fc-wikipedia-sparseruler",
+ "source": "formal-conjectures",
+ "title": "Sparse Ruler",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5",
+ "area": "Combinatorics",
+ "subarea": "Classic Conjectures",
+ "abstract": "",
+ "url": "https://en.wikipedia.org/wiki/Sparse_ruler",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/SparseRuler.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-wikipedia-sparseruler-01",
+   "label": "SparseRuler.wichmann_conjecture",
+   "attribution": null,
+   "statement": "**Wichmann's conjecture on optimal rulers.** Every optimal ruler of sufficiently large\nlength is a Wichmann ruler $W(r, s)$ (up to reflection, i.e. reversing the segment list).\nPosed by Wichmann [Wi63]. The Wikipedia article records that no optimal ruler of length\n$1, 13, 17, 23$ or $58$ is a Wichmann ruler, and that every other optimal length up to $213$ is\nattained by one; non-Wichmann optimal rulers also occur alongside Wichmann ones at lengths\n$9, 29, 50$ and $68$.",
+   "source_tex": "",
+   "lean": "theorem wichmann_conjecture :\n    ∃ N : ℕ, ∀ g : List ℕ, IsOptimal g → N < g.sum →\n      ∃ r s : ℕ, g = wichmannGaps r s ∨ g = (wichmannGaps r s).reverse",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/SparseRuler.lean#L104",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

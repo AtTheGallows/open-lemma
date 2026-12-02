@@ -1,0 +1,33 @@
+{
+ "key": "fc-kourovka-20-51",
+ "source": "formal-conjectures",
+ "title": "Conjecture 20.51",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 20",
+ "area": "Algebra",
+ "subarea": "Kourovka Notebook",
+ "abstract": "",
+ "url": "https://arxiv.org/abs/1401.0300v50",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Kourovka/20_51.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-kourovka-20-51-01",
+   "label": "Kourovka.«20.51».kourovka_20_51",
+   "attribution": null,
+   "statement": "Is it true that for every odd integer $t > 3$ there exists a finite non-abelian group $G$ of odd\norder with exactly $t$ conjugacy classes?",
+   "source_tex": "",
+   "lean": "theorem kourovka_20_51 :\n    ∀ t > 3, Odd t → ∃ (G : Type) (_ : Group G), Finite G ∧ (∃ a b : G, a * b ≠ b * a) ∧\n      Odd (Nat.card G) ∧ Nat.card (ConjClasses G) = t",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Kourovka/20_51.lean#L37",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

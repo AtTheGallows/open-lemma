@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-933",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 933",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/933",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/933.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-933-01",
+   "label": "Erdos933.erdos_933",
+   "attribution": null,
+   "statement": "If $n(n+1)=2^k3^lm$, where $(m,6)=1$, then is it true that\n$\\limsup_{n\\to \\infty} \\frac{2^k3^l}{n\\log n}=\\infty$?",
+   "source_tex": "",
+   "lean": "theorem erdos_933 :\n    atTop.limsup (fun n : ℕ ↦\n      ((((2 ^ k n * 3 ^ l n : ℕ) : ℝ) / ((n : ℝ) * Real.log (n : ℝ))) : EReal)) = ⊤",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/933.lean#L47",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

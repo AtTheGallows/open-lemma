@@ -1,0 +1,33 @@
+{
+ "key": "fc-wikipedia-smallcohenmacaulaymodules",
+ "source": "formal-conjectures",
+ "title": "The small Cohen-Macaulay modules conjecture",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 13",
+ "area": "Algebra",
+ "subarea": "Classic Conjectures",
+ "abstract": "",
+ "url": "https://en.wikipedia.org/wiki/Homological_conjectures_in_commutative_algebra",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/SmallCohenMacaulayModules.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-wikipedia-smallcohenmacaulaymodules-01",
+   "label": "SmallCohenMacaulayModules.exists_isSmallCohenMacaulay",
+   "attribution": null,
+   "statement": "**The small Cohen-Macaulay modules conjecture.** If $R$ is a complete Noetherian local ring, then\nthere is a finitely generated $R$-module $M \\ne 0$ such that some system of parameters of $R$ is\na regular sequence on $M$.\n\nHochster stated the conjecture for complete local domains [Ho17, Conjecture 2.1]. The two forms\nare equivalent: for a minimal prime $P$ of $R$ with $\\dim R/P = \\dim R$, a small Cohen-Macaulay\nmodule over the complete local domain $R/P$ is one over $R$. In the 2000s Hochster conjectured\nthe opposite, that some complete local domain has no small Cohen-Macaulay module\n[Ho17, Conjecture 2.2], so this statement may well be false.",
+   "source_tex": "",
+   "lean": "theorem exists_isSmallCohenMacaulay [IsAdicComplete (maximalIdeal R) R] :\n    ∃ (M : Type u) (_ : AddCommGroup M) (_ : Module R M), IsSmallCohenMacaulay R M",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/SmallCohenMacaulayModules.lean#L116",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-714",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 714",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5",
+ "area": "Combinatorics",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/714",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/714.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-714-01",
+   "label": "Erdos714.erdos_714",
+   "attribution": null,
+   "statement": "Is it true that $$\\mathrm{ex}(n; K_{r,r}) \\gg n^{2-1/r}?$$",
+   "source_tex": "",
+   "lean": "theorem erdos_714 :\n    ∀ r : ℕ, 2 ≤ r → ∃ c : ℝ, 0 < c ∧ ∀ᶠ n : ℕ in atTop,\n      c * (n : ℝ) ^ ((2 : ℝ) - 1 / (r : ℝ)) ≤\n        (extremalNumber n (completeBipartiteGraph (Fin r) (Fin r)) : ℝ)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/714.lean#L43",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

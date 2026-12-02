@@ -1,0 +1,47 @@
+{
+ "key": "fc-millennium-navierstokes",
+ "source": "formal-conjectures",
+ "title": "Existence And Smoothness Of The Navier–Stokes Equation",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 35",
+ "area": "Analysis & Dynamics",
+ "subarea": "Classic Conjectures",
+ "abstract": "",
+ "url": "https://en.wikipedia.org/wiki/Navier%E2%80%93Stokes_existence_and_smoothness",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Millennium/NavierStokes.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-millennium-navierstokes-01",
+   "label": "NavierStokes.navier_stokes_existence_and_smoothness_R3",
+   "attribution": null,
+   "statement": "(A) Existence and smoothness of (unforced) Navier–Stokes solutions on ℝ³.",
+   "source_tex": "",
+   "lean": "theorem navier_stokes_existence_and_smoothness_R3 (nu : ℝ) (hnu : nu > 0)\n    (u₀ : ℝ³ → ℝ³) (hu₀ : InitialVelocityConditionDecay u₀) :\n    ∃ v p, NavierStokesExistenceAndSmoothnessRn nu u₀ (f := 0) v p",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Millennium/NavierStokes.lean#L274",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-millennium-navierstokes-02",
+   "label": "NavierStokes.navier_stokes_existence_and_smoothness_periodic",
+   "attribution": null,
+   "statement": "(B) Existence and smoothness of (unforced) Navier–Stokes solutions in ℝ³/ℤ³.",
+   "source_tex": "",
+   "lean": "theorem navier_stokes_existence_and_smoothness_periodic (nu : ℝ) (hnu : nu > 0)\n    (u₀ : ℝ³ → ℝ³) (hu₀ : InitialVelocityConditionPeriodic u₀) :\n    ∃ v p, NavierStokesExistenceAndSmoothnessPeriodic nu u₀ (f := 0) v p",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Millennium/NavierStokes.lean#L281",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

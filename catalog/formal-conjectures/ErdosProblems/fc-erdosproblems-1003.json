@@ -1,0 +1,47 @@
+{
+ "key": "fc-erdosproblems-1003",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 1003",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/1003",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/1003.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-1003-01",
+   "label": "Erdos1003.erdos_1003",
+   "attribution": null,
+   "statement": "Are there infinitely many solutions to $\\phi(n) = \\phi(n+1)$, where $\\phi$ is the Euler totient\nfunction?",
+   "source_tex": "",
+   "lean": "theorem erdos_1003 : Set.Infinite {n | φ n = φ (n + 1)}",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/1003.lean#L38",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-1003-02",
+   "label": "Erdos1003.erdos_1003.variants.Icc",
+   "attribution": null,
+   "statement": "Erdős [Er85e] says that, presumably, for every $k \\geq 1$ the equation\n$$\\phi(n) = \\phi(n+1) = \\cdots = \\phi (n+k)$$ has infinitely many solutions.\n\n[Er85e] Erdős, P., _Some problems and results in number theory_. Number theory and combinatorics. Japan 1984 (Tokyo, Okayama and Kyoto, 1984) (1985), 65-87.",
+   "source_tex": "",
+   "lean": "theorem erdos_1003.variants.Icc :\n    ∀ k ≥ 1, {n | ∀ i ∈ Set.Icc 1 k, φ n = φ (n + i)}.Infinite",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/1003.lean#L48",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

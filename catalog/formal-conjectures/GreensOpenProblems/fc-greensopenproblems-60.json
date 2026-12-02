@@ -1,0 +1,33 @@
+{
+ "key": "fc-greensopenproblems-60",
+ "source": "formal-conjectures",
+ "title": "Ben Green's Open Problem 60",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Green's Open Problems",
+ "abstract": "",
+ "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/GreensOpenProblems/60.lean",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/GreensOpenProblems/60.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-greensopenproblems-60-01",
+   "label": "Green60.green_60",
+   "attribution": null,
+   "statement": "Is there an absolute constant $c > 0$ such that, whenever $A ⊆ \\mathbb{N}$ is a set of squares\nwith $|A| ≥ 2$, the sumset $A + A$ satisfies $|A + A| ≥ |A|^{1 + c}$?",
+   "source_tex": "",
+   "lean": "theorem green_60 :\n    ∃ c > (0 : ℝ),\n      ∀ (A : Finset ℕ),\n        (∀ a ∈ A, IsSquare a) →\n        2 ≤ A.card →\n          ((A + A).card : ℝ) ≥ (A.card : ℝ) ^ (1 + c)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/GreensOpenProblems/60.lean#L36",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

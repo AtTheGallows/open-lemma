@@ -1,0 +1,47 @@
+{
+ "key": "fc-erdosproblems-1053",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 1053",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/1053",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/1053.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-1053-01",
+   "label": "Erdos1053.erdos_1053",
+   "attribution": null,
+   "statement": "Call a number $k$-perfect if $\\sigma(n)=kn$, where $\\sigma(n)$ is the sum of the divisors\nof $n$. Must $k=o(\\log\\log n)$?\n\nA question of Erdős, as reported in problem B2 of Guy's collection [Gu04].\nThe little-$o$ relation is taken as $n \\to \\infty$ within the positive integers for which\n$\\sigma(n) = kn$ for some $k$; on this set, $\\sigma(n)/n$ is precisely that multiplier $k$.",
+   "source_tex": "",
+   "lean": "theorem erdos_1053 :\n    (fun n : ℕ ↦ (σ 1 n : ℝ) / (n : ℝ)) =o[atTop ⊓ 𝓟 {n : ℕ | ∃ k, Nat.IsPerfectFor n 1 k}]\n      (fun n : ℕ ↦ Real.log (Real.log (n : ℝ)))",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/1053.lean#L44",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-1053-02",
+   "label": "Erdos1053.erdos_1053.variants.guy",
+   "attribution": null,
+   "statement": "Guy further writes 'It has even been suggested that there may be only finitely many $k$-perfect\nnumbers with $k\\geq 3$.'",
+   "source_tex": "",
+   "lean": "theorem erdos_1053.variants.guy :\n    ∀ k ≥ 3, {n : ℕ | Nat.IsPerfectFor n 1 k}.Finite",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/1053.lean#L54",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

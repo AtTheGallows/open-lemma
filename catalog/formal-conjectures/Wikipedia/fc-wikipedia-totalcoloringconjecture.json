@@ -1,0 +1,33 @@
+{
+ "key": "fc-wikipedia-totalcoloringconjecture",
+ "source": "formal-conjectures",
+ "title": "The total colouring conjecture (Behzad 1965, Vizing 1968)",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5",
+ "area": "Combinatorics",
+ "subarea": "Classic Conjectures",
+ "abstract": "",
+ "url": "https://en.wikipedia.org/wiki/Total_coloring",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/TotalColoringConjecture.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-wikipedia-totalcoloringconjecture-01",
+   "label": "TotalColoringConjecture.total_coloring_conjecture",
+   "attribution": null,
+   "statement": "**The total colouring conjecture (Behzad 1965, Vizing 1968).**\n\nEvery finite simple graph $G$ has a total colouring with at most $\\Delta(G) + 2$ colours, i.e.\n$\\chi''(G) \\le \\Delta(G) + 2$, where $\\Delta(G)$ is the maximum degree.",
+   "source_tex": "",
+   "lean": "theorem total_coloring_conjecture :\n    ∀ {V : Type} [Fintype V] [DecidableEq V] (G : SimpleGraph V) [DecidableRel G.Adj],\n      G.totalChromaticNumber ≤ G.maxDegree + 2",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/TotalColoringConjecture.lean#L51",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

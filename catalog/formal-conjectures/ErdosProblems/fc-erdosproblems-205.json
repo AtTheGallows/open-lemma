@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-205",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 205",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/205",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/205.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-205-01",
+   "label": "Erdos205.erdos_205.variants.odd_counterexamples",
+   "attribution": null,
+   "statement": "The $n$ constructed in this way are divisible by a large power of $2$. It remains open whether\nthere exist arbitrarily large odd counterexamples.",
+   "source_tex": "",
+   "lean": "theorem erdos_205.variants.odd_counterexamples :\n    {n : ℕ | Odd n ∧ ¬ IsRepresentable (fun m => Real.log (Real.log m)) n}.Infinite",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/205.lean#L107",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

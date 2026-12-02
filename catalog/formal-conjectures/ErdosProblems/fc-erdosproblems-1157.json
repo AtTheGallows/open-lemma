@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-1157",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 1157",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5",
+ "area": "Combinatorics",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/1157",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/1157.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-1157-01",
+   "label": "Erdos1157.erdos_1157",
+   "attribution": null,
+   "statement": "Let $s,k,r\\geq 2$. Let $\\mathcal{F}$ be the family of all $r$-uniform hypergraphs with $k$ vertices\nand $s$ edges. Determine\n$$\\mathrm{ex}_r(n,\\mathcal{F}).$$",
+   "source_tex": "",
+   "lean": "theorem erdos_1157 :\n    ∀ r k s : ℕ, 2 ≤ r → 2 ≤ k → 2 ≤ s → ∀ n : ℕ,\n      Hypergraph.configurationExtremalNumber n r k s = erdos_1157.answer n r k s",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/1157.lean#L43",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

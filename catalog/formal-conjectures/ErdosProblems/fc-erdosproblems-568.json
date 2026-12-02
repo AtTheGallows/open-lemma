@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-568",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 568",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5",
+ "area": "Combinatorics",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/568",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/568.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-568-01",
+   "label": "Erdos568.erdos_568",
+   "attribution": null,
+   "statement": "Let $G$ be a graph such that $R(G,T_n)\\ll n$ for any tree $T_n$ on $n$ vertices and\n$R(G,K_n)\\ll n^2$. Is it true that, for any $H$ with $m$ edges and no isolated vertices,\n$$R(G,H)\\ll m?$$\n\nIn other words, is $G$ Ramsey size linear?\n\nThis problem is #33 in Ramsey Theory in the graphs problem collection.",
+   "source_tex": "",
+   "lean": "theorem erdos_568 :\n    ∀ (V : Type) [Fintype V] (G : SimpleGraph V),\n      (∃ c₁ > (0 : ℝ), ∀ (n : ℕ) (T : SimpleGraph (Fin n)),\n        T.IsTree → (SimpleGraph.graphRamsey G T : ℝ) ≤ c₁ * n) →\n      (∃ c₂ > (0 : ℝ), ∀ (n : ℕ),\n        (SimpleGraph.graphRamsey G (SimpleGraph.completeGraph (Fin n)) : ℝ) ≤ c₂ * (n : ℝ) ^ 2) →\n      G.IsRamseySizeLinear",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/568.lean#L43",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

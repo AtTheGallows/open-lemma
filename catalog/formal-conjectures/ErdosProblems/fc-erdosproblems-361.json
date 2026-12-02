@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-361",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 361",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/361",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/361.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-361-01",
+   "label": "Erdos361.erdos_361",
+   "attribution": null,
+   "statement": "Let $c > 0$ and $n$ be some large integer. What is the size of the largest set\n$A \\subseteq \\{1, \\ldots, \\lfloor c n \\rfloor\\}$ such that $n$ is not a sum of a subset of $A$?\nDoes this depend on $n$ in an irregular way?",
+   "source_tex": "",
+   "lean": "theorem erdos_361 (c : ℝ) (hc : 0 < c) :\n    subsetSumAvoidanceNumber c = erdos_361.answer c",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/361.lean#L70",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

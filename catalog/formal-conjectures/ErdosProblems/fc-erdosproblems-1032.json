@@ -1,0 +1,47 @@
+{
+ "key": "fc-erdosproblems-1032",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 1032",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5",
+ "area": "Combinatorics",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/1032",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/1032.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-1032-01",
+   "label": "Erdos1032.erdos_1032",
+   "attribution": null,
+   "statement": "We say that a graph is $4$-chromatic critical if it has chromatic number $4$, and removing any edge\ndecreases the chromatic number to $3$.\n\nIs there, for arbitrarily large $n$, a $4$-chromatic critical graph on $n$ vertices with minimum\ndegree $\\gg n$?\n\nThis is a question of Erdős [Er93, p. 341] (see also [Va99, 3.60]). We read $\\gg n$ as\n$\\geq cn$ for a fixed constant $c > 0$.",
+   "source_tex": "",
+   "lean": "theorem erdos_1032 :\n    ∃ c : ℝ, 0 < c ∧ ∃ᶠ n : ℕ in atTop,\n      ∃ G : SimpleGraph (Fin n), IsKCritical G 4 ∧ c * (n : ℝ) ≤ (G.minDegree : ℝ)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/1032.lean#L71",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-1032-02",
+   "label": "Erdos1032.erdos_1032.variants.five",
+   "attribution": null,
+   "statement": "Is there, for arbitrarily large $n$, a $5$-chromatic critical graph on $n$ vertices with minimum\ndegree $\\gg n$?\n\nThis problem is also open for $5$-chromatic critical graphs.",
+   "source_tex": "",
+   "lean": "theorem erdos_1032.variants.five :\n    ∃ c : ℝ, 0 < c ∧ ∃ᶠ n : ℕ in atTop,\n      ∃ G : SimpleGraph (Fin n), IsKCritical G 5 ∧ c * (n : ℝ) ≤ (G.minDegree : ℝ)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/1032.lean#L84",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-1004",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 1004",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/1004",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/1004.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-1004-01",
+   "label": "Erdos1004.erdos_1004",
+   "attribution": null,
+   "statement": "For any fixed c > 0, if x is sufficiently large then there exists n ≤ x such that\nthe values of φ(n+k) are all distinct for 1 ≤ k ≤ (log x)^c.\nThis is an open problem.",
+   "source_tex": "",
+   "lean": "theorem erdos_1004 :\n    ∀ c > (0 : ℝ), ∀ᶠ x in atTop, ∃ n ≤ x,\n      IsDistinctTotientRun n ⌊(Real.log (x : ℝ)) ^ c⌋₊",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/1004.lean#L42",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

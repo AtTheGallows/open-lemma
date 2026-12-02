@@ -1,0 +1,47 @@
+{
+ "key": "fc-wikipedia-sternprime",
+ "source": "formal-conjectures",
+ "title": "Stern Primes",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Classic Conjectures",
+ "abstract": "",
+ "url": "https://en.wikipedia.org/wiki/Stern_prime",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/SternPrime.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-wikipedia-sternprime-01",
+   "label": "SternPrime.stern_primes_finite",
+   "attribution": null,
+   "statement": "Is the set of Stern primes finite? Euler's representation heuristic suggests that only finitely\nmany primes avoid the form $p + 2 b^2$.",
+   "source_tex": "",
+   "lean": "theorem stern_primes_finite : {q : ℕ | IsSternPrime q}.Finite",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/SternPrime.lean#L90",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-wikipedia-sternprime-02",
+   "label": "SternPrime.isSternPrime_iff",
+   "attribution": null,
+   "statement": "Does $\\{2, 3, 17, 137, 227, 977, 1187, 1493\\}$ exhaust all Stern primes? No ninth example appears\namong the first $100{,}000$ primes (McCranie) or below $2 \\times 10^{13}$ (Chaffin, `OEIS A042978`).",
+   "source_tex": "",
+   "lean": "theorem isSternPrime_iff :\n    ∀ q : ℕ, IsSternPrime q ↔ q ∈ ({2, 3, 17, 137, 227, 977, 1187, 1493} : Set ℕ)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/SternPrime.lean#L98",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

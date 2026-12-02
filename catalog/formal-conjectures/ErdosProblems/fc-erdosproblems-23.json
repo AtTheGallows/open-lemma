@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-23",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 23",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5",
+ "area": "Combinatorics",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/23",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/23.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-23-01",
+   "label": "Erdos23.erdos_23",
+   "attribution": null,
+   "statement": "Can every triangle-free graph on $5n$ vertices be made bipartite by deleting at most $n^2$ edges?",
+   "source_tex": "",
+   "lean": "theorem erdos_23 :\n    ∀ (n : ℕ) (V : Type) [Fintype V], Fintype.card V = 5 * n →\n      ∀ (G : SimpleGraph V), G.CliqueFree 3 →\n        ∃ (H : SimpleGraph V),\n          H ≤ G ∧ H.IsBipartite ∧ (G.edgeFinset \\ H.edgeFinset).card ≤ n^2",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/23.lean#L122",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

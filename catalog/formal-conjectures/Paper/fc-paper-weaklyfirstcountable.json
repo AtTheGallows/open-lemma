@@ -1,0 +1,61 @@
+{
+ "key": "fc-paper-weaklyfirstcountable",
+ "source": "formal-conjectures",
+ "title": "Conjectures about Weakly First Countable spaces",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 54",
+ "area": "Geometry & Topology",
+ "subarea": "Formalized Papers",
+ "abstract": "",
+ "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Paper/WeaklyFirstCountable.lean",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Paper/WeaklyFirstCountable.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-paper-weaklyfirstcountable-01",
+   "label": "WeaklyFirstCountable.existsWeaklyFirstCountableCompactBig",
+   "attribution": null,
+   "statement": "Problem 2 in [Ar2013]: Give an example in ZFC of a weakly first-\ncountable compact Hausdorff space X such that $𝔠 < |X|$.\n\nNote: [Ar2013] uses a blanket convention that all spaces are\nTychonoff and \"compact\" means compact Hausdorff.",
+   "source_tex": "",
+   "lean": "theorem existsWeaklyFirstCountableCompactBig :\n    ∃ (X : Type) (_ : TopologicalSpace X),\n      WeaklyFirstCountableTopology X ∧ CompactSpace X ∧ T2Space X ∧\n        𝔠 < #X",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Paper/WeaklyFirstCountable.lean#L114",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-paper-weaklyfirstcountable-02",
+   "label": "WeaklyFirstCountable.existsWeaklyFirstCountableCompactNotFirstCountable",
+   "attribution": null,
+   "statement": "Problem 3 in [Ar2013]: Give an example in ZFC of a weakly first-\ncountable compact Hausdorff space which is not first countable.\n\nNote: [Ar2013] uses a blanket convention that all spaces are\nTychonoff and \"compact\" means compact Hausdorff.",
+   "source_tex": "",
+   "lean": "theorem existsWeaklyFirstCountableCompactNotFirstCountable :\n    ∃ (X : Type) (_ : TopologicalSpace X),\n      WeaklyFirstCountableTopology X ∧ CompactSpace X ∧ T2Space X ∧\n        ¬ FirstCountableTopology X",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Paper/WeaklyFirstCountable.lean#L126",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-paper-weaklyfirstcountable-03",
+   "label": "WeaklyFirstCountable.cardinalMk_le_continuum_of_weaklyFirstCountable_of_countableSouslinNumber",
+   "attribution": null,
+   "statement": "Problem 4 in [Ar2013]: If a Tychonoff weakly first-countable space has countable\nSouslin number, then does its cardinality not exceed the continuum?",
+   "source_tex": "",
+   "lean": "theorem cardinalMk_le_continuum_of_weaklyFirstCountable_of_countableSouslinNumber :\n    ∀ (X : Type) (_ : TopologicalSpace X), T35Space X →\n      WeaklyFirstCountableTopology X → HasCountableSouslinNumber X → #X ≤ 𝔠",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Paper/WeaklyFirstCountable.lean#L144",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

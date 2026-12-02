@@ -1,0 +1,47 @@
+{
+ "key": "fc-wikipedia-lemoine",
+ "source": "formal-conjectures",
+ "title": "Lemoine's conjectures",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Classic Conjectures",
+ "abstract": "",
+ "url": "https://en.wikipedia.org/wiki/%C3%89mile_Lemoine#Lemoine's_conjecture_and_extensions",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/Lemoine.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-wikipedia-lemoine-01",
+   "label": "Lemoine.lemoine_conjecture",
+   "attribution": null,
+   "statement": "For all odd integers $n ≥ 7$ there are prime numbers $p,q$ such that $n = p+2q$.",
+   "source_tex": "",
+   "lean": "theorem lemoine_conjecture (n : ℕ) (hn : 6 < n) (odd : Odd n) :\n    ∃ (p q : ℕ), p.Prime ∧ q.Prime ∧ p + 2 * q = n",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/Lemoine.lean#L39",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-wikipedia-lemoine-02",
+   "label": "Lemoine.lemoine_conjecture_extension",
+   "attribution": null,
+   "statement": "For all odd integers $n ≥ 9$ there are odd prime numbers $p,q,r,s$ and natural numbers $a,b$\nsuch that $p+2q = n$, $2+pq = 2^a+r$, $2p+q = 2^b+s$",
+   "source_tex": "",
+   "lean": "theorem lemoine_conjecture_extension (n : ℕ) (hn : 8 < n) (odd : Odd n) :\n    ∃ (p q r s a b : ℕ), OddPrime p ∧ OddPrime q ∧ OddPrime r ∧ OddPrime s ∧\n    p + 2 * q = n ∧ 2 + p * q = 2 ^ a + r ∧ 2 * p + q = 2 ^ b + s",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/Lemoine.lean#L48",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

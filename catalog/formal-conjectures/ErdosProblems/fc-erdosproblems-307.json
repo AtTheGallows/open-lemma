@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-307",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 307",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/307",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/307.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-307-01",
+   "label": "Erdos307.erdos_307",
+   "attribution": null,
+   "statement": "Are there two finite set of primes $P$ and $Q$ such that\n\n$$\n1 = \\left( \\sum_{p \\in P} \\frac{1}{p} \\right) \\left( \\sum_{q \\in Q} \\frac{1}{q} \\right)\n$$\n?\n\nAsked by Barbeau [Ba76].\n\n[Ba76] Barbeau, E. J., _Computer challenge corner: Problem 477: A brute force program._",
+   "source_tex": "",
+   "lean": "theorem erdos_307 : ∃ P Q : Finset ℕ, (∀ p ∈ P, p.Prime) ∧ (∀ q ∈ Q, q.Prime) ∧\n    1 = (∑ p ∈ P, (p : ℚ)⁻¹) * (∑ q ∈ Q, (q : ℚ)⁻¹)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/307.lean#L45",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

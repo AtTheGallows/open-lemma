@@ -1,0 +1,47 @@
+{
+ "key": "fc-erdosproblems-160",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 160",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5 51",
+ "area": "Combinatorics",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/160",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/160.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-160-01",
+   "label": "Erdos160.erdos_160.better_upper",
+   "attribution": null,
+   "statement": "Estimate $h(n)$ by finding a better upper bound.",
+   "source_tex": "",
+   "lean": "theorem erdos_160.better_upper :\n    (fun n => (erdos_160.h n : ℝ)) =O[atTop] erdos_160.better_upper.answer ∧\n    erdos_160.better_upper.answer =o[atTop] fun n => (n : ℝ) ^ ((2 : ℝ) / 3)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/160.lean#L60",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-160-02",
+   "label": "Erdos160.erdos_160.better_lower:",
+   "attribution": null,
+   "statement": "Estimate $h(n)$ by finding a better lower bound.",
+   "source_tex": "",
+   "lean": "theorem erdos_160.better_lower:\n    (erdos_160.better_lower.answer =O[atTop] fun n => (erdos_160.h n : ℝ)) ∧\n    ∀ c > 0,\n    (fun (n : ℕ) => exp (c * log n ^ ((1 : ℝ) / 12))) =O[atTop] (fun n => (erdos_160.h n : ℝ)) →\n    ∀ c > 0, (fun (n : ℕ) => exp (c * log n ^ ((1 : ℝ) / 12))) =o[atTop]\n      erdos_160.better_lower.answer",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/160.lean#L71",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

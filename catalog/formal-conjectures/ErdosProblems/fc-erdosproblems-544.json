@@ -1,0 +1,47 @@
+{
+ "key": "fc-erdosproblems-544",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 544",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5",
+ "area": "Combinatorics",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/544",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/544.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-544-01",
+   "label": "Erdos544.erdos_544.parts.i",
+   "attribution": null,
+   "statement": "Show that\n$$R(3,k+1)-R(3,k)\\to\\infty$$\nas $k\\to \\infty$.\n\nA problem of Erdős and Sós.\nThis problem is #8 in Ramsey Theory in the graphs problem collection.",
+   "source_tex": "",
+   "lean": "theorem erdos_544.parts.i :\n    Tendsto (fun k : ℕ ↦ (SimpleGraph.classicalRamsey 3 (k + 1) : ℝ) -\n      (SimpleGraph.classicalRamsey 3 k : ℝ)) atTop atTop",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/544.lean#L42",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-544-02",
+   "label": "Erdos544.erdos_544.parts.ii",
+   "attribution": null,
+   "statement": "Similarly, prove or disprove that\n$$R(3,k+1)-R(3,k)=o(k).$$",
+   "source_tex": "",
+   "lean": "theorem erdos_544.parts.ii :\n    (fun k : ℕ ↦ (SimpleGraph.classicalRamsey 3 (k + 1) : ℝ) -\n      (SimpleGraph.classicalRamsey 3 k : ℝ)) =o[atTop] (fun k : ℕ ↦ (k : ℝ))",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/544.lean#L52",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

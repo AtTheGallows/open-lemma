@@ -1,0 +1,47 @@
+{
+ "key": "fc-wikipedia-multivariablemahlermeasure",
+ "source": "formal-conjectures",
+ "title": "Lawton's Multivariable Mahler Limit and Boyd's Range Conjectures",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Classic Conjectures",
+ "abstract": "",
+ "url": "https://en.wikipedia.org/wiki/Mahler_measure",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/MultivariableMahlerMeasure.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-wikipedia-multivariablemahlermeasure-01",
+   "label": "MultivariableMahlerMeasure.boyd_mahler_measure_set_closed_conjecture",
+   "attribution": null,
+   "statement": "**Boyd's Closedness Conjecture** (1981): $L_\\infty = \\bigcup_{n \\in \\mathbb{N}} L_n$ (which\nequals $\\bigcup_{n \\ge 1} L_n$ since $L_0 \\subseteq L_1$ via constant polynomials) is closed inside\n$\\mathbb{R}$. This implies `LehmerMahlerMeasureProblem.lehmer_mahler_measure_problem`.",
+   "source_tex": "",
+   "lean": "theorem boyd_mahler_measure_set_closed_conjecture :\n    IsClosed (⋃ n, intLogMahlerSet n)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/MultivariableMahlerMeasure.lean#L134",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-wikipedia-multivariablemahlermeasure-02",
+   "label": "MultivariableMahlerMeasure.boyd_mahler_measure_strict_hierarchy_conjecture",
+   "attribution": null,
+   "statement": "**Boyd's Strict Hierarchy Conjecture** (1981): every dimension $n \\ge 1$ satisfies the strict\ninclusion $L_n \\subsetneq L_{n + 1}$ (note $n = 0$ is excluded because $L_0 \\subsetneq L_1$ holds\nunconditionally).",
+   "source_tex": "",
+   "lean": "theorem boyd_mahler_measure_strict_hierarchy_conjecture {n : ℕ} (hn : 1 ≤ n) :\n    intLogMahlerSet n ⊂ intLogMahlerSet (n + 1)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/MultivariableMahlerMeasure.lean#L142",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

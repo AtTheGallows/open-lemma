@@ -1,0 +1,33 @@
+{
+ "key": "fc-oeis-109905",
+ "source": "formal-conjectures",
+ "title": "Conjectures associated with A109905",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "OEIS Conjectures",
+ "abstract": "",
+ "url": "https://oeis.org/A109905",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/109905.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-oeis-109905-01",
+   "label": "OeisA109905.conjecture",
+   "attribution": null,
+   "statement": "$a(n) = 0$ for $n = 1$, $6$, $30$ and $54$. Are there any others?",
+   "source_tex": "",
+   "lean": "theorem conjecture :\n    ∃ n : ℕ, n > 0 ∧ a n = 0 ∧ n ∉ ({1, 6, 30, 54} : Finset ℕ)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/109905.lean#L64",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

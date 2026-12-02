@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-326",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 326",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5 11",
+ "area": "Combinatorics",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/326",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/326.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-326-01",
+   "label": "Erdos326.erdos_326",
+   "attribution": null,
+   "statement": "Does there exist $A = \\{a_1 < a_2 < \\cdots\\} \\subset \\mathbb{N}$ which is a minimal basis of\norder $2$ (i.e. every large integer is the sum of $2$ elements from $A$, and no proper subset of\n$A$ has this property), such that\n$$\\lim_{k\\to\\infty} \\frac{a_k}{k^2} = c$$\nfor some $c \\neq 0$?\n\nErdős and Graham conjectured a negative answer to this question [ErGr80].\n\n\"Minimal basis of order $2$\" is formalised as `Minimal` for the predicate\n`Set.IsAsymptoticAddBasisOfOrder · 2` on sets of naturals ordered by inclusion.",
+   "source_tex": "",
+   "lean": "theorem erdos_326 : ∃ (a : ℕ → ℕ), StrictMono a ∧\n    Minimal (fun A : Set ℕ ↦ A.IsAsymptoticAddBasisOfOrder 2) (Set.range a) ∧\n      ∃ (c : ℝ), c ≠ 0 ∧ Tendsto (fun n ↦ (a n : ℝ) / n ^ 2) atTop (𝓝 c)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/326.lean#L52",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

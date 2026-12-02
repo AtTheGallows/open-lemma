@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-640",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 640",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5",
+ "area": "Combinatorics",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/640",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/640.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-640-01",
+   "label": "Erdos640.erdos_640",
+   "attribution": null,
+   "statement": "For every $k \\geq 3$, does there exist $f(k)$ such that every finite graph of chromatic\nnumber at least $f(k)$ has an odd cycle whose vertices induce a graph of chromatic\nnumber at least $k$? The cycle may have chords in the ambient graph.",
+   "source_tex": "",
+   "lean": "theorem erdos_640 :\n    ∀ k : ℕ, 3 ≤ k → ∃ N : ℕ, ∀ n : ℕ, ∀ G : SimpleGraph (Fin n),\n      (N : ℕ∞) ≤ G.chromaticNumber → HasHighChromaticOddCycle G k",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/640.lean#L46",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

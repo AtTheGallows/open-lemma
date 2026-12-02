@@ -1,0 +1,47 @@
+{
+ "key": "fc-oeis-11545",
+ "source": "formal-conjectures",
+ "title": "$a(n)$ is the integer whose decimal digits are the first $n+1$ decimal digits of $\\pi$",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "OEIS Conjectures",
+ "abstract": "",
+ "url": "https://oeis.org/A011545",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/11545.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-oeis-11545-01",
+   "label": "OeisA11545.conjecture1",
+   "attribution": null,
+   "statement": "Wolfgang Haken (1977) conjectured that no term of this sequence is a perfect square,\nand estimated the probability that this conjecture is false to be smaller than $10^-9$.",
+   "source_tex": "",
+   "lean": "theorem conjecture1 : ∀ n, ¬ IsSquare (a n)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/11545.lean#L70",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-oeis-11545-02",
+   "label": "OeisA11545.conjecture2",
+   "attribution": null,
+   "statement": "Number of collisions occurring in a system consisting of an infinitely massive,\nrigid wall at the origin, a ball with mass m stationary at position $x_1 > 0$,\nand a ball with mass $(10^2n)m$ at position $x_2 > x_1$ and rolling toward the origin,\nassuming perfectly elastic collisions and no friction.\n\nStrictly speaking, this property, which is equivalent to the statement that the interval\n$(m\\pi, \\pi/\\textrm{arctan}(1/m))$ does not contain an integer for all $m = 10^n$, is not\nknown to be true for sure. In other words, we do not know for certain that A332045 does not\ncontain a power of $10$.",
+   "source_tex": "",
+   "lean": "theorem conjecture2 :\n    ∀ n : ℕ, ¬ ∃ (k : ℤ),\n      (Real.pi * (10 : ℝ) ^ n.cast < k.cast) ∧\n      (k.cast < Real.pi / Real.arctan (1 / (10 : ℝ) ^ n.cast))",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/11545.lean#L85",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

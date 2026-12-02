@@ -1,0 +1,47 @@
+{
+ "key": "fc-arxiv-math-0301027-finitegenerationofcohomology",
+ "source": "formal-conjectures",
+ "title": "Finite generation of the cohomology of finite-dimensional Hopf algebras",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 16 18",
+ "area": "Algebra",
+ "subarea": "Formalized Papers",
+ "abstract": "",
+ "url": "https://arxiv.org/abs/math/0301027",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Arxiv/math.0301027/FiniteGenerationOfCohomology.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-arxiv-math-0301027-finitegenerationofcohomology-01",
+   "label": "HopfAlgebraCohomology.cohomologyRing_finiteType",
+   "attribution": null,
+   "statement": "**Finite generation conjecture** (Etingof–Ostrik, Conjecture 2.18, algebra part).\nFor every finite-dimensional Hopf algebra $A$ over a field $k$, the cohomology ring\n$H^*(A, k) = \\mathrm{Ext}^*_A(k, k)$ is a finitely generated $k$-algebra.",
+   "source_tex": "",
+   "lean": "theorem cohomologyRing_finiteType : Algebra.FiniteType k (cohomologyRing k A)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Arxiv/math.0301027/FiniteGenerationOfCohomology.lean#L96",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-arxiv-math-0301027-finitegenerationofcohomology-02",
+   "label": "HopfAlgebraCohomology.cohomology_finite",
+   "attribution": null,
+   "statement": "**Finite generation conjecture** (Etingof–Ostrik, Conjecture 2.18, module part).\nFor every finite-dimensional Hopf algebra $A$ over a field $k$ and every finite-dimensional\n$A$-module $M$, the cohomology $H^*(A, M) = \\mathrm{Ext}^*_A(k, M)$ is a finitely generated module\nover $H^*(A, k)$.",
+   "source_tex": "",
+   "lean": "theorem cohomology_finite (M : ModuleCat.{u} A) [FiniteDimensional k M] :\n    Module.Finite (cohomologyRing k A) (cohomology k A M)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Arxiv/math.0301027/FiniteGenerationOfCohomology.lean#L104",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

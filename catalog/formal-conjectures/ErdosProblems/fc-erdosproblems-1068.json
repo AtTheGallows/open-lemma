@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-1068",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 1068",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5",
+ "area": "Combinatorics",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/1068",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/1068.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-1068-01",
+   "label": "Erdos1068.erdos_1068",
+   "attribution": null,
+   "statement": "Does every graph with chromatic number $\\aleph_1$ contain a countable subgraph which is\ninfinitely connected?",
+   "source_tex": "",
+   "lean": "theorem erdos_1068 :\n    ∀ (V : Type) (G : SimpleGraph V), G.chromaticCardinal = ℵ_  1 →\n      ∃ s : Set V, s.Countable ∧ InfinitelyConnected (G.induce s)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/1068.lean#L37",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

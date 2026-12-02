@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-856",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 856",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/856",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/856.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-856-01",
+   "label": "Erdos856.erdos_856",
+   "attribution": null,
+   "statement": "Let $k\\geq 3$ and $f_k(N)$ be the maximum value of $\\sum_{n\\in A}\\frac{1}{n}$, where $A$ ranges\nover all subsets of $\\{1,\\ldots,N\\}$ which contain no subset of size $k$ with the same pairwise\nleast common multiple.\n\nEstimate $f_k(N)$.\n\nThis is the question of Erdős [Er70, p. 127]. We read \"estimate\" as\n$f_k(N) = \\Theta(\\text{answer})$ as $N \\to \\infty$, for each fixed $k$.",
+   "source_tex": "",
+   "lean": "theorem erdos_856 (k : ℕ) (hk : 3 ≤ k) :\n    f k =Θ[atTop] erdos_856.answer k",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/856.lean#L87",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

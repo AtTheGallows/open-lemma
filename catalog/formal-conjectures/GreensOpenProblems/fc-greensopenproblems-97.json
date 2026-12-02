@@ -1,0 +1,61 @@
+{
+ "key": "fc-greensopenproblems-97",
+ "source": "formal-conjectures",
+ "title": "Ben Green's Open Problem 97",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5",
+ "area": "Combinatorics",
+ "subarea": "Green's Open Problems",
+ "abstract": "",
+ "url": "https://people.maths.ox.ac.uk/greenbj/papers/open-problems.pdf#problem.97",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/GreensOpenProblems/97.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-greensopenproblems-97-01",
+   "label": "Green97.green_97",
+   "attribution": null,
+   "statement": "In how many ways (asymptotically) $Q(n)$ may $n$ non-attacking queens be placed on an\n$n \\times n$ chessboard?\n\nThis is the $n$-queens problem, see [Gr24, Problem 97]. We read \"asymptotically\" as: find an\nexplicit function `green_97.answer` with $Q(n) \\sim$ `green_97.answer n`. The function\n$n \\mapsto Q(n)$ itself is not an explicit answer. [Gr24] notes that an asymptotic \"rather than\nan asymptotic for the log\" is open. What is known is $Q(n) = ((1+o(1))\\, n e^{-\\alpha})^n$ for a\nconstant $1.94 < \\alpha < 1.9449$ [Si23], see `green_97.variants.simkin`.",
+   "source_tex": "",
+   "lean": "theorem green_97 :\n    (fun n : ℕ ↦ (numQueens n : ℝ)) ~[atTop] green_97.answer",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/GreensOpenProblems/97.lean#L122",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-greensopenproblems-97-02",
+   "label": "Green97.green_97.variants.alpha",
+   "attribution": null,
+   "statement": "Find an explicit value for the constant $\\alpha$ of `green_97.variants.simkin`, that is, the\nnumber with $Q(n)^{1/n}/n \\to e^{-\\alpha}$.\n\n[Gr24] writes that \"an explicit solution remains an open problem\". The value $\\alpha$ is the\nsolution of an entropy optimisation problem [Si23]. As for `green_97`, an explicit closed form is\nintended.",
+   "source_tex": "",
+   "lean": "theorem green_97.variants.alpha :\n    Tendsto (fun n : ℕ ↦ (numQueens n : ℝ) ^ ((1 : ℝ) / n) / n) atTop\n      (𝓝 (Real.exp (-green_97.variants.alpha.answer)))",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/GreensOpenProblems/97.lean#L154",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-greensopenproblems-97-03",
+   "label": "Green97.green_97.variants.toroidal",
+   "attribution": null,
+   "statement": "Find an asymptotic for the number $T(n)$ of toroidal $n$-queens configurations, for\n$n \\equiv 1, 5 \\pmod 6$.\n\n[Gr24] writes, after the result of [BoKe21], that the problem of \"obtaining an asymptotic (rather\nthan an asymptotic for the log) remains open\". [BoKe21] proved the asymptotic of the logarithm, see\n`green_97.variants.bowtell_keevash`. We read \"asymptotic\" as for `green_97`: an explicit function\nis intended.",
+   "source_tex": "",
+   "lean": "theorem green_97.variants.toroidal :\n    (fun n : ℕ ↦ (numToroidalQueens n : ℝ)) ~[toroidalDegrees]\n      green_97.variants.toroidal.answer",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/GreensOpenProblems/97.lean#L182",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

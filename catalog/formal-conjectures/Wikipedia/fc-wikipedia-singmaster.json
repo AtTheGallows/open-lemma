@@ -1,0 +1,33 @@
+{
+ "key": "fc-wikipedia-singmaster",
+ "source": "formal-conjectures",
+ "title": "Singmaster's conjecture",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Classic Conjectures",
+ "abstract": "",
+ "url": "https://en.wikipedia.org/wiki/Singmaster%27s_conjecture",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/Singmaster.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-wikipedia-singmaster-01",
+   "label": "Singmaster.singmaster:",
+   "attribution": null,
+   "statement": "Singmaster's conjecture: the number of times any number $t > 1$ appears in\nPascal's triangle is bounded.",
+   "source_tex": "",
+   "lean": "theorem singmaster: ∃ (C : ℕ), ∀ (t : ℕ), t > 1 →\n    (Singmaster.solutions t).Finite ∧ (Singmaster.solutions t).ncard ≤ C",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/Singmaster.lean#L49",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "key": "fc-paper-weaktiling",
+ "source": "formal-conjectures",
+ "title": "Weak tiling problems",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 42 46",
+ "area": "Analysis & Dynamics",
+ "subarea": "Formalized Papers",
+ "abstract": "",
+ "url": "https://arxiv.org/abs/2506.23631",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Paper/WeakTiling.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-paper-weaktiling-01",
+   "label": "WeakTiling.problem_4_2",
+   "attribution": null,
+   "statement": "**Problem 4.2.** Let $\\Omega \\subset \\mathbb{R}$ be a finite union of three or more\n    intervals. If $\\Omega$ weakly tiles its complement, must it also tile its complement\n    properly?",
+   "source_tex": "",
+   "lean": "theorem problem_4_2 :\n    ∀ (n : ℕ) (_ : 3 ≤ n) (Ω : Set ℝ)\n      (_ : IsUnionOfNIntervals n Ω) (ν : Measure ℝ) (_ : IsWeakTilingMeasure Ω ν),\n      ∃ T : Set ℝ, IsProperTiling Ω T",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Paper/WeakTiling.lean#L99",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "key": "fc-paper-partitionparity",
+ "source": "formal-conjectures",
+ "title": "Parities of partition numbers",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Formalized Papers",
+ "abstract": "",
+ "url": "https://www.jstor.org/stable/2003251",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Paper/PartitionParity.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-paper-partitionparity-01",
+   "label": "PartitionParity.parkin_shanks",
+   "attribution": null,
+   "statement": "The natural density of `n` where the partition number `p(n)` is even (resp. odd) exists and\nequals `1/2`.",
+   "source_tex": "",
+   "lean": "theorem parkin_shanks :\n    {n : ℕ | Even (partitionNumber n)}.HasDensity (1 / 2) ∧\n    {n : ℕ | Odd (partitionNumber n)}.HasDensity (1 / 2)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Paper/PartitionParity.lean#L75",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-paper-partitionparity-02",
+   "label": "PartitionParity.ono.polynomial",
+   "attribution": null,
+   "statement": "Ono's conjecture, as stated in Section 1 of Ono–Swaminathan: if `g` is a nonconstant\ninteger-valued polynomial that is eventually positive, then `p(g(n))` is even for infinitely many\n`n` and odd for infinitely many `n`.",
+   "source_tex": "",
+   "lean": "theorem ono.polynomial (g : ℚ[X]) (hg : 0 < g.natDegree)\n    (hint : ∀ n : ℕ, ∃ k : ℤ, g.eval (n : ℚ) = k)\n    (hpos : ∀ᶠ n : ℕ in atTop, 0 < g.eval (n : ℚ)) :\n    {n : ℕ | Even (partitionNumber ⌊g.eval (n : ℚ)⌋₊)}.Infinite ∧\n    {n : ℕ | Odd (partitionNumber ⌊g.eval (n : ℚ)⌋₊)}.Infinite",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Paper/PartitionParity.lean#L205",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "key": "fc-oeis-113213",
+ "source": "formal-conjectures",
+ "title": "Smallest number $m$ such that $2^n - m$ and $2^n + m$ are primes",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "OEIS Conjectures",
+ "abstract": "",
+ "url": "https://oeis.org/A113213",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/113213.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-oeis-113213-01",
+   "label": "OeisA113213.conjecture",
+   "attribution": null,
+   "statement": "Conjecture: $a(n) = O(n^3)$.\n\nThe source defines $a(n)$ as the least $m$ with $2^n - m$ and $2^n + m$ prime, so it\nimplicitly asserts that such an $m$ exists. Since `a n = 0` when no such $m$ exists, the\nexistence of a prime pair is stated explicitly for all sufficiently large $n$.",
+   "source_tex": "",
+   "lean": "theorem conjecture :\n    (∀ᶠ n : ℕ in Filter.atTop, ∃ m, (2 ^ n - m).Prime ∧ (2 ^ n + m).Prime) ∧\n    (fun n : ℕ => (a n : ℝ)) =O[Filter.atTop] (fun n : ℕ => (n ^ 3 : ℝ))",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/113213.lean#L66",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

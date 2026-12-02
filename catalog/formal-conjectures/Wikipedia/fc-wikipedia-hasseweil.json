@@ -1,0 +1,47 @@
+{
+ "key": "fc-wikipedia-hasseweil",
+ "source": "formal-conjectures",
+ "title": "The Hasse--Weil conjecture for elliptic curves",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11 14",
+ "area": "Number Theory",
+ "subarea": "Classic Conjectures",
+ "abstract": "",
+ "url": "https://en.wikipedia.org/wiki/Hasse%E2%80%93Weil_zeta_function#Hasse%E2%80%93Weil_conjecture",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/HasseWeil.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-wikipedia-hasseweil-01",
+   "label": "HasseWeil.exists_hasMeromorphicContinuation",
+   "attribution": null,
+   "statement": "The $L$-series of an elliptic curve over a number field has a meromorphic continuation to\n$\\mathbb{C}$. This is the **Hasse--Weil conjecture** in the form stated in [Wikipedia], and a weak\nform of [Gross2011], Conjecture 2.7. It is also what the Birch and Swinnerton-Dyer conjecture rests\non, as the hypothesis of [Gross2011], Conjecture 2.10.",
+   "source_tex": "",
+   "lean": "theorem exists_hasMeromorphicContinuation (E : WeierstrassCurve K) [E.IsElliptic] :\n    ∃ L, HasMeromorphicContinuation E L",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/HasseWeil.lean#L95",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-wikipedia-hasseweil-02",
+   "label": "HasseWeil.exists_hasAnalyticContinuation",
+   "attribution": null,
+   "statement": "The **Hasse--Weil conjecture** ([Tate1966], p. 416; [Gross2011], Conjecture 2.7): the\n$L$-series of an elliptic curve over a number field has an analytic continuation to $\\mathbb{C}$.",
+   "source_tex": "",
+   "lean": "theorem exists_hasAnalyticContinuation (E : WeierstrassCurve K) [E.IsElliptic] :\n    ∃ L, HasAnalyticContinuation E L",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/HasseWeil.lean#L103",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

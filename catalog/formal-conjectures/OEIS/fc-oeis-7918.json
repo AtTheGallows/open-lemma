@@ -1,0 +1,47 @@
+{
+ "key": "fc-oeis-7918",
+ "source": "formal-conjectures",
+ "title": "Least prime $\\ge n$",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "OEIS Conjectures",
+ "abstract": "",
+ "url": "https://oeis.org/A007918",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/7918.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-oeis-7918-01",
+   "label": "OeisA7918.conjecture1",
+   "attribution": null,
+   "statement": "According to the \"k-tuple\" conjecture, $a(n)$ is the initial term of the\nlexicographically earliest increasing arithmetic progression of $n$ primes;\nthe corresponding common differences are given by A061558.",
+   "source_tex": "",
+   "lean": "theorem conjecture1 (n : ℕ) (hn : 0 < n) :\n    a n = sInf { p0 : ℕ | ∃ d : ℕ, isApOfNPrimes n p0 d }",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/7918.lean#L82",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-oeis-7918-02",
+   "label": "OeisA7918.conjecture2",
+   "attribution": null,
+   "statement": "If $n > 1$, then $a(n) < n^{n^{1/n}}$.\n- Thomas Ordowski, Feb 23 2023",
+   "source_tex": "",
+   "lean": "theorem conjecture2 (n : ℕ) (hn : 1 < n) :\n    (a n : ℝ) < (n : ℝ) ^ ((n : ℝ) ^ (1 / (n : ℝ)))",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/7918.lean#L91",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

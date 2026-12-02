@@ -1,0 +1,33 @@
+{
+ "key": "fc-greensopenproblems-22",
+ "source": "formal-conjectures",
+ "title": "Green's Open Problem 22",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5 11",
+ "area": "Combinatorics",
+ "subarea": "Green's Open Problems",
+ "abstract": "",
+ "url": "https://people.maths.ox.ac.uk/greenbj/papers/open-problems.pdf#problem.22",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/GreensOpenProblems/22.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-greensopenproblems-22-01",
+   "label": "Green22.green_22",
+   "attribution": null,
+   "statement": "If $\\{1, \\ldots, N\\}$ is $r$-coloured then, for $N \\geqslant N_0(r)$, there are integers\n$x, y \\geqslant 3$ such that $x + y, xy$ have the same colour.\n\nFind reasonable bounds for $N_0(r)$. The goal is to improve upon the Green-Sawhney bound.",
+   "source_tex": "",
+   "lean": "theorem green_22 :\n    ∀ᶠ r in atTop, N₀ r ≤ green_22.answer r ∧\n    green_22.answer =o[atTop] GreenSawhneyBound",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/GreensOpenProblems/22.lean#L76",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

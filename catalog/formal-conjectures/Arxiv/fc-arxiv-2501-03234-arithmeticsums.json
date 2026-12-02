@@ -1,0 +1,89 @@
+{
+ "key": "fc-arxiv-2501-03234-arithmeticsums",
+ "source": "formal-conjectures",
+ "title": "An Arithmetic Sum Associated with the Classical Theta Function",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Formalized Papers",
+ "abstract": "",
+ "url": "https://arxiv.org/abs/2501.03234",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Arxiv/2501.03234/ArithmeticSumS.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-arxiv-2501-03234-arithmeticsums-01",
+   "label": "Arxiv.«2501.03234».conjecture_1_1",
+   "attribution": null,
+   "statement": "**Conjecture 1.1**: For any odd prime $k$, the sum associated with the classical theta function $θ_3$,\n$S(k)$ is positive.",
+   "source_tex": "",
+   "lean": "theorem conjecture_1_1 (k : ℕ) (hprim : k.Prime) (hodd : Odd k) : 0 < S k",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Arxiv/2501.03234/ArithmeticSumS.lean#L65",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-arxiv-2501-03234-arithmeticsums-02",
+   "label": "Arxiv.«2501.03234».conjecture_4_1",
+   "attribution": null,
+   "statement": "**Conjecture 4.1**: For any prime $k$ larger than $5$, $S(k) > k$.",
+   "source_tex": "",
+   "lean": "theorem conjecture_4_1 (k : ℕ) (hprim : k.Prime) (hodd : Odd k) (hgt : k > 5) : k < S k",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Arxiv/2501.03234/ArithmeticSumS.lean#L72",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-arxiv-2501-03234-arithmeticsums-03",
+   "label": "Arxiv.«2501.03234».conjecture_4_2",
+   "attribution": null,
+   "statement": "**Conjecture 4.2**: For any prime $k$ larger than $233$, $S(k) > 2k$.",
+   "source_tex": "",
+   "lean": "theorem conjecture_4_2 (k : ℕ) (hprim : k.Prime) (hodd : Odd k) (hgt : k > 233) : 2 * k < S k",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Arxiv/2501.03234/ArithmeticSumS.lean#L79",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-arxiv-2501-03234-arithmeticsums-04",
+   "label": "Arxiv.«2501.03234».conjecture_4_3",
+   "attribution": null,
+   "statement": "**Conjecture 4.3**: For any prime $k$ larger than $3119$, $S(k) > 3k$.",
+   "source_tex": "",
+   "lean": "theorem conjecture_4_3 (k : ℕ) (hprim : k.Prime) (hodd : Odd k) (hgt : k > 3119) : 3 * k < S k",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Arxiv/2501.03234/ArithmeticSumS.lean#L86",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-arxiv-2501-03234-arithmeticsums-05",
+   "label": "Arxiv.«2501.03234».conjecture_4_4",
+   "attribution": null,
+   "statement": "**Conjecture 4.4**: Given a natural number $n ∈ ℕ$, for all large enough odd prime $k$ (depending on $n$),\n$nk < S(k)$.",
+   "source_tex": "",
+   "lean": "theorem conjecture_4_4 (n : ℕ) : ∀ᶠ (k : ℕ) in Filter.atTop, k.Prime → Odd k → n * k < S k",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Arxiv/2501.03234/ArithmeticSumS.lean#L94",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

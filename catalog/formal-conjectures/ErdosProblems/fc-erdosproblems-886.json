@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-886",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 886",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/886",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/886.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-886-01",
+   "label": "Erdos886.erdos_886",
+   "attribution": null,
+   "statement": "Let $\\epsilon>0$. Is it true that, for all large $n$, the number of divisors of $n$ in\n$(n^{1/2},n^{1/2}+n^{1/2-\\epsilon})$ is $O_\\epsilon(1)$?\n\nErdős attributes this conjecture to Ruzsa.",
+   "source_tex": "",
+   "lean": "theorem erdos_886 :\n    ∀ ε > 0, ∃ K : ℕ, ∀ᶠ n in atTop, (Erdos886Divisors n ε 1).card ≤ K",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/886.lean#L49",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

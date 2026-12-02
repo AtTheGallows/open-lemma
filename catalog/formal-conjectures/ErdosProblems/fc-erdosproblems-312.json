@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-312",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 312",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5 11",
+ "area": "Combinatorics",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/312",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/312.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-312-01",
+   "label": "Erdos312.erdos_312",
+   "attribution": null,
+   "statement": "Does there exist a constant `c > 0` such that, for any `K > 1`, whenever `A` is a sufficiently large\nfinite multiset of integers with $\\sum_{n \\in A} 1/n > K$ there exists some $S \\subseteq A$ such that\n$1 - \\exp(-(c*K)) < \\sum_{n \\in S} 1/n \\le 1$?",
+   "source_tex": "",
+   "lean": "theorem erdos_312 :\n    ∃ (c : ℝ), 0 < c ∧\n      ∀ (K : ℝ), 1 < K →\n        ∃ (N₀ : ℕ),\n          ∀ (n : ℕ) (a : Fin n → ℕ),\n            (n ≥ N₀ ∧ (∑ i : Fin n, (a i : ℝ)⁻¹) > K) →\n              ∃ (S : Finset (Fin n)),\n                1 - Real.exp (-(c * K)) < (∑ i ∈ S, (a i : ℝ)⁻¹) ∧\n                ∑ i ∈ S, (a i : ℝ)⁻¹ ≤ 1",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/312.lean#L36",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

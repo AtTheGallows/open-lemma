@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-200",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 200",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5 11",
+ "area": "Combinatorics",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/200",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/200.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-200-01",
+   "label": "Erdos200.erdos_200",
+   "attribution": null,
+   "statement": "Does the longest arithmetic progression of primes in $\\{1,\\ldots,N\\}$ have length $o(\\log N)$?",
+   "source_tex": "",
+   "lean": "theorem erdos_200 :\n    (fun n => (longestPrimeArithmeticProgressions n : ℝ)) =o[atTop] (fun n => log n)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/200.lean#L42",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "key": "fc-paper-eisenbudgreenharris",
+ "source": "formal-conjectures",
+ "title": "The Eisenbud-Green-Harris conjecture",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 13",
+ "area": "Algebra",
+ "subarea": "Formalized Papers",
+ "abstract": "",
+ "url": "https://www.ams.org/journals/bull/1996-33-03/S0273-0979-96-00666-0/S0273-0979-96-00666-0.pdf",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Paper/EisenbudGreenHarris.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-paper-eisenbudgreenharris-01",
+   "label": "EisenbudGreenHarris.eisenbud_green_harris",
+   "attribution": null,
+   "statement": "**The Eisenbud-Green-Harris conjecture.** Let $I \\subseteq k[x_1, \\dots, x_n]$ be a homogeneous\nideal containing a regular sequence of forms of degrees $d_1 \\le \\dots \\le d_c$. Then there is a\nlex ideal $L$ such that $I$ has the same Hilbert function as $L + (x_1^{d_1}, \\dots, x_c^{d_c})$.",
+   "source_tex": "",
+   "lean": "theorem eisenbud_green_harris {c : ℕ} (hc : c ≤ n) (d : Fin c → ℕ) (hd : Monotone d)\n    (I : Ideal (MvPolynomial (Fin n) k))\n    (hI : I.IsHomogeneous (homogeneousSubmodule (Fin n) k))\n    (f : Fin c → MvPolynomial (Fin n) k) (hfd : ∀ i, (f i).IsHomogeneous (d i))\n    (hfI : ∀ i, f i ∈ I)\n    (hf : RingTheory.Sequence.IsRegular (MvPolynomial (Fin n) k) (List.ofFn f)) :\n    ∃ L : Ideal (MvPolynomial (Fin n) k), IsLexIdeal L ∧\n      ∀ e, hilbertFunction I e = hilbertFunction (L + purePowersIdeal hc d) e",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Paper/EisenbudGreenHarris.lean#L92",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

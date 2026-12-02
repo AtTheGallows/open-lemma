@@ -1,0 +1,47 @@
+{
+ "key": "fc-erdosproblems-967",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 967",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11 30",
+ "area": "Number Theory",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/967",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/967.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-967-01",
+   "label": "Erdos967.erdos_967.variants.finite",
+   "attribution": null,
+   "statement": "It remains open whether this is true for every finite sequence of integers.",
+   "source_tex": "",
+   "lean": "theorem erdos_967.variants.finite :\n    ∀ A : Finset ℕ, (∀ n ∈ A, 1 < n) → ∀ t : ℝ, 1 + (∑ n ∈ A, summand t n) ≠ 0",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/967.lean#L75",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-967-02",
+   "label": "Erdos967.erdos_967.variants.two_three_five",
+   "attribution": null,
+   "statement": "A question of Erdős and Ingham [ErIn64]. The simplest case they could not decide this question\nfor was the finite sequence $\\{2,3,5\\}$.",
+   "source_tex": "",
+   "lean": "theorem erdos_967.variants.two_three_five :\n    ∀ t : ℝ, 1 + (∑ n ∈ ({2, 3, 5} : Finset ℕ), summand t n) ≠ 0",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/967.lean#L84",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

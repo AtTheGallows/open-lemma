@@ -1,0 +1,47 @@
+{
+ "key": "fc-wikipedia-diophantinetuple",
+ "source": "formal-conjectures",
+ "title": "Diophantine $m$-tuples",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Classic Conjectures",
+ "abstract": "",
+ "url": "https://en.wikipedia.org/wiki/Diophantine_quintuple",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/DiophantineTuple.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-wikipedia-diophantinetuple-01",
+   "label": "DiophantineTuple.hasUniqueExtension_of_forall",
+   "attribution": null,
+   "statement": "The \"strong Diophantine 5-tuple conjecture\", so-called because it implies the Diophantine\n5-tuple theorem (see `noIntegralDiophantineFiveTuple_of_hasUniqueExtensionOfForall`). [Du]",
+   "source_tex": "",
+   "lean": "theorem hasUniqueExtension_of_forall : HasUniqueExtensionOfForall",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/DiophantineTuple.lean#L182",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-wikipedia-diophantinetuple-02",
+   "label": "DiophantineTuple.rational_7_tuple",
+   "attribution": null,
+   "statement": "Does there exist a rational Diophantine 7-tuple? [Du16]",
+   "source_tex": "",
+   "lean": "theorem rational_7_tuple :\n    ∃ t, IsRationalDiophantineTuple t ∧ t.card = 7",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/DiophantineTuple.lean#L253",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

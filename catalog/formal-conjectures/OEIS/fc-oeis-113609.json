@@ -1,0 +1,33 @@
+{
+ "key": "fc-oeis-113609",
+ "source": "formal-conjectures",
+ "title": "Number of prime powers $q<=n$ such that also $q+2$ is a prime power",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "OEIS Conjectures",
+ "abstract": "",
+ "url": "https://oeis.org/A113609",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/113609.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-oeis-113609-01",
+   "label": "OeisA113609.conjecture",
+   "attribution": null,
+   "statement": "(25,27) is the smallest pair of prime powers (q,q+2) such that both q and q+2 are not primes,\nconjecture: there are more (but not < 10^6).",
+   "source_tex": "",
+   "lean": "theorem conjecture :\n  ∃ q ≥ 1000000,\n    IsOeisPrimePower q ∧ IsOeisPrimePower (q + 2) ∧\n    ¬ q.Prime ∧ ¬ (q + 2).Prime",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/113609.lean#L70",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

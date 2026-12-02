@@ -1,0 +1,33 @@
+{
+ "key": "fc-wikipedia-petersencoloringconjecture",
+ "source": "formal-conjectures",
+ "title": "The Petersen colouring conjecture (Jaeger 1988)",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5",
+ "area": "Combinatorics",
+ "subarea": "Classic Conjectures",
+ "abstract": "",
+ "url": "https://en.wikipedia.org/wiki/Petersen_graph#Petersen_coloring_conjecture",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/PetersenColoringConjecture.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-wikipedia-petersencoloringconjecture-01",
+   "label": "PetersenColoringConjecture.petersen_coloring_conjecture",
+   "attribution": null,
+   "statement": "**The Petersen colouring conjecture (Jaeger 1988).**\n\nEvery bridgeless cubic graph has a Petersen colouring: an edge colouring by the edges of the\nPetersen graph such that the three edges at each vertex are mapped onto the three edges at\nsome vertex of the Petersen graph. Jaeger showed that this conjecture implies both the\nBerge–Fulkerson conjecture and the cycle double cover conjecture.",
+   "source_tex": "",
+   "lean": "theorem petersen_coloring_conjecture :\n    ∀ {V : Type} [Fintype V] [DecidableEq V] (G : SimpleGraph V) [DecidableRel G.Adj],\n      (∀ v, G.degree v = 3) → G.IsBridgeless →\n      ∃ φ : Sym2 V → Sym2 PetersenVertex, IsPetersenColoring G φ",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/PetersenColoringConjecture.lean#L63",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

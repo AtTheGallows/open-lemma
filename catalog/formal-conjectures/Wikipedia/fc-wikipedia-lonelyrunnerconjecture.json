@@ -1,0 +1,33 @@
+{
+ "key": "fc-wikipedia-lonelyrunnerconjecture",
+ "source": "formal-conjectures",
+ "title": "Lonely runner conjecture",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Classic Conjectures",
+ "abstract": "",
+ "url": "https://en.wikipedia.org/wiki/Lonely_runner_conjecture",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/LonelyRunnerConjecture.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-wikipedia-lonelyrunnerconjecture-01",
+   "label": "LonelyRunnerConjecture.lonely_runner_conjecture",
+   "attribution": null,
+   "statement": "Consider $n$ runners on a circular track of unit length. At the initial time\n$t = 0$, all runners are at the same position and start to run; the runners'\nspeeds are constant, all distinct, and may be negative. A runner is said to be\nlonely at time $t$ if they are at a distance (measured along the circle) of at\nleast $\\frac 1 n$ from every other runner. The lonely runner conjecture states that each\nrunner is lonely at some time, no matter the choice of speeds.",
+   "source_tex": "",
+   "lean": "theorem lonely_runner_conjecture (n : ℕ)\n    (speed : Fin n ↪ ℝ) (lonely : Fin n → ℝ → Prop)\n    (lonely_def :\n      ∀ r t, lonely r t ↔\n        ∀ r2 : Fin n, r2 ≠ r →\n        dist (t * speed r : UnitAddCircle) (t * speed r2) ≥ 1 / n)\n    (r : Fin n) : ∃ t ≥ 0, lonely r t",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/LonelyRunnerConjecture.lean#L39",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "key": "fc-oeis-93818",
+ "source": "formal-conjectures",
+ "title": "$\\gcd(\\mathrm{numerator}(H_n), n!)$",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "OEIS Conjectures",
+ "abstract": "",
+ "url": "https://oeis.org/A093818",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/93818.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-oeis-93818-01",
+   "label": "OeisA93818.conjecture",
+   "attribution": null,
+   "statement": "Conjecture: Every odd prime occurs as a term in the sequence.",
+   "source_tex": "",
+   "lean": "theorem conjecture (p : ℕ) (hp : p.Prime) (hp_odd : p ≠ 2) : ∃ n > 0, a n = p",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/93818.lean#L61",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

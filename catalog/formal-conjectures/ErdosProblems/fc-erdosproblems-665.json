@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-665",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 665",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5",
+ "area": "Combinatorics",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/665",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/665.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-665-01",
+   "label": "Erdos665.erdos_665",
+   "attribution": null,
+   "statement": "A pairwise balanced design for $\\{1,\\ldots,n\\}$ is a collection of sets $A_1,\\ldots,A_m\\subseteq\n\\{1,\\ldots,n\\}$ such that $2\\leq \\lvert A_i\\rvert <n$ and every pair of distinct elements $x,y\\in\n\\{1,\\ldots,n\\}$ is contained in exactly one $A_i$. Is there a constant $C>0$ and, for all large $n$,\na pairwise balanced design such that\n$$\\lvert A_i\\rvert > n^{1/2}-C$$\nfor all $1\\leq i\\leq m$?",
+   "source_tex": "",
+   "lean": "theorem erdos_665 :\n    ∃ C : ℝ, 0 < C ∧ ∀ᶠ n : ℕ in atTop,\n    ∃ H : Finset (Finset (Fin n)), H.IsPairwiseBalancedDesign ∧\n      ∀ e ∈ H, e.card < n ∧ Real.sqrt n - C < e.card",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/665.lean#L48",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

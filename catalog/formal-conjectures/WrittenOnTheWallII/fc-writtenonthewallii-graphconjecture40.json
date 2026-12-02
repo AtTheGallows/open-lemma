@@ -1,0 +1,33 @@
+{
+ "key": "fc-writtenonthewallii-graphconjecture40",
+ "source": "formal-conjectures",
+ "title": "Written on the Wall II - Conjecture 40",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5",
+ "area": "Combinatorics",
+ "subarea": "Written on the Wall II",
+ "abstract": "",
+ "url": "http://cms.dt.uh.edu/faculty/delavinae/research/wowII/",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/WrittenOnTheWallII/GraphConjecture40.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-writtenonthewallii-graphconjecture40-01",
+   "label": "WrittenOnTheWallII.GraphConjecture40.conjecture40",
+   "attribution": null,
+   "statement": "WOWII Conjecture 40\n\nFor a nontrivial connected graph `G` the size `f(G)` of a largest induced forest\nsatisfies `f(G) ≥ ceil((p(G) + b(G) + 1)/2)` where `p(G)` is the path cover\nnumber and `b(G)` is the largest induced bipartite subgraph size.",
+   "source_tex": "",
+   "lean": "theorem conjecture40 (h_conn : G.Connected) (h_nontrivial : 1 < Fintype.card α) :\n    ⌈(((pathCoverNumber G : ℝ) + b G + 1) / 2)⌉ ≤  G.largestInducedForestSize",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/WrittenOnTheWallII/GraphConjecture40.lean#L44",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

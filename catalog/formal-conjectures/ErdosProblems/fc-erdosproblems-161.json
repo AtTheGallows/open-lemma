@@ -1,0 +1,47 @@
+{
+ "key": "fc-erdosproblems-161",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 161",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5",
+ "area": "Combinatorics",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/161",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/161.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-161-01",
+   "label": "Erdos161.erdos_161.parts.i",
+   "attribution": null,
+   "statement": "Let $\\alpha\\in[0,1/2)$ and $n,t\\geq 1$. Let $F^{(t)}(n,\\alpha)$ be the smallest $m$ such that we can\n$2$-colour the edges of the complete $t$-uniform hypergraph on $n$ vertices such that if $X\\subseteq\n[n]$ with $\\lvert X\\rvert \\geq m$ then there are at least $\\alpha \\binom{\\lvert X\\rvert}{t}$ many\n$t$-subsets of $X$ of each colour. For fixed $n,t$ as we change $\\alpha$ from $0$ to $1/2$ does\n$F^{(t)}(n,\\alpha)$ increase continuously or are there jumps? Only one jump?\n\nHere growth is compared up to constant factors as $n\\to\\infty$. At $\\alpha=0$,\neach color must occur, following the source's Ramsey convention.",
+   "source_tex": "",
+   "lean": "theorem erdos_161.parts.i :\n    ∀ t : ℕ, 1 ≤ t →\n      {p | p.1 ∈ Set.Ico (0 : ℝ) (1 / 2) ∧ p.2 ∈ Set.Ico (0 : ℝ) (1 / 2) ∧\n        (fun n ↦ (Hypergraph.balancedColoringThreshold n t p.1 : ℝ)) =Θ[atTop]\n          (fun n ↦ (Hypergraph.balancedColoringThreshold n t p.2 : ℝ))} =\n        erdos_161.parts.i.answer t",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/161.lean#L50",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-161-02",
+   "label": "Erdos161.erdos_161.parts.ii",
+   "attribution": null,
+   "statement": "For fixed $t\\geq 3$, do all positive densities below $1/2$ give the same asymptotic order?",
+   "source_tex": "",
+   "lean": "theorem erdos_161.parts.ii :\n    ∀ t : ℕ, 3 ≤ t → ∀ α β : ℝ,\n    0 < α → α < 1 / 2 → 0 < β → β < 1 / 2 →\n    (fun n ↦ (Hypergraph.balancedColoringThreshold n t α : ℝ)) =Θ[atTop]\n      (fun n ↦ (Hypergraph.balancedColoringThreshold n t β : ℝ))",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/161.lean#L62",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

@@ -1,0 +1,61 @@
+{
+ "key": "fc-greensopenproblems-17",
+ "source": "formal-conjectures",
+ "title": "Ben Green's Open Problem 17",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5 11",
+ "area": "Combinatorics",
+ "subarea": "Green's Open Problems",
+ "abstract": "",
+ "url": "https://people.maths.ox.ac.uk/greenbj/papers/open-problems.pdf#problem.17",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/GreensOpenProblems/17.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-greensopenproblems-17-01",
+   "label": "Green17.green_17.parts.i",
+   "attribution": null,
+   "statement": "Suppose that $A \\subset \\mathbb{F}_3^n$ is a set of density $\\alpha$. Under what conditions on\n$\\alpha$ is $A$ guaranteed to contain a 3-term progression with nonzero common difference in\n$\\{0, 1\\}^n$?\n\nWe read the question as asking for the order of magnitude of the threshold density\n$\\alpha(n) = r(n) / 3^n$, where $r(n)$ is `maxFree n`: every set of density greater than\n$\\alpha(n)$ contains such a progression, and some set of density $\\alpha(n)$ does not. [Gr24]\nnotes that $\\alpha(n) \\to 0$ by the density Hales-Jewett theorem; for the best known bound see\n`green_17.variants.bklm`.",
+   "source_tex": "",
+   "lean": "theorem green_17.parts.i :\n    (fun n : ℕ ↦ (maxFree n : ℝ) / 3 ^ n) =Θ[atTop] green_17.parts.i.answer",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/GreensOpenProblems/17.lean#L101",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-greensopenproblems-17-02",
+   "label": "Green17.green_17.parts.ii",
+   "attribution": null,
+   "statement": "Suppose that $A \\subset \\mathbb{F}_3^n$ is a set of density $\\alpha$. For fixed $\\alpha$, must\n$A$ contain $\\gg_\\alpha 6^n$ 3-term progressions with nonzero common difference in\n$\\{0, 1\\}^n$?\n\nA progression is counted as a pair $(x, d)$, see `numRestrictedAPs`. We read $\\gg_\\alpha 6^n$ as\nat least $c(\\alpha) 6^n$ for all $n \\ge n_0(\\alpha)$. A bound for all $n$ is false: for $n = 1$\nthe set $\\{0, 1\\}$ has density $2/3$ and contains no such progression.",
+   "source_tex": "",
+   "lean": "theorem green_17.parts.ii :\n    ∀ α : ℝ, 0 < α → ∃ c : ℝ, 0 < c ∧ ∀ᶠ n : ℕ in atTop, ∀ A : Finset (𝔽₃ n),\n      α * 3 ^ n ≤ (A.card : ℝ) → c * 6 ^ n ≤ (numRestrictedAPs A : ℝ)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/GreensOpenProblems/17.lean#L115",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-greensopenproblems-17-03",
+   "label": "Green17.green_17.variants.exponential",
+   "attribution": null,
+   "statement": "Is there a constant $c \\in (0, 1)$ such that, for all large $n$, every set\n$A \\subseteq \\mathbb{F}_3^n$ of density at least $(1 - c)^n$ contains a 3-term progression with\nnonzero common difference in $\\{0, 1\\}^n$?\n\n[Gr24] notes that a density $\\alpha \\to 0$ slowly enough forces such a progression, and that\nthis may even hold with $\\alpha = (1-c)^n$ for some $c > 0$. We require $c < 1$, so that\n$(1 - c)^n > 0$.",
+   "source_tex": "",
+   "lean": "theorem green_17.variants.exponential :\n    ∃ c : ℝ, 0 < c ∧ c < 1 ∧ ∀ᶠ n : ℕ in atTop, ∀ A : Finset (𝔽₃ n),\n      (1 - c) ^ n * 3 ^ n ≤ (A.card : ℝ) → HasRestrictedAP A",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/GreensOpenProblems/17.lean#L130",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

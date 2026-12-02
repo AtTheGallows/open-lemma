@@ -1,0 +1,61 @@
+{
+ "key": "fc-erdosproblems-420",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 420",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/420",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/420.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-420-01",
+   "label": "Erdos420.erdos_420.parts.i",
+   "attribution": null,
+   "statement": "If $\\tau(n)$ counts the number of divisors of $n$ then let\n$$F(f,n)=\\frac{\\tau((n+\\lfloor f(n)\\rfloor)!)}{\\tau(n!)}.$$\nIs it true that\n$$\\lim_{n\\to \\infty}F((\\log n)^C,n)=\\infty$$\nfor large $C$?\n\n\"For large $C$\" means for all sufficiently large real $C$. Since $(\\log n)^C$ increases with $C$\nfor $n \\geq 3$ and $F(f,n)$ is nondecreasing in $f(n)$, this is equivalent to asking for one\nsuch $C$.",
+   "source_tex": "",
+   "lean": "theorem erdos_420.parts.i :\n    ∀ᶠ C : ℝ in atTop, Tendsto (F fun m ↦ Real.log m ^ C) atTop atTop",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/420.lean#L98",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-420-02",
+   "label": "Erdos420.erdos_420.parts.ii",
+   "attribution": null,
+   "statement": "Is it true that $F(\\log n,n)$ is everywhere dense in $(1,\\infty)$?\n\nThis asks that every point of $(1,\\infty)$ lies in the closure of the set of values\n$F(\\log n, n)$. Note that $F(f,n) \\geq 1$ always (`Erdos420.one_le_F`).",
+   "source_tex": "",
+   "lean": "theorem erdos_420.parts.ii :\n    Set.Ioi (1 : ℝ) ⊆ closure (Set.range (F fun m ↦ Real.log m))",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/420.lean#L109",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-420-03",
+   "label": "Erdos420.erdos_420.parts.iii",
+   "attribution": null,
+   "statement": "More generally, if $f(n)\\leq \\log n$ is a monotonic function such that $f(n)\\to \\infty$ as\n$n\\to \\infty$, then is $F(f,n)$ everywhere dense?\n\n\"Everywhere dense\" means dense in $(1,\\infty)$, as in `Erdos420.erdos_420.parts.ii`. Asking for\n$f(n) \\leq \\log n$ for all $n$, rather than for all large $n$, gives an equivalent question.",
+   "source_tex": "",
+   "lean": "theorem erdos_420.parts.iii :\n    ∀ f : ℕ → ℝ, Monotone f → (∀ n, f n ≤ Real.log n) → Tendsto f atTop atTop →\n      Set.Ioi (1 : ℝ) ⊆ closure (Set.range (F f))",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/420.lean#L121",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

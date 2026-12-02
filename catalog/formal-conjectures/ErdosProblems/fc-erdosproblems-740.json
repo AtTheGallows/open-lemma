@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-740",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 740: Infinitary version of chromatic number and odd cycles",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5",
+ "area": "Combinatorics",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://erdosproblems.com/740",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/740.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-740-01",
+   "label": "Erdos740.erdos_740",
+   "attribution": null,
+   "statement": "Let $\\mathfrak{m}$ be an infinite cardinal and $G$ be a graph with chromatic number $\\mathfrak{m}$.\nLet $r\\geq 1$. Must $G$ contain a subgraph of chromatic number $\\mathfrak{m}$ which does not contain\nany odd cycle of length $\\leq r$?",
+   "source_tex": "",
+   "lean": "theorem erdos_740 :\n    ∀ (V : Type*) (G : SimpleGraph V),\n      ℵ₀ ≤ G.chromaticCardinal →\n        ∀ (r : ℕ),\n          ∃ (H : G.Subgraph), H.coe.chromaticCardinal = G.chromaticCardinal ∧\n            NoShortOddCycle H.coe r",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/740.lean#L42",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

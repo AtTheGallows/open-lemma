@@ -1,0 +1,75 @@
+{
+ "key": "fc-erdosproblems-654",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 654",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 52",
+ "area": "Geometry & Topology",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/654",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/654.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-654-01",
+   "label": "Erdos654.erdos_654.parts.ii",
+   "attribution": null,
+   "statement": "Let $f(n)$ be as in `erdos_654.parts.i`. Is it true that $f(n) > (\\frac{1}{3}+c)n$ for some\nconstant $c>0$ and all large $n$?",
+   "source_tex": "",
+   "lean": "theorem erdos_654.parts.ii :\n    ∃ c > (0 : ℝ), ∀ᶠ n : ℕ in atTop, ∀ A : Finset ℝ², #A = n → NoFourConcyclic A →\n      ∃ x ∈ A, (1 / 3 + c) * (n : ℝ) < (distinctDistancesFrom A x : ℝ)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/654.lean#L62",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-654-02",
+   "label": "Erdos654.erdos_654.variants.general_position",
+   "attribution": null,
+   "statement": "Erdős [Er87b] and Erdős and Pach [ErPa90] ask the question of `erdos_654.parts.ii` under the\nadditional assumption that no three points are on a line. Let $x_1,\\ldots,x_n\\in \\mathbb{R}^2$ with\nno three points on a line and no four points on a circle. Is there some $x_i$ with at least\n$(\\frac{1}{3}+c)n$ distinct distances to the other $x_j$, for some constant $c>0$ and all large\n$n$?",
+   "source_tex": "",
+   "lean": "theorem erdos_654.variants.general_position :\n    ∃ c > (0 : ℝ), ∀ᶠ n : ℕ in atTop, ∀ A : Finset ℝ², #A = n → InGeneralPosition A →\n      ∃ x ∈ A, (1 / 3 + c) * (n : ℝ) < (distinctDistancesFrom A x : ℝ)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/654.lean#L122",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-654-03",
+   "label": "Erdos654.erdos_654.variants.general_position_one_sub_eps",
+   "attribution": null,
+   "statement": "Let $x_1,\\ldots,x_n\\in \\mathbb{R}^2$ with no three points on a line and no four points on a\ncircle. Is there some $x_i$ with at least $(1-o(1))n$ distinct distances to the other $x_j$?\n\nThis is the general-position analogue of `Erdos654.erdos_654.parts.i`. The remark on\nerdosproblems.com notes that the construction of [Fe26], which has all points on two lines, does\nnot settle the version in general position.",
+   "source_tex": "",
+   "lean": "theorem erdos_654.variants.general_position_one_sub_eps :\n    ∀ ε > (0 : ℝ), ∀ᶠ n : ℕ in atTop, ∀ A : Finset ℝ², #A = n → InGeneralPosition A →\n      ∃ x ∈ A, (1 - ε) * (n : ℝ) < (distinctDistancesFrom A x : ℝ)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/654.lean#L136",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-654-04",
+   "label": "Erdos654.erdos_654.variants.erdos_pach",
+   "attribution": null,
+   "statement": "Erdős and Pach [ErPa90] suggest that the bound $(1-o(1))n$ holds under the assumption that every\ncircle centred at a point $x_i$ contains at most $2$ other points $x_j$. We state this for points\nin general position (no three on a line and no four on a circle [Er87b, p. 167]), the setting in\nwhich [Er87b] and [ErPa90] ask the weaker question. Without the assumption of no three points on a\nline the statement is false: the sets of [Fe26] satisfy the circle condition.",
+   "source_tex": "",
+   "lean": "theorem erdos_654.variants.erdos_pach :\n    ∀ ε > (0 : ℝ), ∀ᶠ n : ℕ in atTop, ∀ A : Finset ℝ², #A = n → InGeneralPosition A →\n      AtMostTwoPerCircle A → ∃ x ∈ A, (1 - ε) * (n : ℝ) < (distinctDistancesFrom A x : ℝ)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/654.lean#L154",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

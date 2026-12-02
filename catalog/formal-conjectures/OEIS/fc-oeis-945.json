@@ -1,0 +1,33 @@
+{
+ "key": "fc-oeis-945",
+ "source": "formal-conjectures",
+ "title": "Euclid-Mullin sequence",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "OEIS Conjectures",
+ "abstract": "",
+ "url": "https://oeis.org/A000945",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/945.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-oeis-945-01",
+   "label": "OeisA945.every_prime_occurs",
+   "attribution": null,
+   "statement": "\"Does the sequence ... contain every prime? ... [It] was considered by Guy and Nowakowski\nand later by Shanks, [Wagstaff93] computed the sequence through the 43rd term. The\ncomputational problem inherent in continuing the sequence further is the enormous size of the\nnumbers that must be factored. Already the number $a(1) \\cdots a(43) + 1$ has 180 digits.\"\n- [CrandallPomerance01]\n\nSee also [Mullin63].",
+   "source_tex": "",
+   "lean": "theorem every_prime_occurs :\n    ∀ p, p.Prime → ∃ n ≥ 1, a n = p",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/945.lean#L91",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

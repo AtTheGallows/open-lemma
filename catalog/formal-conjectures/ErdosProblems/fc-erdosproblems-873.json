@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-873",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 873",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/873",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/873.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-873-01",
+   "label": "Erdos873.erdos_873",
+   "attribution": null,
+   "statement": "Let $A = \\{a_1 < a_2 < \\dots\\} \\subseteq \\mathbb{N}$ and let $F(A,X,k)$ count the number of $i$\nsuch that $[a_i,a_{i+1}, \\dots ,a_{i+k−1}] < X$, where the left-hand side is the least common\nmultiple. Is it true that, for every $\\epsilon > 0$, there exists some $k$ such that\n$F(A,X,k) < X^\\epsilon$?",
+   "source_tex": "",
+   "lean": "theorem erdos_873 : ∀ᵉ (a : ℕ → ℕ) (ε > (0 : ℝ)), 0 < a 0 → StrictMono a →\n    ∃ k, ∀ X > 0, F a X k < (X^ε).toEReal",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/873.lean#L44",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

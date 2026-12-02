@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-1111",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 1111",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5",
+ "area": "Combinatorics",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/1111",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/1111.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-1111-01",
+   "label": "Erdos1111.erdos_1111",
+   "attribution": null,
+   "statement": "If $G$ is a finite graph and $A,B$ are disjoint sets of vertices then we call $A,B$ anticomplete\nif there are no edges between $A$ and $B$.\n\nIf $t,c\\geq 1$ then there exists $d\\geq 1$ such that if $\\chi(G)\\geq d$ and $\\omega(G)<t$ then\nthere are anticomplete sets $A,B$ with $\\chi(A)\\geq \\chi(B)\\geq c$.\n\nEl-Zahar and Erdős [ElEr85] pose this as a question. Here $\\chi(A)$ is the chromatic number of\nthe induced subgraph $G[A]$. Swapping $A$ and $B$, the conclusion says that both $\\chi(A)$ and\n$\\chi(B)$ are at least $c$.",
+   "source_tex": "",
+   "lean": "theorem erdos_1111 :\n    ∀ t c : ℕ, 1 ≤ t → 1 ≤ c → ∃ d : ℕ, 1 ≤ d ∧\n      ∀ (V : Type*) [Finite V] (G : SimpleGraph V),\n        (d : ℕ∞) ≤ G.chromaticNumber → G.CliqueFree t →\n          ∃ A B : Set V, Anticomplete G A B ∧\n            (c : ℕ∞) ≤ (G.induce A).chromaticNumber ∧\n            (c : ℕ∞) ≤ (G.induce B).chromaticNumber",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/1111.lean#L61",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

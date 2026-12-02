@@ -1,0 +1,33 @@
+{
+ "key": "fc-paper-manickammiklossinghiconjecture",
+ "source": "formal-conjectures",
+ "title": "The Manickam–Miklós–Singhi conjecture (1988)",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5",
+ "area": "Combinatorics",
+ "subarea": "Formalized Papers",
+ "abstract": "",
+ "url": "https://arxiv.org/abs/1309.2212",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Paper/ManickamMiklosSinghiConjecture.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-paper-manickammiklossinghiconjecture-01",
+   "label": "ManickamMiklosSinghiConjecture.manickam_miklos_singhi_conjecture",
+   "attribution": null,
+   "statement": "**The Manickam–Miklós–Singhi conjecture (1988).**\n\nIf $n \\ge 4k$ and $x_1, \\dots, x_n$ are real numbers with $x_1 + \\dots + x_n = 0$, then at least\n$\\binom{n-1}{k-1}$ of the $k$-element subsets $S \\subseteq \\{1, \\dots, n\\}$ have\n$\\sum_{i \\in S} x_i \\ge 0$. (The bound is attained by $x = (n-1, -1, \\dots, -1)$; the\ncondition $n \\ge 4k$ cannot be weakened to $n \\ge 3k + 1$ in general.)",
+   "source_tex": "",
+   "lean": "theorem manickam_miklos_singhi_conjecture :\n    ∀ (n k : ℕ), 1 ≤ k → 4 * k ≤ n → ∀ x : Fin n → ℝ, ∑ i, x i = 0 →\n      (n - 1).choose (k - 1) ≤ nonnegSubsetCount n k x",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Paper/ManickamMiklosSinghiConjecture.lean#L56",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

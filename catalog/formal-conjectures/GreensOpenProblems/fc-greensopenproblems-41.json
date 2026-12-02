@@ -1,0 +1,61 @@
+{
+ "key": "fc-greensopenproblems-41",
+ "source": "formal-conjectures",
+ "title": "Ben Green's Open Problem 41",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 51 52",
+ "area": "Geometry & Topology",
+ "subarea": "Green's Open Problems",
+ "abstract": "",
+ "url": "https://people.maths.ox.ac.uk/greenbj/papers/open-problems.pdf#problem.41",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/GreensOpenProblems/41.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-greensopenproblems-41-01",
+   "label": "Green41.green_41",
+   "attribution": null,
+   "statement": "How many rotated (about the origin) copies of the 'pyjama set'\n$\\\\{(x, y) \\in \\mathbb{R}^2 : \\text{dist}(x, \\mathbb{Z}) \\leq \\varepsilon\\\\}$ are needed to cover\n$\\mathbb{R}^2$?\n\nThat is, determine the minimal number of rotations as a function of $\\varepsilon > 0$.",
+   "source_tex": "",
+   "lean": "theorem green_41 : ∀ ε > 0, minCopies ε = green_41.answer ε",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/GreensOpenProblems/41.lean#L72",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-greensopenproblems-41-02",
+   "label": "Green41.green_41.variants.double_exponential_bound",
+   "attribution": null,
+   "statement": "Can the triple-exponential bound of [KrLe25] be improved by one exponential? That is, do\n$\\exp\\exp(\\varepsilon^{-C})$ rotations suffice for some $C$ and all sufficiently small\n$\\varepsilon > 0$? [KrLe25, Section 8.1] discusses where the three exponentials are lost and\nwhich of them one might hope to save.",
+   "source_tex": "",
+   "lean": "theorem green_41.variants.double_exponential_bound :\n    ∃ C : ℝ, ∃ ε₀ > 0, ∀ ε ∈ Ioc 0 ε₀, (minCopies ε : ℝ) ≤ Real.exp (Real.exp (ε ^ (-C)))",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/GreensOpenProblems/41.lean#L82",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-greensopenproblems-41-03",
+   "label": "Green41.green_41.variants.polynomial_bound",
+   "attribution": null,
+   "statement": "Is $\\varepsilon^{-C}$ rotations enough?",
+   "source_tex": "",
+   "lean": "theorem green_41.variants.polynomial_bound :\n    ∃ C : ℝ, ∃ ε₀ > 0, ∀ ε ∈ Ioc 0 ε₀, (minCopies ε : ℝ) ≤ ε ^ (-C)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/GreensOpenProblems/41.lean#L88",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-501",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 501",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5 28",
+ "area": "Combinatorics",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/501",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/501.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-501-01",
+   "label": "Erdos501.erdos_501",
+   "attribution": null,
+   "statement": "For every $x \\in \\mathbb{R}$ let $A_x \\subset \\mathbb{R}$ be a bounded set with outer measure\n$< 1$. Must there exist an infinite independent set, that is, some infinite $X \\subseteq\n\\mathbb{R}$ such that $x \\notin A_y$ for all $x \\neq y \\in X$?\n\nIf the sets $A_x$ are closed and have measure $< 1$, then must there exist an independent set\nof size $3$?\n\nKnown results: Erdős–Hajnal [ErHa60] proved the existence of arbitrarily large finite\nindependent sets. Hechler [He72] showed the answer is **no** assuming the continuum\nhypothesis.",
+   "source_tex": "",
+   "lean": "theorem erdos_501 :\n    ∀ (A : ℝ → Set ℝ),\n      (∀ x, Bornology.IsBounded (A x)) →\n      (∀ x, volume.toOuterMeasure (A x) < 1) →\n      ∃ X : Set ℝ, X.Infinite ∧ X.Pairwise (fun x y => x ∉ A y)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/501.lean#L71",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

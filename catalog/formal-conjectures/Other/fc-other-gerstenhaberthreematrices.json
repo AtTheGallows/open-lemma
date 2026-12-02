@@ -1,0 +1,33 @@
+{
+ "key": "fc-other-gerstenhaberthreematrices",
+ "source": "formal-conjectures",
+ "title": "The Gerstenhaber problem for three commuting matrices",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 15 16",
+ "area": "Algebra",
+ "subarea": "Classic Conjectures",
+ "abstract": "",
+ "url": "https://arxiv.org/abs/2402.16334",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Other/GerstenhaberThreeMatrices.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-other-gerstenhaberthreematrices-01",
+   "label": "Gerstenhaber.finrank_adjoin_triple_le",
+   "attribution": null,
+   "statement": "**The Gerstenhaber problem**: if $A$, $B$, and $C$ are pairwise commuting\n$n \\times n$ matrices over a field $K$, is the dimension of the unital\n$K$-algebra $K[A, B, C]$ they generate always at most $n$?",
+   "source_tex": "",
+   "lean": "theorem finrank_adjoin_triple_le :\n    ∀ (K : Type*) [Field K] (n : ℕ) (A B C : Matrix (Fin n) (Fin n) K),\n      ({A, B, C} : Set (Matrix (Fin n) (Fin n) K)).Pairwise Commute →\n        Module.finrank K (Algebra.adjoin K {A, B, C}) ≤ n",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Other/GerstenhaberThreeMatrices.lean#L62",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

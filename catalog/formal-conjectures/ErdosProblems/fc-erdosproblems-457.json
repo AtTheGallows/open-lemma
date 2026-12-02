@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-457",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 457",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/457",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/457.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-457-01",
+   "label": "Erdos457.erdos_457.variants.one_sub",
+   "attribution": null,
+   "statement": "Taking $n$ to be the product of primes\nbetween $\\log n$ and $(2 + o(1)) \\log n$ gives an example where\n$$\n  q(n, \\log n) \\ge (2 + o(1)) \\log n.\n$$\nCan one prove that $q(n, \\log n) < (1 - \\epsilon) (\\log n)^2$\nfor all large $n$ and some $\\epsilon > 0$?",
+   "source_tex": "",
+   "lean": "theorem erdos_457.variants.one_sub : ∃ ε > (0 : ℝ),\n    ∀ᶠ n in Filter.atTop, q n (Real.log n) < (1 - ε) * Real.log n ^ 2",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/457.lean#L84",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "key": "fc-oeis-262880",
+ "source": "formal-conjectures",
+ "title": "Sums of a triangular number and three weighted cubes",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "OEIS Conjectures",
+ "abstract": "",
+ "url": "https://oeis.org/A262880",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/262880.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-oeis-262880-01",
+   "label": "OeisA262880.conjecture_1",
+   "attribution": null,
+   "statement": "Conjecture (i): Any positive integer can be written as $\\frac{w(w+1)}{2} + x^3 + by^3 + cz^3$\nwith $w > 0$ and $x, y, z \\ge 0$, provided that $(b, c) \\in \\{(1,2), (1,3), (1,4), (1,6),\n(2,2), (2,3), (2,4), (2,5), (2,6), (2,7), (2,20), (2,21), (2,34), (3,3), (3,4), (3,5),\n(3,6), (4,10)\\}$.",
+   "source_tex": "",
+   "lean": "theorem conjecture_1 (p : ℕ × ℕ) (hp : p ∈ pairs1) (n : ℕ) (hn : 0 < n) :\n    ∃ w x y z : ℕ, 0 < w ∧ n = Nat.triangular w + x ^ 3 + p.1 * y ^ 3 + p.2 * z ^ 3",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/262880.lean#L74",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-oeis-262880-02",
+   "label": "OeisA262880.conjecture_2",
+   "attribution": null,
+   "statement": "Conjecture (ii): For $(b, c) \\in \\{(3,4), (3,6), (4,8)\\}$, every nonnegative integer $n$ is of\nthe form $\\frac{w(w+1)}{2} + 2x^3 + by^3 + cz^3$ for some nonnegative integers $w, x, y, z$.",
+   "source_tex": "",
+   "lean": "theorem conjecture_2 (p : ℕ × ℕ) (hp : p ∈ pairs2) (n : ℕ) :\n    ∃ w x y z : ℕ, n = Nat.triangular w + 2 * x ^ 3 + p.1 * y ^ 3 + p.2 * z ^ 3",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/262880.lean#L87",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

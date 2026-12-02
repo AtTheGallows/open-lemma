@@ -1,0 +1,33 @@
+{
+ "key": "fc-paper-finitelocallyfreegroupschemeexponent",
+ "source": "formal-conjectures",
+ "title": "Is a finite locally free group scheme killed by its order?",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 14 16",
+ "area": "Algebraic Geometry",
+ "subarea": "Formalized Papers",
+ "abstract": "",
+ "url": "https://webusers.imj-prg.fr/~patrick.polo/SGA3/",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Paper/FiniteLocallyFreeGroupSchemeExponent.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-paper-finitelocallyfreegroupschemeexponent-01",
+   "label": "FiniteLocallyFreeGroupSchemeExponent.optimal_exponent",
+   "attribution": null,
+   "statement": "Determine the function assigning to each positive integer $n$ the least positive integer $m$\nsuch that every finite locally free group scheme of rank $n$, over every commutative ring, is\nkilled by $m$. The value is $0$ if there is no such $m$, since `sInf ∅ = 0` in `ℕ`. As in\n`killed_by_rank`, the rings and algebras are in `Type`.\n\nGrothendieck asked whether this least exponent is $n$ itself. It is not, already for $n = 4$.\nIf some positive exponent kills every group scheme of rank $n$, then these exponents are the\nmultiples of the least one, so minimality for $\\le$ agrees with minimality for divisibility.",
+   "source_tex": "",
+   "lean": "theorem optimal_exponent :\n    ∀ n, sInf ((↑) '' {m | IsUniversalKillingExponent.{0, 0} n m} : Set ℕ) = optimal_exponent.answer\n      n",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Paper/FiniteLocallyFreeGroupSchemeExponent.lean#L209",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "key": "fc-mathoverflow-210811",
+ "source": "formal-conjectures",
+ "title": "Mathoverflow 210811",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5",
+ "area": "Combinatorics",
+ "subarea": "MathOverflow",
+ "abstract": "",
+ "url": "https://mathoverflow.net/questions/210811",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Mathoverflow/210811.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-mathoverflow-210811-01",
+   "label": "Mathoverflow210811.mathoverflow_210811",
+   "attribution": null,
+   "statement": "Is it true that there exists $\\varepsilon > 0$ such that any minimally $\\varepsilon$-tough\ngraph has a vertex of degree $1$?\n\nThe toughness of a finite non-complete graph is rational, so we ask for a rational\n$\\varepsilon$: for irrational $\\varepsilon$ there are no minimally $\\varepsilon$-tough graphs.\nFor every positive rational $t$ there are minimally $t$-tough graphs [KSV18].\n\nEvery non-complete $t$-tough graph has minimum degree at least $\\lceil 2t \\rceil$, and Katona\nand Varga [KaVa18] conjectured that every minimally $t$-tough graph has a vertex of degree\n$\\lceil 2t \\rceil$, which is $1$ for $0 < t \\leq 1/2$. This generalised Kriesell conjecture\nis false for some $t$ slightly larger than $1$ [ZhSu24], see\n`Mathoverflow210811.generalized_kriesell_conjecture_false`.",
+   "source_tex": "",
+   "lean": "theorem mathoverflow_210811 :\n    ∃ ε : ℚ, 0 < ε ∧ ∀ (V : Type) [Fintype V] (G : SimpleGraph V) [DecidableRel G.Adj],\n      IsMinimallyTough G ε → ∃ v, G.degree v = 1",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Mathoverflow/210811.lean#L124",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-mathoverflow-210811-02",
+   "label": "Mathoverflow210811.kriesell_conjecture",
+   "attribution": null,
+   "statement": "**Kriesell's conjecture**: every minimally $1$-tough graph has a vertex of degree $2$.",
+   "source_tex": "",
+   "lean": "theorem kriesell_conjecture (V : Type) [Fintype V] (G : SimpleGraph V) [DecidableRel G.Adj]\n    (hG : IsMinimallyTough G 1) : ∃ v, G.degree v = 2",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Mathoverflow/210811.lean#L133",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

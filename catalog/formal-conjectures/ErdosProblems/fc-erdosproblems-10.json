@@ -1,0 +1,47 @@
+{
+ "key": "fc-erdosproblems-10",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 10",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5 11",
+ "area": "Combinatorics",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/10",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/10.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-10-01",
+   "label": "Erdos10.erdos_10",
+   "attribution": null,
+   "statement": "Is there some $k$ such that every large integer is the sum of a prime and at most $k$\npowers of $2$?",
+   "source_tex": "",
+   "lean": "theorem erdos_10 : ∃ k, ∀ᶠ n : ℕ in atTop, n ∈ sumPrimeAndTwoPows k",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/10.lean#L63",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-10-02",
+   "label": "Erdos10.erdos_10.variants.granville_soundararajan_odd",
+   "attribution": null,
+   "statement": "Granville and Soundararajan [GrSo98] have conjectured that at most $3$\npowers of $2$ suffice for all odd integers, and hence at most $4$ powers of $2$\nsuffice for all even integers.\n\nRef: Granville, A. and Soundararajan, K., _A Binary Additive Problem of Erdős and the Order of $2$ mod $p^2$_",
+   "source_tex": "",
+   "lean": "theorem erdos_10.variants.granville_soundararajan_odd :\n    {n : ℕ | Odd n ∧ 1 < n} ⊆ sumPrimeAndTwoPows 3 ∧\n      {n : ℕ | Even n ∧ n ≠ 0} ⊆ sumPrimeAndTwoPows 4",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/10.lean#L86",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

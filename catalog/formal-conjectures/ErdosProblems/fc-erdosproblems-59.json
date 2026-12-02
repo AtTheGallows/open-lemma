@@ -1,0 +1,47 @@
+{
+ "key": "fc-erdosproblems-59",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 59",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5",
+ "area": "Combinatorics",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/59",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/59.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-59-01",
+   "label": "Erdos59.erdos_59.variants.c4",
+   "attribution": null,
+   "statement": "In [Va99] the specific case of $G=C_4$ is also asked.",
+   "source_tex": "",
+   "lean": "theorem erdos_59.variants.c4 :\n    ∀ ε > (0 : ℝ), ∀ᶠ n : ℕ in atTop,\n      (numFree (cycleGraph 4) n : ℝ) ≤\n        (2 : ℝ) ^ ((1 + ε) * (extremalNumber n (cycleGraph 4) : ℝ))",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/59.lean#L99",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-59-02",
+   "label": "Erdos59.erdos_59.variants.big_o",
+   "attribution": null,
+   "statement": "It is still possible (and conjectured by Morris and Saxton) that the weaker bound of\n$$2^{O(\\mathrm{ex}(n;G))}$$\nholds for all $G$ containing a cycle.",
+   "source_tex": "",
+   "lean": "theorem erdos_59.variants.big_o :\n    ∀ (k : ℕ) (H : SimpleGraph (Fin k)), ¬ H.IsAcyclic →\n      ∃ C : ℝ, 0 < C ∧ ∀ᶠ n : ℕ in atTop,\n        (numFree H n : ℝ) ≤ (2 : ℝ) ^ (C * (extremalNumber n H : ℝ))",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/59.lean#L111",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

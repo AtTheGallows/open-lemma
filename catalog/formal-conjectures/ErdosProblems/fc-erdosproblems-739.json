@@ -1,0 +1,47 @@
+{
+ "key": "fc-erdosproblems-739",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 739",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 3 5",
+ "area": "Combinatorics",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/739",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/739.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-739-01",
+   "label": "Erdos739.erdos_739",
+   "attribution": null,
+   "statement": "Let $\\mathfrak{m}$ be an infinite cardinal and $G$ be a graph with chromatic number $\\mathfrak{m}$.\nIs it true that, for every infinite cardinal $\\mathfrak{n}< \\mathfrak{m}$, there exists a subgraph\nof $G$ with chromatic number $\\mathfrak{n}$?\n\nA question of Galvin [Ga73]. Komjáth [Ko88b] proved it is consistent that\n$2^{\\aleph_0}=2^{\\aleph_1}=2^{\\aleph_2}=\\aleph_3$ and that there exist graphs which fail this\nproperty (with $\\mathfrak{m}=\\aleph_2$ and $\\mathfrak{n}=\\aleph_1$), so the statement below is\nnot provable in ZFC (if ZFC is consistent). Shelah [Sh90] proved that, assuming the axiom of\nconstructibility, the answer is yes with $\\mathfrak{m}=\\aleph_2$ and $\\mathfrak{n}=\\aleph_1$. It\nremains open whether the answer is yes assuming the Generalized Continuum Hypothesis (see\n`erdos_739.variants.gch`), so the statement is not known to be refutable either. Consistency\nresults about models of ZFC are not directly formalizable inside Lean's fixed model, so only the\nquestion is recorded here.\n\nThe subgraph need not be induced (see `erdos_739.variants.induced`). The hypothesis that\n$\\mathfrak{m}$ is infinite follows from $\\aleph_0 \\le \\mathfrak{n} < \\mathfrak{m}$.",
+   "source_tex": "",
+   "lean": "theorem erdos_739 :\n    ∀ (V : Type u) (G : SimpleGraph V) (n : Cardinal.{u}),\n      ℵ₀ ≤ n → n < G.chromaticCardinal →\n        ∃ H : G.Subgraph, H.coe.chromaticCardinal = n",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/739.lean#L61",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-739-02",
+   "label": "Erdos739.erdos_739.variants.gch",
+   "attribution": null,
+   "statement": "It remains open whether the answer to `erdos_739` is yes assuming the Generalized Continuum\nHypothesis, stated as $2^{\\mathfrak{c}} = \\mathfrak{c}^+$ for every infinite cardinal\n$\\mathfrak{c}$.",
+   "source_tex": "",
+   "lean": "theorem erdos_739.variants.gch :\n    (∀ c : Cardinal.{u}, ℵ₀ ≤ c → 2 ^ c = Order.succ c) →\n    ∀ (V : Type u) (G : SimpleGraph V) (n : Cardinal.{u}),\n      ℵ₀ ≤ n → n < G.chromaticCardinal →\n        ∃ H : G.Subgraph, H.coe.chromaticCardinal = n",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/739.lean#L98",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-725",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 725",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5",
+ "area": "Combinatorics",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/725",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/725.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-725-01",
+   "label": "Erdos725.erdos_725",
+   "attribution": null,
+   "statement": "Give an asymptotic formula for the number of $k\\times n$ Latin rectangles.\n\nThe formula $F(k,n)$ must satisfy $L(k,n)\\sim F(k,n)$ as $n\\to\\infty$ for every choice of\n$k=k(n)\\leq n$, so it also covers Latin squares ($k=n$).",
+   "source_tex": "",
+   "lean": "theorem erdos_725 (k : ℕ → ℕ) (hk : ∀ n, k n ≤ n) :\n    (fun n ↦ (L (k n) n : ℝ)) ~[atTop] fun n ↦ erdos_725.answer (k n) n",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/725.lean#L74",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

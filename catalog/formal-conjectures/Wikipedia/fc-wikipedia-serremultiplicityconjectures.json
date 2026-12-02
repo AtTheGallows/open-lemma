@@ -1,0 +1,47 @@
+{
+ "key": "fc-wikipedia-serremultiplicityconjectures",
+ "source": "formal-conjectures",
+ "title": "Serre's multiplicity conjectures",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 13 14",
+ "area": "Algebra",
+ "subarea": "Classic Conjectures",
+ "abstract": "",
+ "url": "https://en.wikipedia.org/wiki/Serre%27s_multiplicity_conjectures",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/SerreMultiplicityConjectures.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-wikipedia-serremultiplicityconjectures-01",
+   "label": "SerreMultiplicityConjectures.intersectionMultiplicity_pos",
+   "attribution": null,
+   "statement": "**Positivity conjecture.** Let $R$ be a regular local ring and let $M$, $N$ be finitely\ngenerated $R$-modules such that $M \\otimes_R N$ has finite length. If\n$\\dim M + \\dim N = \\dim R$, then $\\chi(M, N) > 0$.\n\nThe hypothesis on dimensions forces $M$ and $N$ to be nonzero, since the dimension of the zero\nmodule is $\\bot$.",
+   "source_tex": "",
+   "lean": "theorem intersectionMultiplicity_pos (h : IsFiniteLength R (M ⊗[R] N))\n    (hdim : Module.supportDim R M + Module.supportDim R N = ringKrullDim R) :\n    0 < intersectionMultiplicity R M N",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/SerreMultiplicityConjectures.lean#L110",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-wikipedia-serremultiplicityconjectures-02",
+   "label": "SerreMultiplicityConjectures.intersectionMultiplicity_pos_quotient",
+   "attribution": null,
+   "statement": "**Positivity conjecture**, in the form stated on Wikipedia. Let $R$ be a regular local ring and\nlet $P$, $Q$ be prime ideals of $R$ such that $R/P \\otimes_R R/Q$ has finite length. If\n$\\dim R/P + \\dim R/Q = \\dim R$, then $\\chi(R/P, R/Q) > 0$.",
+   "source_tex": "",
+   "lean": "theorem intersectionMultiplicity_pos_quotient (P Q : Ideal R) [P.IsPrime] [Q.IsPrime]\n    (h : IsFiniteLength R ((R ⧸ P) ⊗[R] (R ⧸ Q)))\n    (hdim : ringKrullDim (R ⧸ P) + ringKrullDim (R ⧸ Q) = ringKrullDim R) :\n    0 < intersectionMultiplicity R (R ⧸ P) (R ⧸ Q)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/SerreMultiplicityConjectures.lean#L121",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "key": "fc-erdosproblems-597",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 597",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 3 5",
+ "area": "Logic",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/597",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/597.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-597-01",
+   "label": "Erdos597.erdos_597",
+   "attribution": null,
+   "statement": "**Erdős Problem 597** [Er87]. Let $G$ be a graph on at most $\\aleph_1$\nvertices which contains no $K_4$ and no $K_{\\aleph_0,\\aleph_0}$ (the complete bipartite\ngraph with $\\aleph_0$ vertices in each class). Is it true that\n$$\\omega_1^2 \\to (\\omega_1 \\omega, G)^2?$$",
+   "source_tex": "",
+   "lean": "theorem erdos_597 :\n    ∀ (W : Type) (G : SimpleGraph W), #W ≤ ℵ_ 1 → G.CliqueFree 4 →\n      (¬ ∃ A B : Set W, Disjoint A B ∧ A.Infinite ∧ B.Infinite ∧\n        ∀ a ∈ A, ∀ b ∈ B, G.Adj a b) →\n      OrdinalGraphRamsey ((ω_ 1) ^ (2 : ℕ)) ((ω_ 1) * ω) G",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/597.lean#L63",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-597-02",
+   "label": "Erdos597.erdos_597.variants.finite",
+   "attribution": null,
+   "statement": "**Erdős Problem 597, finite case** [Er87]. Is it true that\n$\\omega_1^2 \\to (\\omega_1 \\omega, G)^2$ for every finite $K_4$-free graph $G$?\n(A finite graph contains no $K_{\\aleph_0,\\aleph_0}$, so that hypothesis is vacuous.)",
+   "source_tex": "",
+   "lean": "theorem erdos_597.variants.finite :\n    ∀ (W : Type) [Fintype W] (G : SimpleGraph W), G.CliqueFree 4 →\n      OrdinalGraphRamsey ((ω_ 1) ^ (2 : ℕ)) ((ω_ 1) * ω) G",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/597.lean#L76",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

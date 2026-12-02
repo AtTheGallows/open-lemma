@@ -1,0 +1,33 @@
+{
+ "key": "fc-oeis-5153",
+ "source": "formal-conjectures",
+ "title": "Practical numbers",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "OEIS Conjectures",
+ "abstract": "",
+ "url": "https://oeis.org/A005153",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/5153.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-oeis-5153-01",
+   "label": "OeisA5153.conjecture",
+   "attribution": null,
+   "statement": "Conjecture: every odd number, beginning with 3, is the sum of a prime number and a practical\nnumber.\n- Hal M. Switkay, Jan 28 2023",
+   "source_tex": "",
+   "lean": "theorem conjecture (n : ℕ) (hn : 3 ≤ n) (hodd : Odd n) :\n    ∃ p q : ℕ, p.Prime ∧ A q ∧ n = p + q",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/5153.lean#L104",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "key": "fc-erdosproblems-406",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 406",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/406",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/406.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-406-01",
+   "label": "Erdos406.erdos_406",
+   "attribution": null,
+   "statement": "Is it true that there are only finitely many powers of $2$ which have only the digits $0$\nand $1$ when written in base $3$?",
+   "source_tex": "",
+   "lean": "theorem erdos_406 : { n | n.isPowerOfTwo ∧ Nat.digits 3 n ⊆ [0, 1] }.Finite",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/406.lean#L35",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-406-02",
+   "label": "Erdos406.erdos_406.variants.one_two",
+   "attribution": null,
+   "statement": "If we only allow the digits $1$ and $2$ then $2^{15}$ seems to be the largest such power\nof $2$.",
+   "source_tex": "",
+   "lean": "theorem erdos_406.variants.one_two :\n    IsGreatest { n | n.isPowerOfTwo ∧ Nat.digits 3 n ⊆ [1, 2] } (2 ^ 15)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/406.lean#L43",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

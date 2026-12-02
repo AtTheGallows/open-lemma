@@ -1,0 +1,33 @@
+{
+ "key": "fc-paper-ringelconjecture",
+ "source": "formal-conjectures",
+ "title": "Ringel's Conjecture",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5",
+ "area": "Combinatorics",
+ "subarea": "Formalized Papers",
+ "abstract": "",
+ "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Paper/RingelConjecture.lean",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Paper/RingelConjecture.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-paper-ringelconjecture-01",
+   "label": "RingelConjecture.ringel_conjecture",
+   "attribution": null,
+   "statement": "For any tree $T$ with $n$ edges, the complete graph $K_{2n+1}$ decomposes into\n$2n+1$ edge-disjoint copies of $T$.\n\nA \"copy\" of $T$ is the image $T.\\text{map}(f_i)$ of $T$ under a vertex embedding\n$f_i : V \\hookrightarrow \\text{Fin}(2n+1)$; the copies are pairwise edge-disjoint\nand together cover every edge of $K_{2n+1}$.",
+   "source_tex": "",
+   "lean": "theorem ringel_conjecture {V : Type} [Finite V]\n    (T : SimpleGraph V) (hT : T.IsTree)\n    (n : ℕ) (hn : T.edgeSet.ncard = n) :\n    ∃ f : Fin (2 * n + 1) → (V ↪ Fin (2 * n + 1)),\n      Pairwise (fun i j => Disjoint (T.map (f i)).edgeSet (T.map (f j)).edgeSet) ∧\n      ⨆ i, T.map (f i) = (⊤ : SimpleGraph (Fin (2 * n + 1)))",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Paper/RingelConjecture.lean#L45",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-51",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 51",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/51",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/51.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-51-01",
+   "label": "Erdos51.erdos_51",
+   "attribution": null,
+   "statement": "Is there an infinite set $A \\subset \\mathbb{N}$ such that for every $a \\in A$,\nthere is an integer n such that $\\phi(n)=a$, and\nyet if $n_a$ is the smallest such integer, then $\\frac{n_a}{a} → \\infty$ as $a → ∞$?",
+   "source_tex": "",
+   "lean": "theorem erdos_51 : ∃ A : Set ℕ, ∃ n : A → ℕ,\n      A.Infinite ∧\n      (∀ a : A, IsLeast (φ ⁻¹' {(a : ℕ)}) (n a)) ∧\n      Tendsto (fun a : A => (n a : ℝ) / (a : ℝ)) atTop atTop",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/51.lean#L39",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

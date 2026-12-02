@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-159",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 159",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5",
+ "area": "Combinatorics",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/159",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/159.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-159-01",
+   "label": "Erdos159.erdos_159",
+   "attribution": null,
+   "statement": "There exists some constant $c>0$ such that\n$$R(C_4,K_n) \\ll n^{2-c}.$$\n\nThe prize of $100 is offered in [Er78] for a proof or disproof.\n\nThis problem is #17 in Ramsey Theory in the graphs problem collection.",
+   "source_tex": "",
+   "lean": "theorem erdos_159 :\n    ∃ (c : ℝ) (_ : 0 < c) (C : ℝ),\n      ∀ (n : ℕ), 1 ≤ n →\n        (SimpleGraph.graphRamsey (SimpleGraph.cycleGraph 4)\n          (SimpleGraph.completeGraph (Fin n)) : ℝ) ≤ C * (n : ℝ) ^ (2 - c)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/159.lean#L43",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

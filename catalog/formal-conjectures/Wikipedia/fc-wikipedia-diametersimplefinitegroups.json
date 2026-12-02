@@ -1,0 +1,47 @@
+{
+ "key": "fc-wikipedia-diametersimplefinitegroups",
+ "source": "formal-conjectures",
+ "title": "Babai–Seress Conjectures on the Diameter of Finite Groups",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5 20 68",
+ "area": "Combinatorics",
+ "subarea": "Classic Conjectures",
+ "abstract": "",
+ "url": "https://en.wikipedia.org/wiki/Diameter_(group_theory",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/DiameterSimpleFiniteGroups.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-wikipedia-diametersimplefinitegroups-01",
+   "label": "BabaiSeressConjectures.babai_seress_conjecture_alternating",
+   "attribution": null,
+   "statement": "**Babai–Seress Conjecture (Conjecture 1.5)**: There exists an absolute constant $C$ such\nthat the diameter of the alternating group $A_n$ satisfies\n$$\\operatorname{diam}(A_n) \\leq n^C.$$\n\n*Reference:* L. Babai and Á. Seress, *On the diameter of permutation groups*,\nEuropean Journal of Combinatorics 13 (1992), Conjecture 1.580029-0)",
+   "source_tex": "",
+   "lean": "theorem babai_seress_conjecture_alternating :\n    ∃ C : ℕ, ∀ n : ℕ,\n    (groupDiam (alternatingGroup (Fin n)) : ℝ) ≤ (n : ℝ) ^ C",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/DiameterSimpleFiniteGroups.lean#L156",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-wikipedia-diametersimplefinitegroups-02",
+   "label": "BabaiSeressConjectures.babai_seress_conjecture",
+   "attribution": null,
+   "statement": "**Babai–Seress Conjecture (Conjecture 1.7)**: There exists an absolute constant $C$ such\nthat every finite simple non-abelian group $G$ satisfies\n$$\\operatorname{diam}(G) \\leq (\\log |G|)^C.$$\n\n*Reference:* L. Babai and Á. Seress, *On the diameter of permutation groups*,\nEuropean Journal of Combinatorics 13 (1992), Conjecture 1.780029-0)",
+   "source_tex": "",
+   "lean": "theorem babai_seress_conjecture :\n    ∃ C : ℕ,\n    ∀ (G : Type) [Group G] [Fintype G] [IsSimpleGroup G],\n    (∃ a b : G, a * b ≠ b * a) →\n    (groupDiam G : ℝ) ≤ (Real.log (Fintype.card G : ℝ)) ^ C",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/DiameterSimpleFiniteGroups.lean#L168",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

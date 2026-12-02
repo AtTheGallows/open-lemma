@@ -1,0 +1,47 @@
+{
+ "key": "fc-oeis-262446",
+ "source": "formal-conjectures",
+ "title": "Additive decompositions of $\\pi(\\frac{n(n+1)}{2} + 1)$",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "OEIS Conjectures",
+ "abstract": "",
+ "url": "https://oeis.org/A262446",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/262446.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-oeis-262446-01",
+   "label": "OeisA262446.conjecture_1",
+   "attribution": null,
+   "statement": "Conjecture: $a(n) > 0$ for all $n > 3$.",
+   "source_tex": "",
+   "lean": "theorem conjecture_1 (n : ℕ) (hn : 3 < n) : 0 < a n",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/262446.lean#L71",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-oeis-262446-02",
+   "label": "OeisA262446.conjecture_2",
+   "attribution": null,
+   "statement": "Conjecture: $a(n) = 1$ only for $n = 4, 6, 11, 21, 54, 253, 325$.",
+   "source_tex": "",
+   "lean": "theorem conjecture_2 (n : ℕ) (hn : 3 < n) :\n    a n = 1 ↔ n ∈ singletons",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/262446.lean#L78",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

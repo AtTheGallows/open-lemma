@@ -1,0 +1,61 @@
+{
+ "key": "fc-wikipedia-amicablenumbers",
+ "source": "formal-conjectures",
+ "title": "Amicable numbers",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Classic Conjectures",
+ "abstract": "",
+ "url": "https://en.wikipedia.org/wiki/Amicable_numbers",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/AmicableNumbers.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-wikipedia-amicablenumbers-01",
+   "label": "AmicableNumbers.relatively_prime_amicable",
+   "attribution": null,
+   "statement": "**Relatively prime amicable numbers conjecture.**\nDo there exist amicable numbers $(a, b)$ with $\\gcd(a, b) = 1$?\n\nAll known amicable pairs share a common factor. It is an open question\nwhether a pair of relatively prime amicable numbers can exist.\n\n*Reference:* Wikipedia",
+   "source_tex": "",
+   "lean": "theorem relatively_prime_amicable :\n    ∃ a b : ℕ, IsAmicable a b ∧ a ≠ b ∧ a.Coprime b",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/AmicableNumbers.lean#L66",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-wikipedia-amicablenumbers-02",
+   "label": "AmicableNumbers.infinitely_many_amicable",
+   "attribution": null,
+   "statement": "**Infinitely many amicable numbers conjecture.**\n\nAre there infinitely many pairs of amicable numbers?\n\nWhile many amicable pairs are known, it remains open whether there are infinitely many.\n\n*Reference:* Wikipedia,\nerdosproblems.com/830",
+   "source_tex": "",
+   "lean": "theorem infinitely_many_amicable : type_of% Erdos830.erdos_830.parts.i",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/AmicableNumbers.lean#L81",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-wikipedia-amicablenumbers-03",
+   "label": "AmicableNumbers.opposite_parity_amicable",
+   "attribution": null,
+   "statement": "**Amicable numbers with opposite parity conjecture.**\nDo there exist amicable numbers $(a, b)$ where one is even and the other is odd?\n\nAll known amicable pairs are either both even or both odd. It is widely believed\nthat mixed-parity amicable pairs do not exist, but this remains open.\n\n*Reference:* Wikipedia",
+   "source_tex": "",
+   "lean": "theorem opposite_parity_amicable :\n    ∃ a b : ℕ, IsAmicable a b ∧ (Even a ↔ Odd b)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/AmicableNumbers.lean#L94",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

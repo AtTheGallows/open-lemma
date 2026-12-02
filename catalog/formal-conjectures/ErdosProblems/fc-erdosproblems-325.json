@@ -1,0 +1,47 @@
+{
+ "key": "fc-erdosproblems-325",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 325",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/325",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/325.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-325-01",
+   "label": "Erdos325.erdos_325",
+   "attribution": null,
+   "statement": "Writing $f_{k, 3}(x)$ for the number of integers $\\leq x$ which are the sum of three $k$th powers,\nis it true that $f_{k, 3}(x) \\gg x ^ (3 / k)$?",
+   "source_tex": "",
+   "lean": "theorem erdos_325 :\n     ∀ k : ℕ, 3 ≤ k → (fun x : ℕ => (x : ℝ) ^ (3 / k : ℝ)) =O[atTop]\n      (fun x : ℕ => (cardIsSumThreePowerBelow k x : ℝ))",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/325.lean#L43",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-325-02",
+   "label": "Erdos325.erdos_325.variants.weaker",
+   "attribution": null,
+   "statement": "Writing $f_{k, 3}(x)$ for the number of integers $\\leq x$ which are the sum of three $k$th powers,\nis it even true that $f_{k, 3}(x) \\gg_{\\epsilon} x ^ (3 / k - \\epsilon)$?",
+   "source_tex": "",
+   "lean": "theorem erdos_325.variants.weaker :\n    ∀ ε > 0, ∀ k : ℕ, 3 ≤ k → (fun x : ℕ => (x : ℝ) ^ ((3 / k : ℝ) - ε)) =O[atTop]\n      (fun x => (cardIsSumThreePowerBelow k x : ℝ))",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/325.lean#L53",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

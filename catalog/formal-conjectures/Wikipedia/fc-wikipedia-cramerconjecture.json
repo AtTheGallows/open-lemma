@@ -1,0 +1,75 @@
+{
+ "key": "fc-wikipedia-cramerconjecture",
+ "source": "formal-conjectures",
+ "title": "Cramér's Conjecture on Prime Gaps",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Classic Conjectures",
+ "abstract": "",
+ "url": "https://en.wikipedia.org/wiki/Cram%C3%A9r%27s_conjecture",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/CramerConjecture.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-wikipedia-cramerconjecture-01",
+   "label": "CramerConjecture.cramer_conjecture",
+   "attribution": null,
+   "statement": "**Cramér's Conjecture** [Cr36]: consecutive prime differences satisfy\n$p_{n+1} - p_n = O((\\log p_n)^2)$ as $n \\to \\infty$.",
+   "source_tex": "",
+   "lean": "theorem cramer_conjecture :\n    (fun n : ℕ => (primeGap n : ℝ)) =O[Filter.atTop]\n      (fun n : ℕ => (Real.log (Nat.nth Nat.Prime n)) ^ 2)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/CramerConjecture.lean#L92",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-wikipedia-cramerconjecture-02",
+   "label": "CramerConjecture.cramer_conjecture.variants.limsup_eq_one",
+   "attribution": null,
+   "statement": "**Cramér's Heuristic Limit-Superior Prediction**: $\\limsup_{n \\to \\infty} g_n / (\\log p_n)^2 =\n1$. Rather than an explicit conjecture in [Cr36], this stronger statement comes from Cramér's\nprobabilistic prime model and contradicts `cramer_conjecture.variants.granville`\n($2 e^{-\\gamma} > 1$).",
+   "source_tex": "",
+   "lean": "theorem cramer_conjecture.variants.limsup_eq_one :\n    (∀ ε : ℝ, 0 < ε → ∀ᶠ n in Filter.atTop, cramerRatio n ≤ 1 + ε) ∧\n      (∀ ε : ℝ, 0 < ε → ∃ᶠ n in Filter.atTop, 1 - ε ≤ cramerRatio n)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/CramerConjecture.lean#L102",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-wikipedia-cramerconjecture-03",
+   "label": "CramerConjecture.cramer_conjecture.variants.strict_bound",
+   "attribution": null,
+   "statement": "**Strong Numerical Cramér Inequality**: for every $n \\ge 4$ ($p_n \\ge 11$),\n$p_{n+1} - p_n < (\\log p_n)^2$ (indices $n \\in \\{0, 1, 3\\}$ fail; see\n`cramerRatio_small_index_bounds`, and compare `Firoozbakht.firoozbakht_conjecture_consequence` for\nthe stronger bound $p_{n+1} - p_n < (\\log p_n)^2 - \\log p_n$ on the same range).",
+   "source_tex": "",
+   "lean": "theorem cramer_conjecture.variants.strict_bound (n : ℕ) (hn : 4 ≤ n) :\n    cramerRatio n < 1",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/CramerConjecture.lean#L112",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-wikipedia-cramerconjecture-04",
+   "label": "CramerConjecture.cramer_conjecture.variants.granville",
+   "attribution": null,
+   "statement": "**Cramér–Granville Conjecture** [Gr95]: $\\limsup_{n \\to \\infty} g_n / (\\log p_n)^2 \\ge\n2 e^{-\\gamma}$, stated without conditional `ℝ`-suprema as infinitely many $n$ satisfying\n$\\operatorname{cramerRatio}(n) \\ge c$ for each $c < 2 e^{-\\gamma}$ (contradicting\n`limsup_eq_one` and `strict_bound`).",
+   "source_tex": "",
+   "lean": "theorem cramer_conjecture.variants.granville (c : ℝ)\n    (hc : c < 2 * Real.exp (-Real.eulerMascheroniConstant)) :\n    ∃ᶠ n : ℕ in Filter.atTop, c ≤ cramerRatio n",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/CramerConjecture.lean#L121",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

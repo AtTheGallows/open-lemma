@@ -1,0 +1,47 @@
+{
+ "key": "fc-wikipedia-fibonacciprimes",
+ "source": "formal-conjectures",
+ "title": "Fibonacci Primes",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Classic Conjectures",
+ "abstract": "",
+ "url": "https://en.wikipedia.org/wiki/Fibonacci_prime",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/FibonacciPrimes.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-wikipedia-fibonacciprimes-01",
+   "label": "FibonacciPrimes.fib_primes_infinite",
+   "attribution": null,
+   "statement": "There are infinitely many Fibonacci primes, i.e., Fibonacci numbers that are prime\nIt is also a barrier to defining a benchmark from this paper:\nhttps://arxiv.org/html/2505.13938v1 (see Figure 8).",
+   "source_tex": "",
+   "lean": "theorem fib_primes_infinite : {n : ℕ | (∃ m : ℕ, m.fib = n) ∧ n.Prime}.Infinite",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/FibonacciPrimes.lean#L37",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-wikipedia-fibonacciprimes-02",
+   "label": "FibonacciPrimes.fib_primes_infinite.variant",
+   "attribution": null,
+   "statement": "There are infinitely many indices $i$, such that the $i$-th Fibonacci is prime.",
+   "source_tex": "",
+   "lean": "theorem fib_primes_infinite.variant : {n : ℕ | n.fib.Prime}.Infinite",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/FibonacciPrimes.lean#L44",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "key": "fc-greensopenproblems-32",
+ "source": "formal-conjectures",
+ "title": "Green's Open Problem 32",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5 11",
+ "area": "Combinatorics",
+ "subarea": "Green's Open Problems",
+ "abstract": "",
+ "url": "https://people.maths.ox.ac.uk/greenbj/papers/open-problems.pdf#problem.32",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/GreensOpenProblems/32.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-greensopenproblems-32-01",
+   "label": "Green32.green_32",
+   "attribution": null,
+   "statement": "Let $p$ be a prime and let $A \\subset \\mathbb{Z}/p\\mathbb{Z}$ be a set of size $\\lfloor \\sqrt{p} \\rfloor$.\nIs there a dilate of $A$ containing a gap of length $100\\sqrt{p}$?",
+   "source_tex": "",
+   "lean": "theorem green_32 :\n    HasLargeGapDilate (fun p ↦ Real.sqrt p)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/GreensOpenProblems/32.lean#L86",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-greensopenproblems-32-02",
+   "label": "Green32.green_32.variants.log_regime",
+   "attribution": null,
+   "statement": "Even what happens in the regime $\\omega(p) \\sim 10 \\log p$ is unclear [Gr24].",
+   "source_tex": "",
+   "lean": "theorem green_32.variants.log_regime :\n    (∀ ω : ℕ → ℝ, ω ~[atTop] (fun p ↦ 10 * Real.log p) →\n      HasLargeGapDilate ω)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/GreensOpenProblems/32.lean#L136",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

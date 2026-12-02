@@ -1,0 +1,75 @@
+{
+ "key": "fc-oeis-262403",
+ "source": "formal-conjectures",
+ "title": "Additive decompositions of $\\pi(T(n))$",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "OEIS Conjectures",
+ "abstract": "",
+ "url": "https://oeis.org/A262403",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/262403.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-oeis-262403-01",
+   "label": "OeisA262403.conjecture_1",
+   "attribution": null,
+   "statement": "Conjecture (i): $a(n) > 0$ for all $n > 4$.",
+   "source_tex": "",
+   "lean": "theorem conjecture_1 (n : ℕ) (hn : 4 < n) : 0 < a n",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/262403.lean#L76",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-oeis-262403-02",
+   "label": "OeisA262403.conjecture_2",
+   "attribution": null,
+   "statement": "Conjecture (i): $a(n) = 1$ only for $n = 5, 6, 7, 10, 12, 32, 38, 445, 727$.",
+   "source_tex": "",
+   "lean": "theorem conjecture_2 (n : ℕ) (hn : 4 < n) :\n    a n = 1 ↔ n ∈ singletons",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/262403.lean#L83",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-oeis-262403-03",
+   "label": "OeisA262403.conjecture_3",
+   "attribution": null,
+   "statement": "Conjecture (ii), first assertion: All numbers $\\pi(T(n))$ ($n = 1, 2, 3, \\dots$) are pairwise\ndistinct.",
+   "source_tex": "",
+   "lean": "theorem conjecture_3 (m n : ℕ) (hm : 0 < m) (hn : 0 < n)\n    (h : primeCountTriangular m = primeCountTriangular n) : m = n",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/262403.lean#L92",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-oeis-262403-04",
+   "label": "OeisA262403.conjecture_4",
+   "attribution": null,
+   "statement": "Conjecture (ii), second assertion: If $\\sum_{i=j}^{k} \\frac{1}{\\pi(T(i))}$ and\n$\\sum_{r=s}^{t} \\frac{1}{\\pi(T(r))}$ with $1 < j \\le k$ and $j \\le s \\le t$ have the same\nfractional part but $(j, k) \\ne (s, t)$, then $j = 2$, $k = 5$, and $s = t = 4$.",
+   "source_tex": "",
+   "lean": "theorem conjecture_4 (j k s t : ℕ) (hj : 1 < j) (hjk : j ≤ k) (hjs : j ≤ s)\n    (hst : s ≤ t) (hne : (j, k) ≠ (s, t))\n    (h : Int.fract (∑ i ∈ Finset.Icc j k, (primeCountTriangular i : ℚ)⁻¹) =\n         Int.fract (∑ r ∈ Finset.Icc s t, (primeCountTriangular r : ℚ)⁻¹)) :\n    j = 2 ∧ k = 5 ∧ s = 4 ∧ t = 4",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/262403.lean#L102",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

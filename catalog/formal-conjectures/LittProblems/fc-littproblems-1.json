@@ -1,0 +1,47 @@
+{
+ "key": "fc-littproblems-1",
+ "source": "formal-conjectures",
+ "title": "Lam--Litt conjecture",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11 14",
+ "area": "Number Theory",
+ "subarea": "Classic Conjectures",
+ "abstract": "",
+ "url": "https://www.problemsilike.com/1",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/LittProblems/1.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-littproblems-1-01",
+   "label": "LamLitt.lam_litt.variants.omega_integrality_implies_algebraicity",
+   "attribution": null,
+   "statement": "3) implies 2): if the coefficients of $f$ satisfy the $\\omega$-integrality condition for some superlinear $\\omega$,\nthen there exists $N$ such that for all $n$, the $n$-th coefficient of $f$ is in $\\mathbb{Z}[1/N]$.",
+   "source_tex": "",
+   "lean": "theorem lam_litt.variants.omega_integrality_implies_algebraicity {n : ℕ} (f : PowerSeries ℚ)\n    (g : MvRatFunc (Fin (n + 1)) ℚ) (hODE : IsSolutionOfAlgebraicODE n f g)\n    (ω : Nat.Primes → ℤ) (hω : omegaSuperlinear ω ∧ omegaIntegral ω (PowerSeries.coeff · f)) :\n    ∃ N : ℕ, IsCoeffIntegralAdjointInvNat f N",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/LittProblems/1.lean#L150",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-littproblems-1-02",
+   "label": "LamLitt.lam_litt.variants.integrality_implies_algebraicity",
+   "attribution": null,
+   "statement": "2) implies 1): if the coefficients of $f$ are in $\\mathbb{Z}[1/N]$ for some $N$, then $f$ is algebraic over $\\mathbb{Q}[z]$.\nAlso the version of conjecture of Litt's problem 1 on his website.",
+   "source_tex": "",
+   "lean": "theorem lam_litt.variants.integrality_implies_algebraicity {n : ℕ} (f : PowerSeries ℚ)\n    (g : MvRatFunc (Fin (n + 1)) ℚ) (hODE : IsSolutionOfAlgebraicODE n f g)\n    (N : ℕ) (hN : IsCoeffIntegralAdjointInvNat f N) :\n    IsAlgebraic (Polynomial ℚ) f",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/LittProblems/1.lean#L161",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

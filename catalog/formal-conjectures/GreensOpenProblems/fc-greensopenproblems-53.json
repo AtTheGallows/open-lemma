@@ -1,0 +1,33 @@
+{
+ "key": "fc-greensopenproblems-53",
+ "source": "formal-conjectures",
+ "title": "Green's Open Problem 53",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5 11",
+ "area": "Combinatorics",
+ "subarea": "Green's Open Problems",
+ "abstract": "",
+ "url": "https://people.maths.ox.ac.uk/greenbj/papers/open-problems.pdf#problem.53",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/GreensOpenProblems/53.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-greensopenproblems-53-01",
+   "label": "Green53.green_53",
+   "attribution": null,
+   "statement": "Suppose that $\\mathbb{F}_2^n$ is partitioned in to sets $A_1, ..., A_K$.\nDoes $2A_i$ contain a coset of codimension $O_K(1)$ for some $i$?",
+   "source_tex": "",
+   "lean": "theorem green_53 :\n    ∃ (c : ℕ → ℕ), ∀ (n K : ℕ) (A : Fin K → Set (𝔽₂ n)),\n      (⋃ i, A i) = Set.univ →\n      Pairwise (Disjoint on A) →\n      ∃ (i : Fin K) (S : AffineSubspace (ZMod 2) (𝔽₂ n)),\n        (S : Set (𝔽₂ n)) ⊆ A i + A i ∧\n        n ≤ Module.finrank (ZMod 2) S.direction + c K",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/GreensOpenProblems/53.lean#L40",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

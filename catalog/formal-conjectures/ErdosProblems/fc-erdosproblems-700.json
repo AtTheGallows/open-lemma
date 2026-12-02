@@ -1,0 +1,75 @@
+{
+ "key": "fc-erdosproblems-700",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 700",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/700",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/700.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-700-01",
+   "label": "Erdos700.erdos_700.parts.i",
+   "attribution": null,
+   "statement": "Let $f(n) = \\min_{1 < k \\le n/2} \\gcd(n, \\binom{n}{k})$ and let $P(n)$ be the largest prime\ndividing $n$.\n\n**(a)** Characterise those composite $n$ such that $f(n) = n/P(n)$.\n\nErdős–Szekeres [ErSz78] note that $f(n) = n/P(n)$ when $n$ is a product of two primes\n(`erdos_700.variants.prime_mul`), with $n = 30$ a further example. The characterisation itself is\nopen; we state it as the (unknown) set of all composite `n` with `f n = n / P n`.\n\nThis follows the largest-prime reading on erdosproblems.com. In [ErSz78, p. 98], the first prose\nline below (7) reads: \"where $P(n)$ is the greatest prime power which divides $n$.\"\nThe paper's reading is stated with $Q(n)$ in `erdos_700.variants.prime_power_divisor`.",
+   "source_tex": "",
+   "lean": "theorem erdos_700.parts.i :\n    {n : ℕ | ¬ n.Prime ∧ 1 < n ∧ f n = n / P n} = erdos_700.parts.i.answer",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/700.lean#L84",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-700-02",
+   "label": "Erdos700.erdos_700.variants.prime_power_divisor",
+   "attribution": null,
+   "statement": "Characterise those composite $n$ such that $f(n) = n/Q(n)$, where $Q(n)$ is the largest\nprime-power divisor of $n$. This is the reading of part (a) in Erdős–Szekeres\nErSz78, pp. 98–99.",
+   "source_tex": "",
+   "lean": "theorem erdos_700.variants.prime_power_divisor :\n    {n : ℕ | ¬ n.Prime ∧ 1 < n ∧ f n = n / Q n} = erdos_700.variants.prime_power_divisor.answer",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/700.lean#L94",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-700-03",
+   "label": "Erdos700.erdos_700.parts.ii",
+   "attribution": null,
+   "statement": "Let $f(n) = \\min_{1 < k \\le n/2} \\gcd(n, \\binom{n}{k})$.\n\n**(b)** Are there infinitely many composite $n$ such that $f(n) > n^{1/2}$?\n\nErdős–Szekeres [ErSz78] could not prove this. (Since $f(n) \\ge p(n)$, the least prime factor of\n$n$, there are infinitely many $n$ — those of the form $p^2$ — with $f(n) \\ge n^{1/2}$; the\nquestion asks for the strict inequality.) Here $f(n) > n^{1/2}$ is written as `(f n) ^ 2 > n`.",
+   "source_tex": "",
+   "lean": "theorem erdos_700.parts.ii :\n    {n : ℕ | ¬ n.Prime ∧ 1 < n ∧ (f n) ^ 2 > n}.Infinite",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/700.lean#L121",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-700-04",
+   "label": "Erdos700.erdos_700.parts.iii",
+   "attribution": null,
+   "statement": "Let $f(n) = \\min_{1 < k \\le n/2} \\gcd(n, \\binom{n}{k})$.\n\n**(c)** Is it true that, for every composite $n$, $f(n) \\ll_A n/(\\log n)^A$ for every $A > 0$?\n\nErdős–Szekeres [ErSz78] prove the weaker bound $f(n) \\le (1 + o(1)) n/\\log n$ (the case $A = 1$).\nHere $f(n) \\ll_A n/(\\log n)^A$ is spelled out as: for every `A > 0` there is a constant `C`\n(depending on `A`) with `f(n) ≤ C · n/(log n)^A` for every composite `n`.",
+   "source_tex": "",
+   "lean": "theorem erdos_700.parts.iii :\n    (∀ A : ℝ, 0 < A → ∃ C : ℝ, 0 < C ∧ ∀ n : ℕ, ¬ n.Prime → 1 < n →\n      (f n : ℝ) ≤ C * (n : ℝ) / (Real.log n) ^ A)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/700.lean#L133",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

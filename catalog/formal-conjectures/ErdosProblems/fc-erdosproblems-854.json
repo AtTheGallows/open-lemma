@@ -1,0 +1,47 @@
+{
+ "key": "fc-erdosproblems-854",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 854",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/854",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/854.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-854-01",
+   "label": "Erdos854.erdos_854.parts.i",
+   "attribution": null,
+   "statement": "Let $n_k$ denote the $k$th primorial, i.e. the product of the first $k$ primes.\n\nIf $1=a_1<a_2<\\cdots <a_{\\phi(n_k)}=n_k-1$ is the sequence of integers coprime to $n_k$, then\nestimate the smallest even integer not of the form $a_{i+1}-a_i$. Are there\n$$\\gg \\max_i (a_{i+1}-a_i)$$\nmany even integers of the form $a_{j+1}-a_j$?\n\nThis is the first part. A problem of Erdős [Er85c, p. 80], who writes \"integer\" instead of \"even\ninteger\"; all differences $a_{i+1}-a_i$ are even, so only even integers are meaningful. Here\n\"estimate\" is read as $\\Theta$. Erdős first thought that for large $k$ every even $t \\leq\n\\max_i(a_{i+1}-a_i)$ is a gap, but [Ob1] reports computations of Lacampagne and Selfridge showing\nthis fails for $n_6 = 30030$ (OEIS A389839 and A048670 give $20$ and $22$).",
+   "source_tex": "",
+   "lean": "theorem erdos_854.parts.i :\n    (fun k ↦ (minEvenNonGap k : ℝ)) =Θ[atTop] erdos_854.parts.i.answer",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/854.lean#L90",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-854-02",
+   "label": "Erdos854.erdos_854.parts.ii",
+   "attribution": null,
+   "statement": "Let $n_k$ denote the $k$th primorial, i.e. the product of the first $k$ primes.\n\nIf $1=a_1<a_2<\\cdots <a_{\\phi(n_k)}=n_k-1$ is the sequence of integers coprime to $n_k$, then\nestimate the smallest even integer not of the form $a_{i+1}-a_i$. Are there\n$$\\gg \\max_i (a_{i+1}-a_i)$$\nmany even integers of the form $a_{j+1}-a_j$?\n\nThis is the second part. We read it as: there is an absolute constant $c > 0$ such that, for all\nlarge $k$, the number of distinct gap values is at least $c$ times the largest gap.",
+   "source_tex": "",
+   "lean": "theorem erdos_854.parts.ii :\n    ∃ c > (0 : ℝ), ∀ᶠ k : ℕ in atTop,\n      c * (maxGap (kthPrimorial k) : ℝ) ≤ ((gapSet (kthPrimorial k)).card : ℝ)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/854.lean#L106",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

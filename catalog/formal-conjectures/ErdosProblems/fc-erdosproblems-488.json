@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-488",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 488",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5 11",
+ "area": "Combinatorics",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/488",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/488.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-488-01",
+   "label": "Erdos488.erdos_488",
+   "attribution": null,
+   "statement": "Let $A$ be a finite set and\n$$B=\\{ n \\geq 1 : a\\mid n\\textrm{ for some }a\\in A\\}.$$\nIs it true that, for every $m>n\\geq \\max(A)$,\n$$\\frac{\\lvert B\\cap [1,m]\\rvert }{m}< 2\\frac{\\lvert B\\cap [1,n]\\rvert}{n}?$$",
+   "source_tex": "",
+   "lean": "theorem erdos_488 : ∀ (A : Finset ℕ), A.Nonempty →\n    -- These are needed for the reasons outlined here: https://github.com/google-deepmind/formal-conjectures/pull/256\n    0 ∉ A → 1 ∉ A →\n    letI B := {n ≥ 1 | ∃ a ∈ A, a ∣ n}\n    ∀ᵉ (n : ℕ) (m > n), A.max ≤ n →\n      ((Finset.Icc 1 m).filter (· ∈ B)).card / (m : ℚ) <\n        2 * ((Finset.Icc 1 n).filter (· ∈ B)).card / n",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/488.lean#L38",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

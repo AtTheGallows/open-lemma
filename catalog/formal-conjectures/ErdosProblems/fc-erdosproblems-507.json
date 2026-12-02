@@ -1,0 +1,61 @@
+{
+ "key": "fc-erdosproblems-507",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 507",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 51",
+ "area": "Geometry & Topology",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/507",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/507.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-507-01",
+   "label": "Erdos507.erdos_507.equivalent:",
+   "attribution": null,
+   "statement": "Let $\\alpha(n)$ be such that every set of $n$ points in the unit disk contains three points which\ndetermine a triangle of area at most $\\alpha(n)$. Estimate $\\alpha(n)$.",
+   "source_tex": "",
+   "lean": "theorem erdos_507.equivalent:\n    α ~[atTop] erdos_507.equivalent.answer",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/507.lean#L75",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-507-02",
+   "label": "Erdos507.erdos_507.lower:",
+   "attribution": null,
+   "statement": "Estimate a lower bound for$\\alpha(n)$.",
+   "source_tex": "",
+   "lean": "theorem erdos_507.lower:\n    (lowerBest =o[atTop] erdos_507.lower.answer) ∧ (erdos_507.lower.answer ≪ α)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/507.lean#L85",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-507-03",
+   "label": "Erdos507.erdos_507.upper:",
+   "attribution": null,
+   "statement": "Estimate an upper bound for$\\alpha(n)$.",
+   "source_tex": "",
+   "lean": "theorem erdos_507.upper:\n    (α ≪ erdos_507.upper.answer) ∧ (erdos_507.upper.answer =o[atTop] upperBarrier)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/507.lean#L95",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

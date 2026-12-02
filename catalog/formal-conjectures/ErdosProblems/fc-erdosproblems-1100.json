@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-1100",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 1100",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/1100",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/1100.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-1100-01",
+   "label": "Erdos1100.erdos_1100.parts.iii",
+   "attribution": null,
+   "statement": "Let\n$$g(k) = \\max_{\\omega(n)=k}\\tau_\\perp(n),$$\nwhere $\\omega(n)$ counts the number of distinct prime divisors of $n$, and $n$ is restricted to\nsquarefree integers. Determine the growth of $g(k)$.\n\nThis is the third part. We read \"determine the growth\" as $g(k)=\\Theta(\\texttt{answer}\\ k)$. Known\nbounds are $(\\sqrt2+o(1))^k<g(k)<(2-c)^k$ [Er81h, p. 173] (see\n`erdos_1100.variants.erdos_simonovits`), and $g(k)\\leq 3\\cdot(3\\cdot 2^{-2/3})^k$\n[ErTe89, Theorem 1] (see `erdos_1100.variants.erdos_tenenbaum_g`). So $g$ is at most exponential,\nthe lower bound announced in [Er81h] would make it exponential, and already the base of the\nexponential is open.",
+   "source_tex": "",
+   "lean": "theorem erdos_1100.parts.iii :\n    (fun k : ℕ ↦ (g k : ℝ)) =Θ[atTop] erdos_1100.parts.iii.answer",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/1100.lean#L119",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "key": "fc-arxiv-1102-4662-atiyahsutcliffe",
+ "source": "formal-conjectures",
+ "title": "The first Atiyah--Sutcliffe conjecture",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 51 70",
+ "area": "Geometry & Topology",
+ "subarea": "Formalized Papers",
+ "abstract": "",
+ "url": "https://doi.org/10.1098/rspa.2001.0913",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Arxiv/1102.4662/AtiyahSutcliffe.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-arxiv-1102-4662-atiyahsutcliffe-01",
+   "label": "AtiyahSutcliffe.conjecture_one",
+   "attribution": null,
+   "statement": "Atiyah–Sutcliffe Conjecture 1, stated as\nConjecture 1.1 in Mazur–Petrenko: the configuration\npolynomials are linearly independent.",
+   "source_tex": "",
+   "lean": "theorem conjecture_one {n : ℕ} (x : Fin n → Point) (hx : Function.Injective x) :\n    LinearIndependent ℂ (pointPolynomial x)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Arxiv/1102.4662/AtiyahSutcliffe.lean#L115",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

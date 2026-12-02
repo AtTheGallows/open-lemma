@@ -1,0 +1,33 @@
+{
+ "key": "fc-wikipedia-gapconjecture",
+ "source": "formal-conjectures",
+ "title": "Gap conjecture",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 20",
+ "area": "Algebra",
+ "subarea": "Classic Conjectures",
+ "abstract": "",
+ "url": "https://en.wikipedia.org/wiki/Gromov%27s_theorem_on_groups_of_polynomial_growth#The_gap_conjecture",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/GapConjecture.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-wikipedia-gapconjecture-01",
+   "label": "GapConjecture.gap_conjecture",
+   "attribution": null,
+   "statement": "If a finitely generated group has superpolynomial growth, then with respect to any finite\ngenerating set its growth function is at least $e^{\\sqrt n}$ in Grigorchuk's preorder on\ngrowth functions, where the comparison is witnessed by linearly rescaling the radius.",
+   "source_tex": "",
+   "lean": "theorem gap_conjecture :\n    ∀ (G : Type) [Group G] (S : Set G), S.Finite → Subgroup.closure S = ⊤ →\n      HasSuperPolynomialGrowth G →\n      ∃ C : ℕ, 0 < C ∧\n        ∀ᶠ n : ℕ in atTop, Real.exp (Real.sqrt (n : ℝ)) ≤\n          (GrowthFunction S (C * n) : ℝ)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/GapConjecture.lean#L41",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

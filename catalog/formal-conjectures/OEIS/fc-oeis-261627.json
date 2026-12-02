@@ -1,0 +1,47 @@
+{
+ "key": "fc-oeis-261627",
+ "source": "formal-conjectures",
+ "title": "Primes $p$ such that $n - (p n' - 1)$ and $n + (p n' - 1)$ are both prime",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "OEIS Conjectures",
+ "abstract": "",
+ "url": "https://oeis.org/A261627",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/261627.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-oeis-261627-01",
+   "label": "OeisA261627.conjecture_1",
+   "attribution": null,
+   "statement": "Conjecture: $a(n) > 0$ for all $n > 6$.",
+   "source_tex": "",
+   "lean": "theorem conjecture_1 (n : ℕ) (hn : 6 < n) : 0 < a n",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/261627.lean#L73",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-oeis-261627-02",
+   "label": "OeisA261627.conjecture_2",
+   "attribution": null,
+   "statement": "Conjecture: $a(n) = 1$ only for\n$n = 5, 7, 10, 11, 12, 19, 22, 30, 34, 44, 46, 72, 142$.",
+   "source_tex": "",
+   "lean": "theorem conjecture_2 (n : ℕ) :\n    a n = 1 ↔ n ∈ singletons",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/261627.lean#L81",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

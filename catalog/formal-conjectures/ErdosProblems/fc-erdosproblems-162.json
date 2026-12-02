@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-162",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 162",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5",
+ "area": "Combinatorics",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/162",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/162.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-162-01",
+   "label": "Erdos162.erdos_162",
+   "attribution": null,
+   "statement": "Let $\\alpha > 0$ and $n \\geq 1$. Let $F(n,\\alpha)$ be the largest $k$ such that there exists some\n2-colouring of the edges of $K_n$ in which any induced subgraph $H$ on at least $k$ vertices\ncontains more than $\\alpha\\binom{|H|}{2}$ many edges of each colour.\n\nProve that for every fixed $0 \\leq \\alpha \\leq 1/2$, as $n \\to \\infty$,\n$F(n,\\alpha) \\sim c_\\alpha \\log n$ for some constant $c_\\alpha$.\n\nWe require $\\alpha < 1/2$: at $\\alpha = 1/2$ no colouring works for any `k ≤ n`\n(see `erdos_162.variants.half`).",
+   "source_tex": "",
+   "lean": "theorem erdos_162 (α : ℝ) (h0 : 0 ≤ α) (h1 : α < 1 / 2) :\n    ∃ c : ℝ, (fun n : ℕ ↦ (F n α : ℝ)) ~[atTop] (fun n : ℕ ↦ c * Real.log n)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/162.lean#L65",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

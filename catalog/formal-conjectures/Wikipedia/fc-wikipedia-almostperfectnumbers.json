@@ -1,0 +1,33 @@
+{
+ "key": "fc-wikipedia-almostperfectnumbers",
+ "source": "formal-conjectures",
+ "title": "Non-Power-of-2 Almost Perfect Numbers Conjecture",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Classic Conjectures",
+ "abstract": "",
+ "url": "https://en.wikipedia.org/wiki/Almost_perfect_number",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/AlmostPerfectNumbers.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-wikipedia-almostperfectnumbers-01",
+   "label": "AlmostPerfectNumbers.exists_almost_perfect_not_power_of_two",
+   "attribution": null,
+   "statement": "**Non-Power-of-2 Almost Perfect Numbers Conjecture.**\nDoes there exist an almost perfect number that is not a power of 2?",
+   "source_tex": "",
+   "lean": "theorem exists_almost_perfect_not_power_of_two :\n    ∃ n : ℕ, AlmostPerfect n ∧ ¬ ∃ k : ℕ, n = 2^k",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/AlmostPerfectNumbers.lean#L48",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

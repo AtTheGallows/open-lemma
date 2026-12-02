@@ -1,0 +1,61 @@
+{
+ "key": "fc-wikipedia-bergefulkersonconjecture",
+ "source": "formal-conjectures",
+ "title": "The Berge–Fulkerson conjecture",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5",
+ "area": "Combinatorics",
+ "subarea": "Classic Conjectures",
+ "abstract": "",
+ "url": "https://en.wikipedia.org/wiki/Petersen%27s_theorem#Related_conjectures",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/BergeFulkersonConjecture.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-wikipedia-bergefulkersonconjecture-01",
+   "label": "BergeFulkersonConjecture.berge_fulkerson_conjecture",
+   "attribution": null,
+   "statement": "**The Berge–Fulkerson conjecture (Fulkerson 1971).**\n\nEvery bridgeless cubic graph has six perfect matchings such that every edge lies in exactly two\nof them.",
+   "source_tex": "",
+   "lean": "theorem berge_fulkerson_conjecture :\n    ∀ {V : Type} [Fintype V] [DecidableEq V] (G : SimpleGraph V) [DecidableRel G.Adj],\n      IsCubic G → G.IsBridgeless →\n      ∃ M : Fin 6 → G.Subgraph, IsPerfectMatchingCover G 6 2 M",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/BergeFulkersonConjecture.lean#L64",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-wikipedia-bergefulkersonconjecture-02",
+   "label": "BergeFulkersonConjecture.berge_fulkerson_conjecture.variants.berge",
+   "attribution": null,
+   "statement": "**Berge's conjecture: five perfect matchings covering every edge.**\n\nEvery bridgeless cubic graph has five perfect matchings whose union is the whole edge set.\nMazzuoccolo [Ma11] proved this to be equivalent to the Berge–Fulkerson conjecture.\n\n*Reference:* [Ma11].",
+   "source_tex": "",
+   "lean": "theorem berge_fulkerson_conjecture.variants.berge :\n    ∀ {V : Type} [Fintype V] [DecidableEq V] (G : SimpleGraph V) [DecidableRel G.Adj],\n      IsCubic G → G.IsBridgeless →\n      ∃ M : Fin 5 → G.Subgraph, (∀ i, (M i).IsPerfectMatching) ∧\n        ∀ e ∈ G.edgeSet, ∃ i, e ∈ (M i).edgeSet",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/BergeFulkersonConjecture.lean#L79",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-wikipedia-bergefulkersonconjecture-03",
+   "label": "BergeFulkersonConjecture.berge_fulkerson_conjecture.variants.fan_raspaud",
+   "attribution": null,
+   "statement": "**The Fan–Raspaud conjecture (1994).**\n\nEvery bridgeless cubic graph has three perfect matchings with no edge common to all three.\nThis would follow from the Berge–Fulkerson conjecture.\n\n*Reference:* [FR94].",
+   "source_tex": "",
+   "lean": "theorem berge_fulkerson_conjecture.variants.fan_raspaud :\n    ∀ {V : Type} [Fintype V] [DecidableEq V] (G : SimpleGraph V) [DecidableRel G.Adj],\n      IsCubic G → G.IsBridgeless →\n      ∃ M : Fin 3 → G.Subgraph, (∀ i, (M i).IsPerfectMatching) ∧\n        ∀ e, ¬ (e ∈ (M 0).edgeSet ∧ e ∈ (M 1).edgeSet ∧ e ∈ (M 2).edgeSet)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/BergeFulkersonConjecture.lean#L95",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

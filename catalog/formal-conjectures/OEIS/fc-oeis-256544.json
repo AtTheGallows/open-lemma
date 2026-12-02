@@ -1,0 +1,33 @@
+{
+ "key": "fc-oeis-256544",
+ "source": "formal-conjectures",
+ "title": "Ways to write $n$ as the sum of three elements of $\\{\\lfloor T(x)/3 \\rfloor : x \\ge 1\\}$",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "OEIS Conjectures",
+ "abstract": "",
+ "url": "https://oeis.org/A256544",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/256544.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-oeis-256544-01",
+   "label": "OeisA256544.conjecture",
+   "attribution": null,
+   "statement": "Conjecture: For any positive integer $m$, every nonnegative integer $n$ can be written as\n$\\lfloor T(x)/m \\rfloor + \\lfloor T(y)/m \\rfloor + \\lfloor T(z)/m \\rfloor$ with $x, y, z$\nnonnegative integers.",
+   "source_tex": "",
+   "lean": "theorem conjecture (m : ℕ) (hm : 0 < m) (n : ℕ) :\n    ∃ x y z : ℕ, n = Nat.triangular x / m + Nat.triangular y / m + Nat.triangular z / m",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/256544.lean#L68",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-792",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 792",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5 11",
+ "area": "Combinatorics",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/792",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/792.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-792-01",
+   "label": "Erdos792.erdos_792",
+   "attribution": null,
+   "statement": "Let $f(n)$ be maximal such that in any $A\\subset \\mathbb{Z}$ with $\\lvert A\\rvert=n$ there exists\nsome sum-free subset $B\\subseteq A$ with $\\lvert B\\rvert \\geq f(n)$, so that there are no\nsolutions to\n$$a+b=c$$\nwith $a,b,c\\in B$, allowing $a=b$. Estimate $f(n)$.\n\nSince $f(n) = n/3 + o(n)$ is known, we interpret \"estimate\" as\ndetermining the order of magnitude of the excess $f(n) - n/3$.",
+   "source_tex": "",
+   "lean": "theorem erdos_792 :\n    (fun n : ℕ => (f n : ℝ) - n / 3) =Θ[atTop] erdos_792.answer",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/792.lean#L114",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

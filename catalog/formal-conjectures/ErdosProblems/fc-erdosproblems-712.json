@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-712",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 712",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5",
+ "area": "Combinatorics",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/712",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/712.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-712-01",
+   "label": "Erdos712.erdos_712",
+   "attribution": null,
+   "statement": "Determine, for any $k>r>2$, the limiting value as $n\\to\\infty$ of\n$$\\frac{\\mathrm{ex}_r(n,K_k^r)}{\\binom{n}{r}},$$\nwhere $\\mathrm{ex}_r(n,K_k^r)$ is the largest number of $r$-edges which can placed on $n$ vertices\nso that there exists no set of $k$ vertices which is covered by all $\\binom{k}{r}$ possible\n$r$-edges.",
+   "source_tex": "",
+   "lean": "theorem erdos_712 :\n    ∀ k r : ℕ, 2 < r → r < k →\n      Tendsto (fun n ↦ (Hypergraph.cliqueExtremalNumber n r k : ℝ) / n.choose r)\n        atTop (𝓝 (erdos_712.answer k r))",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/712.lean#L46",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

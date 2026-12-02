@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-676",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 676",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/676",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/676.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-676-01",
+   "label": "Erdos676.erdos_676",
+   "attribution": null,
+   "statement": "Is every sufficiently large integer of the form $ap^2+b$ for some prime $p$ and integers\n$a \\geq 1$ and $0 \\leq b < p$?",
+   "source_tex": "",
+   "lean": "theorem erdos_676 : ∀ᶠ n in atTop,\n    ∃ a p b : ℕ, p.Prime ∧ 1 ≤ a ∧ b < p ∧ n = a * p ^ 2 + b",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/676.lean#L84",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

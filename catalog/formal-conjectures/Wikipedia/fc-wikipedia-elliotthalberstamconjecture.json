@@ -1,0 +1,33 @@
+{
+ "key": "fc-wikipedia-elliotthalberstamconjecture",
+ "source": "formal-conjectures",
+ "title": "Elliott–Halberstam conjecture",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Classic Conjectures",
+ "abstract": "",
+ "url": "https://en.wikipedia.org/wiki/Elliott%E2%80%93Halberstam_conjecture",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/ElliottHalberstamConjecture.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-wikipedia-elliotthalberstamconjecture-01",
+   "label": "ElliottHalberstamConjecture.elliott_halberstam",
+   "attribution": null,
+   "statement": "The Elliott–Halberstam conjecture: for every $\\theta < 1$ and $A > 0$ there exists a\nconstant $C > 0$ such that\n$$\\sum_{1 \\le q \\le x^{\\theta}} E(x; q) \\le \\frac{C x}{\\log^A x}$$\nfor all $x > 2$.",
+   "source_tex": "",
+   "lean": "theorem elliott_halberstam (θ : ℝ) (hθ : θ < 1) (A : ℝ) (hA : 0 < A) :\n    ∃ C > (0 : ℝ), ∀ x : ℕ, 2 < x →\n      ∑ q ∈ Finset.Icc 1 ⌊(x : ℝ) ^ θ⌋₊, E x q ≤ C * x / Real.log x ^ A",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/ElliottHalberstamConjecture.lean#L51",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

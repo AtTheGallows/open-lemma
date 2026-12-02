@@ -1,0 +1,89 @@
+{
+ "key": "fc-oeis-262824",
+ "source": "formal-conjectures",
+ "title": "Sums of a square and three weighted cubes",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "OEIS Conjectures",
+ "abstract": "",
+ "url": "https://oeis.org/A262824",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/262824.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-oeis-262824-01",
+   "label": "OeisA262824.conjecture_1",
+   "attribution": null,
+   "statement": "Conjecture (i): For any $m \\in \\{3, 4, 5, 6\\}$ and $n \\ge 0$, there are nonnegative integers\n$w, x, y, z$ such that $n = w^2 + x^3 + 2y^3 + mz^3$.",
+   "source_tex": "",
+   "lean": "theorem conjecture_1 (m : ℕ) (hm : m ∈ ({3, 4, 5, 6} : Finset ℕ)) (n : ℕ) :\n    ∃ w x y z : ℕ, n = w ^ 2 + x ^ 3 + 2 * y ^ 3 + m * z ^ 3",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/262824.lean#L65",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-oeis-262824-02",
+   "label": "OeisA262824.conjecture_2",
+   "attribution": null,
+   "statement": "Conjecture (ii): Every nonnegative integer $n$ can be written as $w^2 + x^3 + 2y^3 + z^4$\nfor some nonnegative integers $w, x, y, z$.",
+   "source_tex": "",
+   "lean": "theorem conjecture_2 (n : ℕ) :\n    ∃ w x y z : ℕ, n = w ^ 2 + x ^ 3 + 2 * y ^ 3 + z ^ 4",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/262824.lean#L74",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-oeis-262824-03",
+   "label": "OeisA262824.conjecture_3",
+   "attribution": null,
+   "statement": "Conjecture (ii): Every nonnegative integer $n$ can be written as $w^2 + x^3 + 2y^3 + 3z^4$\nfor some nonnegative integers $w, x, y, z$.",
+   "source_tex": "",
+   "lean": "theorem conjecture_3 (n : ℕ) :\n    ∃ w x y z : ℕ, n = w ^ 2 + x ^ 3 + 2 * y ^ 3 + 3 * z ^ 4",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/262824.lean#L83",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-oeis-262824-04",
+   "label": "OeisA262824.conjecture_4",
+   "attribution": null,
+   "statement": "Conjecture (ii): Every nonnegative integer $n$ can be written as $w^2 + x^3 + 2y^3 + 6z^4$\nfor some nonnegative integers $w, x, y, z$.",
+   "source_tex": "",
+   "lean": "theorem conjecture_4 (n : ℕ) :\n    ∃ w x y z : ℕ, n = w ^ 2 + x ^ 3 + 2 * y ^ 3 + 6 * z ^ 4",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/262824.lean#L92",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-oeis-262824-05",
+   "label": "OeisA262824.conjecture_5",
+   "attribution": null,
+   "statement": "Conjecture (ii): Every nonnegative integer $n$ can be written as $2w^2 + x^3 + 4y^3 + z^4$\nfor some nonnegative integers $w, x, y, z$.",
+   "source_tex": "",
+   "lean": "theorem conjecture_5 (n : ℕ) :\n    ∃ w x y z : ℕ, n = 2 * w ^ 2 + x ^ 3 + 4 * y ^ 3 + z ^ 4",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/262824.lean#L101",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

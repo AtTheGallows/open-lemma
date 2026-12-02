@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-545",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 545",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5",
+ "area": "Combinatorics",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/545",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/545.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-545-01",
+   "label": "Erdos545.erdos_545",
+   "attribution": null,
+   "statement": "Let $m$ be sufficiently large and let $G$ be a graph with $m$ edges and no isolated vertices.\nIs the Ramsey number $R(G)$ maximised when $G$ is 'as complete as possible'?\nThat is, if $m=\\binom{n}{2}+t$ edges with $0\\leq t < n$\nthen is\n$$R(G)\\leq R(H),$$\nwhere $H$ is the graph formed by connecting a new vertex to $t$ of the vertices of $K_n$?\n\nA question of Erdős and Graham. The restriction to sufficiently large $m$ excludes the\nsmall counterexamples recorded on the source page.\n\nThis problem is #10 in Ramsey Theory in the graphs problem collection.",
+   "source_tex": "",
+   "lean": "theorem erdos_545 :\n    ∀ᶠ m : ℕ in atTop, ∀ (n t : ℕ), t < n → m = n.choose 2 + t →\n      ∀ (V : Type) [Fintype V] (G : SimpleGraph V) [DecidableRel G.Adj],\n        (∀ v, 0 < G.degree v) →\n        G.edgeSet.ncard = m →\n        SimpleGraph.diagonalGraphRamsey G ≤\n          SimpleGraph.diagonalGraphRamsey (knPlusTEdges n t)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/545.lean#L65",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

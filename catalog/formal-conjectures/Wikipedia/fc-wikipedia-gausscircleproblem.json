@@ -1,0 +1,33 @@
+{
+ "key": "fc-wikipedia-gausscircleproblem",
+ "source": "formal-conjectures",
+ "title": "Gauss circle problem",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Classic Conjectures",
+ "abstract": "",
+ "url": "https://en.wikipedia.org/wiki/Gauss_circle_problem",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/GaussCircleProblem.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-wikipedia-gausscircleproblem-01",
+   "label": "GaussCircleProblem.error_isBigO",
+   "attribution": null,
+   "statement": "It is conjectured that the correct bound is\n$$\n  |E(r)| = O\\left(r^{1/2 + o(1)}\\right)\n$$\n\n[Ha59]  Hardy, G. H. (1959). _Ramanujan: Twelve Lectures on Subjects Suggested by His Life and Work_(3rd ed.). New York: Chelsea Publishing Company. p. 67\n\nSee also https://arxiv.org/abs/2305.03549",
+   "source_tex": "",
+   "lean": "theorem error_isBigO : ∃ (o : ℝ → ℝ) (_ : Tendsto o atTop (𝓝 0)),\n    E =O[atTop] fun r => r ^ (1/2 + o r)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/GaussCircleProblem.lean#L92",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

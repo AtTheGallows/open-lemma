@@ -1,0 +1,33 @@
+{
+ "key": "fc-greensopenproblems-2",
+ "source": "formal-conjectures",
+ "title": "Ben Green's Open Problem 2",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Green's Open Problems",
+ "abstract": "",
+ "url": "https://people.maths.ox.ac.uk/greenbj/papers/open-problems.pdf#problem.2",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/GreensOpenProblems/2.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-greensopenproblems-2-01",
+   "label": "Green2.green_2",
+   "attribution": null,
+   "statement": "Let $A \\subset \\mathbf{Z}$ be a set of $n$ integers. Is there a set $S \\subset A$ of size\n$(\\log n)^{100}$ such that the restricted sumset$S \\hat{+} S$ is disjoint from $A$?",
+   "source_tex": "",
+   "lean": "theorem green_2 :\n    ∀ᶠ n : ℕ in atTop, ∀ A : Finset ℤ, A.card = n →\n      (maxRestrictedSumAvoidingSubsetSize A : ℝ) ≥ (Real.log n) ^ 100",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/GreensOpenProblems/2.lean#L58",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

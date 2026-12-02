@@ -1,0 +1,47 @@
+{
+ "key": "fc-erdosproblems-600",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 600",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5",
+ "area": "Combinatorics",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/600",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/600.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-600-01",
+   "label": "Erdos600.erdos_600.parts.i",
+   "attribution": null,
+   "statement": "Let $r \\geq 2$. Is it true that $e(n,r+1) - e(n,r) \\to \\infty$ as $n \\to \\infty$?",
+   "source_tex": "",
+   "lean": "theorem erdos_600.parts.i :\n    ∀ r : ℕ, 2 ≤ r →\n      Tendsto (fun (n : ℕ) ↦ (eFunction n (r + 1) : ℝ) - (eFunction n r : ℝ)) atTop atTop",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/600.lean#L53",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-600-02",
+   "label": "Erdos600.erdos_600.parts.ii",
+   "attribution": null,
+   "statement": "Let $r \\geq 2$. Is it true that $\\frac{e(n,r+1)}{e(n,r)} \\to 1$ as $n \\to \\infty$?",
+   "source_tex": "",
+   "lean": "theorem erdos_600.parts.ii :\n    ∀ r : ℕ, 2 ≤ r →\n      Tendsto (fun (n : ℕ) ↦ (eFunction n (r + 1) : ℝ) / (eFunction n r : ℝ)) atTop (𝓝 1)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/600.lean#L62",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

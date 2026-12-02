@@ -1,0 +1,47 @@
+{
+ "key": "fc-greensopenproblems-9",
+ "source": "formal-conjectures",
+ "title": "Green's Open Problem 9",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5",
+ "area": "Combinatorics",
+ "subarea": "Green's Open Problems",
+ "abstract": "",
+ "url": "https://people.maths.ox.ac.uk/greenbj/papers/open-problems.pdf#problem.9",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/GreensOpenProblems/9.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-greensopenproblems-9-01",
+   "label": "Green9.green_9_ii",
+   "attribution": null,
+   "statement": "Problem 9 (ii): is $r_5(N) \\ll N(\\log N)^{-c}$?",
+   "source_tex": "",
+   "lean": "theorem green_9_ii :\n    ∃ c > (0 : ℝ), (fun (N : ℕ) ↦ (r 5 N : ℝ))\n      ≪ fun (N : ℕ) ↦ (N : ℝ) * (Real.log N) ^ (-c)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/GreensOpenProblems/9.lean#L55",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-greensopenproblems-9-02",
+   "label": "Green9.green_9_iii",
+   "attribution": null,
+   "statement": "Problem 9 (iii): is $r_4(\\mathbf{F}_5^n) \\ll N^{1-c}$, where $N=5^n$?",
+   "source_tex": "",
+   "lean": "theorem green_9_iii :\n    ∃ c > (0 : ℝ), (fun (n : ℕ) ↦ ((Finset.univ : Finset (𝔽₅ n)).maxAPFreeCard 4 : ℝ))\n      ≪ fun (n : ℕ) ↦ ((5 : ℝ) ^ n) ^ (1 - c)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/GreensOpenProblems/9.lean#L64",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

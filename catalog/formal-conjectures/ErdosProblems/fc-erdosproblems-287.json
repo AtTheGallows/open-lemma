@@ -1,0 +1,47 @@
+{
+ "key": "fc-erdosproblems-287",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 287",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/287",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/287.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-287-01",
+   "label": "Erdos287.erdos_287",
+   "attribution": null,
+   "statement": "Let $k\\geq2$. Is it true that, for any distinct integers\n$1 < n_1 < \\cdots < n_k$ such that $\\sum_{i=1}^k \\frac{1}{n_i} = 1$,\nwe must have $\\max(n_{i+1} - n_i) \\geq 3$?",
+   "source_tex": "",
+   "lean": "theorem erdos_287 :\n    ∀ (k : ℕ) (hk : 2 ≤ k) (s : Fin k → ℕ),\n    StrictMono s → 1 < s ⟨0, by omega⟩ →\n    ∑ i : Fin k, 1/ (s i : ℝ) = 1 →\n    3 ≤ max_gap k s",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/287.lean#L43",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-287-02",
+   "label": "Erdos287.erdos_287.variants.prime_conjecture",
+   "attribution": null,
+   "statement": "For all large $N$, there exists a prime $p \\in [N, 2N]$ such that $\\frac{p+1}{2}$ is also prime.\n\nThis is an open conjecture. If true, it would imply `erdos_287` for all but at most finitely\nmany exceptions (see `erdos_287.variants.prime_conjecture_implies`).",
+   "source_tex": "",
+   "lean": "theorem erdos_287.variants.prime_conjecture :\n    ∃ N₀ : ℕ, ∀ N : ℕ, N₀ ≤ N →\n      ∃ p : ℕ, Nat.Prime p ∧ N ≤ p ∧ p ≤ 2 * N ∧ Nat.Prime ((p + 1) / 2)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/287.lean#L92",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

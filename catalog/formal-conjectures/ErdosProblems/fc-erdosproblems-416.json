@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-416",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 416",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/416",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/416.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-416-01",
+   "label": "Erdos416.erdos_416.parts.ii",
+   "attribution": null,
+   "statement": "Let `V(x)` count the number of `n≤x` such that `ϕ(m)=n` is solvable.\nIs there an asymptotic formula for `V(x)`?",
+   "source_tex": "",
+   "lean": "theorem erdos_416.parts.ii :\n    Filter.Tendsto (fun x => V x / erdos_416.parts.ii.answer x) atTop (𝓝 1)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/416.lean#L74",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

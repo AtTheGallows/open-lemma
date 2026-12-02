@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-234",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 234",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/234",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/234.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-234-01",
+   "label": "Erdos234.erdos_234",
+   "attribution": null,
+   "statement": "Is it true that for all `c ≥ 0`, the density `f c` of integers for which\n`(p (n + 1) - p n) / log n < c` exists and is a continuous function of `c`?",
+   "source_tex": "",
+   "lean": "theorem erdos_234 : ∃ f : ℝ≥0 → ℝ, Continuous f ∧\n    ∀ c : ℝ≥0, HasDensity {n : ℕ | primeGap n / log n < c} (f c)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/234.lean#L38",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

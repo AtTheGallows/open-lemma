@@ -1,0 +1,75 @@
+{
+ "key": "fc-other-symbollengthmilnorktheory",
+ "source": "formal-conjectures",
+ "title": "The symbol length of $K^M_n(\\mathbb{C}(x_1, \\dots, x_m))/p$",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 12 16 19",
+ "area": "Algebra",
+ "subarea": "Classic Conjectures",
+ "abstract": "",
+ "url": "https://www.ias.edu/sites/default/files/pcmi-2024-07-24%20krashen.pdf",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Other/SymbolLengthMilnorKTheory.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-other-symbollengthmilnorktheory-01",
+   "label": "SymbolLengthMilnorKTheory.symbol_length_problem",
+   "attribution": null,
+   "statement": "**The symbol length problem** for complex rational function fields [Krashen2024, Problem 2.1.3.12\nand §2.1.3.4]: determine, as a function of $m$, $n$ and the prime $p$, the symbol length of\n$K^M_n(\\mathbb{C}(x_1, \\dots, x_m))/p$, that is the least $k$ such that every class is a sum of at\nmost $k$ symbols, or $\\infty$ if there is no such $k$. The answer `sl m n p : ℕ∞` is\ncharacterised by: `k` is such a bound if and only if `sl m n p ≤ k`.",
+   "source_tex": "",
+   "lean": "theorem symbol_length_problem :\n    ∀ m n p : ℕ, p.Prime → ∀ k : ℕ,\n      k ∈ symbolLengthBounds (MvRatFunc (Fin m) ℂ) p n ↔ symbol_length_problem.answer m n p ≤ k",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Other/SymbolLengthMilnorKTheory.lean#L122",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-other-symbollengthmilnorktheory-02",
+   "label": "SymbolLengthMilnorKTheory.symbol_length_problem.variants.bounded",
+   "attribution": null,
+   "statement": "The symbol length problem in the form of [Krashen2024, Problem 2.1.3.12]: is there, for every\n$m$, $n$ and prime $p$, a bound $k$ such that every class in $K^M_n(\\mathbb{C}(x_1, \\dots, x_m))/p$\nis a sum of at most $k$ symbols?",
+   "source_tex": "",
+   "lean": "theorem symbol_length_problem.variants.bounded :\n    ∀ m n p : ℕ, p.Prime →\n      (symbolLengthBounds (MvRatFunc (Fin m) ℂ) p n).Nonempty",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Other/SymbolLengthMilnorKTheory.lean#L134",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-other-symbollengthmilnorktheory-03",
+   "label": "SymbolLengthMilnorKTheory.symbol_length_problem.variants.uniform",
+   "attribution": null,
+   "statement": "The expectation recorded in [Krashen2024, §2.1.3.4] that the bound can be taken independent of\nthe prime: is there, for every $m$ and every $n \\ge 1$, a $k$ such that every class in\n$K^M_n(\\mathbb{C}(x_1, \\dots, x_m))/p$ is a sum of at most $k$ symbols for every prime $p$?\nDegree $0$ is excluded because $K^M_0(F)/p = \\mathbb{Z}/p$ has symbol length $p - 1$\n(`symbol_length_problem.variants.degree_zero`), which is not bounded independently of $p$.",
+   "source_tex": "",
+   "lean": "theorem symbol_length_problem.variants.uniform :\n    ∀ m n : ℕ, 0 < n → ∃ k : ℕ, ∀ p : ℕ, p.Prime →\n      k ∈ symbolLengthBounds (MvRatFunc (Fin m) ℂ) p n",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Other/SymbolLengthMilnorKTheory.lean#L147",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-other-symbollengthmilnorktheory-04",
+   "label": "SymbolLengthMilnorKTheory.symbol_length_problem.variants.degree_two_isLeast",
+   "attribution": null,
+   "statement": "**Becher and Hoffmann's question** [BecherHoffmann2004, Question 4.6]: is the symbol length of\n$K^M_2(\\mathbb{C}(x_1, \\dots, x_m))/p$ exactly $m - 1$? Their Proposition 4.5 gives the lower\nbound (`symbol_length_problem.variants.degree_two_ge`), and Matzri's theorem the much weaker upper\nbound $p^{m-1} - 1$ (`symbol_length_problem.variants.degree_two`). For $m \\le 1$ the group\nvanishes and the answer is $0$; for $m = 2$ the question is whether every class is a single\nsymbol, which holds for $p \\le 3$ by a theorem of Artin and is open for $p \\ge 5$. Since $m - 1$\ndoes not involve $p$, an affirmative answer would settle\n`symbol_length_problem.variants.uniform` in degree $2$.",
+   "source_tex": "",
+   "lean": "theorem symbol_length_problem.variants.degree_two_isLeast :\n    ∀ m p : ℕ, 1 ≤ m → p.Prime →\n      IsLeast (symbolLengthBounds (MvRatFunc (Fin m) ℂ) p 2) (m - 1)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Other/SymbolLengthMilnorKTheory.lean#L206",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

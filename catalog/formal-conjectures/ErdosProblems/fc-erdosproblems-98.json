@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-98",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 98",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 52",
+ "area": "Geometry & Topology",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://mathscinet.ams.org/mathscinet/relay-station?mr=411984",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/98.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-98-01",
+   "label": "Erdos98.erdos_98",
+   "attribution": null,
+   "statement": "Let $h(n)$ be such that any $n$ points in $\\mathbb{R}^2$, with no three on a line\nand no four on a circle, determine at least $h(n)$ distinct distances. Does\n$h(n)/n\\to \\infty$?",
+   "source_tex": "",
+   "lean": "theorem erdos_98 :\n    Tendsto (fun n : ℕ ↦ ((h n : ℝ) / (n : ℝ))) atTop atTop",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/98.lean#L70",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

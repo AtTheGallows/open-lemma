@@ -1,0 +1,47 @@
+{
+ "key": "fc-erdosproblems-78",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 78",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5 68",
+ "area": "Combinatorics",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/78",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/78.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-78-01",
+   "label": "Erdos78.erdos_78",
+   "attribution": null,
+   "statement": "Let $R(k)$ be the Ramsey number for $K_k$. Give a constructive proof that $R(k) > C^k$ for some\nconstant $C > 1$.\n\nEquivalently, give an explicit construction of graphs on $n$ vertices which contain no clique\nand no independent set of size $\\geq c \\log n$, for some constant $c > 0$.\n\nWe formalise \"explicit\" as: the adjacency relation of the graph on $n$ vertices is decided by a\nsingle algorithm that runs in time polynomial in $n$ (see `explicitGraph`). This is the weakest\nreasonable notion (\"weakly explicit\"); even this is open. The strongly explicit version, with time\npolynomial in $\\log n$, is `erdos_78.variants.strongly_explicit`.\n\nThis problem is #4 in Ramsey Theory in the graphs problem collection.",
+   "source_tex": "",
+   "lean": "theorem erdos_78 :\n    ∃ c > (0 : ℝ), ∃ adj : List Bool × ℕ × ℕ → Bool, IsPolyTime adj ∧\n      ∀ᶠ n in atTop, NoHomogeneousSet (explicitGraph adj n) ⌈c * log n⌉₊",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/78.lean#L96",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-78-02",
+   "label": "Erdos78.erdos_78.variants.strongly_explicit",
+   "attribution": null,
+   "statement": "The strongly explicit version of `erdos_78`: an explicit family of graphs on $n$ vertices with no\nclique and no independent set of size $\\geq c \\log n$, where each adjacency query is answered in\ntime polynomial in $\\log n$ (see `stronglyExplicitGraph`).",
+   "source_tex": "",
+   "lean": "theorem erdos_78.variants.strongly_explicit :\n    ∃ c > (0 : ℝ), ∃ adj : ℕ × ℕ × ℕ → Bool, IsPolyTime adj ∧\n      ∀ᶠ n in atTop, NoHomogeneousSet (stronglyExplicitGraph adj n) ⌈c * log n⌉₊",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/78.lean#L149",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-768",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 768",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/768",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/768.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-768-01",
+   "label": "Erdos768.erdos_768",
+   "attribution": null,
+   "statement": "Let $A \\subset \\mathbb{N}$ be the set of $n$ such that for every prime $p \\mid n$ there is\nsome $d \\mid n$ with $d>1$ and $d \\equiv 1 \\pmod p$. Is there a constant $c>0$ such that,\nfor all large $N$,\n$$\\frac{\\lvert A\\cap[1,N]\\rvert}{N}=\n\\exp\\big(-(c+o(1))\\sqrt{\\log N}\\log\\log N\\big)?$$",
+   "source_tex": "",
+   "lean": "theorem erdos_768 : ∃ c > 0, ∃ error : ℕ → ℝ,\n    error =o[atTop] (fun _ ↦ (1 : ℝ)) ∧ ∀ᶠ N in atTop,\n      erdos768Density N = Real.exp (-(c + error N) * erdos768Scale N)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/768.lean#L78",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

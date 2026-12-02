@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-857",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 857",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5",
+ "area": "Combinatorics",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/857",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/857.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-857-01",
+   "label": "Erdos857.erdos_857.variants.asymptotic",
+   "attribution": null,
+   "statement": "Estimate $m(n,k)$, or better give an asymptotic formula.",
+   "source_tex": "",
+   "lean": "theorem erdos_857.variants.asymptotic :\n    ∀ k : ℕ, 3 ≤ k →\n      Tendsto (fun n : ℕ => (m n k : ℝ) / erdos_857.variants.asymptotic.answer k n) atTop\n        (nhds 1)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/857.lean#L67",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

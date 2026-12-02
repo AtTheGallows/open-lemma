@@ -1,0 +1,47 @@
+{
+ "key": "fc-erdosproblems-151",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 151",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5",
+ "area": "Combinatorics",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/151",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/151.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-151-01",
+   "label": "Erdos151.erdos_151",
+   "attribution": null,
+   "statement": "For a graph $G$, let $\\tau(G)$ denote the minimal number of vertices that include at least one\nfrom each maximal clique of $G$ on at least two vertices. Let $H(n)$ be maximal such that every\ntriangle-free graph on $n$ vertices contains an independent set on $H(n)$ vertices.\n\nIf $G$ is a graph on $n$ vertices, is $\\tau(G)\\leq n-H(n)$?\n\nErdős remarked that this is perhaps completely wrongheaded [Er88].",
+   "source_tex": "",
+   "lean": "theorem erdos_151 :\n    ∀ (n : ℕ) (G : SimpleGraph (Fin n)), cliqueTransversalNumber G ≤ n - H n",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/151.lean#L52",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-151-02",
+   "label": "Erdos151.erdos_151.variants.cliqueFree_four",
+   "attribution": null,
+   "statement": "Erdős and Gallai made no progress on the question even when $G$ is $K_4$-free [Er88].",
+   "source_tex": "",
+   "lean": "theorem erdos_151.variants.cliqueFree_four :\n    ∀ (n : ℕ) (G : SimpleGraph (Fin n)), G.CliqueFree 4 →\n      cliqueTransversalNumber G ≤ n - H n",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/151.lean#L60",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

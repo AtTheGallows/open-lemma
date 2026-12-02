@@ -1,0 +1,33 @@
+{
+ "key": "fc-oeis-51903",
+ "source": "formal-conjectures",
+ "title": "Maximum exponent in the prime factorization of $n$",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "OEIS Conjectures",
+ "abstract": "",
+ "url": "https://oeis.org/A051903",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/51903.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-oeis-51903-01",
+   "label": "OeisA51903.conjecture1",
+   "attribution": null,
+   "statement": "Are there composite numbers $n > 4$ such that $n \\equiv a(n) \\pmod{\\phi(n)}$?\n- Thomas Ordowski, Dec 02 2019\n\nThis question is equivalent to Lehmer's totient problem `LehmerTotient.lehmer_totient`; a\npositive answer here falsifies the universal statement asked about in\n`Erdos828.erdos_828.variants.lehmer_conjecture`. Any composite\n$n$ with $\\phi(n) \\mid n - 1$ is squarefree, so $a(n) = 1$ and the condition here holds.\nConversely, let $n > 4$ be composite with $\\phi(n) \\mid n - a(n)$ and $e = a(n) \\ge 2$, and\npick $p$ with $p^e \\mid n$. Then $p^{e-1} \\mid \\phi(n) \\mid n - e$ and $p^{e-1} \\mid n$, so\n$p^{e-1} \\mid e$, which forces $p = 2$ and $e = 2$. Now $n = 4m$ with $m$ odd and squarefree,\nand $2\\phi(m) \\mid 4m - 2$ makes $\\phi(m)$ odd, so $m = 1$ and $n = 4$. Hence $e = 1$ and the\ncondition is $\\phi(n) \\mid n - 1$.",
+   "source_tex": "",
+   "lean": "theorem conjecture1 :\n    ∃ n : ℕ, 4 < n ∧ ¬ n.Prime ∧ n.totient ∣ (n - a n)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/51903.lean#L69",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

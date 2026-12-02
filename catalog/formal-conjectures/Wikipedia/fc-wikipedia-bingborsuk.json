@@ -1,0 +1,33 @@
+{
+ "key": "fc-wikipedia-bingborsuk",
+ "source": "formal-conjectures",
+ "title": "The Bing-Borsuk Conjecture",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 54 57",
+ "area": "Geometry & Topology",
+ "subarea": "Classic Conjectures",
+ "abstract": "",
+ "url": "https://en.wikipedia.org/wiki/Bing%E2%80%93Borsuk_conjecture",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/BingBorsuk.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-wikipedia-bingborsuk-01",
+   "label": "BingBorsuk.bing_borsuk_conjecture",
+   "attribution": null,
+   "statement": "The Bing-Borsuk Conjecture: every $n$-dimensional homogeneous absolute neighborhood retract\nis a topological $n$-manifold. A topological space $X$ is an $n$-dimensional manifold\nwhen `T2Space X ∧ Nonempty (ChartedSpace (Fin n → ℝ) X)`. The hypothesis `[MetrizableSpace X]`\nimplies `T2Space X` so this does not appear in the conclusion.",
+   "source_tex": "",
+   "lean": "theorem bing_borsuk_conjecture : ∀ n : ℕ, ∀ (X : Type) [TopologicalSpace X] [MetrizableSpace X] [HomogeneousSpace X] [IsAbsoluteNeighborhoodRetract X],\n    HasLebesgueCoveringDimensionEq X n → Nonempty (ChartedSpace (Fin n → ℝ) X)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/BingBorsuk.lean#L51",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

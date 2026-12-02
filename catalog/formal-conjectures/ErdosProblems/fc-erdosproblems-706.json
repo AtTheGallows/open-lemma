@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-706",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 706",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5 52",
+ "area": "Combinatorics",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/706",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/706.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-706-01",
+   "label": "Erdos706.erdos_706",
+   "attribution": null,
+   "statement": "Let $L(r)$ be such that if $G$ is a graph formed by taking a finite set of points $P$ in\n$\\mathbb{R}^2$ and some set $A\\subset (0,\\infty)$ of size $r$, where the vertex set is $P$ and\nthere is an edge between two points if and only if their distance is a member of $A$, then\n$\\chi(G)\\leq L(r)$.\n\nEstimate $L(r)$. In particular, is it true that $L(r)\\leq r^{O(1)}$?\n\nThe case $r=1$ is the Hadwiger-Nelson problem, for which it is known that\n$5\\leq L(1)\\leq 7$.\n\nSee also 508, 704,\nand 705.\n\nHere $L(r)\\leq r^{O(1)}$ is read as: there is $C$ with $\\chi(G)\\leq r^C$ for all large $r$. Small\n$r$ must be excluded, since $L(1)\\geq 5 > 1^C$.",
+   "source_tex": "",
+   "lean": "theorem erdos_706 :\n    ∃ C : ℕ, ∀ᶠ r : ℕ in atTop, ∀ (P : Finset ℝ²) (A : Finset ℝ), A.card = r →\n      (∀ a ∈ A, 0 < a) →\n      (SimpleGraph.DistancePlaneGraph (A : Set ℝ) (P : Set ℝ²)).chromaticNumber ≤\n        (r ^ C : ℕ)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/706.lean#L54",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

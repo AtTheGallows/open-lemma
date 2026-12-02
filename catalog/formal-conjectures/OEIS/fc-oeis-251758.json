@@ -1,0 +1,33 @@
+{
+ "key": "fc-oeis-251758",
+ "source": "formal-conjectures",
+ "title": "Floor of $n^2$ divided by the sum of products of consecutive divisors of $n$",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "OEIS Conjectures",
+ "abstract": "",
+ "url": "https://oeis.org/A251758",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/251758.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-oeis-251758-01",
+   "label": "OeisA251758.conjecture",
+   "attribution": null,
+   "statement": "Let $p\\#_i$ denote the $i$-th primorial (`Nat.kthPrimorial i`). For $n = 8$, the primorial ratios\n$x = p\\#_{12}/p\\#_4, p\\#_{13}/p\\#_4, p\\#_{14}/p\\#_4, p\\#_{15}/p\\#_4, p\\#_{16}/p\\#_4, \\dots$\nsatisfy $a(x) = 8$. Is $p\\#_{12}/p\\#_4 = 35336848261$ the least $x \\ge 2$ such that $a(x) = 8$?\n\n\"For $n=8$, $x = p\\#12/p\\#4, p\\#13/p\\#4, p\\#14/p\\#4, p\\#15/p\\#4, p\\#16/p\\#4$, etc.\nBut is $p\\#12/p\\#4$ the least such $x$?\"\n- _Robert G. Wilson v_, Dec 18 2014",
+   "source_tex": "",
+   "lean": "theorem conjecture :\n    IsLeast {x : ℕ | 2 ≤ x ∧ a x = 8}\n      (Nat.kthPrimorial 12 / Nat.kthPrimorial (Nat.primeCounting' 8))",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/251758.lean#L71",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "key": "fc-wikipedia-sidorenkoconjecture",
+ "source": "formal-conjectures",
+ "title": "Sidorenko's conjecture (1993)",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5",
+ "area": "Combinatorics",
+ "subarea": "Classic Conjectures",
+ "abstract": "",
+ "url": "https://en.wikipedia.org/wiki/Sidorenko%27s_conjecture",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/SidorenkoConjecture.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-wikipedia-sidorenkoconjecture-01",
+   "label": "SidorenkoConjecture.tournament_anti_sidorenko_trees_conjecture",
+   "attribution": null,
+   "statement": "**Tournament Anti-Sidorenko (TAS) Trees Conjecture.**\n\nFor every finite undirected tree $T$, there exists an orientation $\\vec{T}$ of its edges such that\nfor any finite tournament $G$, the homomorphism density satisfies:\n$$ t_{\\vec{T}}(G) \\le 2^{-e(T)} $$\nwhere $e(T)$ is the total number of edges in $T$.",
+   "source_tex": "",
+   "lean": "theorem tournament_anti_sidorenko_trees_conjecture :\n    ∀ {V : Type*} [Fintype V] [DecidableEq V] (T : SimpleGraph V) [DecidableRel T.Adj],\n      T.IsTree →\n      ∃ (D : Digraph V),\n        D.IsOrientation T ∧\n        ∀ {W : Type*} [Fintype W] [DecidableEq W] [Nonempty W]\n          (G : Digraph W) [DecidableRel G.Adj],\n          G.IsTournament →\n          Digraph.homDensity D G ≤ (1 / 2 : ℝ) ^ T.edgeFinset.card",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/SidorenkoConjecture.lean#L151",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-wikipedia-sidorenkoconjecture-02",
+   "label": "SidorenkoConjecture.tournament_anti_sidorenko_trees_conjecture_tournamenton",
+   "attribution": null,
+   "statement": "**Tournament Anti-Sidorenko (TAS) Trees Conjecture (Tournamenton limit version).**\n\nFor every finite undirected tree $T$, there exists an orientation $\\vec{T}$ of its edges such that\nfor every tournamenton $W : [0, 1]^2 \\to [0, 1]$, the homomorphism density satisfies:\n$$ t_{\\vec{T}}(W) \\le 2^{-e(T)} $$\nwhere $e(T)$ is the total number of edges in $T$.",
+   "source_tex": "",
+   "lean": "theorem tournament_anti_sidorenko_trees_conjecture_tournamenton :\n    ∀ {V : Type*} [Fintype V] [DecidableEq V] (T : SimpleGraph V) [DecidableRel T.Adj],\n      T.IsTree →\n      ∃ (D : Digraph V),\n        D.IsOrientation T ∧\n        ∀ (W : LimitObjects.Tournamenton),\n          tournamentonHomDensity D W ≤ (1 / 2 : ℝ) ^ T.edgeFinset.card",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/SidorenkoConjecture.lean#L172",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-1122",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 1122",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/1122",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/1122.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-1122-01",
+   "label": "Erdos1122.erdos_1122",
+   "attribution": null,
+   "statement": "Let $f:\\mathbb{N}\\to \\mathbb{R}$ be an additive function (i.e. $f(ab)=f(a)+f(b)$ whenever\n$(a,b)=1$). Let\n$$A=\\{ n \\geq 1: f(n+1)< f(n)\\}.$$\nIf $\\lvert A\\cap [1,X]\\rvert =o(X)$ then must $f(n)=c\\log n$ for some $c\\in \\mathbb{R}$?\n\nThe condition $\\lvert A\\cap [1,X]\\rvert =o(X)$ says that $A$ has natural density $0$.\n\nPartial progress was made by Mangerel [Ma22], who proved that this is true for completely\nadditive $f$ if\n$$\\lvert A\\cap [1,X]\\rvert \\ll \\frac{X}{(\\log X)^{2+c}}$$\nfor some $c>0$, and if $f(p)$ does not have very large values (in a certain technical sense).\n\nSee also `erdos_491`.",
+   "source_tex": "",
+   "lean": "theorem erdos_1122 : ∀ f : ℕ → ℝ,\n    (∀ᵉ (a > 0) (b > 0), a.Coprime b → f (a * b) = f a + f b) →\n    {n | 1 ≤ n ∧ f (n + 1) < f n}.HasDensity 0 →\n    ∃ c : ℝ, ∀ n > 0, f n = c * Real.log n",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/1122.lean#L55",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

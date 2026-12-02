@@ -1,0 +1,61 @@
+{
+ "key": "fc-erdosproblems-342",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 342",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5 11 40",
+ "area": "Combinatorics",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/342",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/342.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-342-01",
+   "label": "Erdos342.erdos_342.parts.i",
+   "attribution": null,
+   "statement": "Do infinitely many pairs $(a, a+2)$ occur in Ulam's sequence?",
+   "source_tex": "",
+   "lean": "theorem erdos_342.parts.i :\n    ∀ a : ℕ → ℕ, IsUlamSequence a →\n      Set.Infinite {n : ℕ | ∃ m, a m = a n + 2}",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/342.lean#L115",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-342-02",
+   "label": "Erdos342.erdos_342.parts.ii",
+   "attribution": null,
+   "statement": "Does Ulam's sequence eventually have periodic differences? That is, is $a(n+1) - a(n)$ eventually periodic?",
+   "source_tex": "",
+   "lean": "theorem erdos_342.parts.ii :\n    ∀ a : ℕ → ℕ, IsUlamSequence a →\n      let d (n : ℕ) : ℤ := a (n + 1) - a n\n      ∃ p > 0, ∀ᶠ m in atTop, d (m + p) = d m",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/342.lean#L124",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-342-03",
+   "label": "Erdos342.erdos_342.parts.iii",
+   "attribution": null,
+   "statement": "Part (iii), is the density of the sequence 0?",
+   "source_tex": "",
+   "lean": "theorem erdos_342.parts.iii :\n    ∀ a : ℕ → ℕ, IsUlamSequence a →\n      Set.upperDensity (Set.range a) = 0",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/342.lean#L134",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

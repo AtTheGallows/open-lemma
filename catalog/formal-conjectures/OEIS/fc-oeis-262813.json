@@ -1,0 +1,47 @@
+{
+ "key": "fc-oeis-262813",
+ "source": "formal-conjectures",
+ "title": "Sums of a cube, a square, and a positive triangular number",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "OEIS Conjectures",
+ "abstract": "",
+ "url": "https://oeis.org/A262813",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/262813.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-oeis-262813-01",
+   "label": "OeisA262813.conjecture_1",
+   "attribution": null,
+   "statement": "Conjecture: $a(n) > 0$ for all $n > 0$.",
+   "source_tex": "",
+   "lean": "theorem conjecture_1 (n : ℕ) (hn : 0 < n) : 0 < a n",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/262813.lean#L67",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-oeis-262813-02",
+   "label": "OeisA262813.conjecture_2",
+   "attribution": null,
+   "statement": "Conjecture: $a(n) = 1$ only for $n = 1, 9, 21, 35, 98, 152, 306$.",
+   "source_tex": "",
+   "lean": "theorem conjecture_2 (n : ℕ) (hn : 0 < n) :\n    a n = 1 ↔ n ∈ singletons",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/262813.lean#L74",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

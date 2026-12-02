@@ -1,0 +1,89 @@
+{
+ "key": "fc-paper-latinsquare",
+ "source": "formal-conjectures",
+ "title": "Conjectures about Latin Squares",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5",
+ "area": "Combinatorics",
+ "subarea": "Formalized Papers",
+ "abstract": "",
+ "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Paper/LatinSquare.lean",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Paper/LatinSquare.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-paper-latinsquare-01",
+   "label": "LatinSquare.oddOrderLatinSquareTransversal",
+   "attribution": null,
+   "statement": "Conjecture 3.2 in [Wa2011]:\nEach Latin square of odd order has at least one transversal.",
+   "source_tex": "",
+   "lean": "theorem oddOrderLatinSquareTransversal :\n    ∀ (n : ℕ), Odd n → ∀ (L : LatinSquare n), ∃ σ, IsTransversal L σ",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Paper/LatinSquare.lean#L63",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-paper-latinsquare-02",
+   "label": "LatinSquare.latinSquareOrder11Transversal",
+   "attribution": null,
+   "statement": "The smallest odd number for which this conjecture is not known is 11.",
+   "source_tex": "",
+   "lean": "theorem latinSquareOrder11Transversal :\n    ∀ (L : LatinSquare 11), ∃ σ, IsTransversal L σ",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Paper/LatinSquare.lean#L79",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-paper-latinsquare-03",
+   "label": "LatinSquare.latinSquareNearTransversal",
+   "attribution": null,
+   "statement": "Conjecture 5.1 in [Wa2011]:\nEvery latin square has a near-transversal",
+   "source_tex": "",
+   "lean": "theorem latinSquareNearTransversal :\n    ∀ (n : ℕ) (L : LatinSquare n), ∃ ρ σ, IsNearTransversal L ρ σ",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Paper/LatinSquare.lean#L94",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-paper-latinsquare-04",
+   "label": "LatinSquare.molsExistenceProblem",
+   "attribution": null,
+   "statement": "MOLS existence problem: determine exactly which orders `n` admit a complete set of `n - 1`\nmutually orthogonal latin squares.\n\nEquivalently, this asks for which orders affine planes of order `n` exist. Complete sets are known\nfor prime-power orders; the smallest currently unresolved order is `12`.",
+   "source_tex": "",
+   "lean": "theorem molsExistenceProblem : molsExistenceProblem.answer = {n : ℕ | HasCompleteMOLS n}",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Paper/LatinSquare.lean#L230",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-paper-latinsquare-05",
+   "label": "LatinSquare.molsOrder12",
+   "attribution": null,
+   "statement": "The smallest unresolved case of the MOLS existence problem: whether there are `11` mutually\northogonal latin squares of order `12`.",
+   "source_tex": "",
+   "lean": "theorem molsOrder12 : HasCompleteMOLS 12",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Paper/LatinSquare.lean#L238",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

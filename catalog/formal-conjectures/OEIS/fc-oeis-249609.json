@@ -1,0 +1,33 @@
+{
+ "key": "fc-oeis-249609",
+ "source": "formal-conjectures",
+ "title": "Smallest $m \\in [1, n]$ such that $\\binom{n}{m}$ is evil",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "OEIS Conjectures",
+ "abstract": "",
+ "url": "https://oeis.org/A249609",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/249609.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-oeis-249609-01",
+   "label": "OeisA249609.conjecture",
+   "attribution": null,
+   "statement": "Conjecture: there are only five $n$ ($0, 1, 2, 7, 8$) for which all entries of the $n$-th\nPascal row (A007318) are odious (A000069), which is equivalent to $a(n) = 0$.",
+   "source_tex": "",
+   "lean": "theorem conjecture (n : ℕ) :\n    a n = 0 ↔ n ∈ ({0, 1, 2, 7, 8} : Finset ℕ)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/249609.lean#L64",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

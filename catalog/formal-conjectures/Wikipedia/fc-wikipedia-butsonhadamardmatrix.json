@@ -1,0 +1,33 @@
+{
+ "key": "fc-wikipedia-butsonhadamardmatrix",
+ "source": "formal-conjectures",
+ "title": "Butson-type Hadamard matrices",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5 15",
+ "area": "Combinatorics",
+ "subarea": "Classic Conjectures",
+ "abstract": "",
+ "url": "https://en.wikipedia.org/wiki/Butson-type_Hadamard_matrix",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/ButsonHadamardMatrix.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-wikipedia-butsonhadamardmatrix-01",
+   "label": "ButsonHadamardMatrix.butson_hadamard_fourth_roots_conjecture",
+   "attribution": null,
+   "statement": "**Complex Hadamard conjecture for fourth roots of unity** [Tu70, dLF11]: for every integer\n$m \\ge 1$, there exists a $2m \\times 2m$ Butson-type Hadamard matrix $H(4, 2m)$ with entries in\n$\\{1, -1, i, -i\\}$.\n\nThis quaternary conjecture comes from [Tu70, dLF11] (rather than the Wikipedia page above). By\nTuryn's doubling construction [Tu70], an $H(4, 2m)$ matrix yields a real Hadamard matrix\n$H(2, 4m)$, so this conjecture implies Hadamard's conjecture.",
+   "source_tex": "",
+   "lean": "theorem butson_hadamard_fourth_roots_conjecture (m : ℕ) (hm : 1 ≤ m) :\n    ∃ M, IsButsonHadamard (n := 2 * m) 4 M",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/ButsonHadamardMatrix.lean#L132",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

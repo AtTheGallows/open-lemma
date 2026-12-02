@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-147",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 147",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5",
+ "area": "Combinatorics",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/147",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/147.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-147-01",
+   "label": "Erdos147.erdos_147.variants.janzer_conjecture",
+   "attribution": null,
+   "statement": "Janzer [Ja23] conjectures that for any $r\\geq 3$ and $\\epsilon>0$ there exists a nonempty\n$r$-regular graph $H$ such that $\\mathrm{ex}(n;H) \\ll n^{2-\\frac{2}{r}+\\epsilon}$.",
+   "source_tex": "",
+   "lean": "theorem erdos_147.variants.janzer_conjecture : ∀ r : ℕ, 3 ≤ r → ∀ ε : ℝ, 0 < ε →\n    ∃ (q : ℕ) (H : SimpleGraph (Fin q)), 0 < q ∧ H.IsRegularOfDegree r ∧\n      (fun n : ℕ => (extremalNumber n H : ℝ)) =O[atTop]\n        fun n : ℕ => (n : ℝ) ^ (2 - 2 / (r : ℝ) + ε)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/147.lean#L107",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

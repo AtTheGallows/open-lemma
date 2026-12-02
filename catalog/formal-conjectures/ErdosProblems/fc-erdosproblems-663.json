@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-663",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 663",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/663",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/663.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-663-01",
+   "label": "Erdos663.erdos_663",
+   "attribution": null,
+   "statement": "Let $k \\geq 2$, and let $q(n,k)$ denote the least prime which does not divide\n$\\prod_{1 \\leq i \\leq k}(n+i)$. Is it true that, if $k$ is fixed and $n$ is sufficiently\nlarge, then $q(n,k) < (1+o(1))\\log n$?",
+   "source_tex": "",
+   "lean": "theorem erdos_663 : ∀ k ≥ 2, ∃ error : ℕ → ℝ,\n    error =o[atTop] (fun _ ↦ (1 : ℝ)) ∧ ∀ᶠ n in atTop,\n      let P : ℕ := ∏ i ∈ Finset.Icc 1 k, (n + i)\n      ∃ q : ℕ, q.Prime ∧ ¬ q ∣ P ∧ (∀ p : ℕ, p.Prime → ¬ p ∣ P → q ≤ p) ∧\n        (q : ℝ) < (1 + error n) * Real.log n",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/663.lean#L43",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-982",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 982",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 52",
+ "area": "Geometry & Topology",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/982",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/982.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-982-01",
+   "label": "Erdos982.erdos_982",
+   "attribution": null,
+   "statement": "If $n$ distinct points in $\\mathbb{R}^2$ form a convex polygon then some vertex has at least\n$\\lfloor\\frac{n}{2}\\rfloor$ different distances to other vertices.",
+   "source_tex": "",
+   "lean": "theorem erdos_982 (n : ℕ) (hn : 3 ≤ n) (p : Fin n → ℝ²) (hp : Function.Injective p)\n    (hp' : EuclideanGeometry.IsConvexPolygon p) :\n    ∃ (i : Fin n), { d : ℝ | ∃ j : Fin n, j ≠ i ∧ d = dist (p i) (p j) }.ncard ≥ n / 2",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/982.lean#L37",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

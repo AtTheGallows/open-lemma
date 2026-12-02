@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-1192",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 1192",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5",
+ "area": "Combinatorics",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/1192",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/1192.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-1192-01",
+   "label": "Erdos1192.erdos_1192",
+   "attribution": null,
+   "statement": "Does there exist, for all $r\\geq 2$, a basis $A$ of order $r$ (so that $f_r(n)>0$ for all\nlarge $n$) such that $$\\sum_{n\\leq x}f_r(n)^2 \\ll x$$ for all $x$?",
+   "source_tex": "",
+   "lean": "theorem erdos_1192 :\n    ∀ r ≥ 2, ∃ A : Set ℕ,\n      (∀ᶠ n in atTop, f_r A r n > 0) ∧\n      (fun (x : ℕ) ↦ ∑ n ∈ range (x + 1), (f_r A r n : ℝ) ^ 2) =O[atTop]\n        (fun (x : ℕ) ↦ (x : ℝ))",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/1192.lean#L97",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

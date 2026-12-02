@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-410",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 410",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/410",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/410.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-410-01",
+   "label": "Erdos410.erdos_410",
+   "attribution": null,
+   "statement": "Let $σ_1(n) = σ(n)$, the sum of divisors function, and $σ_k(n) = σ(σ_{k-1}(n))$.\n\nIs it true that $\\lim_{k → ∞} σ_k(n)^{\\frac 1 k} = ∞$?\n\nThis is problem (iii) from\nErdos, Granville, Pomerance, Spiro\n\"On the normal behavior of the iterates of some arithmetical functions\"\n(page 169 of the book \"Analytic Number Theory\", 1990).",
+   "source_tex": "",
+   "lean": "theorem erdos_410 : ∀ n > 1,\n    Tendsto (fun k : ℕ ↦ ((sigma 1)^[k] n : ℝ) ^ (1 / (k : ℝ))) atTop atTop",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/410.lean#L43",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

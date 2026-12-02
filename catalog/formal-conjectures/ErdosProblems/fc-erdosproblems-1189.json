@@ -1,0 +1,61 @@
+{
+ "key": "fc-erdosproblems-1189",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 1189",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/1189",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/1189.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-1189-01",
+   "label": "Erdos1189.erdos_1189.parts.i",
+   "attribution": null,
+   "statement": "Call a set of distinct integers $1<n_1<\\cdots<n_k$ a covering set if there is a choice of\n$a_i\\pmod{n_i}$ for $1\\leq i\\leq k$ such that every integer satisfies at least one of these\ncongruences. A set is an irreducible covering set if no proper subset is a covering set.\n\nHow many irreducible covering sets of size $k$ are there?\n\nThis is the first part of the questions of Erdős [Er80, p. 95]. We read \"how many\" as asking for\nthe asymptotics of $\\log I(k)$, where $I(k)$ is the number of irreducible covering sets of size\n$k$; this is the scale on which the number of minimal covering systems is known [BBMST24].",
+   "source_tex": "",
+   "lean": "theorem erdos_1189.parts.i :\n    (fun k : ℕ ↦ Real.log (irreducibleCount k : ℝ)) ~[atTop] erdos_1189.parts.i.answer",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/1189.lean#L93",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-1189-02",
+   "label": "Erdos1189.erdos_1189.parts.ii",
+   "attribution": null,
+   "statement": "Call a set of distinct integers $1<n_1<\\cdots<n_k$ a covering set if there is a choice of\n$a_i\\pmod{n_i}$ for $1\\leq i\\leq k$ such that every integer satisfies at least one of these\ncongruences. A set is an irreducible covering set if no proper subset is a covering set.\n\nWhat is the minimum and maximum that $n_k$ can be?\n\nThis is the second part. Here $n_k$ is the largest element of an irreducible covering set of\nsize $k$. The answer is a pair (minimum, maximum), stated for each $k$ for which an irreducible\ncovering set of size $k$ exists.",
+   "source_tex": "",
+   "lean": "theorem erdos_1189.parts.ii (k : ℕ)\n    (hk : ∃ M : Finset ℕ, IsIrreducibleCoveringSet M ∧ M.card = k) :\n    IsLeast (largestModulus k) (erdos_1189.parts.ii.answer k).1 ∧\n      IsGreatest (largestModulus k) (erdos_1189.parts.ii.answer k).2",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/1189.lean#L111",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-1189-03",
+   "label": "Erdos1189.erdos_1189.parts.iii",
+   "attribution": null,
+   "statement": "Call a set of distinct integers $1<n_1<\\cdots<n_k$ a covering set if there is a choice of\n$a_i\\pmod{n_i}$ for $1\\leq i\\leq k$ such that every integer satisfies at least one of these\ncongruences. A set is an irreducible covering set if no proper subset is a covering set.\n\nDetermine or estimate $\\max \\sum\\frac{1}{n_i}$, where the maximum ranges over all irreducible\ncovering sets of size $k$.\n\nThis is the third part. We read \"determine or estimate\" as an estimate up to constant factors.\nIn [Er80, p. 95] the maximum is taken over the irreducible covering sets\n$1<n_1<\\cdots<n_k\\leq x$, as a function of $x$; we follow the problem page, which takes it over\nthe irreducible covering sets of size $k$.",
+   "source_tex": "",
+   "lean": "theorem erdos_1189.parts.iii :\n    maxReciprocalSum =Θ[atTop] erdos_1189.parts.iii.answer",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/1189.lean#L133",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

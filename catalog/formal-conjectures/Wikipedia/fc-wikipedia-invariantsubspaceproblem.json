@@ -1,0 +1,33 @@
+{
+ "key": "fc-wikipedia-invariantsubspaceproblem",
+ "source": "formal-conjectures",
+ "title": "Invariant Subspace Problem",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 47",
+ "area": "Analysis & Dynamics",
+ "subarea": "Classic Conjectures",
+ "abstract": "",
+ "url": "https://en.wikipedia.org/wiki/Invariant_subspace_problem",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/InvariantSubspaceProblem.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-wikipedia-invariantsubspaceproblem-01",
+   "label": "InvariantSubspaceProblem.Invariant_subspace_problem",
+   "attribution": null,
+   "statement": "Show that every bounded linear operator `T : H → H` on a separable Hilbert space `H` of dimension\nat least 2 has a non-trivial closed `T`-invariant subspace: a closed linear subspace `W` of `H`,\nwhich is different from `H` and from `{0}`, such that `T ( W ) ⊂ W`. One needs the assumption that\nthe dimension of `H` is at least 2 because otherwise any subspace would be either `H` or `{0}`.",
+   "source_tex": "",
+   "lean": "theorem Invariant_subspace_problem [InnerProductSpace ℂ H] [TopologicalSpace.SeparableSpace H]\n    [CompleteSpace H] (hdim : 2 ≤ Module.rank ℂ H) (T : H →L[ℂ] H) :\n    Nonempty (ClosedInvariantSubspace T)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/InvariantSubspaceProblem.lean#L48",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

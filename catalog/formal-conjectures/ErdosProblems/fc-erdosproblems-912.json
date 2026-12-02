@@ -1,0 +1,47 @@
+{
+ "key": "fc-erdosproblems-912",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 912",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/912",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/912.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-912-01",
+   "label": "Erdos912.erdos_912",
+   "attribution": null,
+   "statement": "Prove that there exists some $c>0$ such that\n$$h(n) \\sim c \\left(\\frac{n}{\\log n}\\right)^{1/2}$$\nas $n\\to \\infty$.",
+   "source_tex": "",
+   "lean": "theorem erdos_912 : ∃ c > 0,\n    (fun n => (h n : ℝ)) ~[atTop] (fun n => c * (n / Real.log n) ^ (1 / 2 : ℝ))",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/912.lean#L50",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-912-02",
+   "label": "Erdos912.erdos_912.variants.tao",
+   "attribution": null,
+   "statement": "A heuristic of Tao using the Cramér model for the primes suggests this is true with\n$c=\\sqrt{2\\pi}$.",
+   "source_tex": "",
+   "lean": "theorem erdos_912.variants.tao :\n    (fun n => (h n : ℝ)) ~[atTop] (fun n => √(2 * Real.pi) * (n / Real.log n) ^ (1 / 2 : ℝ))",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/912.lean#L57",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "key": "fc-wikipedia-hall",
+ "source": "formal-conjectures",
+ "title": "Hall's conjecture",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Classic Conjectures",
+ "abstract": "",
+ "url": "https://en.wikipedia.org/wiki/Hall%27s_conjecture",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/Hall.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-wikipedia-hall-01",
+   "label": "Hall.hall_conjecture",
+   "attribution": null,
+   "statement": "Original Hall's conjecture with exponent $1/2$.",
+   "source_tex": "",
+   "lean": "theorem hall_conjecture : HallConjectureExp 2⁻¹",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/Hall.lean#L47",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-wikipedia-hall-02",
+   "label": "Hall.weak_hall_conjecture",
+   "attribution": null,
+   "statement": "Weak form of Hall's conjecture: relax the exponent from $1/2$ to $1/2 - \\varepsilon$.",
+   "source_tex": "",
+   "lean": "theorem weak_hall_conjecture (ε : ℝ) (hε : ε > 0) : HallConjectureExp (2⁻¹ - ε)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/Hall.lean#L83",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

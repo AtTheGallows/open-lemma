@@ -1,0 +1,75 @@
+{
+ "key": "fc-oeis-227923",
+ "source": "formal-conjectures",
+ "title": "Representations using Sophie Germain primes and twin prime pairs",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "OEIS Conjectures",
+ "abstract": "",
+ "url": "https://oeis.org/A227923",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/227923.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-oeis-227923-01",
+   "label": "OeisA227923.conjecture_1",
+   "attribution": null,
+   "statement": "Conjecture (i), first part: $a(n) > 0$ for all $n > 1$.",
+   "source_tex": "",
+   "lean": "theorem conjecture_1 (n : ℕ) (hn : n > 1) : a n > 0",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/227923.lean#L61",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-oeis-227923-02",
+   "label": "OeisA227923.conjecture_2",
+   "attribution": null,
+   "statement": "Conjecture (i), second part: Any integer $n > 4$ not equal to $13$ can be written as $x + y$\nwith $x$ and $y$ distinct and greater than $1$ such that $6x - 1$ is a Sophie Germain prime\nand $\\{6y - 1, 6y + 1\\}$ is a twin prime pair.",
+   "source_tex": "",
+   "lean": "theorem conjecture_2 (n : ℕ) (hn : n > 4) (h13 : n ≠ 13) :\n    ∃ x y : ℕ, 1 < x ∧ 1 < y ∧ x ≠ y ∧ x + y = n ∧\n      (6 * x - 1).Prime ∧ (12 * x - 1).Prime ∧\n      (6 * y - 1).Prime ∧ (6 * y + 1).Prime",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/227923.lean#L70",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-oeis-227923-03",
+   "label": "OeisA227923.conjecture_3",
+   "attribution": null,
+   "statement": "Conjecture (ii), cousin prime variant: Any integer $n > 1$ can be written as $x + y$\n($x, y > 0$) such that $6x - 1$ is a Sophie Germain prime and $\\{6y + 1, 6y + 5\\}$ is a\ncousin prime pair.",
+   "source_tex": "",
+   "lean": "theorem conjecture_3 (n : ℕ) (hn : n > 1) :\n    ∃ x y : ℕ, 0 < x ∧ 0 < y ∧ x + y = n ∧\n      (6 * x - 1).Prime ∧ (12 * x - 1).Prime ∧\n      (6 * y + 1).Prime ∧ (6 * y + 5).Prime",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/227923.lean#L82",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-oeis-227923-04",
+   "label": "OeisA227923.conjecture_4",
+   "attribution": null,
+   "statement": "Conjecture (ii), sexy prime variant: Any integer $n > 1$ can be written as $x + y$\n($x, y > 0$) such that $6x - 1$ is a Sophie Germain prime and $\\{6y - 1, 6y + 5\\}$ is a\nsexy prime pair.",
+   "source_tex": "",
+   "lean": "theorem conjecture_4 (n : ℕ) (hn : n > 1) :\n    ∃ x y : ℕ, 0 < x ∧ 0 < y ∧ x + y = n ∧\n      (6 * x - 1).Prime ∧ (12 * x - 1).Prime ∧\n      (6 * y - 1).Prime ∧ (6 * y + 5).Prime",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/227923.lean#L94",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

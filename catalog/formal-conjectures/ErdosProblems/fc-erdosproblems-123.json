@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-123",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 123",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/123",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/123.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-123-01",
+   "label": "Erdos123.erdos_123.variants.powers_2_3_5_snug",
+   "attribution": null,
+   "statement": "In [Er92b] Erdős makes the stronger conjecture (for $a=2$, $b=3$, and $c=5$) that, for any\n$\\epsilon>0$, all large integers $n$ can be written as the sum of distinct integers\n$b_1<\\cdots <b_t$ of the form $2^k3^l5^m$ where $b_t<(1+\\epsilon)b_1$.",
+   "source_tex": "",
+   "lean": "theorem erdos_123.variants.powers_2_3_5_snug :\n    ∀ ε > 0, ∀ᶠ n in atTop,\n      ∃ A : Finset ℕ, (A : Set ℕ) ⊆ ↑(powers 2) * ↑(powers 3) * ↑(powers 5) ∧ IsSnug ε A ∧\n        ∑ x ∈ A, x = n",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/123.lean#L126",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

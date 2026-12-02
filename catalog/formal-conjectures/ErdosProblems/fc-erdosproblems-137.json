@@ -1,0 +1,47 @@
+{
+ "key": "fc-erdosproblems-137",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 137",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/137",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/137.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-137-01",
+   "label": "Erdos137.erdos_137",
+   "attribution": null,
+   "statement": "We say that $N$ is powerful if whenever $p\\mid N$ we also have $p^2\\mid N$.\n\nLet $k\\geq 3$. Can the product of any $k$ consecutive positive integers ever be powerful?",
+   "source_tex": "",
+   "lean": "theorem erdos_137 : ∃ k ≥ 3, ∃ n, (∏ x ∈ Finset.Ioc n (n + k), x).Powerful",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/137.lean#L37",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-137-02",
+   "label": "Erdos137.erdos_137.variants.multiple_powerful_factors",
+   "attribution": null,
+   "statement": "Erdős [Er82c] conjectures that, if $k$ is fixed, then for all $n$ sufficiently large and all\npositive integers $m$, there must be at least $k$ distinct primes $p$ such that\n$p\\mid m(m+1)\\cdots (m+n)$ and yet $p^2$ does not divide the right hand side.\n\n[Er82c] Erdős, Paul, \"Miscellaneous problems in number theory\". Congr. Numer. (1982), 25-45.,",
+   "source_tex": "",
+   "lean": "theorem erdos_137.variants.multiple_powerful_factors (k : ℕ) : ∀ᶠ n in Filter.atTop,\n    ∀ (m : ℕ) (hm : 0 < m),\n    letI N := ∏ x ∈ Finset.Ioc m (m + n), x\n    ∃ P : Finset ℕ, P.card = k ∧ ∀ p ∈ P, p.Prime ∧\n    p ∣ N ∧ ¬ p ^ 2 ∣ N",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/137.lean#L60",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

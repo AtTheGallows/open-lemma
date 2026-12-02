@@ -1,0 +1,47 @@
+{
+ "key": "fc-erdosproblems-657",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 657",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 52",
+ "area": "Geometry & Topology",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/657",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/657.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-657-01",
+   "label": "Erdos657.erdos_657",
+   "attribution": null,
+   "statement": "Is it true that if $A\\subset \\mathbb{R}^2$ is a set of $n$ points such that every subset of $3$\npoints determines $3$ distinct distances (that is, $A$ has no isosceles triangles, degenerate\nones included) then $A$ determines at least $f(n)n$ distinct distances, for some function $f$\nwith $f(n)\\to \\infty$?",
+   "source_tex": "",
+   "lean": "theorem erdos_657 :\n    ∃ f : ℕ → ℝ, Tendsto f atTop atTop ∧\n      ∀ n : ℕ, ∀ A : Finset ℝ², A.card = n → (A : Set ℝ²).IsIsoscelesFree →\n        f n * (n : ℝ) ≤ (distinctDistances A : ℝ)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/657.lean#L51",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-657-02",
+   "label": "Erdos657.erdos_657.variants.higher_dim",
+   "attribution": null,
+   "statement": "In [Er73] Erdős attributes the problem, more generally in $\\mathbb{R}^k$, to himself and Davies:\nfor every fixed $k \\geq 1$, is there a function $f$ with $f(n)\\to \\infty$ such that every set of\n$n$ points in $\\mathbb{R}^k$ with no isosceles triangles determines at least $f(n)n$ distinct\ndistances?\n\nHere the dimension $k$ is fixed and $f$ may depend on $k$.",
+   "source_tex": "",
+   "lean": "theorem erdos_657.variants.higher_dim :\n    ∀ k : ℕ, 1 ≤ k → ∃ f : ℕ → ℝ, Tendsto f atTop atTop ∧\n      ∀ n : ℕ, ∀ A : Finset (ℝ^k), A.card = n → (A : Set (ℝ^k)).IsIsoscelesFree →\n        f n * (n : ℝ) ≤ (distinctDistances A : ℝ)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/657.lean#L66",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

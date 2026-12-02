@@ -1,0 +1,47 @@
+{
+ "key": "fc-oeis-250131",
+ "source": "formal-conjectures",
+ "title": "Odd part of the digital sum of $3^n$ divided by the maximal power of $3$",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "OEIS Conjectures",
+ "abstract": "",
+ "url": "https://oeis.org/A250131",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/250131.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-oeis-250131-01",
+   "label": "OeisA250131.conjecture_1",
+   "attribution": null,
+   "statement": "Conjecture: Consider the sequence $b(n)$ such that $b(1)=2$, $b(2)=3$, and for $n \\ge 3$,\n$b(n)=a(n-2)$. If we apply the Eratosthenes-like sieve to $b(n)$ and remove $1$s, then we obtain\na sequence of primes.\n- _Vladimir Shevelev_, Dec 12 2014",
+   "source_tex": "",
+   "lean": "theorem conjecture_1 : ∀ n ∈ sievedIndices, (b n).Prime",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/250131.lean#L80",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-oeis-250131-02",
+   "label": "OeisA250131.conjecture_2",
+   "attribution": null,
+   "statement": "Stronger variant: the sieved sequence $b(n)$ yields the set of all primes (in some perturbed\norder).\n\nNote: This stronger statement is not explicitly written on the A250131\nOEIS page (which only states `conjecture_1` and notes via _Peter J. C. Moses_ that \"these primes\nfollow with some perturbation of order\"), but is implied by prepending $b(1)=2, b(2)=3$ (which\notherwise have no effect on the sieve since $\\gcd(a(n), 6) = 1$) and by _Vladimir Shevelev_'s\nanalogous conjecture in the cross-referenced entries A221858 and\nA225039.",
+   "source_tex": "",
+   "lean": "theorem conjecture_2 : b '' sievedIndices = {p : ℕ | p.Prime}",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/250131.lean#L95",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

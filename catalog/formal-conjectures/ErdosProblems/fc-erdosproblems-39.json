@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-39",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 39",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/39",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/39.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-39-01",
+   "label": "Erdos39.erdos_39",
+   "attribution": null,
+   "statement": "Is there an infinite Sidon set $A\\subset \\mathbb{N}$ such that\n$\\lvert A\\cap \\{1\\ldots,N\\}\\rvert \\gg_\\epsilon N^{1/2-\\epsilon}$\nfor all $\\varepsilon > 0$?",
+   "source_tex": "",
+   "lean": "theorem erdos_39 : ∃ (A : Set ℕ), A.Infinite ∧ IsSidon A ∧\n    ∀ᵉ  (ε  > (0 : ℝ)),\n    (· ^ (1 / 2 - ε) : ℕ → ℝ) =O[atTop] fun N => (((Set.Icc 1 N) ∩ A).ncard : ℝ)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/39.lean#L38",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

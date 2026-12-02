@@ -1,0 +1,47 @@
+{
+ "key": "fc-greensopenproblems-27",
+ "source": "formal-conjectures",
+ "title": "Green's Open Problem 27",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5 11",
+ "area": "Combinatorics",
+ "subarea": "Green's Open Problems",
+ "abstract": "",
+ "url": "https://people.maths.ox.ac.uk/greenbj/papers/open-problems.pdf#problem.27",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/GreensOpenProblems/27.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-greensopenproblems-27-01",
+   "label": "Green27.green_27.equivalent",
+   "attribution": null,
+   "statement": "What is the size of the smallest set $A \\subset \\mathbb{Z} / p\\mathbb{Z}$ (with at least two elements)\nfor which no element in the sumset $A + A$ has a unique representation?",
+   "source_tex": "",
+   "lean": "theorem green_27.equivalent :\n  green_27.equivalent.answer ~[primesAtTop] m",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/GreensOpenProblems/27.lean#L70",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-greensopenproblems-27-02",
+   "label": "Green27.green_27.upper",
+   "attribution": null,
+   "statement": "Propose a better upper bound along primes.",
+   "source_tex": "",
+   "lean": "theorem green_27.upper :\n    (green_27.upper.answer =o[primesAtTop] upperBest) ∧ (m =O[primesAtTop] green_27.upper.answer)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/GreensOpenProblems/27.lean#L95",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

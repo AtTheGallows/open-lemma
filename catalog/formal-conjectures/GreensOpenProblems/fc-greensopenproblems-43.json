@@ -1,0 +1,89 @@
+{
+ "key": "fc-greensopenproblems-43",
+ "source": "formal-conjectures",
+ "title": "Ben Green's Open Problem 43",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5 11",
+ "area": "Number Theory",
+ "subarea": "Green's Open Problems",
+ "abstract": "",
+ "url": "https://people.maths.ox.ac.uk/greenbj/papers/open-problems.pdf#problem.43",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/GreensOpenProblems/43.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-greensopenproblems-43-01",
+   "label": "Green43.green_43",
+   "attribution": null,
+   "statement": "Let $N$ be a large integer. For each prime $p$ with $N^{0.51} \\leq p < 2N^{0.51}$, pick some\nresidue $a(p) \\in \\mathbb{Z}/p\\mathbb{Z}$. Is it true that\n$$\\#\\{n \\in [N] : n \\equiv a(p) \\pmod{p} \\text{ for some } p\\} \\gg N^{1-o(1)}?$$",
+   "source_tex": "",
+   "lean": "theorem green_43 : SievedLowerBoundExp (0.51 : ℝ)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/GreensOpenProblems/43.lean#L69",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-greensopenproblems-43-02",
+   "label": "Green43.green_43.variants.alon_peres",
+   "attribution": null,
+   "statement": "[Gr24, Comments to Problem 43; AP92] One of Green's favourite related conjectures: if\n`A ⊆ ℤ/pℤ` is a set of size `⌊p/2⌋`, does some dilation `n A` (`n` an integer) have no gaps of\nlength more than `p^{0.49}`?\n\nThe question is asymptotic, so it is stated for all sufficiently large primes `p` (see the\nlarge-prime discussion in [AP92, §2]); for small primes it fails trivially, e.g. `p = 3`, `A = {0}`.",
+   "source_tex": "",
+   "lean": "theorem green_43.variants.alon_peres :\n    ∀ᶠ p : ℕ in atTop, p.Prime → ∀ A : Finset (ZMod p), A.card = p / 2 →\n    ∃ n : ZMod p, ∀ L : ℕ, (p : ℝ) ^ (0.49 : ℝ) < (L : ℝ) → ¬ HasGap (Dilate n A) L",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/GreensOpenProblems/43.lean#L140",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-greensopenproblems-43-03",
+   "label": "Green43.green_43.variants.range_N051_N052",
+   "attribution": null,
+   "statement": "[Gr24, Comments to Problem 43] A minor variant of Problem 43: the same question but with `p`\nranging over `N^{0.51} ≤ p < N^{0.52}`. Obtaining the lower bound `N^{1-o(1)}` here is no harder\nthan Problem 43, but is not known.",
+   "source_tex": "",
+   "lean": "theorem green_43.variants.range_N051_N052 :\n    SievedLowerBound (fun N => (N : ℝ) ^ (0.51 : ℝ)) (fun N => (N : ℝ) ^ (0.52 : ℝ))",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/GreensOpenProblems/43.lean#L151",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-greensopenproblems-43-04",
+   "label": "Green43.green_43.variants.range_N051_N052_linear",
+   "attribution": null,
+   "statement": "[Gr24, Comments to Problem 43] For the range `N^{0.51} ≤ p < N^{0.52}` there may even be a\nlinear lower bound `c N`.",
+   "source_tex": "",
+   "lean": "theorem green_43.variants.range_N051_N052_linear :\n    ∃ c : ℝ, 0 < c ∧ ∀ᶠ N : ℕ in atTop, ∀ a : ℕ → ℤ,\n      c * N ≤ sievedCard N a ((N : ℝ) ^ (0.51 : ℝ)) ((N : ℝ) ^ (0.52 : ℝ))",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/GreensOpenProblems/43.lean#L160",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-greensopenproblems-43-05",
+   "label": "Green43.green_43.variants.general_exponent",
+   "attribution": null,
+   "statement": "[Gr24, Comments to Problem 43] One can replace the exponent `0.51` by any other exponent `α`:\ndoes the lower bound `N^{1-o(1)}` hold for sieving primes in `[N^α, 2 N^α)` for every exponent\n`0 < α < 1`? Problem 43 is the case `α = 0.51`; the regime `α < 1/2` is the solved special case\n`green_43.variants.general_exponent_lt_half`, while progress for `α ≈ 1` would imply Kakeya.",
+   "source_tex": "",
+   "lean": "theorem green_43.variants.general_exponent :\n    ∀ α : ℝ, 0 < α → α < 1 → SievedLowerBoundExp α",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/GreensOpenProblems/43.lean#L173",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

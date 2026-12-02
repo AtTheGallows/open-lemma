@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-592",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 592",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 3",
+ "area": "Logic",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/592",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/592.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-592-01",
+   "label": "Erdos592.erdos_592",
+   "attribution": null,
+   "statement": "Determine which countable ordinals $β$ have the property that, if $α = \\omega^β$, then in any\nred/blue colouring of the edges of $K_α$ there is either a red $K_α$ or a blue $K_3$.",
+   "source_tex": "",
+   "lean": "theorem erdos_592 (β : Ordinal.{u}) : β.card ≤ ℵ₀ →\n    (OrdinalCardinalRamsey (ω ^ β) (ω ^ β) 3 ↔ erdos_592.answer β)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/592.lean#L41",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

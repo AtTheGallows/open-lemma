@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-1146",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 1146",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/1146",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/1146.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-1146-01",
+   "label": "Erdos1146.erdos_1146",
+   "attribution": null,
+   "statement": "Is $B=\\{2^m3^n : m,n\\geq 0\\}$ an essential component?\n\nIn [Ru99] Ruzsa states \"The simplest set with a chance to be an essential component is the\ncollection of numbers in the form $2^m3^n$ and Erdős often asked whether it is an essential\ncomponent or not; I do not even have a plausible guess.\"",
+   "source_tex": "",
+   "lean": "theorem erdos_1146 :\n    IsEssentialComponent { k | ∃ m n : ℕ, k = 2 ^ m * 3 ^ n }",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/1146.lean#L54",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

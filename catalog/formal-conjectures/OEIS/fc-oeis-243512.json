@@ -1,0 +1,33 @@
+{
+ "key": "fc-oeis-243512",
+ "source": "formal-conjectures",
+ "title": "Least index $i$ for which $\\text{num}(\\sigma_1(i)/i) - \\text{den}(\\sigma_1(i)/i) = n$",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "OEIS Conjectures",
+ "abstract": "",
+ "url": "https://oeis.org/A243512",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/243512.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-oeis-243512-01",
+   "label": "OeisA243512.conjecture",
+   "attribution": null,
+   "statement": "Motivated by the observation that some small numbers $(2, 12, 14, 18, \\dots)$ occur only very late in\nthe recently added sequence A243473, but all numbers seem to appear sooner or later. (The definition\nis completed by \"$0$ if no such index exists\" to guarantee well-definedness in absence of a proof,\nbut I conjecture that no such $0$ will ever occur.)",
+   "source_tex": "",
+   "lean": "theorem conjecture (n : ℕ) : a n ≠ 0",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/243512.lean#L76",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

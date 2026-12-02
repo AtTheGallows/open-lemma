@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-1178",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 1178",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5",
+ "area": "Combinatorics",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/1178",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/1178.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-1178-01",
+   "label": "Erdos1178.erdos_1178",
+   "attribution": null,
+   "statement": "For $r\\geq 3$ let $d_r(e)$ be the minimal $d$ such that\n$$\\mathrm{ex}_r(n,\\mathcal{F})=o(n^2),$$\nwhere $\\mathcal{F}$ is the family of $r$-uniform hypergraphs on $d$ vertices with $e$ edges. Prove\nthat\n$$d_r(e)=(r-2)e+3$$\nfor all $r,e\\geq 3$.",
+   "source_tex": "",
+   "lean": "theorem erdos_1178 :\n    ∀ r e : ℕ, 3 ≤ r → 3 ≤ e →\n    Hypergraph.sparseConfigurationThreshold r e = (((r - 2) * e + 3 : ℕ) : ℕ∞)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/1178.lean#L56",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

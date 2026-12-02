@@ -1,0 +1,47 @@
+{
+ "key": "fc-erdosproblems-805",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 805",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5",
+ "area": "Combinatorics",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/805",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/805.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-805-01",
+   "label": "Erdos805.erdos_805.parts.i",
+   "attribution": null,
+   "statement": "For which functions $g(n)$ with $n>g(n)\\geq (\\log n)^2$ is there a graph on $n$ vertices in which\nevery induced subgraph on $g(n)$ vertices contains a clique of size $\\geq \\log n$ and an\nindependent set of size $\\geq \\log n$?\n\nIn particular, is there such a graph for $g(n)=(\\log n)^3$?\n\nThis is the first part. A problem of Erdős and Hajnal [Er91]; see also\nerdosproblems.com/804. The inequalities\non `g` are required for all large `n`, and a graph is required for all large `n`.",
+   "source_tex": "",
+   "lean": "theorem erdos_805.parts.i :\n    {g : ℕ → ℕ | (∀ᶠ n : ℕ in atTop, Real.log n ^ 2 ≤ g n ∧ g n < n) ∧ HasRamseyGraphs g} =\n      erdos_805.parts.i.answer",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/805.lean#L82",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-805-02",
+   "label": "Erdos805.erdos_805.parts.ii",
+   "attribution": null,
+   "statement": "For which functions $g(n)$ with $n>g(n)\\geq (\\log n)^2$ is there a graph on $n$ vertices in which\nevery induced subgraph on $g(n)$ vertices contains a clique of size $\\geq \\log n$ and an\nindependent set of size $\\geq \\log n$?\n\nIn particular, is there such a graph for $g(n)=(\\log n)^3$?\n\nThis is the second part. Erdős and Hajnal thought that there is no such graph for\n$g(n)=(\\log n)^3$ [AlSu07]; we state the positive proposition, with $g(n)=\\lfloor(\\log n)^3\\rfloor$\nand a graph required for all large $n$, as in the first part.",
+   "source_tex": "",
+   "lean": "theorem erdos_805.parts.ii : HasRamseyGraphs (fun n ↦ ⌊Real.log n ^ 3⌋₊)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/805.lean#L99",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

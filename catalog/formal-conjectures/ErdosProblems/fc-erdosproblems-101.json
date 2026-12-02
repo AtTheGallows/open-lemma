@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-101",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 101",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 52",
+ "area": "Geometry & Topology",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/101",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/101.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-101-01",
+   "label": "Erdos101.erdos_101",
+   "attribution": null,
+   "statement": "Given $n$ points in $\\mathbb{R}^2$, no five of which are on a line, the number of\nlines containing four points is $o(n^2)$.",
+   "source_tex": "",
+   "lean": "theorem erdos_101 : (fun n => (numLinesWithFourPointMax n : ℝ)) =o[atTop] (fun n => (n : ℝ)^2)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/101.lean#L47",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

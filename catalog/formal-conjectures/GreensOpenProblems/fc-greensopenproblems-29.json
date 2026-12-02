@@ -1,0 +1,33 @@
+{
+ "key": "fc-greensopenproblems-29",
+ "source": "formal-conjectures",
+ "title": "Ben Green's Open Problem 29",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 20",
+ "area": "Algebra",
+ "subarea": "Green's Open Problems",
+ "abstract": "",
+ "url": "https://people.maths.ox.ac.uk/greenbj/papers/open-problems.pdf#problem.29",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/GreensOpenProblems/29.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-greensopenproblems-29-01",
+   "label": "Green29.green_29",
+   "attribution": null,
+   "statement": "**Ben Green's Open Problem 29 / [Br13, Problem 6.6].**\nSuppose that $A$ is a $K$-approximate group (not necessarily abelian). Can one find a set\n$S$ (not necessarily contained in $A$) with $|S| \\gg K^{-O(1)} |A|$ and $S^8 \\subseteq A^4$?\n\nThe stronger variant requiring $S \\subseteq A$ is false; see `green_29.subset_counterexample`.\nThe known result with $|S| \\gg_K |A|$ is `green_29.variant`.",
+   "source_tex": "",
+   "lean": "theorem green_29 :\n    ∃ C c : ℝ, 0 < C ∧ 0 < c ∧\n      ∀ {G : Type*} [Group G] [DecidableEq G] (K : ℝ) (A : Finset G),\n        1 ≤ K → IsApproximateSubgroup K (A : Set G) →\n          ∃ S : Finset G, C * K ^ (-c) * (A.card : ℝ) ≤ (S.card : ℝ) ∧\n            S ^ 8 ⊆ A ^ 4",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/GreensOpenProblems/29.lean#L52",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

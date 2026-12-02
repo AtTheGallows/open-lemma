@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-831",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 831",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 51 52",
+ "area": "Geometry & Topology",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/831",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/831.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-831-01",
+   "label": "Erdos831.erdos_831",
+   "attribution": null,
+   "statement": "Let $h(n)$ be maximal such that in any $n$ points in $\\mathbb{R}^2$ (with no three on a line and\nno four on a circle) there are at least $h(n)$ many circles of different radii passing through\nthree points. Estimate $h(n)$.\n\nErdős asks this in [Er75h, pp. 2-3] (see also [Er92e]); see also Problems 104 and 506. We read\n\"estimate\" as the order of magnitude `=Θ`. [Er75h] also asks how $h(n)$ changes if one only\nassumes that the points are not all on a circle; this is not formalised.",
+   "source_tex": "",
+   "lean": "theorem erdos_831 :\n    (fun n : ℕ ↦ (h n : ℝ)) =Θ[atTop] erdos_831.answer",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/831.lean#L80",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

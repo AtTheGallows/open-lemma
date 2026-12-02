@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-667",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 667",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5",
+ "area": "Combinatorics",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/667",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/667.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-667-01",
+   "label": "Erdos667.erdos_667",
+   "attribution": null,
+   "statement": "Let $p, q \\geq 1$ be fixed integers. Define $H(n) = H(n; p, q)$ to be the largest $m$ such that any\ngraph on $n$ vertices where every set of $p$ vertices spans at least $q$ edges must contain a\ncomplete graph on $m$ vertices. Is\n$$ c(p, q) = \\liminf_{n \\to \\infty} \\frac{\\log H(n)}{\\log n} $$\na strictly increasing function of $q$ for $1 \\leq q \\leq \\binom{p-1}{2} + 1$?\n\nA problem of Erdős, Faudree, Rousseau, and Schelp. When $q = 1$ this corresponds exactly to the\nclassical Ramsey problem, and hence $\\tfrac{1}{p-1} \\leq c(p, 1) \\leq \\tfrac{2}{p+1}$ for\n$p \\geq 3$. It is easy to see that if $q = \\binom{p-1}{2} + 1$ then $c(p, q) = 1$.\n\nerdosproblems.com/667 also states that Erdős, Faudree, Rousseau and Schelp showed\n$c(p, \\binom{p-1}{2}) \\leq 1/2$. This cannot hold for all $p$: for $p = 6$, $q = 10$, the\ncomplement of a $(6, 10)$-locally dense graph is $C_6$-free, so Bondy–Simonovits together with\n$\\alpha(F) \\geq n^2 / (2e(F) + n)$ gives $c(6, 10) \\geq 2/3$. That remark is therefore not\nformalised here.",
+   "source_tex": "",
+   "lean": "theorem erdos_667 :\n    ∀ p : ℕ, StrictMonoOn (c p) (Set.Icc 1 (Nat.choose (p - 1) 2 + 1))",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/667.lean#L78",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "key": "fc-wikipedia-meynielconjecture",
+ "source": "formal-conjectures",
+ "title": "Meyniel's conjecture on the cop number",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5 91",
+ "area": "Combinatorics",
+ "subarea": "Classic Conjectures",
+ "abstract": "",
+ "url": "https://en.wikipedia.org/wiki/Cop_number",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/MeynielConjecture.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-wikipedia-meynielconjecture-01",
+   "label": "MeynielConjecture.meyniel_conjecture",
+   "attribution": null,
+   "statement": "**Meyniel's conjecture (c. 1985).**\n\nThere is a universal constant `C` such that every connected graph on `n` vertices has cop\nnumber at most `C √n`: a team of `O(√n)` cops can always catch the robber in the game of cops\nand robbers. The conjecture was communicated by Meyniel to Frankl and first appeared in\n[Fr87]; see [BB12] for a survey.",
+   "source_tex": "",
+   "lean": "theorem meyniel_conjecture :\n    ∃ C : ℝ, 0 < C ∧ ∀ (V : Type) [Fintype V] (G : SimpleGraph V), G.Connected →\n      (copNumber G : ℝ) ≤ C * Real.sqrt (Fintype.card V)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/MeynielConjecture.lean#L113",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

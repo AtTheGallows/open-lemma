@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-627",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 627",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5",
+ "area": "Combinatorics",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/627",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/627.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-627-01",
+   "label": "Erdos627.erdos_627",
+   "attribution": null,
+   "statement": "Let $\\omega(G)$ denote the clique number of $G$ and $\\chi(G)$ the chromatic number. If $f(n)$ is\nthe maximum value of $\\chi(G)/\\omega(G)$, as $G$ ranges over all graphs on $n$ vertices, then\ndoes\n$$\\lim_{n\\to\\infty}\\frac{f(n)}{n/(\\log_2n)^2}$$\nexist?\n\nSince $f(n) \\asymp n/(\\log_2 n)^2$ (see `Erdos627.erdos_627.variants.theta`), the limit, if it\nexists, is a finite real number.",
+   "source_tex": "",
+   "lean": "theorem erdos_627 :\n    ∃ L : ℝ, Tendsto (fun n : ℕ ↦ maxChromaticCliqueRatio n / ((n : ℝ) / Real.logb 2 n ^ 2))\n      atTop (𝓝 L)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/627.lean#L67",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

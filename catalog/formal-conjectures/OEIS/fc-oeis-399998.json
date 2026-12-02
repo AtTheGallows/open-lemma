@@ -1,0 +1,33 @@
+{
+ "key": "fc-oeis-399998",
+ "source": "formal-conjectures",
+ "title": "Cestnik's nested recurrence",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11 40",
+ "area": "Number Theory",
+ "subarea": "OEIS Conjectures",
+ "abstract": "",
+ "url": "https://oeis.org/A399998",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/399998.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-oeis-399998-01",
+   "label": "OeisA399998.total_and_asymptotic",
+   "attribution": null,
+   "statement": "\"a(n) ~ 2^(1/4)*n^(1/2) (conjectured).\"\n— A399998.\n\nThe recurrence is defined for every $n\\ge0$, with $a(n)\\sim2^{1/4}\\sqrt n$.",
+   "source_tex": "",
+   "lean": "theorem total_and_asymptotic :\n    ∃ f : ℕ → ℕ, (∀ n, a n = some (f n)) ∧\n      Asymptotics.IsEquivalent Filter.atTop (fun n => (f n : ℝ))\n        (fun n => (2 : ℝ) ^ (1 / 4 : ℝ) * Real.sqrt n)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/399998.lean#L147",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-975",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 975",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/975",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/975.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-975-01",
+   "label": "Erdos975.erdos_975",
+   "attribution": null,
+   "statement": "For an irreducible polynomial $f \\in \\mathbb{Z}[x]$ with $f(n) \\ge 1$ for sufficiently large $n$,\ndoes there exists a constant $c = c(f) > 0$ such that\n$\\sum_{n \\le x} \\tau(f(n)) \\approx c \\cdot x \\log x$?\n\nNote that it is unclear whether the polynomial should have integer coefficients or merely be\ninteger-valued. We assume the former.",
+   "source_tex": "",
+   "lean": "theorem erdos_975 :\n    ∀ f : ℤ[X], f.natDegree ≠ 0 → Irreducible f → (∀ᶠ n in atTop, 1 ≤ f.eval n) →\n    ∃ c > (0 : ℝ), Tendsto (fun x ↦ Erdos975Sum f x / (x * log x)) atTop (𝓝 c)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/975.lean#L58",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

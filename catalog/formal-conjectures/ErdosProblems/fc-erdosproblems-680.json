@@ -1,0 +1,47 @@
+{
+ "key": "fc-erdosproblems-680",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 680",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/680",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/680.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-680-01",
+   "label": "Erdos680.erdos_680.parts.i",
+   "attribution": null,
+   "statement": "Is it true that, for all sufficiently large $n$, there exists some $k$ such that\n$$\np(n+k)>k^2+1,\n$$\nwhere $p(m)$ denotes the least prime factor of $m$?",
+   "source_tex": "",
+   "lean": "theorem erdos_680.parts.i :\n    ∀ᶠ (n : ℕ) in .atTop, ∃ k ≠ 0, (n + k).minFac > k^2 + 1",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/680.lean#L41",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-680-02",
+   "label": "Erdos680.erdos_680.parts.ii",
+   "attribution": null,
+   "statement": "Can one prove this is false if we replace $k^2+1$ by $e^{(1+\\epsilon)\\sqrt{k}}+C_\\epsilon$, for all\n$\\epsilon>0$, where $C_\\epsilon>0$ is some constant?",
+   "source_tex": "",
+   "lean": "theorem erdos_680.parts.ii : ∀ ε > 0, ∃ C > 0,\n    ¬ ∀ᶠ (n : ℕ) in Filter.atTop, ∃ k ≠ 0,\n    Nat.minFac (n + k) > exp ((1 + ε) * √k) + C",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/680.lean#L50",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "key": "fc-erdosproblems-830",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 830",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/830",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/830.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-830-01",
+   "label": "Erdos830.erdos_830.parts.i",
+   "attribution": null,
+   "statement": "**Erdos Problem 830, Part 1**\nWe say that $a,b\\in \\mathbb{N}$ are an amicable pair if $\\sigma(a)=\\sigma(b)=a+b$. Are there\ninfinitely many amicable pairs?",
+   "source_tex": "",
+   "lean": "theorem erdos_830.parts.i : {(a, b) | IsAmicable a b}.Infinite",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/830.lean#L51",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-830-02",
+   "label": "Erdos830.erdos_830.parts.ii",
+   "attribution": null,
+   "statement": "**Erdos Problem 830, Part 2**\nWe say that $a,b\\in \\mathbb{N}$ are an amicable pair if $\\sigma(a)=\\sigma(b)=a+b$.\nIf $A(x)$ counts the number of amicable $1\\leq a\\leq b\\leq x$ then is it true that\n$$A(x) > x^{1-o(1)}?$$",
+   "source_tex": "",
+   "lean": "theorem erdos_830.parts.ii : ∃ o : ℝ → ℝ, o =o[atTop] (1 : ℝ → ℝ) ∧ ∀ᶠ x in atTop,\n    x ^ (1 - o x) < A x",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/830.lean#L60",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

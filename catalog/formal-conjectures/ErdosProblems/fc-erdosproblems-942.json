@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-942",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 942",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/942",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/942.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-942-01",
+   "label": "Erdos942.erdos_942",
+   "attribution": null,
+   "statement": "Is there some constant $c > 0$ such that $h(n) < (\\log n)^{c + o(1)}$ and, for infinitely many $n$,\n$h(n) > (\\log n)^{c - o(1)}$.",
+   "source_tex": "",
+   "lean": "theorem erdos_942 : ∃ c > 0, ∃ (o : ℕ → ℝ), o =o[atTop] (1 : ℕ → ℝ) ∧\n    (∀ᶠ n in atTop, erdos_942.h n < (Real.log n) ^ (c + o n)) ∧\n    {n | erdos_942.h n > (Real.log n) ^ (c - o n)}.Infinite",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/942.lean#L42",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

@@ -1,0 +1,61 @@
+{
+ "key": "fc-wikipedia-sierpinskinumber",
+ "source": "formal-conjectures",
+ "title": "Sierpiński number",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Classic Conjectures",
+ "abstract": "",
+ "url": "https://en.wikipedia.org/wiki/Sierpi%C5%84ski_number",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/SierpinskiNumber.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-wikipedia-sierpinskinumber-01",
+   "label": "SierpinskiNumber.selfridge_conjecture",
+   "attribution": null,
+   "statement": "**The Sierpiński problem (Selfridge's conjecture).** Is 78557 the smallest Sierpiński number?\n\nSelfridge conjectured that 78557 is the smallest Sierpiński number. He proved in 1962 that\n78557 is indeed a Sierpiński number by showing that all numbers of the form $78557 \\cdot 2^n + 1$\nhave a factor in the covering set $\\{3, 5, 7, 13, 19, 37, 73\\}$.",
+   "source_tex": "",
+   "lean": "theorem selfridge_conjecture :\n    IsLeast {k | k.IsSierpinskiNumber} 78557",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/SierpinskiNumber.lean#L87",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-wikipedia-sierpinskinumber-02",
+   "label": "SierpinskiNumber.prime_sierpinski_problem",
+   "attribution": null,
+   "statement": "**The prime Sierpiński problem.** Is 271129 the smallest prime Sierpiński number?\n\nIn 1976, Nathan Mendelsohn determined that the second provable Sierpiński number is the prime\n$k = 271129$.",
+   "source_tex": "",
+   "lean": "theorem prime_sierpinski_problem :\n    IsLeast {k | k.IsSierpinskiNumber ∧ k.Prime} 271129",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/SierpinskiNumber.lean#L98",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-wikipedia-sierpinskinumber-03",
+   "label": "SierpinskiNumber.extended_sierpinski_problem",
+   "attribution": null,
+   "statement": "**The extended Sierpiński problem.** Is 271129 the second-smallest Sierpiński number?\n\nEven if 78557 is confirmed as the smallest Sierpiński number, there could exist a composite\nSierpiński number $k$ with $78557 < k < 271129$. We formalize \"second-smallest\" as: the\nleast Sierpiński number $k$ such that there exists exactly one Sierpiński number below it.",
+   "source_tex": "",
+   "lean": "theorem extended_sierpinski_problem :\n    IsLeast {k | k.IsSierpinskiNumber ∧\n      ∃ k', k'.IsSierpinskiNumber ∧ k' < k} 271129",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/SierpinskiNumber.lean#L110",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

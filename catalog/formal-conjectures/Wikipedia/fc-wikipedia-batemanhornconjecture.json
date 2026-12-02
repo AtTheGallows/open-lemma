@@ -1,0 +1,33 @@
+{
+ "key": "fc-wikipedia-batemanhornconjecture",
+ "source": "formal-conjectures",
+ "title": "Bateman-Horn Conjecture",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11 12",
+ "area": "Number Theory",
+ "subarea": "Classic Conjectures",
+ "abstract": "",
+ "url": "https://en.wikipedia.org/wiki/Bateman%E2%80%93Horn_conjecture",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/BatemanHornConjecture.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-wikipedia-batemanhornconjecture-01",
+   "label": "BatemanHornConjecture.bateman_horn_conjecture",
+   "attribution": null,
+   "statement": "**The Bateman-Horn Conjecture**\nGiven a finite collection of distinct irreducible polynomials non-constant $f_1, f_2, \\dots, f_k \\in \\mathbb{Z}[x]$\nwith positive leading coefficients that satisfy the Schinzel condition, the number\nof positive integers $n \\leq x$ for which all polynomials $f_i$ are simultaneously prime is\nasymptotic to:\n$$\\frac{C}{D} \\frac{x}{(\\log x)^k}$$\nwhere $D = \\prod_i \\deg(f_i)$ and $C$ is the Bateman-Horn constant given by the convergent\ninfinite product:\n$$C = \\prod_{p\\in\\mathbb{P}} (1 - 1/p)^{-k} (1 - \\omega_p/p)$$\nHere $\\omega_p$ is the number of residue classes modulo $p$ for which at least one polynomial\nvanishes. The product is only conditionally convergent: it is the limit as $N \\to \\infty$ of the\npartial products over the primes $p < N$.\n\nThe Schinzel condition ensures that for each prime $p$, there exists some integer $n$\nsuch that $p$ does not divide the product $f_1(n) f_2(n) \\dotsb f_k(n)$, which guarantees the\ninfinite product converges to a positive value.",
+   "source_tex": "",
+   "lean": "theorem bateman_horn_conjecture\n    (polys : Finset ℤ[X])\n    (h_nonempty : polys.Nonempty)\n    (h_irreducible : ∀ f ∈ polys, BunyakovskyCondition f)\n    (h_compat : SchinzelCondition polys) :\n    ∃ C : ℝ, 0 < C ∧ Tendsto (BatemanHornPartialProduct polys) atTop (𝓝 C) ∧\n      (fun x : ℝ => (CountSimultaneousPrimes polys x : ℝ)) ~[atTop]\n        (fun x : ℝ => C / DegreesProduct polys * x / (Real.log x) ^ polys.card)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/BatemanHornConjecture.lean#L82",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

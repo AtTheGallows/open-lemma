@@ -1,0 +1,89 @@
+{
+ "key": "fc-wikipedia-mersenne",
+ "source": "formal-conjectures",
+ "title": "Conjectures about Mersenne primes",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Classic Conjectures",
+ "abstract": "",
+ "url": "https://en.wikipedia.org/wiki/Mersenne_conjectures",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/Mersenne.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-wikipedia-mersenne-01",
+   "label": "Nat.new_mersenne_conjecture",
+   "attribution": null,
+   "statement": "For any odd natural number `p` if two of the following conditions hold,\nthen all three must hold:\n1. $2^p-1$ is prime\n2. $(2^p+1)/3$ is prime\n3. Exists a number `k` such that $p = 2^k \\\\pm 1$ or $p = 4^k \\\\pm 3$",
+   "source_tex": "",
+   "lean": "theorem new_mersenne_conjecture (p : ℕ) (hp : Odd p) :\n    NewMersenneConjectureStatement p",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/Mersenne.lean#L84",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-wikipedia-mersenne-02",
+   "label": "Nat.new_mersenne_conjecture.variants.prime",
+   "attribution": null,
+   "statement": "The New Mersenne Conjecture statement holds for odd primes.",
+   "source_tex": "",
+   "lean": "theorem new_mersenne_conjecture.variants.prime (p : ℕ) (hp : p.Prime) (h : Odd p) :\n    NewMersenneConjectureStatement p",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/Mersenne.lean#L131",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-wikipedia-mersenne-03",
+   "label": "Nat.infinitely_many_mersenne_primes",
+   "attribution": null,
+   "statement": "Are there infinitely many Mersenne primes?",
+   "source_tex": "",
+   "lean": "theorem infinitely_many_mersenne_primes :\n  Set.Infinite { p : ℕ | (mersenne p).Prime }",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/Mersenne.lean#L139",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-wikipedia-mersenne-04",
+   "label": "Nat.catalans_mersenne_conjecture",
+   "attribution": null,
+   "statement": "The first five Catalan-Mersenne numbers $c_0, \\ldots, c_4$ are known to be prime.\nCatalan conjectured that they are prime \"up to a certain limit\".\nAre all Catalan-Mersenne numbers $c_n$ with $n \\geq 5$ prime?",
+   "source_tex": "",
+   "lean": "theorem catalans_mersenne_conjecture :\n    ∀ n ≥ 5, Nat.Prime (catalanMersenne n)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/Mersenne.lean#L149",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-wikipedia-mersenne-05",
+   "label": "Nat.squarefree_mersenne_of_prime",
+   "attribution": null,
+   "statement": "Is $M_p = 2^p - 1$ squarefree for every prime $p$?",
+   "source_tex": "",
+   "lean": "theorem squarefree_mersenne_of_prime :\n    ∀ p : ℕ, p.Prime → Squarefree (mersenne p)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/Mersenne.lean#L180",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

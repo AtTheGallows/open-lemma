@@ -1,0 +1,33 @@
+{
+ "key": "fc-oeis-55487",
+ "source": "formal-conjectures",
+ "title": "Least $m$ such that $\\phi(m) = n!$",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "OEIS Conjectures",
+ "abstract": "",
+ "url": "https://oeis.org/A055487",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/55487.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-oeis-55487-01",
+   "label": "OeisA55487.conjecture",
+   "attribution": null,
+   "statement": "Conjecture: unless $n! + 1$ is prime (i.e., $n \\in \\text{A002981}$), $a(n) = p q$ where $p$ is the\nleast prime $> \\sqrt{n!}$ such that $(p - 1) \\mid n!$ and $q = \\frac{n!}{p - 1} + 1$ is prime.\n- M. F. Hasler, Oct 04 2009\n\nThe conclusion $(p(n)).\\text{Prime}$ asserts that such a prime $p$ exists: if no prime satisfies\nthe search conditions then `p n` is `sInf ∅ = 0`, which is not prime.",
+   "source_tex": "",
+   "lean": "theorem conjecture (n : ℕ) (hn : 1 ≤ n) (h_not_prime : ¬ isFactorialPrime n) :\n    (p n).Prime ∧ a n = p n * q n",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/55487.lean#L72",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

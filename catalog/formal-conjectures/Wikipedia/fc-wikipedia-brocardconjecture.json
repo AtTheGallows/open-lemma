@@ -1,0 +1,33 @@
+{
+ "key": "fc-wikipedia-brocardconjecture",
+ "source": "formal-conjectures",
+ "title": "Brocard's Conjecture",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Classic Conjectures",
+ "abstract": "",
+ "url": "https://en.wikipedia.org/wiki/Brocard%27s_conjecture",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/BrocardConjecture.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-wikipedia-brocardconjecture-01",
+   "label": "Brocard.brocard_conjecture",
+   "attribution": null,
+   "statement": "**Brocard's Conjecture**\nFor every `n ≥ 2`, between the squares of the `n`-th and `(n+1)`-th primes,\nthere are at least four prime numbers.",
+   "source_tex": "",
+   "lean": "theorem brocard_conjecture (n : ℕ) (hn : 1 ≤ n) :\n    letI prev := n.nth Nat.Prime;\n    letI next := (n+1).nth Nat.Prime;\n    4 ≤ ((Ioo (prev^2) (next^2)).filter Nat.Prime).card",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/BrocardConjecture.lean#L40",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

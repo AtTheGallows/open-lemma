@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-311",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 311",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/311",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/311.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-311-01",
+   "label": "Erdos311.erdos_311",
+   "attribution": null,
+   "statement": "Let $\\delta(N)$ be the minimal non-zero value of $\\lvert 1-\\sum_{n\\in A}\\frac{1}{n}\\rvert$ as $A$\nranges over all subsets of $\\{1,\\ldots,N\\}$. Is it true that\n$$\\delta(N)=e^{-(c+o(1))N}$$\nfor some constant $c\\in (0,1)$?\n\nThe formulation in [ErGr80] has the additional condition that $A$ contains no $S$ with\n$\\sum_{n\\in S}\\frac{1}{n}=1$; Kovac (in the comments on the problem page) showed that the\nformulation above is equivalent. We state $\\delta(N)=e^{-(c+o(1))N}$ as\n$-\\log \\delta(N) / N \\to c$.",
+   "source_tex": "",
+   "lean": "theorem erdos_311 :\n    ∃ c ∈ Set.Ioo (0 : ℝ) 1,\n      Tendsto (fun N : ℕ => -Real.log (delta N) / N) atTop (𝓝 c)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/311.lean#L55",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

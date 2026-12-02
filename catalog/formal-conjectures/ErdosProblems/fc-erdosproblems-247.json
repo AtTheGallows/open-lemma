@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-247",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 247",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/247",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/247.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-247-01",
+   "label": "Erdos247.erdos_247",
+   "attribution": null,
+   "statement": "Let $n_1 < n_2 < \\cdots$ be a sequence of integers such that\n$$\n  \\limsup \\frac{n_k}{k} = \\infty.\n$$\nIs\n$$\n  \\sum_{k=1}^{\\infty} \\frac{1}{2^{n_k}}\n$$\ntranscendental?",
+   "source_tex": "",
+   "lean": "theorem erdos_247 : ∀ (n : ℕ → ℕ), (StrictMono n) →\n    atTop.limsup (fun k => (n k / k.succ : EReal)) = ⊤ →\n    Transcendental ℚ (∑' k, (1 : ℝ) / 2 ^ n k)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/247.lean#L44",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "key": "fc-oeis-242174",
+ "source": "formal-conjectures",
+ "title": "Least primitive prime divisor of the Franel numbers of order $4$",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "OEIS Conjectures",
+ "abstract": "",
+ "url": "https://oeis.org/A242174",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/242174.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-oeis-242174-01",
+   "label": "OeisA242174.conjecture_1",
+   "attribution": null,
+   "statement": "Conjecture: $a(n)$ is prime for any $n > 0$.",
+   "source_tex": "",
+   "lean": "theorem conjecture_1 (n : ℕ) (hn : 0 < n) : (a n).Prime",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/242174.lean#L77",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-oeis-242174-02",
+   "label": "OeisA242174.conjecture_2",
+   "attribution": null,
+   "statement": "\"In general, for any $r > 2$, if $n$ is large enough then $f_r(n) = \\sum_{k=0}^n \\binom{n}{k}^r$\nhas a prime divisor which does not divide any previous terms $f_r(k)$ with $k < n$.\"",
+   "source_tex": "",
+   "lean": "theorem conjecture_2 (r : ℕ) (hr : 2 < r) :\n    ∃ N : ℕ, ∀ n : ℕ, N ≤ n → primitivePrimeDivisorFranel r n ≠ 1",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/242174.lean#L85",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

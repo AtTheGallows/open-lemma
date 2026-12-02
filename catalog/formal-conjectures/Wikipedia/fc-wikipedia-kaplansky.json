@@ -1,0 +1,33 @@
+{
+ "key": "fc-wikipedia-kaplansky",
+ "source": "formal-conjectures",
+ "title": "Kaplansky's Conjectures",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 16 20",
+ "area": "Algebra",
+ "subarea": "Classic Conjectures",
+ "abstract": "",
+ "url": "https://en.wikipedia.org/wiki/Kaplansky%27s_conjectures",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/Kaplansky.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-wikipedia-kaplansky-01",
+   "label": "Kaplansky.idempotent_conjecture",
+   "attribution": null,
+   "statement": "**The idempotent conjecture**\n\nIf `G` is torsion-free, then `K[G]` has no non-trivial idempotents.\n\nThe case of characteristic zero was proved by an internal OpenAI model in September 2026\n[OAI26b]; see `idempotent_conjecture.variants.charZero` and\n`idempotent_conjecture_of_charZero`.",
+   "source_tex": "",
+   "lean": "theorem idempotent_conjecture (a : MonoidAlgebra K G) (h : IsIdempotentElem a) :\n    a = 0 ∨ a = 1",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/Kaplansky.lean#L81",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

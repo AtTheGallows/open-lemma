@@ -1,0 +1,47 @@
+{
+ "key": "fc-greensopenproblems-87",
+ "source": "formal-conjectures",
+ "title": "Green's Open Problem 87",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5 20 60",
+ "area": "Combinatorics",
+ "subarea": "Green's Open Problems",
+ "abstract": "",
+ "url": "https://people.maths.ox.ac.uk/greenbj/papers/open-problems.pdf#problem.87",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/GreensOpenProblems/87.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-greensopenproblems-87-01",
+   "label": "Green87.green_87.decreasing",
+   "attribution": null,
+   "statement": "Let $p(k)$ be the limit, as $n \\to \\infty$, of the probability that a random permutation of\n$[n]$ preserves some set of size $k$. Is $p(k)$ a decreasing function of $k$?\n\nThis is a conjecture of Peter Cameron (2010), see [BW15]. The statement is taken in the strict\nsense, as in [BW15]: they verified $p(k) > p(k + 1)$ for $k < 30$, and the values computed\nnumerically in [Ve26] satisfy it for $k < 121$. Note $p(0) = 1$, since the empty set is always\nfixed, and $p(1) = 1 - 1/e$. The limit $p$ is quantified inside the statement; it exists and is\nunique by `green_87.variants.exists_tendsto`.",
+   "source_tex": "",
+   "lean": "theorem green_87.decreasing :\n    ∀ p : ℕ → ℝ, (∀ k, Tendsto (fun n ↦ i n k) atTop (𝓝 (p k))) → StrictAnti p",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/GreensOpenProblems/87.lean#L73",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-greensopenproblems-87-02",
+   "label": "Green87.green_87.asymptotic",
+   "attribution": null,
+   "statement": "Is $p(k) = (C + o(1)) k^{-\\delta} (\\log k)^{-3/2}$ for some absolute constant $C$?\n\nGreen and Sawhney [GS26] proved $p(k) = (1 + o(1)) f(\\{\\log_2 k\\}) k^{-\\delta} (\\log k)^{-3/2}$\nfor an explicit smooth, positive $f$ on $\\mathbb{R} / \\mathbb{Z}$ with\n$\\max f / \\min f < 1 + 2 \\cdot 10^{-7}$. The question is therefore equivalent to whether $f$ is\nconstant; they conjecture that it is not, so the expected answer is no, but this has not been\nproved.",
+   "source_tex": "",
+   "lean": "theorem green_87.asymptotic :\n    ∀ p : ℕ → ℝ, (∀ k, Tendsto (fun n ↦ i n k) atTop (𝓝 (p k))) →\n      ∃ C : ℝ, 0 < C ∧\n        p ~[atTop] fun k : ℕ ↦ C * (k : ℝ) ^ (-δ) * (Real.log k) ^ (-(3 / 2 : ℝ))",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/GreensOpenProblems/87.lean#L94",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

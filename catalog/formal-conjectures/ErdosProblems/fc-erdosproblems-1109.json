@@ -1,0 +1,47 @@
+{
+ "key": "fc-erdosproblems-1109",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 1109",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5 11",
+ "area": "Combinatorics",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/1109",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/1109.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-1109-01",
+   "label": "Erdos1109.erdos_1109",
+   "attribution": null,
+   "statement": "Let $f(N)$ be the size of the largest subset $A\\subseteq \\{1,\\ldots,N\\}$ such that\nevery $n\\in A+A$ is squarefree. Estimate $f(N)$. In particular, is it true that\n$f(N)\\leq N^{o(1)}$, or even $f(N) \\leq (\\log N)^{O(1)}$?\n\nThis theorem formalizes the subpolynomial bound as `f(N) = O(N^ε)` for every `ε > 0`.",
+   "source_tex": "",
+   "lean": "theorem erdos_1109 :\n    ∀ ε > (0 : ℝ),\n      (fun N : ℕ => (f N : ℝ)) ≪ fun N : ℕ => (N : ℝ) ^ ε",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/1109.lean#L58",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-1109-02",
+   "label": "Erdos1109.erdos_1109.variants.polylog",
+   "attribution": null,
+   "statement": "Is the stronger polylogarithmic bound $f(N) \\leq (\\log N)^{O(1)}$ true?",
+   "source_tex": "",
+   "lean": "theorem erdos_1109.variants.polylog :\n    ∃ C > (0 : ℝ),\n      (fun N : ℕ => (f N : ℝ)) ≪ fun N : ℕ => (Real.log N) ^ C",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/1109.lean#L67",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

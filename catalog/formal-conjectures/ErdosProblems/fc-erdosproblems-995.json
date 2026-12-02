@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-995",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 995",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11 42",
+ "area": "Number Theory",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/995",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/995.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-995-01",
+   "label": "Erdos995.erdos_995",
+   "attribution": null,
+   "statement": "Erdős Problem 995:\n\nFor every lacunary sequence $(n_k)$ of integers and every $f \\in L^2([0,1])$ with\n$\\int_0^1 f = 0$, is it true that for almost all $\\alpha$,\n$$\\sum_{k < N} f(\\{\\alpha n_k\\}) = o\\!\\left(N \\sqrt{\\log\\log N}\\right)?$$",
+   "source_tex": "",
+   "lean": "theorem erdos_995 :\n    ∀ (n : ℕ → ℕ), IsLacunary n → ∀ (f : ℝ → ℝ),\n      MemLp f 2 (volume.restrict (Icc (0 : ℝ) 1)) →\n      ∫ x in (0 : ℝ)..1, f x = 0 →\n      ∀ᵐ α ∂(volume.restrict (Icc (0 : ℝ) 1)),\n        partialSum n f α =o[atTop] fun N => (N : ℝ) * Real.sqrt (Real.log (Real.log N))",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/995.lean#L60",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

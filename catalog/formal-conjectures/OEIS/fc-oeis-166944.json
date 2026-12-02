@@ -1,0 +1,33 @@
+{
+ "key": "fc-oeis-166944",
+ "source": "formal-conjectures",
+ "title": "Rowland-style prime-generating recurrence",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "OEIS Conjectures",
+ "abstract": "",
+ "url": "https://oeis.org/A166944",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/166944.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-oeis-166944-01",
+   "label": "OeisA166944.conjecture",
+   "attribution": null,
+   "statement": "Conjecture: Every record of differences $a(n)-a(n-1)$ more than 5 is the greater of twin primes\n(A006512).",
+   "source_tex": "",
+   "lean": "theorem conjecture (R : ℕ) (hR : 5 < R) (hrec : IsDifferenceRecord R) :\n    IsGreaterTwinPrime R",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/166944.lean#L85",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

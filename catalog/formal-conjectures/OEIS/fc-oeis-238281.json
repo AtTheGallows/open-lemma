@@ -1,0 +1,47 @@
+{
+ "key": "fc-oeis-238281",
+ "source": "formal-conjectures",
+ "title": "Equal prime counts in adjacent intervals $(kn, (k+1)n)$ and $((k+1)n, (k+2)n)$",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "OEIS Conjectures",
+ "abstract": "",
+ "url": "https://oeis.org/A238281",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/238281.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-oeis-238281-01",
+   "label": "OeisA238281.conjecture_1",
+   "attribution": null,
+   "statement": "Conjecture (i): $a(n) > 0$ for all $n > 1$.",
+   "source_tex": "",
+   "lean": "theorem conjecture_1 (n : ℕ) (hn : 1 < n) : 0 < a n",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/238281.lean#L61",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-oeis-238281-02",
+   "label": "OeisA238281.conjecture_3",
+   "attribution": null,
+   "statement": "Conjecture (ii): For any integer $n > 4$, there is a positive integer $k < p_n$ such that all the\nthree intervals $(kn, (k+1)n)$, $((k+1)n, (k+2)n)$, $((k+2)n, (k+3)n)$ contain the same number of\nprimes, i.e., $\\pi(kn)$, $\\pi((k+1)n)$, $\\pi((k+2)n)$, $\\pi((k+3)n)$ form a $4$-term arithmetic\nprogression.",
+   "source_tex": "",
+   "lean": "theorem conjecture_3 (n : ℕ) (hn : 4 < n) :\n    ∃ k : ℕ, 0 < k ∧ k < Nat.nth Nat.Prime (n - 1) ∧\n      Nat.primeCounting ((k + 1) * n) - Nat.primeCounting (k * n) =\n      Nat.primeCounting ((k + 2) * n) - Nat.primeCounting ((k + 1) * n) ∧\n      Nat.primeCounting ((k + 2) * n) - Nat.primeCounting ((k + 1) * n) =\n      Nat.primeCounting ((k + 3) * n) - Nat.primeCounting ((k + 2) * n)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/238281.lean#L95",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

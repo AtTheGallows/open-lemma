@@ -1,0 +1,103 @@
+{
+ "key": "fc-oeis-234246",
+ "source": "formal-conjectures",
+ "title": "Number of integers $0 < k < n$ such that $k \\phi(n - k) + 1$ is a square",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "OEIS Conjectures",
+ "abstract": "",
+ "url": "https://oeis.org/A234246",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/234246.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-oeis-234246-01",
+   "label": "OeisA234246.conjecture_1",
+   "attribution": null,
+   "statement": "Conjecture (i): $a(n) > 0$ if $n$ is not a divisor of $6$.",
+   "source_tex": "",
+   "lean": "theorem conjecture_1 (n : ℕ) (hn : 0 < n) (hd : ¬(n ∣ 6)) : 0 < a n",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/234246.lean#L65",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-oeis-234246-02",
+   "label": "OeisA234246.conjecture_2",
+   "attribution": null,
+   "statement": "Conjecture (i): The only values of $n$ with $a(n) = 1$ are $4, 5, 8, 9, 12, 13, 24, 33, 49$.",
+   "source_tex": "",
+   "lean": "theorem conjecture_2 (n : ℕ) :\n    a n = 1 ↔ n ∈ ({4, 5, 8, 9, 12, 13, 24, 33, 49} : Finset ℕ)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/234246.lean#L72",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-oeis-234246-03",
+   "label": "OeisA234246.conjecture_3",
+   "attribution": null,
+   "statement": "Conjecture (ii): If $n \\ge 60$, then $k + \\phi(n - k)$ is a square for some $0 < k < n$.",
+   "source_tex": "",
+   "lean": "theorem conjecture_3 (n : ℕ) (hn : 60 ≤ n) :\n    ∃ k, 0 < k ∧ k < n ∧ IsSquare (k + (n - k).totient)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/234246.lean#L80",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-oeis-234246-04",
+   "label": "OeisA234246.conjecture_4",
+   "attribution": null,
+   "statement": "Conjecture (ii): If $n > 60$, then $\\sigma(k) + \\phi(n - k)$ is a square for some $0 < k < n$,\nwhere $\\sigma(k)$ is the sum of all positive divisors of $k$.",
+   "source_tex": "",
+   "lean": "theorem conjecture_4 (n : ℕ) (hn : 60 < n) :\n    ∃ k, 0 < k ∧ k < n ∧ IsSquare (σ 1 k + (n - k).totient)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/234246.lean#L89",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-oeis-234246-05",
+   "label": "OeisA234246.conjecture_5",
+   "attribution": null,
+   "statement": "Conjecture (iii): If $n > 7$ is not equal to $10$ or $20$, then $\\phi(k)\\phi(n - k) + 1$\nis a square for some $0 < k < n$.",
+   "source_tex": "",
+   "lean": "theorem conjecture_5 (n : ℕ) (hn : 7 < n) (hne10 : n ≠ 10) (hne20 : n ≠ 20) :\n    ∃ k, 0 < k ∧ k < n ∧ IsSquare (k.totient * (n - k).totient + 1)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/234246.lean#L98",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-oeis-234246-06",
+   "label": "OeisA234246.conjecture_6",
+   "attribution": null,
+   "statement": "Conjecture (iv): If $n > 7$ is not equal to $10$ or $19$, then $(\\phi(k) + \\phi(n - k)) / 2$\nis a triangular number for some $0 < k < n$.",
+   "source_tex": "",
+   "lean": "theorem conjecture_6 (n : ℕ) (hn : 7 < n) (hne10 : n ≠ 10) (hne19 : n ≠ 19) :\n    ∃ k, 0 < k ∧ k < n ∧ ∃ m : ℕ, k.totient + (n - k).totient = m * (m + 1)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/234246.lean#L107",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

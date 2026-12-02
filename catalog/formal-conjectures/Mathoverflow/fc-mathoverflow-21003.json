@@ -1,0 +1,33 @@
+{
+ "key": "fc-mathoverflow-21003",
+ "source": "formal-conjectures",
+ "title": "Mathoverflow 21003",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 12",
+ "area": "Algebra",
+ "subarea": "MathOverflow",
+ "abstract": "",
+ "url": "https://mathoverflow.net/questions/21003",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Mathoverflow/21003.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-mathoverflow-21003-01",
+   "label": "Mathoverflow21003.mathoverflow_21003",
+   "attribution": null,
+   "statement": "Is there any polynomial $f(x, y) \\in \\mathbb{Q}[x, y]$ such that\n$f : \\mathbb{Q} \\times \\mathbb{Q} \\rightarrow \\mathbb{Q}$ is a bijection?",
+   "source_tex": "",
+   "lean": "theorem mathoverflow_21003 :\n    ∃ f : MvPolynomial (Fin 2) ℚ, Function.Bijective fun x ↦ f.eval x",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Mathoverflow/21003.lean#L42",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

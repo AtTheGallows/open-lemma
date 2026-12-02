@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-423",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 423",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5 11",
+ "area": "Combinatorics",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/423",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/423.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-423-01",
+   "label": "Erdos423.erdos_423",
+   "attribution": null,
+   "statement": "Erdős Problem 423 [Er77c, p.71; ErGr80, p.83]:\n\nLet $a(1) = 1$, $a(2) = 2$, and for $k \\ge 3$ let $a(k)$ be the least integer greater\nthan $a(k-1)$ that is a sum of at least two consecutive terms of the sequence.\nWhat is the asymptotic behaviour of this sequence? It seems likely that $a_n = n + o(n)$.",
+   "source_tex": "",
+   "lean": "theorem erdos_423 :\n    ∀ a : ℕ → ℕ, IsHofstadterSeq a →\n    (fun n : ℕ => (a n : ℝ) - n) =o[atTop] (fun n : ℕ => (n : ℝ))",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/423.lean#L110",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

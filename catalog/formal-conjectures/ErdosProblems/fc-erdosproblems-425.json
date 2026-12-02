@@ -1,0 +1,47 @@
+{
+ "key": "fc-erdosproblems-425",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 425",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5 11",
+ "area": "Combinatorics",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/425",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/425.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-425-01",
+   "label": "Erdos425.erdos_425.parts.i",
+   "attribution": null,
+   "statement": "Let $F(n)$ be the maximum size of a subset of $\\{1,\\ldots,n\\}$ with distinct\npairwise products. Is there a constant $c > 0$ such that\n$$F(n) = \\pi(n) + (c + o(1)) n^{3/4}(\\log n)^{-3/2}?$$",
+   "source_tex": "",
+   "lean": "theorem erdos_425.parts.i : ∃ c : ℝ, 0 < c ∧\n    Tendsto\n      (fun n : ℕ =>\n        ((pairProductExtremal n : ℝ) - (Nat.primeCounting n : ℝ)) /\n          ((n : ℝ) ^ ((3 : ℝ) / 4) * (Real.log n) ^ (-(3 : ℝ) / 2)))\n      atTop (𝓝 c)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/425.lean#L92",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-425-02",
+   "label": "Erdos425.erdos_425.parts.ii",
+   "attribution": null,
+   "statement": "If all products of $r$ distinct elements of $A \\subseteq \\{1,\\ldots,n\\}$ are\ndistinct, must\n$$|A| \\leq \\pi(n) + O\\bigl(n^{(r+1)/(2r)}\\bigr)?$$",
+   "source_tex": "",
+   "lean": "theorem erdos_425.parts.ii : ∀ r : ℕ, 1 ≤ r → ∃ C : ℝ, 0 < C ∧\n    ∀ᶠ n in atTop, ∀ A : Finset ℕ, A ⊆ Finset.Icc 1 n → RProductsDistinct r A →\n      (A.card : ℝ) ≤ (Nat.primeCounting n : ℝ) +\n        C * (n : ℝ) ^ (((r : ℝ) + 1) / (2 * r))",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/425.lean#L104",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-573",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 573",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5",
+ "area": "Combinatorics",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/573",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/573.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-573-01",
+   "label": "Erdos573.erdos_573",
+   "attribution": null,
+   "statement": "Is it true that\n$$\\mathrm{ex}(n;\\{C_3,C_4\\})\\sim (n/2)^{3/2}?$$\n\nA problem of Erdős and Simonovits. This problem is asking whether the threshold is the same as\nfor forbidding $C_4$ and all odd cycles (see `erdos_573.variants.kst`) if one only forbids the odd\ncycle of length $3$. See also [574] for the general case, and [765] for $\\mathrm{ex}(n;C_4)$.\n\nThis problem is #48 in Extremal Graph Theory in the graphs problem collection.",
+   "source_tex": "",
+   "lean": "theorem erdos_573 :\n    (fun n : ℕ ↦ (cycleExtremalNumber {3, 4} n : ℝ)) ~[atTop]\n      fun n : ℕ ↦ ((n : ℝ) / 2) ^ (3 / 2 : ℝ)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/573.lean#L65",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

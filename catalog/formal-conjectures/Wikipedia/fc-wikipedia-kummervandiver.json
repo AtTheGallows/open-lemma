@@ -1,0 +1,33 @@
+{
+ "key": "fc-wikipedia-kummervandiver",
+ "source": "formal-conjectures",
+ "title": "Kummer–Vandiver conjecture",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Classic Conjectures",
+ "abstract": "",
+ "url": "https://en.wikipedia.org/wiki/Kummer%E2%80%93Vandiver_conjecture",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/KummerVandiver.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-wikipedia-kummervandiver-01",
+   "label": "KummerVandiver.kummer_vandiver",
+   "attribution": null,
+   "statement": "Kummer–Vandiver conjecture states that for every prime $p$, the class number of the maximal\nreal subfield of $\\mathbb{Q}(\\zeta_p)$ is not divisible by $p$.\n-",
+   "source_tex": "",
+   "lean": "theorem kummer_vandiver (p : ℕ+) (hp : p.Prime) :\n    ¬ ↑p ∣ (classNumber (maximalRealSubfield (CyclotomicField p ℚ)))",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/KummerVandiver.lean#L39",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

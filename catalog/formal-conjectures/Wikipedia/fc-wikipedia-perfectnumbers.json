@@ -1,0 +1,61 @@
+{
+ "key": "fc-wikipedia-perfectnumbers",
+ "source": "formal-conjectures",
+ "title": "Perfect numbers",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Classic Conjectures",
+ "abstract": "",
+ "url": "https://en.wikipedia.org/wiki/Perfect_number",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/PerfectNumbers.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-wikipedia-perfectnumbers-01",
+   "label": "PerfectNumbers.infinitely_many_perfect",
+   "attribution": null,
+   "statement": "**Infinitely many perfect numbers conjecture.**\nAre there infinitely many perfect numbers?\n\n*Reference:*\nWikipedia",
+   "source_tex": "",
+   "lean": "theorem infinitely_many_perfect :\n    {n : ℕ | Perfect n}.Infinite",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/PerfectNumbers.lean#L55",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-wikipedia-perfectnumbers-02",
+   "label": "PerfectNumbers.infinitely_many_even_perfect",
+   "attribution": null,
+   "statement": "**Infinitely many even perfect numbers conjecture.**\nAre there infinitely many even perfect numbers?\n\nThis is equivalent to asking whether there are infinitely many Mersenne primes,\nsince by the Euclid–Euler theorem an even number is perfect if and only if it\nhas the form $2^{p-1}(2^p - 1)$ where $2^p - 1$ is a Mersenne prime.\n\n*Reference:*\nWikipedia",
+   "source_tex": "",
+   "lean": "theorem infinitely_many_even_perfect :\n    {n : ℕ | Perfect n ∧ Even n}.Infinite",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/PerfectNumbers.lean#L71",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-wikipedia-perfectnumbers-03",
+   "label": "PerfectNumbers.odd_perfect_number_conjecture",
+   "attribution": null,
+   "statement": "**Odd Perfect Number Conjecture.**\nThe Odd Perfect Number Conjecture states that all perfect numbers are even.\n\n*Reference:*\nWikipedia",
+   "source_tex": "",
+   "lean": "theorem odd_perfect_number_conjecture (n : ℕ) (hn : Perfect n) : Even n",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/PerfectNumbers.lean#L83",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

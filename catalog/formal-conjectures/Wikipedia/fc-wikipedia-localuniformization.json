@@ -1,0 +1,33 @@
+{
+ "key": "fc-wikipedia-localuniformization",
+ "source": "formal-conjectures",
+ "title": "Local uniformization",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 12 13 14",
+ "area": "Algebra",
+ "subarea": "Classic Conjectures",
+ "abstract": "",
+ "url": "https://en.wikipedia.org/wiki/Local_uniformization",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/LocalUniformization.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-wikipedia-localuniformization-01",
+   "label": "LocalUniformization.local_uniformization",
+   "attribution": null,
+   "statement": "**Local uniformization in positive characteristic.**\nLet $k$ be a field of characteristic $p > 0$, let $F$ be a finitely generated field extension of\n$k$, and let $\\mathcal{O}$ be a valuation ring of $F$ containing $k$. Then $\\mathcal{O}$ admits\nlocal uniformization over $k$.\n\nThis is open from dimension four on: it is known when the transcendence degree of $F \\mid k$ is\nat most three, see `local_uniformization_of_trdeg_le_three`.",
+   "source_tex": "",
+   "lean": "theorem local_uniformization (k F : Type*) [Field k] [Field F] [Algebra k F]\n    [Algebra.EssFiniteType k F] (p : ℕ) [Fact p.Prime] [CharP k p] (𝒪 : ValuationSubring F)\n    (hk : ∀ x : k, algebraMap k F x ∈ 𝒪) :\n    𝒪.HasLocalUniformization k",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/LocalUniformization.lean#L123",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

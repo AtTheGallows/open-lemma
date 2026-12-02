@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-731",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 731",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/731",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/731.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-731-01",
+   "label": "Erdos731.erdos_731",
+   "attribution": null,
+   "statement": "Find some reasonable function $f(n)$ such that, for almost all integers $n$, the least integer\n$m$ such that $m\\nmid \\binom{2n}{n}$ satisfies\n$$m\\sim f(n).$$\n\nHere \"almost all\" means natural density $1$, and $m \\sim f(n)$ means that for every\n$\\varepsilon>0$ the set of $n$ with $|m/f(n)-1|<\\varepsilon$ has density $1$.",
+   "source_tex": "",
+   "lean": "theorem erdos_731 : ∀ ε > (0 : ℝ),\n    {n : ℕ | |(leastNonDivisor n : ℝ) / erdos_731.answer n - 1| < ε}.HasDensity 1",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/731.lean#L72",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

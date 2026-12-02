@@ -1,0 +1,33 @@
+{
+ "key": "fc-wikipedia-alspachconjecture",
+ "source": "formal-conjectures",
+ "title": "Alspach's conjecture on cycle decompositions of complete graphs (1981; proved 2014)",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5",
+ "area": "Combinatorics",
+ "subarea": "Classic Conjectures",
+ "abstract": "",
+ "url": "https://en.wikipedia.org/wiki/Alspach%27s_conjecture",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/AlspachConjecture.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-wikipedia-alspachconjecture-01",
+   "label": "AlspachConjecture.alspach_conjecture.variants.oberwolfach",
+   "attribution": null,
+   "statement": "**The Oberwolfach problem (Ringel 1967).**\n\nFor odd $n$ and a $2$-regular graph $F$ on $n$ vertices, can $K_n$ be decomposed into\n$(n-1)/2$ spanning subgraphs isomorphic to $F$? The decomposition is known to be impossible for\nexactly two pairs with odd $n$ — $(9, C_4 + C_5)$ and $(11, C_3 + C_3 + C_5)$ — and is\nconjectured to exist in every other case. Known for all sufficiently large $n$ [GJKKO21].",
+   "source_tex": "",
+   "lean": "theorem alspach_conjecture.variants.oberwolfach :\n    ∀ (n : ℕ), Odd n → 3 ≤ n →\n      ∀ (F : SimpleGraph (Fin n)) [DecidableRel F.Adj], (∀ v, F.degree v = 2) →\n      IsEmpty (F ≃g oberwolfachException9) → IsEmpty (F ≃g oberwolfachException11) →\n      ∃ D : Fin ((n - 1) / 2) → SimpleGraph (Fin n),\n        (∀ i, Nonempty (D i ≃g F)) ∧\n        ∀ u v, (completeGraph (Fin n)).Adj u v ↔ ∃! i, (D i).Adj u v",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/AlspachConjecture.lean#L183",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

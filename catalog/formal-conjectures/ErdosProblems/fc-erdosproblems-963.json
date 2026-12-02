@@ -1,0 +1,61 @@
+{
+ "key": "fc-erdosproblems-963",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 963",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5 11",
+ "area": "Combinatorics",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/963",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/963.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-963-01",
+   "label": "Erdos963.erdos_963.parts.i",
+   "attribution": null,
+   "statement": "Let $f(n)$ be the maximal $k$ such that in any set $A\\subset \\mathbb{R}$ of size $n$ there is a\nsubset $B\\subseteq A$ of size $\\lvert B\\rvert\\geq k$ which is dissociated that is, the sums\n$\\sum_{b\\in S}b$ are distinct for all $S\\subseteq B$. Estimate $f(n)$ - in particular, is it true\nthat $f(n)\\geq \\lfloor \\log_2 n\\rfloor$?\n\nThis is the first part, a problem of Erdős [Er65, p. 188]. We read \"estimate\" as an asymptotic\nequivalence $f(n)\\sim$ `answer n`. The order of magnitude $\\log n$ is easy (see\n`erdos_963.variants.greedy` and the example $a_i=i$ in [Er65, p. 188]), so the question is the\nconstant.",
+   "source_tex": "",
+   "lean": "theorem erdos_963.parts.i :\n    (fun n : ℕ ↦ (f n : ℝ)) ~[atTop] erdos_963.parts.i.answer",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/963.lean#L81",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-963-02",
+   "label": "Erdos963.erdos_963.parts.ii",
+   "attribution": null,
+   "statement": "Let $f(n)$ be the maximal $k$ such that in any set $A\\subset \\mathbb{R}$ of size $n$ there is a\nsubset $B\\subseteq A$ of size $\\lvert B\\rvert\\geq k$ which is dissociated that is, the sums\n$\\sum_{b\\in S}b$ are distinct for all $S\\subseteq B$. Estimate $f(n)$ - in particular, is it true\nthat $f(n)\\geq \\lfloor \\log_2 n\\rfloor$?\n\nThis is the second part. Erdős [Er65, p. 188] asks whether the bound $\\lfloor\\log_3 n\\rfloor$ can\nbe improved to $\\lfloor\\log_2 n\\rfloor$. We state it for all $n\\geq 1$, with\n$\\lfloor\\log_2 n\\rfloor$ written as `Nat.log 2 n`.\n\nAs on the problem page, $A$ is any set of reals. [Er65] speaks of \"given numbers\" and uses the\nexample $a_i=i$. Allowing negative numbers makes the question harder. A dissociated set never\ncontains both $x$ and $-x$, and changing signs keeps a set dissociated. So the largest dissociated\nsubsets of $A$ and of $\\{\\lvert a\\rvert : a\\in A,\\ a\\neq 0\\}$ have the same size, and the sets\n$\\{\\pm a : a\\in S\\}$ (with $0$ added for odd $n$) show that $f(2m)=f(2m+1)$ is the least size of a\nlargest dissociated subset of a set of $m$ positive reals. Hence this statement asks for\n$\\lfloor\\log_2 m\\rfloor+1$ for $m$ positive reals. The question for positive reals with\n$\\lfloor\\log_2\\lvert A\\rvert\\rfloor$, one less, is `erdos_963.variants.positive`; it follows from\nthis statement.",
+   "source_tex": "",
+   "lean": "theorem erdos_963.parts.ii : ∀ n : ℕ, 1 ≤ n → Nat.log 2 n ≤ f n",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/963.lean#L106",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-963-03",
+   "label": "Erdos963.erdos_963.variants.positive",
+   "attribution": null,
+   "statement": "The second part for sets of positive reals, with $\\lfloor\\log_2\\lvert A\\rvert\\rfloor$ as in\n[Er65, p. 188] and its example $a_i=i$: every set $A$ of positive reals has a dissociated subset\nwith at least $\\lfloor\\log_2 \\lvert A\\rvert\\rfloor$ elements.",
+   "source_tex": "",
+   "lean": "theorem erdos_963.variants.positive :\n    ∀ A : Finset ℝ, (∀ a ∈ A, 0 < a) →\n      ∃ B ⊆ A, Nat.log 2 A.card ≤ B.card ∧ AddDissociated (B : Set ℝ)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/963.lean#L190",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

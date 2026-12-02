@@ -1,0 +1,33 @@
+{
+ "key": "fc-oeis-195441",
+ "source": "formal-conjectures",
+ "title": "Denominator of $B_{n+1}(x) - B_{n+1}$",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "OEIS Conjectures",
+ "abstract": "",
+ "url": "https://oeis.org/A195441",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/195441.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-oeis-195441-01",
+   "label": "OeisA195441.conjecture",
+   "attribution": null,
+   "statement": "The equation $a(n-1) = \\operatorname{rad}(n+1)$ has only finitely many solutions, where\n$\\operatorname{rad}(n)$ is the radical of $n$. It is conjectured that\n$S = \\{3, 5, 8, 9, 11, 27, 29, 35, 59\\}$ is the full set of all such solutions.\n- _Bernd C. Kellner_, Oct 18 2023",
+   "source_tex": "",
+   "lean": "theorem conjecture :\n    {n : ℕ | 1 ≤ n ∧ a (n - 1) = UniqueFactorizationMonoid.radical (n + 1)} =\n      ({3, 5, 8, 9, 11, 27, 29, 35, 59} : Finset ℕ)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/195441.lean#L68",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

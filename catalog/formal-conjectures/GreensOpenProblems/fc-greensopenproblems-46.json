@@ -1,0 +1,47 @@
+{
+ "key": "fc-greensopenproblems-46",
+ "source": "formal-conjectures",
+ "title": "Ben Green's Open Problem 46",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Green's Open Problems",
+ "abstract": "",
+ "url": "https://people.maths.ox.ac.uk/greenbj/papers/open-problems.pdf#problem.46",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/GreensOpenProblems/46.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-greensopenproblems-46-01",
+   "label": "Green46.green_46.improve_lower",
+   "attribution": null,
+   "statement": "We conjecture that the best-known lower bound can be improved.",
+   "source_tex": "",
+   "lean": "theorem green_46.improve_lower :\n    (bestLower =o[atTop] green_46.improve_lower.answer) ∧ (green_46.improve_lower.answer ≪ maxY)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/GreensOpenProblems/46.lean#L66",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-greensopenproblems-46-02",
+   "label": "Green46.green_46.improve_upper_conjectured",
+   "attribution": null,
+   "statement": "It seems very likely that we must have $y \\ll x^{1+o(1)}$ [Gr24].",
+   "source_tex": "",
+   "lean": "theorem green_46.improve_upper_conjectured :\n    ∃ o : ℕ → ℝ, (o =o[atTop] fun _ : ℕ ↦ (1 : ℝ)) ∧\n      maxY ≪ fun x ↦ (x : ℝ) ^ (1 + o x)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/GreensOpenProblems/46.lean#L90",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

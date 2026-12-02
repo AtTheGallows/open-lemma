@@ -1,0 +1,47 @@
+{
+ "key": "fc-wikipedia-moserworm",
+ "source": "formal-conjectures",
+ "title": "Moser's Worm",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 52",
+ "area": "Geometry & Topology",
+ "subarea": "Classic Conjectures",
+ "abstract": "",
+ "url": "https://en.wikipedia.org/wiki/Moser%27s_worm_problem",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/MoserWorm.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-wikipedia-moserworm-01",
+   "label": "MoserWorm.mosers_worm_problem",
+   "attribution": null,
+   "statement": "**Moser's Worm Problem**\nWhat is the minimal area (or greatest lower bound on the area)\nof a shape that can cover every unit-length curve?",
+   "source_tex": "",
+   "lean": "theorem mosers_worm_problem :\n    IsGLB {v | ∃ X ∈ WormCovers, volume X = v} mosers_worm_problem.answer",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/MoserWorm.lean#L80",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-wikipedia-moserworm-02",
+   "label": "MoserWorm.convex_mosers_worm_problem",
+   "attribution": null,
+   "statement": "**Convex Moser's Worm Problem**\nWhat is the minimal area (or greatest lower bound on the area)\nof a *convex* shape that can cover every unit-length curve?",
+   "source_tex": "",
+   "lean": "theorem convex_mosers_worm_problem :\n    convexWormCoverConstant = convex_mosers_worm_problem.answer",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/MoserWorm.lean#L110",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

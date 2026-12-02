@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-693",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 693",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/693",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/693.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-693-01",
+   "label": "Erdos693.erdos_693",
+   "attribution": null,
+   "statement": "Let $k \\geq 2$ and let $n$ be sufficiently large depending on $k$. Let\n$A = \\{a_1 < a_2 < \\cdots\\}$ be the set of integers in $[n,n^k]$ which have a divisor in\n$(n,2n)$. Is $\\max_i (a_{i+1} - a_i) \\leq (\\log n)^{O(1)}$?\n\nThe exponent is independent of $k$, while the threshold for $n$ may depend on $k$\n[Er79e, p. 78].",
+   "source_tex": "",
+   "lean": "theorem erdos_693 : ∃ C : ℕ, ∀ k ≥ 2, ∀ᶠ n in atTop,\n    MaxGapAtMost (divisorWindowSet k n) ((Real.log (n : ℝ)) ^ C)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/693.lean#L80",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

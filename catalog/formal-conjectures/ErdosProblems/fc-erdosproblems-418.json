@@ -1,0 +1,47 @@
+{
+ "key": "fc-erdosproblems-418",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 418",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/418",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/418.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-418-01",
+   "label": "Erdos418.erdos_418.variants.odd_noncototient",
+   "attribution": null,
+   "statement": "The **Odd Noncototient Conjecture**: every non-cototient is even. Equivalently, every odd natural\nnumber is of the form $n - \\phi(n)$ for some $n$.\n\nThis is the unconditional form of `erdos_418.variants.conditional`, which derives the odd case from a\nstrengthening of the Goldbach conjecture. See [Wikipedia: Noncototient].",
+   "source_tex": "",
+   "lean": "theorem erdos_418.variants.odd_noncototient :\n    { (n - n.totient : ℕ) | n }ᶜ ⊆ { k | Even k }",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/418.lean#L97",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-418-02",
+   "label": "Erdos418.erdos_418.variants.density",
+   "attribution": null,
+   "statement": "It is open whether the set of non-cototients has positive (lower) density.",
+   "source_tex": "",
+   "lean": "theorem erdos_418.variants.density :\n    0 < { (n - n.totient : ℕ) | n }ᶜ.lowerDensity",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/418.lean#L137",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

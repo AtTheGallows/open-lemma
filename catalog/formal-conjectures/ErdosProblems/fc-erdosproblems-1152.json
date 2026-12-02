@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-1152",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 1152",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 41",
+ "area": "Analysis & Dynamics",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/1152",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/1152.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-1152-01",
+   "label": "Erdos1152.erdos_1152",
+   "attribution": null,
+   "statement": "For $n\\geq 1$ fix some sequence of $n$ distinct numbers $x_{1n},\\ldots,x_{nn}\\in [-1,1]$. Let\n$\\epsilon=\\epsilon(n)\\to 0$.\n\nDoes there always exist a continuous function $f:[-1,1]\\to \\mathbb{R}$ such that if $p_n$ is a\nsequence of polynomials, with degrees $\\deg p_n<(1+\\epsilon(n))n$, such that\n$p_n(x_{kn})=f(x_{kn})$ for all $1\\leq k\\leq n$, then $p_n(x)\\not\\to f(x)$ for almost all\n$x\\in [-1,1]$?\n\nThis is Problem 2.42 in [Va99]. The $n$ nodes of the $n$-th row form the finite set `nodes n`.\nWe take $\\epsilon(n)>0$. A smaller $\\epsilon$ only shrinks the class of $p_n$, so this is\nequivalent to allowing any real $\\epsilon(n)\\to 0$. We impose the degree bound only for\n$n\\geq 1$, since for $n=0$ the bound `natDegree < 0` can never hold. We read\n\"$p_n(x)\\not\\to f(x)$ for almost all $x$\" as: for almost every $x$, the sequence $p_n(x)$ does\nnot converge to $f(x)$.\n\nFor $\\deg p_n<n$ the interpolating polynomial is unique (the Lagrange polynomial). Erdős, Kroó\nand Szabados [EKS89, pp. 232-233] give necessary and sufficient conditions on the nodes under\nwhich, for every continuous $f$ and every fixed $\\epsilon>0$, there are interpolating polynomials\nof degree at most $\\lfloor n(1+\\epsilon)\\rfloor$ approximating $f$ at the rate of the best\nuniform approximation (in particular converging uniformly to $f$).",
+   "source_tex": "",
+   "lean": "theorem erdos_1152 :\n    ∀ nodes : ℕ → Finset ℝ, (∀ n, (nodes n).card = n) →\n      (∀ n, ∀ x ∈ nodes n, x ∈ Set.Icc (-1 : ℝ) 1) →\n      ∀ ε : ℕ → ℝ, (∀ n, 0 < ε n) → Tendsto ε atTop (𝓝 0) →\n        ∃ f : ℝ → ℝ, ContinuousOn f (Set.Icc (-1 : ℝ) 1) ∧\n          ∀ p : ℕ → ℝ[X],\n            (∀ n : ℕ, 1 ≤ n → ((p n).natDegree : ℝ) < (1 + ε n) * n) →\n            (∀ n, ∀ x ∈ nodes n, (p n).eval x = f x) →\n              ∀ᵐ t ∂(volume.restrict (Set.Icc (-1 : ℝ) 1)),\n                ¬ Tendsto (fun n => (p n).eval t) atTop (𝓝 (f t))",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/1152.lean#L61",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

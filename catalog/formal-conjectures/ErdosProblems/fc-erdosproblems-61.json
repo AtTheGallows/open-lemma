@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-61",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 61 -- Erdős–Hajnal Conjecture",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5",
+ "area": "Combinatorics",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/61",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/61.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-61-01",
+   "label": "Erdos61.erdos_61",
+   "attribution": null,
+   "statement": "The Erdős–Hajnal Conjecture states that there is a constant $c(H) > 0$ for each\n$H$ such that we can take $f(n) = n^{c(H)}$ in the above formulation.",
+   "source_tex": "",
+   "lean": "theorem erdos_61 :\n    ∀ {α : Type*} [Fintype α] [DecidableEq α] (H : SimpleGraph α),\n      ∃ c > (0 : ℝ), IsErdosHajnalLowerBound H (fun n : ℕ => (n : ℝ) ^ c)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/61.lean#L49",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

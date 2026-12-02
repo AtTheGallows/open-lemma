@@ -1,0 +1,33 @@
+{
+ "key": "fc-oeis-399995",
+ "source": "formal-conjectures",
+ "title": "Weinstein's earlier-pair-counting sequence",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5 11",
+ "area": "Combinatorics",
+ "subarea": "OEIS Conjectures",
+ "abstract": "",
+ "url": "https://oeis.org/A399995",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/399995.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-oeis-399995-01",
+   "label": "OeisA399995.five_and_nine_never_occur",
+   "attribution": null,
+   "statement": "\"Conjecture: Many numbers, beginning with 5 and 9, never occur in this sequence (see A397471).\"\n— A399995.\n\nIn particular, $a(n)\\ne5$ and $a(n)\\ne9$ for every $n\\ge1$.",
+   "source_tex": "",
+   "lean": "theorem five_and_nine_never_occur :\n    (∀ n : ℕ, 1 ≤ n → a n ≠ 5) ∧ (∀ n : ℕ, 1 ≤ n → a n ≠ 9)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/399995.lean#L121",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

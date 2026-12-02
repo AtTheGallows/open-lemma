@@ -1,0 +1,33 @@
+{
+ "key": "fc-arxiv-0912-2382-curlingnumberconjecture",
+ "source": "formal-conjectures",
+ "title": "The Curling Number Conjecture",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Formalized Papers",
+ "abstract": "",
+ "url": "https://arxiv.org/abs/0912.2382",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Arxiv/0912.2382/CurlingNumberConjecture.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-arxiv-0912-2382-curlingnumberconjecture-01",
+   "label": "Arxiv.«0912.2382».curling_number_conjecture",
+   "attribution": null,
+   "statement": "Starting from any nonempty finite integer sequence, repeatedly appending its curling number\neventually gives a sequence with curling number $1$ [Chaffin and Sloane, Conjecture 1].",
+   "source_tex": "",
+   "lean": "theorem curling_number_conjecture (S₀ : List ℤ) (h : S₀ ≠ []) : ∃ m, k (S S₀ m) = 1",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Arxiv/0912.2382/CurlingNumberConjecture.lean#L130",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "key": "fc-paper-cardinalitylindelof",
+ "source": "formal-conjectures",
+ "title": "Conjecture about cardinality of Lindelöf spaces",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 54",
+ "area": "Geometry & Topology",
+ "subarea": "Formalized Papers",
+ "abstract": "",
+ "url": "https://www.math.md/files/basm/y2013-n2-3/y2013-n2-3-(pp37-46",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Paper/CardinalityLindelof.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-paper-cardinalitylindelof-01",
+   "label": "CardinalityLindelof.HasGδSingletons.lindelof_card",
+   "attribution": null,
+   "statement": "Is there a Lindelöf Tychonoff space with singletons as Gδ sets with cardinality greater than\nthe continuum?\n\nNote: the cited paper uses a blanket convention that all spaces are Tychonoff.",
+   "source_tex": "",
+   "lean": "theorem HasGδSingletons.lindelof_card :\n    ∃ (X : Type) (_ : TopologicalSpace X),\n      T35Space X ∧ HasGδSingletons X ∧ LindelofSpace X ∧ 𝔠 < #X",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Paper/CardinalityLindelof.lean#L47",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

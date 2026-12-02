@@ -1,0 +1,47 @@
+{
+ "key": "fc-wikipedia-thabitnumber",
+ "source": "formal-conjectures",
+ "title": "Thabit numbers and Thabit primes",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Classic Conjectures",
+ "abstract": "",
+ "url": "https://en.wikipedia.org/wiki/Thabit_number",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/ThabitNumber.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-wikipedia-thabitnumber-01",
+   "label": "ThabitNumber.infinitely_many_thabit_primes",
+   "attribution": null,
+   "statement": "There are infinitely many exponents $n \\in \\mathbb{N}$ (OEIS A002235)\nfor which the Thabit number $K_n = 3 \\cdot 2^n - 1$ is prime\n(OEIS A007505); since `thabitNumber` is injective, this is equivalent to\nthe infinitude of Thabit primes themselves.\n\n*Reference:* Wikipedia",
+   "source_tex": "",
+   "lean": "theorem infinitely_many_thabit_primes : {n : ℕ | (thabitNumber n).Prime}.Infinite",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/ThabitNumber.lean#L91",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-wikipedia-thabitnumber-02",
+   "label": "ThabitNumber.exists_thabit_amicable_exponent_gt_seven",
+   "attribution": null,
+   "statement": "Does there exist an integer $n > 7$ for which $K_{n-1}$, $K_n$, and $9 \\cdot 2^{2n - 1} - 1$ are\nsimultaneously prime, yielding an amicable pair via Thābit ibn Qurra's rule [Bo72, Gu04]? Only\n$n = 2, 4, 7$ are currently known.",
+   "source_tex": "",
+   "lean": "theorem exists_thabit_amicable_exponent_gt_seven :\n    ∃ n > 7, (thabitNumber (n - 1)).Prime ∧ (thabitNumber n).Prime ∧\n      (9 * 2 ^ (2 * n - 1) - 1).Prime",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/ThabitNumber.lean#L100",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

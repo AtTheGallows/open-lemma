@@ -1,0 +1,47 @@
+{
+ "key": "fc-oeis-219791",
+ "source": "formal-conjectures",
+ "title": "Partitions of $n$ into $x + y$ with $(xy)^2 + 1$ prime",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "OEIS Conjectures",
+ "abstract": "",
+ "url": "https://oeis.org/A219791",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/219791.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-oeis-219791-01",
+   "label": "OeisA219791.conjecture_1",
+   "attribution": null,
+   "statement": "Conjecture: $a(n) > 0$ if $n$ is different from $1, 6, 16, 24$.",
+   "source_tex": "",
+   "lean": "theorem conjecture_1 (n : ℕ) (hn : n > 0) (h1 : n ≠ 1) (h6 : n ≠ 6) (h16 : n ≠ 16) (h24 : n ≠ 24) :\n    a n > 0",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/219791.lean#L56",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-oeis-219791-02",
+   "label": "OeisA219791.conjecture_2",
+   "attribution": null,
+   "statement": "Conjecture: For any positive integer $k$, each\nsufficiently large integer $n$ can be written as $x + y$ ($x > 0, y > 0$) with $(xy)^{2^k} + 1$\nprime.\n- _Zhi-Wei Sun_",
+   "source_tex": "",
+   "lean": "theorem conjecture_2 (k : ℕ) (hk : 0 < k) :\n    ∃ N : ℕ, ∀ n : ℕ, N ≤ n →\n      ∃ x y : ℕ, 0 < x ∧ 0 < y ∧ x + y = n ∧ Nat.Prime ((x * y) ^ (2 ^ k) + 1)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/219791.lean#L67",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "key": "fc-wikipedia-schinzel",
+ "source": "formal-conjectures",
+ "title": "Hypothesis H",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Classic Conjectures",
+ "abstract": "",
+ "url": "https://en.wikipedia.org/wiki/Schinzel%27s_hypothesis_H",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/Schinzel.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-wikipedia-schinzel-01",
+   "label": "Schinzel.schinzel_conjecture",
+   "attribution": null,
+   "statement": "**Schinzel conjecture (H hypothesis)**\nIf a finite set of polynomials $f_i$ satisfies both Schinzel and Bunyakovsky conditions,\nthere exist infinitely many natural numbers $n$ such that $f_i(n)$ are primes for all $i$.",
+   "source_tex": "",
+   "lean": "theorem schinzel_conjecture (fs : Finset ℤ[X]) (hfs : ∀ f ∈ fs, BunyakovskyCondition f)\n    (hfs' : SchinzelCondition fs) : Infinite {n : ℕ | ∀ f ∈ fs, (f.eval (n : ℤ)).natAbs.Prime}",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/Schinzel.lean#L37",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

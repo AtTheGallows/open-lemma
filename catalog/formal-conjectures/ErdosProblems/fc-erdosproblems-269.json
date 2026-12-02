@@ -1,0 +1,47 @@
+{
+ "key": "fc-erdosproblems-269",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 269",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/269",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/269.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-269-01",
+   "label": "Erdos269.erdos_269.variants.rational",
+   "attribution": null,
+   "statement": "Let $P$ be a finite set of primes with $|P| \\ge 2$ and let\n$\\{a_1 < a_2 < \\dots\\}$ be the set of positive integers whose prime factors\nare all in $P$. Is the sum\n$$ \\sum_{n=1}^\\infty \\frac{1}{[a_1,\\ldots,a_n]} $$\nrational?",
+   "source_tex": "",
+   "lean": "theorem erdos_269.variants.rational :\n    ∀ᵉ (P : Finset ℕ) (h : ∀ p ∈ P, p.Prime) (h_card : P.card ≥ 2),\n    ∃ (q : ℚ), q = (series (P : Set ℕ))",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/269.lean#L63",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-269-02",
+   "label": "Erdos269.erdos_269.variants.irrational",
+   "attribution": null,
+   "statement": "Let $P$ be a finite set of primes with $|P| \\ge 2$ and let\n$\\{a_1 < a_2 < \\dots\\}$ be the set of positive integers whose prime factors\nare all in $P$. Is the sum\n$$ \\sum_{n=1}^\\infty \\frac{1}{[a_1,\\ldots,a_n]} $$\nirrational?",
+   "source_tex": "",
+   "lean": "theorem erdos_269.variants.irrational :\n    ∀ᵉ (P : Finset ℕ) (h : ∀ p ∈ P, p.Prime) (h_card : P.card ≥ 2),\n    Irrational (series (P : Set ℕ))",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/269.lean#L76",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

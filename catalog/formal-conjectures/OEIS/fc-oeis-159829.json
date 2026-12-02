@@ -1,0 +1,33 @@
+{
+ "key": "fc-oeis-159829",
+ "source": "formal-conjectures",
+ "title": "Smallest $m$ such that $n^3 + m^3 + 1$ is prime",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "OEIS Conjectures",
+ "abstract": "",
+ "url": "https://oeis.org/A159829",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/159829.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-oeis-159829-01",
+   "label": "OeisA159829.conjecture2",
+   "attribution": null,
+   "statement": "Conjecture 2: For any $k \\ge 3$, there are infinitely many primes of the form $n^k + m^k + 1$\nfor $n, m \\ge 1$.\n- _Ulrich Krug_, 2009",
+   "source_tex": "",
+   "lean": "theorem conjecture2 (k : ℕ) (hk : 3 ≤ k) :\n    Set.Infinite {p : ℕ | ∃ n m : ℕ, 1 ≤ n ∧ 1 ≤ m ∧ p.Prime ∧ p = n ^ k + m ^ k + 1}",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/159829.lean#L111",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

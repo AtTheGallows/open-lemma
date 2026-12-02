@@ -1,0 +1,33 @@
+{
+ "key": "fc-wikipedia-woodalprimes",
+ "source": "formal-conjectures",
+ "title": "Woodall Primes",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Classic Conjectures",
+ "abstract": "",
+ "url": "https://en.wikipedia.org/wiki/Woodall_number#Woodall_primes",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/WoodalPrimes.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-wikipedia-woodalprimes-01",
+   "label": "WoodallPrimes.infinitely_many_woodall_primes",
+   "attribution": null,
+   "statement": "There are infinitely many prime numbers of the form `k * 2 ^ k - 1` for `k > 1`.",
+   "source_tex": "",
+   "lean": "theorem infinitely_many_woodall_primes : {k : ℕ | 1 < k ∧ (k * 2 ^ k - 1).Prime}.Infinite",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/WoodalPrimes.lean#L34",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

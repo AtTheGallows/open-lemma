@@ -1,0 +1,47 @@
+{
+ "key": "fc-erdosproblems-660",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 660",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 51 52",
+ "area": "Geometry & Topology",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/660",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/660.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-660-01",
+   "label": "Erdos660.erdos_660",
+   "attribution": null,
+   "statement": "Let $x_1, \\ldots, x_n \\in \\mathbb{R}^3$ be the vertices of a convex polyhedron. Are there at least\n$$(1 - o(1)) \\frac{n}{2}$$\nmany distinct distances between the $x_i$?\n\nThe $(1 - o(1)) \\frac{n}{2}$ lower bound is formalised as: for every $\\varepsilon > 0$, every set\nof $n$ vertices of a convex polyhedron with $n$ sufficiently large determines at least\n$(1 - \\varepsilon) \\frac{n}{2}$ distinct distances.",
+   "source_tex": "",
+   "lean": "theorem erdos_660 :\n    ∀ ε : ℝ, 0 < ε → ∀ᶠ n in Filter.atTop, ∀ P : Finset ℝ³,\n      P.card = n → IsPolyhedronVertices P →\n      (1 - ε) * ((n : ℝ) / 2) ≤ (distinctDistances P : ℝ)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/660.lean#L56",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-660-02",
+   "label": "Erdos660.erdos_660.variants.Er75f",
+   "attribution": null,
+   "statement": "In [Er75f] Erdős claims that Altman proved that the vertices determine $\\gg n$ many distinct\ndistances, but gives no reference.",
+   "source_tex": "",
+   "lean": "theorem erdos_660.variants.Er75f :\n    ∃ c > (0 : ℝ), ∀ᶠ n in Filter.atTop, ∀ P : Finset ℝ³,\n      P.card = n → IsPolyhedronVertices P →\n      c * n ≤ (distinctDistances P : ℝ)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/660.lean#L78",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

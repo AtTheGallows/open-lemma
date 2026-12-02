@@ -1,0 +1,47 @@
+{
+ "key": "fc-erdosproblems-683",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 683",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/683",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/683.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-683-01",
+   "label": "Erdos683.erdos_683",
+   "attribution": null,
+   "statement": "Let $P(n, k)$ be the largest prime factor of $\\binom{n}{k}$.\nThere exists $c > 0$ such that $P(n, k) \\ge \\min(n - k + 1, k^{1 + c})$ for all $0 < k \\le n/2$.\n\nErdős stated this for $1 \\le k \\le n$ with the bound $\\min(n-k+1, k^{1+c})$ [Er79d]. The\nminimum is needed even for $k \\le n/2$: at $n = 2k$ every prime factor of $\\binom{2k}{k}$ is at\nmost $2k$, so $P(n, k) \\ge k^{1+c}$ fails for large $k$. The range $k \\le n/2$ is natural\n(cf. #961 and the\ndiscussion).",
+   "source_tex": "",
+   "lean": "theorem erdos_683 :\n    ∃ c > (0 : ℝ), ∀ n k : ℕ, 0 < k ∧ k ≤ n / 2 →\n      (P n k : ℝ) ≥ min (↑(n - k + 1) : ℝ) ((k : ℝ) ^ (1 + c))",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/683.lean#L54",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-683-02",
+   "label": "Erdos683.erdos_683.variant.exp_sqrt",
+   "attribution": null,
+   "statement": "Standard heuristics suggest that $P(n, k) > \\min(n - k + 1, e^{c\\sqrt{k}})$ for some constant\n$c > 0$.",
+   "source_tex": "",
+   "lean": "theorem erdos_683.variant.exp_sqrt :\n    ∃ c > 0, ∀ n k : ℕ, 0 < k ∧ k ≤ n / 2 →\n      (P n k : ℝ) > min (↑(n - k + 1) : ℝ) (Real.exp (c * Real.sqrt k))",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/683.lean#L82",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

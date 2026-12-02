@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-741",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 741",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5",
+ "area": "Combinatorics",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/741",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/741.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-741-01",
+   "label": "Erdos741.erdos_741.variants.lower",
+   "attribution": null,
+   "statement": "Let $A\\subseteq \\mathbb{N}$ be such that $A+A$ has positive lower density.\nCan one always decompose $A=A_1\\sqcup A_2$ such that $A_1+A_1$ and $A_2+A_2$\nboth have positive lower density?",
+   "source_tex": "",
+   "lean": "theorem erdos_741.variants.lower : ∀ A : Set ℕ, 0 < lowerDensity (A + A) → ∃ A₁ A₂,\n    A = A₁ ∪ A₂ ∧ Disjoint A₁ A₂ ∧ 0 < lowerDensity (A₁ + A₁)\n    ∧ 0 < lowerDensity (A₂ + A₂)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/741.lean#L57",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

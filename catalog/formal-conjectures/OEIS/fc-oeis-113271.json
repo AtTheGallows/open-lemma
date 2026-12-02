@@ -1,0 +1,33 @@
+{
+ "key": "fc-oeis-113271",
+ "source": "formal-conjectures",
+ "title": "Ascending descending base exponent transform of $2^n$",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "OEIS Conjectures",
+ "abstract": "",
+ "url": "https://oeis.org/A113271",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/113271.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-oeis-113271-01",
+   "label": "OeisA113271.conjecture1",
+   "attribution": null,
+   "statement": "The first prime terms in this (always odd) sequence are $a(1) = 3$, $a(3) = 41$, and\n$a(4) = 593$. What is the next prime?\n\nThe OEIS comment currently says `$a(5) = 543$`, but this conflicts with its defining formula,\nb-file, and examples: the actual index-five term is the composite number `135457`. Consequently the\nsearch for the next prime must begin after index `4`, not after index `5`.",
+   "source_tex": "",
+   "lean": "theorem conjecture1 :\n  conjecture1.answer = a (sInf {n : ℕ | 4 < n ∧ (a n).Prime})",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/113271.lean#L80",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

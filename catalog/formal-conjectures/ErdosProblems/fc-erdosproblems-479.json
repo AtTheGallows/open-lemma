@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-479",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 479",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/479",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/479.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-479-01",
+   "label": "Erdos479.erdos_479",
+   "attribution": null,
+   "statement": "Is it true that, for every integer $k\\neq 1$, there are infinitely many $n$ such that\n$2^n\\equiv k\\pmod{n}$?",
+   "source_tex": "",
+   "lean": "theorem erdos_479 : ∀ᵉ (k : ℤ) (k ≠ 1),\n    { n : ℕ | (2 : ℤ) ^ n ≡ k [ZMOD (n : ℤ)] }.Infinite",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/479.lean#L35",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

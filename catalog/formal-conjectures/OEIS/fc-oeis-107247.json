@@ -1,0 +1,33 @@
+{
+ "key": "fc-oeis-107247",
+ "source": "formal-conjectures",
+ "title": "Sum of squares of nonacci numbers",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "OEIS Conjectures",
+ "abstract": "",
+ "url": "https://oeis.org/A107247",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/107247.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-oeis-107247-01",
+   "label": "OeisA107247.conjecture",
+   "attribution": null,
+   "statement": "Primes in this sequence include: $a(8) = 2$, which is next?",
+   "source_tex": "",
+   "lean": "theorem conjecture :\n    conjecture.answer = a (sInf {n : ℕ | 8 < n ∧ (a n).Prime})",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/107247.lean#L96",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

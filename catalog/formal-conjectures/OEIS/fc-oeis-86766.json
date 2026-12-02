@@ -1,0 +1,47 @@
+{
+ "key": "fc-oeis-86766",
+ "source": "formal-conjectures",
+ "title": "Smallest $r$ such that (concatenation of $n$, $r$ times) $\\cdot 10 + 1$ is prime",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "OEIS Conjectures",
+ "abstract": "",
+ "url": "https://oeis.org/A086766",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/86766.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-oeis-86766-01",
+   "label": "OeisA86766.conjecture1",
+   "attribution": null,
+   "statement": "What is the smallest integer $m > 1$ such that $a(10^m)$ is nonzero?\n- _Farideh Firoozbakht_, Jan 07 2015",
+   "source_tex": "",
+   "lean": "theorem conjecture1 :\n    conjecture1.answer =\n      if h : ∃ m, 1 < m ∧ a (10 ^ m) ≠ 0 then\n        some (sInf {m | 1 < m ∧ a (10 ^ m) ≠ 0})\n      else\n        none",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/86766.lean#L149",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-oeis-86766-02",
+   "label": "OeisA86766.conjecture3",
+   "attribution": null,
+   "statement": "What is the smallest odd prime $p$ such that $(10^{p^2}-1)/(10^p-1)$ is a prime number\n(and $a(10^{p-1})$ could be nonzero)?\n- _Farideh Firoozbakht_, Jan 07 2015",
+   "source_tex": "",
+   "lean": "theorem conjecture3 :\n    conjecture3.answer =\n      if h : ∃ p, p.Prime ∧ 2 < p ∧ ((10 ^ (p ^ 2) - 1) / (10 ^ p - 1)).Prime then\n        some (sInf {p | p.Prime ∧ 2 < p ∧ ((10 ^ (p ^ 2) - 1) / (10 ^ p - 1)).Prime})\n      else\n        none",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/86766.lean#L182",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

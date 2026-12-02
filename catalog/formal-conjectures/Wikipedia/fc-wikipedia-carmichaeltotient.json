@@ -1,0 +1,33 @@
+{
+ "key": "fc-wikipedia-carmichaeltotient",
+ "source": "formal-conjectures",
+ "title": "Carmichael's totient function conjecture",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Classic Conjectures",
+ "abstract": "",
+ "url": "https://en.wikipedia.org/wiki/Carmichael%27s_totient_function_conjecture",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/CarmichaelTotient.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-wikipedia-carmichaeltotient-01",
+   "label": "CarmichaelTotient.charmichaelTotient",
+   "attribution": null,
+   "statement": "*Carmichael's totient function conjecture*: For every positive natural number $n$,\nthere exists a natural number $m$ with $m ≠ n$, such that $φ(n) = φ(m)$.",
+   "source_tex": "",
+   "lean": "theorem charmichaelTotient :\n    ∀ ⦃n : ℕ⦄, 0 < n → CarmichaelTotientFor n",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/CarmichaelTotient.lean#L59",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

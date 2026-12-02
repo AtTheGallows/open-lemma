@@ -1,0 +1,47 @@
+{
+ "key": "fc-erdosproblems-102",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 102",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 52",
+ "area": "Geometry & Topology",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/102",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/102.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-102-01",
+   "label": "Erdos102.erdos_102",
+   "attribution": null,
+   "statement": "Let $c > 0$ and let $h_c(n)$ be such that for any $n$ points in $\\mathbb{R}^2$ with at least\n$cn^2$ lines that each contain more than three of the points, some line contains $h_c(n)$ of\nthe points. Is it true that, for fixed $c > 0$, $h_c(n) \\to \\infty$?",
+   "source_tex": "",
+   "lean": "theorem erdos_102 :\n    ∀ c > 0, ∀ M : ℕ, ∀ᶠ n in atTop, (M : ℕ∞) ≤ h c n",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/102.lean#L116",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-102-02",
+   "label": "Erdos102.erdos_102.variants.five",
+   "attribution": null,
+   "statement": "It is not known whether $h_c(n) \\geq 5$ for all sufficiently large $n$.",
+   "source_tex": "",
+   "lean": "theorem erdos_102.variants.five :\n    ∀ c > 0, ∀ᶠ n in atTop, (5 : ℕ∞) ≤ h c n",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/102.lean#L124",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

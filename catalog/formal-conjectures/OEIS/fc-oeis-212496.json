@@ -1,0 +1,47 @@
+{
+ "key": "fc-oeis-212496",
+ "source": "formal-conjectures",
+ "title": "Partial sums of $(-1)^{k - \\Omega(k)}$",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "OEIS Conjectures",
+ "abstract": "",
+ "url": "https://oeis.org/A212496",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/212496.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-oeis-212496-01",
+   "label": "OeisA212496.conjecture_3",
+   "attribution": null,
+   "statement": "\"He also guessed that $a(n) < \\sqrt{n}\\log(\\log(n))$ for $n > 5892$.\"\n- _Zhi-Wei Sun_, May 19 2012",
+   "source_tex": "",
+   "lean": "theorem conjecture_3 (n : ℕ) (hn : 5892 < n) :\n    (a n : ℝ) < Real.sqrt (n : ℝ) * Real.log (Real.log (n : ℝ))",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/212496.lean#L93",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-oeis-212496-02",
+   "label": "OeisA212496.conjecture_6",
+   "attribution": null,
+   "statement": "\"He also guessed that $b(n) > -\\log(\\log(n))/\\sqrt{n}$ for $n > 2008$.\"\n- _Zhi-Wei Sun_, May 19 2012",
+   "source_tex": "",
+   "lean": "theorem conjecture_6 (n : ℕ) (hn : 2008 < n) :\n    -Real.log (Real.log (n : ℝ)) / Real.sqrt (n : ℝ) < (b n : ℝ)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/212496.lean#L123",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

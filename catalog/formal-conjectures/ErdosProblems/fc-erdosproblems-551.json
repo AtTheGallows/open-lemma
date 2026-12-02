@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-551",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 551",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5",
+ "area": "Combinatorics",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/551",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/551.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-551-01",
+   "label": "Erdos551.erdos_551",
+   "attribution": null,
+   "statement": "Prove that\n$$R(C_k,K_n)=(k-1)(n-1)+1$$\nfor $k\\geq n\\geq 3$ (except when $n=k=3$).\n\nAsked by Erdős, Faudree, Rousseau, and Schelp.\nThis problem is #18 in Ramsey Theory in the graphs problem collection.",
+   "source_tex": "",
+   "lean": "theorem erdos_551 :\n    ∀ (k n : ℕ), 3 ≤ n → n ≤ k → ¬(n = 3 ∧ k = 3) →\n      SimpleGraph.graphRamsey (SimpleGraph.cycleGraph k)\n        (SimpleGraph.completeGraph (Fin n)) = (k - 1) * (n - 1) + 1",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/551.lean#L48",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

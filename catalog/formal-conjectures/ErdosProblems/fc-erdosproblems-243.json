@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-243",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 243",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 40",
+ "area": "Analysis & Dynamics",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/243",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/243.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-243-01",
+   "label": "Erdos243.erdos_243",
+   "attribution": null,
+   "statement": "Let $a_1 < a_2 < \\dots$ be a sequence of integers such that\n$\\lim_{n\\to\\infty} \\frac{a_n}{a_{n-1}^2} = 1$ and $\\sum \\frac{1}{a_n} \\in \\mathbb{Q}$.\n\nThen, for all sufficiently large $n \\ge 1$, $a_n = a_{n-1}^2 - a_{n-1} + 1$.",
+   "source_tex": "",
+   "lean": "theorem erdos_243 (a : ℕ → ℕ) (ha₀ : StrictMono a)\n    (ha₁ : Tendsto (fun n ↦ (a n : ℝ) / a (n - 1) ^ 2) atTop (𝓝 1))\n    (ha₂ : Summable ((1 : ℚ) / a ·)) :\n      ∀ᶠ n in atTop, a n = a (n - 1) ^ 2 - a (n - 1) + 1",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/243.lean#L41",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

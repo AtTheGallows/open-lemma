@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-1035",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 1035",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5",
+ "area": "Combinatorics",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/1035",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/1035.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-1035-01",
+   "label": "Erdos1035.erdos_1035",
+   "attribution": null,
+   "statement": "Is there a constant $c > 0$ such that every graph on $2^n$ vertices with minimum degree\n$> (1-c) \\cdot 2^n$ contains the $n$-dimensional hypercube $Q_n$?\n\nThis is Erdős's question [Er93, p. 345].\n\nSee also [576] for the extremal number of edges that guarantee a $Q_n$.",
+   "source_tex": "",
+   "lean": "theorem erdos_1035 :\n    ∃ c > 0, ∀ n : ℕ, ∀ (G : SimpleGraph (Fin (2 ^ n))) [DecidableRel G.Adj],\n      (∀ v, (G.degree v : ℝ) > (1 - c) * 2 ^ n) →\n        (SimpleGraph.hypercube n).IsContained G",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/1035.lean#L42",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

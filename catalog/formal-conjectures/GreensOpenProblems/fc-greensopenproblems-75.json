@@ -1,0 +1,47 @@
+{
+ "key": "fc-greensopenproblems-75",
+ "source": "formal-conjectures",
+ "title": "Ben Green's Open Problem 75",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5 52",
+ "area": "Combinatorics",
+ "subarea": "Green's Open Problems",
+ "abstract": "",
+ "url": "https://people.maths.ox.ac.uk/greenbj/papers/open-problems.pdf#problem.75",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/GreensOpenProblems/75.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-greensopenproblems-75-01",
+   "label": "Green75.green_75",
+   "attribution": null,
+   "statement": "Let $X \\subset \\mathbb{R}^2$ be a set of $n$ points. Does there exist a line $\\ell$ through at\nleast two points of $X$ such that the numbers of points on either side of $\\ell$ differ by at\nmost $100$?\n\nThis is a form of the Kupitz-Perles conjecture [Gr24]. We take $n \\geq 2$, since a line through\ntwo points of $X$ needs two points. If all points of $X$ are collinear, the line through them has\nno points on either side.",
+   "source_tex": "",
+   "lean": "theorem green_75 :\n    ∀ X : Finset (ℝ × ℝ), 2 ≤ #X → ∃ p ∈ X, ∃ q ∈ X, p ≠ q ∧ imbalance X p q ≤ 100",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/GreensOpenProblems/75.lean#L71",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-greensopenproblems-75-02",
+   "label": "Green75.green_75.variants.exists_constant",
+   "attribution": null,
+   "statement": "Is there a constant $C$ such that every finite set $X \\subset \\mathbb{R}^2$ with at least two\npoints has a line through two points of $X$ whose sides differ by at most $C$? This is the\nquestion of Kupitz in the form of [CL25, Section 1], where the constant is not specified.\n\n`green_75` implies it with $C = 100$.",
+   "source_tex": "",
+   "lean": "theorem green_75.variants.exists_constant :\n    ∃ C : ℕ, ∀ X : Finset (ℝ × ℝ), 2 ≤ #X →\n      ∃ p ∈ X, ∃ q ∈ X, p ≠ q ∧ imbalance X p q ≤ C",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/GreensOpenProblems/75.lean#L83",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

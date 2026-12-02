@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-875",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 875",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/875",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/875.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-875-01",
+   "label": "Erdos875.erdos_875",
+   "attribution": null,
+   "statement": "Let $A=\\{a_1<a_2<\\cdots\\}\\subset \\mathbb{N}$ be an infinite set such that the sets\n$$S_r = \\{ a_1+\\cdots +a_r : a_1<\\cdots<a_r\\in A\\}$$\nare disjoint for distinct $r\\geq 1$. How fast can such a sequence grow? How small can\n$a_{n+1}-a_n$ be? In particular, for which $c$ is it possible that $a_{n+1}-a_n\\leq n^{c}$?\n\nA problem of Deshouillers and Erdős [Er98] (an infinite version of\n874). Such sets are sometimes called admissible. We state the\nlast question: the set of such $c$ is `erdos_875.answer`. The bound is required for all large $n$,\nsince otherwise the first few $n$ would constrain the answer. The first two questions are not\nformalised separately. Erdős also writes that it is not completely trivial to find such a sequence\nwith $a_{n+1}/a_n\\to 1$ (not formalised).",
+   "source_tex": "",
+   "lean": "theorem erdos_875 :\n    {c : ℝ | ∃ A : Set ℕ, A.Infinite ∧ IsAdmissible A ∧\n      ∀ᶠ n : ℕ in atTop, (gap A n : ℝ) ≤ (n : ℝ) ^ c} = erdos_875.answer",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/875.lean#L93",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

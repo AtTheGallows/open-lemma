@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-217",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 217",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5 52",
+ "area": "Combinatorics",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/217",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/217.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-217-01",
+   "label": "Erdos217.erdos_217",
+   "attribution": null,
+   "statement": "For which $n$ do there exist $n$ points in $\\mathbb{R}^2$, no three on a line and no four on\na circle, that determine $n-1$ distinct distances whose multiplicities are\n$1,2,\\ldots,n-1$? The condition $n>0$ excludes the empty configuration, since the\nrequested number $n-1$ of distances is nonnegative.",
+   "source_tex": "",
+   "lean": "theorem erdos_217 : erdos_217.answer = {n : ℕ | 0 < n ∧ ∃ P : Finset ℝ²,\n    P.card = n ∧ InGeneralPosition (P : Set ℝ²) ∧\n      (distanceSet P).card = n - 1 ∧\n      (distanceSet P).image (distanceMultiplicity P) = Finset.Icc 1 (n - 1)}",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/217.lean#L40",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-15",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 15: Convergence of Series with Primes",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/15",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/15.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-15-01",
+   "label": "Erdos15.erdos_15",
+   "attribution": null,
+   "statement": "Is it true that $\\sum_{n=1}^\\infty(-1)^n\\frac{n}{p_n}$ converges,\nwhere $p_n$ is the sequence of primes?\n\nNote: In the problem statement, $p_n$ is the $n$-th prime, indexed such that $p_1=2, p_2=3, \\ldots$.\nWe 0-index here to reflect how Nat.nth works.\n\nNote: convergence here is convergence of the sequence of partial sums, which is what the\nproblem asks about. `Summable` would be the wrong notion: it is unconditional summability,\nequivalent over $\\mathbb{R}$ to absolute convergence, and $\\sum_n n/p_n$ diverges.",
+   "source_tex": "",
+   "lean": "theorem erdos_15 :\n    ∃ l : ℝ, Tendsto (fun N => ∑ k ∈ Finset.range N,\n      (-1 : ℝ) ^ (k + 1) * (k + 1) / (k.nth Nat.Prime)) atTop (𝓝 l)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/15.lean#L44",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

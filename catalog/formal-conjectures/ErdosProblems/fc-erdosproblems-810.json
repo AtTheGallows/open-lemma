@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-810",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 810",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5",
+ "area": "Combinatorics",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/810",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/810.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-810-01",
+   "label": "Erdos810.erdos_810",
+   "attribution": null,
+   "statement": "Does there exist some $\\epsilon>0$ such that, for all sufficiently large $n$, there exists a\ngraph $G$ on $n$ vertices with at least $\\epsilon n^2$ edges whose edges can be coloured with $n$\ncolours so that every $C_4$ receives four distinct colours?",
+   "source_tex": "",
+   "lean": "theorem erdos_810 : ∃ ε > 0, ∀ᶠ n in atTop,\n    ∃ G : SimpleGraph (Fin n), ∃ color : Fin n → Fin n → Fin n,\n      ε * (n : ℝ) ^ 2 ≤ (G.edgeSet.ncard : ℝ) ∧ C4RainbowColoring G color",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/810.lean#L60",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

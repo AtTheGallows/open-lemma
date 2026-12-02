@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-955",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 955",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/955",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/955.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-955-01",
+   "label": "Erdos955.erdos_955",
+   "attribution": null,
+   "statement": "If $A\\subset \\mathbb{N}$ has density $0$ then $s^{-1}(A)$ must also have density $0$.\n\nA conjecture of Erdős, Granville, Pomerance, and Spiro [EGPS90].",
+   "source_tex": "",
+   "lean": "theorem erdos_955 :\n    ∀ A : Set ℕ, A.HasDensity 0 → { x | s x ∈ A }.HasDensity 0",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/955.lean#L76",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

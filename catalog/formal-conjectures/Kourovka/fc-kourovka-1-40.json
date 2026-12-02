@@ -1,0 +1,33 @@
+{
+ "key": "fc-kourovka-1-40",
+ "source": "formal-conjectures",
+ "title": "Conjecture 1.40",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 20",
+ "area": "Algebra",
+ "subarea": "Kourovka Notebook",
+ "abstract": "",
+ "url": "https://arxiv.org/abs/1401.0300v40",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Kourovka/1_40.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-kourovka-1-40-01",
+   "label": "Kourovka.«1.40».kourovka_1_40",
+   "attribution": null,
+   "statement": "Is a group a nilgroup if it is the product of two normal nilsubgroups?\n\nSince $H$ and $K$ are normal, the product $HK$ coincides with the join\n$H \\sqcup K$, so \"$G$ is the product of $H$ and $K$\" is stated as\n$H \\sqcup K = G$.",
+   "source_tex": "",
+   "lean": "theorem kourovka_1_40 :\n    ∀ (G : Type) [Group G] (H K : Subgroup G),\n      H.Normal → K.Normal → IsEngelGroup H → IsEngelGroup K → H ⊔ K = ⊤ →\n      IsEngelGroup G",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Kourovka/1_40.lean#L66",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-566",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 566",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5",
+ "area": "Combinatorics",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/566",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/566.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-566-01",
+   "label": "Erdos566.erdos_566",
+   "attribution": null,
+   "statement": "Let $G$ be such that any subgraph on $k$ vertices has at most $2k-3$ edges.\nIs it true that, if $H$ has $m$ edges and no isolated vertices, then $R(G,H) \\ll m$?\n\nIn other words: if $G$ is sparse (every induced subgraph on $k$ vertices has $≤ 2k-3$ edges),\nis $G$ Ramsey size linear?",
+   "source_tex": "",
+   "lean": "theorem erdos_566 :\n    ∀ (p : ℕ) (G : SimpleGraph (Fin p)),\n      (∀ S : Finset (Fin p), 2 ≤ S.card → (G.induce S).edgeSet.ncard ≤ 2 * S.card - 3) →\n      G.IsRamseySizeLinear",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/566.lean#L43",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

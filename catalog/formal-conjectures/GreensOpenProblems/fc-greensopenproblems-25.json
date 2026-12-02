@@ -1,0 +1,61 @@
+{
+ "key": "fc-greensopenproblems-25",
+ "source": "formal-conjectures",
+ "title": "Green's Open Problem 25",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5 11",
+ "area": "Combinatorics",
+ "subarea": "Green's Open Problems",
+ "abstract": "",
+ "url": "https://people.maths.ox.ac.uk/greenbj/papers/open-problems.pdf#problem.25",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/GreensOpenProblems/25.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-greensopenproblems-25-01",
+   "label": "Green25.green_25",
+   "attribution": null,
+   "statement": "For which values of $k$ is the following true: whenever we partition $[N] = A_1 \\cup \\dots \\cup A_k$,\n$\\left|\\bigcup^k_{i=1} (A_i \\hat{+} A_i)\\right| \\geq \\frac{1}{10} N$?",
+   "source_tex": "",
+   "lean": "theorem green_25 : {k : ℕ → ℕ | ∀ᶠ N in atTop, Property25 (k N) N} = green_25.answer",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/GreensOpenProblems/25.lean#L60",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-greensopenproblems-25-02",
+   "label": "Green25.green_25.upper",
+   "attribution": null,
+   "statement": "We conjecture that the best-known upper bound can be lowered.",
+   "source_tex": "",
+   "lean": "theorem green_25.upper :\n    -- Ensure k is a valid partition size\n    (∀ᶠ N in atTop, 1 ≤ green_25.upper.answer N ∧ green_25.upper.answer N ≤ N) ∧\n    (fun N => (green_25.upper.answer N : ℝ)) =o[atTop] bestUpper ∧\n    ¬ ∀ᶠ N in atTop, Property25 (green_25.upper.answer N) N",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/GreensOpenProblems/25.lean#L67",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-greensopenproblems-25-03",
+   "label": "Green25.green_25.lower",
+   "attribution": null,
+   "statement": "We conjecture that the best-known lower bound can be raised.",
+   "source_tex": "",
+   "lean": "theorem green_25.lower :\n    (bestLower =o[atTop] green_25.lower.answer) ∧\n    (∀ᶠ N in atTop, 1 ≤ green_25.lower.answer N ∧ green_25.lower.answer N ≤ N) ∧\n    ∀ k : ℕ → ℕ,\n      (∀ᶠ N in atTop, 1 ≤ k N ∧ k N ≤ N) ∧\n      ((fun N => (k N : ℝ)) ≪ green_25.lower.answer) →\n      ∀ᶠ N in atTop, Property25 (k N) N",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/GreensOpenProblems/25.lean#L78",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

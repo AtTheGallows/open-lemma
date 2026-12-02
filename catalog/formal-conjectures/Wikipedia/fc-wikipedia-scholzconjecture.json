@@ -1,0 +1,33 @@
+{
+ "key": "fc-wikipedia-scholzconjecture",
+ "source": "formal-conjectures",
+ "title": "Scholz conjecture on addition chains",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11 68",
+ "area": "Number Theory",
+ "subarea": "Classic Conjectures",
+ "abstract": "",
+ "url": "https://en.wikipedia.org/wiki/Scholz_conjecture",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/ScholzConjecture.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-wikipedia-scholzconjecture-01",
+   "label": "ScholzConjecture.scholz_conjecture",
+   "attribution": null,
+   "statement": "The Scholz conjecture, also known as the Scholz-Brauer conjecture, asserts that\nfor every positive integer $n$, the addition-chain length of $2^n - 1$ is at most\n$n - 1 + \\ell(n)$.",
+   "source_tex": "",
+   "lean": "theorem scholz_conjecture :\n    ∀ (n : ℕ), 0 < n → ℓ(2 ^ n - 1) ≤ n - 1 + ℓ(n)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/ScholzConjecture.lean#L44",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

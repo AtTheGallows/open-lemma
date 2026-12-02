@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-124",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 124",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/124",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/124.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-124-01",
+   "label": "Erdos124.erdos124.ne_zero",
+   "attribution": null,
+   "statement": "Let $k \\ne 0$ and $3\\leq d_1 < d_2 < \\cdots < d_r$ be integers of gcd equal to $1$ such that\n$$\\sum_{1 \\le i \\le r}\\frac 1{d_i - 1} \\ge 1.$$\nCan all sufficiently large integers be written as a sum of the shape $\\sum_i c_ia_i$\nwhere $c_i \\in \\{0, 1\\}$ and $a_i$ is divisible by $d_i ^ k$ and has only the digits $0, 1$ when\nwritten in base $d_i$?\n\nConjectured by Burr, Erdős, Graham, and Li [BEGL96]",
+   "source_tex": "",
+   "lean": "lemma erdos124.ne_zero :\n    ∀ k ≠ 0, ∀ D : Finset ℕ, (∀ d ∈ D, 3 ≤ d) → 1 ≤ ∑ d ∈ D, (d - 1 : ℚ)⁻¹ → D.gcd id = 1 →\n      ∀ᶠ n in atTop, n ∈ ∑ d ∈ D, sumsOfDistinctPowers d k",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/124.lean#L62",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

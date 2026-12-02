@@ -1,0 +1,33 @@
+{
+ "key": "fc-wikipedia-erdosulamproblem",
+ "source": "formal-conjectures",
+ "title": "The Erdős–Ulam problem",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 51 52",
+ "area": "Geometry & Topology",
+ "subarea": "Classic Conjectures",
+ "abstract": "",
+ "url": "https://en.wikipedia.org/wiki/Erd%C5%91s%E2%80%93Ulam_problem",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/ErdosUlamProblem.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-wikipedia-erdosulamproblem-01",
+   "label": "ErdosUlamProblem.erdos_ulam_problem",
+   "attribution": null,
+   "statement": "**The Erdős–Ulam problem (Ulam 1945).**\n\nIs there a dense subset of the plane whose points are at pairwise rational distances?\nConjecturally, no such set exists. Solymosi and de Zeeuw [SdZ10] proved that if a\nrational-distance set has infinitely many points on a line or circle, all but finitely many\npoints lie on that line or circle.",
+   "source_tex": "",
+   "lean": "theorem erdos_ulam_problem :\n    ∃ S : Set (EuclideanSpace ℝ (Fin 2)), Dense S ∧ PairwiseRationalDistances S",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/ErdosUlamProblem.lean#L56",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

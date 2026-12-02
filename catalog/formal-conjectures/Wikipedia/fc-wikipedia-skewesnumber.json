@@ -1,0 +1,47 @@
+{
+ "key": "fc-wikipedia-skewesnumber",
+ "source": "formal-conjectures",
+ "title": "Skewes's Number and Sign Changes of $\\pi(x) - \\operatorname{li}(x)$",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Classic Conjectures",
+ "abstract": "",
+ "url": "https://en.wikipedia.org/wiki/Skewes%27s_number",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/SkewesNumber.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-wikipedia-skewesnumber-01",
+   "label": "SkewesNumber.skewes_number",
+   "attribution": null,
+   "statement": "What is Skewes's number, the smallest integer $n \\ge 2$ satisfying\n$\\pi(n) > \\operatorname{li}(n)$? The bound $n \\ge 2$ avoids the singularity of $\\operatorname{li}$\nat $1$ and $0 = \\pi(0) = \\operatorname{li}(0)$.",
+   "source_tex": "",
+   "lean": "theorem skewes_number :\n    IsLeast {n : ℕ | 2 ≤ n ∧ Real.logIntegral (n : ℝ) < (Nat.primeCounting n : ℝ)}\n      skewes_number.answer",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/SkewesNumber.lean#L89",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-wikipedia-skewesnumber-02",
+   "label": "SkewesNumber.skewes_number.variants.no_crossover_below_known_region",
+   "attribution": null,
+   "statement": "Does $\\pi(n) \\le \\operatorname{li}(n)$ hold for every integer $n \\ge 2$ below $e^{727.95132}$, so\nthat no crossover precedes the known crossing region near $e^{727.95133}$? The rounded threshold\n$e^{727.95132}$ is a formalization choice lying just below the crossing interval.",
+   "source_tex": "",
+   "lean": "theorem skewes_number.variants.no_crossover_below_known_region :\n    ∀ n : ℕ, 2 ≤ n → (n : ℝ) < Real.exp (72795132 / 100000) →\n      (Nat.primeCounting n : ℝ) ≤ Real.logIntegral (n : ℝ)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/SkewesNumber.lean#L100",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

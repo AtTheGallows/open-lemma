@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-1075",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 1075",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5",
+ "area": "Combinatorics",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/1075",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/1075.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-1075-01",
+   "label": "Erdos1075.erdos_1075",
+   "attribution": null,
+   "statement": "Let $r\\geq 3$. There exists $c_r>r^{-r}$ such that, for any $\\epsilon>0$, if $n$ is sufficiently\nlarge, the following holds. Any $r$-uniform hypergraph on $n$ vertices with at least\n$(1+\\epsilon)(n/r)^r$ many edges contains a subgraph on $m$ vertices with at least $c_rm^r$ edges,\nwhere $m=m(n)\\to \\infty$ as $n\\to \\infty$.",
+   "source_tex": "",
+   "lean": "theorem erdos_1075 :\n    ∀ r : ℕ, 3 ≤ r → ∃ c : ℝ, (r : ℝ)⁻¹ ^ r < c ∧\n    ∀ ε : ℝ, 0 < ε → ∃ m : ℕ → ℕ, Tendsto m atTop atTop ∧\n      ∀ᶠ n : ℕ in atTop, ∀ H : Finset (Finset (Fin n)),\n        H.IsUniform r → (1 + ε) * ((n : ℝ) / r) ^ r ≤ H.card →\n          ∃ S : Finset (Fin n), S.card = m n ∧\n            c * (S.card : ℝ) ^ r ≤ (H.hypergraphInduce S).card",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/1075.lean#L42",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

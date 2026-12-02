@@ -1,0 +1,33 @@
+{
+ "key": "fc-wikipedia-conway99graph",
+ "source": "formal-conjectures",
+ "title": "Conway's 99-graph problem",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5",
+ "area": "Combinatorics",
+ "subarea": "Classic Conjectures",
+ "abstract": "",
+ "url": "https://en.wikipedia.org/wiki/Conway%27s_99-graph_problem",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/Conway99Graph.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-wikipedia-conway99graph-01",
+   "label": "Conway99Graph.conway99Graph",
+   "attribution": null,
+   "statement": "Does there exist an undirected graph with 99 vertices, in which each two adjacent vertices have\nexactly one common neighbor, and in which each two non-adjacent vertices have exactly two common\nneighbors?\nEquivalently, every edge should be part of a unique triangle and every non-adjacent pair should be\none of the two diagonals of a unique 4-cycle.\nThe first condition is equivalent to being locally linear.",
+   "source_tex": "",
+   "lean": "theorem conway99Graph : ∃ G : SimpleGraph (Fin 99),\n    G.LocallyLinear ∧ NonEdgesAreDiagonals G",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/Wikipedia/Conway99Graph.lean#L67",
+   "self_contained": true,
+   "well_known": true,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

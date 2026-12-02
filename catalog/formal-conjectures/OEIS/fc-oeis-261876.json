@@ -1,0 +1,47 @@
+{
+ "key": "fc-oeis-261876",
+ "source": "formal-conjectures",
+ "title": "Refining Lagrange's four-square theorem with $(5x^2 + 7y^2 + 9z^2)yz$ a square",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "OEIS Conjectures",
+ "abstract": "",
+ "url": "https://oeis.org/A261876",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/261876.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-oeis-261876-01",
+   "label": "OeisA261876.conjecture_1",
+   "attribution": null,
+   "statement": "Conjecture (i): $a(n) > 0$ for all $n > 0$.",
+   "source_tex": "",
+   "lean": "theorem conjecture_1 (n : ℕ) (hn : 0 < n) : 0 < a n",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/261876.lean#L78",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-oeis-261876-02",
+   "label": "OeisA261876.conjecture_3",
+   "attribution": null,
+   "statement": "Conjecture (ii): For each triple $(c_1, c_2, c_3) \\in \\{(1,8,20), (3,5,15), (6,14,4), (7,29,5),\n(18,38,18), (39,81,51), (42,98,14)\\}$, any natural number can be written as\n$x^2 + y^2 + z^2 + w^2$ with $x, y, z, w$ nonnegative integers such that\n$xy(c_1 x^2 + c_2 y^2 + c_3 z^2)$ is a square.",
+   "source_tex": "",
+   "lean": "theorem conjecture_3 (t : ℕ × ℕ × ℕ) (ht : t ∈ triples) (n : ℕ) :\n    ∃ x y z w : ℕ, n = x ^ 2 + y ^ 2 + z ^ 2 + w ^ 2 ∧\n      IsSquare (x * y * (t.1 * x ^ 2 + t.2.1 * y ^ 2 + t.2.2 * z ^ 2))",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/261876.lean#L104",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "key": "fc-greensopenproblems-58",
+ "source": "formal-conjectures",
+ "title": "Ben Green's Open Problem 58",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5 11",
+ "area": "Combinatorics",
+ "subarea": "Green's Open Problems",
+ "abstract": "",
+ "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/GreensOpenProblems/58.lean",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/GreensOpenProblems/58.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-greensopenproblems-58-01",
+   "label": "Green58.green_58",
+   "attribution": null,
+   "statement": "Suppose $A, B ⊆ \\{1, \\dots, N\\}$ both have size at least $N^{0.49}$. Must the sumset $A + B$\ncontain a composite number?",
+   "source_tex": "",
+   "lean": "theorem green_58 :\n    ∀ᶠ (N : ℕ) in Filter.atTop, ∀ᵉ (A ⊆ Finset.Icc 1 N) (B ⊆ Finset.Icc 1 N),\n      (N : ℝ) ^ (0.49 : ℝ) ≤ (A.card : ℝ) →\n      (N : ℝ) ^ (0.49 : ℝ) ≤ (B.card : ℝ) →\n      ∃ m ∈ (A + B), m.Composite",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/GreensOpenProblems/58.lean#L36",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

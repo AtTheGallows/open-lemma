@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-623",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 623",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 3",
+ "area": "Logic",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/623",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/623.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-623-01",
+   "label": "Erdos623.erdos_623",
+   "attribution": null,
+   "statement": "Let $X$ be a set of cardinality $\\aleph_\\omega$ and $f$ be a function from the finite subsets of\n$X$ to $X$ such that $f(A)\\not\\in A$ for all $A$. Must there exist an infinite $Y\\subseteq X$\nthat is independent - that is, for all finite $B\\subset Y$ we have $f(B)\\not\\in Y$?",
+   "source_tex": "",
+   "lean": "theorem erdos_623 : ∀ (X : Type u) (hX : #X = ℵ_ ω)\n    (f : Finset X → X), (∀ A : Finset X, f A ∉ A) →\n    (∃ Y : Set X, Set.Infinite Y ∧ (∀ (B : Finset X), ↑B ⊆ Y → f B ∉ Y))",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/623.lean#L39",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

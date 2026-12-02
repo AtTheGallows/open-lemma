@@ -1,0 +1,33 @@
+{
+ "key": "fc-oeis-78729",
+ "source": "formal-conjectures",
+ "title": "Least $k > 0$ such that $(k+1)(k+2)\\cdots(k+n) + 1$ is prime",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "OEIS Conjectures",
+ "abstract": "",
+ "url": "https://oeis.org/A078729",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/78729.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-oeis-78729-01",
+   "label": "OeisA78729.conjecture",
+   "attribution": null,
+   "statement": "$(k+1)(k+2)(k+3)(k+4) + 1 = (k^2 + 5k + 5)^2$, which is never prime. Hence $a(4) = 0$.\nConjecture: $a(n) = 0$ if and only if $n = 4$.",
+   "source_tex": "",
+   "lean": "theorem conjecture (n : ℕ) (hn : 0 < n) : a n = 0 ↔ n = 4",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/78729.lean#L101",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

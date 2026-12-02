@@ -1,0 +1,61 @@
+{
+ "key": "fc-erdosproblems-889",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 889",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/889",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/889.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-889-01",
+   "label": "Erdos889.erdos_889",
+   "attribution": null,
+   "statement": "Let $v(n,k)$ count the prime factors of $n+k$ which\ndo not divide $n+i$ for $0\\leq i < k$. Is it true that\n$v_0(n)=\\max_{k\\geq 0}v(n,k)\\to \\infty$ as $n\\to \\infty$?",
+   "source_tex": "",
+   "lean": "theorem erdos_889 : Tendsto v₀ atTop (𝓝 ⊤)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/889.lean#L52",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-889-02",
+   "label": "Erdos889.erdos_889.variants.general",
+   "attribution": null,
+   "statement": "Let $v_l(n) = \\max_{k\\geq l} v(n,k)$. For every fixed $l$,\n$v_l(n) \\to \\infty$ as $n \\to \\infty$\n\n[ErSe67] Erdős, P. and Selfridge, J. L., Some problems on the prime factors of consecutive integers. Illinois J. Math. (1967), 428--430.",
+   "source_tex": "",
+   "lean": "theorem erdos_889.variants.general :\n    ∀ l, Tendsto (v_l l) atTop (𝓝 ⊤)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/889.lean#L78",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-889-03",
+   "label": "Erdos889.erdos_889.variants.v1_eq_1_finite",
+   "attribution": null,
+   "statement": "Does $v_1(n) = 1$ have finite solutions?\n\n[ErSe67] Erdős, P. and Selfridge, J. L., Some problems on the prime factors of consecutive integers. Illinois J. Math. (1967), 428--430.",
+   "source_tex": "",
+   "lean": "theorem erdos_889.variants.v1_eq_1_finite :\n    {n | v_l 1 n = 1}.Finite",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/889.lean#L88",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

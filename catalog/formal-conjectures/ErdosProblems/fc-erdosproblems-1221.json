@@ -1,0 +1,61 @@
+{
+ "key": "fc-erdosproblems-1221",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 1221",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/1221",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/1221.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-1221-01",
+   "label": "Erdos1221.erdos_1221.parts.i",
+   "attribution": null,
+   "statement": "Let $a=(a_1,\\ldots,a_n)$ be points, ordered consecutively, around the circle (normalised to have\ncircumference $1$). Let\n$$M_r(a)=\\max_r \\lvert a_{i+r}-a_i\\rvert$$\nand\n$$m_r(a)=\\min_r \\lvert a_{i+r}-a_i\\rvert,$$\nwhere the indices are interpreted in a cyclic fashion and the distance is around the circle (in\nother words, the maximum and minimum distance between $r$-consecutive points).\n\nLet\n$$\\Lambda_r=\\inf_a \\limsup_n n M_r(a_1,\\ldots,a_n),$$\n$$\\lambda_r = \\sup_a \\liminf_n nm_r(a_1,\\ldots,a_n),$$\nand\n$$\\mu_r=\\inf_a \\limsup_n \\frac{M_r(a)}{m_r(a)},$$\nwhere the outer $\\inf/\\sup$ is over all infinite sequences $a=(a_1,\\ldots)$.\n\nIs it true that $r(\\Lambda_r-1)$, $r(1-\\lambda_r)$, and $r(\\mu_r-1)$ tend to infinity as\n$r\\to \\infty$?\n\nThis is the first part, conjectured by de Bruijn and Erdős [dBEr49, §6]. We read $\\Lambda_r$ and\n$\\lambda_r$ as in `bigLambda` and `smallLambda`, that is, as printed. The sequences are required\nto have pairwise distinct points modulo $1$ (see `bigLambda`). Then $nM_r\\geq r$ [dBEr49, §1],\nso $r(\\Lambda_r-1)\\to\\infty$ would hold trivially. Also $m_r\\geq r\\,m_1$, so the sequence\n$a_k=\\log_2(2k-1)$ of [dBEr49, §2] gives $\\lambda_r\\geq r/\\log 4$, which exceeds $1$ for $r\\geq2$,\nso $r(1-\\lambda_r)$ would be negative for $r\\geq2$. The intended conjectures are about the\nquantities normalised by $r$, so $r(\\Lambda_r/r-1)=\\Lambda_r-r$, and the first part asks whether\n$\\Lambda_r-r\\to\\infty$.",
+   "source_tex": "",
+   "lean": "theorem erdos_1221.parts.i :\n    ∀ K : ℝ, ∀ᶠ r : ℕ in atTop, ENNReal.ofReal ((r : ℝ) + K) < bigLambda r",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/1221.lean#L119",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-1221-02",
+   "label": "Erdos1221.erdos_1221.parts.ii",
+   "attribution": null,
+   "statement": "Let $a=(a_1,\\ldots,a_n)$ be points, ordered consecutively, around the circle (normalised to have\ncircumference $1$). Let\n$$M_r(a)=\\max_r \\lvert a_{i+r}-a_i\\rvert$$\nand\n$$m_r(a)=\\min_r \\lvert a_{i+r}-a_i\\rvert,$$\nwhere the indices are interpreted in a cyclic fashion and the distance is around the circle (in\nother words, the maximum and minimum distance between $r$-consecutive points).\n\nLet\n$$\\Lambda_r=\\inf_a \\limsup_n n M_r(a_1,\\ldots,a_n),$$\n$$\\lambda_r = \\sup_a \\liminf_n nm_r(a_1,\\ldots,a_n),$$\nand\n$$\\mu_r=\\inf_a \\limsup_n \\frac{M_r(a)}{m_r(a)},$$\nwhere the outer $\\inf/\\sup$ is over all infinite sequences $a=(a_1,\\ldots)$.\n\nIs it true that $r(\\Lambda_r-1)$, $r(1-\\lambda_r)$, and $r(\\mu_r-1)$ tend to infinity as\n$r\\to \\infty$?\n\nThis is the second part. As in the first part, we normalise $\\lambda_r$ by $r$, so\n$r(1-\\lambda_r/r)=r-\\lambda_r$, and the second part asks whether $r-\\lambda_r\\to\\infty$.",
+   "source_tex": "",
+   "lean": "theorem erdos_1221.parts.ii :\n    ∀ K : ℝ, ∀ᶠ r : ℕ in atTop, smallLambda r < ENNReal.ofReal ((r : ℝ) - K)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/1221.lean#L146",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-1221-03",
+   "label": "Erdos1221.erdos_1221.parts.iii",
+   "attribution": null,
+   "statement": "Let $a=(a_1,\\ldots,a_n)$ be points, ordered consecutively, around the circle (normalised to have\ncircumference $1$). Let\n$$M_r(a)=\\max_r \\lvert a_{i+r}-a_i\\rvert$$\nand\n$$m_r(a)=\\min_r \\lvert a_{i+r}-a_i\\rvert,$$\nwhere the indices are interpreted in a cyclic fashion and the distance is around the circle (in\nother words, the maximum and minimum distance between $r$-consecutive points).\n\nLet\n$$\\Lambda_r=\\inf_a \\limsup_n n M_r(a_1,\\ldots,a_n),$$\n$$\\lambda_r = \\sup_a \\liminf_n nm_r(a_1,\\ldots,a_n),$$\nand\n$$\\mu_r=\\inf_a \\limsup_n \\frac{M_r(a)}{m_r(a)},$$\nwhere the outer $\\inf/\\sup$ is over all infinite sequences $a=(a_1,\\ldots)$.\n\nIs it true that $r(\\Lambda_r-1)$, $r(1-\\lambda_r)$, and $r(\\mu_r-1)$ tend to infinity as\n$r\\to \\infty$?\n\nThis is the third part. The quantity $\\mu_r$ needs no normalisation, and the third part asks\nwhether $r(\\mu_r-1)\\to\\infty$, that is, whether $\\mu_r>1+K/r$ for every $K$ and all large $r$.",
+   "source_tex": "",
+   "lean": "theorem erdos_1221.parts.iii :\n    ∀ K : ℝ, ∀ᶠ r : ℕ in atTop, ENNReal.ofReal (1 + K / (r : ℝ)) < mu r",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/1221.lean#L173",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

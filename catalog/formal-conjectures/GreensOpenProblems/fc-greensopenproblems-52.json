@@ -1,0 +1,33 @@
+{
+ "key": "fc-greensopenproblems-52",
+ "source": "formal-conjectures",
+ "title": "Green's Open Problem 52",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 5 11",
+ "area": "Combinatorics",
+ "subarea": "Green's Open Problems",
+ "abstract": "",
+ "url": "https://people.maths.ox.ac.uk/greenbj/papers/open-problems.pdf#problem.52",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/GreensOpenProblems/52.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-greensopenproblems-52-01",
+   "label": "Green52.green_52",
+   "attribution": null,
+   "statement": "Suppose that $A \\subset \\mathbb{F}_2^n$ is a set with an additive complement of size $K$.\nDoes $2A$ contain a coset of codimension $O_K(1)$?",
+   "source_tex": "",
+   "lean": "theorem green_52 :\n    ∃ (c : ℕ → ℕ), ∀ (n K : ℕ) (A : Set (𝔽₂ n)) (S : Finset (𝔽₂ n)),\n      S.card = K → A + (S : Set (𝔽₂ n)) = Set.univ →\n      ∃ (V : AffineSubspace (ZMod 2) (𝔽₂ n)), (V : Set (𝔽₂ n)) ⊆ A + A ∧\n        n ≤ Module.finrank (ZMod 2) V.direction + c K",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/GreensOpenProblems/52.lean#L39",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

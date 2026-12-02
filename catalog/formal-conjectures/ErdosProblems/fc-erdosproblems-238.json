@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-238",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 238",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/238",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/238.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-238-01",
+   "label": "Erdos238.erdos_238",
+   "attribution": null,
+   "statement": "Let `c₁, c₂ > 0`. Is it true that for any sufficiently large `x`, there exists more than\n`c₁ * log x` many consecutive primes `≤ x` such that the difference between any two is `> c₂`?",
+   "source_tex": "",
+   "lean": "theorem erdos_238 : ∀ᵉ (c₁ > 0) (c₂ > 0), ∀ᶠ (x : ℝ) in atTop, ∃ (k : ℕ),\n    c₁ * log x < k ∧ ∃ f : Fin k → ℕ, ∃ m, (∀ i, f i ≤ x ∧ f i = (m + i.1).nth Nat.Prime)\n    ∧ ∀ i : Fin (k - 1), c₂ < primeGap (m + i.1)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/238.lean#L38",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

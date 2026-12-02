@@ -1,0 +1,33 @@
+{
+ "key": "fc-erdosproblems-983",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 983",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/983",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/983.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-983-01",
+   "label": "Erdos983.erdos_983.parts.ii",
+   "attribution": null,
+   "statement": "Let $n\\geq 2$ and $\\pi(n)<k\\leq n$. Let $f(k,n)$ be the smallest integer $r$ such that in any\n$A\\subseteq \\{1,\\ldots,n\\}$ of size $\\lvert A\\rvert=k$ there exist primes $p_1,\\ldots,p_r$ such\nthat $>r$ many $a\\in A$ are only divisible by primes from $\\{p_1,\\ldots,p_r\\}$.\n\nIn general, estimate $f(k,n)$, particularly when $\\pi(n)+1<k=o(n)$.\n\nThis is the second part. We read \"estimate\" as an asymptotic formula `answer k n`, valid for\nevery function $k=k(n)$ with $\\pi(n)+1<k(n)=o(n)$.",
+   "source_tex": "",
+   "lean": "theorem erdos_983.parts.ii :\n    ∀ k : ℕ → ℕ, (∀ᶠ n : ℕ in atTop, Nat.primeCounting n + 1 < k n) →\n      ((fun n : ℕ ↦ (k n : ℝ)) =o[atTop] (fun n : ℕ ↦ (n : ℝ))) →\n      (fun n : ℕ ↦ (f (k n) n : ℝ)) ~[atTop]\n        (fun n : ℕ ↦ erdos_983.parts.ii.answer (k n) n)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/983.lean#L105",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

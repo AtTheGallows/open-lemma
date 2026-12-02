@@ -1,0 +1,75 @@
+{
+ "key": "fc-oeis-219023",
+ "source": "formal-conjectures",
+ "title": "Primes $p < n$ with $n^2 - n + p$ and $n^2 + n - p$ prime",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "OEIS Conjectures",
+ "abstract": "",
+ "url": "https://oeis.org/A219023",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/219023.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-oeis-219023-01",
+   "label": "OeisA219023.conjecture_1",
+   "attribution": null,
+   "statement": "Conjecture: $a(n) > 0$ for all $n > 2732$.",
+   "source_tex": "",
+   "lean": "theorem conjecture_1 (n : ℕ) (hn : 2732 < n) : 0 < a n",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/219023.lean#L59",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-oeis-219023-02",
+   "label": "OeisA219023.conjecture_2",
+   "attribution": null,
+   "statement": "Conjecture: For $n > 3512$, there is a prime $p \\in (n, 2n)$\nsuch that both $n^2 - n + p$ and $n^2 + n - p$ are prime.\n- _Zhi-Wei Sun_",
+   "source_tex": "",
+   "lean": "theorem conjecture_2 (n : ℕ) (hn : 3512 < n) :\n    ∃ p : ℕ, p.Prime ∧ n < p ∧ p < 2 * n ∧\n      Nat.Prime (n ^ 2 - n + p) ∧ Nat.Prime (n ^ 2 + n - p)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/219023.lean#L68",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-oeis-219023-03",
+   "label": "OeisA219023.conjecture_3",
+   "attribution": null,
+   "statement": "Conjecture: For $n > 1828$, there is a prime $p < n$ such that\nboth $n^2 - n - p$ and $n^2 + n + p$ are prime.\n- _Zhi-Wei Sun_",
+   "source_tex": "",
+   "lean": "theorem conjecture_3 (n : ℕ) (hn : 1828 < n) :\n    ∃ p : ℕ, p.Prime ∧ p < n ∧\n      Nat.Prime (n ^ 2 - n - p) ∧ Nat.Prime (n ^ 2 + n + p)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/219023.lean#L79",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-oeis-219023-04",
+   "label": "OeisA219023.conjecture_4",
+   "attribution": null,
+   "statement": "Conjecture: For $n > 4517$, there is a prime $p \\in (n, 2n)$\nsuch that both $n^2 - n - p$ and $n^2 + n + p$ are prime.\n- _Zhi-Wei Sun_",
+   "source_tex": "",
+   "lean": "theorem conjecture_4 (n : ℕ) (hn : 4517 < n) :\n    ∃ p : ℕ, p.Prime ∧ n < p ∧ p < 2 * n ∧\n      Nat.Prime (n ^ 2 - n - p) ∧ Nat.Prime (n ^ 2 + n + p)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/OEIS/219023.lean#L90",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}

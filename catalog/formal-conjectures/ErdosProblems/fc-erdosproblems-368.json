@@ -1,0 +1,47 @@
+{
+ "key": "fc-erdosproblems-368",
+ "source": "formal-conjectures",
+ "title": "Erdős Problem 368",
+ "authors": [],
+ "date": "2026-12-02",
+ "category": "AMS 11",
+ "area": "Number Theory",
+ "subarea": "Erdős Problems",
+ "abstract": "",
+ "url": "https://www.erdosproblems.com/368",
+ "origin": {
+  "name": "formal-conjectures (Google DeepMind)",
+  "license": "Apache-2.0",
+  "url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/368.lean"
+ },
+ "problems": [
+  {
+   "id": "fc-erdosproblems-368-01",
+   "label": "Erdos368.erdos_368.lower_bound",
+   "attribution": null,
+   "statement": "How large is the largest prime factor of $n(n+1)$?\nThe truth is probably $F(n)\\gg (\\log n)^2$ for all $n$.",
+   "source_tex": "",
+   "lean": "theorem erdos_368.lower_bound :\n    ∃ c : ℝ, 0 < c ∧ ∀ n : ℕ, 1 ≤ n → c * Real.log n ^ 2 ≤ (F n : ℝ)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/368.lean#L48",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "fc-erdosproblems-368-02",
+   "label": "Erdos368.erdos_368.upper_bound",
+   "attribution": null,
+   "statement": "Erdős [Er76d] conjectured that, for every $\\epsilon>0$, there are infinitely many $n$\nsuch that $F(n)<(\\log n)^{2+\\epsilon}$.",
+   "source_tex": "",
+   "lean": "theorem erdos_368.upper_bound :\n    ∀ ε : ℝ, 0 < ε → ∃ᶠ n : ℕ in atTop, (F n : ℝ) < Real.log n ^ (2 + ε)",
+   "lean_url": "https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/368.lean#L57",
+   "self_contained": true,
+   "well_known": false,
+   "status": "open",
+   "formal": "single",
+   "novelty": "unchecked"
+  }
+ ]
+}
