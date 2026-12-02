@@ -23,7 +23,7 @@
   const cat = (OL.data || fetch('data/catalog.json').then(function (r) { return r.json(); })).then(function (c) {
     c.problems = []; c.settled = [];
     c.papers.forEach(function (p, i) { p.p.forEach(function (q, j) { const o = { i: i, j: j, id: p.k + '-' + q[0], done: !!q[1], area: c.subs[p.s].a }; c.problems.push(o); if (o.done) c.settled.push(o); }); });
-    c.settled.forEach(function (o) { const p = c.papers[o.i], r = RESULT[o.id] || ['Settled', '']; o.name = NAMES[o.id] || p.t; o.verdict = r[0]; o.proved = /^Proved/.test(r[0]); o.url = RES + 'results/' + r[1]; o.lean = RES + 'lean/Conjeturas/Arxiv' + o.id.replace(/[.-]/g, ''); o.authors = p.au; o.date = p.d; o.sent = SENT[o.id] === 'notified' || SENT[o.id] === 'confirmed'; });
+    c.settled.forEach(function (o) { const p = c.papers[o.i], r = RESULT[o.id] || ['Settled', '']; o.name = NAMES[o.id] || p.t; o.verdict = r[0]; o.proved = /^Proved/.test(r[0]); o.url = RES + 'results/' + r[1]; o.lean = RES + 'lean/Conjeturas/Arxiv' + o.id.replace(/[.-]/g, ''); o.authors = p.au; o.date = p.d; o.solver = 'Javiops'; o.agent = 'Claude'; o.sent = SENT[o.id] === 'notified' || SENT[o.id] === 'confirmed'; });
     c.settled.sort(function (a, b) { return (b.proved - a.proved) || (a.date < b.date ? 1 : -1); });
     c.open = c.problems.length - c.settled.length;
     return c;
@@ -66,6 +66,14 @@
     set(0); show(el);
   }
 
+  // ---------- Support ----------
+  function support() {
+    const el = $('<div class="pk-layer pk-center" role="dialog" aria-modal="true" aria-label="Support Open Lemma"><div class="pk-dialog">' +
+      '<button class="pk-x" data-close aria-label="Close">×</button><h2>Support Open Lemma</h2><p class="pk-sub">Two ways to move mathematics faster.</p>' +
+      '<div class="pk-opts"><div><b>Fund a prize</b><span>Put money on any open problem. It is paid when a Lean proof of it is merged.</span></div><div><b>Back the project</b><span>Pays for reading arXiv every day and for checking every proof.</span></div></div>' +
+      '<a class="pk-btn pk-wide" data-first href="' + SITE + '/support" target="_blank" rel="noopener">Go to the support page</a></div></div>');
+    show(el);
+  }
   // ---------- problem drawer ----------
   const chunks = {};
   function open(i, j) {
@@ -91,6 +99,6 @@
       }, function () { el.querySelector('.pk-list').innerHTML = '<p class="pk-empty">The statement did not load. Check your connection and try again.</p>'; });
     });
   }
-  document.addEventListener('click', function (e) { const b = e.target.closest('[data-connect]'); if (b) { e.preventDefault(); connect(b.dataset.connect || ''); } });
+  document.addEventListener('click', function (e) { const b = e.target.closest('[data-connect]'); if (b) { e.preventDefault(); connect(b.dataset.connect || ''); return; } if (e.target.closest('[data-support]')) { e.preventDefault(); support(); } });
   window.PK = { t: title, cat: cat, connect: connect, open: open, show: show, hide: hide, fmt: fmt, date: date, tex: tex, esc: esc, $: $ };
 })();

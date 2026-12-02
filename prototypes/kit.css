@@ -44,3 +44,6 @@ h1, h2, h3, p { margin: 0; } h1, h2 { text-wrap: balance; }
 .pk-empty { color: var(--muted); font-size: 15px; }
 @media (max-width: 560px) { .pk-dialog { padding: 24px 20px; border-radius: 18px; } .pk-steps { grid-template-columns: minmax(0, 1fr); gap: 12px; } .pk-cmd { flex-direction: column; } .pk-copy { align-self: flex-end; } .pk-body { padding: 22px 20px 32px; } .pk-drawer header { padding-left: 20px; } }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition: none !important; animation: none !important; } }
+.pk-opts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; margin-top: 22px; } .pk-opts div { border-radius: 14px; background: var(--surface); padding: 16px; } .pk-opts b { display: block; font-weight: 600; font-size: 15.5px; } .pk-opts span { display: block; margin-top: 5px; color: var(--muted); font-size: 13.5px; line-height: 1.45; }
+.pk-wide { width: 100%; justify-content: center; height: 46px; margin-top: 16px; font-size: 15px; }
+@media (max-width: 560px) { .pk-opts { grid-template-columns: minmax(0, 1fr); } }
