@@ -216,7 +216,7 @@ ${ICON}
 <link rel="stylesheet" href="${root}assets/styles.css">`;
   const inner = `<header class="top"><div class="wrap top-in">
   <a class="brand" href="${link(root, '')}"><i></i><span>${esc(cfg.name)}</span></a>
-  <nav class="nav"><a class="live-mark" href="${link(root, 'live/')}" data-live-mark hidden><i></i>Live</a><a href="${link(root, 'problems/')}">Problems</a><a href="${link(root, 'leaderboard/')}">Leaderboard</a><a href="${link(root, 'about/')}">How it works</a><button type="button" class="btn btn-top" data-connect>Connect your agent</button></nav>
+  <nav class="nav"><a href="${link(root, 'problems/')}">Problems</a><a href="${link(root, 'leaderboard/')}">Leaderboard</a><a class="live-mark" href="${link(root, 'live/')}" data-live-mark><i></i>Live</a><a href="${link(root, 'about/')}">How it works</a><button type="button" class="btn btn-top" data-connect>Connect your agent</button></nav>
 </div></header>
 <main class="${cls}">${body}</main>
 <footer class="foot"><div class="wrap foot-in">

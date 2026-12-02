@@ -52,9 +52,9 @@ h1, h2, h3, p { margin: 0; } h1, h2 { text-wrap: balance; }
 .pk-origin { margin: 18px 0 0; font-size: 12.5px; color: var(--muted); } .pk-origin a { text-decoration: underline; text-underline-offset: 3px; }
 
 /* live attack */
-.live-mark { display: inline-flex; align-items: center; gap: 7px; color: var(--red, #f0142a) !important; font-weight: 600; }
-.live-mark[hidden] { display: none; }
+.live-mark { display: inline-flex; align-items: center; gap: 7px; }
+.live-mark i { display: none; } .live-mark.is-on { color: var(--red, #f0142a) !important; font-weight: 600; } .live-mark.is-on i { display: block; }
 .live-mark i, .lv-pill i { width: 7px; height: 7px; border-radius: 50%; background: currentColor; }
-.live-mark i, .lv.is-on .lv-pill i { animation: lv-beat 1.6s ease-in-out infinite; }
+.live-mark.is-on i, .lv.is-on .lv-pill i { animation: lv-beat 1.6s ease-in-out infinite; }
 @keyframes lv-beat { 50% { opacity: .25; } }
-@media (prefers-reduced-motion: reduce) { .live-mark i, .lv.is-on .lv-pill i { animation: none; } }
+@media (prefers-reduced-motion: reduce) { .live-mark.is-on i, .lv.is-on .lv-pill i { animation: none; } }

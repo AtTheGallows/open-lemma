@@ -34,7 +34,7 @@
 
   function render(d) {
     state = d;
-    if (mark) { const on = !!(d && d.active); mark.hidden = !on; if (on) mark.classList.add('is-on'); }
+    if (mark) mark.classList.toggle('is-on', !!(d && d.active));
     if (!page) return;
     const has = d && d.problem, on = !!(d && d.active);
     page.classList.remove('is-on', 'is-over', 'is-idle'); page.classList.add(on ? 'is-on' : has ? 'is-over' : 'is-idle');
