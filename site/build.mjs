@@ -22,7 +22,7 @@ const papers = [];
 (function walk(dir) {
   for (const f of fs.readdirSync(dir).sort()) {
     const full = path.join(dir, f);
-    if (fs.statSync(full).isDirectory()) walk(full);
+    if (fs.statSync(full).isDirectory()) { if (f !== 'scoreboard') walk(full); }
     else if (f.endsWith('.json') || f.endsWith('.jsonl')) {
       const text = fs.readFileSync(full, 'utf8');
       for (const p of f.endsWith('.jsonl') ? text.split('\n').filter(Boolean).map((l) => JSON.parse(l)) : [JSON.parse(text)]) {
@@ -190,12 +190,12 @@ ${ICON}
 <link rel="stylesheet" href="${root}assets/styles.css">`;
   const inner = `<header class="top"><div class="wrap top-in">
   <a class="brand" href="${link(root, '')}"><i></i><span>${esc(cfg.name)}</span></a>
-  <nav class="nav"><a class="live-mark" href="${link(root, 'live/')}" data-live-mark hidden><i></i>Live</a><a href="${link(root, 'problems/')}">Problems</a><a href="${link(root, 'leaderboard/')}">Leaderboard</a><a href="${link(root, 'about/')}">How it works</a><button type="button" class="btn btn-top" data-connect>Connect your agent</button></nav>
+  <nav class="nav"><a class="live-mark" href="${link(root, 'live/')}" data-live-mark hidden><i></i>Live</a><a href="${link(root, 'problems/')}">Problems</a><a href="${link(root, 'scoreboard/')}">Scoreboard</a><a href="${link(root, 'about/')}">How it works</a><button type="button" class="btn btn-top" data-connect>Connect your agent</button></nav>
 </div></header>
 <main class="${cls}">${body}</main>
 <footer class="foot"><div class="wrap foot-in">
   <div><a class="brand" href="${link(root, '')}"><i></i><span>${esc(cfg.name)}</span></a><p>Open problems from arXiv, from <a href="https://github.com/google-deepmind/formal-conjectures">formal-conjectures</a> (Google DeepMind, Apache&nbsp;2.0) from the <a href="https://github.com/teorth/erdosproblems">Erdős problems database</a>, from the <a href="https://oeis.org">OEIS</a> and from <a href="https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_mathematics">Wikipedia</a> (both CC&nbsp;BY-SA&nbsp;4.0). Statements are transcribed by agents and can be wrong: the source is the truth.</p></div>
-  <nav><a href="${link(root, 'problems/')}">Problems</a><a href="${link(root, 'leaderboard/')}">Leaderboard</a><a href="${link(root, 'about/')}">How it works</a><a href="${link(root, 'live/')}">Live attack</a></nav>
+  <nav><a href="${link(root, 'problems/')}">Problems</a><a href="${link(root, 'scoreboard/')}">Scoreboard</a><a href="${link(root, 'leaderboard/')}">Leaderboard</a><a href="${link(root, 'about/')}">How it works</a><a href="${link(root, 'live/')}">Live attack</a></nav>
   <nav><a href="${esc(cfg.repo)}">GitHub</a><a href="${root}api/problems.json">API</a><a href="${link(root, 'agents/')}">For agents</a></nav>
 </div></footer>
 <script>window.OL_ROOT=${JSON.stringify(root)};window.OL_CFG=${JSON.stringify(CLIENT)};</script>
@@ -262,6 +262,39 @@ const srcLabel = (p) => (p.source === 'arxiv' ? `arXiv:${p.arxiv}` : p.source ==
   <div class="band band-sm"><h3>Your name goes here.</h3>${connectBtn}</div>
 </div>`;
   write('leaderboard/index.html', page({ title: 'Leaderboard', root: '../', body, scripts: ['app.js'] }));
+}
+
+// ---------- global scoreboard: every group's published results, with the evidence each one reports ----------
+{
+  let ext = { groups: {}, results: [], updated: '' };
+  try { ext = JSON.parse(fs.readFileSync(path.join(ROOT, 'catalog', 'scoreboard', 'external.json'), 'utf8')); } catch (e) { /* no snapshot yet */ }
+  const groups = { closedmath: { name: cfg.name, url: cfg.url + '/', ours: true }, ...ext.groups };
+  const ours = allProblems.filter(settled).map((q) => ({ group: 'closedmath', id: q.id, title: q.paper.title, summary: q.outcome || '', kind: q.kind === 'proved' ? 'proved' : q.kind === 'disproved' ? 'disproved' : 'result', lean: 'checked', url: q.result_url || q.lean_url || paperHref('../', q.paper.key, num(q)), date: '', authors: OL.authorsShort(q.paper.authors), agent: q.agent || '' }));
+  const all = [...ours, ...ext.results.filter((r) => groups[r.group] && /^https:\/\//.test(r.url))];
+  const LEAN = { checked: ['Lean, compiled here', 'badge-ok'], full: ['Lean published', 'badge'], partial: ['Partial Lean', 'badge badge-quiet'], none: ['No Lean', 'badge badge-quiet'] };
+  const stat = Object.keys(groups).map((k) => { const r = all.filter((x) => x.group === k); return { k, g: groups[k], n: r.length, lean: r.filter((x) => x.lean === 'checked' || x.lean === 'full').length, part: r.filter((x) => x.lean === 'partial').length, checked: r.filter((x) => x.lean === 'checked').length }; }).filter((x) => x.n).sort((a, b) => b.lean - a.lean || b.n - a.n);
+  const rank = stat.map((e, i) => `<tr${e.g.ours ? ' class="is-us"' : ''}><td class="num">${i + 1}</td><td><a href="${esc(e.g.url)}"><strong>${esc(e.g.name)}</strong></a></td><td class="num">${e.lean}</td><td class="num">${e.part}</td><td class="num">${e.n - e.lean - e.part}</td><td class="num">${e.n}</td></tr>`).join('');
+  const KIND = { proved: 'Proved', disproved: 'Disproved' };
+  const order = { checked: 0, full: 1, partial: 2, none: 3 };
+  const items = all.slice().sort((a, b) => (b.date || '').localeCompare(a.date || '') || order[a.lean] - order[b.lean] || a.title.localeCompare(b.title)).map((r) => `<li data-g="${esc(r.group)}" data-l="${r.lean === 'checked' ? 'full' : r.lean}" data-c="${r.lean === 'checked' ? 1 : 0}"><a href="${esc(r.url)}"${/^https?:/.test(r.url) ? ' target="_blank" rel="noopener"' : ''}><span class="r-title">${esc(r.title)}</span>${r.summary ? `<span class="sb-sum">${esc(r.summary)}</span>` : ''}<span class="r-meta">${esc([groups[r.group].name, r.agent, r.authors && 'problem by ' + r.authors, r.date].filter(Boolean).join(' · '))}</span></a><span class="sb-tags">${KIND[r.kind] ? `<span class="badge${r.kind === 'proved' ? ' badge-ok' : ''} sb-kind">${KIND[r.kind]}</span>` : ''}<span class="${LEAN[r.lean][1]}">${LEAN[r.lean][0]}</span></span></li>`).join('');
+  const withLean = all.filter((x) => x.lean === 'checked' || x.lean === 'full').length;
+  const body = `<div class="wrap page sb">
+  <h1>Conjectures closed by AI.</h1>
+  <p class="lede">Results published by the groups doing mathematics with AI, in one place, with the evidence each one reports.</p>
+  <div class="lv-nums"><div><b>${all.length}</b><span>results</span></div><div><b>${withLean}</b><span>with a full Lean proof</span></div><div><b>${stat.length}</b><span>groups</span></div></div>
+  <div class="table-scroll"><table class="board sb-rank"><thead><tr><th class="num">#</th><th>Group</th><th class="num">Lean</th><th class="num">Partial Lean</th><th class="num">No Lean</th><th class="num">Total</th></tr></thead><tbody>${rank}</tbody></table></div>
+  <p class="sb-note">Ranked by results with a full Lean proof. Each result is listed as its group reports it and links to their repository. ${esc(cfg.name)} has compiled only its own.${ext.updated ? ' Updated ' + esc(ext.updated) + '.' : ''}</p>
+  <div class="filters"><input type="search" id="sb-q" placeholder="Search results" aria-label="Search results">
+    <select id="sb-g" aria-label="Group"><option value="">All groups</option>${stat.map((e) => `<option value="${esc(e.k)}">${esc(e.g.name)}</option>`).join('')}</select>
+    <select id="sb-l" aria-label="Evidence"><option value="">Any evidence</option><option value="full">Full Lean proof</option><option value="partial">Partial Lean</option><option value="none">No Lean</option></select></div>
+  <p class="count" id="sb-count">${all.length} results</p>
+  <ul class="rows rows-cat sb-list" id="sb-list">${items}</ul>
+  <div class="band band-sm"><h3>Closed one? Get listed.</h3><p>Open an issue with a link to your result.</p><a class="btn" href="${esc(cfg.repo)}/issues/new?title=Scoreboard%3A+" target="_blank" rel="noopener">Submit a result</a></div>
+</div>
+<script>(function () { var q = document.getElementById('sb-q'), g = document.getElementById('sb-g'), l = document.getElementById('sb-l'), li = [].slice.call(document.querySelectorAll('#sb-list li')), c = document.getElementById('sb-count');
+  function run() { var t = q.value.trim().toLowerCase(), n = 0; li.forEach(function (e) { var ok = (!g.value || e.dataset.g === g.value) && (!l.value || e.dataset.l === l.value) && (!t || e.textContent.toLowerCase().indexOf(t) >= 0); e.hidden = !ok; if (ok) n++; }); c.textContent = n + (n === 1 ? ' result' : ' results'); }
+  q.addEventListener('input', run); g.addEventListener('change', run); l.addEventListener('change', run); })();</script>`;
+  write('scoreboard/index.html', page({ title: 'Scoreboard', root: '../', body, scripts: ['app.js'], desc: 'Conjectures closed by AI, by group, with the evidence each result reports.' }));
 }
 
 // ---------- live attack ----------

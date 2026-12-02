@@ -9,7 +9,7 @@
       macros: { '\\R': '\\mathbb{R}', '\\Z': '\\mathbb{Z}', '\\N': '\\mathbb{N}', '\\Q': '\\mathbb{Q}', '\\C': '\\mathbb{C}', '\\F': '\\mathbb{F}', '\\eps': '\\varepsilon' },
     });
   };
-  document.querySelectorAll('.statement, .paper h1, .r-title, .abstract p').forEach(OL.renderMath);
+  document.querySelectorAll('.statement, .paper h1, .r-title, .sb-sum, .abstract p').forEach(OL.renderMath);
 
   document.addEventListener('click', function (e) {
     const b = e.target.closest('.copy-btn');

@@ -4,6 +4,8 @@ on:
   push:
     branches: [main]
     paths: ["site/**", "catalog/**", "lean/Problems/**/problem.json", "site.config.json", ".github/workflows/site.yml"]
+  schedule:
+    - cron: "23 */6 * * *" # refresh the scoreboard from the other groups' public repositories
   workflow_dispatch:
 
 permissions:
@@ -25,6 +27,17 @@ jobs:
           node-version: 22
       - id: pages
         uses: actions/configure-pages@v5
+      # Other groups' results are read fresh on every build. If a source cannot be fetched or parsed,
+      # the committed snapshot in catalog/scoreboard/ is used instead, so this step never fails the run.
+      - name: Refresh the scoreboard
+        continue-on-error: true
+        run: |
+          set +e
+          fetch() { git clone -q --depth 1 --filter=blob:none --sparse "https://github.com/$1" "$2" && git -C "$2" sparse-checkout set --no-cone "${@:3}"; }
+          fetch LuminaBench/solved-conjectures "$RUNNER_TEMP/lumina" '/solves/*/meta.json' '/solves/*/Proof.lean'
+          fetch 1337isnot1337/solved-conjectures "$RUNNER_TEMP/leet" '/CONTENTS.md'
+          python3 -I scripts/scoreboard.py --lumina "$RUNNER_TEMP/lumina" --leet "$RUNNER_TEMP/leet"
+          exit 0
       - name: Build
         working-directory: site
         env:
