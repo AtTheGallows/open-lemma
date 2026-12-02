@@ -1,0 +1,52 @@
+{
+ "arxiv": "2610.33676",
+ "bulk": true,
+ "version": "v1",
+ "title": "Extremal diagonal-coherent binary codes: shortened Hamming cores, deep holes, and the 64 I-Ching hexagrams",
+ "authors": [
+  "Jon-Lark Kim"
+ ],
+ "date": "2026-10-24",
+ "category": "math.CO",
+ "area": "Combinatorics",
+ "abstract": "",
+ "subarea": "Other Combinatorics",
+ "problems": [
+  {
+   "id": "2610.33676-01",
+   "label": "pb:dcoherent",
+   "attribution": null,
+   "statement": "The bound of Proposition~\\ref{prop:genbound} is a different inequality for each\n$d$. Call $\\C \\le \\FF_2^{2m}$ with $d(\\C)\\ge d$ \\emph{$d$-diagonal-coherent} if it\nattains that bound, i.e.,\\ if\n$|\\C\\cap\\Delta_m|=2^{k_2(m,\\lceil d/2\\rceil)}$, and let $\\kappa(2m,d)$ denote\nthe largest dimension of a binary code of length $2m$ with minimum distance at\nleast $d$. Is there, for every $m$ and every $d$, a $d$-diagonal-coherent code\nof dimension $\\kappa(2m,d)$? Theorem~\\ref{thm:nocost} answers this\naffirmatively for $d=3$, where $k_2(m,2)=m-1$.\n\nThe first case beyond $d=3$ is already instructive. For $d=5$ we have\n$\\lceil d/2\\rceil=3$, so the bound involves $k_2(m,3)$, itself a Hamming-type\nquantity. Taking $m=7$ and the Hamming $[7,4,3]$ code $\\mathcal{H}_3$, the doubled\ncode $\\iot(\\mathcal{H}_3)$ has dimension $k_2(7,3)=4$ and weights $6$ and $8$, so\nit is $5$-diagonal-coherent, and a computer search produces codes of length\n$14$ and minimum distance $5$ containing $\\iot(\\mathcal{H}_3)$ whose dimension\nequals $\\kappa(14,5)=6$ by~\\cite{Grassl}. Decide whether this ``no loss'' behaviour persists in\ngeneral, and characterise the extremal $d$-diagonal-coherent codes.",
+   "source_tex": "\\label{pb:dcoherent}\nThe bound of Proposition~\\ref{prop:genbound} is a different inequality for each\n$d$. Call $\\C \\le \\FF_2^{2m}$ with $d(\\C)\\ge d$ \\emph{$d$-diagonal-coherent} if it\nattains that bound, i.e.,\\ if\n$|\\C\\cap\\Delta_m|=2^{k_2(m,\\lceil d/2\\rceil)}$, and let $\\kappa(2m,d)$ denote\nthe largest dimension of a binary code of length $2m$ with minimum distance at\nleast $d$. Is there, for every $m$ and every $d$, a $d$-diagonal-coherent code\nof dimension $\\kappa(2m,d)$? Theorem~\\ref{thm:nocost} answers this\naffirmatively for $d=3$, where $k_2(m,2)=m-1$.\n\nThe first case beyond $d=3$ is already instructive. For $d=5$ we have\n$\\lceil d/2\\rceil=3$, so the bound involves $k_2(m,3)$, itself a Hamming-type\nquantity. Taking $m=7$ and the Hamming $[7,4,3]$ code $\\mathcal{H}_3$, the doubled\ncode $\\iot(\\mathcal{H}_3)$ has dimension $k_2(7,3)=4$ and weights $6$ and $8$, so\nit is $5$-diagonal-coherent, and a computer search produces codes of length\n$14$ and minimum distance $5$ containing $\\iot(\\mathcal{H}_3)$ whose dimension\nequals $\\kappa(14,5)=6$ by~\\cite{Grassl}. Decide whether this ``no loss'' behaviour persists in\ngeneral, and characterise the extremal $d$-diagonal-coherent codes.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2610.33676-02",
+   "label": "pb:sfold",
+   "attribution": null,
+   "statement": "For $s\\ge2$ let $\\iot_s:\\FF_2^m\\to\\FF_2^{sm}$, $u\\mapsto(u,u,\\dots,u)$, so that\n$\\wt(\\iot_s(u))=s\\wt(u)$. The argument of Proposition~\\ref{prop:genbound}\nyields $d\\bigl(\\iot_s^{-1}(\\C\\cap\\Delta_m^{(s)})\\bigr)\\ge\\lceil d/s\\rceil$ for\nany $\\C \\le \\FF_2^{sm}$ with $d(\\C)\\ge d$. Develop the analogue of\nTheorem~\\ref{thm:nocost} in this setting, and identify the codes attaining the\nbound.",
+   "source_tex": "\\label{pb:sfold}\nFor $s\\ge2$ let $\\iot_s:\\FF_2^m\\to\\FF_2^{sm}$, $u\\mapsto(u,u,\\dots,u)$, so that\n$\\wt(\\iot_s(u))=s\\wt(u)$. The argument of Proposition~\\ref{prop:genbound}\nyields $d\\bigl(\\iot_s^{-1}(\\C\\cap\\Delta_m^{(s)})\\bigr)\\ge\\lceil d/s\\rceil$ for\nany $\\C \\le \\FF_2^{sm}$ with $d(\\C)\\ge d$. Develop the analogue of\nTheorem~\\ref{thm:nocost} in this setting, and identify the codes attaining the\nbound.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2610.33676-03",
+   "label": "pb:qary",
+   "attribution": null,
+   "statement": "Over $\\FF_q$ the diagonal $\\Delta_m=\\{(u,u)\\}$ still satisfies\n$\\wt(\\iot(u))=2\\wt(u)$, so Proposition~\\ref{prop:genbound} holds verbatim. For\n$d=3$ the relevant quantity is again the largest dimension of an\n$[m,k,\\ge2]_q$ code, namely $m-1$, but the codes attaining it are no longer\nunique when $q>2$. Determine the $q$-ary analogues of\nTheorems~\\ref{thm:nocost} and~\\ref{thm:count}, and of\nCorollary~\\ref{cor:d4}. Note that Theorem~\\ref{thm:maxd} is genuinely binary:\nover $\\FF_q$ the columns of a parity-check matrix are only required to be\npairwise linearly independent, and the sum-free argument of\nLemma~\\ref{lem:sumfree} has no immediate analogue.",
+   "source_tex": "\\label{pb:qary}\nOver $\\FF_q$ the diagonal $\\Delta_m=\\{(u,u)\\}$ still satisfies\n$\\wt(\\iot(u))=2\\wt(u)$, so Proposition~\\ref{prop:genbound} holds verbatim. For\n$d=3$ the relevant quantity is again the largest dimension of an\n$[m,k,\\ge2]_q$ code, namely $m-1$, but the codes attaining it are no longer\nunique when $q>2$. Determine the $q$-ary analogues of\nTheorems~\\ref{thm:nocost} and~\\ref{thm:count}, and of\nCorollary~\\ref{cor:d4}. Note that Theorem~\\ref{thm:maxd} is genuinely binary:\nover $\\FF_q$ the columns of a parity-check matrix are only required to be\npairwise linearly independent, and the sum-free argument of\nLemma~\\ref{lem:sumfree} has no immediate analogue.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ]
+}

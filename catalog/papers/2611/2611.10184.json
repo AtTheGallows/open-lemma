@@ -1,0 +1,33 @@
+{
+ "arxiv": "2611.10184",
+ "bulk": true,
+ "version": "v1",
+ "title": "Fully Dynamic Correlation Clustering with Vertex Updates in Polylogarithmic Update Time",
+ "authors": [
+  "Vladimir Braverman",
+  "Prathamesh Dharangutte",
+  "Chenglin Fan",
+  "Chen Wang",
+  "Shenghao Xie",
+  "Samson Zhou"
+ ],
+ "date": "2026-11-06",
+ "category": "cs.DS",
+ "area": "Computer Science",
+ "abstract": "",
+ "subarea": "Algorithms",
+ "problems": [
+  {
+   "id": "2611.10184-01",
+   "label": null,
+   "attribution": null,
+   "statement": "Let $G=(V, E^+ \\cup E^-)$ be a signed complete graph, where $V$ is the set of vertices, $E^+$ is the set of positive edges (similarity), and $E^-$ is the set of negative edges (dissimilarity). \n\nA clustering $\\mathcal{C}$ of $G$ is a partition of the vertex set $V$ into a set of disjoint clusters, $\\mathcal{C} = \\{C_1, C_2, \\ldots, C_k\\}$, such that $V = \\bigcup_{i=1}^k C_i$ and $C_i \\cap C_j = \\emptyset$ for $i \\neq j$.\n\nThe set of disagreements with respect to a clustering $\\mathcal{C}$ consists of two types of edges:\n\\begin{enumerate}\n    \\item Positive edges whose endpoints are in different clusters.\n    \\item Negative edges whose endpoints are in the same cluster.\n\\end{enumerate}\n\nThe cost for min-disagreement, denoted $\\text{cost}(\\mathcal{C})$, is the total number of such disagreeing edges. Formally, the cost is defined as:\n$$\n\\text{cost}(\\mathcal{C}) = \\left| \\{(u, v) \\in E^+ \\mid u \\in C_i, v \\in C_j, i \\neq j \\} \\right| + \\left| \\{(u, v) \\in E^- \\mid u, v \\in C_i \\text{ for some } i \\} \\right|\n$$\n\nThe goal of the \\textbf{Min-Disagreement Correlation Clustering} problem is to find an (approximately) optimal clustering $\\mathcal{C}^*$ that minimizes this cumulative cost.",
+   "source_tex": "Let $G=(V, E^+ \\cup E^-)$ be a signed complete graph, where $V$ is the set of vertices, $E^+$ is the set of positive edges (similarity), and $E^-$ is the set of negative edges (dissimilarity). \n\nA clustering $\\mathcal{C}$ of $G$ is a partition of the vertex set $V$ into a set of disjoint clusters, $\\mathcal{C} = \\{C_1, C_2, \\ldots, C_k\\}$, such that $V = \\bigcup_{i=1}^k C_i$ and $C_i \\cap C_j = \\emptyset$ for $i \\neq j$.\n\nThe set of disagreements with respect to a clustering $\\mathcal{C}$ consists of two types of edges:\n\\begin{enumerate}\n    \\item Positive edges whose endpoints are in different clusters.\n    \\item Negative edges whose endpoints are in the same cluster.\n\\end{enumerate}\n\nThe cost for min-disagreement, denoted $\\text{cost}(\\mathcal{C})$, is the total number of such disagreeing edges. Formally, the cost is defined as:\n$$\n\\text{cost}(\\mathcal{C}) = \\left| \\{(u, v) \\in E^+ \\mid u \\in C_i, v \\in C_j, i \\neq j \\} \\right| + \\left| \\{(u, v) \\in E^- \\mid u, v \\in C_i \\text{ for some } i \\} \\right|\n$$\n\nThe goal of the \\textbf{Min-Disagreement Correlation Clustering} problem is to find an (approximately) optimal clustering $\\mathcal{C}^*$ that minimizes this cumulative cost.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ]
+}

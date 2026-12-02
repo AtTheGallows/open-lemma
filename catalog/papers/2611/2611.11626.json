@@ -1,0 +1,67 @@
+{
+ "arxiv": "2611.11626",
+ "bulk": true,
+ "version": "v1",
+ "title": "Proof of the Aaronson-Ambainis Conjecture: An Exposition",
+ "authors": [
+  "Guy Blanc",
+  "Jordan Docter",
+  "Carmen Strassle",
+  "Li-Yang Tan"
+ ],
+ "date": "2026-11-08",
+ "category": "quant-ph",
+ "area": "Mathematical Physics",
+ "abstract": "",
+ "subarea": "Quantum Information",
+ "problems": [
+  {
+   "id": "2611.11626-01",
+   "label": "conj:simulation",
+   "attribution": null,
+   "statement": "Let $\\calA$ be a quantum algorithm that makes $t$ queries to an input $x\\in\\zo^n$. For every $\\eps,\\delta>0$ there is a classical algorithm that makes $\\poly(t,1/\\eps,1/\\delta)$ queries to $x$ and approximates the acceptance probability of $\\calA$ to within an additive $\\eps$ on a $1-\\delta$ fraction of inputs.",
+   "source_tex": "\\label{conj:simulation}\nLet $\\calA$ be a quantum algorithm that makes $t$ queries to an input $x\\in\\zo^n$. For every $\\eps,\\delta>0$ there is a classical algorithm that makes $\\poly(t,1/\\eps,1/\\delta)$ queries to $x$ and approximates the acceptance probability of $\\calA$ to within an additive $\\eps$ on a $1-\\delta$ fraction of inputs.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2611.11626-02",
+   "label": "conj:AA",
+   "attribution": null,
+   "statement": "Let $p\\colon\\zo^n\\to[0,1]$ be a polynomial of degree $d$. Then some variable $i\\in[n]$ satisfies $\\Inf_i(p)\\ge\\poly(\\Var(p)/d)$.",
+   "source_tex": "\\label{conj:AA}\nLet $p\\colon\\zo^n\\to[0,1]$ be a polynomial of degree $d$. Then some variable $i\\in[n]$ satisfies $\\Inf_i(p)\\ge\\poly(\\Var(p)/d)$.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2611.11626-03",
+   "label": "conj:LZ",
+   "attribution": null,
+   "statement": "{LZ23}}]Let $f\\colon\\zo^n\\to\\zo$ be nonconstant, $A \\coloneqq f^{-1}(1)$, and $\\mu \\coloneqq \\Pr[f(\\bx)=1] = |A|/2^n$. Then\n\\[\n\\max_{i\\in[n]}\\Inf_i(f) \\ge \\mu(1-\\mu)\\cdot   \\poly\\Big(\\min_{x\\in A}\\; d_\\infty\\big(x,\\mathrm{conv}(\\Abar)\\big)\\Big).\n\\]",
+   "source_tex": "{LZ23}}]\\label{conj:LZ}\nLet $f\\colon\\zo^n\\to\\zo$ be nonconstant, $A \\coloneqq f^{-1}(1)$, and $\\mu \\coloneqq \\Pr[f(\\bx)=1] = |A|/2^n$. Then\n\\[\n\\max_{i\\in[n]}\\Inf_i(f) \\ge \\mu(1-\\mu)\\cdot   \\poly\\Big(\\min_{x\\in A}\\; d_\\infty\\big(x,\\mathrm{conv}(\\Abar)\\big)\\Big).\n\\]",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2611.11626-04",
+   "label": "conj:LZ for certs",
+   "attribution": null,
+   "statement": "Let $f:\\zo^n\\to\\zo$ be nonconstant and $\\mu \\coloneqq \\Pr[f(\\bx)=1]$. Then \n    \\begin{equation*} \\max_{i\\in [n]}\\Inf_i(f) \\ge \\frac{\\mu(1-\\mu)}{\\poly(\\FC_1(f))},\\end{equation*}\n    where $\\FC_b(f) \\coloneqq \\max\\{ \\FC(f,x)\\colon x\\in f^{-1}(b)\\}.$",
+   "source_tex": "\\label{conj:LZ for certs}\n    Let $f:\\zo^n\\to\\zo$ be nonconstant and $\\mu \\coloneqq \\Pr[f(\\bx)=1]$. Then \n    \\begin{equation*} \\max_{i\\in [n]}\\Inf_i(f) \\ge \\frac{\\mu(1-\\mu)}{\\poly(\\FC_1(f))},\\label{eq:LZ for certs}\\end{equation*}\n    where $\\FC_b(f) \\coloneqq \\max\\{ \\FC(f,x)\\colon x\\in f^{-1}(b)\\}.$",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ]
+}

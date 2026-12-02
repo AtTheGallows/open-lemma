@@ -1,0 +1,52 @@
+{
+ "arxiv": "2611.07980",
+ "bulk": true,
+ "version": "v1",
+ "title": "Solving Linear Programs in the Matrix Multiplication Time",
+ "authors": [
+  "Zhao Song"
+ ],
+ "date": "2026-11-05",
+ "category": "cs.DS",
+ "area": "Computer Science",
+ "abstract": "",
+ "subarea": "Algorithms",
+ "problems": [
+  {
+   "id": "2611.07980-01",
+   "label": "op:input_sparsity_lp",
+   "attribution": null,
+   "statement": "Under the assumptions of Theorem~\\ref{thm:tall_main_informal}, can we obtain\nthe same feasibility and objective guarantees, with probability at least\n$2/3$, in expected\n\\[\n \\widetilde O((\\nnz(A)+d^\\omega)\\poly \\log(nW/\\epsilon))\n\\]\narithmetic operations, including initialization and construction of\n$x_{\\rm out}$? Here $W$ is defined in Theorem~\\ref{thm:tall_main_informal},\n$\\widetilde O$ suppresses logarithmic factors in the dimensions, and\n$d^\\omega$ uses the same exponent convention as above.",
+   "source_tex": "\\label{op:input_sparsity_lp}\nUnder the assumptions of Theorem~\\ref{thm:tall_main_informal}, can we obtain\nthe same feasibility and objective guarantees, with probability at least\n$2/3$, in expected\n\\[\n \\widetilde O((\\nnz(A)+d^\\omega)\\poly \\log(nW/\\epsilon))\n\\]\narithmetic operations, including initialization and construction of\n$x_{\\rm out}$? Here $W$ is defined in Theorem~\\ref{thm:tall_main_informal},\n$\\widetilde O$ suppresses logarithmic factors in the dimensions, and\n$d^\\omega$ uses the same exponent convention as above.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2611.07980-02",
+   "label": "op:strongly_polynomial_lp",
+   "attribution": null,
+   "statement": "Is there an algorithm that solves every rational linear program with\n$n$ variables and $d$ constraints using $\\poly(n,d)$\nelementary arithmetic operations and comparisons, independently of the\nbit lengths of its coefficients? The algorithm must return an exact\noptimal solution or correctly report infeasibility or unboundedness,\nand the binary encoding length of every intermediate rational number\nmust remain polynomial in the input encoding length.",
+   "source_tex": "\\label{op:strongly_polynomial_lp}\nIs there an algorithm that solves every rational linear program with\n$n$ variables and $d$ constraints using $\\poly(n,d)$\nelementary arithmetic operations and comparisons, independently of the\nbit lengths of its coefficients? The algorithm must return an exact\noptimal solution or correctly report infeasibility or unboundedness,\nand the binary encoding length of every intermediate rational number\nmust remain polynomial in the input encoding length.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2611.07980-03",
+   "label": "op:lp_linear_system_solves",
+   "attribution": null,
+   "statement": "Under the assumptions of Theorem~1.1 of~\\cite{s26b}, including a supplied\ninterior point and a finite certified magnitude bound $U$, can an LP\nwith $n$ variables and equality constraints $Ax=b$, where\n$A\\in\\R^{d\\times n}$ has rank $d$, be solved using\n\\[\n O(\\sqrt d\\log(nU/\\epsilon))\n\\]\nlinear-system solves in $ADA^\\top$ for positive diagonal matrices $D$?\nThe algorithm should return a feasible $x_{\\rm out}$ with\n$c^\\top x_{\\rm out}\\leq\\OPT+\\epsilon$ with constant probability.\nHere $U$ has the meaning specified in the cited theorem.",
+   "source_tex": "\\label{op:lp_linear_system_solves}\nUnder the assumptions of Theorem~1.1 of~\\cite{s26b}, including a supplied\ninterior point and a finite certified magnitude bound $U$, can an LP\nwith $n$ variables and equality constraints $Ax=b$, where\n$A\\in\\R^{d\\times n}$ has rank $d$, be solved using\n\\[\n O(\\sqrt d\\log(nU/\\epsilon))\n\\]\nlinear-system solves in $ADA^\\top$ for positive diagonal matrices $D$?\nThe algorithm should return a feasible $x_{\\rm out}$ with\n$c^\\top x_{\\rm out}\\leq\\OPT+\\epsilon$ with constant probability.\nHere $U$ has the meaning specified in the cited theorem.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ]
+}

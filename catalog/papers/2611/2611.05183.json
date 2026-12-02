@@ -1,0 +1,40 @@
+{
+ "arxiv": "2611.05183",
+ "bulk": true,
+ "version": "v1",
+ "title": "Base change between canonical basis and path basis",
+ "authors": [
+  "Felix Röhrich"
+ ],
+ "date": "2026-11-03",
+ "category": "math.RT",
+ "area": "Algebra",
+ "abstract": "",
+ "subarea": "Representation Theory",
+ "problems": [
+  {
+   "id": "2611.05183-01",
+   "label": "conjecture:f-action",
+   "attribution": null,
+   "statement": "Let $\\lambda$ be a dominant weight and $\\eta$ be a dominant path of weight $\\lambda$.\n    Then, for any path $\\pi \\in B(\\eta)$ and $i \\in I$,\n    \\[\n        f_i^{(n)} G_\\lambda(b_\\pi) = \\sum F_{\\pi,\\pi'}^{i,n} G_\\lambda(b_{\\pi'}),\n    \\]\n    where $F_{\\pi,\\pi'}^{i,n} \\in \\bbZ[q, q^{-1}]$ and the sum ranges over $\\pi' \\in B(\\eta)$ with the following properties:\n    \\begin{enumerate}\n        \\item $\\pi'(t) \\succeq \\pi(t) - n\\alpha_i$ for all $t \\in [0, 1]$.\n        \\item Let $x \\in [0, 1]$ be maximal such that $\\pi'(t) - \\pi(t)$ is a multiple of $\\alpha_i$ for all $t \\in [0, x]$.\n        Assume that $x < 1$ and let $\\epsilon > 0$ be such that on $[x, x+\\epsilon]$ the path $\\pi$ is supported on $\\tau \\in W$, and the path $\\pi'$ is supported on $\\sigma \\in W$.\n        Then, $\\sigma < \\max\\{\\tau, s_i\\tau\\}$, and if $\\pi'(x) - \\pi(x) = -n\\alpha_i$, then already $\\sigma < \\tau$.\n        \\item Let $t_0 \\in [0, 1]$ be maximal such that $\\langle h_i, \\pi(t)\\rangle$ is decreasing on $[0, t_0]$, and let $t_1 \\in [t_0, 1]$ be maximal such that $\\langle h_i, \\pi(t)\\rangle$ is increasing on $[t_0, t_1]$ and $M := \\langle h_i, \\pi(t_1)\\rangle - \\langle h_i, \\pi(t_0)\\rangle \\in \\bbZ$.\n        If $n \\le M$, then $\\cf_i^n\\pi \\neq 0$ and\n        \\[\n            F_{\\pi,\\cf_i^n\\pi}^{i,n} = \\qbinom{\\cepsilon_i(\\pi)+n}{n}_i.\n        \\]\n    \\end{enumerate}",
+   "source_tex": "\\label{conjecture:f-action}\n    Let $\\lambda$ be a dominant weight and $\\eta$ be a dominant path of weight $\\lambda$.\n    Then, for any path $\\pi \\in B(\\eta)$ and $i \\in I$,\n    \\[\n        f_i^{(n)} G_\\lambda(b_\\pi) = \\sum F_{\\pi,\\pi'}^{i,n} G_\\lambda(b_{\\pi'}),\n    \\]\n    where $F_{\\pi,\\pi'}^{i,n} \\in \\bbZ[q, q^{-1}]$ and the sum ranges over $\\pi' \\in B(\\eta)$ with the following properties:\n    \\begin{enumerate}\n        \\item $\\pi'(t) \\succeq \\pi(t) - n\\alpha_i$ for all $t \\in [0, 1]$.\n        \\item Let $x \\in [0, 1]$ be maximal such that $\\pi'(t) - \\pi(t)$ is a multiple of $\\alpha_i$ for all $t \\in [0, x]$.\n        Assume that $x < 1$ and let $\\epsilon > 0$ be such that on $[x, x+\\epsilon]$ the path $\\pi$ is supported on $\\tau \\in W$, and the path $\\pi'$ is supported on $\\sigma \\in W$.\n        Then, $\\sigma < \\max\\{\\tau, s_i\\tau\\}$, and if $\\pi'(x) - \\pi(x) = -n\\alpha_i$, then already $\\sigma < \\tau$.\n        \\item Let $t_0 \\in [0, 1]$ be maximal such that $\\langle h_i, \\pi(t)\\rangle$ is decreasing on $[0, t_0]$, and let $t_1 \\in [t_0, 1]$ be maximal such that $\\langle h_i, \\pi(t)\\rangle$ is increasing on $[t_0, t_1]$ and $M := \\langle h_i, \\pi(t_1)\\rangle - \\langle h_i, \\pi(t_0)\\rangle \\in \\bbZ$.\n        If $n \\le M$, then $\\cf_i^n\\pi \\neq 0$ and\n        \\[\n            F_{\\pi,\\cf_i^n\\pi}^{i,n} = \\qbinom{\\cepsilon_i(\\pi)+n}{n}_i.\n        \\]\n    \\end{enumerate}",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2611.05183-02",
+   "label": "conjecture:e-action",
+   "attribution": null,
+   "statement": "Let $\\lambda$ be a dominant weight and $\\eta$ be a dominant path of weight $\\lambda$.\n    Then, for any path $\\pi \\in B(\\eta)$ and $i \\in I$,\n    \\[\n        e_i G_\\lambda(b_\\pi) = \\sum E_{\\pi,\\pi'}^i G_\\lambda(b_{\\pi'})\n    \\]\n    where $E_{\\pi,\\pi'}^i \\in \\bbZ[q, q^{-1}]$ and the sum ranges over all $\\pi' \\in B(\\eta)$ with the following properties:\n    \\begin{enumerate}\n        \\item $\\pi' \\succ_+ \\pi$.\n        \\item Let $x \\in [0, 1]$ be maximal such that $\\pi'(t) - \\pi(t)$ is a multiple of $\\alpha_j$ for some $j \\in I$ and all $t \\in [0, x]$.\n        Assume that $x < 1$ and let $\\epsilon > 0$ be such that on $[x, x+\\epsilon]$ the path $\\pi$ is supported on $\\tau \\in W$ and the path $\\pi'$ is supported on $\\sigma \\in W$.\n        Then, $\\sigma < \\max\\{\\tau, s_j\\tau\\}$, and if $\\pi'(x) - \\pi(x) = 0$, then already $\\sigma < \\tau$.\n    \\end{enumerate}",
+   "source_tex": "\\label{conjecture:e-action}\n    Let $\\lambda$ be a dominant weight and $\\eta$ be a dominant path of weight $\\lambda$.\n    Then, for any path $\\pi \\in B(\\eta)$ and $i \\in I$,\n    \\[\n        e_i G_\\lambda(b_\\pi) = \\sum E_{\\pi,\\pi'}^i G_\\lambda(b_{\\pi'})\n    \\]\n    where $E_{\\pi,\\pi'}^i \\in \\bbZ[q, q^{-1}]$ and the sum ranges over all $\\pi' \\in B(\\eta)$ with the following properties:\n    \\begin{enumerate}\n        \\item $\\pi' \\succ_+ \\pi$.\n        \\item Let $x \\in [0, 1]$ be maximal such that $\\pi'(t) - \\pi(t)$ is a multiple of $\\alpha_j$ for some $j \\in I$ and all $t \\in [0, x]$.\n        Assume that $x < 1$ and let $\\epsilon > 0$ be such that on $[x, x+\\epsilon]$ the path $\\pi$ is supported on $\\tau \\in W$ and the path $\\pi'$ is supported on $\\sigma \\in W$.\n        Then, $\\sigma < \\max\\{\\tau, s_j\\tau\\}$, and if $\\pi'(x) - \\pi(x) = 0$, then already $\\sigma < \\tau$.\n    \\end{enumerate}",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ]
+}

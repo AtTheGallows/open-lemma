@@ -1,0 +1,45 @@
+{
+ "arxiv": "2611.07981",
+ "bulk": true,
+ "version": "v1",
+ "title": "A stability order barrier and SSP bound for Runge--Kutta methods with non-negative coefficients: AI-assisted proofs",
+ "authors": [
+  "Sigal Gottlieb",
+  "Zachary Grant",
+  "Lior Horesh",
+  "Lajos Lóczi",
+  "Avraham Shinnar",
+  "Barry Trager"
+ ],
+ "date": "2026-11-05",
+ "category": "math.NA",
+ "area": "Computer Science",
+ "abstract": "",
+ "subarea": "Numerical Analysis",
+ "problems": [
+  {
+   "id": "2611.07981-01",
+   "label": "conj:SSPbound",
+   "attribution": null,
+   "statement": "Given a scalar $r > 0$ and \n    matrices $A \\in \\mathbb{R}^{s\\times s}$ and  $b \\in \\mathbb{R}^{s}$ \nthat satisfy the SSP conditions \\eqref{eq:KFSconditions}:\n\\[   (I + rA) \\; \\; \\; \\mbox{is invertible} ,\\]\n \\[   (I + rA)^{-1} \\one \\geq  0 ,\\quad\n    A (I + rA)^{-1}  \\geq 0 ,\\quad\n    b^\\top  (I + rA)^{-1} \\geq 0, \\quad\n    1- r b^\\top  (I + rA)^{-1} \\one \\geq 0, \\]\n(where the inequalities are understood componentwise),\nand the order conditions \n\\[b^\\top  \\one = 1 , \\qquad   b^\\top  A \\one  =   \\frac{1}{2}  \\]\n then $r \\leq 2s$.",
+   "source_tex": "\\label{conj:SSPbound}\n    Given a scalar $r > 0$ and \n    matrices $A \\in \\mathbb{R}^{s\\times s}$ and  $b \\in \\mathbb{R}^{s}$ \nthat satisfy the SSP conditions \\eqref{eq:KFSconditions}:\n\\[   (I + rA) \\; \\; \\; \\mbox{is invertible} ,\\]\n \\[   (I + rA)^{-1} \\one \\geq  0 ,\\quad\n    A (I + rA)^{-1}  \\geq 0 ,\\quad\n    b^\\top  (I + rA)^{-1} \\geq 0, \\quad\n    1- r b^\\top  (I + rA)^{-1} \\one \\geq 0, \\]\n(where the inequalities are understood componentwise),\nand the order conditions \n\\[b^\\top  \\one = 1 , \\qquad   b^\\top  A \\one  =   \\frac{1}{2}  \\]\n then $r \\leq 2s$.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2611.07981-02",
+   "label": "conj:cyclic-hierarchy",
+   "attribution": null,
+   "statement": "Let $s \\ge 1$ be an integer, and let $X$ admit a cyclic\nphase-type representation with at most $s$ transient states,\npossibly with an atom at $0$. Write\n$m_k={\\E}[X^k]$, with $m_0=1$, and assume $m_1>0$.\nThen, for every integer $k \\ge 1$,\n\\[\n\\frac{m_{k-1}m_{k+1}}{m_k^2}\n\\ge \\frac{s+k}{s+k-1}.\n\\]",
+   "source_tex": "\\label{conj:cyclic-hierarchy}\nLet $s \\ge 1$ be an integer, and let $X$ admit a cyclic\nphase-type representation with at most $s$ transient states,\npossibly with an atom at $0$. Write\n$m_k={\\E}[X^k]$, with $m_0=1$, and assume $m_1>0$.\nThen, for every integer $k \\ge 1$,\n\\[\n\\frac{m_{k-1}m_{k+1}}{m_k^2}\n\\ge \\frac{s+k}{s+k-1}.\n\\]",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ]
+}

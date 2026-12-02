@@ -1,0 +1,67 @@
+{
+ "arxiv": "2611.05061",
+ "bulk": true,
+ "version": "v1",
+ "title": "Semi-Streaming Reachability and Shortest Paths in $n^{1/3+o(1)}$ Passes",
+ "authors": [
+  "Gary Hoppenworth",
+  "George Z. Li",
+  "Sepideh Mahabadi",
+  "Jakub Tarnawski"
+ ],
+ "date": "2026-11-03",
+ "category": "cs.DS",
+ "area": "Computer Science",
+ "abstract": "",
+ "subarea": "Algorithms",
+ "problems": [
+  {
+   "id": "2611.05061-01",
+   "label": "prob:implicit-shortcut",
+   "attribution": null,
+   "statement": "Does every $n$-vertex directed graph have a $(D,x)$-implicit shortcut set with diameter $D=(n/x)^{1/3}$?",
+   "source_tex": "\\label{prob:implicit-shortcut}\nDoes every $n$-vertex directed graph have a $(D,x)$-implicit shortcut set with diameter $D=(n/x)^{1/3}$?",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2611.05061-02",
+   "label": "prob:simple",
+   "attribution": null,
+   "statement": "Is there a simple semi-streaming algorithm for reachability with $n^{1/3}$ passes, or even with $n^{1/2}$ passes?",
+   "source_tex": "\\label{prob:simple}\nIs there a simple semi-streaming algorithm for reachability with $n^{1/3}$ passes, or even with $n^{1/2}$ passes?",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2611.05061-03",
+   "label": "prob:subpolynomial",
+   "attribution": null,
+   "statement": "Is there a semi-streaming algorithm for single-source reachability with $n^{o(1)}$ passes, or does this problem require $n^{\\Omega(1)}$ passes?",
+   "source_tex": "\\label{prob:subpolynomial}\nIs there a semi-streaming algorithm for single-source reachability with $n^{o(1)}$ passes, or does this problem require $n^{\\Omega(1)}$ passes?",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  },
+  {
+   "id": "2611.05061-04",
+   "label": "prob:core-distance",
+   "attribution": null,
+   "statement": "We are given a directed graph $G$ with positive edge weights as a\nstream. We store in memory a set $H_0$ of edges with positive weights\nand a collection $\\mathcal B$ of blocks, with $|B|\\le x$ for all\n$B\\in\\mathcal B$ and $|H_0|+\\sum_{B\\in\\mathcal B}|B|=\\widetilde O(n)$.\nLet $H=H_0\\cup\\bigcup_{B\\in\\mathcal B}\\TC_w\\bigl((G\\cup H_0)[B]\\bigr)$.\nGiven a scaling parameter $\\alpha>0$, a source $s\\in V$, and an\ninteger radius $R\\ge0$, the goal is to compute, for each vertex\n$v\\in V$, the distance $\\dist_{G_\\alpha\\cup H_\\alpha}(s,v)$ if it is\nat most $R$, and $\\infty$ otherwise.",
+   "source_tex": "\\label{prob:core-distance}\nWe are given a directed graph $G$ with positive edge weights as a\nstream. We store in memory a set $H_0$ of edges with positive weights\nand a collection $\\mathcal B$ of blocks, with $|B|\\le x$ for all\n$B\\in\\mathcal B$ and $|H_0|+\\sum_{B\\in\\mathcal B}|B|=\\widetilde O(n)$.\nLet $H=H_0\\cup\\bigcup_{B\\in\\mathcal B}\\TC_w\\bigl((G\\cup H_0)[B]\\bigr)$.\nGiven a scaling parameter $\\alpha>0$, a source $s\\in V$, and an\ninteger radius $R\\ge0$, the goal is to compute, for each vertex\n$v\\in V$, the distance $\\dist_{G_\\alpha\\cup H_\\alpha}(s,v)$ if it is\nat most $R$, and $\\infty$ otherwise.",
+   "self_contained": false,
+   "well_known": false,
+   "status": "open",
+   "formal": "none",
+   "novelty": "unchecked"
+  }
+ ]
+}
