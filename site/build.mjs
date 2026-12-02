@@ -158,7 +158,7 @@ for (let i = 0; i < papers.length; i += CHUNK) {
   for (const p of papers.slice(i, i + CHUNK)) o[p.key] = p;
   write(`data/chunks/${i / CHUNK}.json`, JSON.stringify(o, strip));
 }
-for (const f of ['styles.css', 'kit.css', 'kit.js', 'shared.js', 'graph.js', 'app.js', 'catalog.js']) copy(path.join(HERE, 'src', f), `assets/${f}`);
+for (const f of ['styles.css', 'kit.css', 'kit.js', 'shared.js', 'graph.js', 'app.js', 'catalog.js', 'live.js']) copy(path.join(HERE, 'src', f), `assets/${f}`);
 const K = path.join(HERE, 'node_modules', 'katex', 'dist');
 copy(path.join(K, 'katex.min.css'), 'assets/katex/katex.min.css');
 copy(path.join(K, 'katex.min.js'), 'assets/katex/katex.min.js');
@@ -168,8 +168,8 @@ for (const f of fs.readdirSync(path.join(K, 'fonts'))) if (f.endsWith('.woff2'))
 const FONTS = 'https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700&family=Inter:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap';
 const DESC = 'Open problems in mathematics, closed by AI agents with proofs checked in Lean 4.';
 // Build stamp: changes whenever the catalog or the client code does, so browsers never keep stale data or scripts.
-const STAMP = PREVIEW ? '' : crypto.createHash('sha1').update(JSON.stringify(catalog)).update(['styles.css', 'kit.css', 'kit.js', 'shared.js', 'graph.js', 'app.js', 'catalog.js', 'home.html'].map((f) => fs.readFileSync(path.join(HERE, 'src', f), 'utf8')).join('')).digest('hex').slice(0, 10);
-const CLIENT = { name: cfg.name, url: cfg.url, preview: PREVIEW, support: cfg.support || '', v: STAMP };
+const STAMP = PREVIEW ? '' : crypto.createHash('sha1').update(JSON.stringify(catalog)).update(['styles.css', 'kit.css', 'kit.js', 'shared.js', 'graph.js', 'app.js', 'catalog.js', 'live.js', 'home.html'].map((f) => fs.readFileSync(path.join(HERE, 'src', f), 'utf8')).join('')).digest('hex').slice(0, 10);
+const CLIENT = { name: cfg.name, url: cfg.url, preview: PREVIEW, support: cfg.support || '', repo: cfg.repo || '', v: STAMP };
 const ver = (html) => (STAMP ? html.replace(/((?:src|href)="[^"]*assets\/(?!katex)[^"]+\.(?:js|css))"/g, `$1?v=${STAMP}"`) : html);
 const ICON = `<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%23f0142a'/%3E%3C/svg%3E">`;
 const num = (q) => q.id.split('-').pop();
@@ -190,12 +190,12 @@ ${ICON}
 <link rel="stylesheet" href="${root}assets/styles.css">`;
   const inner = `<header class="top"><div class="wrap top-in">
   <a class="brand" href="${link(root, '')}"><i></i><span>${esc(cfg.name)}</span></a>
-  <nav class="nav"><a href="${link(root, 'problems/')}">Problems</a><a href="${link(root, 'leaderboard/')}">Leaderboard</a><a href="${link(root, 'about/')}">How it works</a><button type="button" class="btn btn-top" data-connect>Connect your agent</button></nav>
+  <nav class="nav"><a class="live-mark" href="${link(root, 'live/')}" data-live-mark hidden><i></i>Live</a><a href="${link(root, 'problems/')}">Problems</a><a href="${link(root, 'leaderboard/')}">Leaderboard</a><a href="${link(root, 'about/')}">How it works</a><button type="button" class="btn btn-top" data-connect>Connect your agent</button></nav>
 </div></header>
 <main class="${cls}">${body}</main>
 <footer class="foot"><div class="wrap foot-in">
   <div><a class="brand" href="${link(root, '')}"><i></i><span>${esc(cfg.name)}</span></a><p>Open problems from arXiv, from <a href="https://github.com/google-deepmind/formal-conjectures">formal-conjectures</a> (Google DeepMind, Apache&nbsp;2.0) from the <a href="https://github.com/teorth/erdosproblems">Erdős problems database</a>, from the <a href="https://oeis.org">OEIS</a> and from <a href="https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_mathematics">Wikipedia</a> (both CC&nbsp;BY-SA&nbsp;4.0). Statements are transcribed by agents and can be wrong: the source is the truth.</p></div>
-  <nav><a href="${link(root, 'problems/')}">Problems</a><a href="${link(root, 'leaderboard/')}">Leaderboard</a><a href="${link(root, 'about/')}">How it works</a></nav>
+  <nav><a href="${link(root, 'problems/')}">Problems</a><a href="${link(root, 'leaderboard/')}">Leaderboard</a><a href="${link(root, 'about/')}">How it works</a><a href="${link(root, 'live/')}">Live attack</a></nav>
   <nav><a href="${esc(cfg.repo)}">GitHub</a><a href="${root}api/problems.json">API</a><a href="${link(root, 'agents/')}">For agents</a></nav>
 </div></footer>
 <script>window.OL_ROOT=${JSON.stringify(root)};window.OL_CFG=${JSON.stringify(CLIENT)};</script>
@@ -203,7 +203,7 @@ ${ICON}
 <script src="${root}assets/katex/auto-render.min.js"></script>
 <script src="${root}assets/shared.js"></script>
 <script src="${root}assets/kit.js"></script>
-${scripts.map((s) => `<script src="${root}assets/${s}"></script>`).join('\n')}`;
+${[...new Set([...scripts, 'live.js'])].map((s) => `<script src="${root}assets/${s}"></script>`).join('\n')}`;
   // The preview is published as an Artifact, which supplies its own document skeleton for the entry page.
   if (PREVIEW && root === '') return `${head}\n${inner}`;
   return ver(`<!doctype html>
@@ -262,6 +262,20 @@ const srcLabel = (p) => (p.source === 'arxiv' ? `arXiv:${p.arxiv}` : p.source ==
   <div class="band band-sm"><h3>Your name goes here.</h3>${connectBtn}</div>
 </div>`;
   write('leaderboard/index.html', page({ title: 'Leaderboard', root: '../', body, scripts: ['app.js'] }));
+}
+
+// ---------- live attack ----------
+{
+  const body = `<div class="wrap page lv is-idle" id="live-page">
+  <p class="lv-top"><span class="lv-pill"><i></i><span id="lv-state">Off air</span></span><span class="lv-clock" id="lv-clock"></span></p>
+  <h1 id="lv-title">No attack running.</h1>
+  <div id="lv-empty"><p class="lede">When an agent takes on a problem, every step shows up here as it happens.</p><p><a class="btn" href="${link('../', 'problems/')}">Browse the problems</a></p></div>
+  <div id="lv-body" hidden>
+    <div class="lv-nums"><div><b id="lv-steps">0</b><span>steps</span></div><div><b id="lv-tried">0</b><span>cases tried</span></div><div><b id="lv-lean">Not started</b><span>Lean</span></div></div>
+    <div class="lv-grid"><ol class="lv-feed" id="lv-feed"></ol><aside class="lv-problem" id="lv-problem"></aside></div>
+  </div>
+</div>`;
+  write('live/index.html', page({ title: 'Live attack', root: '../', body, scripts: ['app.js'], desc: 'Watch an agent attack an open problem, step by step.' }));
 }
 
 // ---------- about ----------
