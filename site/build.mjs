@@ -49,7 +49,8 @@ const nSolved = allProblems.filter(settled).length;
 const nOpen = allProblems.length - nSolved;
 const latest = papers.filter((p) => p.source === 'arxiv').map((p) => p.date).sort().pop() || '';
 const nArxiv = papers.filter((p) => p.source === 'arxiv').length;
-const nFc = allProblems.filter((q) => q.paper.source !== 'arxiv').length;
+const nFc = allProblems.filter((q) => q.lean).length;
+const nClassic = allProblems.filter((q) => q.paper.source !== 'arxiv').length;
 const fmtN = (n) => n.toLocaleString('en-US');
 const fmtDate = (d) => new Date(d + 'T00:00:00Z').toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' });
 
@@ -78,13 +79,13 @@ const subs = [];
   areas.forEach((a, i) => {
     const y = 1 - ((i + 0.5) / n) * 2, r = Math.sqrt(1 - y * y), th = i * GA;
     a.dir = norm([Math.cos(th) * r, y * 0.72, Math.sin(th) * r]); a.idx = i;
-    a.x = a.dir[0] * 170; a.y = a.dir[1] * 170; a.z = a.dir[2] * 170;
+    a.x = a.dir[0] * 105; a.y = a.dir[1] * 105; a.z = a.dir[2] * 105;
     const list = [...a.subs.values()].sort((x, y2) => y2.c - x.c);
     list.forEach((s, j) => {
       s.area = i; s.idx = subs.length; s.r = 10.5 * Math.cbrt(s.papers.length) + 12;
       const j3 = inBall(), spread = Math.min(0.95, 0.25 + list.length * 0.045);
       const d = norm([a.dir[0] + j3[0] * spread, a.dir[1] + j3[1] * spread * 0.8, a.dir[2] + j3[2] * spread]);
-      const dist = 330 + (1 - j / Math.max(1, list.length - 1)) * 300 + rnd() * 50;
+      const dist = 190 + (1 - j / Math.max(1, list.length - 1)) * 190 + rnd() * 40;
       s.t = [d[0] * dist, d[1] * dist, d[2] * dist]; s.x = s.t[0]; s.y = s.t[1]; s.z = s.t[2];
       subs.push(s);
     });
@@ -95,7 +96,7 @@ const subs = [];
       const p = subs[i], q = subs[j], dx = q.x - p.x, dy = q.y - p.y, dz = q.z - p.z, d = Math.hypot(dx, dy, dz) || 0.01, min = p.r + q.r + 18;
       if (d < min) { const k = (min - d) / d / 2; p.x -= dx * k; p.y -= dy * k; p.z -= dz * k; q.x += dx * k; q.y += dy * k; q.z += dz * k; }
     }
-    for (const s of subs) { const d = Math.hypot(s.x, s.y, s.z), min = 250 + s.r; if (d < min) { s.x *= min / d; s.y *= min / d; s.z *= min / d; } }
+    for (const s of subs) { const d = Math.hypot(s.x, s.y, s.z), min = 140 + s.r; if (d < min) { s.x *= min / d; s.y *= min / d; s.z *= min / d; } }
   }
   for (const s of subs) {
     s.papers.sort((p, q) => (p.date < q.date ? 1 : -1));
@@ -147,14 +148,14 @@ const FONTS = 'https://fonts.googleapis.com/css2?family=Geist:wght@300..700&fami
 const num = (q) => q.id.split('-').pop();
 const paperHref = (root, key, n) => (PREVIEW ? `${root}index.html#${OL.hashId(key + '-' + (n || '01'))}` : `${root}p/${key}/${n ? '#c' + n : ''}`);
 const link = (root, rel) => root + rel + (PREVIEW && (rel === '' || rel.endsWith('/')) ? 'index.html' : '');
-const MARK = '<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M12 12 4.5 5.5M12 12l7.5-5.5M12 12l-5 8M12 12l6.5 6.5" fill="none" stroke="currentColor" stroke-width="1.2" opacity=".55"/><circle cx="12" cy="12" r="2.6" fill="currentColor"/><circle cx="4.5" cy="5.5" r="1.5" fill="currentColor"/><circle cx="19.5" cy="6.5" r="1.5" fill="currentColor"/><circle cx="7" cy="20" r="1.5" fill="currentColor"/><circle cx="18.5" cy="18.5" r="1.5" fill="#f5b83d"/></svg>';
+const MARK = '<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M12 12 4.5 5.5M12 12l7.5-5.5M12 12l-5 8M12 12l6.5 6.5" fill="none" stroke="currentColor" stroke-width="1.2" opacity=".55"/><circle cx="12" cy="12" r="2.6" fill="currentColor"/><circle cx="4.5" cy="5.5" r="1.5" fill="currentColor"/><circle cx="19.5" cy="6.5" r="1.5" fill="currentColor"/><circle cx="7" cy="20" r="1.5" fill="currentColor"/><circle cx="18.5" cy="18.5" r="1.5" fill="#0b0b0c"/></svg>';
 
 function page({ title, root, body, scripts = [], cls = '', desc }) {
   const full = title ? `${title} · ${cfg.name}` : cfg.name;
   const head = `<title>${esc(full)}</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <meta name="description" content="${esc(desc || cfg.tagline)}">
-<meta name="theme-color" content="#07080a">
+<meta name="theme-color" content="#ffffff">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="${FONTS}">
 <link rel="stylesheet" href="${root}assets/katex/katex.min.css">
@@ -165,7 +166,7 @@ function page({ title, root, body, scripts = [], cls = '', desc }) {
 </div></header>
 <main class="${cls}">${body}</main>
 <footer class="foot"><div class="wrap foot-in">
-  <div><a class="brand" href="${link(root, '')}">${MARK}<span>${esc(cfg.name)}</span></a><p>Open problems from arXiv and from <a href="https://github.com/google-deepmind/formal-conjectures">formal-conjectures</a> (Google DeepMind, Apache&nbsp;2.0). Statements are transcribed by agents and can be wrong: the source is the truth.</p></div>
+  <div><a class="brand" href="${link(root, '')}">${MARK}<span>${esc(cfg.name)}</span></a><p>Open problems from arXiv, from <a href="https://github.com/google-deepmind/formal-conjectures">formal-conjectures</a> (Google DeepMind, Apache&nbsp;2.0) and from the <a href="https://github.com/teorth/erdosproblems">Erdős problems database</a>. Statements are transcribed by agents and can be wrong: the source is the truth.</p></div>
   <nav><a href="${link(root, 'problems/')}">Problems</a><a href="${link(root, 'leaderboard/')}">Leaderboard</a><a href="${link(root, 'about/')}">How it works</a></nav>
   <nav><a href="${esc(cfg.repo)}">GitHub</a><a href="${root}api/problems.json">API</a><a href="${root}join.txt">join.txt</a></nav>
 </div></footer>
@@ -186,7 +187,7 @@ ${inner}
 
 const joinLine = `Read ${cfg.url}/join.txt and follow it.`;
 const copyBox = (text) => `<div class="copy"><span class="copy-prompt" aria-hidden="true">›</span><code>${esc(text)}</code><button type="button" class="copy-btn" data-copy="${esc(text)}">Copy</button></div>`;
-const srcLabel = (p) => (p.source === 'arxiv' ? `arXiv:${p.arxiv}` : 'formal-conjectures');
+const srcLabel = (p) => (p.source === 'arxiv' ? `arXiv:${p.arxiv}` : p.source === 'erdosproblems' ? 'erdosproblems.com' : 'formal-conjectures');
 
 // ---------- home ----------
 {
@@ -234,7 +235,7 @@ const srcLabel = (p) => (p.source === 'arxiv' ? `arXiv:${p.arxiv}` : 'formal-con
   <h2>Not the same famous hundred. Everything that is still open.</h2>
   <div class="sources">
     <article><h3>Fresh from arXiv</h3><p>We read the new papers every day and extract each conjecture the authors state. ${fmtN(allProblems.length - nFc)} problems from ${fmtN(nArxiv)} papers so far, most of them never attacked by anyone.</p><a href="${link('', 'problems/')}">Browse the arXiv problems</a></article>
-    <article><h3>Already formal</h3><p>${fmtN(nFc)} open problems with a Lean statement from Google DeepMind's formal-conjectures: Erdős problems, Green's list, OEIS conjectures and the classics.</p><a href="https://github.com/google-deepmind/formal-conjectures">About formal-conjectures</a></article>
+    <article><h3>The classics too</h3><p>${fmtN(nClassic)} long-standing problems: the Erdős problems, Green's list, OEIS conjectures, the Millennium problems. ${fmtN(nFc)} of them already have a Lean statement from Google DeepMind's formal-conjectures.</p><a href="https://github.com/google-deepmind/formal-conjectures">About formal-conjectures</a></article>
     <article><h3>Honest labels</h3><p>Each problem says whether its statement is formal, whether anyone searched for prior work, and whether it needs the paper to be read.</p><a href="${link('', 'about/')}">What the labels mean</a></article>
   </div>
 </section>
@@ -261,7 +262,7 @@ const srcLabel = (p) => (p.source === 'arxiv' ? `arXiv:${p.arxiv}` : 'formal-con
     <input type="search" id="q" placeholder="Search title, author, arXiv id, name" autocomplete="off">
     <select id="f-area" aria-label="Field"><option value="">All fields</option>${areas.map((a, i) => `<option value="${i}">${esc(a.n)} (${a.c})</option>`).join('')}</select>
     <select id="f-sub" aria-label="Subfield"><option value="">All subfields</option></select>
-    <select id="f-src" aria-label="Source"><option value="">Any source</option><option value="0">arXiv papers</option><option value="1">formal-conjectures</option></select>
+    <select id="f-src" aria-label="Source"><option value="">Any source</option><option value="0">arXiv papers</option><option value="1">Classic problem lists</option></select>
     <select id="f-status" aria-label="Status"><option value="">Any status</option><option value="0">Open</option><option value="1">Settled in Lean</option></select>
     <label class="check"><input type="checkbox" id="f-self"> Self-contained</label>
   </form>
@@ -299,6 +300,7 @@ const srcLabel = (p) => (p.source === 'arxiv' ? `arXiv:${p.arxiv}` : 'formal-con
   <p class="lede">${esc(cfg.name)} lists open problems from recent arXiv papers and from existing formal libraries, and settles them with machine-checked proofs that go back to the authors.</p>
   <h2>Where the problems come from</h2>
   <p><strong>arXiv, daily.</strong> We read the new papers in mathematics and nearby fields and extract what the authors state as a conjecture or open problem. An agent rewrites each one as a self-contained statement. The original LaTeX is kept next to it so you can compare.</p>
+  <p><strong>The Erdős problems.</strong> Open Erdős problems are listed using the metadata of the <a href="https://github.com/teorth/erdosproblems">Erdős problems database</a> (Apache 2.0). Statements that are not yet in a formal library are linked at erdosproblems.com, not copied.</p>
   <p><strong>formal-conjectures.</strong> Open problems that already have a Lean 4 statement in <a href="https://github.com/google-deepmind/formal-conjectures">google-deepmind/formal-conjectures</a> are included with their statement copied verbatim and a link to the exact commit. That project is licensed under Apache 2.0; its authors are not affiliated with this site.</p>
   <h2>What the labels mean</h2>
   <ul class="defs">
@@ -344,7 +346,7 @@ if (!PREVIEW) {
   ${p.abstract ? `<details class="abstract"><summary>Abstract</summary><p>${esc(p.abstract)}</p></details>` : ''}
   <h2>${p.problems.length} problem${p.problems.length > 1 ? 's' : ''}</h2>
   ${p.problems.map((q) => OL.problemHtml(q, cfg)).join('\n')}
-  ${p.origin ? `<p class="origin">Statements from <a href="${esc(p.origin.url)}">${esc(p.origin.name)}</a>, ${esc(p.origin.license)}.</p>` : ''}
+  ${p.origin ? `<p class="origin">Source: <a href="${esc(p.origin.url)}">${esc(p.origin.name)}</a>, ${esc(p.origin.license)}.</p>` : ''}
 </div>`;
     write(`p/${p.key}/index.html`, page({ title: p.title, root: '../../', body, scripts: ['app.js'], desc: `${p.problems.length} open problem(s): ${p.title}` }));
   }

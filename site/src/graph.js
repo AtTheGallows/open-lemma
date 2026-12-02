@@ -12,8 +12,8 @@
   if (!gl) { hero.classList.add('no-gl'); return; }
 
   // field colours, tuned for additive light on a dark ground
-  const HUES = [[0.42, 0.56, 1.0], [0.25, 0.86, 0.78], [0.98, 0.45, 0.78], [1.0, 0.6, 0.32], [0.66, 0.6, 1.0], [0.45, 0.88, 0.5], [0.8, 0.55, 1.0], [0.95, 0.8, 0.4], [0.35, 0.78, 1.0], [1.0, 0.5, 0.55]];
-  const GOLD = [1.0, 0.74, 0.22];
+  const HUES = [[0.94, 0.08, 0.16], [0.80, 0.04, 0.11], [1.0, 0.26, 0.27], [0.66, 0.02, 0.09], [0.98, 0.16, 0.22], [0.88, 0.06, 0.15], [1.0, 0.36, 0.34], [0.74, 0.04, 0.12], [0.96, 0.12, 0.2], [0.58, 0.02, 0.08]];
+  const GOLD = [0.04, 0.04, 0.05]; // settled problems are drawn in ink
 
   // ---------- shaders ----------
   function prog(vs, fs) {
@@ -21,15 +21,15 @@
     [[gl.VERTEX_SHADER, vs], [gl.FRAGMENT_SHADER, fs]].forEach(function (s) { const o = gl.createShader(s[0]); gl.shaderSource(o, s[1]); gl.compileShader(o); if (!gl.getShaderParameter(o, gl.COMPILE_STATUS)) console.error(gl.getShaderInfoLog(o)); gl.attachShader(p, o); });
     gl.linkProgram(p); return p;
   }
-  const PV = 'attribute vec3 aPos;attribute vec3 aCol;attribute float aSize;attribute float aT;attribute float aSeed;uniform mat4 uM;uniform float uScale,uGrow,uTime,uNear,uFar;varying vec3 vCol;varying float vA;' +
-    'void main(){vec4 p=uM*vec4(aPos,1.);gl_Position=p;float g=smoothstep(aT,aT+.07,uGrow);float tw=.8+.2*sin(uTime*1.3+aSeed*50.);float fog=clamp((uFar-p.w)/(uFar-uNear),.12,1.);gl_PointSize=max(1.5,aSize*uScale/p.w)*(.4+.6*g);vCol=aCol;vA=g*tw*fog;}';
-  const PF = 'precision mediump float;varying vec3 vCol;varying float vA;void main(){float d=length(gl_PointCoord-.5)*2.;float core=smoothstep(.42,.0,d);float halo=pow(max(0.,1.-d),2.4)*.55;float a=(core+halo)*vA;gl_FragColor=vec4(mix(vCol,vec3(1.),core*.55)*a,a);}';
+  const PV = 'attribute vec3 aPos;attribute vec3 aCol;attribute float aSize;attribute float aT;attribute float aSeed;uniform mat4 uM;uniform float uScale,uGrow,uTime,uNear,uFar,uCap;varying vec3 vCol;varying float vA;' +
+    'void main(){vec4 p=uM*vec4(aPos,1.);gl_Position=p;float g=smoothstep(aT,aT+.07,uGrow);float tw=.86+.14*sin(uTime*1.3+aSeed*50.);float fog=clamp((uFar-p.w)/(uFar-uNear),.38,1.);float big=step(2.,aSeed);gl_PointSize=clamp(aSize*uScale/p.w,1.5,max(15.,aSize*.7)*uCap)*(.4+.6*g);vCol=aCol;vA=mix(g*tw*fog,g,big);}';
+  const PF = 'precision mediump float;varying vec3 vCol;varying float vA;void main(){float d=length(gl_PointCoord-.5)*2.;float core=smoothstep(.78,.52,d);float halo=pow(max(0.,1.-d),2.)*.22;float a=clamp(core+halo*(1.-core),0.,1.)*vA;gl_FragColor=vec4(vCol*a,a);}';
   const LV = 'attribute vec3 aPos;attribute vec4 aCol;attribute float aT;uniform mat4 uM;uniform float uGrow,uNear,uFar;varying vec4 vCol;' +
     'void main(){vec4 p=uM*vec4(aPos,1.);gl_Position=p;float g=smoothstep(aT,aT+.05,uGrow);float fog=clamp((uFar-p.w)/(uFar-uNear),.1,1.);vCol=vec4(aCol.rgb,aCol.a*g*fog);}';
   const LF = 'precision mediump float;varying vec4 vCol;void main(){gl_FragColor=vec4(vCol.rgb*vCol.a,vCol.a);}';
   const P = prog(PV, PF), L = prog(LV, LF);
   const loc = function (p, names, uni) { const o = {}; names.forEach(function (n) { o[n] = uni ? gl.getUniformLocation(p, n) : gl.getAttribLocation(p, n); }); return o; };
-  const pa = loc(P, ['aPos', 'aCol', 'aSize', 'aT', 'aSeed']), pu = loc(P, ['uM', 'uScale', 'uGrow', 'uTime', 'uNear', 'uFar'], true);
+  const pa = loc(P, ['aPos', 'aCol', 'aSize', 'aT', 'aSeed']), pu = loc(P, ['uM', 'uScale', 'uGrow', 'uTime', 'uNear', 'uFar', 'uCap'], true);
   const la = loc(L, ['aPos', 'aCol', 'aT']), lu = loc(L, ['uM', 'uGrow', 'uNear', 'uFar'], true);
   const pbuf = gl.createBuffer(), lbuf = gl.createBuffer();
   let nPts = 0, nLines = 0;
@@ -46,7 +46,7 @@
     const r = cv.getBoundingClientRect(); dpr = Math.min(window.devicePixelRatio || 1, 2);
     W = r.width; H = r.height; cv.width = Math.round(W * dpr); cv.height = Math.round(H * dpr); gl.viewport(0, 0, cv.width, cv.height);
   }
-  const overview = function () { return maxR * (W < 860 ? 2.3 : 1.9) * Math.max(1, (H / W) * 0.95); };
+  const overview = function () { return maxR * (W < 860 ? 2.1 : 1.56) * Math.max(1, (H / W) * 0.95); };
 
   function build() {
     const pts = [], lines = [];
@@ -60,29 +60,31 @@
     };
     let sd = 7; const rnd = function () { sd = (sd * 16807) % 2147483647; return sd / 2147483647; };
     // dust: faint far points that give the space depth
-    for (let i = 0; i < 1400; i++) { const r = maxR * (0.5 + rnd() * 2.2), th = rnd() * 6.283, ph = Math.acos(rnd() * 2 - 1); pts.push(r * Math.sin(ph) * Math.cos(th), r * Math.cos(ph) * 0.8, r * Math.sin(ph) * Math.sin(th), 0.55, 0.62, 0.85, 3 + rnd() * 5, rnd() * 0.5, rnd()); }
-    pt(0, 0, 0, [1, 1, 1], 130, 0.1); pt(0, 0, 0, [0.6, 0.7, 1], 420, 0.6);
+    for (let i = 0; i < 1400; i++) { const r = maxR * (0.5 + rnd() * 2.2), th = rnd() * 6.283, ph = Math.acos(rnd() * 2 - 1); pts.push(r * Math.sin(ph) * Math.cos(th), r * Math.cos(ph) * 0.8, r * Math.sin(ph) * Math.sin(th), 0.98, 0.62, 0.64, 3 + rnd() * 5, rnd() * 0.5, rnd()); }
+    pt(0, 0, 0, [0.94, 0.08, 0.16], 78, 0.1);
     cat.areas.forEach(function (a, i) {
-      const c = HUES[i % 10]; pt(a.x, a.y, a.z, c, 62, i / 10);
+      const c = HUES[i % 10]; pt(a.x, a.y, a.z, c, 40, i / 10);
       curve([0, 0, 0], [a.x, a.y, a.z], [(rnd() - 0.5) * 60, (rnd() - 0.5) * 60, (rnd() - 0.5) * 60], c, 0.75);
       curve([0, 0, 0], [a.x, a.y, a.z], [(rnd() - 0.5) * 90, (rnd() - 0.5) * 90, (rnd() - 0.5) * 90], c, 0.35);
     });
     cat.subs.forEach(function (s, i) {
       const a = cat.areas[s.a], c = HUES[s.a % 10], d = Math.hypot(s.x - a.x, s.y - a.y, s.z - a.z);
-      pt(s.x, s.y, s.z, c, 34, i / 97);
+      pt(s.x, s.y, s.z, c, 22, i / 97);
       const al = Math.hypot(a.x, a.y, a.z), bend = [a.x / al * d * 0.28 + (rnd() - 0.5) * d * 0.25, a.y / al * d * 0.28 + (rnd() - 0.5) * d * 0.25, a.z / al * d * 0.28 + (rnd() - 0.5) * d * 0.25];
-      curve([a.x, a.y, a.z], [s.x, s.y, s.z], bend, c, 0.5);
+      curve([a.x, a.y, a.z], [s.x, s.y, s.z], bend, c, 0.6);
     });
+    const late = [];
     cat.papers.forEach(function (p, i) {
       const s = cat.subs[p.s], c = HUES[s.a % 10];
-      seg([s.x, s.y, s.z], [p.x, p.y, p.z], c, 0.11);
-      pt(p.x, p.y, p.z, c, 9, rnd());
+      seg([s.x, s.y, s.z], [p.x, p.y, p.z], c, 0.2);
+      pt(p.x, p.y, p.z, c, 7, rnd());
       p.p.forEach(function (q, j) {
-        seg([p.x, p.y, p.z], [q[4], q[5], q[6]], c, 0.3);
-        if (q[1]) { pt(q[4], q[5], q[6], GOLD, 46, rnd()); pt(q[4], q[5], q[6], GOLD, 110, rnd()); } else pt(q[4], q[5], q[6], c, 21 + rnd() * 8, rnd());
+        seg([p.x, p.y, p.z], [q[4], q[5], q[6]], c, 0.5);
+        if (q[1]) late.push([q[4], q[5], q[6]]); else pt(q[4], q[5], q[6], c, 15 + rnd() * 7, rnd());
         pick.push([q[4], q[5], q[6], i, j]);
       });
     });
+    late.forEach(function (q) { pt(q[0], q[1], q[2], [1, 1, 1], 56, 5); pt(q[0], q[1], q[2], GOLD, 42, 5); });
     cat.areas.forEach(function (a, i) { let best = null; cat.subs.forEach(function (s) { if (s.a === i && (!best || s.c > best.c)) best = s; }); a.c3 = [best.x, best.y + best.r + 26, best.z]; });
     nPts = pts.length / 9; nLines = lines.length / 8;
     gl.bindBuffer(gl.ARRAY_BUFFER, pbuf); gl.bufferData(gl.ARRAY_BUFFER, new Float32Array(pts), gl.STATIC_DRAW);
@@ -147,7 +149,7 @@
       if (!dragging && !reduce && idle > 0 && !hover && selected < 0) cam.yaw += dt * (focus < 0 ? 0.045 : 0.02);
     }
     matrix();
-    gl.clearColor(0, 0, 0, 0); gl.clear(gl.COLOR_BUFFER_BIT); gl.disable(gl.DEPTH_TEST); gl.enable(gl.BLEND); gl.blendFunc(gl.ONE, gl.ONE);
+    gl.clearColor(0, 0, 0, 0); gl.clear(gl.COLOR_BUFFER_BIT); gl.disable(gl.DEPTH_TEST); gl.enable(gl.BLEND); gl.blendFunc(gl.ONE, gl.ONE_MINUS_SRC_ALPHA);
     const near = cam.dist - maxR * 0.9, far = cam.dist + maxR * 1.5, S = 4;
     gl.useProgram(L); gl.bindBuffer(gl.ARRAY_BUFFER, lbuf);
     gl.enableVertexAttribArray(la.aPos); gl.vertexAttribPointer(la.aPos, 3, gl.FLOAT, false, 32, 0);
@@ -161,17 +163,18 @@
     gl.enableVertexAttribArray(pa.aSize); gl.vertexAttribPointer(pa.aSize, 1, gl.FLOAT, false, 9 * S, 24);
     gl.enableVertexAttribArray(pa.aT); gl.vertexAttribPointer(pa.aT, 1, gl.FLOAT, false, 9 * S, 28);
     gl.enableVertexAttribArray(pa.aSeed); gl.vertexAttribPointer(pa.aSeed, 1, gl.FLOAT, false, 9 * S, 32);
-    gl.uniformMatrix4fv(pu.uM, false, M); gl.uniform1f(pu.uScale, H * dpr * 0.56); gl.uniform1f(pu.uGrow, grow * 1.1); gl.uniform1f(pu.uTime, reduce ? 0 : now / 1000); gl.uniform1f(pu.uNear, near); gl.uniform1f(pu.uFar, far);
+    gl.uniformMatrix4fv(pu.uM, false, M); gl.uniform1f(pu.uScale, H * dpr * 0.56); gl.uniform1f(pu.uCap, dpr); gl.uniform1f(pu.uGrow, grow * 1.1); gl.uniform1f(pu.uTime, reduce ? 0 : now / 1000); gl.uniform1f(pu.uNear, near); gl.uniform1f(pu.uFar, far);
     gl.drawArrays(gl.POINTS, 0, nPts);
     place(near, far);
   }
   function place(near, far) {
-    const boxes = [];
+    const boxes = [], h1 = document.querySelector('.hero-copy h1');
+    if (h1 && focus < 0 && W >= 860) { const r = h1.getBoundingClientRect(), o = cv.getBoundingClientRect(); boxes.push([(r.left + r.right) / 2 - o.left, (r.top + r.bottom) / 2 - o.top, r.width / 2 + 10, r.height / 2 + 12]); }
     const put = function (e, x, y, z, show, dy, avoid) {
       const p = show ? project(x, y, z) : null, hw = e._w || (e._w = e.offsetWidth / 2 + 4);
       if (!p || p[0] < -40 || p[0] > W + 40 || p[1] < 10 || p[1] > H - 10) { e.style.opacity = 0; e.style.pointerEvents = 'none'; return; }
       const X = Math.max(hw + 6, Math.min(W - hw - 6, p[0])), Y = p[1] + (dy || 0);
-      if (avoid) { if (boxes.some(function (b) { return Math.abs(b[0] - X) < b[2] + hw && Math.abs(b[1] - Y) < 22; })) { e.style.opacity = 0; e.style.pointerEvents = 'none'; return; } boxes.push([X, Y, hw]); }
+      if (avoid) { if (boxes.some(function (b) { return Math.abs(b[0] - X) < b[2] + hw && Math.abs(b[1] - Y) < (b[3] || 22); })) { e.style.opacity = 0; e.style.pointerEvents = 'none'; return; } boxes.push([X, Y, hw]); }
       const depth = Math.max(0.35, Math.min(1, (far - p[2]) / (far - near) * 1.25));
       e.style.transform = 'translate(' + X.toFixed(1) + 'px,' + Y.toFixed(1) + 'px) translate(-50%,-50%)';
       e.style.opacity = (depth * Math.min(1, Math.max(0, grow * 3 - 1.6))).toFixed(2); e.style.pointerEvents = 'auto';
