@@ -87,7 +87,12 @@ const subs = [];
     a.x = a.dir[0] * 105; a.y = a.dir[1] * 105; a.z = a.dir[2] * 105;
     const list = [...a.subs.values()].sort((x, y2) => y2.c - x.c);
     list.forEach((s, j) => {
-      s.area = i; s.idx = subs.length; s.dense = s.papers[0].source === 'oeis'; s.r = (s.dense ? 5.6 : 10.5) * Math.cbrt(s.papers.length) + 12;
+      s.area = i; s.idx = subs.length;
+      // The map shows a sample: every settled paper, then an even spread, growing with the square root of the subfield so the picture keeps its shape at any size.
+      s.all = s.papers; for (const p of s.all) p.sub = s.idx;
+      const keep = Math.min(s.all.length, Math.max(3, Math.round(4 * Math.cbrt(s.all.length)))), fixed = s.all.filter((p) => p.problems.some(settled)), rest = s.all.filter((p) => !p.problems.some(settled));
+      s.papers = fixed.concat(Array.from({ length: Math.max(0, keep - fixed.length) }, (_, k) => rest[Math.floor((k * rest.length) / Math.max(1, keep - fixed.length))]).filter(Boolean));
+      s.r = 10.5 * Math.cbrt(s.papers.length) + 12;
       const j3 = inBall(), spread = Math.min(0.95, 0.25 + list.length * 0.045);
       const d = norm([a.dir[0] + j3[0] * spread, a.dir[1] + j3[1] * spread * 0.8, a.dir[2] + j3[2] * spread]);
       const dist = 190 + (1 - j / Math.max(1, list.length - 1)) * 190 + rnd() * 40;
@@ -107,10 +112,10 @@ const subs = [];
     s.papers.sort((p, q) => (p.date < q.date ? 1 : -1));
     s.papers.forEach((p) => {
       const v = inBall(), rr = s.r - 8;
-      p.x = s.x + v[0] * rr; p.y = s.y + v[1] * rr; p.z = s.z + v[2] * rr; p.sub = s.idx;
+      p.x = s.x + v[0] * rr; p.y = s.y + v[1] * rr; p.z = s.z + v[2] * rr; p.onMap = true;
       const out = norm([p.x - s.x, p.y - s.y, p.z - s.z]);
       p.problems.forEach((q, j) => {
-        const w = inBall(), len = s.dense ? 1.5 + j * 1.5 : 5 + j * 2.4;
+        const w = inBall(), len = 5 + j * 2.4;
         q.x = p.x + (out[0] + w[0] * 0.7) * len; q.y = p.y + (out[1] + w[1] * 0.7) * len; q.z = p.z + (out[2] + w[2] * 0.7) * len;
       });
     });
@@ -125,18 +130,24 @@ const catalog = {
   areas: areas.map((a) => ({ n: a.n, c: a.c, x: r1(a.x), y: r1(a.y), z: r1(a.z) })),
   subs: subs.map((s) => ({ n: s.n, a: s.area, c: s.c, x: r1(s.x), y: r1(s.y), z: r1(s.z), r: r1(s.r) })),
   papers: papers.map((p) => ({
-    k: p.key, t: p.title.length > 120 ? p.title.slice(0, 117).replace(/\s+\S*$/, '') + '…' : p.title, au: OL.authorsShort(p.authors), d: p.date, s: p.sub, f: srcFlag(p), x: r1(p.x), y: r1(p.y), z: r1(p.z),
-    p: p.problems.map((q) => [q.id.split('-').pop(), statusCode(q), flags(q), q.attribution || q.label && p.source !== 'arxiv' && q.label || 0, r1(q.x), r1(q.y), r1(q.z)]),
+    k: p.key, t: p.title.length > 120 ? p.title.slice(0, 117).replace(/\s+\S*$/, '') + '…' : p.title, au: OL.authorsShort(p.authors), d: p.date, s: p.sub, f: srcFlag(p),
+    p: p.problems.map((q) => [q.id.split('-').pop(), statusCode(q), flags(q), q.attribution || q.label && p.source !== 'arxiv' && q.label || 0]),
   })),
+};
+// The map: only the sampled papers, with their positions and their index in the full catalog.
+const mapData = {
+  areas: catalog.areas, subs: catalog.subs,
+  papers: papers.map((p, i) => (p.onMap ? { i, k: p.key, t: p.title.length > 72 ? p.title.slice(0, 70).replace(/\s+\S*$/, '') + '…' : p.title, s: p.sub, f: srcFlag(p), x: r1(p.x), y: r1(p.y), z: r1(p.z), p: p.problems.slice(0, 4).map((q) => [q.id.split('-').pop(), statusCode(q), 0, q.attribution || 0, r1(q.x), r1(q.y), r1(q.z)]) } : null)).filter(Boolean),
 };
 
 // ---------- output helpers
 fs.rmSync(DIST, { recursive: true, force: true });
 const write = (rel, data) => { const f = path.join(DIST, rel); fs.mkdirSync(path.dirname(f), { recursive: true }); fs.writeFileSync(f, data); };
 const copy = (from, rel) => { const f = path.join(DIST, rel); fs.mkdirSync(path.dirname(f), { recursive: true }); fs.copyFileSync(from, f); };
-const strip = (k, v) => (k === 'x' || k === 'y' || k === 'z' || k === 'sub' ? undefined : v);
+const strip = (k, v) => (k === 'x' || k === 'y' || k === 'z' || k === 'sub' || k === 'onMap' || k === 'bulk' ? undefined : v);
 
 write('data/catalog.json', JSON.stringify(catalog));
+write('data/map.json', JSON.stringify(mapData));
 for (let i = 0; i < papers.length; i += CHUNK) {
   const o = {};
   for (const p of papers.slice(i, i + CHUNK)) o[p.key] = p;

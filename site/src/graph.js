@@ -2,7 +2,8 @@
    every open problem a point of light. Plain WebGL, no dependencies. */
 (function () {
   const OL = window.OL, root = window.OL_ROOT || '';
-  OL.data = fetch(root + 'data/catalog.json' + ((window.OL_CFG || {}).v ? '?v=' + window.OL_CFG.v : '')).then(function (r) { return r.json(); });
+  // The map is symbolic: a fixed-size sample of the catalog (data/map.json), so it draws the same however large the catalog grows.
+  const MAP = fetch(root + 'data/map.json' + ((window.OL_CFG || {}).v ? '?v=' + window.OL_CFG.v : '')).then(function (r) { return r.json(); });
   const cv = document.getElementById('graph');
   if (!cv) return;
   const hero = cv.parentNode, tip = document.getElementById('tip'), hint = document.getElementById('hint');
@@ -123,7 +124,7 @@
     const late = [];
     cat.papers.forEach(function (p, i) {
       const s = cat.subs[p.s], c = HUES[s.a % 10];
-      const fine = p.f === 2; // OEIS comments: a fine cloud of points with no edges
+      const fine = false;
       if (!fine) { seg([s.x, s.y, s.z], [p.x, p.y, p.z], c, 0.2); pt(p.x, p.y, p.z, c, 7, rnd()); }
       p.p.forEach(function (q, j) {
         if (!fine) seg([p.x, p.y, p.z], [q[4], q[5], q[6]], c, 0.5);
@@ -268,7 +269,7 @@
   });
   const up = function (e) {
     const p = pos(e); ptrs.delete(e.pointerId); pinch = 0; cv.classList.remove('is-drag'); const was = dragging; dragging = false;
-    if (!moved && was && cat && e.type === 'pointerup') { const h = hit(p[0], p[1]); if (h) { selected = h.i; if (hint) hint.classList.add('is-off'); OL.openPaper && OL.openPaper(h.i, cat.papers[h.i].p[h.j][0]); } }
+    if (!moved && was && cat && e.type === 'pointerup') { const h = hit(p[0], p[1]); if (h) { selected = h.i; if (hint) hint.classList.add('is-off'); OL.openPaper && OL.openPaper(cat.papers[h.i].i, cat.papers[h.i].p[h.j][0]); } }
   };
   cv.addEventListener('pointerup', up); cv.addEventListener('pointercancel', up);
   cv.addEventListener('pointerleave', function () { hover = null; showTip(null); cv.classList.remove('is-hit'); });
@@ -285,5 +286,5 @@
   window.addEventListener('resize', function () { resize(); if (cat) tourInit(); if (focus < 0 && !tourOn) goal.dist = overview(); });
   if ('IntersectionObserver' in window) new IntersectionObserver(function (es) { visible = es[0].isIntersecting; }).observe(cv);
   resize();
-  OL.data.then(function (c) { cat = c; build(); tourInit(); goal.dist = overview(); cam.dist = goal.dist; hero.classList.add('is-ready'); requestAnimationFrame(frame); });
+  MAP.then(function (c) { cat = c; build(); tourInit(); goal.dist = overview(); cam.dist = goal.dist; hero.classList.add('is-ready'); requestAnimationFrame(frame); });
 })();
