@@ -90,7 +90,7 @@ const subs = [];
       s.area = i; s.idx = subs.length;
       // The map shows a sample: every settled paper, then an even spread, growing with the square root of the subfield so the picture keeps its shape at any size.
       s.all = s.papers; for (const p of s.all) p.sub = s.idx;
-      const keep = Math.min(s.all.length, Math.max(3, Math.round(4 * Math.cbrt(s.all.length)))), fixed = s.all.filter((p) => p.problems.some(settled)), rest = s.all.filter((p) => !p.problems.some(settled));
+      const keep = Math.min(s.all.length, Math.max(4, Math.min(260, Math.round(3 * Math.sqrt(s.all.length))))), fixed = s.all.filter((p) => p.problems.some(settled)), rest = s.all.filter((p) => !p.problems.some(settled));
       s.papers = fixed.concat(Array.from({ length: Math.max(0, keep - fixed.length) }, (_, k) => rest[Math.floor((k * rest.length) / Math.max(1, keep - fixed.length))]).filter(Boolean));
       s.r = 10.5 * Math.cbrt(s.papers.length) + 12;
       const j3 = inBall(), spread = Math.min(0.95, 0.25 + list.length * 0.045);
