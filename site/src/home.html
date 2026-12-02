@@ -21,8 +21,8 @@ body { font: 400 16px/1.5 var(--sans); }
 .btn.lg { height: 52px; padding: 0 26px; font-size: 16.5px; border-radius: 14px; } .btn.ghost { background: #fff; color: var(--ink); box-shadow: inset 0 0 0 1px var(--line-2), 0 1px 2px rgba(10, 10, 11, .05); } .btn.ghost:hover { background: var(--surface); }
 .btn.inv { background: #fff; color: var(--ink); box-shadow: none; } .btn.inv:hover { background: #ececee; }
 .hero { position: relative; text-align: center; padding-block: 0 0; overflow: clip; }
-.stage { position: relative; height: clamp(340px, 50vh, 520px); margin-bottom: -56px; background: radial-gradient(50% 70% at 50% 46%, rgba(240, 20, 42, .08), rgba(240, 20, 42, .02) 55%, transparent 80%); }
-.stage::after { content: ""; position: absolute; inset: auto 0 0; height: 110px; background: linear-gradient(0deg, #fff 12%, rgba(255, 255, 255, 0)); pointer-events: none; }
+.stage { position: relative; height: clamp(440px, 70vh, 780px); margin-bottom: -84px; background: radial-gradient(46% 62% at 50% 46%, rgba(240, 20, 42, .16), rgba(240, 20, 42, .05) 50%, transparent 78%); }
+.stage::after { content: ""; position: absolute; inset: auto 0 0; height: 150px; background: linear-gradient(0deg, #fff 12%, rgba(255, 255, 255, 0)); pointer-events: none; }
 #graph { position: absolute; inset: 0; width: 100%; height: 100%; display: block; cursor: grab; touch-action: pan-y; opacity: 0; transition: opacity 1.2s; } .stage.is-ready #graph { opacity: 1; } #graph.is-drag { cursor: grabbing; } #graph.is-hit { cursor: pointer; }
 .labels { position: absolute; inset: 0; pointer-events: none; overflow: hidden; }
 .lab { position: absolute; left: 0; top: 0; white-space: nowrap; opacity: 0; will-change: transform, opacity; font: 500 12.5px var(--sans); background: none; border: 0; padding: 4px 8px; color: var(--ink); text-shadow: 0 0 6px #fff, 0 0 12px #fff, 0 0 2px #fff; border-radius: 999px; }
@@ -34,7 +34,7 @@ body { font: 400 16px/1.5 var(--sans); }
 .hero .sub { position: relative; margin: clamp(14px, 1.8vw, 22px) auto 0; max-width: 30ch; font-size: clamp(17px, 1.7vw, 21px); line-height: 1.4; color: var(--soft); text-wrap: balance; }
 .hero .acts { position: relative; display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; margin-top: 24px; }
 .deck { margin: clamp(44px, 6vw, 80px) auto 0; max-width: 1040px; text-align: left; position: relative; }
-.deck::before, .deck::after { content: ""; position: absolute; left: 24px; right: 24px; height: 100%; border-radius: 28px; background: #fff; box-shadow: 0 0 0 1px var(--line); top: 10px; z-index: -1; } .deck::after { left: 48px; right: 48px; top: 20px; z-index: -2; }
+.deck::before, .deck::after { content: ""; position: absolute; left: 24px; right: 24px; bottom: 48px; border-radius: 28px; background: #fff; box-shadow: 0 0 0 1px var(--line); top: 10px; z-index: -1; } .deck::after { left: 48px; right: 48px; top: 20px; bottom: 38px; z-index: -2; }
 .card { border-radius: 28px; background: #fff; box-shadow: 0 0 0 1px rgba(10, 10, 11, .08), 0 2px 4px rgba(10, 10, 11, .04), 0 40px 80px -40px rgba(10, 10, 11, .3); display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); overflow: hidden; min-height: 400px; }
 .card-l { padding: clamp(24px, 3.4vw, 44px); display: flex; flex-direction: column; min-width: 0; }
 .count { font: 500 13px var(--mono); color: var(--muted); font-variant-numeric: tabular-nums; } .count b { color: var(--ink); font-weight: 500; }
@@ -47,8 +47,8 @@ body { font: 400 16px/1.5 var(--sans); }
 .trail li::before { content: ""; position: absolute; left: 0; top: 5px; width: 11px; height: 11px; border-radius: 50%; background: var(--red); } .trail li::after { content: ""; position: absolute; left: 5px; top: 20px; bottom: 2px; width: 1px; background: rgba(255, 255, 255, .22); } .trail li:last-child::after { display: none; }
 .trail li.wait::before { background: none; box-shadow: inset 0 0 0 1.5px rgba(255, 255, 255, .5); }
 .trail b { display: block; font: 600 17px/1.25 var(--tight); letter-spacing: -.01em; } .trail span { display: block; margin-top: 3px; font: 400 12.5px var(--mono); color: rgba(255, 255, 255, .55); }
-.ticks { display: flex; gap: 6px; margin-top: 22px; align-items: center; } .ticks button { flex: 1; height: 18px; border: 0; background: none; padding: 0; position: relative; } .ticks button::before { content: ""; position: absolute; left: 0; right: 0; top: 8px; height: 3px; border-radius: 2px; background: var(--line-2); } .ticks button[aria-current=true]::before { background: var(--red); }
-.arrows { display: flex; gap: 6px; margin-left: 10px; } .arrows button { width: 36px; height: 36px; border-radius: 50%; border: 0; background: #fff; box-shadow: inset 0 0 0 1px var(--line-2); font-size: 16px; line-height: 1; } .arrows button:hover { background: var(--surface); }
+.ticks { display: flex; gap: 6px; margin-top: 22px; align-items: center; } .ticks [data-k] { flex: 1; min-width: 0; height: 18px; border: 0; background: none; padding: 0; position: relative; cursor: pointer; } .ticks [data-k]::before { content: ""; position: absolute; left: 0; right: 0; top: 8px; height: 3px; border-radius: 2px; background: var(--line-2); } .ticks [data-k][aria-current=true]::before { background: var(--red); }
+.arrows { display: flex; gap: 6px; margin-left: 10px; flex: none; } .arrows button { flex: none; width: 36px; height: 36px; padding: 0; border-radius: 50%; border: 0; background: #fff; color: var(--ink, #0a0a0a); box-shadow: inset 0 0 0 1px var(--line-2); display: grid; place-items: center; cursor: pointer; } .arrows svg { width: 16px; height: 16px; display: block; } .arrows button:hover { background: var(--surface); }
 .card.swap .card-l > *, .card.swap .trail { animation: in .45s var(--ease) both; } @keyframes in { from { opacity: 0; transform: translateY(10px); } }
 .nums { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); margin-top: clamp(64px, 9vw, 120px); border-block: 1px solid var(--line); }
 .nums div { padding: clamp(24px, 3.4vw, 44px) 0; text-align: center; } .nums div + div { border-left: 1px solid var(--line); }
@@ -134,7 +134,7 @@ body { font: 400 16px/1.5 var(--sans); }
 <footer class="foot"><span>{{NAME}}. Problems from arXiv, formal-conjectures (Google DeepMind), the Erdős problems database, the OEIS and Wikipedia (CC BY-SA 4.0).</span><span><a href="{{ABOUT}}">How it works</a> · <a href="{{AGENTS}}">For agents</a> · <a href="{{REPO}}">GitHub</a></span></footer></div>
 </main>
 <script src="assets/katex/katex.min.js"></script><script src="assets/katex/auto-render.min.js"></script>
-<script>window.OL_ROOT = ""; window.OL_CFG = {{CFG}}; window.OL_GRAPH = { off: 0, oy: window.innerWidth < 700 ? 0.02 : -0.04, zoom: window.innerWidth < 700 ? 1.4 : 1.22 };</script>
+<script>window.OL_ROOT = ""; window.OL_CFG = {{CFG}}; window.OL_GRAPH = { off: 0, oy: window.innerWidth < 700 ? 0.02 : 0.03, zoom: window.innerWidth < 700 ? 1.5 : 1.36 };</script>
 <script src="assets/shared.js"></script><script src="assets/graph.js"></script><script src="assets/kit.js"></script>
 <script>
 (function () {
@@ -147,22 +147,26 @@ body { font: 400 16px/1.5 var(--sans); }
     $('s-papers').textContent = PK.fmt(c.papers.filter(function (p) { return !p.f; }).length); $('c-t').textContent = pad(c.settled.length);
     // result deck
     const card = $('card'), ticks = $('ticks'); let k = 0, timer = 0, hold = false;
-    ticks.innerHTML = c.settled.map(function (s, i) { return '<button aria-label="Result ' + (i + 1) + '" data-k="' + i + '"></button>'; }).join('') + '<span class="arrows"><button data-d="-1" aria-label="Previous result">←</button><button data-d="1" aria-label="Next result">→</button></span>';
+    ticks.innerHTML = c.settled.map(function (s, i) { return '<button aria-label="Result ' + (i + 1) + '" data-k="' + i + '"></button>'; }).join('') + '<span class="arrows"><button data-d="-1" aria-label="Previous result"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 8H3M7 4L3 8l4 4"/></svg></button><button data-d="1" aria-label="Next result"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></button></span>';
     const show = function (n, user) {
       k = (n + c.settled.length) % c.settled.length; const s = c.settled[k], p = c.papers[s.i];
-      $('c-n').textContent = pad(k + 1); $('c-v').textContent = s.verdict + '.'; $('c-v').className = 'verdict' + (s.proved ? ' p' : ''); $('c-name').textContent = s.name; $('c-paper').textContent = 'Paper by ' + s.authors;
+      $('c-n').textContent = pad(k + 1); $('c-v').textContent = s.verdict + '.'; $('c-v').className = 'verdict' + (s.proved ? ' p' : ''); $('c-name').textContent = s.name; PK.tex($('c-name')); $('c-paper').textContent = 'Paper by ' + s.authors;
       $('c-read').href = s.url; $('c-lean').href = s.lean;
       $('c-trail').innerHTML = '<li><b>Stated in a paper</b><span>arXiv:' + esc(p.k) + ', ' + PK.date(p.d) + '</span></li><li><b>Settled in Lean 4</b><span>compiles, no extra axioms</span></li>' + (s.sent ? '<li><b>Sent to the authors</b><span>waiting for their reply</span></li>' : '<li class="wait"><b>Going to the authors</b><span>not sent yet</span></li>');
       [].forEach.call(ticks.querySelectorAll('[data-k]'), function (b, i) { b.setAttribute('aria-current', i === k); });
       card.classList.remove('swap'); void card.offsetWidth; card.classList.add('swap'); if (user) hold = true;
     };
+    // every result gets the same card height, so the arrows never move under the pointer
+    const fit = function () { const at = k; card.style.minHeight = ''; let h = 0; for (let i = 0; i < c.settled.length; i++) { show(i); h = Math.max(h, card.offsetHeight); } card.style.minHeight = h + 'px'; show(at); card.classList.remove('swap'); };
+    let fw = 0; const refit = function () { if (innerWidth !== fw) { fw = innerWidth; fit(); } }; addEventListener('resize', refit); if (document.fonts && document.fonts.ready) document.fonts.ready.then(fit);
+    card.tabIndex = 0; card.addEventListener('keydown', function (e) { if (e.target !== card) return; if (e.key === 'ArrowRight') show(k + 1, true); else if (e.key === 'ArrowLeft') show(k - 1, true); });
     ticks.addEventListener('click', function (e) { const b = e.target.closest('button'); if (!b) return; show(b.dataset.k != null ? +b.dataset.k : k + +b.dataset.d, true); });
     card.addEventListener('pointerenter', function () { hold = true; }); card.addEventListener('focusin', function () { hold = true; });
     // live: real catalog activity, newest first
     const days = {}; c.papers.forEach(function (p) { if (p.f) return; const d = days[p.d] || (days[p.d] = { n: 0, m: 0 }); d.m++; d.n += p.p.length; });
     const feed = c.settled.slice(0, 3).map(function (s) { return '<li><span class="tag' + (s.proved ? ' k' : '') + '">' + (s.proved ? 'Proved' : 'Disproved') + '</span><button data-i="' + s.i + '" data-j="' + s.j + '"><b>' + esc(s.name) + '</b><small>' + esc(s.solver) + ' with ' + esc(s.agent) + '</small></button></li>'; })
       .concat(Object.keys(days).sort().reverse().slice(0, 3).map(function (d) { return '<li><span class="tag n">' + PK.date(d).replace(/ \d{4}$/, '') + '</span><span><b>' + days[d].n + ' new problems</b><small>from ' + days[d].m + ' arXiv papers</small></span></li>'; }));
-    $('feed').innerHTML = feed.join(''); $('live-n').textContent = 'catalog read through ' + PK.date(c.latest || c.papers[0].d);
+    $('feed').innerHTML = feed.join(''); PK.tex($('feed')); $('live-n').textContent = 'catalog read through ' + PK.date(c.latest || c.papers[0].d);
     $('feed').addEventListener('click', function (e) { const b = e.target.closest('[data-i]'); if (b) PK.open(+b.dataset.i, +b.dataset.j); });
     // leaderboard: built from the settled results; empty places say so
     const by = {}; c.settled.forEach(function (s) { const o = by[s.solver] || (by[s.solver] = { name: s.solver, agent: s.agent, n: 0, p: 0 }); o.n++; if (s.proved) o.p++; });
@@ -182,7 +186,7 @@ body { font: 400 16px/1.5 var(--sans); }
     const pick = []; for (let i = 0; i < c.papers.length && pick.length < 28; i++) { const p = c.papers[i]; if (!p.f && p.t.indexOf('$') < 0 && p.t.length < 72 && !p.p[0][1]) pick.push(i); }
     const pill = function (i) { const p = c.papers[i]; return '<button class="pill" data-i="' + i + '"><b>' + PK.t(p.t) + '</b><small>' + esc(c.subs[p.s].n) + '</small></button>'; };
     const rows = document.querySelectorAll('.row'), half = Math.ceil(pick.length / 2);
-    [pick.slice(0, half), pick.slice(half)].forEach(function (list, n) { const h = list.map(pill).join(''); rows[n].innerHTML = h + h; if (reduce) rows[n].style.animation = 'none'; });
+    [pick.slice(0, half), pick.slice(half)].forEach(function (list, n) { const h = list.map(pill).join(''); rows[n].innerHTML = h + h; PK.tex(rows[n]); if (reduce) rows[n].style.animation = 'none'; });
     [].forEach.call(rows, function (r) { [].slice.call(r.children, r.children.length / 2).forEach(function (b) { b.tabIndex = -1; b.setAttribute('aria-hidden', 'true'); }); });
     $('belt').addEventListener('click', function (e) { const b = e.target.closest('[data-i]'); if (b) PK.open(+b.dataset.i, 0); });
   });

@@ -213,7 +213,7 @@
     gl.enableVertexAttribArray(pa.aSize); gl.vertexAttribPointer(pa.aSize, 1, gl.FLOAT, false, 9 * S, 24);
     gl.enableVertexAttribArray(pa.aT); gl.vertexAttribPointer(pa.aT, 1, gl.FLOAT, false, 9 * S, 28);
     gl.enableVertexAttribArray(pa.aSeed); gl.vertexAttribPointer(pa.aSeed, 1, gl.FLOAT, false, 9 * S, 32);
-    gl.uniformMatrix4fv(pu.uM, false, M); gl.uniform1f(pu.uScale, H * dpr * 0.56); gl.uniform1f(pu.uCap, dpr); gl.uniform1f(pu.uGrow, grow * 1.1); gl.uniform1f(pu.uTime, reduce ? 0 : now / 1000); gl.uniform1f(pu.uNear, near); gl.uniform1f(pu.uFar, far);
+    gl.uniformMatrix4fv(pu.uM, false, M); gl.uniform1f(pu.uScale, H * dpr * 0.6); gl.uniform1f(pu.uCap, dpr); gl.uniform1f(pu.uGrow, grow * 1.1); gl.uniform1f(pu.uTime, reduce ? 0 : now / 1000); gl.uniform1f(pu.uNear, near); gl.uniform1f(pu.uFar, far);
     gl.drawArrays(gl.POINTS, 0, nPts);
     place(near, far);
   }
@@ -245,7 +245,7 @@
   function showTip(h, mx, my) {
     if (!h) { tip.hidden = true; return; }
     const p = cat.papers[h.i], q = p.p[h.j], s = cat.subs[p.s];
-    tip.innerHTML = '<b>' + OL.esc(p.t) + '</b><span>' + OL.esc(cat.areas[s.a].n) + ' / ' + OL.esc(s.n) + (q[3] ? ', ' + OL.esc(String(q[3]).split('.').pop().replace(/_/g, ' ')) : '') + (q[1] ? ', settled in Lean' : ', open') + '</span>';
+    tip.innerHTML = '<b>' + OL.esc(p.t) + '</b><span>' + OL.esc(cat.areas[s.a].n) + ' / ' + OL.esc(s.n) + (q[3] ? ', ' + OL.esc(String(q[3]).split('.').pop().replace(/_/g, ' ')) : '') + (q[1] ? ', settled in Lean' : ', open') + '</span>'; if (window.PK && PK.tex) PK.tex(tip.firstChild);
     tip.hidden = false; const tw = tip.offsetWidth, th = tip.offsetHeight; let x = mx + 16, y = my + 16;
     if (x + tw > W - 8) x = mx - tw - 14; if (y + th > H - 8) y = my - th - 14;
     tip.style.left = Math.max(8, x) + 'px'; tip.style.top = Math.max(8, y) + 'px';

@@ -37,6 +37,7 @@ code, pre { font-family: var(--mono); font-size: 0.86em; }
 .btn-ghost { background: #fff; color: var(--ink); border-color: var(--line-2); }
 .btn-ghost:hover { background: var(--surface); border-color: var(--ink); }
 @media (max-width: 720px) { .nav a:nth-child(2), .nav a:nth-child(3), .nav a:nth-child(4) { display: none; } }
+@media (max-width: 520px) { .nav a:not(.btn) { display: none; } .nav .btn { white-space: nowrap; } }
 
 /* hero */
 .hero { position: relative; height: clamp(640px, calc(100vh - 61px), 1040px); overflow: hidden; background: radial-gradient(70% 70% at 70% 48%, rgba(240, 20, 42, 0.07) 0%, rgba(240, 20, 42, 0.02) 45%, var(--bg) 75%); border-bottom: 1px solid var(--line); }
@@ -317,3 +318,13 @@ h1, h2 { font-family: var(--tight); font-weight: 700; letter-spacing: -.04em; } 
 .band .btn { background: #fff; color: var(--ink); box-shadow: none; margin-top: 16px; } .band .btn:hover { background: #ececee; }
 pre.guide { margin: 14px 0 0; padding: 18px 20px; background: var(--surface); border: 1px solid var(--line); border-radius: 12px; overflow-x: auto; font-size: 13px; line-height: 1.65; color: var(--soft); white-space: pre; }
 .guide-end { margin-top: 28px; font-weight: 500; }
+
+/* small screens: leaderboard and catalog rows stack instead of scrolling sideways */
+@media (max-width: 720px) {
+  .board { min-width: 0; display: block; } .board thead { display: none; } .board tbody { display: block; }
+  .board tr { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 14px; padding: 16px 18px; border-bottom: 1px solid var(--line); } .board tr:last-child { border-bottom: 0; }
+  .board td { padding: 0; border: 0; width: auto; } .board td:nth-child(2) { flex: 1; min-width: 0; } .board td:nth-child(3) { flex: none; width: auto; }
+  .board td:nth-child(3)::after { content: " settled"; color: var(--muted); font-size: 13px; } .board td:nth-child(4) { display: none; }
+  .board td:last-child { flex-basis: 100%; margin-top: 10px; }
+  .rows-cat li { flex-wrap: wrap; gap: 8px 16px; } .rows-cat li > a:first-child { flex-basis: 100%; } .rows .chips { justify-content: flex-start; max-width: none; }
+}

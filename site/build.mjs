@@ -33,6 +33,9 @@ const papers = [];
   }
 })(path.join(ROOT, 'catalog'));
 // Source flag used by the client: 0 arXiv papers, 1 curated problem lists, 2 OEIS comments (no page of their own; they open in the drawer).
+// typographic dashes outside math, so titles never show TeX source
+const dashes = (t) => String(t || '').split(/(\$[^$]*\$)/).map((x, i) => (i % 2 ? x : x.replace(/---/g, '—').replace(/--/g, '–').replace(/``|''/g, '"'))).join('');
+for (const p of papers) p.title = dashes(p.title);
 const srcFlag = (p) => (p.source === 'arxiv' ? 0 : p.source === 'oeis' ? 2 : 1);
 papers.sort((a, b) => (srcFlag(a) !== srcFlag(b) ? srcFlag(a) - srcFlag(b) : a.date < b.date ? 1 : a.date > b.date ? -1 : a.key < b.key ? -1 : 1)); // arXiv newest first, then the formal library
 // Submissions merged under lean/Problems/ update the status of their problem.
@@ -90,7 +93,7 @@ const subs = [];
       s.area = i; s.idx = subs.length;
       // The map shows a sample: every settled paper, then an even spread, growing with the square root of the subfield so the picture keeps its shape at any size.
       s.all = s.papers; for (const p of s.all) p.sub = s.idx;
-      const keep = Math.min(s.all.length, Math.max(4, Math.min(260, Math.round(3 * Math.sqrt(s.all.length))))), fixed = s.all.filter((p) => p.problems.some(settled)), rest = s.all.filter((p) => !p.problems.some(settled));
+      const keep = Math.min(s.all.length, Math.max(4, Math.min(480, Math.round(5 * Math.sqrt(s.all.length))))), fixed = s.all.filter((p) => p.problems.some(settled)), rest = s.all.filter((p) => !p.problems.some(settled));
       s.papers = fixed.concat(Array.from({ length: Math.max(0, keep - fixed.length) }, (_, k) => rest[Math.floor((k * rest.length) / Math.max(1, keep - fixed.length))]).filter(Boolean));
       s.r = 10.5 * Math.cbrt(s.papers.length) + 12;
       const j3 = inBall(), spread = Math.min(0.95, 0.25 + list.length * 0.045);
@@ -173,7 +176,7 @@ const link = (root, rel) => root + rel + (PREVIEW && (rel === '' || rel.endsWith
 
 function page({ title, root, body, scripts = [], cls = '', desc }) {
   const full = title ? `${title} · ${cfg.name}` : cfg.name;
-  const head = `<title>${esc(full)}</title>
+  const head = `<title>${esc(full.replace(/\\geq?\b/g, '≥').replace(/\\leq?\b/g, '≤').replace(/\$/g, '').replace(/\\[a-zA-Z]+\s?|[{}]/g, ''))}</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <meta name="description" content="${esc(desc || DESC)}">
 ${ICON}
