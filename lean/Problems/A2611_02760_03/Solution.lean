@@ -1,5 +1,5 @@
 import Problems.A2611_02760_03.Small
-import Problems.A2611_02760_03.Tournaments
+import Problems.A2611_02760_03.Four
 
 namespace Problems.A2611_02760_03
 
@@ -148,15 +148,16 @@ theorem outStarOrders (n : ℕ) (h : 2 ≤ n) :
     obtain ⟨a, ho, _, hi⟩ := forwardHost n hn
     exact ⟨a, ho, hi⟩
 
-/-- Exact nontrivial out-star orders and a simultaneous infinite family for every
-weakly connected three-vertex oriented pattern. -/
+/-- Exact nontrivial out-star orders, and a common host family for all five weakly
+connected three-vertex patterns and all four strongly connected four-vertex patterns. -/
 theorem solution :
     (∀ n : ℕ, 2 ≤ n →
       ((∃ a : Fin n → Fin n → Bool, IsOriented a ∧ Function.Injective (starCount a)) ↔
         6 ≤ n)) ∧
     (∀ k : ℕ, ∃ (V : Type) (_fv : Fintype V) (_de : DecidableEq V),
-      Fintype.card V = 10^(k+1) ∧ ∃ a : V → V → Bool, Tournaments.Tournament a ∧
-        ∀ p : Tournaments.Pattern, Function.Injective (Tournaments.twiceDegree p a)) :=
-  ⟨outStarOrders, Tournaments.simultaneous⟩
+      Fintype.card V = 10^(k+1) ∧ ∃ A : Matrix V V ℕ, Four.Tour A ∧
+        (∀ p : Tournaments.Pattern, Function.Injective (Tournaments.twiceDegree p (Four.arcsOf A))) ∧
+        (∀ p : Four.Pattern, Function.Injective (Four.sixLabelledDegree p A))) :=
+  ⟨outStarOrders, Four.simultaneous⟩
 
 end Problems.A2611_02760_03

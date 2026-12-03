@@ -14,6 +14,12 @@ private def triangle {V : Type} (a : V → V → Bool) (i j k : V) : ℕ :=
 def cycles {V : Type} [Fintype V] (a : V → V → Bool) (i : V) : ℕ :=
   ∑ j, ∑ k, triangle a i j k
 
+theorem cycles_sum {V : Type} [Fintype V] (a : V → V → Bool) (i : V) :
+    cycles a i = ∑ j, ∑ k, (a i j).toNat * (a j k).toNat * (a k i).toNat := by
+  have h : ∀ x y z : Bool, (if x && y && z then 1 else 0 : ℕ) =
+      x.toNat * y.toNat * z.toNat := by decide
+  simp only [cycles, triangle, h]
+
 private def base (i j : Fin 10) : Bool :=
   (([990, 532, 128, 150, 676, 847, 670, 290, 94, 396] : List ℕ).getD i 0).testBit j
 
@@ -191,18 +197,23 @@ private theorem degreeIdentity {V : Type} [Fintype V] [DecidableEq V] (p : Patte
   simpa only [twiceDegree, pairCount, Finset.sum_add_distrib, ← Finset.mul_sum,
     swapped, cycles] using eq
 
-/-- The same tournaments work simultaneously for all five patterns. -/
-theorem simultaneous (k : ℕ) : ∃ (V : Type) (_fv : Fintype V) (_de : DecidableEq V),
-    Fintype.card V = 10^(k+1) ∧ ∃ a : V → V → Bool,
-      Tournament a ∧ ∀ p : Pattern, Function.Injective (twiceDegree p a) := by
-  classical
-  obtain ⟨V, fv, size, a, ha, hi⟩ := powers k
-  refine ⟨V, fv, inferInstance, size, a, ha, ?_⟩
+theorem patterns_of_cycles {V : Type} [Fintype V] [DecidableEq V] {a : V → V → Bool}
+    (ha : Tournament a) (hi : Function.Injective (cycles a)) :
+    ∀ p : Pattern, Function.Injective (twiceDegree p a) := by
   intro p v w eq
   apply hi
   have hv := degreeIdentity p ha v
   have hw := degreeIdentity p ha w
   rw [samePairs v w, eq] at hv
   cases p <;> simp [baseline, gain, loss] at hv hw <;> omega
+
+/-- The same tournaments work simultaneously for all five patterns. -/
+theorem simultaneous (k : ℕ) : ∃ (V : Type) (_fv : Fintype V) (_de : DecidableEq V),
+    Fintype.card V = 10^(k+1) ∧ ∃ a : V → V → Bool,
+      Tournament a ∧ ∀ p : Pattern, Function.Injective (twiceDegree p a) := by
+  classical
+  obtain ⟨V, fv, size, a, ha, hi⟩ := powers k
+  exact ⟨V, fv, inferInstance, size, a, ha, patterns_of_cycles ha hi⟩
+
 
 end Problems.A2611_02760_03.Tournaments
