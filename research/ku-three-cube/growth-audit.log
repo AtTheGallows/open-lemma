@@ -1,0 +1,4 @@
+KuCube.concentration (d : ℕ) : ∃ S, KuCube.admissible S ∧ d * (2 ^ d - S.card) ≤ 9 * 2 ^ d
+KuCube.normalizedLimit : Filter.Tendsto (fun d => ↑(KuCube.maximum d) / 2 ^ d) Filter.atTop (nhds 1)
+'KuCube.concentration' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KuCube.normalizedLimit' depends on axioms: [propext, Classical.choice, Quot.sound]

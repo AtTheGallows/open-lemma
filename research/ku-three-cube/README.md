@@ -29,3 +29,7 @@ Take t=floor(d/3). The sum divided by 2^d is the probability that a Binomial(d,1
 Use the mathlib and Lean 4.37.0-rc1 pin in the parent repository. Include the current directory in LEAN_PATH. Build Cube.lean, Layers.lean and Exact.lean in that order using lean -o <name>.olean <name>.lean. Run leanchecker on each module and lean Audit.lean for the type and axiom audits.
 
 The separate Python script enumerates all geometric lines directly as ordinary integer progressions, builds the pair-conflict graph and optimises over binary variables with SciPy/HiGHS. It returns 1, 3, 6 and 11 occupied sites in dimensions 1, 2, 3 and 4. The dimension-four optimum here is solver evidence only. None of the Lean theorems calls this numerical solver.
+
+## Formal concentration and the limiting constant
+
+Growth.lean proves that some admissible family S satisfies d(2^d−|S|) ≤ 9·2^d. It uses t=floor((d+1)/3) and the exact second moment of twice the size of a uniformly chosen support. The second-moment identity follows by pairing subsets differing in one coordinate. Limit.lean defines the true maximum over admissible configurations and proves that maximum(d)/2^d tends to one in the real numbers. These modules supersede the written-only limit deduction above. Build Growth and then Limit after Layers, run GrowthAudit.lean, and replay both modules with leanchecker.
