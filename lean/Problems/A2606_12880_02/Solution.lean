@@ -1,3 +1,4 @@
+import Problems.A2606_12880_02.DefectSquare
 import Problems.A2606_12880_02.StripCases
 import Problems.A2606_12880_02.StripBound
 import Problems.A2606_12880_02.Statement
@@ -152,8 +153,17 @@ theorem solution :
     (∀ R, Plane.openRectangle R → 32 ≤ ∑ i, Plane.weight (R i)) ∧
     (Plane.openRectangle Plane.bandWitness ∧ (∑ i, Plane.weight (Plane.bandWitness i)) = 32) ∧
     (∀ n r, Plane.Strip r n → 15*n ≤ 7*(∑ i ∈ Finset.range n, Plane.weight (r i)) + 10) ∧
-    Plane.exactStripPeriod :=
+    Plane.exactStripPeriod ∧
+    (∀ (G : Type) [AddCommGroup G] [Fintype G] (h : G → Nat) (a b : G),
+      Defect.fourDirections h a b →
+      14 * Fintype.card G ≤ 36 * (∑ g, h g) +
+        9 * min (Defect.mismatch h (6 • a)) (Defect.mismatch h (6 • b))) ∧
+    (∀ n, 11 ≤ n → ∀ S, configuration false n 6 S →
+      14*((n-5)*(n-11)) ≤ 36*Defect.rectangleSum n n (Defect.holes S) +
+        9*min (Defect.squareMismatch n (Defect.holes S))
+          (Defect.squareMismatch n (fun y x => Defect.holes S x y))) :=
   ⟨widthNine.1,widthNine.2,ordinaryBand,Plane.bandAttained,
-    Plane.holeBound Plane.excursionClosed,Plane.stripAttained⟩
+    Plane.holeBound Plane.excursionClosed,Plane.stripAttained,
+    fun _ _ _ => Defect.twoDirectionBound,Defect.ordinarySquare⟩
 
 end Problems.A2606_12880_02
