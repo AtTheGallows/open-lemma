@@ -14,7 +14,7 @@ def openRectangle (R : Fin 15 → Fin 64) : Prop :=
     let r := readRows R back
     window (r t) (r (t+1 : ℕ)) (r (t+2 : ℕ)) (r (t+3 : ℕ)) (r (t+4 : ℕ)) (r (t+5 : ℕ))
 
-private lemma align {a b c d e f : ℕ} (small : ∀ v ∈ [a,b,c,d,e], v < 64)
+lemma align {a b c d e f : ℕ} (small : ∀ v ∈ [a,b,c,d,e], v < 64)
     (ok : window e d c b a f) (rest : List ℕ) :
     f &&& need (a::b::c::d::e::rest) = need (a::b::c::d::e::rest) := by
   let A := a ||| b

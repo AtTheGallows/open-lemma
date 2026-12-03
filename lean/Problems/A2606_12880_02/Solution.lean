@@ -1,3 +1,5 @@
+import Problems.A2606_12880_02.StripCases
+import Problems.A2606_12880_02.StripBound
 import Problems.A2606_12880_02.Statement
 import Problems.A2606_12880_02.PlaneCases
 import Problems.A2606_12880_02.PlaneLines
@@ -148,7 +150,10 @@ theorem solution :
         2 ≤ segmentCount x y 1 0 ∧ 2 ≤ segmentCount x y 0 1 ∧
         2 ≤ segmentCount x y 1 1 ∧ 2 ≤ segmentCount x y 8 1) ∧
     (∀ R, Plane.openRectangle R → 32 ≤ ∑ i, Plane.weight (R i)) ∧
-    (Plane.openRectangle Plane.bandWitness ∧ (∑ i, Plane.weight (Plane.bandWitness i)) = 32) :=
-  ⟨widthNine.1,widthNine.2,ordinaryBand,Plane.bandAttained⟩
+    (Plane.openRectangle Plane.bandWitness ∧ (∑ i, Plane.weight (Plane.bandWitness i)) = 32) ∧
+    (∀ n r, Plane.Strip r n → 15*n ≤ 7*(∑ i ∈ Finset.range n, Plane.weight (r i)) + 10) ∧
+    Plane.exactStripPeriod :=
+  ⟨widthNine.1,widthNine.2,ordinaryBand,Plane.bandAttained,
+    Plane.holeBound Plane.excursionClosed,Plane.stripAttained⟩
 
 end Problems.A2606_12880_02

@@ -8,19 +8,19 @@ namespace Problems.A2606_12880_02.Plane
 def bit (m x : Nat) := (m.testBit x).toNat
 def weight (m : Nat) := ∑ x : Fin 6, bit m x
 
-private lemma lookup : ∀ r : Fin 64, (weight r = 2 ↔ r.val ∈ light) ∧
+lemma lookup : ∀ r : Fin 64, (weight r = 2 ↔ r.val ∈ light) ∧
     (weight r = 3 ↔ r.val ∈ heavy) := by decide
 
 def past (r : ℕ → ℕ) : ℕ → List ℕ
   | 0 => []
   | j+1 => r j :: past r j
 
-private def memory (r : ℕ → ℕ) : ℕ → ℕ × ℕ
+def memory (r : ℕ → ℕ) : ℕ → ℕ × ℕ
   | 0 => (0,0)
   | j+1 => let (a,b) := memory r j
            (a ||| r j, b ||| (a &&& r j))
 
-private def count (r : ℕ → ℕ) (x : ℕ) : ℕ → ℕ
+def count (r : ℕ → ℕ) (x : ℕ) : ℕ → ℕ
   | 0 => 0
   | j+1 => count r x j + bit (r j) x
 
@@ -43,7 +43,7 @@ private lemma seenBits (r : ℕ → ℕ) (x j : ℕ) :
 private lemma count_mono (r : ℕ → ℕ) (x : Nat) : Monotone (count r x) :=
   monotone_nat_of_le_succ fun _ => Nat.le_add_right _ _
 
-private lemma noTriple (r : ℕ → ℕ) (bound : ∀ j < 15, r j < 64)
+lemma noTriple (r : ℕ → ℕ) (bound : ∀ j < 15, r j < 64)
     (cap : ∀ x : Fin 6, count r x 6 ≤ 2) (j : ℕ) (hj : j < 6) :
     r j &&& (memory r j).2 = 0 := by
   apply Nat.eq_of_testBit_eq
@@ -123,7 +123,7 @@ def admissible (R : Fin 15 → Fin 64) : Prop :=
     (∀ x : Fin 6, 2 ≤ count r x 6) ∧
     (∀ j < 15, r j &&& need (past r j) = need (past r j))
 
-private lemma firstCap (r : ℕ → ℕ) (lightSix : ∀ i : Fin 6, weight (r i) = 2)
+lemma firstCap (r : ℕ → ℕ) (lightSix : ∀ i : Fin 6, weight (r i) = 2)
     (vertical : ∀ x : Fin 6, 2 ≤ count r x 6) : ∀ x : Fin 6, count r x 6 ≤ 2 := by
   have swap : (∑ x : Fin 6, count r x 6) = ∑ i : Fin 6, weight (r i) := by
     unfold weight
