@@ -1,4 +1,5 @@
 import Problems.A2611_02760_03.Small
+import Problems.A2611_02760_03.Tournaments
 
 namespace Problems.A2611_02760_03
 
@@ -136,7 +137,7 @@ theorem forwardHost (n : ℕ) (h : 6 ≤ n) :
 
 /-- Among orders at least two, an out-star-irregular oriented host exists exactly
 at the orders from six onwards. The witnesses in forwardHost are acyclic. -/
-theorem solution (n : ℕ) (h : 2 ≤ n) :
+theorem outStarOrders (n : ℕ) (h : 2 ≤ n) :
     (∃ a : Fin n → Fin n → Bool, IsOriented a ∧ Function.Injective (starCount a)) ↔
     6 ≤ n := by
   constructor
@@ -146,5 +147,16 @@ theorem solution (n : ℕ) (h : 2 ≤ n) :
   · intro hn
     obtain ⟨a, ho, _, hi⟩ := forwardHost n hn
     exact ⟨a, ho, hi⟩
+
+/-- Exact nontrivial out-star orders and a simultaneous infinite family for every
+weakly connected three-vertex oriented pattern. -/
+theorem solution :
+    (∀ n : ℕ, 2 ≤ n →
+      ((∃ a : Fin n → Fin n → Bool, IsOriented a ∧ Function.Injective (starCount a)) ↔
+        6 ≤ n)) ∧
+    (∀ k : ℕ, ∃ (V : Type) (_fv : Fintype V) (_de : DecidableEq V),
+      Fintype.card V = 10^(k+1) ∧ ∃ a : V → V → Bool, Tournaments.Tournament a ∧
+        ∀ p : Tournaments.Pattern, Function.Injective (Tournaments.twiceDegree p a)) :=
+  ⟨outStarOrders, Tournaments.simultaneous⟩
 
 end Problems.A2611_02760_03
