@@ -99,3 +99,11 @@ and set `audit.json` to `double`, and a 🟡 becomes ✅ on the next build. Ever
 
 Statements are transcribed by agents and can be wrong. The paper is always the source of truth. This is
 verification by Lean and by the authors, not peer review.
+
+## License
+
+The code, the site and the statements written for this catalog are released under the
+[Apache License 2.0](LICENSE). Material taken from other sources keeps its own terms: OEIS and Wikipedia text is
+CC BY-SA 4.0 (`catalog/oeis/NOTICE.md`, `catalog/wikipedia/NOTICE.md`), and the formal-conjectures and Erdős
+problems entries follow their notices (`catalog/formal-conjectures/NOTICE.md`, `catalog/erdos/NOTICE.md`).
+arXiv abstracts and quoted source text belong to their authors.
