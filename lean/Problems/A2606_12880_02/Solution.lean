@@ -1,3 +1,4 @@
+import Problems.A2606_12880_02.GeneralComparison
 import Problems.A2606_12880_02.DefectSquare
 import Problems.A2606_12880_02.StripCases
 import Problems.A2606_12880_02.StripBound
@@ -161,9 +162,11 @@ theorem solution :
     (∀ n, 11 ≤ n → ∀ S, configuration false n 6 S →
       14*((n-5)*(n-11)) ≤ 36*Defect.rectangleSum n n (Defect.holes S) +
         9*min (Defect.squareMismatch n (Defect.holes S))
-          (Defect.squareMismatch n (fun y x => Defect.holes S x y))) :=
+          (Defect.squareMismatch n (fun y x => Defect.holes S x y))) ∧
+    (∀ (k : Nat) [NeZero k], 2 ≤ k → Stability.comparison k) ∧ Stability.sharpExample :=
   ⟨widthNine.1,widthNine.2,ordinaryBand,Plane.bandAttained,
     Plane.holeBound Plane.excursionClosed,Plane.stripAttained,
-    fun _ _ _ => Defect.twoDirectionBound,Defect.ordinarySquare⟩
+    fun _ _ _ => Defect.twoDirectionBound,Defect.ordinarySquare,
+    fun _ _ => Stability.planeTorus, Stability.sharpAtThree⟩
 
 end Problems.A2606_12880_02
