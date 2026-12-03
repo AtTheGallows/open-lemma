@@ -1,0 +1,9 @@
+@KuCube.classification : ∀ {d : ℕ} (S : Finset (KuCube.Word d)),
+  KuCube.admissible S ↔ ∀ p ∈ S, ∀ q ∈ S, p ≠ q → KuCube.support p ≠ KuCube.support q ∧ ¬KuCube.restricts p q
+@KuCube.upper : ∀ {d : ℕ} (S : Finset (KuCube.Word d)), KuCube.admissible S → S.card ≤ 2 ^ d
+KuCube.layerConstruction : ∀ (d t : ℕ), ∃ S, KuCube.admissible S ∧ S.card = (KuCube.layers d t).card
+KuCube.threeExact : (∀ (S : Finset (KuCube.Word 3)), KuCube.admissible S → S.card ≤ 6) ∧
+  ∃ S, KuCube.admissible S ∧ S.card = 6
+'KuCube.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KuCube.layerConstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KuCube.threeExact' depends on axioms: [propext, Classical.choice, Quot.sound]
