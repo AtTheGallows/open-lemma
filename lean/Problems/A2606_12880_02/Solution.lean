@@ -1,4 +1,6 @@
 import Problems.A2606_12880_02.Statement
+import Problems.A2606_12880_02.PlaneCases
+import Problems.A2606_12880_02.PlaneLines
 import Mathlib.Algebra.BigOperators.Fin
 import Mathlib.Tactic.FinCases
 import Mathlib.Algebra.Order.BigOperators.Group.Finset
@@ -114,7 +116,7 @@ theorem bandLower (rows : Fin 6 → Row) (hh : ∀ y, horizontal (rows y))
   fin_cases p <;> simp [Fin.sum_univ_succ] at lower hu hw low <;> omega
 
 /-- The sharp six-row band bound and a periodic packing attaining it. -/
-theorem solution :
+theorem widthNine :
     (∀ rows : Fin 6 → Row, (∀ y, horizontal (rows y)) →
       (∀ (x : Fin 9) (d : Fin 3), 2 ≤ bandCount rows x (![0,1,8] d)) →
       21 ≤ ∑ y, weight (rows y)) ∧
@@ -123,5 +125,30 @@ theorem solution :
       2 ≤ segmentCount x y 1 0 ∧ 2 ≤ segmentCount x y 0 1 ∧
       2 ≤ segmentCount x y 1 1 ∧ 2 ≤ segmentCount x y 8 1 :=
   ⟨bandLower, periodCell⟩
+
+/-- Every open 6 by 15 rectangle contains at least 32 holes. Hence tiling
+arbitrarily large boards in such rectangles gives occupied density at most
+58/90 = 29/45 in the plane. The explicit rectangle attains the finite bound. -/
+theorem ordinaryBand (R : Fin 15 → Fin 64) (ok : Plane.openRectangle R) :
+    32 ≤ ∑ i, Plane.weight (R i) :=
+  Plane.planeBound_of_search Plane.closed R (Plane.directAdmissible R ok)
+
+theorem tiledBound {T : Type} [Fintype T] (R : T → Fin 15 → Fin 64)
+    (h : ∀ t, Plane.openRectangle (R t)) :
+    32 * Fintype.card T ≤ ∑ t, ∑ i, Plane.weight (R t i) := by
+  simpa [Nat.mul_comm] using Finset.sum_le_sum
+    (s := Finset.univ) (f := fun _ : T => 32) (fun t _ => ordinaryBand _ (h t))
+
+theorem solution :
+    (∀ rows : Fin 6 → Row, (∀ y, horizontal (rows y)) →
+      (∀ (x : Fin 9) (d : Fin 3), 2 ≤ bandCount rows x (![0,1,8] d)) →
+      21 ≤ ∑ y, weight (rows y)) ∧
+    ((∑ y : Fin 18, ∑ x : Fin 9, (hole x y).toNat) = 63 ∧
+      ∀ (x : Fin 9) (y : Fin 18),
+        2 ≤ segmentCount x y 1 0 ∧ 2 ≤ segmentCount x y 0 1 ∧
+        2 ≤ segmentCount x y 1 1 ∧ 2 ≤ segmentCount x y 8 1) ∧
+    (∀ R, Plane.openRectangle R → 32 ≤ ∑ i, Plane.weight (R i)) ∧
+    (Plane.openRectangle Plane.bandWitness ∧ (∑ i, Plane.weight (Plane.bandWitness i)) = 32) :=
+  ⟨widthNine.1,widthNine.2,ordinaryBand,Plane.bandAttained⟩
 
 end Problems.A2606_12880_02
