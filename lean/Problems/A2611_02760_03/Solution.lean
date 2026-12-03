@@ -1,4 +1,4 @@
-import Problems.A2611_02760_03.Statement
+import Problems.A2611_02760_03.Small
 
 namespace Problems.A2611_02760_03
 
@@ -94,17 +94,57 @@ private lemma seed_good : Good 6 seed := by
   unfold Good IsOriented Function.Injective
   decide
 
-/-- There is an out-two-star irregular oriented graph of every order at least eight. -/
-theorem solution (n : ℕ) (h : 8 ≤ n) :
-    ∃ a : Fin n → Fin n → Bool, IsOriented a ∧ Function.Injective (starCount a) := by
+/-- Forward arcs give a topological ordering of the host. -/
+def Forward {n : ℕ} (a : Fin n → Fin n → Bool) : Prop :=
+  ∀ i j, a i j = true → i < j
+
+private theorem forward_extend {m : ℕ} {a : Fin (m+2) → Fin (m+2) → Bool}
+    (h : Forward a) : Forward (extend a) := by
+  intro i j
+  cases i using Fin.cases <;> cases j using Fin.cases <;> simp [extend]
+  exact h _ _
+
+private def smallSeed (rows : List ℕ) {n : ℕ} (i j : Fin n) : Bool :=
+  (rows.getD i 0).testBit j
+
+theorem forwardHost (n : ℕ) (h : 6 ≤ n) :
+    ∃ a : Fin n → Fin n → Bool,
+      IsOriented a ∧ Forward a ∧ Function.Injective (starCount a) := by
+  by_cases h6 : n = 6
+  · subst n
+    refine ⟨smallSeed [28, 12, 56, 0, 0, 0], ?_⟩
+    unfold IsOriented Forward Function.Injective
+    decide
+  by_cases h7 : n = 7
+  · subst n
+    refine ⟨smallSeed [62, 20, 112, 0, 64, 64, 0], ?_⟩
+    unfold IsOriented Forward Function.Injective
+    decide
   obtain ⟨k,rfl⟩ : ∃ k, n = k+6+2 := ⟨n-8, by omega⟩
-  suffices g : ∃ a, Good (k+6) a by
-    rcases g with ⟨a, ho, _, hi, _⟩
-    exact ⟨a,ho,hi⟩
+  suffices g : ∃ a, Good (k+6) a ∧ Forward a by
+    rcases g with ⟨a, ⟨ho, _, hi, _⟩, hf⟩
+    exact ⟨a,ho,hf,hi⟩
+  clear h h6 h7
   induction k with
-  | zero => exact ⟨seed, seed_good⟩
+  | zero =>
+    refine ⟨seed, seed_good, ?_⟩
+    unfold Forward
+    decide
   | succ k ih =>
-    obtain ⟨a, ha⟩ := ih (by omega)
-    exact ⟨extend a, good_extend (by omega) ha⟩
+    obtain ⟨a, ha, hf⟩ := ih
+    exact ⟨extend a, good_extend (by omega) ha, forward_extend hf⟩
+
+/-- Among orders at least two, an out-star-irregular oriented host exists exactly
+at the orders from six onwards. The witnesses in forwardHost are acyclic. -/
+theorem solution (n : ℕ) (h : 2 ≤ n) :
+    (∃ a : Fin n → Fin n → Bool, IsOriented a ∧ Function.Injective (starCount a)) ↔
+    6 ≤ n := by
+  constructor
+  · rintro ⟨a, ho, hi⟩
+    by_contra hn
+    exact noSmallHost (by omega) a ho hi
+  · intro hn
+    obtain ⟨a, ho, _, hi⟩ := forwardHost n hn
+    exact ⟨a, ho, hi⟩
 
 end Problems.A2611_02760_03
